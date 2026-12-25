@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46244.25 EUR, jour 0.49 %, mois -15.11 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46258.01 EUR, jour 0.52 %, mois -15.09 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,15 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Asian stocks mostly decline as AI shares fall following a retreat on Wall Street - 朝日新聞
+- [Marchés mondiaux] US markets today: USA Rare Earth to MP Materials—why rare earth stocks are rising amid Santa rally? Explained - Livemint
+- [Marchés mondiaux] Wall Street rises on Santa rally hopes; Anthropic closes at record high - 헤럴드경제
+- [Marchés mondiaux] Wall Street rises ahead of Christmas, tech stocks support index rally - IDNFinancials
+- [Rachats et fusions] Court ordered Galaxy Digital to pay BitGo $100 million for failed deal - CoinSpot.io
+- [Rachats et fusions] Imperial Brands board is ready to back Altria and Japan Tobacco's £40 offer - Startup Fortune
+- [Rachats et fusions] JTAI - Reverse Merger And Spin Offs Will Refocus Business On AI Infrastructure Potential - Simply Wall St
+- [Défense, énergie, matières premières] Why Saab Stock And European Defence Shares Are Back In Focus - Yahoo Finance
+- [Défense, énergie, matières premières] KOSPI Market Cap Leaders Reorganized Around Semiconductor Stocks Over the Past Year - 재경일보
 - [Marchés mondiaux] What is the Santa Claus Rally and Has it Arrived? - Investing News Network
 - [Rachats et fusions] Rainbow Polikarbonat buys Penta Ambalaj in $484K related-party deal - Dealroom
 - [Pays émergents] FPIs in 2026: Heavy Selling on Exchanges, Steady Buying in New Share Issues - Kalkine India
@@ -449,12 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Global South should adapt, not blindly copy India's digital governance model: Drexel University professor - www.indiagazette.com
 - [Pays émergents] 31% ROCE, 31% off its high. This smallcap wants to make what India’s steel mills import - The Financial Express
 - [Pays émergents] PM Modi shares Piyush Goyal’s article on India-EU FTA, highlights export growth and job creation - DD News
-- [Crypto] HYPE price on Dec 25, 2026 at 10am EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com
-- [Bourse de Paris et Europe] GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] Que se passera-t-il avec les hypothèques en 2027 : de combien votre mensualité peut varier après la hausse de la BCE - Demócrata
-- [Banques centrales et taux] Matinée du 25 décembre : Le taux de change central et les cours du dollar américain dans les banques continuent de baisser. - Vietnam.vn
-- [Résultats d'entreprises] SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027? - 24/7 Wall St.
-- [Anthropic (FR)] Chez le créateur de Claude, des IA auraient pu déjouer la surveillance - Mediaterranee
-- [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail
-- [Crypto] Dogecoin price on Dec 25, 2026 at 11am EST Crypto Prediction Market - Robinhood

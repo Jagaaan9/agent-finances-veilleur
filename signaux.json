@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T18:40:40.158963+00:00",
+ "mis_a_jour": "2026-12-25T18:50:42.672474+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46244.25,
+   "prix": 46258.01,
    "devise": "EUR",
-   "jour_pct": 0.49,
-   "mois_pct": -15.11,
-   "volume": 97.21888107,
+   "jour_pct": 0.52,
+   "mois_pct": -15.09,
+   "volume": 97.33849364,
    "volume_relatif": 0.46,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Asian stocks mostly decline as AI shares fall following a retreat on Wall Street - 朝日新聞",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zRUd0M2ltVTJUdS1mNFRLR3NBUzNDRzZqbzBpZ21UeTNoTVI0VVFmeUpMV2R5dmZYUE9EMEV6eVBhcFU4Wk5RX3dyN1g4c3YyNkNCTUNUeW9zNURzaXc?oc=5",
+   "date": "Fri, 25 Dec 2026 08:16:23 GMT",
+   "vu_le": "2026-12-25T18:50:42.672474+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US markets today: USA Rare Earth to MP Materials—why rare earth stocks are rising amid Santa rally? Explained - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMW5jYWQ4VjdOOExBT1VpZTA5VXhqanVfZEMyN1lUaEhOanVVRWRFVjNRYUNLTEIyQXlWd1FVQWgxR3JRNi1TYk5uYzBZdDdWNFl5Yllqazk2eDlkMXpQaExTNDNBVXRRVFVJLUIzUUZfOWNLZEROc1gtZ2J0TkN0MjNNM3doYkM4RVpiekxoZDVPYmRQa3I2b0l0TTVRUjNBeXJpMmRSY3dsby1LRG9pOW50b1JHR1F1eWZ0SlhfUE9PYXJ6b3VWMDlfYjNWUEx2UHp4cWlLWWxKVDB3V2NRMW5pR1duLUdhb2t4cTFYanQxVXFhQUVLeHBFUVhoZ1Z3VUN5cXpRZ1HSAY4CQVVfeXFMTlNJRWlpREVTZ0pTYkc5RGFWd0hrcWFFZG1qandjRUprR2ZMc1k0eUd0azBEU3BJX0dJVnVtcGFJLWZYVUY3cnlyOU1tdkwyZXM1OGs5N0VEMEhjQ0tNQ3ZQWlhYS2YwaVBEQXJTVXp3eDRhV09LR29aai1tT05hNi1nbHR2d1NQam5oQUNKQ2tRWmhJaW9rY3RHQklRQWJtc05jbDlXVWdJQVhQb09pUkVNSUVIb1I0R3RVM2l5QlhvXzNndWhUV3E1T1VfZHI0TWk3a3U5cm0yVE1na1gyWWMycFk4Z1dEbUdlWU5WWVNIZE1NYUpZTXRWUk1Zd3ZQNEwzNGdtcm96MWcwbGlR?oc=5",
+   "date": "Fri, 25 Dec 2026 02:51:53 GMT",
+   "vu_le": "2026-12-25T18:50:42.672474+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street rises on Santa rally hopes; Anthropic closes at record high - 헤럴드경제",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SNlpZUFN4Ri1hVjhWZ2xsMW1zUG1MQUp4SGlIYjdrQklEbl9nMy1iWGU5UmhCZlJNNlhfc3Fid2M4RXNVaFJsdGhaQXBWSGxPbG5aQ3QzZw?oc=5",
+   "date": "Thu, 24 Dec 2026 23:17:51 GMT",
+   "vu_le": "2026-12-25T18:50:42.672474+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street rises ahead of Christmas, tech stocks support index rally - IDNFinancials",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU3dIVkJYdWNobzlMMTRhbktEcmxDdWRsWWJfRElIZnUzODNYOURWYUFudkFVX2xGQlk5OWtoeVBlaVdScUNKYW5kcWswQXhydDhIRkZmc0RkZWZNRmlZWm5qeFBscS1MR01TQk5JUzZKcGZzdVNMTU9uR0dBd3lsRm93M2NXMURVMXlPa3ZXN1F0a09lNllxVFBfVjRWX1h5M09oWHZjekp3NWhBbHc?oc=5",
+   "date": "Fri, 25 Dec 2026 03:40:00 GMT",
+   "vu_le": "2026-12-25T18:50:42.672474+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Court ordered Galaxy Digital to pay BitGo $100 million for failed deal - CoinSpot.io",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbk5DRGJsQ1UxQUljYlZZUzZmbkYxU2drMTF5QjNDT2xPRVhFbzBUc3Q3dlhMWGVPcTVqR3FxVlFmb3RtZ1ItejkxYnpYM1k5Wm51Y2JsbkliZ2FacHRQTVhVeUFFSlQtcHJyM1pLUXYwTHZMNWppalp0SWdsS3U4Z0RSbllVOG1JQUpDbXd1NWpqdHpLSjZQVnd0RnYtemV2UFE?oc=5",
+   "date": "Fri, 25 Dec 2026 17:14:58 GMT",
+   "vu_le": "2026-12-25T18:50:42.672474+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Imperial Brands board is ready to back Altria and Japan Tobacco's £40 offer - Startup Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1l3cFdweXpNSkVnMlVRcXhhaDdMaEpsN3lkcXFRUmhFQ20xMHExMmVhcDJ5bmE1M19EOXlMSU96bkpNbWdtWXIwZHg1eXFtMFBrSVlqclBPSFRnMTN2Sy1XdGNQcUZPU0tkTWkyaUFMOE9XZWdXR3BwbFRXZEU2V3ViYUdibzdrWGZORGNscWdESldSd2pvMWFiOVJyVVRPcnRR?oc=5",
+   "date": "Thu, 24 Dec 2026 20:28:21 GMT",
+   "vu_le": "2026-12-25T18:50:42.672474+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "JTAI - Reverse Merger And Spin Offs Will Refocus Business On AI Infrastructure Potential - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRml4c0R0ZllMNTVSYXlNMDFTd0RqVGYzUVVNbjI5dEtJNnE4WDdIRkRFWEdLbGtkdDZ2T1RLemhzdmd0WWdyTUlSLWNhaER5Mi1EMXdsMVJ5VmhWZWV0Qk5uSDlwNkxTb2pHM1Q1cnhqbUxjU3A4VGg3S3ROT0ZvWk0xZHdEM21zR2dnMHlkOE4wTHZNbEcwWGcxd2lod0pLNXFOd1VhMGhzMDM3Rml1NVVYQWRiRV9rTms2blpjR0c3dE1TaG5Pcy1UZUJ3X3pSc3NUb3g4MnV1blZRSV9vWFRtQnlRWkJxbjFJMlFDX2VseTVLMTZkblhxMktDZw?oc=5",
+   "date": "Fri, 25 Dec 2026 09:49:53 GMT",
+   "vu_le": "2026-12-25T18:50:42.672474+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why Saab Stock And European Defence Shares Are Back In Focus - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTg0WWlMQ21VLUlKLUhyMWNlaDdnMVVQejAtQUlUYnU5dGpqM1BwYWNiTnp3WURCU2RybHFDQldmQjhLVTZaRVVKWlJJY29oaVhFZTNEM1U2em9pTXU5eVlnbjFZT280M2FHWWZJOWoxRlJucVNYTzdvUFIxUC1TOU1Od1Vzd1QtZjBiSkRSOEY1S21TVzhUQWZwa3g?oc=5",
+   "date": "Fri, 25 Dec 2026 18:07:07 GMT",
+   "vu_le": "2026-12-25T18:50:42.672474+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "KOSPI Market Cap Leaders Reorganized Around Semiconductor Stocks Over the Past Year - 재경일보",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IY1I4OEZRNS1EQU80a3oyV29UVi12SFRlWE5zZ1lrdlVnWktPZkxLZFAwX05pU1R3SUlYM1FsQjZyN1l1NEluc2FnUlgyS3lyWHBhODFKRG5sOE8ySkRqVW1B?oc=5",
+   "date": "Fri, 25 Dec 2026 18:40:00 GMT",
+   "vu_le": "2026-12-25T18:50:42.672474+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "What is the Santa Claus Rally and Has it Arrived? - Investing News Network",
@@ -6362,69 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ0tOeEstZDA5a24wMllkdFZLWHNRdmFUS0RDYkVKcnZ1NWx3SEpwTDdoWF9RaHB6OFdRdXZRbWh4WUx5dmJOZlNZVmtTWEk2STl2ZTlKWUxHdnNlYWJFYnYzdkppVGtvTWdiNGU5Y2NlV3djaXJXT2hlaXE0d2xqdl9JNkN3Z0RISFZlaw?oc=5",
    "date": "Fri, 25 Dec 2026 01:00:00 GMT",
    "vu_le": "2026-12-25T08:50:41.452381+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-   "date": "Fri, 25 Dec 2026 05:40:25 GMT",
-   "vu_le": "2026-12-25T08:44:23.379571+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asia Stocks Surge as Techs Enjoy Bounce - Baystreet.ca",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWUZnNHJRWTBKUFc2OFRWZmhDdkpOM3NKZGlYejdqMENCYXZlM0l4TGxvdWZ5cVY5b3pKOTZ5NXUwaDc2MEVITVhyUzFnVjhMUUE1Mm9wUzVMWVhhRzlybF80b1RIdF9BYmtYQ0dkNmpidlZIemNoNENES1VGTGE3c3RUOEtlZjE0QzQwZTRSNmM?oc=5",
-   "date": "Thu, 24 Dec 2026 12:02:53 GMT",
-   "vu_le": "2026-12-25T08:44:23.379571+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "President says he will sign AI chip export bill - KTVN",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaXNQUzYweHBBTmQwcF80Q2p2STR1cHVxSTRHRmFzb1BmNEhkY0VsaWxFWnJwYlNVOXFrcFFqS1BOZFpiRzkwMGRHS01BVTBEdEx4MmRZaEN0bk5OV3dGZWVzNVZwTVh6OXNITkRBSHRmSlVMcDhMamJhQXgtMDYzVDlkOUFHMTExQS1EQ2d4STZ0M2NIenVqbTlieE1EUUVVTVVlRGlUa1RRU1VGak5ZYUI0M28zR3NXV0FzajhzM0pwTE9MWi0xUFN4QQ?oc=5",
-   "date": "Fri, 25 Dec 2026 07:11:00 GMT",
-   "vu_le": "2026-12-25T08:44:23.379571+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Tokyo's $7bn India bet runs into rising rates - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQldaNnJJazNzYk9rVWhtRjJkWUg2TTNicGtiMmd4TUJfMHQxYkUxMkI5R0RPQ1BHUXVWX283Zm9pQ1RpSm5Edmt6SEhZREcwSG5qZmZlOWdfZS1yS3p6d0didkJIeDNaSndqMExpZlByRXdUdGdEQ0d4S1hfLXQxRnZwRTJsZ1hOOHVMdElPNmlXc291?oc=5",
-   "date": "Fri, 25 Dec 2026 03:06:00 GMT",
-   "vu_le": "2026-12-25T08:44:23.379571+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia Stock Forecast: What Happens if Nvidia Permanently Loses China? - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdktoYWtRQnFLQ0xqWF9CTGNIaTAxOF9iSU51UkNXakhwRUM1Z3pYanloSnhNS3c5MktLNGVvLVI0MFl5ZkIwOVZvNHNCUnBrV1h1dkxFeTVQWnhXaS1aTnRPWjF4QTFDZG1kc0FLdVBveFhUWXJBUC1qYWhiQzEzY1JnWndrb3lyWTZSVmZUOUVwV3ZiVlRjZ3hiR0xUSy0zMU0wanhWUi1hZw?oc=5",
-   "date": "Thu, 24 Dec 2026 20:55:03 GMT",
-   "vu_le": "2026-12-25T08:40:38.438784+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjF5WXNTQ3JabGpIalVLaHpDVWtLWGh1VWVtT1UyMWpwQUZTVTR6Q1ZONnVja2xQaGFqSHNqNGQ4YUtTX1Q4dEFCNGFKbnZyekhnTHM1RWtSaGxvX3M3dWxONUN5Q0pIRi1jTVZBQ0I3aGdvR2psb09NVWh5Z1FjM0hhY19MdGROT2k3NGRnWWlzTWZuYlNZMkV5Um9ReFVocU1OZy1vRnVSZFRKdnJBTC1EODNrcnQ1ZEo4NG9fbmpmeFRUUU52SnFkWW1QdGEySnJnMHd6aw?oc=5",
-   "date": "Fri, 25 Dec 2026 06:11:02 GMT",
-   "vu_le": "2026-12-25T08:40:38.438784+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Mitshi India Completes Promoter Reclassification After Open Offer - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOGFHUFhIZG5mbGlua1N4anpKeGs5bDBrZDNyVU5hUllSdW0walhqbjZ0ejB0Wk9RNThVZ2VNeUo4aXV3LTlvMld6cmVFcnVPS0YxQUExNnFXT0FmelR1Rzc3R0xaRnNsNHgzRVlZUGtvd3RjX3FWUjlra2pneFZscVVuakdrakVaT0pYNUVzLTk1eVNZ?oc=5",
-   "date": "Fri, 25 Dec 2026 07:18:56 GMT",
-   "vu_le": "2026-12-25T08:40:38.438784+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "First Hawaiian (FHB) Gets Final Regulatory Approvals for TriCo (TCBK) All-Stock Acquisition; Merger Expected January 1, 2027 - Minichart",
-   "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPUmphRUw2YmRMSTQ5RzdlYkFVb1p5THBCZ1VfeHZwbWNnemlIME95U0NRVDlMZTQyenE0YUYwSExRVzNNT2ZyVmRDekp5dFNwVzVaWXRyeXhBNU9MNVNZelZ4X2U1MktTVFVEbExRSWw4RU41a3hvVVBNMF9QMV9yYzVvSWVpNi1FTlFnSEhUU2dJTGZNck1GbklqNF9HYllnckU1MTRHX0phVzN6SHZRN0hXM0JtRVk1cmVtUlJNOGVtbzRwdG5rN285OFF2dm9hb2lpR2RiVllDWGx3emJVV3g1VVVqd210S1l1WE9HczBsajZqckMyaEhNV1hZcmdiNFhYb0R0ZHlXbkpTTGtXYndCeUttYlJIVXBIag?oc=5",
-   "date": "Thu, 24 Dec 2026 22:36:00 GMT",
-   "vu_le": "2026-12-25T08:40:38.438784+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjY3Rkt5azNhMlFHc01HTzMyWFUyYXl4Y2dNNkExc19kMFg5RVk1c3FTRkxud1MxWmFKaU55WnE5Z2w3NHVSVFBSYmdfa3FBblVCcDR6SkNqc1pWQktublliOVpISkJYaGFYT1FfQVNZYTc0NUNzQUpZWFNiZ2xSek5GVy1JTkg2cWgzRXFIQmFBcTVfSGpybw?oc=5",
-   "date": "Fri, 25 Dec 2026 07:59:00 GMT",
-   "vu_le": "2026-12-25T08:40:38.438784+00:00"
   }
  ],
  "erreurs": []
