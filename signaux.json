@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T13:10:40.179876+00:00",
+ "mis_a_jour": "2026-12-25T13:20:38.957720+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46503.73,
+   "prix": 46358.18,
    "devise": "EUR",
-   "jour_pct": 1.05,
-   "mois_pct": -14.64,
-   "volume": 82.08468662,
-   "volume_relatif": 0.39,
+   "jour_pct": 0.74,
+   "mois_pct": -14.91,
+   "volume": 83.73559693,
+   "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,76 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNblhXbkprUUxOSzA1bWtvYU9qb1JGcjRNR3dmbGdadWVuejAxTlNka3J1ZnUzS3Nid1N5NXNRRnRCdGZlb3dBZC1ZOGtPMWpVd0VDdU1TbW5WcmctQVh1U0M5SUVTSEVXWU9saldCLUJpazQ2aXdxeEgtQU9iZTV1cXpJX0RlWkJGa1V4QkRpb0Vqam1VNDgwcTlJRFZTWjgyRjNodTlTTS0tdGRjU09LUFpGN2U0RFNyMEtnZDRFZ0R3dnNOMThjNUtB?oc=5",
+   "date": "Fri, 25 Dec 2026 12:00:00 GMT",
+   "vu_le": "2026-12-25T13:20:38.957720+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Un jeune de 19 ans sera jugé pour la fuite des données de journalistes - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQThkeWlWLXp4TnlOcmdsdTN2cHNhSFR6c1djMHJ4Z2I2TFdPT0tLODhWSzVvdkNxNXJuOUNUMmFoTTVpZEsta00tTDNfSGdzcDNFQkY2RzY4aHVRM1AxRjkwYnVnMm1KVHZzcDFPMHkycUN6bVphdWdkU1JYSWJTcExLbTgxbVdLV0dDR2ZsWURwZEtPZG85VWY5cDhQaHcxTl9hY1JybFZqa2IwMWJBSlpmWQ?oc=5",
+   "date": "Fri, 25 Dec 2026 11:19:50 GMT",
+   "vu_le": "2026-12-25T13:20:38.957720+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Un vol direct Mulhouse-Sétif sera étudié, selon le ministre algérien - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX2ZBaGNqRnBFelpNSWduckJvWXhUc1hEUnZCNDV4eUdBdjlvTEs0Y25rYXBMTG5nOExUYU1jbWN4Q2lSVU1xX3h1SlMxanF0X29wN01Rcm5DMC1oOFQ2MngyVXgya3lnT0E4X29iN0NFNFczUFNjMHFERmJNdEtFOHlGRnFWbF9TbFFLM2k0SVpLMFJDLTcxbmpMdW1BZGNRdlN3NjdwQmJJZVpqZ1VB?oc=5",
+   "date": "Fri, 25 Dec 2026 13:02:23 GMT",
+   "vu_le": "2026-12-25T13:20:38.957720+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
+   "date": "Fri, 25 Dec 2026 10:42:41 GMT",
+   "vu_le": "2026-12-25T13:20:38.957720+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVZUVTZDVVhsaXEzVUh2UkVTTmJRRDdOZEVfMS1WT2pyNHpEQ0dhZ0plZlIwT29Pd2tGdzZ3MGRfaE90Qk53YldlUHpYbU8xWWJhakcxNC12dUdHcU52d2hkVVV2d2JEX05NRjF0WHNUYl8yNElzSEhLT0FrYnlOQUQ3cE1uZlRVTWRQajBRU2x5MnVa?oc=5",
+   "date": "Fri, 25 Dec 2026 13:04:00 GMT",
+   "vu_le": "2026-12-25T13:20:38.957720+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Ceres Power Holdings (LSE:CWR) Stock Looks Discounted Relative To Future Cash Flow - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN3EwclFHVWZiQkwyalJTeTk4cjQ0QXdNcTdlUllhSUdBdFlTcVVKMW5TcFktYlAzUUNJbTdnMEtCbTlYcDZLQ09iWTNSTE5FWm56dW83b25CTmR3UGt3ZFZoaXJiZGZOWUttbmFUZmZIdXIya0dmYUduY1B5NWxkdjBKeGpPUzhFT0tpR1pBNnJUQnpvSHF3QWxiR0JBRVVBZWhfVUhqM1lxa3djRzg5aTAtTkpWLWxrRmp4QnYxQzZmWVZGLV9vU1V5UFFyUk9DMmxnTC00cHVVWHBuYkFN0gHkAUFVX3lxTE5QTzhUaXdYNy1ZUkVnNVBJRjFNZUR6OUpjcm50OG9Wc2JaQU9JaFZNRV9obWpROF9jVlk1ckV2SjNVTDJ2Q05ONEIxQWVUU0diN0Qwa3pLLW92amJWQ1dtSW9OQms0Rm5KSHdwdGxIXzlqejdLR2p6aDU4cjhMMUhSWWdydm9ReUtzX19oU0xlQ0FldnBrdFFMVVBkRFdKZGFWOTVwUGZlLUFDWDVjOVdqS2N6VkxJX3dEcjhsZTJXcHNwaGxDNUlOeE5XTE1RQVVvdUdYTXdBSDFfZ2tEejB3LVByMA?oc=5",
+   "date": "Fri, 25 Dec 2026 13:09:16 GMT",
+   "vu_le": "2026-12-25T13:20:38.957720+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "From Soldier Field to Brazil: Netflix's big sports push (NFLX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZzc3U1hqT085Sl9NTUFlTV85bnNyZUNjWjI5dXFFQmpJeURfZjFQd0dhSVk4dF9oeF9MaE10LXdtV1BJZHN3ZmpJQlh6QmgxRGFVa3cyTncwcWZhSXFQUkhPMDVTQVM4T3lpdWU5YXh0RzZuMGE2LUFobDZ2Z1VKTWZqbjVJcFAzY24wZzFMZS0ycTNQMUE?oc=5",
+   "date": "Fri, 25 Dec 2026 13:00:50 GMT",
+   "vu_le": "2026-12-25T13:20:38.957720+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDdMRjd4dnBGT3JrMVU4dTNzaUlKNjIyeGY3eWJxZlhLM1NJNkpUdjFFWV94VkRzQi15R1pFbGwzTHZMTmZGendxOENndmd4MkFxcF96cjN2THlJRVNMZzFlWXpudUprNGp4N1VRRTZlcUhxSV9qMUdoVl9jTzVyMElvYjF3Uy1hYi15MndELS1rdVYwc2NMZm9vSQ?oc=5",
+   "date": "Fri, 25 Dec 2026 10:02:50 GMT",
+   "vu_le": "2026-12-25T13:20:38.957720+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "META_TITLE_SECTORS - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KOFBhX0cwcURCekpUS0tkVExiSFRVeXdtWF9qWnNuN1ZUU3A0eE80VGd0cVdDS2pNN0lpU1JncU1kSkp2UFd6R1JqYzJ5NjY3M2syZkphVQ?oc=5",
+   "date": "Fri, 25 Dec 2026 00:49:41 GMT",
+   "vu_le": "2026-12-25T13:20:38.957720+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Is Down for 2026. Is It a Buy for 2027? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN29VOVJWQ05tVEh4Y0xPVklhX0FQeFF3TTVEQWgyMGdJUElNZ3FQaXJxS2s2NGloWlR2WVBqWFFDVGVNRGZiUERmVzJ0SHU4VWZHUTc4dVUxUTBDcEhJWlFjTGE3SHJpdkFVazNybWNGNmo1LWJMWFNNWXVlVVNUUHczVE1MTk50SVZ6a0IwVjZEZw?oc=5",
+   "date": "Fri, 25 Dec 2026 13:08:02 GMT",
+   "vu_le": "2026-12-25T13:20:38.957720+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Un débiteur vous paie en retard ? Le taux légal monte à 7,57 % en janvier - Mediaterranee",
@@ -6355,76 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSnFZV0UxMFBCTGotNTkyNkhpLW5OU1BpX3ZQZWtvM2ZKTk8tSHlmODR5bXBPRjluaXJQUEY2RHktUG5OaEJyYm4zVTdlSHd0alV0TmxPWFVRaFVtaWd5X1hVNmtTZmFVZEV0dHhYSDRsMV9wbmI5NUoxMmd1NHhvV3piaTBqdDRseGc?oc=5",
    "date": "Thu, 24 Dec 2026 20:36:29 GMT",
    "vu_le": "2026-12-24T21:50:38.617686+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeXRvU3c2Vy12bENlWmlFWDlSelNEZjRJVm9CRWhqZXlHZHBGWURpbGpCYjhsRXM4SlRXWTR1LUl4MlZaRzAyWXUxbXZTQnF4OGQ4Ym1lRC1XZFdDa2E5TmQyR216dWc4WjFuX3pvNUZfcmkzZmQtdHZPWGFGcnRwY1RKZER2cWdxWEtqOGNOR0ZISW9UZjZHSWFFMUxUN21Ed3FiRk9MOTFCVExWVDBSVG5pQmtybzFGdWZsblFvR1NRNW9LRkpWdjU5QjExVGw0T2hsbmp2LThqQ3dFMVZ0MlVsTjM0ck1leWhyMktB?oc=5",
-   "date": "Thu, 24 Dec 2026 21:37:02 GMT",
-   "vu_le": "2026-12-24T21:42:57.452121+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Nvidia prévoit d'investir au moins 70 milliards de dollars dans les entreprises spécialisées dans l'IA d'ici 2026. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSWk5Tm1rdEU0bkJGYnVVRm94MzZwX0p2MnloaF94bE1Nb3dNbFp0X21TUlJQVDc5VjBmWDlOYmVIWGpiX3llcE1tMEFYX3drWHlxRk9TWnhEX0lKVW1uRHR1VTJJVjhDWmg2NW5iOVAyRjIwdFhzVUVuQkZ3cDZkQXUtQUY0bEo4RWIyVDhjX21kX3U2ekE?oc=5",
-   "date": "Thu, 24 Dec 2026 10:55:57 GMT",
-   "vu_le": "2026-12-24T21:40:40.488890+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les tarifs abordables de DeepSeek poussent Anthropic à intensifier son lobbying pour une réglementation stricte des modèles d'IA à poids ouverts, afin de consolider sa position et protéger ses revenus - Developpez.com",
-   "lien": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxORGhQY1NiaV9FOWljMDNkcGJvUW12b1N1dnpoQnN5eWRmOUtzcGFxWkVkYlFwbWdwYVRJdHdHMzZqNVRfcVFaTWVQdW1NcmpUVFJKekIxM1VuR2NReXlCUHNRNHJ1M0s3U2doeklpY1Jwb3Z6QlVXcmVuUDkyYUxQbHVvME51cW4yVDNjRnE4ZlRWREpDc3ktVmNiR3FaSVp3d3pwT1RDdmtKRkhjLWhVREhmSENlN1JxelhWYXd0Y3FoeWNMbDh6V2oyX0N1STNWRWxMUlQycHZCMDJGc1EwZmE2QU9RN0owZ1VuTGJVclJtWVAxeGZEZzhHOGh4RUxGYW9yV1hNZElUMlVDeDhMejVVNUxTWnh5czBmUVdoOXFiR2h3LWk1NFkwZXBhdUlWRUZrVXNDMUlmRjItSWN3aGlfOFNfNlhmNjd0MFhDRHhWV0d6UTJnZWp1WTNxQ250UDc1VmpCdF9QdTFvWGxvMDVwUkhYblB30gH-AkFVX3lxTFA4dFlYQUxlc3lzVU5idEkwU0xxQWZvYjVEcmJfWkVUbkpsaE9hRFRDWE5ldGRIZk9mMFJ0aDlqcm9Cd2lCbWY2MUQ1eVdXeG9pcXZyUHZ3OC1SSm5vUkYzS0tVczhKYmp3eUdQZU1kQXIwYWlhUXlBWEVXeTc3Sm51bVV0UTdLeFBjckwxdUdmQUxtQ0U5a3FUMHg1ZjRob3p4eC0wdlFjbE9JVldLWFY3QkJFMjk2YzV3NjZpLUNBYjd2U1gyQ1dmZG5HTmRBOUJuR244SXNUeEt2NDRRMzBnMmFnbktHNDAzRzhKanB3MWxUNWw5ZHVUU1RaamVSeTlJLTljV25GWllUNC1LUGtzVzRwVTVQLVZ1Sk1DVWVRWEJJb0UtOXE0Ry1janVXZ1NDQTVtUENaUFNzV2RKRmdDTFpXZHhnd0ZGY1FWQTBGcklpRXFzWXk4X0JRejVadlREeWdTeGswV2JEc2VIS2FjYlhyaWNQMWRvbi1DREE?oc=5",
-   "date": "Thu, 24 Dec 2026 01:41:00 GMT",
-   "vu_le": "2026-12-24T21:40:40.488890+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "La SEC fait pression sur Anthropic pour utiliser le terme « superintelligence » au lieu de « IA » - 재경일보",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HUlM4TXVYU0drbGt1aXVIemctVEVQVVFXeEFzZ3Z1clh0UWhqV2RhcmEzcUFRVkxnNnhVTUVrVHdYdFplMHVzMzRPS0RLMHB5Y3A2M2NtWU0wRF80bG55eA?oc=5",
-   "date": "Thu, 24 Dec 2026 03:55:14 GMT",
-   "vu_le": "2026-12-24T21:40:40.488890+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Trump : la Fed, « plus gros problème » que la Chine sur les taux - Bitcoin News",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUUxBQ1ROcTRfRU0xWEZCeDB0TWhLYXN2djcxUzFxNmJjVC00eXJhZ2dNMjVscFg3TlRRaE1mYWZyWk1mNzZicmhJQUFBSzNxQmk1akFQRzRwS2kzOWlodkJ2dHRvdWhURDlTM05VbE1TdDJER0FaZVBSUTkxaVh6OUdtNjN2eklZYVZTMXkwQzg1SU9DQW9SbGR3?oc=5",
-   "date": "Thu, 24 Dec 2026 21:37:54 GMT",
-   "vu_le": "2026-12-24T21:40:40.488890+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump will sign sweeping export controls bill despite reservations - NBC News",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5",
-   "date": "Thu, 24 Dec 2026 18:19:08 GMT",
-   "vu_le": "2026-12-24T21:40:40.488890+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Critical Metals (CRML) Stock Trades At A Discount To Book Value - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRTZ3SHZqckkySHQtbXdvaEhXdjVEd043ODhmZlMtaFhueUJpTTJHNmUxcGQwTVVQcVd0azVzV0d2RGlIRTcycUwzZWczN1ZhMS1IVHg2d0l3ZU1RdXk0TVVSMnhjR1pRSGFMUzRhNGstd3JyU0Z2SHpYYkgtczl4UTU2amQ4eF92MkZMdTBGSEwtak1xb19jbVFhbEdadUNNRWN3NGdhd2NGYlM2enl6QWtDTTFXZzRBa2hlQ1A5aHVrSWMyOGd1R2VjUXpKazV40gHWAUFVX3lxTE94bmwwaUhJRy1QZFdoXzhXd1Y1VnQwOGpVbURCTjZKV1dHRHQ0TkFlN1N1V2ljZnpGY0ZiTjNkb3paUkFOY25BRUV5c1ByTFhwTTdIeEQ5WURjbjBQank5M3JGTnktVGw0Uk5uT1htcVhSNGJkNlNsNlVOZHBfbHF2Mk03clBCckFHQUVEQkdELUR0eTd1M2pjMDJJVmxGTTc3MDVXdGw3RU5fZTFBaHFEV01VNW5hVVRpMXdwOUZ4aVdKSWo4LXRoM2tBak1ZX1ktSC1JX0E?oc=5",
-   "date": "Thu, 24 Dec 2026 06:11:03 GMT",
-   "vu_le": "2026-12-24T21:40:40.488890+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 24, 2026 at 9am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2xZTy0xT0pibkFsMzdjQkl4ZjlCbHVWdlJaZ1F3Ri1naXpycFBGVkZfRDR2a1p4RC1UYVdfUHF3all0bi16dTdIOHdEcndQU194X3kwSlYxRTlzZGI0bkxmZVQ0LWxOTV9zdkl6X00tc0tQUDE0YWhwTmFIUzc3OVZETVdqMzctbVQ0OFBPdGhRVEM2RGlGY0Foc19ERGw2Sk9nNS1mNFVTRnlJcUI5RlNkZmo?oc=5",
-   "date": "Thu, 24 Dec 2026 13:04:35 GMT",
-   "vu_le": "2026-12-24T21:40:40.488890+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 24, 2026 at 8am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOTZjN050NGN6MTY2N0dLMExSMjdNT3lsQjUzZWJFYW55TlpZaFlBaFMyLVFIUFJNbGFJRGVMRGdHRjBjcm5zaWdYLXdwc3gwbkJwVnNoZU1OTTJ5TWRYem0yeTh3dEZpOFJfRmwwOGNQcWREbUIyeE5UalREYXljMWZTUDVaNmZHaW1CcG9xelF1VEludTN6YTlBOTBMNlhESGxyemVOcDhyUFRmSEE?oc=5",
-   "date": "Thu, 24 Dec 2026 12:06:26 GMT",
-   "vu_le": "2026-12-24T21:40:40.488890+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Is the stock market open on Christmas? Will the post office deliver mail? - MarketWatch",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX0luLXNkeVJYZkdGcnEzckF4SVdIQVFsVW02Tm9PRkcwWDM2d1locXZXd2JIVUJSOXlLV0JBWXlVbjFNR3NqUUpybUxFQTdBQWltN3RSNE1DMXBLWVlxdGRubUQxWnNxMURlUWlxaC0wQl9WdThRVmZGeWk5MVc1OWctUDJtUDJuTjN5anZ0VWxEM1k0UFQzd1ROQWhOSld3RVZ1RjFwNHQtRkRCVGMxblA2eFZjWUdRR216Y1FaNFB1SVBBSnFZcVR1NA?oc=5",
-   "date": "Thu, 24 Dec 2026 21:00:00 GMT",
-   "vu_le": "2026-12-24T21:30:51.148840+00:00"
   }
  ],
  "erreurs": []

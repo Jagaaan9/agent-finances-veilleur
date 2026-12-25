@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46503.73 EUR, jour 1.05 %, mois -14.64 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46358.18 EUR, jour 0.74 %, mois -14.91 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,16 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com
+- [Anthropic (FR)] Un jeune de 19 ans sera jugé pour la fuite des données de journalistes - Mediaterranee
+- [Anthropic (FR)] Un vol direct Mulhouse-Sétif sera étudié, selon le ministre algérien - Mediaterranee
+- [Bourse de Paris et Europe] UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama
+- [Intelligence artificielle] 2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Nasdaq
+- [Petites valeurs en croissance] Ceres Power Holdings (LSE:CWR) Stock Looks Discounted Relative To Future Cash Flow - Simply Wall St
+- [Pays émergents] From Soldier Field to Brazil: Netflix's big sports push (NFLX) - Seeking Alpha
+- [Défense, énergie, matières premières] Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem - Yahoo Finance
+- [Défense, énergie, matières premières] META_TITLE_SECTORS - Yahoo Finance
+- [Crypto] Bitcoin Is Down for 2026. Is It a Buy for 2027? - The Motley Fool
 - [Anthropic (FR)] Un débiteur vous paie en retard ? Le taux légal monte à 7,57 % en janvier - Mediaterranee
 - [Marchés mondiaux] Why The Santa Claus Rally Is Make-Or-Break For The 2026 Stock Market - Forbes
 - [Chine et Asie] Billionaire Chase Coleman Bought 602,700 Shares of a Luxury Car Company Already Taking Orders Into 2028 - The Globe and Mail
@@ -448,13 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Introductions en bourse] Carlsberg Share Price Live: Stock regains momentum after early dip, extends listing gains to over 22 - IndiaIPO
 - [Introductions en bourse] Jio platforms lists at Rs 1,358, commands 21% premium over IPO price - DD News
 - [Introductions en bourse] SEC Pushes Anthropic to Add Super Intelligence to IPO Filing - cwibc.co.id
-- [Introductions en bourse] OYO Shares Jumped 20% From Listing Price to Hit ₹16.20 on NSE Debut - Ahmedabad Mirror
-- [Introductions en bourse] SMEs account for over 60% of India's IPOs in April-November: SEBI chief - Big News Network.com
-- [Introductions en bourse] Emerald Resources stock: Manda closes A$26.5 million IPO - AD HOC NEWS
-- [Introductions en bourse] GSE: MTN and Ecobank lift composite index 2% on Christmas Eve - NewsGhana
-- [Introductions en bourse] APPL Containers shares debut at 4% premium on NSE; here's how much investors made per lot - Dailyhunt
-- [Introductions en bourse] Carlsberg India makes stellar IPO debut with 20% premium on the BSE - Udaipur Kiran
-- [Petites valeurs en croissance] Coca Cola HBC (LSE:CCH) Stock May Trade At A Discount Following Its 117% Run - Simply Wall St
-- [Défense, énergie, matières premières] Joby Stock And Its $450 Million Defense Deal - Trefis
-- [Défense, énergie, matières premières] Ro Khanna’s Stock-Trade Defense Isn't Working - Bloomberg.com
-- [Défense, énergie, matières premières] Is Applied Aerospace & Defense (AADX) Stock Fully Priced After Its 54% Fall? - Simply Wall St
