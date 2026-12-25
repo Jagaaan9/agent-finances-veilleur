@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46236.64 EUR, jour 0.47 %, mois -15.13 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46185.07 EUR, jour 0.36 %, mois -15.22 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock (ANT) Up 89% Since Its $83 IPO; Added $990B - FourWeekMBA
+- [Anthropic (FR)] La Caf peut désormais réclamer cinq ans de pension alimentaire impayée - Mediaterranee
+- [Chine et Asie] Tianda Pharmaceuticals Ltd. Market Cap – HKEX:455 - TradingView
+- [Pays émergents] Stock Market Today: Nifty Falls 0.96%, Sensex Drops 786 Points - Multibagg AI
 - [Anthropic] Anthropic stock rises as new Claude launch and index-related demand support shares - Quiver Quantitative
 - [Marchés mondiaux] Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Yahoo Finance Singapore
 - [Chine et Asie] XPeng: Overseas EV Boom, Rich SaaS Opportunities, And Technical Bottoming - Reiterate Buy - Seeking Alpha
@@ -453,7 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Billionaire Chase Coleman Bought 602,700 Shares of a Luxury Car Company Already Taking Orders Into 2028 - The Globe and Mail
 - [Crypto] XRP price at Dec 25, 2026 at 9am EST Crypto Prediction Market - Robinhood
 - [Crypto] Tokenization Weekly: The SEC is breaking down the barriers between Wall Street and crypto - CoinDesk
-- [Marchés mondiaux] Santa Claus Rally: Will Wall Street break its three-year losing streak? - WION
-- [Chine et Asie] Evergrande’s downfall to HSBC expansion: our most read business stories in 2026 - South China Morning Post
-- [Chine et Asie] U.S. Stocks May See Early Strength On Extension Of U.S.-China Trade Truce - Nasdaq
-- [Intelligence artificielle] Trump to sign sweeping AI chip and tool export bi
+- [Marchés mondiaux] Santa Claus

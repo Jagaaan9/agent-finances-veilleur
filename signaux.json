@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T16:30:41.161545+00:00",
+ "mis_a_jour": "2026-12-25T16:40:40.455560+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46236.64,
+   "prix": 46185.07,
    "devise": "EUR",
-   "jour_pct": 0.47,
-   "mois_pct": -15.13,
-   "volume": 93.71411159,
+   "jour_pct": 0.36,
+   "mois_pct": -15.22,
+   "volume": 93.74164224,
    "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3628,6 +3628,34 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic Stock (ANT) Up 89% Since Its $83 IPO; Added $990B - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdTRaNE4zaDBtUHN0N3pDVDUxTUczWXZwMWZUa1dwWmlna2VFaGtTWllDOVJUU2RHREVoZFJHdlZRZmFwa0Z2cHVWMDJVcURheVZ1dFhXSXpNbDVBNW95eUd0T3pCMHprUDJzVVRTUVJiaEtiaF84ZlA2c2pQdXRPTUhLMUh3VmtCcHkya0dXVWxSN3Fm?oc=5",
+   "date": "Fri, 25 Dec 2026 16:30:47 GMT",
+   "vu_le": "2026-12-25T16:40:40.455560+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "La Caf peut désormais réclamer cinq ans de pension alimentaire impayée - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOHRCbFdCaGpFV0dXNE9Pby1SRjZiczQwNHFGQTVyNWpXbU5xUHhUR1pRZ0pybTZCeU5yMjM4ZkZvaGRlMEg4bGo4X3hEclp1bHpVRGtDTUcxZlNiZ0MtcHlSbTRWWUxvMmxJdVN0TjRPN19tUXNzN1dwTXFhUHdTb21GMnFxQWdxbUFJd2otUzh4Tm5hMzI2TFNNTUNUdUZoT2Z3amdQWkpLMkZDazVvZVlvbw?oc=5",
+   "date": "Fri, 25 Dec 2026 13:02:24 GMT",
+   "vu_le": "2026-12-25T16:40:40.455560+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Tianda Pharmaceuticals Ltd. Market Cap – HKEX:455 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QMFIyYWluclhyYV9nYklESVp6U1RhM05LSDk0NkE5am1RVFE1Z0lwMTFWTGNOSVF0b2N2aWtzY2tmWnYwTXJWTjhDX1lWU0d5UU96SHAzMzBxY0RWLXVENHRIZUJVd1F1UXpCRTlBNjRpNUZoNkE?oc=5",
+   "date": "Fri, 25 Dec 2026 15:47:59 GMT",
+   "vu_le": "2026-12-25T16:40:40.455560+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Stock Market Today: Nifty Falls 0.96%, Sensex Drops 786 Points - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQekRzRHZXYS02aEVxWTFaNVdLUXZXY04xLXhHZVIxQTZxUEJiV05ud0JMWGJCY1NaYmN1alhaMGZETUlXUnVuUHRpYmZZVUN0WHNrQ09FQnhEdG9FTmFyZElhMUlzdUplcml2bnh5WjZSMDB3Q2lUNEhXR3pvUlpPdVJGaHpEOVdp?oc=5",
+   "date": "Fri, 25 Dec 2026 11:00:26 GMT",
+   "vu_le": "2026-12-25T16:40:40.455560+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic stock rises as new Claude launch and index-related demand support shares - Quiver Quantitative",
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkt1Qk8ySHNkV2JqMk1OcVhWeGh1Rk9yVmJHVnNfeFdQSDcxRmRZUllwZWdMeFdYZ0dxdWtVbjlrWjd4LU4yS3JpdGJCOEpZeWZibkhHdzNlaVBVWGZQbXdaaFkxLXpBNnpKZFBhTXJSUjJ4VVZKSlIycHJlQmxpNUxDRHUxUlRzREJNNUFQMy13Y3ppTEd4bmVIQWpCN1E4OWlfWWkyblRZRVBzN01PYkRfMjFKQQ?oc=5",
    "date": "Fri, 25 Dec 2026 16:16:00 GMT",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdU54bVloa3NGQmdHblQtTWNnS3NnMlNrbDdseXBxdHhCRkxiQkZTeWxIOXdJRXJhVU15TG1CSGd5M2dVUDJrYnZiUmo2LWlmY3BZSWZ4aUp2T2czUnFGOUs1RnpsbVk0eXdqd0xORTFhbTJFY2F2bTJDdHdNQU1hVlhsXzY4VWxsMU5BYjhHTlM5RkY5NVdyVDhrbk85Q041cEl1VHdkQmpLR29Bby1xVE5OTFQyZl9RM21Vc0Iwcl9LbFdERmQ2Mw?oc=5",
    "date": "Fri, 25 Dec 2026 02:03:00 GMT",
    "vu_le": "2026-12-25T03:40:41.033676+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Is Earnings Beat Altering The Investment Case For CrowdStrike Stock (CRWD)? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbElBT1FxaFJhRTRUZDdudGQ0MXlkMGpwckkxS2FCMGYyQXlXVnFzUzBCeUphazhQWmdIT1Z6Y1VGMnZiZXduX0J3UGRNWTg4YkNHWjY2el9HdXJReTBMNEM3Uy1Cb2NEVHZ3VkFJU3FJMkpOeGxZMkxKOHBMQjNVNUpiN25ISGVmbXJYTVhPbWdUVWl0Y20ybUlPbnBNRWVwdmY0TjdB?oc=5",
-   "date": "Fri, 25 Dec 2026 03:10:00 GMT",
-   "vu_le": "2026-12-25T03:40:41.033676+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Xerox (XRX) Stock May Still Look Like A Bargain On Sales - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORkh1VmtGcjVrMDNJWFRhUVZURDFZcDVqMzJWZXFIZmVBVllNQ2FRMWlvTkNwcUhaNDV3X3NtRXpNVGtQRjg5MS1reWdwcDJGQTk2d2Nsb2xxN2ZBbnVwa2Q3T1NQNlMycGVSSnRWQVY5dVNFem5PdnpCemlEMkx2blJGUWlWZ2JlNUJGMjh0SzV2ZGY2WXpCbm5RNXFKQ2hKV0wtdFpoMXhSU01aNjN4cUNYcHFkeGNyS3Jaam9JONIBxAFBVV95cUxOYW1Vcjlja01sTUw1cm1GMlRQSDcxcnMzRnRMSmliNHZjeURNTUNIQ0hWY0xaMkUzODZTS2pSZmJIc2N0eHREblZPMXFYdF9zQmFoSDFBNjlEaHA3V3RXYWRMOHZ3VlVMcDJJM1c1ZVF2WEthWnUxWU5RcWE2MnRxVzVPOUcxYUFUN3BISGlaMXVEMm0xYU9UYXJpMzlJOU5ibG9Ycm5TNFM0RUFOY3ZWN1B6UGZwWnljQTdNd2tXajlEY1JR?oc=5",
-   "date": "Fri, 25 Dec 2026 03:10:28 GMT",
-   "vu_le": "2026-12-25T03:20:53.853821+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Prediction: Defense Stocks Like Lockheed Martin, RTX, and Boeing Are Set to Soar in 2027 - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGU0ZXNmVXlCZGV0TXAzSHV3clVUOFRjOXBTSU9KYzJyNmtrQlc4OFVIMXBPWENNVXRIQnJWY2h5anJ2SEMyLWVVY25YNTlscWxHNUU0WTd2NWpDWmFINVpQV0NVY0U4R21pUGg5emdQWi15aWhWS1pXMi1sNm9PTExkT0NkallqVzExRDZkanByMHBtZU5hemkyWVdLWi1Gc1lqVUN2endjUQ?oc=5",
-   "date": "Thu, 24 Dec 2026 15:35:00 GMT",
-   "vu_le": "2026-12-25T03:20:53.853821+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Prediction: Defense Stocks Like Lockheed Martin, RTX, and Boeing Are Set to Soar in 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVRtSm5DZlAyeVNsdU9acGtFbnladDdHSVpRZG1RRVhHSXFwVEkybmkzbEVOcDZrenZ5MFFES3E1Z2FaR1hWYVBoTzRqdk9aSV9PSjZZWGdSczZHanhfVTVZYjVBRXpRMHdjSWJlQUhHbEdZb21RZWJIbUJMM210dTRyUXR6TlBOWDl1bExuYWFCaDFsV2dYTVY5MkV5bW0xUlBicWxuZzJEZw?oc=5",
-   "date": "Thu, 24 Dec 2026 15:35:02 GMT",
-   "vu_le": "2026-12-25T03:20:53.853821+00:00"
   }
  ],
  "erreurs": []
