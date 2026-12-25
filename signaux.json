@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T21:10:40.282028+00:00",
+ "mis_a_jour": "2026-12-25T21:17:07.518311+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46238,
+   "prix": 46261.12,
    "devise": "EUR",
-   "jour_pct": 0.48,
-   "mois_pct": -15.13,
-   "volume": 102.12553856,
+   "jour_pct": 0.53,
+   "mois_pct": -15.08,
+   "volume": 102.26186346,
    "volume_relatif": 0.49,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Evergrande’s downfall to HSBC expansion: our most read business stories in 2026 - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWWd2Rm1USjdYQlBxX2lzbnFOQVpkT2Z4WmUtYUY2WjJnZ0h2MS1xU3ZwVHc1Vzl0cHZ4LXhnYTVBRTVIRDRNRlFJdy1xT0JmaWpUT01ldzhvZkpWbGwxb21QQ3hmclRYM0czX2ZqbnZFYlAxbWpuNmFrcGZXV2llaFV2WTRhUHNsV0JRcXEzWURuWDdQUHE4N0dxR1Z2T2ZJa0lTbUZFT2xqR25VTlpteUFrc0xZRDV6alBXbnpuNFh4ZnhVOE0zTlFpZldOd9IBzgFBVV95cUxOTnhZRWdBU19zX1FMM05VTHBEVWx1Yk5CV1BfWU9raUJVTmZ6cFRrU1pCcVBDNEJ4OG4tLTRjYkZ2NEVhYXdseFdpR1BsZXFydWJFUXQ4b3JkX2lzajJMaVdIOF9GR1Q5dmxiSUN3SDlfWm0tRXFLYWRTWGxiTjduOS1XXzduclZMb1daQ29zNVR6MjVTRG5hQVRaLWlNd0pWdWtSa3Z4X2Nhc3dNbGlzaFNaaXh4Qm9DMVhMUU5oaWpMcktOakdZSWpFN0lIdw?oc=5",
+   "date": "Thu, 24 Dec 2026 23:00:10 GMT",
+   "vu_le": "2026-12-25T21:17:07.518311+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Aegis Critical Energy Defence Corp. (QESSF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92ajBRQWZDSlNSYTBFa2RkalRVdHRPcDRrRDJLVGlFQ1dPR2VhNDZZbWFoZXJhVWQ2bG1TV3lIU1JqMnZWX0MtMFBnNTBrZ1N3RFpn?oc=5",
+   "date": "Fri, 25 Dec 2026 10:32:55 GMT",
+   "vu_le": "2026-12-25T21:17:07.518311+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 25, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWZ2N2ZYQTUtNi1aYk1GN1dfOHRqZmRmTlJhakdLNnNmWHRTb3FhY1p6ckNyR0ZzNnRjdTBSaEkyUHBUTmlhMWJfMnFTVXFiMWJpWmJUcUVjcVdFanFNY0QwX1pSeEVrNTJjbjI2VEF4S2VrRll6bmlFT2xBcDhsQmhiU19FTm9zSWphOHM4clAxNl9uNXcyTTh6OEljaTI3MlJKYlpBMmhfNG5IZmw1TUN2MWY?oc=5",
+   "date": "Fri, 25 Dec 2026 14:00:00 GMT",
+   "vu_le": "2026-12-25T21:17:07.518311+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYVJ0ZU0xMlMwUl9mSWtiWkpGcndiUDFhektaYkVOUGI4UVZmZEtheDdWUkxCQUdmYmhjaVFNVDVfb29LWjZFSE1XRlVnM3dzNFJwczIwalZzWDJ3UXVRdWx3UDlPX3lSOF9Eai1VVjJ2ZmpvVlhrZHNFeG5TRWlSdzlLdC02NUk1X28zS2c4dUdmYXBtNHJWNjFsMkIwczdrZ3lYTWkxM1Izb0xDZUh6TkI1TzhmeGdxSVU3d0NoRF9rWG1Tc1MzdFlWOGQxTW5vaWtlaEZGaw?oc=5",
@@ -6403,27 +6424,6 @@
    "titre": "L'indice des prix PCE conforte la perspective d'une hausse de taux - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRmlpOGdtOVdUR3MyaEs4YkRBX0tFckkwcGtfNDJYWVE5MGdsX2c4QW9XbHNXUXF1MEQwbmdqa3NCYkhOOGZkR1ZjQUFjLWRFYk9vTjFLTVhkZnpma3FZS2RKaDM5VDJiZGhibGE3Sk51cjdOclgyWkVQS2JCOHBKd05mM3c4ZGVKaDR2T1NWbElLQktKNkxPelZVeW9pX1FkVF9Nd1hKTEc3dU5RZTZmbFd1alE5TV8wb0VhbDh0MG4ySTljY3VuMmxmNGVnSXFfNXk2YWhNeklSTENObklsZFQtVko0LU9LOWkzay16TDh6SjEzZFYtM004R01ZT0VtWnFnOTloeUVTSW1jTEI5aHlqR2d6TlB3S0ZTZGkzMXIxRGpmbXc?oc=5",
    "date": "Thu, 24 Dec 2026 16:17:00 GMT",
-   "vu_le": "2026-12-25T10:20:41.819480+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVBFYlhUenhQeDRSQ0ViWUZpM204QWVmZFNhbUFFWFBXSW13bXFkOGZDSEp2ZXRIR3BrSTNaQXV5dUhyUjR6cFVCZGJNMVdVeVN4YXdFQ0ptbV9JQjhsdTVLSzk5SkJyVEt2bFpBU2JEVExaNkVmazNhWU1pd0JtUFdtenVCODZ1cU0wOEotMGdrQ3pBa2lVc3NQQWV6ZHJ1UURLTXFsZm9fVDVzQUVJb0NPWjlYYmpVRGtPb3RCRlN3aU1Mc2FnaTIzMkNHbnhqVklvWDBQekZRTy0tdmc?oc=5",
-   "date": "Fri, 25 Dec 2026 10:09:02 GMT",
-   "vu_le": "2026-12-25T10:20:41.819480+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWs3RDBiTmpCU09qSzM2UVhKcEtoeWRydWRpVlZYTkt3VzJIdHM3c3BjRGNpUXBiMFJwYWV6a3VFcDVDNXpXVVNwLV9BXzV4bV9vQVY2MGNKSXdWTmdBb1NKQkh3VjFzY0xlUVduaV9Rb0MxRW52RVpLQUJUR3dSSjJlOTF4TWc3TWhSdEtsd0pxbEFVTVE0dDF0OC02ZDNRR3VqTFNkOElwTGRZY3VSQ2hMY3RIZw?oc=5",
-   "date": "Fri, 25 Dec 2026 10:09:02 GMT",
-   "vu_le": "2026-12-25T10:20:41.819480+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 Winning AI Stocks to Double Up On for 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWE5U0c5UkFzXzdOVUx1OFZTX0RCN2o4d3M0WWxJZUNLS01zNjBDQnBuWUExX0FNaXVoZEhNUDRaeUVjYnkwTU04NGZxTXcwMEhCREd5aE5wcUtlS1hpUHdWUXNETXN5YXptOU9tMVlwbGJQd3hZc0NIQnBtb01PaC0tcVRLbFM2UHFFeGp3U1NUSGFR?oc=5",
-   "date": "Fri, 25 Dec 2026 09:43:01 GMT",
    "vu_le": "2026-12-25T10:20:41.819480+00:00"
   }
  ],

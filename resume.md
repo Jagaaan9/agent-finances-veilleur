@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46238 EUR, jour 0.48 %, mois -15.13 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46261.12 EUR, jour 0.53 %, mois -15.08 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Evergrande’s downfall to HSBC expansion: our most read business stories in 2026 - South China Morning Post
+- [Défense, énergie, matières premières] Aegis Critical Energy Defence Corp. (QESSF) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] Dogecoin price on Dec 25, 2026 at 9am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Motley Fool
 - [Marchés mondiaux] Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027 - BeInCrypto
 - [Bourse de Paris et Europe] CAC 40 bloqué et trêve de fin d’année : Comment se positionner avant le rebond ? - Bourse Direct
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Independence Realty Trust Announces Anticipated Closing Date of Merger with Centerspace - Quantisnow
 - [Résultats d'entreprises] Oracle Is Down 38% This Year While Michael Burry Issues a 'Could Fail' Warning. What Would It Take to Get ORCL Stock Back to $150? - 24/7 Wall St.
 - [Banques centrales et taux] La confrontation technologique entre Washington et Pékin s’intensifie - Le Revenu
-- [Chine et Asie] China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips - The New York Times
-- [Rachats et fusions] Spanish PE firm Senda launches defence rollup with Aicox stake and €250M fund - Dealroom
-- [Pays émergents] Sebi's certification reset gives SIF distribution a boost, enrolments rise - Business Standard
