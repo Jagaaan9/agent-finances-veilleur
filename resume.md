@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47138.15 EUR, jour 2.43 %, mois -13.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46929.96 EUR, jour 1.98 %, mois -13.86 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,25 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com
+- [Anthropic (FR)] Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com
+- [Banques centrales et taux] Trump Wants “the Lowest Interest Rates Anywhere in the World.” Each Point Would Cut Berkshire’s Operating Earnings About 6% - TIKR.com
+- [Banques centrales et taux] Les taux de change bancaires du dollar américain baissent depuis 5 séances consécutives, le taux de change central se stabilise. - Vietnam.vn
+- [Banques centrales et taux] Le rebond du dollar canadien marque le pas sur fond de forte inflation américaine et de baisse des cours du pétrole - www.tmgm.com
+- [Banques centrales et taux] L'euro est confronté à sa plus forte dépréciation depuis plus d'une décennie. - Vietnam.vn
+- [Chine et Asie] Here's what's in the China chip curbs bill Trump will sign, World News - AsiaOne.com
+- [Chine et Asie] BYD's Hong Kong Shares Plunge 40% This Year as Noted Short Seller Burry Bets Against the Tide on Valuation Lows - BigGo Finance
+- [Petites valeurs en croissance] Fidelity Small Cap Growth Fund Q3 2026 Commentary (FCPGX) - Seeking Alpha
+- [Petites valeurs en croissance] Weekly Markets Wrap: Stocks Rise 1.7% as Communication Services and Tech Gains - Morningstar
+- [Petites valeurs en croissance] ServiceNow (NOW) Outperformed as AI Contract Value Crosses $1 Billion Threshold - Yahoo Finance
+- [Petites valeurs en croissance] Small-cap healthcare ETF gains over 30% in 2026, beating tech. What’s next in 2027? - Oninvest
+- [Petites valeurs en croissance] Jeena Sikho Lifecare: why a fast grower trades cheap - Value Research
+- [Petites valeurs en croissance] John Hancock Freedom 529 Portfolio 2025-2028 Q3 2026 Commentary (JEFAX) - Seeking Alpha
+- [Petites valeurs en croissance] 3 Software Stocks Built for Rising Cybersecurity Spending in Banking - Simply Wall St
+- [Pays émergents] Is Now the Time to Buy MercadoLibre Stock? - Nasdaq
+- [Défense, énergie, matières premières] Park Aerospace: The Big Pullback Offers A Long-Term Buying Opportunity (NYSE:PKE) - Seeking Alpha
+- [Crypto] XRP price at Dec 25, 2026 at 7am EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 25, 2026 at 7am EST Crypto Prediction Market - Robinhood
 - [Banques centrales et taux] Le marché américain du crédit privé aborde 2027 avec des signaux contradictoires - Le Revenu
 - [Banques centrales et taux] Zone euro : la confiance des consommateurs progresse pour le deuxième mois consécutif - Le Revenu
 - [Bourse de Paris et Europe] Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse
@@ -439,24 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Wall Street progresse à l'approche de Noël, les valeurs technologiques soutiennent la hausse des indices - IDNFinancials
 - [Pays émergents] Year-End Review of Asian Stock Markets: South Korean and Japanese Indices Surge Over 20%, While Top Performers Experience High Volatility - Moomoo
 - [Pays émergents] Indian central bank turned net seller of dollars in October, data shows - Reuters
-- [Crypto] BTC price news: Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce - CoinDesk
-- [Intelligence artificielle] Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters - Investing.com
-- [Pays émergents] India markets regulator proposes expanding automated trading curbs to prevent insider trades - Reuters
-- [Crypto] XRP price at Dec 25, 2026 at 2am EST Crypto Prediction Market - Robinhood
-- [Crypto] HYPE price on Dec 25, 2026 at 2am EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 25, 2026 at 2am EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 24, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Intelligence artificielle] China stocks head for worst week in two months as tighter US chip curbs hit sentiment - CNBC
-- [Crypto] HYPE price on Dec 24, 2026 at 11pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Stock Hits a Fresh 52-Week High After a ~92% Monthly Surge: Three Reasons Behind the Rally - Kotak Neo
-- [Chine et Asie] Asian markets climb on tech rebound, six-month U.S.-China trade truce extension - Seeking Alpha
-- [Chine et Asie] Chinese stocks end flat, lagging Asian peers despite US trade truce extension - The Edge Malaysia
-- [Défense, énergie, matières premières] GE vs. TXT: Which Aerospace & Defense Player Holds More Potential? - Nasdaq
-- [Chine et Asie] China stocks slip to near 1-1/2-year low despite US trade truce extension - Business Recorder
-- [Petites valeurs en croissance] Cenovus Energy (TSX:CVE) Stock Still Looks Cheap Against Current Earnings - Simply Wall St
-- [Chine et Asie] Wall Street Eyes Santa Rally As Taiwan Stocks Lag Behind South Korea, Japan And China - TradingView
-- [Chine et Asie] Cheer for HK, mainland markets after truce extension - 香港電台
-- [Chine et Asie] Asian stocks rise as US-China trade truce extends to July 2027 - Azat TV
-- [Petites valeurs en croissance] Learn Why The Bull Case For ONEOK Stock Could Change Following Credit Rating Upgrades - Simply Wall St
-
-Sources indisponibles ce passage : 14 (exemple : actu Anthropic: HTTP Error 503: Service Unavailable)
