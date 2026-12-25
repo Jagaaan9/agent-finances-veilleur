@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T11:30:47.783186+00:00",
+ "mis_a_jour": "2026-12-25T11:40:40.478481+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46970.7,
+   "prix": 46985.52,
    "devise": "EUR",
-   "jour_pct": 2.07,
-   "mois_pct": -13.78,
-   "volume": 73.99995954,
-   "volume_relatif": 0.35,
+   "jour_pct": 2.1,
+   "mois_pct": -13.75,
+   "volume": 74.91828974,
+   "volume_relatif": 0.36,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Smashes Record as Wall Street Support Grows - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU3hrVjhCMFBldlY5RnJUWnBGM0F3eEFtaXF3dFVkRXZoaW0tQ0MyRlhua3ExWDA2QVZNRHItR09rbmZIQmF3NFRqSnFuUy1XSHQ2MW12U3g2akt0VXlfMTJfcnVpVUtuRWlDMHl1ZnhEOGpuZ2ZfMkROUGJpTmxWaENlakFvLVdlUDJ2WUNYM0hGZG5fUTZ1dTBGZE80UElkWUE?oc=5",
+   "date": "Thu, 24 Dec 2026 17:37:10 GMT",
+   "vu_le": "2026-12-25T11:40:40.478481+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI is changing what kind of computer is worth building - CTech",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVaUZBNjBSemJzZlJuR2NDWDVDWHVmMlAtS2V1SEEzdmtJYXg4MlEzdmluNUhfRUJEQkdaWmdWNGVUbjhYVFpkTUlxNjE2U3EtLWRjbC1xMGVzRlU5V0NPTG93Zi1Rd3c?oc=5",
+   "date": "Fri, 25 Dec 2026 11:34:00 GMT",
+   "vu_le": "2026-12-25T11:40:40.478481+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Year-End Review of Japanese and South Korean Stocks: Indexes Up More Than 20%, AI High-Flyers Retreat Nearly 50% - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zTkkwSDdHVXg5WlVfNWlUUWp5aGVHYVJWSlhUdWtXRGZ1T01QODFsSHJsOTVLaUM3ME1lMS1ONndlcEVIcTBXNGhPNzg3NVh1SmV3OGFFNTlueE5RS01BUUxNRjIwUEh3bEhkeUJhLXdZNEtnUHc?oc=5",
+   "date": "Fri, 25 Dec 2026 06:05:00 GMT",
+   "vu_le": "2026-12-25T11:40:40.478481+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Dell Shares Surge Sharply During the Year, Multiple Factors Affect Subsequent Market Expectations - NAI500",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZU9yRDZCWnE5ZUMzRHNjcVY4QTllRUVCTWU0SUVEeVZZRmpaekRVdVFiUGpuX3UydXRQN1ZUZlBmS2FCemsxWUFLVHpqOEUzOWVURTdSeVVEN0pLN1BtbGgyTXRJUl9laWlsZm16d0xDa0xtcm5sSWRJS2ppNXA4TE4ycjVQSjlSSzl1U1dHcHJiNk52ZmdCSk5iamZPdkxRLXFhR3FpY0QzUnVmZER3ck1Qc1ZWSUxDWGUtdUtRYnJ5ZFpYV3RNYg?oc=5",
+   "date": "Fri, 25 Dec 2026 03:50:37 GMT",
+   "vu_le": "2026-12-25T11:40:40.478481+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic vaut 2 100 milliards de dollars en Bourse, un record en clôture - Mediaterranee",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzFpbkI2RXFZWGxhdDdiUDhtTjNqd1NtY3pMMko1eTA2VjdocW9YUHlEU19kZ1ZXVUoyeHJ6eC1vbkVUUWRTdV90TWV3SVdWWmtpS25Bc2xzdWdHck90YWJBTl9KMGo0NDN2eDdvWG1aZ09wMUVQd0psUEFLNXBrX3N6WDZLdnhPUXlldXZTUTVKNW5NSWNKRkhwdllZaVNGYm5Z?oc=5",
    "date": "Thu, 24 Dec 2026 19:01:17 GMT",
    "vu_le": "2026-12-24T19:20:39.498227+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Jefferies Doubles Down on Anthropic Stock After Breakthrough - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbmxXNjRqVjZBRzUtdmVJdTBfZzdZczBmQ0NGblo5Tzk0LUNtVHZPYW5mY253TmIxODJzQ3Rwb2VUTTZ0Z09LVlkzdW1RUHBfaFlHZUhldmNhS1Y2Q2pOU2s1VlAwbVp2WTlGdVZqcHY3WHQyRGJNY0RqbzhjUzVndl9SVk9Ha2tEVlUwQjJPZWNqQW5GVUhjS2lfRHI3WUxtdVhKTA?oc=5",
-   "date": "Thu, 24 Dec 2026 17:38:50 GMT",
-   "vu_le": "2026-12-24T19:10:53.025912+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Ford raises warning over Bronco Sport, Escape exhaust leak (F) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMzc4Nm9xZEpWb2Q1QkhkZ05iMlJnSF9LbXZjVGIwY0FGU0NqV1RRN0xjUGYzRTNfeDY4dU1WRFpWcHZYT21fajVZWC1ac2FUd2lvYkVLT25aQXZiUVcwSHFUUW1YR0szcGo0bkN5S0k5a0NIVmVxNmk4TDdxUzVMeURhQlZOcm5LdGdEaVdkdlN2aG8?oc=5",
-   "date": "Thu, 24 Dec 2026 17:00:16 GMT",
-   "vu_le": "2026-12-24T19:10:53.025912+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "IPO Stock Of The Week: Defense Supplier Elmet Poised To Hit New Buy Point - Investor's Business Daily",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVQzRnVNbzI3YWpQSHdYelU5T2hvcjNTNU5yS0NneDR2RWtlZEhXOXBOYW51bHVVVlpIMEVIT0JYdjV3cTk4dUV3OGNkS0h1RXNXSHkycmhqRmoyUmxjN0NpNEh3RVlIcEZQT2thWldOZm1EQTR6TDZMSGpBU2hxdUVaOFI?oc=5",
-   "date": "Thu, 24 Dec 2026 18:49:00 GMT",
-   "vu_le": "2026-12-24T19:10:53.025912+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 24, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW0yYy0yLUtzczhFYzUwYTFCc0RNUE1tZXZrTVNSWDA1MWlmUXg4THhoYmNQeHNBY21peVFFelNSZ2p2M2VYMDNWZVV5eVhKVFpfUzRyeWJuSVo3TTNzNmRTQ1F3RmxyVVdBVDROX1hRWmdVZFZiZ19rZy1PV2VvVlFVSFUxdFh3TExHUlE5TzNlXzVveUhfZGE2WnBRZnVMSlNHMlBMRUxfbWVVUUE?oc=5",
-   "date": "Thu, 24 Dec 2026 19:05:01 GMT",
-   "vu_le": "2026-12-24T19:10:53.025912+00:00"
   }
  ],
  "erreurs": []

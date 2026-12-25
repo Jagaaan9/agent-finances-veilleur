@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46970.7 EUR, jour 2.07 %, mois -13.78 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46985.52 EUR, jour 2.1 %, mois -13.75 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Smashes Record as Wall Street Support Grows - Yahoo Finance
+- [Intelligence artificielle] AI is changing what kind of computer is worth building - CTech
+- [Pays émergents] Year-End Review of Japanese and South Korean Stocks: Indexes Up More Than 20%, AI High-Flyers Retreat Nearly 50% - BigGo Finance
+- [Pays émergents] Dell Shares Surge Sharply During the Year, Multiple Factors Affect Subsequent Market Expectations - NAI500
 - [Anthropic (FR)] Anthropic vaut 2 100 milliards de dollars en Bourse, un record en clôture - Mediaterranee
 - [Anthropic (FR)] Le CNRS débranche une vingtaine d'applications jusqu'au 4 janvier - Mediaterranee
 - [Anthropic (FR)] Le ministère de l'Intérieur coupe les mails de ses téléphones de service - Mediaterranee
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Dogecoin price on Dec 24, 2026 at 11pm EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - Yahoo Finance
 - [Petites valeurs en croissance] FuboTV (FUBO) Stock Looks Reasonable Against Its Sales Base - Simply Wall St
-- [Pays émergents] R12.2 billion NSFAS shortfall spells trouble for thousands of students in South Africa, and Anthropic hits an all-time high - Daily Investor
-- [Intelligence artificielle] Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera
-- [Crypto] XRP price at Dec 25, 2026 at 3am EST Crypto Prediction Market - Robinhood
-- [Crypto] HYPE price on Dec 25, 2026 at 3am EST Crypto Prediction Market - Robinhood
