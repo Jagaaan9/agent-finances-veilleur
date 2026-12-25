@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46251.09 EUR, jour 0.5 %, mois -15.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46268.48 EUR, jour 0.54 %, mois -15.07 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] NYK Names Takuji Banno CEO as Knutsen NYK Pursues KNOP Buyout - bsinews.id
+- [Crypto] Two-Thirds of US Crypto ETFs Earn Too Little to Break Even - Yahoo Finance
+- [Crypto] Polymarket's Bitcoin $52,500 Odds Jumped 9 Points in a Day: What Actually Moved the Market - shattered.io
+- [Crypto] XRP price at Dec 25, 2026 at 4pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 25, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com
 - [Anthropic (FR)] Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com
 - [Anthropic (FR)] Anthropic Just Gained 92% in a Month. Aschenbrenner’s Fund Sees Run-Rate Revenue “Plausibly Approaching $1T.” Take Profits, or Buy More? - TIKR.com
@@ -453,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] 2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Yahoo Finance
 - [Intelligence artificielle] Cathie Wood: AI Faces “Chip Shortages That Could Persist,” Not the Telecom Bubble’s Glut. Micron’s Bears Should Listen - Yahoo Finance
 - [Pays émergents] Indian Stock Market Ends Lower as Nifty Falls 0.96% Dec 24 - Multibagg AI
-- [Marchés mondiaux] Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - The Globe and Mail
-- [Banques centrales et taux] Ethereum en janvier 2027 : mise à niveau prévue, puis la Fed - Admirals
-- [Banques centrales et taux] Cours de l'or le 25 décembre : Les cours mondiaux de l'or ont légèrement augmenté, se maintenant à un niveau proche de leur plus bas en quatre semaines ; les cours nationaux de l'or ont légèrement progressé. - Vietnam.vn
-- [Intelligence artificielle] U.S. Chip Crackdown Could Buy Time in the A.I. Race With China - The New York Times
-- [Intelligence artificielle] China vows to counter US chip curbs - Taipei Times
-
-Sources indisponibles ce passage : 2 (exemple : actu Pays émergents: HTTP Error 429: Too Many Requests)

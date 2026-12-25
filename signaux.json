@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T20:00:48.424264+00:00",
+ "mis_a_jour": "2026-12-25T20:10:37.885829+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46251.09,
+   "prix": 46268.48,
    "devise": "EUR",
-   "jour_pct": 0.5,
-   "mois_pct": -15.1,
-   "volume": 99.35321623,
-   "volume_relatif": 0.47,
+   "jour_pct": 0.54,
+   "mois_pct": -15.07,
+   "volume": 100.08410022,
+   "volume_relatif": 0.48,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "NYK Names Takuji Banno CEO as Knutsen NYK Pursues KNOP Buyout - bsinews.id",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rSDBkSFByakdpQjgyUENrbkxPMFhVRTktNzFJOTRxdzZaUGdmNkFjSlF6ZWx3Rjc5bTZRcVFzWUkxZHFtV2dQY1h1OTh6NWpxam5JV3drVy1CTFU?oc=5",
+   "date": "Fri, 25 Dec 2026 20:06:00 GMT",
+   "vu_le": "2026-12-25T20:10:37.885829+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Two-Thirds of US Crypto ETFs Earn Too Little to Break Even - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON2NVNUgzcWVvX2w5ZTY3NllMWDZHYjZuck5oOW5SRVEtRUM0aHl4ZXZxVndJLUZzN1ZaRkY3eEJOV2o1bjhaY2dRZHZzWHRqZXRhVGhlUjdhTVctNjk1TWpxSlRoLUl1eVFITFhKRkFyUnAwLVpacm5sNmUzMU5obFM3TXo1LTNMa2Zzb3hxZ284aGVF?oc=5",
+   "date": "Fri, 25 Dec 2026 19:37:00 GMT",
+   "vu_le": "2026-12-25T20:10:37.885829+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Polymarket's Bitcoin $52,500 Odds Jumped 9 Points in a Day: What Actually Moved the Market - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZkNmYkRBSlhUS0ZRa2VXWE9uZDRZMFZPeWYwRzRDMXZSSVBCNmxROEFERzBmWmlBSklXSVRYSktiZDFTcHZGUnVDWEdTZS1BaXVLNnVTV1hrOF9yUk9FRTZFR0VLZ2pta2FsTVNjbTRhUU9HUzg2dGxCNG1nSnVoVTZ5cjNHVUFnWHhv?oc=5",
+   "date": "Fri, 25 Dec 2026 15:33:35 GMT",
+   "vu_le": "2026-12-25T20:10:37.885829+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 25, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOTlwbkNNeENPMUFwcFgwOUF2bnlHLXlrQ25wLWxpbG1GVGpIR1Z0VzJqYjk4Q3V5V2N6Rjk2dUVnYTExdEVjYmZiSU1KbzVKbFBBSVRqeXd5X1g0bW9UTFAtUVpBYm4tMVlSRXk2QjBHZ3BMQlpCZ0NOUDI3TF9PVFBXNVV5N1NzUFN1NUhNOHVwc3dyZXRPY2FZWXhMVVkxZU1LWDlpTUEwdVRZNEE?oc=5",
+   "date": "Fri, 25 Dec 2026 20:04:55 GMT",
+   "vu_le": "2026-12-25T20:10:37.885829+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 25, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZHJHZ1F5MUwwaXZnakRfbDIwdk5uRmNUS1U1cGJ1WkhoOUR3d0ZaV1FzQVNRTG4xT1VDQzByd1daMl9YejhzX1ctT0JFVThlWjZoV040QUVnVFFWOHVkazNQWnlKVXpfRDVVbWpJWC14dTg5WjYzck8xY2QxNDlpRFlVTDlwOUNUT0IxNTNIN2RnRFlybm9jSHJFblYyWGFmN0hEVU9ya05YX0ZwMDZnWnNzcnk?oc=5",
+   "date": "Fri, 25 Dec 2026 20:02:55 GMT",
+   "vu_le": "2026-12-25T20:10:37.885829+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com",
@@ -6390,45 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Sa2lablFMRFE0c0p1bjlzT1B4eElLcGtVazB0OWw0R3VESkdFZE0xYzBqZG54M2lLUGFuQzdaY2p3bEpTZU9feXlfQXlrZi1jUkQ1bEh5elpVZ19ZcmV6WVBWREQtX1I5QnpZTHNCYnZwNVNBMTBz?oc=5",
    "date": "Thu, 24 Dec 2026 20:56:35 GMT",
    "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Macroscope | Why the future of Asian economies and markets in 2027 is K-shaped - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNi1DYjBHaUt2RW9QcXBzRmhPWVBObnNHQmxTNU9Qd3loWmF1WEQxNUQ1b2ZyenNHVkhHZU91Yzg2VC1RMVBjWldVcU5VU3VpMWY5cU9KQlNDd3FuWjdNZi1BVXdaMjVsR09nbElzTENqeVdSZzY5Nkx3ZVFnc1JleVNWQmR3Z0NfUzhxR0JldXpXVGZFN1duSWtHVmhYdm1ocDNGeFBidzR1TnQ4NXpJ0gGvAUFVX3lxTE9vQXQwUTJWNm1LazJ2eVpZbkpLRG0xVmJFck4zcWJRQkl6ZXlpNVhtcEVkUFRmT1RnY0ctbDM4ZmNyemJLaGYxRzhTbG1HbjJPNU1xaHRoTEhyc2h4bDNybVhoQTFFOVJpcGdaN25MZDVsdUhQdFVtazNTaFpwc3NWdDdxSXVka3plZ1phUDlfa0N0czAwRzB0S3RhVUFyRjR2QXUtT2x1LWlTSWlBdk0?oc=5",
-   "date": "Fri, 25 Dec 2026 08:30:08 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Global Strategic Group Limited Market Cap – HKEX:8007 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tTFBfV1VsY2luenhjYWtWZS1OVGV5aW53RHJLNEMzWEprUWZZLUY5OUVEclZfR0FkZmRkaWc4R0VZQWZFZFZZdXMyWlQydFBRYk4xenBSOC1DS0hDOU9nSUxVV1dFbUN5dVdPX0NrRWlpV09oOUhj?oc=5",
-   "date": "Fri, 25 Dec 2026 02:04:23 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian markets mixed as US-China trade truce offsets chip tensions - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSk9yRTN2aGI4VV96UWFsZGgwUy1FRmJlVzJaR3F3STl1emcxMVRlNGlqX3FlSWJiMkljOEVoYjBvYmY3YVRwSW10ZDNhM0k2V2NsU3dXYkVZU2NpeEVhZUlnMW1SSHY5NlgyX1RxT0p1WlZZVHd5UjZIZGNMeDhUVkMyQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 08:58:59 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Qiniu Limited Market Cap – HKEX:2567 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBETlVkLXdyUUdDT2pyTjFoNF9pbnJfcW5YRTJRMFFZVmNlcGwyVzdiWUp3Zm5GdXd0QUlwUWN4My1SVGFKam1Eb1FobnBJWWYtM1hSbDZkT3kyNXhaaW5KSWdleC1QdXJCaUJhYmVhMEM2VzdkWFFv?oc=5",
-   "date": "Thu, 24 Dec 2026 19:24:16 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Zhitong Statistics on Abnormal Fluctuations in Hong Kong Stock Connect Holdings | December 25 - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjQxcXgxSGxmdVY2WlVnOWVneEUyejBWSXplOHRyQWJWbG1rQmdDMzFReWdPT0t5ajFuSHgwcmQ5NWE0dnhmd01UZkJnUFRtdkoxYTRERHl2d1N6anZRcVRoMFFMX3ZVUmM0NXJOS09qN29yNk02czFHQ0hHQjE1SnpxbUdjR0RNb3VBM0FBUElxbG0tYUpfc3pkX0xfTzZMMXhlZkJ2Qzl0WWRieEkzSDBVM2c?oc=5",
-   "date": "Fri, 25 Dec 2026 00:36:08 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
   }
  ],
- "erreurs": [
-  "actu Pays émergents: HTTP Error 429: Too Many Requests",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
