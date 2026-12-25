@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46193.91 EUR, jour 0.38 %, mois -15.21 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46215.59 EUR, jour 0.43 %, mois -15.17 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] 3 Winning AI Stocks to Double Up On for 2027 - The Globe and Mail
+- [Intelligence artificielle] Trump says he will sign bill curbing China's access to US AI chips - Euronews.com
+- [Intelligence artificielle] 3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report - Yahoo Finance
+- [Pays émergents] Sensex sinks 861 points as hawkish Fed roils global markets - bfsi.economictimes.indiatimes.com
+- [Crypto] Dogecoin price on Dec 25, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily
 - [Intelligence artificielle] Japan’s cabinet approves ¥160 trillion plan for AI, chips and other fields, mostly private money - CASRAI
 - [Petites valeurs en croissance] How Thinkorswim Outages Will Impact Schwab Stock Investors - Simply Wall St
@@ -453,10 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin taps $50K, but Glassnode warns the market bottom may not be in - TradingView
 - [Crypto] Fidelity’s Jurrien Timmer Says Bitcoin Is Missing Two Tailwinds. What Are They? - 24/7 Wall St.
 - [Anthropic] Anthropic Stock (ANT) Up 89% Since Its $83 IPO; Added $990B - FourWeekMBA
-- [Anthropic (FR)] La Caf peut désormais réclamer cinq ans de pension alimentaire impayée - Mediaterranee
-- [Chine et Asie] Tianda Pharmaceuticals Ltd. Market Cap – HKEX:455 - TradingView
-- [Pays émergents] Stock Market Today: Nifty Falls 0.96%, Sensex Drops 786 Points - Multibagg AI
-- [Anthropic] Anthropic stock rises as new Claude launch and index-related demand support shares - Quiver Quantitative
-- [Marchés mondiaux] Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Yahoo Finance Singapore
 
-Sources indisponibles ce passage : 4 (exemple : actu Anthropic: HTTP Error 429: Too Many Requests)
+Sources indisponibles ce passage : 1 (exemple : actu Banques centrales et taux: HTTP Error 429: Too Many Requests)

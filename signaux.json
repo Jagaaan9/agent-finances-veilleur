@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T20:40:52.234266+00:00",
+ "mis_a_jour": "2026-12-25T20:50:40.047775+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46193.91,
+   "prix": 46215.59,
    "devise": "EUR",
-   "jour_pct": 0.38,
-   "mois_pct": -15.21,
-   "volume": 101.15326776,
+   "jour_pct": 0.43,
+   "mois_pct": -15.17,
+   "volume": 101.30554292,
    "volume_relatif": 0.48,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "3 Winning AI Stocks to Double Up On for 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ0UwTDlmTUlsampZalozWmFiRkdldC02YVNzRzZDbnAzTUNYYlRPUjA5VW5kR2hIcnczLUczX1luaTZ4ckwxaDVZVFFrdFI2WW4zUlFZbmRDRjFqRDAzd3ZvX3cxS1p0bUlOSmtvV1FtOTFVYUdRM3V2SEtQdEpqem1uT3EzS05NVjluR2RyS1pBTEJoSzVmLXlCcGlpNGhkWkNTVFdyWFFsQnc1dXdjZHE3c3JXVURLb3lySF9ET2pPdjFQa3U0?oc=5",
+   "date": "Fri, 25 Dec 2026 09:43:30 GMT",
+   "vu_le": "2026-12-25T20:50:40.047775+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump says he will sign bill curbing China's access to US AI chips - Euronews.com",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQkdtNUUyYWh0bU1EZFVZSm1zZ05wTzMwU1M2bkNSNjd4UmVfajg5UzhPN2Q4MHJNS1Y0Mld2ZTRJRkpDTDVtdjRTTm5mN2RGT0RlX3pWRk51UnJxanhVYTVBSTloTFpVTUNMeUg5UzJqMk5JVTRBSXd0U2k1Q25aQVg0eHdzQjBwSjdGaWgteld3UTZMb2lwb3JOek1lUXlieVZZ?oc=5",
+   "date": "Fri, 25 Dec 2026 15:56:09 GMT",
+   "vu_le": "2026-12-25T20:50:40.047775+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5",
+   "date": "Fri, 25 Dec 2026 20:09:45 GMT",
+   "vu_le": "2026-12-25T20:50:40.047775+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Sensex sinks 861 points as hawkish Fed roils global markets - bfsi.economictimes.indiatimes.com",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzItWTdDXzBQTHpwZ01zTzVGZE9JcXh5NVU3MTIwMDNiaWhMRGdKTTZDTE5EVjh3T0ZDX2hNN1VuN2xtNl9lc2prQjUxekhSVng1YWRjcVN1MDRISzVpUzFJZ0lCVzM1V1J4QncxRy16d1dLYUkxY01TV2pBdUFwS3U1X0NRZ2RVZHhULVRDbVgtMkNacnNZSTdWUGNxT2ZrbW13OS0zZC0zMHlsQzBDYkdHYU53Z9IBuwFBVV95cUxOM2dkZ21FNl9rUTRfUlVfaENVY1QyR0UxT0pvQUhDeFZKVTRLV1BJYUpJaTZRMHltUWYydndCLXF1QVZCNE9SOTVvZ3dTcDU5dXV1MG1YaWNxbG9sekhVR1lxbmdRYkNyU3dUVGJkRDN5NFVkNVV1dkhoems0ajZHLVJ6TEpVM2tjcmVlNWs1M3o5YWhSSEQ4V29HZ0JYMVRRU0FXYW56MmFuYnVzaEl6UFNFeHdPbUgzeGI0?oc=5",
+   "date": "Fri, 25 Dec 2026 08:58:24 GMT",
+   "vu_le": "2026-12-25T20:50:40.047775+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 25, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa3VTQkNQNkVRX2VlOFBteG9NR3V4RkpIXzZHV0dqMERBcTFya1QxazNlcU1DM2RwaWxVSGhrdlZZNnNwTGpvOUtrS2gtLTlYdU1jX3I1OUNSV3NfV1lfSjNVamJzcXFjNkNXQjhSNUQzT19tenpUY01oeFNYZmx2NzBCY1F1cEVhaG9JZE50eFZnR0hzeGFyY3o2OUF1Wi1yM1Mzd05xT2tlNk1aaldZRVFLVVc?oc=5",
+   "date": "Fri, 25 Dec 2026 19:02:41 GMT",
+   "vu_le": "2026-12-25T20:50:40.047775+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
@@ -6390,47 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWZwZUdWRGRVaEVHNTAwc09WTU9xUE9MRGZacHN2UkZSX2tpaml1eGt0T1VscmVfUVpIS2wxYk1UMFd1cUhHYWhnUjNFQUhWTmM1OFRReWNhVFktX3QwUGFsTEQ3NklVM1NWdzR5WDdJdE1MaEp5TjhnR09rNnNrMTFPTVlKMU5HUjc3enBNSUY2WlhfU0Ezckw3cl81M3RNMHc?oc=5",
    "date": "Thu, 24 Dec 2026 13:44:00 GMT",
    "vu_le": "2026-12-25T10:00:42.774103+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "ANT: Anthropic Stock Hits All-Time High. Is That the Gift That Keeps on Giving? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQTNDeXc1TG9IUWFuMVFpZndudTVGX1dheHppSFNkVG1KWlFDYlZ3N1F4M0hBRzFaS051M0pJdE5FclNiVGFjQUt0R0ZmZC15cU5xVFVjVHNfdWtPQk5NeGxkY2p3ZDRwemp6VDBxeE9oTVp6ajNKbmlQXzI0QnhvbGF3WWUxd0dYMGY0TlcyQ1BDazA0clFBRXl6TWZuT0hCRmZLU1ZJSFRTSEd6TThNdTdmQzgxNlFPaWNGWlF3eGpILUxqMzBZV1FhWjhkaHc3UVpISA?oc=5",
-   "date": "Fri, 25 Dec 2026 09:19:26 GMT",
-   "vu_le": "2026-12-25T09:50:40.765326+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le yen japonais recule vers 162,00, les données américaines confortant les anticipations de resserrement monétaire de la Fed - www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWURCTnJ6aDJiSlRBYzVRMUlzU0cxQ3pxVVprQmZpZVRJVjVLS3RhRG5oNjVRTm1kYjVTVVMyZFlWNVA3OVQxOTcxWWNtWVN2M1k2N0hHUWlYVWYzMTd5S3QtWFdyWE51eFA1ME5wZzFObnVWdFhoa1dJWmFWTTU3dXJ4RzZBR1VYWFc0Tm5LTElUZnREVmNZaDlESm4tOElNZ3JTbG5Fc1NKb3ZpTFFWVGFiREw4RjktN2JCZjd4OWRrdU9BYnlRUV9NNG5qOU0?oc=5",
-   "date": "Thu, 24 Dec 2026 11:55:29 GMT",
-   "vu_le": "2026-12-25T09:50:40.765326+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian shares advance on US-China trade truce extension and a rally by US stocks - Bay to Bay News",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWx0Ti1ZRGpBdl9jX2RhM3d1bnBWSnluSnN1cHUxNkZTUmpsZXdxMllBTUh3WkJQMWxkRWltTXhIOWgxY0xkT2dBbjNQdnNjNmE1ZmJISUZVeGpxdzl5Y2dRT21vRV9WODFiU2NQbElJNy0wM21SYjYxQl9yRVNOcGlGUEk5VEFsanE1bmk1MmpFRW5OaUtoY0pzdl9aNDNtRXA2ZWVwb0ZHMG9rNXFUZGpMNXhLLVBoN2lF?oc=5",
-   "date": "Thu, 24 Dec 2026 21:50:18 GMT",
-   "vu_le": "2026-12-25T09:50:40.765326+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Bitcoin taps $50K for first time in two weeks as Santa rally holds - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa25kMnU4dU02Q181U1FZMW5iM19XWW91S2ZrZmFOM0JwNVk0elZTamw1dld1ck9IWVBiV3pLNlNIMzNrbXdlWFR1dHJ6UGJZaklDc2ZfaHRBUUt4YVhhV3lmVUhReEF3alEyWWxwWHJYUkNpWndSckozajJqYmluNktDSXV3a3UwWVN3aGFBUkpaUzdjRTk4UThMQWREOGFMRVlGeGNKekVaTGF6QmhNZXhmdExNWjRxN3ZqelJzeFVoa1JSTmhWbw?oc=5",
-   "date": "Fri, 25 Dec 2026 09:42:25 GMT",
-   "vu_le": "2026-12-25T09:50:40.765326+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump plans to sign sweeping AI chip export bill as China threatens countermeasures - Fox Business",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnlFdGJ1LWF5c2IwS2hYVXdTblRIdk1DVk1RN1cwNkt1YVg2TE1tR0tRT3pUeHFyaU9tblkyQzRIRkJ0SnQ3ajQxVU5ySWZkekY1VUZnTjlDN3NsTTZoWVlXNlh3emRocjhETFpOVDJDbmQtb2IxQ2tSTV9NbkFVdUVNR3R4TUXSAYwBQVVfeXFMTXBIaFc4bjdXbkZJYlNBMzNseGxEWHlRMGdhUEZBd2hoZl8xQTAtc2h5aEZnYTNESVRSTmdfMloyTzVIMVdkT250ZzQtUXRua2RZNUtzSEFDTG1oLVhIQU5vN282a2NfYW4tUWdNZkIzY1g2cUNYaS1NV1JhaFNjMFJoeWFpR3RzdzlBWmU?oc=5",
-   "date": "Fri, 25 Dec 2026 08:51:00 GMT",
-   "vu_le": "2026-12-25T09:50:40.765326+00:00"
   }
  ],
  "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests"
  ]
 }
