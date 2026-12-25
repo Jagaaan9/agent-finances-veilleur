@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T14:00:41.546134+00:00",
+ "mis_a_jour": "2026-12-25T14:10:45.394130+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46502.08,
+   "prix": 46587.87,
    "devise": "EUR",
-   "jour_pct": 1.05,
-   "mois_pct": -14.64,
-   "volume": 86.36659311,
+   "jour_pct": 1.24,
+   "mois_pct": -14.48,
+   "volume": 86.56049707,
    "volume_relatif": 0.41,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "À Bethléem, Noël retrouve des visiteurs et le patriarche pense à Gaza - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFZ0c192Q1FhTFVEa0d3V1pObXpLMGdFMmVLeU1NZjB5Vk9WalFHMTFIZmhfZ2gxQ2tfOERIdUVXT055ak9lODZiZWJjdW1OcjE5Yi1LQk8ycUlXY2M0WS1oU0ZKM2hEZVVSMEtWTGNnRFBwb1RkQ3lZYUVvUWlwWHNSdE9WQkNTOE92VWM0M1Q3WHlickxCVDNaeVA1RVB6bG96dG9lcXhwaXM?oc=5",
+   "date": "Fri, 25 Dec 2026 08:29:56 GMT",
+   "vu_le": "2026-12-25T14:10:45.394130+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVBhUEQzUExMWjhnR2MzcUpxVGVrcjlkVWZSZ01hUTZHS0FxMF9YeFFKWHhwOGd4Y3FLbVJmRHdRMHBUUEhMcWNQdl9mTXpkcEgtOTJSOEFFVk9WVDAxZHN4aDJ4ZWQ4bGQtR2UySmNKbjFZaVNOTkQ1SmVTTHRTcXI2d0c1RVdEU2J2cy1QVWV5MWJFal85cjFQbnlMWVE1Rl9neWtVSWRyaldYSDBDOFp6aFVabU1ZVEFKS0VrVE41YXo2MzBKZUZvNEtQeFNWUjhr?oc=5",
+   "date": "Fri, 25 Dec 2026 14:00:02 GMT",
+   "vu_le": "2026-12-25T14:10:45.394130+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Masayoshi Son’s $500 billion data center bet tested by unit IPO pause - The Japan Times",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQVRuejB3bzVIZnVjX0kwdzJoTFlERDJ0czk3ZXFGanMyYWpPaG1mOGVCbl8wd1NNcm13NmJWazdrNVRFRXl6akxqa0F4Q0Y1bTlCTzF0bTVyUGg5NXlHcnlnb3daOWNDSGpYNlVXek9tNHJZcllWMEJvUXpKSjR4OU9jN1NwaTBYMUR3bWVmMDc?oc=5",
+   "date": "Fri, 25 Dec 2026 03:59:00 GMT",
+   "vu_le": "2026-12-25T14:10:45.394130+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Daily Voice: Carnelian's Deepak Malik bets on 15% earnings growth in 2027, picks 3 investment themes - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPalI4eE41UDJJQTFBTVUwQ1llRWZxSnUzOTIwRl95NGppd2FzTElCakZjWXc0UVBhTkgzMExMWlZoeklMYThUTG45cVI2aGtLOEw5THkyRWZLUW16WWxsZWJkYnE1R19vZF82WUVOMFo4Q1J1SEZybHV5TVVUNkNfcFQzZ1dxamdWZVNjdWE3V2NSUHYxVTFDb1lQZExmeWdPTHVfSmM4YzNPNXg2V0w4XzNiOHdXRmhkcXBpbC16ZVZZR2tCUVQ5bWhIa1pjbGVyNjB6RVkxVnJhQ3JGQ0N5TlJrYzFEeWZoRVZja3ZZN2lITkNJNUhWdzZn0gH6AUFVX3lxTE9qUjh4TjVQMklBMUFNVTBDWWVFZnFKdTM5MjBGX3k0aml3YXNMSUJqRmNZdzRRUGFOSDMwTExaVmh6SUxhOFRMbjlxUjZoa0s4TDlMeTJFZktRbXpZbGxlYmRicTVHX29kXzZZRU4wWjhDUnVIRnJsdXlNVVQ2Q19wVDNnV3FqZ1ZlU2N1YTdXY1JQdjFVMUNvWVBkTGZ5Z09MdV9KYzhjM081eDZXTDhfM2I4d1dGaGRxcGlsLXplVllHa0JRVDltaEhrWmNsZXI2MHpFWTFWcmFDckZDQ3lOUmtjMUR5ZmhFVmNrdlk3aUhOQ0k1SFZ3Nmc?oc=5",
+   "date": "Fri, 25 Dec 2026 00:26:16 GMT",
+   "vu_le": "2026-12-25T14:10:45.394130+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027 - CCN.com",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOGxVNldraGJZUlluVFJEcDJ1T01PblNpaDk4Z1VVMngtLVZXYmc2bWF4QTMxRVloZ2VsdEhfWEU1QjhVSjBRYW0xVElQWkJyZ0VieEs1WVhqU1JGQ1dRQlB6cVVIdHhXVWV5WDZMR1RjSklDcnZReWJDY0xIYVJYXzBzM05pZw?oc=5",
+   "date": "Fri, 25 Dec 2026 13:07:16 GMT",
+   "vu_le": "2026-12-25T14:10:45.394130+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "China and U.S. Extend Trade Truce as Technology Hegemony Competition Intensifies - 조선일보",
@@ -6390,42 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPUkRCQTJ6VjFjUk1Ud0Z1QVVoNTdCSm5sNlFpQUROZUVyczAxQWVyRmRiOUNKTkpnd2M2dUhYQm9LdVhnTjcxSUVmck5TV1ZMT0Fyck01MTRpalRONkxFejNVYm9vOHZJUnV0d2l1ekZid3ZkT1J6SjR0QmpCUlZGRms0WUpxbXREcHlKNmdtS3FSZDRSRmlFeno1R2RMbmR0cmhWNHVNNEZSd2N0NTZkbklaZmpQbVNTYmdYS0kxc0k1MExsSWRnVmxHWTRBTFE5YU55cm1NUDNTejQ5aGF0SFNrT3BSTjRYUW80ODA0b1I5ZWh0aUF5M29yX2hxRkR4OFd0M3hnREtPZ2E0S2tpWHZEY2Zob09hOVJrM1lYblRhWE9W?oc=5",
    "date": "Thu, 24 Dec 2026 09:48:00 GMT",
    "vu_le": "2026-12-24T22:10:38.505311+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump says he will sign bill curbing China’s access to U.S. AI computing chips - Spectrum News",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS25CR2lBM2FYQzdFbUs2NFNScnltUllSU0o5amhlU21meXJORXNDRnpldnpHV1VGTUdEa3FZQkJZSUpLay1jWV84em1yMnRWalhmdHdxWlA0am9EOHEwNGFQQk5fU1lUdm5JdzZTVXdNRjF4NWtlLUpldnpMQ1NDeVRZSURMcWZoRE1iQzBET2h0bWNvQXA5b0NVNGpNbVpvME1iaDRiNm1UQm9Rb2FMaE5WR3B4OE93cXQwRDhoOUNpSjlqdHZFYnBycmt1bGxldjhfU3pvUFJHOGxoa2c?oc=5",
-   "date": "Thu, 24 Dec 2026 21:57:00 GMT",
-   "vu_le": "2026-12-24T22:10:38.505311+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOFlCTDZFWUo5LVByMy11VnBmZzU1elMyQWFSdkU4c2NVZzRwSmFobG9pNnkxS0pycTNzNWNVb0cycHZ1NlBmcVg1TXRySmJJUl91U1dOWnlBSFVTeEctYlVvNE5LZTVuWVUxbl9PUXNBWlFUVndoekZOMXI3VVpyLUlGWVpVR1J0T0xRQUQ4VHRBY2NXUk5YaDEzNkpxUlRjbDlfVzZITWdfZm5fVGQtN1hXOU4teHFQYkxKZllUelhSa25UNTZvN3laVmp3WGM5bGNGZGdCN1FCR3otYm5PNnItVUREem5HNHZsS3hpMkZGWUhYVHljaFFpMW8wMmRV?oc=5",
-   "date": "Thu, 24 Dec 2026 22:04:47 GMT",
-   "vu_le": "2026-12-24T22:10:38.505311+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Hyperscale Data Announces Intent to Launch a Cash Tender Offer to... - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZmlCaS16SFhMVjI4RWRSZkN6V01zc1BJcFFoeHEteTBzUDZoNmVIcV9pVUJaU05RbnRNZzBQYXRqdmk5ay0wSGpWSno1UjlDREtSUG84MHVMWXFZb1gybExmcWtydHBXWG9YMVF5dkw1T3RUcURTU3AtYTZabzZnTmR1aW50SVVER2xDdElUYUszaEZuMnJLWFFYWlRlbjc3eTNEcWdBU3M?oc=5",
-   "date": "Thu, 24 Dec 2026 16:59:01 GMT",
-   "vu_le": "2026-12-24T22:10:38.505311+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "NSSK lines up holders for a Kobayashi Pharmaceutical bid it has not yet decided on - Tokyo Brief",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVEJ5V0hDbFFfRWhkaUNBSjNQU3NqN1JOSVotcWprOVFnQXRlcFh1SDd4bkZ4eWEtekxmaHoyYmsyelMtWlV3aVRFaFN5b0FTMGRXQ1NhQ1BNVld4TndpTks5OUpMVDRaUUVUcHFSRjlHbXJDaml2V1c0S0xwUWI5ZzdETmxYTUhieW1uOVdBR3VpVEU?oc=5",
-   "date": "Thu, 24 Dec 2026 11:09:26 GMT",
-   "vu_le": "2026-12-24T22:10:38.505311+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - PR Newswire",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQzg2TXF0VDA0WkF2ZHlxT1hlVlpWSnVwXzJtS0JBdnRuQW1FWUlLQkplcTVmMjhLS0FmcXI2Umd5UkdiaWs0SjdvN0VwblhsbFVOT3dIMHVWSF9WMjk1ZUd2M1RiUmlaQUQtRmdpNlVZc0pQdzhsSTZxSlBNcF9yeXo5VVk2VUl2Q1RjM1NEM2VoMjFKcG5sRld6OG5XTnk0eEZ2RXVOeGltMWcwWHNSZjNrcFBkZWFLRG11Sm80WlI2U1hIbzh4TVQydlI?oc=5",
-   "date": "Thu, 24 Dec 2026 12:30:00 GMT",
-   "vu_le": "2026-12-24T22:10:38.505311+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }

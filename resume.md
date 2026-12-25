@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46502.08 EUR, jour 1.05 %, mois -14.64 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46587.87 EUR, jour 1.24 %, mois -14.48 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] À Bethléem, Noël retrouve des visiteurs et le patriarche pense à Gaza - Mediaterranee
+- [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Motley Fool
+- [Introductions en bourse] Masayoshi Son’s $500 billion data center bet tested by unit IPO pause - The Japan Times
+- [Pays émergents] Daily Voice: Carnelian's Deepak Malik bets on 15% earnings growth in 2027, picks 3 investment themes - Moneycontrol.com
+- [Crypto] Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027 - CCN.com
 - [Chine et Asie] China and U.S. Extend Trade Truce as Technology Hegemony Competition Intensifies - 조선일보
 - [Intelligence artificielle] World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs - Tom's Hardware
 - [Résultats d'entreprises] Should Russell Index Removal Require Action From Porch Group (PRCH) Investors? - Yahoo Finance
@@ -452,9 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Le yen japonais recule vers 162,00, les données américaines confortant les anticipations de resserrement monétaire de la Fed - www.tmgm.com
 - [Chine et Asie] Asian shares advance on US-China trade truce extension and a rally by US stocks - Bay to Bay News
 - [Chine et Asie] Bitcoin taps $50K for first time in two weeks as Santa rally holds - TradingView
-- [Intelligence artificielle] Trump plans to sign sweeping AI chip export bill as China threatens countermeasures - Fox Business
-- [Pays émergents] Higher borrowing costs, rising prices to make housing demand more selective in 2027 - https://www.indiagazette.com/
-- [Crypto] XRP price at Dec 25, 2026 at 5am EST Crypto Prediction Market - Robinhood
-- [Crypto] Cardano asks ADA voters to update its constitution ahead of a major upgrade - CoinDesk
-- [Intelligence artificielle] Supermicro Becomes Key Channel for AI Chip Smuggling to China - 조선일보
-- [Pays émergents] Indian Auto Stocks Extend Losses as Bosch Plunges 8.72% and Global Interest Rate Concerns Hit Market Sentiment - Kotak Neo
+- [Intelligence artificielle] Trump plans to sign sweeping AI chip export bill as China threatens c
