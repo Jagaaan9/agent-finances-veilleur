@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46950.37 EUR, jour 2.02 %, mois -13.82 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47112.87 EUR, jour 2.38 %, mois -13.52 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -458,3 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom. - The Motley Fool
 - [Rachats et fusions] Mitshi India Completes Promoter Reclassification After Open Offer - Multibagg AI
 - [Rachats et fusions] First Hawaiian (FHB) Gets Final Regulatory Approvals for TriCo (TCBK) All-Stock Acquisition; Merger Expected January 1, 2027 - Minichart
+
+Sources indisponibles ce passage : 5 (exemple : actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests)
