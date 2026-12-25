@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46268.48 EUR, jour 0.54 %, mois -15.07 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46131.48 EUR, jour 0.24 %, mois -15.32 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Anthropic overtakes SpaceX at $2.1 trillion valuation, shares rally 119% from November lows: What's... - Moneycontrol.com
+- [Petites valeurs en croissance] Investor (OM:INVE A) Stock Looks Undervalued Against Its Current Price - Simply Wall St
+- [Défense, énergie, matières premières] What’s Going On With L3Harris Technologies (LHX)? - Simply Wall St
+- [Crypto] HYPE price on Dec 25, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Rachats et fusions] NYK Names Takuji Banno CEO as Knutsen NYK Pursues KNOP Buyout - bsinews.id
 - [Crypto] Two-Thirds of US Crypto ETFs Earn Too Little to Break Even - Yahoo Finance
 - [Crypto] Polymarket's Bitcoin $52,500 Odds Jumped 9 Points in a Day: What Actually Moved the Market - shattered.io
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] XPeng: Overseas EV Boom, Rich SaaS Opportunities, And Technical Bottoming - Reiterate Buy - Seeking Alpha
 - [Intelligence artificielle] I'm Buying This 1 AI Stock in 2027 - Nasdaq
 - [Intelligence artificielle] I'm Buying This 1 AI Stock in 2027 - The Globe and Mail
-- [Défense, énergie, matières premières] Large-Cap Segment Faces Pressure Amid Mixed Technical Upgrades and Defensive-Cyclical Shifts - MarketsMojo
-- [Intelligence artificielle] 2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Yahoo Finance
-- [Intelligence artificielle] Cathie Wood: AI Faces “Chip Shortages That Could Persist,” Not the Telecom Bubble’s Glut. Micron’s Bears Should Listen - Yahoo Finance
-- [Pays émergents] Indian Stock Market Ends Lower as Nifty Falls 0.96% Dec 24 - Multibagg AI

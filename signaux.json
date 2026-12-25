@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T20:10:37.885829+00:00",
+ "mis_a_jour": "2026-12-25T20:20:40.764452+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46268.48,
+   "prix": 46131.48,
    "devise": "EUR",
-   "jour_pct": 0.54,
-   "mois_pct": -15.07,
-   "volume": 100.08410022,
+   "jour_pct": 0.24,
+   "mois_pct": -15.32,
+   "volume": 100.13417507,
    "volume_relatif": 0.48,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Anthropic overtakes SpaceX at $2.1 trillion valuation, shares rally 119% from November lows: What's... - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYlpqajYtVEIwcDBlUUd2ZjdLM3hNcHJYV1lmblZTNG1QOW1lOFcxb1ZCMWhIRllERDlvYmFTUHMzRmxoRzBYSDh5ekxIYXM1ZzFaSnBfSmVfamg4ZHhYcWtVbGI4LVZRY1gzbU55WWRxV1lfWG1ZZ29XekRZblp4UFRDSTVOamxQU1JNVUxKdTlwQ0pZc0hwZ3V3Zl9QaTZTcDUxOGZZTkozRllna0JkdDctQ2NzY0VQclN0SXJ2QTlsejY1ZWdtbVNjdFFlWTc0TV95eGFfMEZ1RThiVlAzUnMzZnRoMHdGZ2hURHU4WGFuTUJpdTFhbV9CQUFvWnpxOHNhTGtBNi1MZ9IBjwJBVV95cUxNUlNBdXBPZzdscTFMaGR4US1EZ1l6VjJpUXJGaGZ3SnVxVE8zTl9hR196a2dJVTljSkJRSDkyV1piUDZXSzYxU2RXaEpmTjJKcDdxUnpqVHdvUTgweVhLMTNDZVFVZ1ZWeXppbGlOTXNGZW8tNUUyaDF6WmFjQ3B4Vk8yZzFBNGd6bDFQRGxwQmozb0diUGhLZW4wNjdtVDRod2J3Wm9iY3pOejlwVG1EOTZ5NUdPOUdyZ3BRVFdPOFlqNUtOUkVDXzFkdW9QVDZUbEdUVUxHUmRCc0F2czViME1LbVdIMkMyMVZWMEwzVjlpWVVMc21aQnlGdzVRb3U1dFJIc1RoRjJQM215a3FB?oc=5",
+   "date": "Fri, 25 Dec 2026 04:21:38 GMT",
+   "vu_le": "2026-12-25T20:20:40.764452+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Investor (OM:INVE A) Stock Looks Undervalued Against Its Current Price - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZ1lOa2RsMTNjRDhGSF9pcjNSS01LSTJzQ0szdXowQUxOOTQ1V25wTXZjbEMzb2VKR2tSeVFaZ01HVktDSThuUWZHZzZRRHJYTnFUQmx0TmduSlRUSlpkMVBQeUEwT2VyTEphQWg3c3p2MmhvWk8zamFWZHlkNDkwRWg2V0NsYUphM3NtcVRmb1N4REg5UXpiLS1KZG9iNmo5bS1QVHZNdURGRlBZRV9VbzBtLU5kRTN5NnZfeFM0UTNUckRTeUJzVDY3aXFscnBLT19ZUE5JU3VRbUFKQ3dwbNIB5gFBVV95cUxOUmU5ZnFta0JXM1c1Qm11YjNwRmR3R2hDZUQ2Y1hiclJPWFFBZklTeGl0RmpBVG9EbmprVzh3Y0prcVlkSV9iS1RBYWpiNWdHa0F3NDcwYzVNUXNfdlpXRzZCa3JxZHFoTUFUa3lFekhlN3U5TWVKMUxzNXd4OW1CSENROWlWQzRDRGM4Q013NE5WbnA0ZWZqdTBhQU0tX3k0MU96V2JkY0g3OTlGNkNWRFRLeHZuTEZrV2RKZ3pRemhYOTRZbWhYSTZPbzVwRklKYjlCcGVKR0Zkd3R5S3JVZXZXaFBkQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 20:09:39 GMT",
+   "vu_le": "2026-12-25T20:20:40.764452+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "What’s Going On With L3Harris Technologies (LHX)? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaXlyVE9RMjUxNl9FbFI1dFJtUG5ibVFKbGNWQmh0a3BfS1BMb0t5NkpFUVV3akhybUhIRnotbWNJa1FKbkNzbG9HQUt0WERta2NLWE9fUnJyZUNvMWZ3NjV4NFRhdEFIaHpiOWRiRlpwWUE2Rzh3WkpwNy1JOXZ6cGduaXhIYnR3Ukl0dGVnNU8zTVBCZ2FwS0ctYzIwRlJfSG5LekFJRUl5MHdDbXZPaVZGdjUwY2plR0pwcS1VajI5U3ZVZlHSAcsBQVVfeXFMT24yeXc5MkN4R3Rtanc0b0ZZeFlhbDJHZC1fc2FDVlV3al9WWGFlWkNVQjdVcjBIcFpKemxuWHdaTTZnTllyMWJ6VE1OdEtBYzZuRUpVMldOYUZhSTVHdmNSR1Z4QmlOd191UUJpN2tpNjhnMnJ2OGJFNEdleHZ5blpWSDdxUXNRdjZYWUkyUkVHUWZ5d2ZFQzhkR0JFZFY0M0VXa1k1b2kzVGwwLTRCR2E2X2lsenExdkV1aXgtRUk2RmE0bEFkMFpNNnc?oc=5",
+   "date": "Fri, 25 Dec 2026 20:09:15 GMT",
+   "vu_le": "2026-12-25T20:20:40.764452+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 25, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLTJSdzVnVDFfbU9yd3ZoZ2kxSTBTUGh0bVAxQTZvdWFhZlhTQ0NDWUpRVHlYLWg3cGNnM3YzajI2dWtjT01lZzVzTmJjY25uckUxMTBXck5BczU5Q1c5OEdSUjR3RUgzY1NkUEpvVjk2UjY3VWJtdDFQc1FmVUx1M0xtdW1vT1p5bXNXZVdlcTA0NU9jVDBCblMwRG9FLXZNZ0RQUWtqYUdpdFFhWUpJ?oc=5",
+   "date": "Fri, 25 Dec 2026 20:04:54 GMT",
+   "vu_le": "2026-12-25T20:20:40.764452+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "NYK Names Takuji Banno CEO as Knutsen NYK Pursues KNOP Buyout - bsinews.id",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLXk4bFRQVHdJa09iT3pwWERaRGJrR2I5WGhkckxfdml6RmtIZ19FaEtIQ2M4T290ZFBvdkpSeFQ2ekJKR3Y1eVpCVTdpVld5UkxrMWVITXBmVHAzR0c1Y29ocFpnMXBHYmRtUWRhV1pfeU1tNGQxbEF1VGZlcHNuR2FjSE8zODE3bzA3eDBGcFlsdm10aUVBTzJpakVEU3Zmd0xhTnZGLXVGejVCTS1IVE4tSzNKb3BnR2c?oc=5",
    "date": "Fri, 25 Dec 2026 09:37:58 GMT",
    "vu_le": "2026-12-25T09:50:40.765326+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Supermicro Becomes Key Channel for AI Chip Smuggling to China - 조선일보",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0Z2STIzdU9sRDQzYmxCREJWSGxnMkRzcUlSVGJOejdtc2JCZ21aNURQVm5PVFpHLU5iOTRRQzZVQ1BFZVRwN1JJdHp5M2d6UDl1a0lidjJVZFJNN2ctbXg0TFNDNS1TVm4yeHJWTXdycWdIMTJGSmd3T2pPdUZ5Ul9jQnk5RTRM?oc=5",
-   "date": "Fri, 25 Dec 2026 08:44:17 GMT",
-   "vu_le": "2026-12-25T09:40:38.229979+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian Auto Stocks Extend Losses as Bosch Plunges 8.72% and Global Interest Rate Concerns Hit Market Sentiment - Kotak Neo",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbkNteE9qenR2VTJER3NfRnN1ZFJqRjB0SXpOa1dfbFpRU1J6RnRoTGRSUTBZOGkzdVFqQ0tEaThmZm0zbFRkckxhOXY1Y19RMHpnQTUyUDM5WjAzNnRFb0szN2RVUGRZT2lueGhGUFl1RWVxRTJhUF83Tmg3bG1rbGo2S1FvajVDeWtwWXV4M1hyVUNHeXExbHRqWWlTNDhJWmJJQ2Zqc1VCbklEMWNFZFZVY29wSkFkN1F6V1NQZFlHd3QyUHRxSmk4MUs5Wm9FQ213YWZJb1huU3l2VEFGbw?oc=5",
-   "date": "Thu, 24 Dec 2026 10:29:57 GMT",
-   "vu_le": "2026-12-25T09:40:38.229979+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Shares advance on US-China trade truce extension and oil prices fall - The Messenger",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTzRSUzBseEMxdG9FS3BjVDVkZjNLcmpFcVROMDV5OW1ZNmhfS3pZcnF5NWNpQklKazVhWmlwZjBSd1huNlBRQWpFa0hFOWw4bVB0ejlMOUhnbU45YkFyNW1pUHVnX1E1WVp0dFNiYnNBN2RsSXpKQkw2UUQ2NUMyVmZ5d1RoMWo4cUNRYUhWSzVRbThL?oc=5",
-   "date": "Thu, 24 Dec 2026 14:31:56 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Isotope & Radiation Corp. Market Cap – HKEX:1763 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Sa2lablFMRFE0c0p1bjlzT1B4eElLcGtVazB0OWw0R3VESkdFZE0xYzBqZG54M2lLUGFuQzdaY2p3bEpTZU9feXlfQXlrZi1jUkQ1bEh5elpVZ19ZcmV6WVBWREQtX1I5QnpZTHNCYnZwNVNBMTBz?oc=5",
-   "date": "Thu, 24 Dec 2026 20:56:35 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
   }
  ],
  "erreurs": []
