@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T17:20:40.127389+00:00",
+ "mis_a_jour": "2026-12-25T17:30:41.295767+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46239.64,
+   "prix": 46205.79,
    "devise": "EUR",
-   "jour_pct": 0.48,
-   "mois_pct": -15.12,
-   "volume": 94.76269091,
+   "jour_pct": 0.41,
+   "mois_pct": -15.18,
+   "volume": 94.79810917,
    "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Top Defense Stocks To Consider - December 25th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNXzQzTzZCZm1id0JwdkRLRmtfSkJzckJBUEc5Q2E2b0ZhV3RBa2ZUMlJZWm1VYVZURF9GTDlSMFJ1cWNodTZiYVY4RkhCT3pMU2o2dGRrVThoaFRmQi1oWEItd3lRb0RfNG9vRm8xc0J2NVZ5QlpkSmhNNDFISnQ2M1EwVlNyNHFzdmZyM0t3Q09vQjQ2Nm9GaEU3ODNqM0Jla0JFMXBR?oc=5",
+   "date": "Fri, 25 Dec 2026 17:24:49 GMT",
+   "vu_le": "2026-12-25T17:30:41.295767+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Does GH Research (GHRS) Have the Potential to Rally 123.11% as Wall Street Analysts Expect? - Yahoo Finance",
@@ -6417,13 +6424,6 @@
    "titre": "Hong Kong stocks close higher - 巴士的報",
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbElUYVBxVXdSbTRoNXFJcHg2NDVPSndCbTlFX0FxOTZIMHNTQ1FPSndEOEIwTk5rM3pfTzhjZmJOcmpzREUyWEppZmRaU29oekJFc2tTeGR6ZG1zcU1URVQtazhOQWtmdnlXdk93S1A5eVB5ODFwVWNIQ0xMZ2NFelYtRXNvc3NNQmVrRQ?oc=5",
    "date": "Thu, 24 Dec 2026 13:45:00 GMT",
-   "vu_le": "2026-12-25T05:10:40.275593+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Xiaomi invests nearly US$100 million in CALB as China battery rivalry heats up - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM2xwRUlNSDdEUUJYNHZlQ2dxbWlLYkJxSHE3M3Z1dVhRd05WLXlkWXU3cXg0MktrSDl2NmNOampKU1ZyZzVGdEdtNzBIQ0hRV04zN0VsOVBoM0otcy1wdTVDTkctSFZZaVkzOVdLaUZua3E5NFktejloYWtxa2p1QktCQ241SUlSa0hNNTJHcm5SNHVTaXN3Q0c0alY1UHlPNmU3OWgtcE5YU3BSc3RUU3NGajNvanhNQS1hR2hvVzNjeDZwVnJpd1FjN0htRGdZSmfSAdIBQVVfeXFMUGJscGxiTkwwcVJ4a1YyeW9lbEY3NGxneTZyQy1KR2g0dzFIUlJ1Y3lDQkQ2bDVTWTVpWEFqSF85MHhvbUpkZmxKMUpHMTRUSUhSb1NubVZ1Nlg4dlF3bk8yeUpucEpqaEtBRS1kY3ZUUE5FeDhESlJGU2JUN2ptODZObnIyUE9JYlBBQVFRUDBTbFVVZFdrQVI2a25pdXlXSk5OQ2w3N3NzN3JHS1VXa18wMk42QU50LVRtNTExTExhVGJZaUIzb29MUTVhMlMxLVZB?oc=5",
-   "date": "Thu, 24 Dec 2026 08:00:10 GMT",
    "vu_le": "2026-12-25T05:10:40.275593+00:00"
   }
  ],
