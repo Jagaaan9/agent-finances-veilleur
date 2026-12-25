@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T17:50:43.621259+00:00",
+ "mis_a_jour": "2026-12-25T18:00:39.804314+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46237.02,
+   "prix": 46201.06,
    "devise": "EUR",
-   "jour_pct": 0.47,
-   "mois_pct": -15.13,
-   "volume": 94.99228787,
+   "jour_pct": 0.39,
+   "mois_pct": -15.19,
+   "volume": 95.36729109,
    "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUt0OWFCWXZaTU8wQ1NfM25PWklWVVgtYWNyQXRZRTRBVXhlbFVlU2RKd0JDN3ZzMlNaRG52WURCN1ZOU2NvdHd6Qm9QbVJXaElyRW1rckRhb3cxZlNFelFSVlZWV1dlakdWbmxDMEVtbTBQLWxYQm9jT0NheDFJWnJpYnVhYnFfU05tNlhqdmhUNF9CWDFiRw?oc=5",
+   "date": "Thu, 24 Dec 2026 22:10:06 GMT",
+   "vu_le": "2026-12-25T18:00:39.804314+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Why is Anthropic stock climbing to a 52-week high today? - Investing.com Australia",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUxWNHZpTjV5ZGJyeWxlSnE4ZERMcXUyYUljT0hRTlI5R2tWQTZZUDBxaHZkTkhFblQtUURBYkRlSmVncTh1a2pFVGlXMkotWXExY2EwNVRib2VEM1BydkxKVXc1WHVCSWlIdTFTbmQ0TVVodjlVRE9odUg2dlhzZzhHc0UzbzZyMWZ3XzlMQUVKaHR2eEdUZU5HOW5aaE1MV21tOW53YTFST2hlYzJWOUJ1WmpOQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 02:59:34 GMT",
+   "vu_le": "2026-12-25T18:00:39.804314+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "France 5 visite l'Élysée et les ateliers qui le meublent le 30 décembre - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYk5DVVptTkNwT0xIM3k2VkJKOG1pRVVNck1ZY3RaWnBpNm14SnBrRWhGc0xqWmFXMUE3MkhUY1l4enhWZlp3ZVNRNFFXaEt4VWZNYkxkRkJsM0xKVW5ZX2ZySUtkR3JwNU5PVTd3OGR3R2xGU2ZvWmpmVGNPeU1keXFqOFNpdzJ4Qk9JU191YzhiNGJkQlZmbUVuMmI4ZVk4WVdxU1R5QklxNkJCWjFtY2ZEOA?oc=5",
+   "date": "Fri, 25 Dec 2026 08:55:05 GMT",
+   "vu_le": "2026-12-25T18:00:39.804314+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Japan chip plan 'secured the predictability' firms need, PM says - The Next Web",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjhEek5KUHJwS2F4eV9vRHh0cTAzb2MyNDJqc1ZUTFVHMWROV3hlSXF0S1FNM0VmOW1pcm51M29jcXpLSG9yQ1NueDhhZXlzOEttYWpNQnZya0lqRlZOcC1aZkN2aDBqb1RUZkZHZDJuSm1jLWZycl95dWs5SU5nRlJEQmw?oc=5",
+   "date": "Fri, 25 Dec 2026 16:55:19 GMT",
+   "vu_le": "2026-12-25T18:00:39.804314+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xNjAzM2NFcGV5d0VBLU9LVHQ5ZGllU3dJMzVENGFDblZmeXRCeGJxN0VQc1BhSEtWR0t1N2JkaUF4NzQyYlBZRWVDRXV2TWNyQ3A0aWhuSTQ1ODZKRG1hT0Jic2s2U09QYlhZOUxVZTk0Q0lRVUE?oc=5",
+   "date": "Fri, 25 Dec 2026 17:35:00 GMT",
+   "vu_le": "2026-12-25T18:00:39.804314+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPalpLWDF5Ukg1SVF6S1lnVW1qbUJWV0hrSmhTY2Q2Mk5YcDhtd2ZqYmQ5Z2JFNFJ6R3pHaVVudXItcHp2SU9ydlZYRmh5ekd1dldwNENDMFhJcTZxUENNZEd5MEk4M1V2SFpGWXFyNS1NY1hNbUdwZlFBVmFOTUZoRXdfay1Bd2VNM1U1d0FROFY4cnN0aEdabkRWOXRoNGdWV0s5Z0RINHpaVHF4M054MC1ZaE0zTlVLT2VuLUVfNDg0dm5LeTRGdzNlOA?oc=5",
+   "date": "Fri, 25 Dec 2026 17:53:00 GMT",
+   "vu_le": "2026-12-25T18:00:39.804314+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0lmbnl0cDdzSjVuM1BLQjQ4NGlRZ2lxQ1p0LUkwRmNlLUVUMTZkaGJqTEFOckxSQ24zcFpsNS1McVhORTloSEFlTUNVVGwxU3FjZzJUMnZlZFR6QkFiSU5TQVRXbHNMU04xcHlUNm13MkR6RmlubW56YUhkdjlBZUY4MjNONjBjcG1hb2QwOXBhUmVHbjZBaTAxa2x5Ykha?oc=5",
+   "date": "Fri, 25 Dec 2026 16:02:37 GMT",
+   "vu_le": "2026-12-25T18:00:39.804314+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Coinbase confirms exploit - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcDFyU3FSMFVpZW9wV1ZxZXl4RVNCamJZSEx4UmV4TUVXcUpqWFZKT2gzcnlKS0o5MXJPZm1wOXNuWnJYQ2d5WFFySjBhUnczTW1BU1YxOUVRemRYY21vQVNDcWdjZnV6ZktWUDZhdEZSLUJnZGk4ZTliRDVONGpvc0dMNFh0RW9wTGdGQUpUajBXWmUx?oc=5",
+   "date": "Fri, 25 Dec 2026 17:38:39 GMT",
+   "vu_le": "2026-12-25T18:00:39.804314+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Les Bourses européenne­s montent malgré les restrictio­ns américaine­s sur les puces chinoises - PressReader",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUVMVkdndWJJWm5yVVRPbUY1VGxPOWdMbzZxWDUzZDczSEVRdURfWTUxYmw0S0NYeXFERU50S1F1YnAxSjRYWVRiMnJfUmdBbzRFS3JkSl8xcURHaWJXTmJrRGFUZzR1ZjhfWjhGY2EteDZva1RfMnk4QUo1VFMzd09GU01USnNMWHhKUXVYYzVNZzhhRVhHelVYN3RyOS01MUxvZC15UW1UTmpGd3ZuU29n?oc=5",
    "date": "Fri, 25 Dec 2026 06:12:21 GMT",
    "vu_le": "2026-12-25T06:20:39.201009+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation By Reuters - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHJFZTMzdXh3YktjZkF3aGRYeUJUdjgxSkNlUldldkJfeWtmVlB6Skx2cFd3U0RkX0d1bUlPQ0d5TUJJZW1KRWVZcGVCVjlEYnR2c0FXU3ZCelZZSUNjZm5rTDdCVHcycWttWjFJMkVFSnZBU2o3c0NpS0hPcE1oQmZ1cW14VTdIZGJGWTBsejNVSjJfcC1Sem1sb3BKYkhwSWQtQjM1bGpaLUF4ZHBVMW0wNkRjZXZwQTFJdEpzTQ?oc=5",
-   "date": "Fri, 25 Dec 2026 05:54:05 GMT",
-   "vu_le": "2026-12-25T06:10:40.750561+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India markets regulator proposes expanding automated trading curbs to prevent insider trades - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVHdZX19CZllFekNidnJhYWFpbWhmalJqcWxjZ2hqM1NSSTE3RHNKaTFjSkZHcVBOOHRJNG5TaWRKSmZRczBueVNob3RWSGt4bUx4RHVyNGVYQVp3Z3ZkalJiUmhiOG83VzI3LWxfbVY4UXFnUFkxeEZTanBOTlZaVGQtRkV4dzljcEJXdVB4cFJ1ejZTYm9tWFJNSjN3SG0yY2dZdGJyTENfX3c1emZGZzdycnFQS29NWDhGM1RnVzNWQi1oZ3c?oc=5",
-   "date": "Thu, 24 Dec 2026 16:49:25 GMT",
-   "vu_le": "2026-12-25T06:10:40.750561+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 25, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMDNHbWJuWXo3TDJIUkNzcXBlMjVKV1RaT1pjRnM4OEZGeHhCOXRMQkt2OHctZWNhZHF3MTdwalFPT1NhMXRQWkJCdXVOVHduUXpxZEpDeE9uS2RObklLRml4NUpXWWdqZWpkT0FPWHBWOWVKdHBuUktfdkpKY0s0TkdqcWY3aW1NVVhSRVlWOTQyUnoxXzE1RTk1RUdXaGRlUDlZZTVKdEdpN1FKcmc?oc=5",
-   "date": "Fri, 25 Dec 2026 06:04:35 GMT",
-   "vu_le": "2026-12-25T06:10:40.750561+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 25, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVEVxNUVRZ1h3cjk3RUtjbVl0akxNNU5MVVJmTDZYS05UYXo2dmtJcnd4ZkJqbXFlM24xV0VaODhzOXY0cW5QU21wU1R0V1Nod3lGYkRJd2E2ekRJQmZacVNrSGFOMjRHT2V2VFRBc2VJaVU3dHpMdk9EUFB4UDBrRFJrNVdWSTdVSzZEaTBsSUpLelhOSENZYjY2d2FzQXFuYmVlZkFRX1NCa2ljWko4?oc=5",
-   "date": "Fri, 25 Dec 2026 06:02:35 GMT",
-   "vu_le": "2026-12-25T06:10:40.750561+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 25, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYldhMW5fQ0dqMVVzOUY3YlRud3J0S2p1MHNuVE1Tc3JzTXczQ1BrY2YtcFNLRHpzMHNjZ1YtOEdZVldxUUxoU0M0NFdOc0E3MU1lSkFzd2kwTlFKVTlMT01rTGZMTURIcHpqcFRITTFUc3luQXBIZ3E2dG4wUG90R1lDNlQzQy1EVHByLW0yM3BvZFFaUXdJQ29sd2l3bldJbjdyVmdxcEo5U19ORUJidGlILUk?oc=5",
-   "date": "Fri, 25 Dec 2026 06:02:35 GMT",
-   "vu_le": "2026-12-25T06:10:40.750561+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 24, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPODE2Y0xlaEpTak15VFVyTS1lQU42cWhlS210a1ZIM0FnWWJXN1RvSWJkSlgzbi1CdWZFRUdtZldQa0NvZkFtaGU3dks4MXRtZ3kwaWxVeElwLW9QMmpoZHN4TzBfZkV2ME12NjFXVTVTOXBNckxNMTV0Y204aXMzcndEQzN2c05fc1lyY3NRM3I3U1hLTFRtMFNhSzY1QlNsOVE2bTNCYzdSUUxxb1Y5OWlOSlMzUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 02:09:46 GMT",
-   "vu_le": "2026-12-25T06:00:41.736095+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment - CNBC",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkJLSklFTkhlR1JCRVA2MW80YTZ1VTRWOVNMcURCMU9UcVBJWThaRTVURzNUUUtrbWM4a2RNQWhhYzYxdi1ZQTlCLUNmR3M0bVNNaWtZbkFvR3RpR0lXX3ZIOVFlUFljNHp1U2F3S2VPTnJfSWpraTBlMzZEeFktdnZYYno0MENTN0lsYjZBMHlSWm1Pb2E0QWdfX0ZMbjVaSnh4QjBVN0QyS20waTgyVl94eHVxN1ZGSHFOaHh1dEvSAcYBQVVfeXFMTnpNVUx1elM0WE91Rjg0UW5ZNWVOLTYxX0xCU0ljSUNWSXZybVZONjJCcVQ4Q1B6dlJ1VzkxdXJpVzMyTVprQmVPQ19feC1QbDVLcEN6UTYzNVFTdEx2ci1KQW9RaU5XOTN0ZmdvT2Q4eHh1R1ltcWRpRm9ibm9FUE1lcUN6V292OEZPLUp1ZmNRQ09zQWQzRDJJX1ZFNFM0VUNRYnNxT0Jhd0NWRy1nMFVUSW9CZWhaQkdyT3dUMFgydk1JWlZ3?oc=5",
-   "date": "Fri, 25 Dec 2026 05:23:17 GMT",
-   "vu_le": "2026-12-25T05:50:38.949728+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 24, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVlFdW95S05mVDJIdkxtOWVTcTE2NkxRbDF0WFUtMG9qb0p4YVZ4WjV2dk5XR1dEZ2pabEdSTkpLcDlEMEV2MHpUSDhDMTk0Mnc0UldQUDNrSFJnTDJPakJwc1llNzloZzV4MlVuZDk5dlpZcEloS0lUN1dSYWhTNG9FYTJHWDMycmt6UGxsUXZEbEMxZllOU0U4UGRxWnhLZVNDR3F3UF9TWEh0WDlwdg?oc=5",
-   "date": "Fri, 25 Dec 2026 03:08:01 GMT",
-   "vu_le": "2026-12-25T05:50:38.949728+00:00"
   }
  ],
  "erreurs": []

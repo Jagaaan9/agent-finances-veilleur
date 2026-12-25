@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46237.02 EUR, jour 0.47 %, mois -15.13 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46201.06 EUR, jour 0.39 %, mois -15.19 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake - Yahoo Finance
+- [Anthropic] Why is Anthropic stock climbing to a 52-week high today? - Investing.com Australia
+- [Anthropic (FR)] France 5 visite l'Élysée et les ateliers qui le meublent le 30 décembre - Mediaterranee
+- [Intelligence artificielle] Japan chip plan 'secured the predictability' firms need, PM says - The Next Web
+- [Rachats et fusions] SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal - BigGo Finance
+- [Crypto] Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - 24/7 Wall St.
+- [Crypto] Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit - Yahoo Finance
+- [Crypto] Coinbase confirms exploit - Yahoo Finance
 - [Bourse de Paris et Europe] Les Bourses européenne­s montent malgré les restrictio­ns américaine­s sur les puces chinoises - PressReader
 - [Rachats et fusions] Bangladesh signs fighter jet deal with China to acquire J-10CEs - Dawn
 - [Rachats et fusions] Jupiter Neurosciences Completes Vibes Acquisition and Signs $80 Million PIPE | JUNS 8-K - Minichart
@@ -450,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] XP (XP) Following Strong Q2 And Buybacks Looks Undervalued But Is The Rebound Priced In - Simply Wall St
 - [Défense, énergie, matières premières] Aegis Critical Energy Defence Corp. (QESS.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Anthropic (FR)] À Bethléem, Noël retrouve des visiteurs et le patriarche pense à Gaza - Mediaterranee
-- [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Motley Fool
-- [Introductions en bourse] Masayoshi Son’s $500 billion data center bet tested by unit IPO pause - The Japan Times
-- [Pays émergents] Daily Voice: Carnelian's Deepak Malik bets on 15% earnings growth in 2027, picks 3 investment themes - Moneycontrol.com
-- [Crypto] Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027 - CCN.com
-- [Chine et Asie] China and U.S. Extend Trade Truce as Technology Hegemony Competition Intensifies - 조선일보
-- [Intelligence artificielle] World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated
