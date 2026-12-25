@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T23:00:38.004386+00:00",
+ "mis_a_jour": "2026-12-25T23:10:38.255331+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46648.7,
+   "prix": 46752.19,
    "devise": "EUR",
-   "jour_pct": 1.37,
-   "mois_pct": -14.37,
-   "volume": 146.4029961,
+   "jour_pct": 1.59,
+   "mois_pct": -14.18,
+   "volume": 146.86146449,
    "volume_relatif": 0.7,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMEhPalhyWktoTGpKSTNXaDdFbUtWTnMwWmlsQzl0WnhpSTFZR016N2N2QzV1YXJ3Z20wYm1oTW56cXpRbk9TMDNVWExmU1ZzR2NLTEpsZXdXNmEzV29TT0V1cGhhRUotbXRwUHRLdG51M3FVT2ExT2xIMnlXcFV1N1RSRlpFSk82d183UW5seE5icnNybDNTeFBOR3pzcDJncS1PUUlnOFg0ZE5FbUpuUkhiNTFjZWRqcXlKdTdSS3pTMVlPTmdFeEo5ZnpXaTBKNVk0SElOR1dqQmhSaF9SdzFweERXWGtjSGZF?oc=5",
+   "date": "Fri, 25 Dec 2026 17:39:38 GMT",
+   "vu_le": "2026-12-25T23:10:38.255331+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le prix de l'or mondial retrouve son vert, les investisseurs restent prudents - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcGc0bkk5anVZODRCd3ZKeFVITEU0eVd3bm9FZ1hhUjlhNlE2MThoSjBobnNTSzhidVlOVHVLNElVazRyODZaV2xkMEVvNEYwcnJlZFdkZlJLLWFIbTNxXzJ5ZkpZQjNuQjRqSWNHZDJNRTNnTVg3bjVWZzBsTVdyQXhIMEcwckZleGlsUEM2cWZncElaY0V1RGw2cnRzdHMtYUxyOHZqcjY?oc=5",
+   "date": "Fri, 25 Dec 2026 09:45:23 GMT",
+   "vu_le": "2026-12-25T23:10:38.255331+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Stock splits calendar for: - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd09keHNmVkctMGJxNkJoNEpfS2Z5OHVSdk9PczAwYnBFak5vSFh4ZWZxR0thTEpndE9sUER3QkVNcF9ScFR2SGdDOHByZUN1SW5FdHlhNEl4ODVuSWdFbzZnNGdmSFRvUVdwNk53RkhEaXpnYjJvTlczcU1yUjBnU0dveERvdkIzazRpeFNpNXdIRmM?oc=5",
+   "date": "Fri, 25 Dec 2026 08:19:15 GMT",
+   "vu_le": "2026-12-25T23:10:38.255331+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "How Pentagon Continuing Resolutions Affect Defense Contractors - Envanter Medya",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZHhlWGJ6U2xVV3pIaVZLN1lJbXJ1TmZva1J4endFcU9uMlVaWTZKNEdUbWlYWVY3aDA3T1dlRzdUUVlrWWJMZmhrY3ZFcWRPYWlOc2RJcHZtSmg0RkRqakJHYkNXejVkM3doM09uT0U5cXpSX1RxZ2lrci1lV3c3SGZSSnBQVnlIUmc?oc=5",
+   "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+   "vu_le": "2026-12-25T23:10:38.255331+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Rep. Lucy McBath Disclosed More Than 3,000 Stock Trades - NOTUS",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON1hRZlFyUmJ3T0pwcE9GTjRqYUNJQnljVGs3YzVEMmdFZnU0bF9uRDlWMExWbUVmeDBMQ25Zc0xNMGdlb3dEMUt2eXVZa1BGMDRLd1ZPa0JXQ2FFalR3LXk2bktDZGdxb19ZdE40VExoY09ZUks2XzhwVGlXMTlnT2wwMDM?oc=5",
+   "date": "Thu, 24 Dec 2026 23:19:55 GMT",
+   "vu_le": "2026-12-25T23:10:38.255331+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 25, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOelJJeGxtR19FWDliLTJjTVUwTjNtWGNmanhnX1pjQVYwYW5RSWZWT3R2UjN1ZGx4WnVjWXdpZzhUOHFuYU1sZWVfWXplWFJ4elEtYmZOcGxTU1Y2S2VvV0RmTmwwUERDM2trWEVQSTRMZzY2TTMyaVl5QXRJanFFSWowTW8xU3VweGhSLTlHbzRDekZLdDI4V3htUGNwUkF0NG5EekJOY1ZNZy1lcXc?oc=5",
+   "date": "Fri, 25 Dec 2026 23:05:27 GMT",
+   "vu_le": "2026-12-25T23:10:38.255331+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic's 119% Stock Rebound: How QQQ, QQQM Investors Are Cashing in - Longbridge",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWS1xVmYyTnF3emlySmZpcll3bl8wNVduZzM2dHBfazhpd21HRVVZcVViTFJXMlpuX2dnZW1yZ2ltam5YT016Vy0wWFFtbGFnNUpXSmFFVE1ZYTBLLW1jOFFEYi1rbTNNa1FjWFFud3FJbFJleDVSeGJ6OUt3U245UW1aanBEc0ZBU2phaW1BeFBBbVdkaE4yM1g1TnlNdUg1Q3Uwa1UyQ09vdVpBTkVVVWZORDdRa2docUdiMUk2bGMtZzVMRW9IQzFxaFJKdw?oc=5",
    "date": "Thu, 24 Dec 2026 22:52:16 GMT",
    "vu_le": "2026-12-25T11:30:47.783186+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "XIFR Stock Nearly Doubles In Value On Ares’ Acquisition Deal — Retail Calls Offer A ‘Steal’ - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZV9xU3daSTc1NVl1dEUtUW5BOW0yTDJQajNMdndaS0FWUk1RY1ZYNmhfTlNnU3YxeGc2QzZ6blFBNE84d2Z2cFlDdXFQTFJlaENmbU16TlJqOXZmbTdGR2pTZGppdExmQ2ZKSjhTWmI5LWItX0pUd0hqZkh4ZkNEamY1a2xhRFhqQWUwbVkxZ0s3dzhDNUI4b1VmTFVmYV9VaC1Ka3NtWGtSaU85ekNlOHBXNE10TnAtNFo4NzZ3TWcwbTYwdXB2NmQ2REZfOFdnZ2p1YVcyZFJuNjhhdk0tbWJmX00?oc=5",
-   "date": "Thu, 24 Dec 2026 15:11:00 GMT",
-   "vu_le": "2026-12-25T11:30:47.783186+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Aena Stock: An Irreplaceable Asset Priced For Perfection (OTCMKTS:ANYYY) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT1lkU2lXMUx3d2k0ekRERDdFYnlsNHVrMDRrZzRCM055dHVsOVYwZnZoOGplbjctcWswc21Eejc5Q3VtRWI3eWRoeGU5aThLbG1WZFRTMkVDb1NOLUo2X3Z1Wl9UbW1WY0ZlLU95U0VlZlhHTk54ajQzbVhiN21vR3NDMEF1V091Vk1jTUlYOHBSVXBzeU42dkZLVnF1YU1UakFLY01hM1NEamtoNmc?oc=5",
-   "date": "Fri, 25 Dec 2026 10:30:33 GMT",
-   "vu_le": "2026-12-25T11:30:47.783186+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXhmQjI2bVZ5eWhqUDZfemd6c0NXRWdSQ1VVT001NllsRWlkU3p1SG1IVjdaVUlqbEN1YWNHNEh3ZnItLWFHVlFKbVE0MFRhaXVoUThtREZiOFd3dEo3Z0VkVElaZDVnZ1BMOEZ2dnJKMGgwWENKQVAzX0phYllXVWJUUlF1Z29tWVhFLXVxSXY5Y3JzeERreG5Zdk1SbXZZa2R6UGxmV2drQ1FiR2FDaUJtT2Q?oc=5",
-   "date": "Fri, 25 Dec 2026 04:41:20 GMT",
-   "vu_le": "2026-12-25T11:30:47.783186+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Top 10 Economic Insights For 2027 - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iQ0FvU3dBQ2hJNlBSS3FsX2FrbUpZVldVX2ZsY2JXZUJvZExLcmVVZGpESjJtZ2NEYlZ1OWJGeHNQMW8zLVJVSk92SDc2UFdTVVA3el9EWEJPYkJ3V0JsUTY1X0hILTA2QU9ubGtuZl9CbE5aNWhEaTR3?oc=5",
-   "date": "Fri, 25 Dec 2026 06:20:00 GMT",
-   "vu_le": "2026-12-25T11:30:47.783186+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Starknet (STRK) Jumps 18% on Christmas, Beating Every Other Top 100 Coin - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qMW1qUzUyem9ZMXJuMWtFeEs0V05IdVJBcU1VVTdMTGYwcTFkZnFtS1BxR2VSMlhlczlBRXlfSS1tSHlmLXFGME13UWJwYXFPWTREX1ZTWHlHek9pNHczLWVtQWVFNEFGQ194dlozOFFhQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-25T11:30:47.783186+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks rise to the finish of a second straight winning week - seMissourian",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTnBXNGwzWHE0Smx1V2RKemVuVi1MTkxYSmlNU1NNaW5GSmM1empPVXNIcXJfQzRWc092XzlNdG9hVjRwOHNHOG0xTzdvMXZCcDVBWEY3NDJxa3Fpby1NSlJBV3hMZ3BubnNsVnhnSkFsdXpsUzdzeGN5VGFNNkZJelFvdUd1SElFWld4eWlzSEdzclhQMi1tU0pPUWhfdFJZelJZVC1aOFEwVlhuY0t6VF92aDBFdXZsdDR0WXdxUE8?oc=5",
-   "date": "Fri, 25 Dec 2026 09:56:50 GMT",
-   "vu_le": "2026-12-25T11:20:56.669978+00:00"
   }
  ],
  "erreurs": []

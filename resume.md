@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46648.7 EUR, jour 1.37 %, mois -14.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46752.19 EUR, jour 1.59 %, mois -14.18 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
+- [Banques centrales et taux] Le prix de l'or mondial retrouve son vert, les investisseurs restent prudents - Laodong.vn
+- [Défense, énergie, matières premières] Stock splits calendar for: - Yahoo Finance Australia
+- [Défense, énergie, matières premières] How Pentagon Continuing Resolutions Affect Defense Contractors - Envanter Medya
+- [Défense, énergie, matières premières] Rep. Lucy McBath Disclosed More Than 3,000 Stock Trades - NOTUS
+- [Crypto] SOL price on Dec 25, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic's 119% Stock Rebound: How QQQ, QQQM Investors Are Cashing in - Longbridge
 - [Marchés mondiaux] Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027 - Yahoo Finance
 - [Marchés mondiaux] TSX rises as precious metals rally and trade truce extension lifts holiday mood - Investing.com Nigeria
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Introductions en bourse] Stock market holiday: Are NSE, BSE closed on December 25 for Christmas? - IndiaIPO
 - [Introductions en bourse] Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026 - Inc42
 - [Introductions en bourse] Christmas holiday: Stock, currency, commodity markets closed today; trading to resume on Dec 28 - IndiaIPO
-- [Introductions en bourse] Ananya Birla-Led Svatantra Microfin Lists at Rs 112 on BSE, NSE: Analyst View & Target Strategy - PUNE PULSE
-- [Pays émergents] India's MSMEs face Rs 29.2 lakh crore credit gap despite growing digital and technological capabilities: SIDBI - https://www.indiagazette.com/
-- [Pays émergents] Top 6 Semiconductor Stocks In India To Invest In December 2026 - Samco
-- [Pays émergents] 46 Best Stocks Under 100 Rs For December 2026 | Investment Insights - Samco
-- [Défense, énergie, matières premières] Palantir secures $300M Poland defense deal as Thiel buys shares - scanx.trade
-- [Crypto] XRP price at Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood
