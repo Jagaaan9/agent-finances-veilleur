@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T16:10:43.023641+00:00",
+ "mis_a_jour": "2026-12-25T16:20:38.556728+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46157.23,
+   "prix": 46261.61,
    "devise": "EUR",
-   "jour_pct": 0.3,
-   "mois_pct": -15.27,
-   "volume": 92.91833788,
-   "volume_relatif": 0.44,
+   "jour_pct": 0.53,
+   "mois_pct": -15.08,
+   "volume": 93.70111949,
+   "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMm4ySnpMeEZnVGtWRGJjeFhibXN0SjI0b183b0U5a0JhaDFzTk44c2RyRVRTWENQTndYWGlVMXoycWIwdEZUWENDR3REbVVmZF9lc2syd3RsWHBVREVIU0FPY2dwcXAwTUJDcGdMdVU3dk1ianZsRk5fS0xydmVwTzRkZUJWemhnaVNHUnNRbnVDbHl0Q29fd2pHQnJsbXA0UWc?oc=5",
+   "date": "Fri, 25 Dec 2026 13:04:01 GMT",
+   "vu_le": "2026-12-25T16:20:38.556728+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Cathie Wood: AI Faces “Chip Shortages That Could Persist,” Not the Telecom Bubble’s Glut. Micron’s Bears Should Listen - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON2JqMjhmMFJBVWY4SUdoamdPelVGV1poa3c0WF93S201WGR0ZjRPRVRqSVEzRURkQXVXUkRhQXZIRV9nX3RfdTh6OXJlczRmM2Q3NVpHQ3gwQTdFMUtWUk5TSTNYM25sWWNla2d6bjhqeXZLbHdZUVhNaDN2SGlaZmVibFZ2SllJOE1GcjBzdDl1am8?oc=5",
+   "date": "Fri, 25 Dec 2026 14:37:09 GMT",
+   "vu_le": "2026-12-25T16:20:38.556728+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian Stock Market Ends Lower as Nifty Falls 0.96% Dec 24 - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOE1TMTEyREhTcXRmLVl3WnZ0RWRvaEpJbVBZWXFwSDU5cjE0LUwzSWJiaGlzSXpNSkpOXzRzYmY0azhpRkI0Q09EZlpzV2V6ZGJtRmU4ZkNZWnAzTzVVWFpfY19UT25SUXdwOGRMNm5VLWh1U2w5RTZkM2tyMW8tSFhHemRBZHM?oc=5",
+   "date": "Fri, 25 Dec 2026 11:01:10 GMT",
+   "vu_le": "2026-12-25T16:20:38.556728+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZ2hQVXFtVEFjbTFKWE9OT0NzYnJjWmZBQy00azVnNk1mX2Zwb2VqRDF0c2xzTlBWXzJZQUtoTzdmNXVtdmpRZWFrc2pIVjYycWl0ZlZlVmRVYk5zNzFINEZMTFNJLUxxOXJ0NW10bUxTYWlXS0dXR1U5ZHkzT2JtUGVSWENzSndMMDN1U04yeFhmSTdzLVVPXy0zVU10eFBsWXYyVzBXbzJVRV9VTnllQTJSNV82a21KWVViR2YwbGZUSEQzYm1Gb0lfdFVPckpibk9wTFlzQzdHMm1Nc1NnYlJhd01FZWZWTnZ4MDZyb1JqVjRPc280YUZjdDUtS2wtclBYNVBQUWZFX245eDBtXw?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUnB6dXB4ajRmUFo5VURqSWJ3SWpsOXZBWUcxdnN4NklTQ3ZiOXBQZnNWMVpFZERfV0VqbXlIOGxGTk52TjhvSkpXZW1pYmRqZExGbEotY0U1bm5RLXN6RkRwdEZCcTg4S3p0bzd4MFlPaFVoT0pOMnJPNEd6UWlyMzY1SWZMUQ?oc=5",
    "date": "Thu, 24 Dec 2026 17:13:27 GMT",
    "vu_le": "2026-12-25T02:50:40.478678+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Sectors Bracing for a Pivot as US Midterm Elections Loom - EnergyNow.com",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGtxSXRQbE1BelNfSklVT2lPeWRHY1Atb2hvbktEZWI4MjQwSmNxUHVmRjYyYVJzQWx6M0ZNYzFmMHpxM0hjR3R4WTQ2dFNadzItQzhJTGY5NTBlQ0M4YU5zTXlkdFVyWFlzZHpMckpUa1ZmTEtkb0w5akF5YWhtc1RGbGZXN1M0T0FTYURzcHQ?oc=5",
-   "date": "Thu, 24 Dec 2026 15:34:49 GMT",
-   "vu_le": "2026-12-25T02:40:56.652057+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "La première récupération complète de Starship renforce le potentiel de valorisation de SpaceX, avec Starlink et la location de capacités de calcul pour l’IA comme moteurs de croissance à court terme, et des centres de données spatiaux en perspective ! - www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wQ3VpY0R4WXpCS2t5MnFHM2w3SkF2NndXeEJRaDF0YXlvYjBvTUlCVUk3em8xN1lSakhOOXdOWWFHU1JQOXB2NTBIemFiYVcyaHowZ2F2XzlaZ0VuS2VfZ2RUbHdqOUcyRWdLMGM2cU9uLW5DQUJ2ejAyUUg?oc=5",
-   "date": "Thu, 24 Dec 2026 02:47:27 GMT",
-   "vu_le": "2026-12-25T02:30:40.475002+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "3 Japanese Infrastructure Stocks Backed By Record Public Works Spending - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZzl5NGIyMk5NcEdBYlo5TWJqYm0yUVBwcElGQk9iZnluMW5EY2otODBNdUJnbjlGZHMybjBoQkttNGkxdldLUF9SUlY2WE41LWNobHl4b0pQWFd6VTVRbXRiT0tKUUdzVkI0bW5lYldNZ3M2cFd0TGN4Zi1iU0VpYmpqWVRCVDRMc3FNWGpPSEM3X0Y1ZkRlZzVrODlBUnRWNmNSaW1UUGc2ZXdXcTllTlh5aE1kazVJWkpnTHZsME1aNUhKSi05UkhydFpMeTDSAdQBQVVfeXFMUGNScV9RRi1wX3pFLWVGcjVTYTFheWFVYTdDbTVDQXZjTDVPY2dzdlUyaWJXY3dtdG9wa2cwYkxwQ01DZ3dlTTJIZHlUWEhjSC12SkpZZ3Rka0lKZnJDOFRubzRfbldfYkVTUHdGNXhIeUJ6dWpGR25vTFU2S0lraVVaaGwzc2toVGM0MlhWeTk1NDNfbVpmQjNjQVNVdzFrbTFMNmRhNmtIU0Fwd0dQRDh6em5KRlZneHl3RnhWUmFZUEZpNUY5TWFuOGpFZTZNeFJpak8?oc=5",
-   "date": "Fri, 25 Dec 2026 02:11:46 GMT",
-   "vu_le": "2026-12-25T02:30:40.475002+00:00"
   }
  ],
  "erreurs": []

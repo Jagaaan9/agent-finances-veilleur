@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46157.23 EUR, jour 0.3 %, mois -15.27 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46261.61 EUR, jour 0.53 %, mois -15.08 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] 2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Yahoo Finance
+- [Intelligence artificielle] Cathie Wood: AI Faces “Chip Shortages That Could Persist,” Not the Telecom Bubble’s Glut. Micron’s Bears Should Listen - Yahoo Finance
+- [Pays émergents] Indian Stock Market Ends Lower as Nifty Falls 0.96% Dec 24 - Multibagg AI
 - [Marchés mondiaux] Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - The Globe and Mail
 - [Banques centrales et taux] Ethereum en janvier 2027 : mise à niveau prévue, puis la Fed - Admirals
 - [Banques centrales et taux] Cours de l'or le 25 décembre : Les cours mondiaux de l'or ont légèrement augmenté, se maintenant à un niveau proche de leur plus bas en quatre semaines ; les cours nationaux de l'or ont légèrement progressé. - Vietnam.vn
@@ -453,7 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Stocks Rise After U.S., China Extend Trade Truce - WSJ
 - [Intelligence artificielle] 2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Motley Fool
 - [Crypto] We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas - Yahoo Finance
-- [Banques centrales et taux] La BCE doit marquer une pause dans ses hausses de taux - Stournaras - ECONOMIE - - Journal Chrétien
-- [Banques centrales et taux] OUVERTURE US : trêve commerciale prolongée, le discours de la Fed contesté - XTB.com
-- [Intelligence artificielle] Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Yahoo
-- [Défense, énergie, matières premières] Larg
+- [Banques centrales et taux] La BCE
