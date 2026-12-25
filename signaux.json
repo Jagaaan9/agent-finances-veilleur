@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T08:00:41.532937+00:00",
+ "mis_a_jour": "2026-12-25T08:10:45.990301+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46559.96,
+   "prix": 46609.9,
    "devise": "EUR",
-   "jour_pct": 1.17,
-   "mois_pct": -14.53,
-   "volume": 32.11575928,
-   "volume_relatif": 0.15,
+   "jour_pct": 1.28,
+   "mois_pct": -14.44,
+   "volume": 33.94397,
+   "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfQUpTdko2YVk3anE2QkZiT2ROejJ4Wmg5Qzl1T3VrYWx4RmZzTXNBcDByUnNBUVpRNDlhS01mRnlRdGhLcjVMXzRTRGNKakpvQThyeUlCNkFMVzdNdkxwdi11NA?oc=5",
+   "date": "Fri, 25 Dec 2026 05:56:39 GMT",
+   "vu_le": "2026-12-25T08:10:45.990301+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFB0ZGVMZUJQUnpiYmNRaVZqT05nZTEtcTBPT0dfMHpxSXBBd3ZtbDhUZ1N2Yk9fTzhQODZUR0VYUmV2SmtiMEg2V2J0Tm44aGJpWURyQVktNlNLRVcyYlM2UTk3aHpzd0ktSlc1MlBXWG5vVEtfRW81THBLdk5IWEJueU01VUVjSy1FZUVDXzl1clI2NWZMUUVLZ25nTUY2QVQ4R0ttdXdlYTZGd3hvdnZCNkZuRHc1SFBJ?oc=5",
+   "date": "Fri, 25 Dec 2026 08:00:02 GMT",
+   "vu_le": "2026-12-25T08:10:45.990301+00:00"
+  },
+  {
    "sujet": "Défense, énergie, matières premières",
    "titre": "NVIDIA Corporation (NVDA.MX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
    "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tQ2RGM3VwT2xMZ0E0LUJrcS1ESFJHUmE0M2NSMV9LR0tPMjFrRHFOM3d0SjdxUnR6cVNXbU1vSXRKTDY4LXZFZjdOOWdkbUt0elBOaEt3?oc=5",
@@ -6411,21 +6425,11 @@
    "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaVpqR1c1LVZZUFV1WE9RS1k4ZUh5cmZHdmxld2Q3SGdNbDRoaUZXeVZzckVUSDR6MFhWcmtTUW12bDBJVUpWUElQTWpPcHFNU09FTHVnTnFESkdZLUxpdkJLRGg3MEUtc1hGbHBNamN0REJPekgzRmxDbFFKc0l2Y2Z2Z1BGYTVtZ2pReVRpblBwY0FlZ0pma1VnYTBCX1FNcmg2b3ZUckM1RTB3QVBEcDdYWGlBajl6MjBBLVljbGNHVUE0cldiVzFlZ0NCT3ZRNkdYX2RYTHltRk1CNHZWREJrQzFVeHRLekMtbWhn?oc=5",
    "date": "Thu, 24 Dec 2026 11:25:27 GMT",
    "vu_le": "2026-12-24T15:40:52.780692+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Defense Stocks for Trade War Risk in 2026 - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMlZXaGFpY19INlE2VS1yaXhIS24xbHJnUTJPWThlNklIaGl0MVdMOXZKMGs1NWVobnFtRXJKWVMyMXNDMlV2Unc0YUg1WHNrazYyQVdGSTBsczRXZlZfUzdDTk84Z01yWklGN2Vac29FdVlGRTI0UEptWVpsN29CNEdPeG5vUEc0MWlEWE5pOXpWc3drR3dpVmJyWEZQNURhVWZDQ0pnak9JdEs3RzBqaDJvZTRUcFpiRnfSAb8BQVVfeXFMUGZvWGFvSFgtZzZpRUhiRXl3ZmJXNHVIcGlGLW9fOUlSNkphNFVkTEQ4UmUxckJvckd5cmhJa3VRUS1YSkJNNkxiUTlrUC1yT3FtN3RlUlF1N19WY2dNZ2lnYkNhc2Q3WGZENkdVQ3ZhMXpjNzhWaUVPbWFDdGhmZWFoYVB6SnRta2NhMHE4SkpSQXpSZXBVSFNkRmh4WWU2N2RsQ1ZwbkNtMW5tMXU2dlhNLUg4SzZhZzQ0UXRVb0E?oc=5",
-   "date": "Thu, 24 Dec 2026 15:12:53 GMT",
-   "vu_le": "2026-12-24T15:40:52.780692+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdFIzd0ttdEdMY0IzcFZGTk5QX0pnRGdNZzZMSHpGaTJQR1Q2YXdzN0JoU09VelNvNkkwYlNpWVdNZzk2MkxIdnZ6MGlJczBEUnVCVExDTmZyWjh0M21SX2dKT2JlV0tzbl9PaEtBSzhyOE5MUkRmNHVCalBEcW1IeUt6eDQyeGZJWnRqZXRSU2ZEY1B5dmJoNXZla1ZDSXJNd0VZdVBoSTNMTDduR0ktdU5PV0FIdUxLQWc?oc=5",
-   "date": "Thu, 24 Dec 2026 15:32:02 GMT",
-   "vu_le": "2026-12-24T15:40:52.780692+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
+ ]
 }
