@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46542.17 EUR, jour 1.14 %, mois -14.57 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46882.17 EUR, jour 1.87 %, mois -13.94 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com
+- [Anthropic] Anthropic Just Gained 92% in a Month. Aschenbrenner’s Fund Sees Run-Rate Revenue “Plausibly Approaching $1T.” Take Profits, or Buy More? - TIKR.com
+- [Chine et Asie] JPMorgan Research: US-China Chip Rules Tighten, Trade Agreements Weaken; Short-Term Truce Expected Extended, but Supply… - 深潮TechFlow
+- [Chine et Asie] Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions - WSJ
+- [Intelligence artificielle] Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail
+- [Intelligence artificielle] The 3 Best Stocks to Buy Before the New Year - The Motley Fool
+- [Crypto] XRP price at Dec 25, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 25, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Défense, énergie, matières premières] Defense Stocks 2027: Rally Over or Second Wave? - AktienCheck.de
 - [Défense, énergie, matières premières] Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto? - TIKR.com
 - [Anthropic] Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus - Yahoo Finance
@@ -450,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Jupiter Neurosciences Completes Vibes Acquisition and Signs $80 Million PIPE | JUNS 8-K - Minichart
 - [Crypto] 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool
 - [Anthropic (FR)] Une banque doit 8 400 euros à une retraitée piégée par de faux placements - Mediaterranee
-- [Marchés mondiaux] Wall Street rises as Santa rally period begins, while chip stocks fall - Chosunbiz
-- [Marchés mondiaux] SPX: S&P 500 Chases Record High as Christmas Rally Gains Steam. Can Santa Deliver? - TradingView
-- [Intelligence artificielle] How to Play Nvidia Stock as Jensen Huang Unveils a Major New Business Model for Its AI Chips - Barchart.com
-- [Rachats et fusions] Healthcare IT M&A Shifted from Software Ownership to Operating Capabilities in 2026, Black Book Finds - Digital Journal
-- [Rachats et fusions] MTA let no-bid bus camera deal balloon from $20M to $302M: watchdog - New York Post
-- [Rachats et fusions] AIMCo, CCMP sell BGIS to NYC-based Veritas - RENX
-- [Rachats et fusions] Beyond Obesity: How Eli Lilly’s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline - TradingView
-- [Rachats et fusions] With 72 deals, EY becomes India’s busiest M&A advisor - The Financial Express

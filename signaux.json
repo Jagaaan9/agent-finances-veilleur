@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T22:00:40.670976+00:00",
+ "mis_a_jour": "2026-12-25T22:10:40.088810+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46542.17,
+   "prix": 46882.17,
    "devise": "EUR",
-   "jour_pct": 1.14,
-   "mois_pct": -14.57,
-   "volume": 117.01604311,
-   "volume_relatif": 0.56,
+   "jour_pct": 1.87,
+   "mois_pct": -13.94,
+   "volume": 127.38105213,
+   "volume_relatif": 0.61,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPekpBb3hXbXBCTXBtQ08zYllDOWNMenFFbXAtVUpRVDZZbFhkLXJRb05SNkpKSktFRmtkX3VsOWJOWHlmbUVWc3ZTNVNSX2xBTzk5VmFpZWZPT1FDeTd6RURFOFlFNG1SSHZseEUwZURiYmdXWGpJSjJkTTFyX1BQUk5NcEQ?oc=5",
+   "date": "Fri, 25 Dec 2026 16:03:51 GMT",
+   "vu_le": "2026-12-25T22:10:40.088810+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Just Gained 92% in a Month. Aschenbrenner’s Fund Sees Run-Rate Revenue “Plausibly Approaching $1T.” Take Profits, or Buy More? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMFFYNnFST1BqNTNpQzZLQUZTcTdpSGtiUC1jMm9hVV9PaXMwUk9pN204eXlmM1FIR3NySjNvVG13SHdTNjlkcGRoQ0hYSlc0YUZsQTRVd2lJeEVCU2FGblNZbTB1Sk9zUlpzS0U0ODBvTEZMNEZJTHdHZzVXa1VtSXM0QUJJUnlSc1AtT3U4ZGRXYzhWUHFyNmUtemRrT2hycDB1cnI4eUFBODFRdEtSR2s2ZGFmZWozbHNmdTB0ZVlSRFNuNnZ5UUN5SVROd044Qms0cDVidjNPSjVFVGNyZmFyNTBRVXExM21EUHF4bHczbk1SVDJoNDRn?oc=5",
+   "date": "Fri, 25 Dec 2026 15:11:15 GMT",
+   "vu_le": "2026-12-25T22:10:40.088810+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "JPMorgan Research: US-China Chip Rules Tighten, Trade Agreements Weaken; Short-Term Truce Expected Extended, but Supply… - 深潮TechFlow",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN25hZ2JydmJxckNvT01CNEh0MGRpZ2oyaG51VktVLVYzZ2lNLUZVX0RQYzQ5Tm02SUZNMHJCa3VhWERNQjVhb2lJYnktbVVKTG04M1RnT2ROYzdiT1JqWWM5aTZRM2JGd0QzdzA0UGhQd01jWUFWQU5kOU0yd2Y0SC1NQjBuV1g1QUtsM0w4djdRY05XT3Y0WXAzSG9iWUlwVkY3NFVQZGdhWlhVNjZncjY5MEo3R28?oc=5",
+   "date": "Fri, 25 Dec 2026 11:37:23 GMT",
+   "vu_le": "2026-12-25T22:10:40.088810+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejU1MXQ3Zk0xNS1mdkFMYWw2QzMxMk80bFJaQVRzZFBYRGMxbHpCZ2NLN3I3VGVhS3o0NW56ZkRSTDFXRm9yYS1IVXpHTEEzUGZMdFNYQzhUS0JiNzJwQkM2bnlLNUlGLVk0OXRmVUNJZVZTajRTYWtGMTFfZjg5ekpXR0NPUVZKU2JvV0drWnRzQWh6ek5mNXZnRE5MZV8wYTFuTkRUQXZLRkZxMmM1MXl6QQ?oc=5",
+   "date": "Fri, 25 Dec 2026 19:15:16 GMT",
+   "vu_le": "2026-12-25T22:10:40.088810+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNa3RqN0tkSjhPS0xPZ2R2Zno5UE54SWlvdWZsVTl5ZElSSWJfa0xtREUzMno4OW9SLUdheUY4dUpBX0lPT1JPa3RZcVhPZWRobnd5ZUNzRlBSbFk2UHp5cW5wdDYtVnU5RExPNzUxckw2MU5BR2VjYTNwamlEYnJuNWh3UU1pRnZ3dFhzd3l0dWFBV1ZjT052dHZQOGMxN0FLd09Ga3RoYWRpZ0ExMmw1Vy1sNWZTdW8xUERoUlBvUlNwTUhBUjVCcDNRWjU4Sng1N1pjbFZlbndDNzhnc21WMENaQjBvMmk2RUZPZkFqZmZwOGlNU2V4ZFZ0a0w4NGNWV1lsYzI5VFFlREh1MFNF?oc=5",
+   "date": "Fri, 25 Dec 2026 20:44:42 GMT",
+   "vu_le": "2026-12-25T22:10:40.088810+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The 3 Best Stocks to Buy Before the New Year - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSjlmSEUtbFlobEJzYUcwQzM4OEx4eV9WcmhGU25ZTDM2aXp2cllrYkZsTXV1NS16V0pZVDlTLVZ3SEZTalJMbVlqTmNJZkhqSU9UeG9GVFNtUlA3VEtaRDN4LW9ITnpxQVd1UG13SjVLeVRNSUdjQlAxUVJDeFZKN0o5TmtUZjVPbkhLTFBSc2Y?oc=5",
+   "date": "Fri, 25 Dec 2026 18:29:01 GMT",
+   "vu_le": "2026-12-25T22:10:40.088810+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 25, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcGRXZ1V4R1V0T19BZFdydGVqOVNMYlVEYThtQ3E5eklGN2VkOTd6M1JUdkxsZThGejJQYktEY29KMldZRWxBR2lIYXRrVWJiNk12clBWQktMUGdtdXpzb3ZiUDlrNTdjaldBdUlkeEtnb1NkYlJfMDdOTVAyME9saWMwUk5mOTJqSXdiUGs5UDk0N0hTOE9kZGRUSUt1ZThVdkc4VktvRWpzcTN4NEE?oc=5",
+   "date": "Fri, 25 Dec 2026 22:09:10 GMT",
+   "vu_le": "2026-12-25T22:10:40.088810+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 25, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWS1CMFVTaVdhNmpndnRvZjdmQkJJTC1yQm9CaEdaX2d5Zm5sYWM1ejJJRGZremdQSFdYUnRJRDhkSHNJM05aLTI4OEEwU0tvVDQ5MVNHcnU1SVBKSWFkNXhhcDBMbG41aFh4Z2tkVEhQdGdhT0lGS3pkRFBib2lyeGxfdlpBNWZ6Vk1ieWVyOTVhcFlENjhnV3RLUldVQlR0U1g5b3NCVDdpdUxSMnc?oc=5",
+   "date": "Fri, 25 Dec 2026 22:03:10 GMT",
+   "vu_le": "2026-12-25T22:10:40.088810+00:00"
+  },
   {
    "sujet": "Défense, énergie, matières premières",
    "titre": "Defense Stocks 2027: Rally Over or Second Wave? - AktienCheck.de",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTi02aHlobzRpS2Q5SWRKekRucDFFQjNfRkxGMkZySUMyM0hGQmR4eWV0VS0wdVJaUUJBZ3NOWjZQdGI0R1NNV3RtQjBiczJ4ZnplU0prajRUZzNYRnBacm9FRERuQTFwYm14TnpfWFUtYmZJZTlpeC1JUjVXTzFPSkUxOHNLU3NxbzdUU2FvTHd5bjFQNmxYbG1JaFgwUmcwS3pVQVUzWQ?oc=5",
    "date": "Fri, 25 Dec 2026 04:05:00 GMT",
    "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "3 Software Stocks Built for Rising Cybersecurity Spending in Banking - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZWl6c1MtSnFwLUxkM2Z5Y21URGFYZHRDdTQycHcyNzlDbktKWlktQkRHdnBIMWRjVjVFOVNTSW43NWFKdmhQUko1SE11dERrdEVkcTNNNWZxUDBVS2hCVEtCNjVSVFkxZnlVdW04NXY4TWhpTXNadzNoSC1Cejh2MUVBbjhHVlByODVlZVNhSk9qazNtRmFHMUYyUVlpQ0gySllSNHNsckxnc1ctTkVZZWVIR21tMEtTZm5MT2ZFTkpSU2Y4Yll6SDRqQjdlekJIVjVhbEJIOUZKaVliWmU4b00zazFjNUnSAewBQVVfeXFMUHFXZVJwWklIYlFDQUNaT2lLU3ZEVGJYMVdlaTJOamMtVEg3b184R0p6M0ctdWdZRnBDZ21xTU9Cb21zeG5vb0RBZTNOR2xWaTlHdVhxWUppOGpxa2w4Q0VjQWJuSlh3VTdhYlh3NkZHVHRHSHFyMGZINTN6Vi1uUk5LY3RiY0dDYUpaOTR2MVZCY3BENUdFOGlIWWgzQmR4NzlvT29aeW1qbFFOaDRDWnZkVVIzWWdXbjFqMWFRY1Z4aVBwOFdiODJIZlJrMXk4M1hHVTJWT0pyRHBiUGxvb3VUSXc0OWs3RDk4VVM?oc=5",
-   "date": "Thu, 24 Dec 2026 20:16:40 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Is Now the Time to Buy MercadoLibre Stock? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xTmQxb3QyTXI3VldRVDkwZmZrM21KLUhjV1ZGM0JSRS1BVVlNQTZVLVZFZmlEQ09mN21Dck13a1pzdFpBZk93Mm1Idng5T0sxSWJhdV9tLXl4V0pPdXhiV04zZEhYX3JUUFhadlZwNmc?oc=5",
-   "date": "Thu, 24 Dec 2026 17:46:00 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Park Aerospace: The Big Pullback Offers A Long-Term Buying Opportunity (NYSE:PKE) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSUZNUDlGZENLS283Umk2SzR6YUdlU3E2NC1jVEtVclJUanVDbGlGbEZPU1N3QzV1OVFvSjBOejlZVkd4Nms1eFc3dEotQ3lRZXJBNTBuNmdrSWV0bnlWa1BMamY1M3hHV19kQ1BzUmlwVDBxV2FTN0ViRldPNmplMVk3cEdYV2VubjNMT0QyV2JsdGlIeUYyTUZNWkVZSDF2YnZFN29kckQ3SGdMLUow?oc=5",
-   "date": "Thu, 24 Dec 2026 17:05:10 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 25, 2026 at 7am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQXZfT2pLdUZUZ2JVWl9NUU5pVTlFZ2JkaW91clZYNkJvbUlUT0VScE1hN3dEQUUyVXZJaGEyMGJiNDBjYzlQb1NhaU5HbTZjVjdfaDJ2M25QQy03MllPdDh6NFpTNmdyY01fZ25lcGg5YUZFRFdsdzBJNTlNYXBSUFFNanNuRExVTU9QUDJRaWhqX2Z4Szc0cWdEMHRVc0N2Z252QnptQlhMdGhnTVE?oc=5",
-   "date": "Fri, 25 Dec 2026 11:04:43 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 25, 2026 at 7am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclFIQW56enhDRnR2OGZjZWFvRktuaGtfX21OV3BRY0ZacFB3ZXlUN1NjZ1FZSlZIcHJpWUg3amY1QWx0OTcxYmh4cHEzS0pyUDA2cHhGODBEbFZHZTZEbVNOSzcwaEM2SGtYZHVQR0ZaUGtJY0FROHBheXZXZ25FeGJmWm9UUjY0aVVZVkJjZU9PdzFvRDRKR1VBeGl4WEtuem8xNTRGMElnQ3Jpbnc?oc=5",
-   "date": "Fri, 25 Dec 2026 11:04:43 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le marché américain du crédit privé aborde 2027 avec des signaux contradictoires - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZnZpUi12dlQ0a2lkWDNLYlRQdnppSW1aMGs2SHlqX1RDMlMyS01id1FERmd1bzk0N1pXSFhjdm80OWJVSlVfWXBIYmktUG1TcDlSSmRNTGh6RzB2djVwVWtvaTlLSVJxc3hNSmlyYzJQNGtmR3JkNXE4OGc2NHl6OEdNaU1Ecm1jZ1lnUlVmYXVLTG9rUlhKWjBoNE03akJrVlRNdzlMb2hYRmF0emNVZUN1ZVlReldGRVFhOTNUMzhiOG5lUDFUVkM4bWlUZw?oc=5",
-   "date": "Fri, 25 Dec 2026 09:38:00 GMT",
-   "vu_le": "2026-12-25T10:50:39.152482+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Zone euro : la confiance des consommateurs progresse pour le deuxième mois consécutif - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUUgtblJNSF9BckRONmFfTmZvQURGdS1ydHg4WlNzZ2h6MWRORDlad0VBQ3VPTUlLS2ZVQkttaE9GVE1oNklrOWRNZlU0T3R6akl5blVKelV0VmFlcnBoNDNpbnhtZUVUcVY5b2lFcVAzWnNwbFljRzVTRTA3TGFac1ZEcTdvTmhTQkxKR1JVMzVyd0lIZGNETlNYU2xjQkZHeFhkYVc1Z3F0OV80TWpxWFU0djZYdDF2cjhDTThZYThaOUc0WHdYQW40VVJ2Tl9yalQ5d1JxdHZnOGNXME9HZA?oc=5",
-   "date": "Thu, 24 Dec 2026 15:00:00 GMT",
-   "vu_le": "2026-12-25T10:50:39.152482+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
-   "date": "Fri, 25 Dec 2026 09:03:58 GMT",
-   "vu_le": "2026-12-25T10:40:54.107850+00:00"
   }
  ],
  "erreurs": []
