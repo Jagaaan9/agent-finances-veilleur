@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T19:00:57.435163+00:00",
+ "mis_a_jour": "2026-12-25T19:10:40.437549+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46274.38,
+   "prix": 46261.1,
    "devise": "EUR",
-   "jour_pct": 0.55,
-   "mois_pct": -15.06,
-   "volume": 97.52694563,
+   "jour_pct": 0.53,
+   "mois_pct": -15.08,
+   "volume": 97.68372818,
    "volume_relatif": 0.46,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,76 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Forget Anthropic: Broadcom Has More Riding on the METR Audit. Here’s Stephanie Link’s $60 Billion Number - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZi1RVUlzdDFpNEVyOHdhMUNFeGdxQTIzcnFsOHdaZzl5MEtRS0o5Wm40dFc3dWhCXy1MSGRMRjNpV1ppVWZYUkxMcy1HemVyRW9Jb192em56OW04bW5xTjhXM0hzMk5nR1EwSklZNm51YlVMV0xiMk44WEtGYy1GUmxCeFY0TFhvQ256Z0p6anFwaWJESkVsdm1NZjNoOUo3OEhzbm1Oa0liMEp4VUUtNm83RjlmbWpXN0hkUDdJbUJXamNqZW5j?oc=5",
+   "date": "Thu, 24 Dec 2026 22:45:32 GMT",
+   "vu_le": "2026-12-25T19:10:40.437549+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYzRmdnQwTS1ySS1VSnk4aTI0SlVPM2hwdFBIR0k1YVNjZ2VSMy1EaWx5SVE4UWFfZXA1bkxGSWc5ZUE4T2NCTVpPdExNbUNteHJZUkdEOGp1YkEzTjFHazdzb0pvYjRvLUl3eHd5cVVYR1ZUQjlWcEpaOHk2VV9Wb3lCXzVHTWNOMEVaN20wQ09nOVNtX2ZWSmNITEM4QVpJREcxUER1TDlWV1dMSnU5d016dERRZl9qanN3MlFNNEc1aG5PWF9qNXNmWm51d1JLMVZpbmliMllDem9qVl9mWHpUeEFFWXpHMXdv?oc=5",
+   "date": "Fri, 25 Dec 2026 09:59:46 GMT",
+   "vu_le": "2026-12-25T19:10:40.437549+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Prévision EUR/USD janvier 2027 : Fed, puis BCE 8 jours après - Admirals",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGFjUkNwNHYtMXJhWWVqaVdDR21JNXhuc200Tklwa2dvRENlSVQ1MVQyQjhvWmNkXzBxZ2F5VXNrLXRDZGx3ZGFlRmN0aEJRcXBPNGtNbTIyY1RxdWoyc1YxTGRmcG5ZWGNJendndTdBbngyU0pRSFJIYmMySnhCVk9rTmtkVXVQVXlUN1FQXzhzQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 18:08:25 GMT",
+   "vu_le": "2026-12-25T19:10:40.437549+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Repair and insurance obstacles challenge Chinese EV makers overseas - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTm10RVBpcC1HUTNfbEZObDhMdEtUWG5FdE81LU5nMWNmM3JVVzFvVW9XSUR0aHRiRjZZMUVlcVlFU1B3TWpZX1B4U0NIdGJxdGtOQlpKMzQ2VEdJQk9rdzhzZXRVMlJ5SUpjc05rWU9ZVDFxMzN5Q2ZqdlpYTHNidG16Z1BIenRONzRLcWFRVDZ0N0FyY3MzVzR3MjJFcWtucWpVenEweXNIWGM2cnQ1MjZ0TXVBOUFPcGxGLVhCTXVNV1pGLUdB0gHHAUFVX3lxTE5ObXRFUGlwLUdRM19sRk5sOEx0S1RYbkV0TzUtTmcxY2YzclVXMW9Vb1dJRHRodGJGNlkxRWVxWUVTUHdNallfUHhTQ0h0YnF0a05CWkozNDZUR0lCT2t3OHNldFUyUnlJSmNzTmtZT1lUMXEzM3lDZmp2WlhMc2J0bXpnUEh6dE43NEtxYVFUNnQ3QXJjczNXNHcyMkVxa25xalV6cTB5c0hYYzZydDUyNnRNdUE5QU9wbEYtWEJNdU1XWkYtR0E?oc=5",
+   "date": "Fri, 25 Dec 2026 08:00:11 GMT",
+   "vu_le": "2026-12-25T19:10:40.437549+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The 3 Best Stocks to Buy Before the New Year - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcXJwYVNiRVpiT1pwTEpCalFQUnZKdWhveVkwWFNkdHJTbGJNdVl6ZkUzS1dvMUJ4YmxEWlh6dC1sZnc5R1lpcGJmYWZEblhDOERqRy1vdkpjc2ZvUzhlcjNmcmFGWU1OdEJsX2RLNG9sQnhNX0t3V3JnRG45OGVyVG55V2dBTGlZT19qMWFTQWxGN3E2MlU1ZU1rMUFsUVlrVjMtbFR1cmNwNllFUVE3N2JZWEZMQms2TnlYbTkybDU?oc=5",
+   "date": "Fri, 25 Dec 2026 19:05:33 GMT",
+   "vu_le": "2026-12-25T19:10:40.437549+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Midcap defense stocks: valuations and outlook for 2027 By Investing.com - Investing.com Nigeria",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGNWalZ3UUVMSm9PdDR3UkVQcTlWQUhrWS1RS2M4YUUzMEl5RDVNdDNUeFNWckRBMzFMU0JySVpHVm5oNUowaFJVYUkxT29VN3dCTTVoNHlBb0dhNXVnc3JhMm1sWFp2TDVGalE2UmQ1b1B0SUtxR1V4azdXUVh3M2oyTmNiNDBtNE5PVkRSdzBYcklnTHVfMkhTd0xMYnV6eWhHYTZnanlBakxFUHlsbThOSkU?oc=5",
+   "date": "Thu, 24 Dec 2026 19:53:40 GMT",
+   "vu_le": "2026-12-25T19:10:40.437549+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSUhFNzlJYlE2TVhpNGtzbXNLZGUzYnE1Nkw4bE42NmwxWnE4ZlRndjNkTHp4bGZNbHp2aXRvVEc2REh6eFA4TEtpX3pLOUhpN2tDeHhtam4wX193dHFtSkNtaWJxcTBuVXBVYnhNMkVCYWRHR1IwVEpfcUtCSzhXNmUtY1FMZ1RyZEdITGZpbk9XMHRWcENpalUxTklxUkJXLU5GdGE0dHB0ZTgwcVIyWlJBWUNLMk1uNkVROFN2S2ZwVU9TRUs3U1E4dkI5QnM?oc=5",
+   "date": "Fri, 25 Dec 2026 14:26:15 GMT",
+   "vu_le": "2026-12-25T19:10:40.437549+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlR1amdNMndjYl9icXUwbXVVSllDczRTZ0JsR3hMN2h0RV9NOVpvellGYm9BbUdPbTNyZDZQZ3VVa3hkV19uLWpkbDRSTTQ2dl9sWWJPeVhyTEJvOHJlcW9KWjAxekttV2pWVW01TzFqam1CaWpJcWRSWTNSeDNCVkJDLWlRMThrWnVCeDR1dVFZeWYwTklXdHQzRmc0T1VoMngyek5TWGFyWGhpSlE?oc=5",
+   "date": "Fri, 25 Dec 2026 18:04:29 GMT",
+   "vu_le": "2026-12-25T19:10:40.437549+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack - The Block",
+   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOd2p4UjhHZUNRU0dqaHRQb3ZqZHRQcVpkTnNjRnVmMkJ1RWRQaDV5ZGp1V19WakJXOGJCVV8wcE1DeGpuVGNQTWFkUC1acG9PY082Ykw4WjhjQ04xSXljay1MUlRoOFZSeENWQWxUMDVWenpRVVFOMDFkT2xEanI5SVpTY0ZCd19fSVZwWXpFNEItX2JrUGFSMlVrVVB6TGpvallfQkF4LW5PdkExTEUyV1B4aFFRODI3X2JMSjRKZzY5SV9uMHpFYzk1SDNoYXFublZyZzZ3VkpIcFk0cVJ2TG1zcWhUSWZMM19EbnhPQ1NqREZucExfdy1nWUtuazI0SEZSb1V2amJUcDZraF83VmxtOGF1UzA?oc=5",
+   "date": "Fri, 25 Dec 2026 19:01:00 GMT",
+   "vu_le": "2026-12-25T19:10:40.437549+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 25, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDhSdjVSZGVkOTI0dkJMUEdMU3VmekxlM09NTFpfd0pMeUcyLVlpWGtVWTBXOG1PRUJ0WW10dnNhU0I3Um1lZHpQYndTTVhwZmVBZ2p1bkhleHZsVS1qNmpXdWs2bnMyZjdnYkNuY3dIcE9xdHVwWUZJUDNQalUxeFlHbkg3LWVEQ0dmUDVWWnl1d3ZKVE1Qcm9RdkFjZzB1MG5QcHhqcXllWU1ZZnc?oc=5",
+   "date": "Fri, 25 Dec 2026 19:02:42 GMT",
+   "vu_le": "2026-12-25T19:10:40.437549+00:00"
+  },
+  {
    "sujet": "Rachats et fusions",
    "titre": "Ares agrees $11-a-unit XPLR acquisition and wider recapitalisation - London Daily News",
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0RYRTJPRWUxLXA1RHhQbzlsaE1FdVBZbmJROGt6cTJCYkFSUjh5YzE1X2dsLWpGUnRaUE56VVBLd09OeGRNZFJndnNaSDRPQ1I0SUt5VmtqR0lIb1F1c1dLdmFodWRWTFo5Qk1ZbjRNSnM0QWxtMDNkaU9Ec25STExLU2NkbUtmOU9PR3dTdVlEYmNKY2QyNF9zSQ?oc=5",
@@ -6355,82 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaS1EWjlPUURHVTM5YWY5c0hFd251X0l1OEhYZW5ZSUxGOEJwWDE2QkJYWU1oZlhIanhmdUQ0UzVydWxoTGxqUEVKeEdzekJvdjZQSzI2dUc0N0NwaWczd19qYTZkS2ZBV3p0YWp1aHg3a2N3M0VybVcxcF8wSzlZWXd5Wk9NVHc0VWJSNTluTGd4WUZZaEZDYTlCRVNxRmcz?oc=5",
    "date": "Thu, 24 Dec 2026 11:30:16 GMT",
    "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Is Applied Aerospace & Defense (AADX) Stock Fully Priced After Its 54% Fall? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVWx5Z05xX29NRHJ3ako0U0ZuLUU1bWU0TVZUMkRqQTRTaTdkQXJDaU1OTUdtYTQ5UXJhVlBZY1JLNzkwZ05XT2NYbUM5Q3Fwb3FIX3ZTMlprckF4OGVYT1NKYVZOQ2ZjQzdWMmRsUGt4NnlLWEhoY0RYeDdUVEgwVVVNQXhxMzVBLTFpR3pDYm5Ib19KMk0xMGd1c0U1b2ZyWGNGTjlXRHJNWkNScllOWjZNYWlUQmRYV25NUW90VDdFUU1jX2ZINnB4azNfQ0FKdmp1M3lIREwtOGpmaXBGTtIB5gFBVV95cUxPa3hCOEZFVXppUXVnUVR4NFJZem5SSDFXcUxJZEFZSW5fVWNYRjVUVzFlVDN0Wmo0TzJxY2xMSGphWHBOZHhxS2hzeERLU2gtQ0g5MzFFXzZ2dG4zY3J3RUR3cUMwNk9qbXRoaDVoUThaNWgxTDI3WWhyWGtVR3ZIMmZYMFY0cG1YOVJiZV9WN18zMi1LMzNLb0VRc3NsbUk3b2RaYm5hb1BoZTFaTVBpMUpqMDZ3d2lBZ2hKeHowbUxTYWFxQmNNaUxLZUYyUEozUW1kamNfMzBXaDlMQmdGdk5ZSzBTZw?oc=5",
-   "date": "Thu, 24 Dec 2026 11:11:17 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Swan Defence shares jump 5% on securing order worth up to ₹1,500 crore from Norwegian firm Wilson ASA - Upstox",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSmd5NEN5UmFnRGJSVlRNblRWaWVtU2M5RWVPSmY2SVBoR0pVRVZoaVk0RzBxc3hqdHQ4Ukg2R0hjXzUteHpSUV9sQjBhWmlIMXJ6bmY1NlhpRmZGR3VFSG9NdzAwcU9EcjZoTlRqTU1USVpoUS1QenF1aVpEQU1sMXVLRENVOS1RSGxSdlkzZlY3cWJHUWt4VWlVNm9VQ01mOTJvUkNuWUlreUJRLV80bFhkNDRrRXJKUEs2RF9DanRxMWh4Ylhqcy1CN0dyeGZmYmJKMi1zalZJOWNuZ3gzZGhSMkhwVVRfdE53cVRETQ?oc=5",
-   "date": "Thu, 24 Dec 2026 09:56:57 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "What Did Howmet Do That RTX Stock Did Not? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVDdkaENrXzZRaFkzM3U2dzgxZlN6SHl6OGZoY0dYRm9hZ2NqUVpTX0RoemlrZGJqMTN0ak1kNWJyTENzc200YmdPQXJ3VWRXeGRvX29MSTVTVDZ2VkloQTJ2MzgzQjg0eWdOWnN3dVlBcU40V3Z3NF90NWt0Z3RRQWd4TEJrNDJWZ1ZvY05PZWc2U00?oc=5",
-   "date": "Thu, 24 Dec 2026 18:05:04 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Who Is the Richest Person in Crypto? The Answer Depends on Who's Counting - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOXFZWFBwTWJNSkh1WWhRbnRoRkFlWi15bE5BQ05zTkpjSjRSdHQ1MFd2UlE2VWJSUlJwa1BfVEJJdjgzZ19CXzhoOGU0RE8wNlk5VjhxQ2k5TW1lS251UmkxLXpWT1ptMmhzeWtrc1RObkVjY2tXVFMyVmNTSlJDN3M1TlYzMFQ1OGJiemlKNU9ISzFaWC1SQjR0cWhhcmVMNUpr?oc=5",
-   "date": "Fri, 25 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic : les 3 000 milliards de dollars en ligne de mire ? - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY0JXN1MwcVc3dEJYdWxLX25pMjZtNHJsTTM0QWpBUE1jZS1Pb0tFeG8wbktsOV9KZjBiS0Z2bEhJMFlQYnZubjdxdXlaYW5OOGs0RENqMHdYU3FIaWswYWUxTDJSbU02WUlMQ0t0bUF2QTNLZUdHT0swUWtVcktrZkhtQjhydkYwTl90N3NMR2prRUd0MmdzSWZ1d00wdkhnWVM3RVotNFRrWEhjcUJ5LXhuZ2g2TlU?oc=5",
-   "date": "Fri, 25 Dec 2026 09:03:00 GMT",
-   "vu_le": "2026-12-25T09:10:39.800757+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Trump Plans to Sign Bill Tightening AI Chip Controls; Chinese Stocks Fall 2.2% for Worst Week in Nearly Two Months - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpRUp2ZHlOb1c5YURxSmRneFlpZ29QRmR3amYzbU1hUWxKRjNfc2pHNTd3Rm5ncGxnMDljT2lQSDRJbHRVeVFUV1pmNWlpUVBKa1VDV2NkcGN5MEN5akVsb09zZHBPR296aERWVVAtaUxHQjhNSlE?oc=5",
-   "date": "Fri, 25 Dec 2026 08:25:00 GMT",
-   "vu_le": "2026-12-25T09:10:39.800757+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump set to sign bill seeking AI chip curbs on China: What we know - Al Jazeera",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
-   "date": "Fri, 25 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-25T09:10:39.800757+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "NVIDIA Corporation (NVD.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uTU1JTGN0bkExOC1KZWRrRy0wNmFLOWZFdE9jUElKbVZtTWdwR0tYVmttWXFkZnA1a3pWSF9VNUZpS2xTNk9aaUJnOUpvRVRFckhF?oc=5",
-   "date": "Fri, 25 Dec 2026 06:38:41 GMT",
-   "vu_le": "2026-12-25T09:10:39.800757+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "ZEC Surges 15% to Lead Crypto as Santa Rally Sparks Short Squeeze; Anthropic Tops $160 to Hit Record High - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcVNHMWlBOEVmSDNfcElyUDVZYU5VcWtQTzRPQndabXJkaXBDTzc5VG9pclczS2h1RktzN2p4cDNELTBidGlreUktUk9EeV80THhTX01YcEowNjc0Q2dQd0FaZkluemlMb0s5Ty1xN3dWVFhoT0pfNGprVDFlSmNZYVBEQjlaUEdxSWxvak1XOWRPeTkzUlNmal84TjFXNDhhdnJTTTBXVVpnV2Uza29KU19sSVl5RzZUWDlBY0VSNkZjemctTmwzMU9nMUlGajZRSFgxUkZjLW1aektqdUlEM1BfcFJNSnZEWW9tQmQ5bjZmVEl3M2c?oc=5",
-   "date": "Fri, 25 Dec 2026 08:25:39 GMT",
-   "vu_le": "2026-12-25T09:10:39.800757+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Beijing Saimo Technology Co., Ltd. Class H Market Cap – HKEX:2571 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11R2hrMjI3R3lpYjBLenJsdWFURlVRZXlJbWdUMUwtdWtwQVU5NkZGcXByc3VnMlc1enFqajdoa041NEFEMC1CelZTWVo2UEJiUW9SZ0V1U0ZaVzFYY01YMkRWNVREay1xSDg3Q09GNHJVcmc3SVFF?oc=5",
-   "date": "Thu, 24 Dec 2026 14:25:38 GMT",
-   "vu_le": "2026-12-25T09:00:38.811391+00:00"
   }
  ],
- "erreurs": [
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
