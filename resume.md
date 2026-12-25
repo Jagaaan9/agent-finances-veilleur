@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46208.49 EUR, jour 0.41 %, mois -15.18 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46238 EUR, jour 0.48 %, mois -15.13 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Motley Fool
+- [Marchés mondiaux] Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027 - BeInCrypto
+- [Bourse de Paris et Europe] CAC 40 bloqué et trêve de fin d’année : Comment se positionner avant le rebond ? - Bourse Direct
+- [Chine et Asie] China’s stocks log worst week in 2 months on tighter US chip curbs - Free Malaysia Today
+- [Rachats et fusions] Galaxy Digital stock faces USD 100 million BitGo judgment - AD HOC NEWS
+- [Crypto] XRP price at Dec 26, 2026 at 5pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 26, 2026 at 5pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 25, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Zhitong Analysis of Stock Connect Holdings in Hong Kong | December 25 - 富途牛牛
 - [Anthropic] 3 Winning AI Stocks to Double Up On for 2027 - The Globe and Mail
 - [Intelligence artificielle] Trump says he will sign bill curbing China's access to US AI chips - Euronews.com
@@ -450,13 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips - The New York Times
 - [Rachats et fusions] Spanish PE firm Senda launches defence rollup with Aicox stake and €250M fund - Dealroom
 - [Pays émergents] Sebi's certification reset gives SIF distribution a boost, enrolments rise - Business Standard
-- [Marchés mondiaux] Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Yahoo Finance
-- [Bourse de Paris et Europe] La pression acheteuse s’intensifie sous la borne haute du triangle - Bourse Direct
-- [Chine et Asie] Bitcoin taps $50K for first time in 2 weeks as Santa rally holds - Cryptonews.net
-- [Pays émergents] India's premium over emerging-market peers widens despite valuation dip - Business Standard
-- [Pays émergents] Think Emerging Markets Is Just Asia? Think Again - Seeking Alpha
-- [Défense, énergie, matières premières] Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto? - TIKR.com
-- [Crypto] Bitcoin taps $50K, but Glassnode warns the market bottom may not be in - TradingView
-- [Crypto] Fidelity’s Jurrien Timmer Says Bitcoin Is Missing Two Tailwinds. What Are They? - 24/7 Wall St.
-
-Sources indisponibles ce passage : 1 (exemple : actu Rachats et fusions: HTTP Error 429: Too Many Requests)

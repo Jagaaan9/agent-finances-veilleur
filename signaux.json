@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T21:00:45.096698+00:00",
+ "mis_a_jour": "2026-12-25T21:10:40.282028+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46208.49,
+   "prix": 46238,
    "devise": "EUR",
-   "jour_pct": 0.41,
-   "mois_pct": -15.18,
-   "volume": 101.36247966,
-   "volume_relatif": 0.48,
+   "jour_pct": 0.48,
+   "mois_pct": -15.13,
+   "volume": 102.12553856,
+   "volume_relatif": 0.49,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYVJ0ZU0xMlMwUl9mSWtiWkpGcndiUDFhektaYkVOUGI4UVZmZEtheDdWUkxCQUdmYmhjaVFNVDVfb29LWjZFSE1XRlVnM3dzNFJwczIwalZzWDJ3UXVRdWx3UDlPX3lSOF9Eai1VVjJ2ZmpvVlhrZHNFeG5TRWlSdzlLdC02NUk1X28zS2c4dUdmYXBtNHJWNjFsMkIwczdrZ3lYTWkxM1Izb0xDZUh6TkI1TzhmeGdxSVU3d0NoRF9rWG1Tc1MzdFlWOGQxTW5vaWtlaEZGaw?oc=5",
+   "date": "Fri, 25 Dec 2026 20:39:02 GMT",
+   "vu_le": "2026-12-25T21:10:40.282028+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027 - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpUVRoOGl1NTh1RjVDbnUzdEtGUWFyX01qZ19wcGlJLU1FYTNTSE1DZmwwbTVFX1JJWFJOa1pYUFA1SUtxMTRfOUdyc2VlVVBkOExOUWJmVkVlRkFlS21USmJrUnVCUmRIVmp2T3FNSllxY0lWbU8wdk1LekdrZw?oc=5",
+   "date": "Fri, 25 Dec 2026 16:32:57 GMT",
+   "vu_le": "2026-12-25T21:10:40.282028+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC 40 bloqué et trêve de fin d’année : Comment se positionner avant le rebond ? - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOaTdsVUtFeURsZEJWZ19wUXpqUU5wbjZCdm9mT1FFREwxOWdtcWgtOFdUSF84a1REeGNiallKOUFGTVUyZ1cxRE9PdlRiWnd2SzNSUkx3OEx0S3U5MVRpVEJISFVDSHlzSVpwLWRIVDdaODYwb3FYSzRyQjAydjQ3emttLTY5dXdNSF84cFJITVhMcEVMU2EwaFJJQThScmhOaEpXNGFTblVEcWpTdk9fSldFSHBvNXpXWURwZ1lOZUU2N3N6dUYtQWx2V1Vub1NXdTV5Nkg1OHNGVS1iSElLZ3FqLVJmRVJqdjlGcndJZEhMcFdpc3NhcjVzLVo4RnIwWjlhWVpHdDJIMXlFbGhlZ29FdXl6RGNEUk9nWW55Nld1R2EtRFE?oc=5",
+   "date": "Thu, 24 Dec 2026 22:35:00 GMT",
+   "vu_le": "2026-12-25T21:10:40.282028+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China’s stocks log worst week in 2 months on tighter US chip curbs - Free Malaysia Today",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUTE1RndLTjVCSkkyaTFZUnBWRVQ0LThzQU5nY2N2VF8tdXRESnVwaVJlc0tjVTJMa2JBV1NlYkNTZkl6MGpad1IzTVY1YlBja0R5U1E1dU1GZmlWNlNlUkFUWjVNbUZSRkFzYXdkQ0ZndmY0YXFHNVFFd1p5Y1BMRjZzNGU5S0d3SWNHNU5tRHdab2RhTno2VVFfZkdjcEpMWTh2YXl3WEVyLXNXNGctaldnN1MtXzJvaGdxaUNTLWYxcVJUTUVJNw?oc=5",
+   "date": "Fri, 25 Dec 2026 07:46:45 GMT",
+   "vu_le": "2026-12-25T21:10:40.282028+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Galaxy Digital stock faces USD 100 million BitGo judgment - AD HOC NEWS",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQzNwelMwTUdBeVdUNDZMYnN4SHg3Q0VPWllaeXdmTXliNDZtcjNJbUZPNjFLVi11SUpDQWZDNGl0M0dvZktSQ2tjcUxrOU5lOUJzWkR4Tkl3ZDBTN2Q2Y2N1Zy1UQS0tNm5NMWxETElBckZqNEZYX1VtNG9TVGQ4UHFxeDBIS1ppZGhGeGQ1TU5SWWRkSmlEdGFnTGJqWGZtQnB2VTlraGYyenVnZzlfNDIxQmhuc1JhS1dqVA?oc=5",
+   "date": "Fri, 25 Dec 2026 21:02:17 GMT",
+   "vu_le": "2026-12-25T21:10:40.282028+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 26, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmh1c2VqYTFuTjlMUVlNanM1MWwxLW5LZW04NE9RbGJ5Yl9PLUd5R3dISHRQZmp1TWNMaFVvOWdTM0JTOHBOenNRVFExcTBoa25TT2ZCMVhseHhDZl9HZ3QtTVVfS0FfYzR4dVJPUWVLR1oxN2xEZlJCUG1KcXg4TnFfbU1sY3ozNDNYaXY0LVdVOTd2QjJ6MXM1dC1VbzlncFM5LWFEMVpSVVlIR1E?oc=5",
+   "date": "Fri, 25 Dec 2026 21:03:03 GMT",
+   "vu_le": "2026-12-25T21:10:40.282028+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 26, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON2ROUkJuZ0xiY3IyZ2l3ZEs3ZkpIajNtNkYzWVloTkRRMk9HNzFfT2VXdlk0R1BHUGs4bnV3QkVvRjF4RnFSdXFId29VQXYybXE5SGhJS2s0MzB3eDZqcUNlOXRzRWpTOEh3VkxmMHJRa0pqa0pmNDRBVmk3UVlfSG9sLXViaHVNMWZtSUxndUUxOWFOZElNY3pvUENHdEtISHp5ZWk2d0NwN0JXdElGZjFBRWo?oc=5",
+   "date": "Fri, 25 Dec 2026 21:03:03 GMT",
+   "vu_le": "2026-12-25T21:10:40.282028+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 25, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXhGTW5nZHk3RVprWDRsZElGQ3l6cmZPN1BWRkxyaE9LOXFNUjkydEpNcWpHd2FpVnc2Y1VUMGlUQ2xUVEQ4cmIxeTI4a3FPVkVwZmJsRkxsaGpMOG83a3VRVW1MUHRzaE1EeTVjVUlHdGdmQWFvNDlFZlhxY3hNZG5kUHZRWDZiRzMwQmRxMndVY0plRkc0YndkN3JLV1Rval9kV2JOcVZ4Y2htRzRhcXdTZDZ5dw?oc=5",
+   "date": "Fri, 25 Dec 2026 15:00:00 GMT",
+   "vu_le": "2026-12-25T21:10:40.282028+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Zhitong Analysis of Stock Connect Holdings in Hong Kong | December 25 - 富途牛牛",
@@ -6369,65 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWE5U0c5UkFzXzdOVUx1OFZTX0RCN2o4d3M0WWxJZUNLS01zNjBDQnBuWUExX0FNaXVoZEhNUDRaeUVjYnkwTU04NGZxTXcwMEhCREd5aE5wcUtlS1hpUHdWUXNETXN5YXptOU9tMVlwbGJQd3hZc0NIQnBtb01PaC0tcVRLbFM2UHFFeGp3U1NUSGFR?oc=5",
    "date": "Fri, 25 Dec 2026 09:43:01 GMT",
    "vu_le": "2026-12-25T10:20:41.819480+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Only 2.3% of Moved Dormant Bitcoin Reached Known Exchange Wallets - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUFZ3RzhDNmJPZktramU0TDFUTEtxMklaVEhxVzl6aEl1d3RCV2ljYmh4OWlGelYwbGxOYTZ5ajZDS3d3WFktWjB4emFoSFRUMXNmWEt3TlJaWU12WEtCVTYzS3dTUFZldHVtSjdWaVphREtxa0RxSXVpUjFEdnduc19taGRKcHk2Qy1fR0FQSnQtSzJiVlE?oc=5",
-   "date": "Fri, 25 Dec 2026 10:01:58 GMT",
-   "vu_le": "2026-12-25T10:20:41.819480+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI contre Anthropic en 2026 : la course à l’IA a changé, qui a pris l’avantage ? - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeENIQldINHowSmV2c2p4MUlvQTZsSGI3YTVtN1dwOUx6c1B2aEhRZGRpa3V4cEh2VlZVdmhwQ2hmMGNxQ2JHMUl5b3JuRDFXYnhjbzlGRXBLNHZWR3RpdER5NUxBV3RseXV0MjdjU2hIeVFCcG1ISnhoX20wNXNBYWNudXd1V3d1MlBLVkN5SW44S1BDcUcxeG13a21oajNrQ2t5TVdwc2VrMzBYNmNiUFpaMVFVenJ4ZGtQNkN5dw?oc=5",
-   "date": "Fri, 25 Dec 2026 10:01:00 GMT",
-   "vu_le": "2026-12-25T10:10:42.209626+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Why is XPLR Infrastructure stock surging today? - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTGltTDhvcTd6UkE2ZURNZ0Q3eWUtNWI4djhtZFJYUXlwZGFvRG5IQV9TMFI3eXlXMVNsZk92Z1p5Wk1CYWJWX3VZUUUwc0RJQjNrd3JyTXJNRGY3WkJvSGkzYzlfR2pFMzRNekFLM2lTSk5vRDNjLXRDXzIzamh6V2RVVm1peURFTjZZSS14QXRNWFJYakkxemdYYVppcnZ6WnEzYVpmSGpPWW9z?oc=5",
-   "date": "Thu, 24 Dec 2026 14:16:56 GMT",
-   "vu_le": "2026-12-25T10:10:42.209626+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "NetApp Q1FY27 Results: Revenue up 30% YoY to $2.03 billion - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONzgzamNSd042Vk51RGZtN1RwUFQwUTRjcndwbnhzb0NVSnRneUlFV3F5U1FVOXFaR0x0d2ZYdDRBRC1MSmZwNVJCdGFhX0ZtbXFrdktUNHF3bnpsYmhJZ1RuVlI5aXV1SUsxbjRuVHM3RlAxdDRuVFhncFNCUWxDRzRDRXF2dEhkTlYtLXhaaDhBVnJWb1dOdTJRalF1QVAzeTZPQVU4ZHlxdXpQWVE?oc=5",
-   "date": "Thu, 24 Dec 2026 23:34:44 GMT",
-   "vu_le": "2026-12-25T10:10:42.209626+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Trade Alert: President of Commercial Solutions Of IQVIA Holdings Alistair Grenfell Has Sold Stock - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQVI3d1VUX0lKSkxGN0U2aERHZ1RhUkxRb0tfNE1UV3ZteUlZaVc2RTBDVVNZR1NTeHNaRm1oNnI4cXhNcnNqa3drbldLbmR6NDRIUUdvdXFsVjloSmFmdGpPcWFsYWdDRlVKeFFqMDFkLXdJMTl5eEdzWWlGOTVkcUlMbjBRbGFES1F1ZWVvTjlscmZEaUNfLXc4QWd2VVFpWUdfYWZ2R1dCNGlxYzRUYXV0ZGtwNkItblpOZkxwc0FWbkNpTlA5TFJFUWtfUXNTSHhLZFQ4aG5qbEVUcUHSAeMBQVVfeXFMT29xUnFqT3NjdEZibDdXLTktTURYQVlvb2FGTFRUaDhYYkg1MGFIa1gxUDREalBtUFA5VGhockdQeWtfU1FNRHliaTVLbGhJSUg2LVJDYXg4TkdlaUhmbjhqaDFTRTQxTVA5b0tsb3RXSVNIQVlIeVF1R2ZFd1FCU2RINktINzNTTGJKU0ZVbF9EVk0xRHd3RWFCXzhvcThLV1lRaWQzOVVXMUc0WW4yOGt1ZnlHaE5SQ3FRdDA0Ukh1RWtTZlVCY3AzU2x2LUUxMlBUOGVOTm45RlpVYmRTeWdOWkE?oc=5",
-   "date": "Fri, 25 Dec 2026 10:02:15 GMT",
-   "vu_le": "2026-12-25T10:10:42.209626+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points | The Business Guardian - newspaper - Magzter",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNemVsOHNEenVtbnRBek1EZEZ3NlpmbUJmS25ra3l6TXhRZ1Q3a0hySGRSdURGd1A4QlZ5dXJQWDlGTU1KbGxYWlVpLWxTMEZWU2ZjVDVrTUhMaDhZeXNHZWZVX1N6dVZ6c1hpeE5zMWRpNU5UVGxqRTRvTDFoSHdYNTYwVXM4Q1FyY0RyTVUzclh3Q2Q5U3RQQzhaZ3JITUpGRFlqYWRrdUo1enNGeXJobXM3eE1TWlNPajhOQnhfZlZraVBWUFEtb0otT0hSRHJ6WHlpbUJsZFE?oc=5",
-   "date": "Thu, 24 Dec 2026 22:30:20 GMT",
-   "vu_le": "2026-12-25T10:10:42.209626+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 25, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTmxSUWdzSllqeFdJYlpTdjlWeFNRaGpleEFvU0VHSjZNc1I2NEhVZldLeDg2RUVoc0ZpaDRqR2pmTExPN2REYzU2dmtRTFVDajB4RkVCYUdjX2U1djBlTUdoZnRmaEVKSWwxeDlTdWdxYU1xMmM0aTlkMldOS25IbVh0THFrNXd4eTRCUHdKUzZENGZ4U0w0TFFlZ2JxYVVOTXJKWTdZYkFPQXBuOEE?oc=5",
-   "date": "Fri, 25 Dec 2026 10:06:17 GMT",
-   "vu_le": "2026-12-25T10:10:42.209626+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Safran Signs $570 Million Aquisition For Engine-Parts Maker - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRi1QMm55UlRrRWF0eWlEZ2dVUnVBSUVHYzBEa1RWc2VScDh2VGxMN1JsN00zeXN5b1RqSlNoM21JUWJfeGNlYlBOUE1TZ0F1OWhsMDJwdHQ2akU0SU9meHZ4UU41WmJGR1pZTk5BMU5MNWpCSGtLVVNSUGtmY19QRnp2NFBMay1feHFCdE00M2RYbzhONm1uUllfcEpEcWstN1E?oc=5",
-   "date": "Fri, 25 Dec 2026 09:40:57 GMT",
-   "vu_le": "2026-12-25T10:00:42.774103+00:00"
   }
  ],
- "erreurs": [
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
