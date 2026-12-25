@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T08:40:38.438784+00:00",
+ "mis_a_jour": "2026-12-25T08:44:23.379571+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46529.69,
+   "prix": 46608.11,
    "devise": "EUR",
-   "jour_pct": 1.11,
-   "mois_pct": -14.59,
-   "volume": 35.78545362,
+   "jour_pct": 1.28,
+   "mois_pct": -14.45,
+   "volume": 35.96846676,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+   "date": "Fri, 25 Dec 2026 05:40:25 GMT",
+   "vu_le": "2026-12-25T08:44:23.379571+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asia Stocks Surge as Techs Enjoy Bounce - Baystreet.ca",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWUZnNHJRWTBKUFc2OFRWZmhDdkpOM3NKZGlYejdqMENCYXZlM0l4TGxvdWZ5cVY5b3pKOTZ5NXUwaDc2MEVITVhyUzFnVjhMUUE1Mm9wUzVMWVhhRzlybF80b1RIdF9BYmtYQ0dkNmpidlZIemNoNENES1VGTGE3c3RUOEtlZjE0QzQwZTRSNmM?oc=5",
+   "date": "Thu, 24 Dec 2026 12:02:53 GMT",
+   "vu_le": "2026-12-25T08:44:23.379571+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "President says he will sign AI chip export bill - KTVN",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaXNQUzYweHBBTmQwcF80Q2p2STR1cHVxSTRHRmFzb1BmNEhkY0VsaWxFWnJwYlNVOXFrcFFqS1BOZFpiRzkwMGRHS01BVTBEdEx4MmRZaEN0bk5OV3dGZWVzNVZwTVh6OXNITkRBSHRmSlVMcDhMamJhQXgtMDYzVDlkOUFHMTExQS1EQ2d4STZ0M2NIenVqbTlieE1EUUVVTVVlRGlUa1RRU1VGak5ZYUI0M28zR3NXV0FzajhzM0pwTE9MWi0xUFN4QQ?oc=5",
+   "date": "Fri, 25 Dec 2026 07:11:00 GMT",
+   "vu_le": "2026-12-25T08:44:23.379571+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Tokyo's $7bn India bet runs into rising rates - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQldaNnJJazNzYk9rVWhtRjJkWUg2TTNicGtiMmd4TUJfMHQxYkUxMkI5R0RPQ1BHUXVWX283Zm9pQ1RpSm5Edmt6SEhZREcwSG5qZmZlOWdfZS1yS3p6d0didkJIeDNaSndqMExpZlByRXdUdGdEQ0d4S1hfLXQxRnZwRTJsZ1hOOHVMdElPNmlXc291?oc=5",
+   "date": "Fri, 25 Dec 2026 03:06:00 GMT",
+   "vu_le": "2026-12-25T08:44:23.379571+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Nvidia Stock Forecast: What Happens if Nvidia Permanently Loses China? - CryptoRank",
@@ -6396,34 +6424,6 @@
    "titre": "Anthropic : des dizaines de milliers d’agents IA pilotent l’entreprise, les humains tentent de suivre - Fredzone",
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOekJ6YzE4aFFWWktmbTZXamRyeUswZHlSU09tZ3otTlVsOWRjcGFuamFQZ204dmd4ZFgzRmVocFFoOG8zT1BwNUliXzNuUGY5dGljU1VUNVRLbFhiZ3liUmgybUNBRTF0SlZFNzFyZk5sS3hjMVU0bUlGemdjU18tcUN2RUdrVHVXbUYxTERuMkJvUG1qS0hZV0ZrdEJ4aEVLbUFsUUhoT0RwdGJ4MDQxRzQ0bDY2SnJxNG9JbGJoYw?oc=5",
    "date": "Thu, 24 Dec 2026 16:00:23 GMT",
-   "vu_le": "2026-12-24T16:10:39.025156+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally - New York Post",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPY3dkaGtDb1NkalZPTkpzanZhUGhGbnB6WDJUSERTa3FSTWtGTGxrcXNCSi1sRENudHE0M3loMURxRU5LcDlkZ2hqTURBTmdSUHlyV1RCMF9fcjd1NzhDdXR0OVlneDVPaWJJZWoycExvVTlzb2otUUhfdWp5NEFZR0FzdHV5SEoxZTh3QkM1QzdBdHVyOWRiakZoeVdZcUtDWnBucGZsVUMwN3NPRE41ZXN1M25FWmxmdzBfMklXTEI3WkxkM1ZJaFk3WkZUWTZnRWhVR2szbTFrMzgwSEgxcDVZZmE2U0tFdm43cWRZQlVYODRVaTJIbFdPRnVPYmc?oc=5",
-   "date": "Thu, 24 Dec 2026 16:04:00 GMT",
-   "vu_le": "2026-12-24T16:10:39.025156+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L'économie américaine subit des pressions liées à l'inflation et aux politiques commerciales. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWTZLc0tiWVBIejVudVVTMGpwYUtKRGVSVk5seDV5azRINE05VHhFR2FKMG04Y1BFWWVXLUg1ejBwR2ZsaThUMVpRb1ZmbGloM1pVcDc3Y1VVMjdWM21fYWxrME5kSHZiYWFncHRyeXVlOTdvRjNtR0Jsa1ZDUHhWa1lOcWlmckNud0NVSG1jeUh0dw?oc=5",
-   "date": "Thu, 24 Dec 2026 10:20:28 GMT",
-   "vu_le": "2026-12-24T16:10:39.025156+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027 - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQkFwdkQyQmtubWVXbzFaczlmbHRPQjlHejRqazJYNm1ocXViX0NweHBFd0ZGWmJEMzdOSzF3YlpYYnE1RDJwcUF6bGZMa1VVRVhJMHNmZ1ZNTkNCNDU3VjVEV054Wm5UdzVLZVE0MnVCRTI3WFpPc1hYSmhYZ1Bpbk9DTk9IMFNmeHJfZ3dNbUJ3QTVfdmd6ZFdndHplYmxxU2tzQ2VJcUo0Tk1hRllObXZiVkRHdw?oc=5",
-   "date": "Thu, 24 Dec 2026 16:00:02 GMT",
-   "vu_le": "2026-12-24T16:10:39.025156+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Anthropic gains, neoclouds rise and AI chip stocks remain relatively static - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGRKNGhHUUhrQ3daTEltZW1BNkRCOEs1UDdVMFBDcExFdGlLUGlyYmgwTlpuTjh1Y1V5bVVHb1FVMnMzWnN3QUtoY3RKdmVsanpKWnExWmhrSGpmaDVRV0xpZDJIVDZGejFGS241QXVPZFBia0JpZlpkN19mOUFHYkItT1B6R2tmVXdONVp6alVRV3VWTXA4MG40cnRIM1o2b19IRVNBdE5FUnlxZF9vb3pB?oc=5",
-   "date": "Thu, 24 Dec 2026 16:00:09 GMT",
    "vu_le": "2026-12-24T16:10:39.025156+00:00"
   }
  ],
