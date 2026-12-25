@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T13:30:42.268260+00:00",
+ "mis_a_jour": "2026-12-25T13:40:40.473625+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46354.48,
+   "prix": 46391.87,
    "devise": "EUR",
-   "jour_pct": 0.73,
-   "mois_pct": -14.91,
-   "volume": 84.4311316,
+   "jour_pct": 0.81,
+   "mois_pct": -14.84,
+   "volume": 84.52939297,
    "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Splits on 2027 Stocks: AI Rally vs. Tightening Slump - Seoul Economic Daily",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmZ0TkU2bE5GNWVENlJDR201d0ZHdEhLVFZFcGtXWXdmM3BYTmhkNmxfeHJSWkluNndJWG9IaHhDUU1FaTVUVG5BOENkcmVEcWg1M1BoWmVzRzlNbXlSU09LenZmQzZUWlB6bnd6NTBxLU9yUy0zQjYyaFBYM3NTc2xOOE1Ha21hSndYUUxEcW9ZM3FMODFDdFo1Nk8?oc=5",
+   "date": "Fri, 25 Dec 2026 12:15:13 GMT",
+   "vu_le": "2026-12-25T13:40:40.473625+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourses asiatiques : une séance calme et contrastée pour Noël 2026 - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ2JIR2dNWmxoXzh3VDBXX2JhY2JWMUx2ckFSeUxTaTZlSTVUekZTNEVGbXNsTDJtckw3WWdnRGRzTmpmLXFOMnNzcTV5NGhTYlFxZ1lFcW95aW1OcVpFZHJRVG9TcFI1SjJ6a1hRTFpFcm0zV1loX1E1R05PYlQ5RHU3Rk1GOURONkptUW1UVlNrOVJWUDRpR0xRbWM1d3gyc2hZYUZVblZLc2tsUmxMZzJrRG5MQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 13:34:00 GMT",
+   "vu_le": "2026-12-25T13:40:40.473625+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Oracle (ORCL) Stock Still Looks Reasonable Despite Its 46% Five Year Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSV8tSEtzaE9XSjJrWXlYd1VUT1RBQjJraEhOeFA3eUhIUWk1TU4tbWh1UGRWTU5na2F0Rm5tb1V3VnNyTU1YdVFjd1B5R2Z4eXNrdXp1al83VWdrX09CWW80NEZjaGdMRVdIa1Z6ZFo4WUhONjdIRWFzYXZtUTBBckxBeHpNX1BlR2Zhd0lGcVpJYUlqUGFVMHVycmlMeHJia29XRmU2c0N5Tm9JTDFBSHhfWFhZVklJX0Nabmg3aHHSAcYBQVVfeXFMTWJ6MUJJNFY4QnQycW1lSHY5NXFEQVhkNjZ6dzN6WE9VSGtoY2dCendWOThKRVR1Qlg1THFxR0F4d1NWTmFKaVNqVlpsY3l6ZDRKRlJOa0RXb0hpamRvYmpJX1IzYWhzbXV1YktUdnFsMVRNcHRHbGp4dlRjLXlQN2pPS0VtSU5jSHVUZC04dzJ6WTNrVUF2UEJ4OEdNa0hGVVNhY2RHU251NWVnOFdQb25xNXNxV1NmbjJla3ZGai1MNWdNbHB3?oc=5",
+   "date": "Fri, 25 Dec 2026 13:10:06 GMT",
+   "vu_le": "2026-12-25T13:40:40.473625+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Is Down for 2026. Is It a Buy for 2027? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORVN4NWEtMHdQUmJPYmxoenFRV0NMTTN4aHN6UTBwdndOdW10ZlE4WmlnS2pXSnY5cTFfb042cHNrZEhINlJsa2VzUkc3Vl9VMWtQSUVFSDNjeHI2UU5WSWpkSlp3UXAxNzZaUTJNdEx5MW5jQUFJU0p0VW44TkxKU3pwbVQ4c1NQMk9IVDh5ZmFJZlpmM1E?oc=5",
+   "date": "Fri, 25 Dec 2026 13:28:02 GMT",
+   "vu_le": "2026-12-25T13:40:40.473625+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "The state is bringing cryptocurrency out of the “shadows”: what the new rules and market conditions will look like - Українські Національні Новини (УНН)",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQzZXQUtGWlhjU3IxbkptQjRJNGMtZnRJOHJ4LUI3eTBUTVgtZldualhRRi1NZWlXUWpSY1ZuSElsNjJYZU8zVXYyZFd2VV9HN09MWTF2Y2NDUUxMODNHTl9tV21TZ001T0x1OU5jWHpISDlTZWNqUVZsRHlzMEx4bkhiUEswVHJNZ1BSU3JXZjR2aEJlUktGNURTUFpUX3JidGkybUJTTlBXeTlaV1N1QTA3amJ1WjRlWEJhTlpDRURwVmhSOHJleUlnZUZMNW_SAc4BQVVfeXFMTURBNkhaOHEtSkw1Tkg5RWhGUVRNUkZrV2stOUhBa2djVjN6dVpHNUVCRm9tRWhpVWZkMWpaeUt5Rm9SNXpTcFB4c2ozSGVIWThkNnp0NVN2eGVCSHRabkRLcEhfblB3Ri14d211bGpCaTRmSjlFcjRPWmhlQTE2NVZqS1Y0WVViVXZIZlJoVWlOMU9DSkYtaFRWakl1dGxNbEQzZnZ5anpSNzBfM1Y0X1l0YUdRczZCUDFxb004UTJxbkE2U3FKbHpjRE8xS2c?oc=5",
+   "date": "Fri, 25 Dec 2026 13:34:53 GMT",
+   "vu_le": "2026-12-25T13:40:40.473625+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "La famille Arnault veut racheter les actions Christian Dior à 426 euros - Mediaterranee",
@@ -6389,41 +6424,6 @@
    "titre": "Rick Heitzmann privilégie la cybersécurité pour 2027 - Brief IA",
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObmJvMm1QNFhNV0dsS1hTSlQ2UFVPdmVPbUQzOEwxUjFwZTVGSWFSRGRUR2ppNE5mYWpjSTBfMTVFVkFneDIwd1FiR21ReDhyZTF4cEdXd1VWam4xdEZNTC1vSy1ONXp2ajd6c3lGaGpLMjVWUHFqa3U5dktlOGc2eFc4YW5IejI4bll3?oc=5",
    "date": "Thu, 24 Dec 2026 17:11:15 GMT",
-   "vu_le": "2026-12-24T22:00:57.500751+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 : La Bourse de Paris clôture en progression avant la trêve de Noël - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGJleEVOVEplWHZBVVFJVVZVRENwdHVmNDJydWxscFNSdUxjNGd5bnZGZS1pZ1h2Vm1PSW9lYWlqUEZPSGJ3RXFjRFYxOEVTRnp0M2dfYVVOUktaeXNFUndmT1ZlcjN0UmlIZUpNY0dXeVlmYnlfLWIxZGxRRU9JNUNTS09CRi1pb0hidjVJUkhXelR0djN3TXNieVRLekc4d29rUWdxT2c1amJwVjlGY0dmRDZTQ1NWN1FFQ1RfQWljbTJuWjRPMUpfTQ?oc=5",
-   "date": "Thu, 24 Dec 2026 13:17:20 GMT",
-   "vu_le": "2026-12-24T22:00:57.500751+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine en hausse avant de prendre congé pour Noël - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYzFLbUpBSXpIV3IzRVNVamF5TUQtczZUcXd4WUJxcmI1Qm0yakY3UDU4MUpnT2x3WUlUaWEyU1dOMjFPdlZfMmVadk5ENktnMkc2d1Z5cExzbXpSUjhaNzdPS3RfWU8wUWZjc3MyNTZlWk1oVHBSOVEtbG9ja0hmbG5VSHhMYnIwdmxQSkJ4NlJCenZ2U2lMRUY3MGNNTTBwUjl1VnZFUG84NTRJUk11Wk9IYmVXWThhU3JsRk0taGs5N1dtNXJkcFVqYzF4LTJaWnRjQjllb2tLSXNIRDhTZEFTMHBVUnJVaGNEVEZSWnEyNmdIRFBZeVpfWHA?oc=5",
-   "date": "Thu, 24 Dec 2026 13:39:00 GMT",
-   "vu_le": "2026-12-24T22:00:57.500751+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Euronext Growth Paris accueille un nouvel acteur technologique international - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNWsyczVOcjlKRTZkODVmOTVfUnYzeC01dUt2WjQxYXVhNTZmWFlMY0FhV1EwdWZHM2VKX1NMYkFjNE5sT0lpRFNteGJXMGc2a0dkTzJhM243STE5VFlDQzJEVUgwaG9fVmQ5T3MzS2gxdmdlQ0RGQTkxWnozZm9NZ0NyVGw3Q2VLdXhTZU0zaklnZjJMcXVPTEVabjdKaW5zZDNQNGRzUGdlUEpoSHJNREF2a1pTRDh2UTNrY0xpTkRUVmszajRaQmZqOGc?oc=5",
-   "date": "Thu, 24 Dec 2026 10:48:00 GMT",
-   "vu_le": "2026-12-24T22:00:57.500751+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump Says He Plans to Sign AI Chip Exports Control Bill - The New York Times",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUUpQVXR3SWVZYy1pM2pteGFjNkROWGNETGVFalEtTF9OYThRSmktemlhdEpLM1BZZndaRmNna2Q5TzV0R180S193M3ZfYmxoOGRkRnE3ZGE1VmttVzZlNG5GWmZNZnR4Wng0Slp3cGtDcUhKU1RZaFo1Q1RMRTY2czRsUGpodw?oc=5",
-   "date": "Thu, 24 Dec 2026 20:17:35 GMT",
-   "vu_le": "2026-12-24T22:00:57.500751+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUVNlY2xzVExlVHBFOEhCa3dHZTFiS3dPSHYyMEU2QTRCUTg1LUk0VmptNlZ2YmJhZEY2UDFJSDhTbkZSWW51c0ZRZXk5MmtIVzEyOHdCZlBxR1QyeldPSTRlanpyNmw4Wl82dGNZeU03eHF3Vk43WmdrZWxvZFNJeU9SR3FBclBYRVk1V0luZG1pdlZhbU1ITEdGS1ZXODFpQWVDbWpFdmt2c3hyMjhOSkpKQ1FzWWhUM2toekRpWWpnZGw0WkpIWnlzdmYtZ0VmUUFqRm5kSDRjZUM2Qi1lZTJnUndGdEtveEtGcE40VVhSUQ?oc=5",
-   "date": "Thu, 24 Dec 2026 21:41:29 GMT",
    "vu_le": "2026-12-24T22:00:57.500751+00:00"
   }
  ],
