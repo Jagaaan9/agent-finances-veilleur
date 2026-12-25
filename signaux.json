@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T18:00:39.804314+00:00",
+ "mis_a_jour": "2026-12-25T18:10:40.170258+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46201.06,
+   "prix": 46204.5,
    "devise": "EUR",
-   "jour_pct": 0.39,
+   "jour_pct": 0.4,
    "mois_pct": -15.19,
-   "volume": 95.36729109,
-   "volume_relatif": 0.45,
+   "volume": 95.94026723,
+   "volume_relatif": 0.46,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,195 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Barchart.com",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzcwTU5zbFZ4NXUyc3BUTnREbUVMNm1FcDlkTHd2SU44dlpsd3JtYlExTWFFQm1lYUlCUkdGaWdNTWdwd3ZZUzU0M0N0NHNKdHpLd2dvZTc4dXJLNWlZTkFtUEZqMk13ckhUMktjWlF2QzhiNXFfUWRkeTZnWXhnODI2TGhqSGNWZkVyVFIxVGNPd0p1MDRVNlJYbndsbHBKVWdhRg?oc=5",
+   "date": "Fri, 25 Dec 2026 18:00:04 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "GTA 6 : la vérité sur les 5 nouveaux chapitres - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMkhoTVI2X29VcFNvb29CaTdLWlYyMkJ2VllPd1BvYmxRTnJrNDRYY1dsMndlaHY1eHgyRGRKeWVMOFliX2IxcUNjN2RWbTZ3SURDV0gwMjZaMWsyUm1fUlZrckFPUXo2VGVLWmUzYTctZ2NpR3FGNjg0Q25OOXZZNXFaTWlyQVFXUlpsSE1ha2RJZUdzWVZiZDB3d2NHeWNWcU1yRnNQRFcxX3JYSEdoQkFRYUxUSzRGRzdxd0ZKMFpWVHNvdkg3Y2R5c25uR1FJcUp0My13?oc=5",
+   "date": "Fri, 25 Dec 2026 14:05:00 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Cyberattaque : le ministère de l’Intérieur visé par deux piratages informatiques - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDA4bTk0aTBDNEEzZE5RRWxGalc0UFJqaUdQaTlEcjN4MXhWaXNmUnVrVlEwYzRMWmszSnAtZ2tHX2s2MWRkaGFhRW94bFZfOXI5N2gtSzNvRU1JT3kyUWNQb1BhMGNLQW9vbTdTa011VEJlOV9ySUlmazRONkdxaGJBVE5jNmYwRUM1TG9acGpFVlZHQld2LU1Yc20xcWVPVFItNVRQVzBUYXpNMjFRU2pR?oc=5",
+   "date": "Thu, 24 Dec 2026 21:02:00 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwR3dOYjE3WFNiWHJyVlFBM0NSRklETno5Mjh3YjFQbEhXVDNuU2FQWURiX2pPWjhXUjhkLURpSWE2X0hNZFVSb1RyNUxoX09HZ3c?oc=5",
+   "date": "Thu, 24 Dec 2026 18:57:46 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "CY2026: Performance of Healthcare IPOs in India - The Financial World",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTV9lMWFYOVFydnJOWkdBOU1ZMVNkQkt6OVdYUFZfc1BHeExZZHhROXZlTFdPa1F2d3VJNTE1NUxTRGNrUTU5c3dSUTlTZGc1OF9OMVZqbFR2dWlIN3JKcHdiUm1nSGVHYk1wT01STjlqSFEtd0gzdnYtZG1fZG9vVUFpd24wWjBR?oc=5",
+   "date": "Fri, 25 Dec 2026 10:17:14 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Ujin Pharma Shares Soar 9% on Stock Market Debut - Rediff Money",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX01FNVBpNmVucGIwakJvQ05mOUcxRERwYjFRam1GMTJTcGVhdnhMdUdnTVpqeDVnR0RwZ2pXMmdNU3FfVkhqVXhKSFJkRDgwa2VZTmdfSTNOM2kxZ25wcFpnY1NGSGpjNTdTdzA0LVI1YzctbkpPYUdxZXlvOE1HaGxOODFDRGY3S1AzMzdHbWY3c1Z2MlYtTzVodVLSAaIBQVVfeXFMTjQ4bVlvSHd0a09tNDVtaGJBMFJCVmZudVk3UUhhS0tMVE1Fa1l3UDRLTXF3SjdFZzVFM1c4b2RTeGQ5VjlXMGZIb2RrUUIyN1RidWxQUW94QmVGazMxOWd0SWtGeEJZZ0FwZUtUMkhmM3ZXUG5wanloMUF0MmZMVnNybnJhTlN6R3Z5bDRScWc2V2d0QVBPN3ZybGJ3OFV0bWNR?oc=5",
+   "date": "Fri, 25 Dec 2026 09:22:30 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "How the 5 biggest IPOs of 2026 fared: NSE up 44%, SBI Funds down 13% since debut - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeC15ZXZ6RVlPRUhpLTM1aW1kVHUxaWU0bVpVOXFUNUZyTXczbzI4dkRUX2dSWldwUl96eDdyV295Qml2SUU2ZEh3d3J4R29WUm9kUkhOaW9Uc0NjNGNHamE1ZDg3OFJQSDVyczdBNWZmTVRnamZwcXhkQ0dPSUNqYWstQlJiVk1GbllKa3BCUDlOTkhwNXRCcnhRWXhLbmczS0J1aHpYbEhJTXJrZ0NaVWhxUTJrS3ppVXBjcjh2ZldEQVh1SGxvOWkzX1pDOGfSAdYBQVVfeXFMTVB2MnlBU1E3Wkpra1VadVUxb2VJdHdLVE94WE0zbEFxVHpISTlfVUtoUjkxZi1WLTcwMEg0bWlIU1BxMjFsaDYxTUZTNHJvMTNkWDhNZzYySk9TVUdYQ1pnY1JuaUdFNE9uUGNZMGtlOE0zaFdnOGg5SDJ0d0hCbzZaYTdpUkVKdElUXzFYQVcyN3drZWhOWFUwaDVCcFBmZHhyLTRNaVhLZTdENE10YlNiZTNFM21XR0hxWDRzY3VfaG5oZWNON0xKUUl3dFN4NkstS2pzQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 09:11:04 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Transline Technologies IPO: Samsung entities among 12 anchor investors as firm raises Rs 129 crore - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLW5jd2NMVl8tM250eEIzMjZvVnpzdlp2MERpTFVJMHlWQWJvb0pzY29OOHZNcndVbS1Za0xRVFllMVNlOFNjcTNkZWxQTHFvWlFVR2xCTGlUdHhnMUN0MzNGYVZNaTByRTZfeTNTVGprX0ZHbG9Fdl9lakw2M1EyTWdMX003RjN3a0d0R0Q3bnlFaHNPRDV6RmlsVHBRaXpyR21xSFI5SXItR1lqcUE2ZkJWSlVoV1YwNDg5cHF3aEM4REpWcFYyaWdEcDJwSG1kUU5CU2ZDUVVPZmlCMjAwOXJwWjU4Nzg2OUhfWVZKRlZwVTJ1TGs1OGJ1bkhpd9IBgwJBVV95cUxNdktZOU9QMzR3TmJuRjJoV3Y0S3ZoTjY3WU5oQWozTDhhb0pULUZZSjVoVnZ5eHFFSUltXzg0WXExTjZ1Vi1fYnBoQmlpRHFjQ3E3eUFyUlVQMlRyRFdheUFlUnlHMmMwX3hVRG10b2xjYUNiNUxMYWxvQ0w0eUVZbGJ0dm9NS01IT2pNSFVLVWkxemcxTFlBakpkdmJFVzE0dFM4NkhnQU5ZMVR3c1MtYlZhRnVvclR2VXhJeGJQUXUzbGhRd1JvMnFqYng0MURpMVFCdWpCS0t5TXp2NlZfSWFFdk9keTdnTTdadm9vWHllR2xOSE1IRnlyVGhKZ2d4WmdF?oc=5",
+   "date": "Fri, 25 Dec 2026 04:55:09 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Carlsberg India Shares End 18.54% Above IPO Price at Close - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGs4dGpZczZWa2ZBa2JLRm9EbDlya2NtUGk5VTc3RERBaFVwVGFpUVAyQWZHT3o2VGxZak1BUE5MY2dfZExETjlrcjA5MFBIN0xJOFc3RUpDMHR3Zk1mN0VPaTRGbVJkNWhWWHp3TUJIRlVSWVB6TzBETDJTQXdEM1lSUEdBR0VzU0o4UTgzSTNpZFU?oc=5",
+   "date": "Thu, 24 Dec 2026 21:57:44 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom? - IndiaIPO",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYW42X2diMTRCaVJqVjV1cklOQWF0aXZ2TWlyMHBXM0c5bGw2QUdDblFXeUpTbVFkd1B6emJ4LXRZVlhVRjVIZXpGNFRuMzh6UmpIMHF5V0FHd0lmZ3FjR21CV1VweDg2MlhYcDI3dHJwQlBhZ0tPVFZfaGNESGYzaFRocWdyVjFldzdXYzhrWXlfNVVVbjFRQlZCbHIyeTI4QjAwRlJkNTk0b2lPcHlxZy15UDdCSW52TV9pSGVzM3NScnVhQmlILVh0azNJQ0pYZ2ZJZFZhZ0dySUU2NGdBVXBR?oc=5",
+   "date": "Thu, 24 Dec 2026 22:32:17 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Carlsberg India Shares Soar Over 18% on Strong Market Debut - Rediff Money",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2NqaXpjTFFwSTFZak53TmRZdWowVzgwMDBFcFJrUkNEV0Vfa0RyY2JsN1NiVWdNVUgwbE9iMm9IVHRHRWlncmZ0QUFRQmNVbkxxVGVsZG16aTdJVk9TTmg5SW9wSUZKd2pSMEdQZGxjem5ON195cFo3UUZLSzZxVHpGMUtvSzBubXlQaV83STJjQzdVZmdjakx5dlrSAaIBQVVfeXFMT01vc0tuWmRPZ1RiZ2V3SXJzdmFWdExuZWhkd1lvMVZpTElGMC02bllBMU1Lak5sa3BRbkF3akh4WjEwQ1pfa2tWRlJnbW9PdE5HZVBJTi0wRThkVmE2WWtZamxlbm9zMmRlNnhHOENoRXBQMFNtajNJMjBJMGtvM1kxeFpYZGJhb1hBOGNEdFdHNm1kQ09pNnE0SUZOTkNNWTRB?oc=5",
+   "date": "Thu, 24 Dec 2026 21:58:35 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Quest Global IPO: OFS makes up 55% of Rs 10,766 cr issue—What investors should watch - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb0VjVk5CTnZlWVluTFZZemNCME5uMEVDYld5Z3VBVUx4dTRWNV9zNEtpRnJjQnczb1FUY3VoYmU1SWx2LWJtTnBENGk0YmFYblFadVR5cXpxNDcwX29mZkJJWWFwMS1kWERsYjhEbGpOTlZTbmZPbm1RVWs1OXBITnlBcFF2LWNSYWN0c210b20wUFpXazFscGN2dzN2LVY0Q0RGYkMzbHU0WTliQXpBWGlhTFQtWm9NWDh5bnBpNXJvSi0xSkgwN0M1Rmo5S0podGN2VNIB2wFBVV95cUxQR05vb3pWemlsVE9tRE4wRWFYdThmNzFxVXNhUDlqZngtSEtNaHBBT3U3cUttb2N1bGR3NzhRbVVMZnNtZkJqRWJ6VUJtYkl0X0pzSEhMSEdYeWlrR0tLSVFjN2tIczIzWjg1Y3JJZ01rOThmZlhGN3VCV1NWV014dTl2Z3ZySnB3OHA4YnBMbUt0OXRwQ1RNYVFpblVCT2pyU01pM1Fod2FMN2NxR1dJN29ZdzBiU3RXV0hXQUh2ajhHNXJqMzFTRkRtNGNnbU5sOXFWWUFlRW5FN1U?oc=5",
+   "date": "Fri, 25 Dec 2026 05:54:15 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Carlsberg India holds 18.5% gain after volatile debut - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONTV5QngzUl8zVE1rdXEzYkpjOXZRMC1jMnJ3MXpvd285V19fN0gxamZNZE9vX3lIZkM1ZDZ4NUVCVzZNajJmaE9CWlRZTm1XZms4SmJiRC1tVUQxSWt6OHE4RXFvQ1BrNklSSlJyNnQwaUtrdHhqZDZMRDR2ZTh3V2UtUUR1N2RvZUJR?oc=5",
+   "date": "Fri, 25 Dec 2026 02:00:43 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Business News Live, Share Market News - Read Latest Finance News, IPO, Mutual Funds News - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbXJISkRkOHpsNzlzdXhzdU9CTDl0YlNuWEdkcC01S216amJweXVYY3RReVhWQkZZY3pyY2RjSFNuaXdVWTd2RHZ5T210ZFlRR2M5S1cwVzVkYmczNWlVZmtIMFdKZDBxNTVkRTItWlZVVy1FY2FvRWk4NnNTNjB1QUt6eTg3TzRWbXJxYXd3ZktkOFFVRHE4TjlZTEtXbExuNmRmOEV2dVZMVmozOElSTFlMUXFNOWdiTElQWkN4eUd5VkFHRTBYa3ViZm1xa1pMYmFEMDZXWE1FekFWU1F1Tnl4dFhnSkVOYUU5Y1B6ZVEyVmw1UEpB?oc=5",
+   "date": "Fri, 25 Dec 2026 11:03:41 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Sagar Defence IPO Allotment Date: How To Check Allotment Status Online, A Step-By-Step Guide - News18",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSmZxb0pFeVE0WXRBaUltNGVCMHIwS0tja3RPS2dWdlJDb3FLNHpzTVRwY2V1MEdZQkhnTzlvWlZGTXh6dTZfYnE0M3pROF9EbmVMWXdwdnEtc29BazkwWk54cnY0RUNYck13elI3eEw3Ynl5a3JXTmxiN0o3OXpRT2ZZRU56RWpRZGJ5T1FURHgzNVBEMDdVcHlYbjlhanlweVdONmdSUk9GXzA4VF82MTg4TUdkV3o3OUM4RG9PckpTY0hTbXQyZDU2Yzl6bzg0ZGFlemlYLTJUdnot0gHcAUFVX3lxTE9KZnFvSkV5UTRZdEFpSW00ZUIwcjBLS2NrdE9LZ1Z2UkNvcUs0enNNVHBjZXUwR1lCSGdPOW9aVkZNeHp1Nl9icTQzelE4X0RuZUxZd3B2cS1zb0FrOTBaTnhydjRFQ1hyTXd6Ujd4TDdieXlrcldObGI3Sjc5elFPZllFTnpFalFkYnlPUVREeDM1UEQwN1VweVhuOWFqeXB5V042Z1JST0ZfMDhUXzYxODhNR2RXejc5QzhEb09ySlNjSFNtdDJkNTZjOXpvODRkYWV6aVgtMlR2ei0?oc=5",
+   "date": "Fri, 25 Dec 2026 04:53:49 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas? - IndiaIPO",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLV9Ybm5FaHctSExqTHNpakRCQzVBS0lkaks4RW5HTXl6NlNvc2xQQ2ZIOXZkU2dIVGh1NTFpV1ExMzRyMGpVbUVGeUhGRVMxYy1QeEd3UnhkNGpxeDJibHR1Z1B3Y1FkdGpCalRnSGZlaVdaS090NUpJQVNOUmc3NTNiUXhnN2p4WXRBejEwWjhGM2RLU0xDeDJmNEp0YmZ3NktTbUdIVQ?oc=5",
+   "date": "Fri, 25 Dec 2026 02:32:30 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026 - Inc42",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlpkaHViZ3UteEpTRk12aTVkYnRSM0dPMU9rcmtBQk5DOHFpd3gtM3YyMkVQdmFCMC14NVJ5TDRuaEg0eEVYRWFOSTBOQ1Brc1haTXRDWDBlNjBRZHlTNE5DOTkxUWJtWHk5UkhRdGZuQjY3TlppUjVpd1NXT1d6SmpuOVR1RmYwd2NlaHQtWFlKZjFRWHlyLUZ1azExX2h0cl9FNlZQRUtnUXZrLWxkMzNSNmlpNHBzTW91aQ?oc=5",
+   "date": "Fri, 25 Dec 2026 13:23:53 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Christmas holiday: Stock, currency, commodity markets closed today; trading to resume on Dec 28 - IndiaIPO",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOFdjQlZ0bjk0emhzSEtEaFh4aDhPdmR4c2UyRGhhWU55OW95aHp5dGZmVGxteklJMlI1VkNCU3FyakN6bHVUWkk4aWJZMGtGeW1Eam5kdzRJSHk4ZmRzRXJfcHBNa05uczc2aVI5NldiQ3BfQUxXamlWbmhhcGxtWmlGMnV6R21DMUNRTmwtNGM1NzFSYWVCZDJIRUhRX0pfTDNtbGNpaF9RUDVRY2hfd0tOdUdTUVBnNXFqblBuU05HbU5zanc?oc=5",
+   "date": "Fri, 25 Dec 2026 02:32:30 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Ananya Birla-Led Svatantra Microfin Lists at Rs 112 on BSE, NSE: Analyst View & Target Strategy - PUNE PULSE",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmF2OFRwNUh2Njk0ZjlyX2tmSi0yWmdsaFY2OGtvUGJPWlpyNUdZdHJmZHdDaGI4RU91ZE96SkZWQ0FvOEdqR2FKamptYzc4OUtoN3ZTRlJXUEM5UEZSQ3VzU255SkFHRkxiOGNRT0YwSVFlUkhKRUZWcW5mYmhrb19vNUExZnNVNWViNm02SnhOWnFrSmNWMFJmZnJ4a0d2N2JUSmpQd0xLVVFpWnJmWTNkRE9MRmM?oc=5",
+   "date": "Fri, 25 Dec 2026 11:32:55 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India's MSMEs face Rs 29.2 lakh crore credit gap despite growing digital and technological capabilities: SIDBI - https://www.indiagazette.com/",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY2tXdW9BQ2IyNUZXQ2ZCdTBfSDZWejRjeGxvYjhlWmVlNnhHV3hjYmhMdEhoZk9rOTFGbFhEeVRlcU1zWjU2N2c3OGduZDNCQVBvR0JyY0JyR3hwbkZRYURHY0RNbmxIMDVPQzgzUmptRXZhbklKMm4xZUFrczk5LUxWYlBucEh0a1R6M0R1b2paTjlNMWNMdjVZbUlnN0FYNG1acUVEZE1BYjl5ZmI3ODd4aFhiZUlWeFdRZm9RcTYta2h3YURLc1N0Q0pibXNGZTB2aHRrd1JMejlIeXl6dkJ3Ym8?oc=5",
+   "date": "Fri, 25 Dec 2026 09:40:00 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top 6 Semiconductor Stocks In India To Invest In December 2026 - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xOFhuZnFYcWNxdFVkbTdpbDdGSWtwcDVBSTZBbWpFYWdZVHBDVFRXOWtFb25GMnJwUjc3aFN3djc3TWNad190YzctNFpwR2FqMkFaU2F1c1hiZ1piR2h3cUNFNGZMM20xVGtOM3ZqVGVudElTRzM0?oc=5",
+   "date": "Fri, 25 Dec 2026 06:51:07 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "46 Best Stocks Under 100 Rs For December 2026 | Investment Insights - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Rdk9TU0pjbE9PcHN6QWd3Z3VmQjZ5THkyT21nSzgtdmZETDM0d21yMElwcW1GQlRzNUk2ZGRJNkZvZk43VHVXeTIxZVVVbV9VRzg4Nk50bHJ1eUthdDQ1VDd0ajZieGdNMGh4TkVuWFI5RE9tYkE?oc=5",
+   "date": "Fri, 25 Dec 2026 06:51:07 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Palantir secures $300M Poland defense deal as Thiel buys shares - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWdKVUd2ZThlczRERUtLRUFIaGFOWG90a2FCaWZiRHd4OTZVVGhYcFR3dFVVWk96cVJCT3Zxelh6LWxLdlFkT1BfUzYtcUgzNXM0SmxGZUxIbnFQUzk1M1d0SUR5VEtTZFRzYUp1ZXJnenpKRkFrYmNNV0UwcmRBZXM2NFJKQ08tWkItdG1RNW0xc0lGbDN5b3l0VTNNUGQ2TUl4T0Y1eUtwemJMUDU3WnRn?oc=5",
+   "date": "Thu, 24 Dec 2026 23:45:36 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmdFR1JTMHQyNzZ5c0pTLVNJeVlCZGM2VUJpeUx0Ulg1RlkwajRjbnRlRWJEZmpTaWFFTDVDZkZRcUExQU1pWjkzMWlQMTdHY1BCZTIxeDUtamRVUV9CUkJfUU4zUUFadWdnRGRPX0M1YUwxREdJRTJ5bW1HdmpueDl1VVlCcmlJOXpDNnZvU05uR1pNYWpmSm9kYktTc0VUejhyN3hYd2I2QTZLdHc?oc=5",
+   "date": "Fri, 25 Dec 2026 18:04:29 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXA1cnhyVXgxTGhIeGt3b3ZwcXYxYTRfY0hHMWNFd0x5R2F3T0NWSkVUWjExZ0wzQmZmRkxnRzJJVkpRS2lPRnV4Z3VXTFk3enIweU5CNDhpMEg5OXp1S1M0WG1XWFdpcDYzUHpTczlGYnZfSTFjeXB4Uktnb0dGa0pBT0tHQm85OWEyQTJaUU4yYlJyWXgxY0Zwdw?oc=5",
+   "date": "Fri, 25 Dec 2026 17:53:52 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0xYSEQySDZ2TzZVWmUzY3c1NlFMZkx4Y1NuUlRPSkp3SHBOQnVkV0Z4NG45LVhJUEZHc2REcU1DYnFHUTk0RGNnTUgzV2JDNlZzaXB3RnVVdzBJY1hFeDc3SkJZdjZuMTBhWWdrUEU3eDV2elRmOGZPU2R4NU0zV0RsaTlaeExjNllIbHA0S1F2MWZnbG9oZHJOZmdCOGhKRTlva2pzcmRGMGtjZ0ZZ?oc=5",
+   "date": "Fri, 25 Dec 2026 18:02:30 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWllMdzJfN3BoREExbUdZZlp3cjZKTjRrcjVXQkh5MFdXTU5ubkRhamNQNm0yWU9Ma2ZWbW4wSGJGNHN6dVowVDRlTnRudEptdjlQV0tBSmh0Y1lZUW95bGNibTRUZ3lfc3RhU0RtMlNWcFFWOUZnSTRCLTZjaHljQkRCdWQzSkd6eDItRXNPQnF3UTFrNmhUUzRKaXBwbWIyNkhFRUppVmFrOEhKd3ZnMmd4R0g?oc=5",
+   "date": "Fri, 25 Dec 2026 18:02:29 GMT",
+   "vu_le": "2026-12-25T18:10:40.170258+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake - Yahoo Finance",
@@ -6236,195 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfQUpTdko2YVk3anE2QkZiT2ROejJ4Wmg5Qzl1T3VrYWx4RmZzTXNBcDByUnNBUVpRNDlhS01mRnlRdGhLcjVMXzRTRGNKakpvQThyeUlCNkFMVzdNdkxwdi11NA?oc=5",
    "date": "Fri, 25 Dec 2026 05:56:39 GMT",
    "vu_le": "2026-12-25T08:10:45.990301+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFB0ZGVMZUJQUnpiYmNRaVZqT05nZTEtcTBPT0dfMHpxSXBBd3ZtbDhUZ1N2Yk9fTzhQODZUR0VYUmV2SmtiMEg2V2J0Tm44aGJpWURyQVktNlNLRVcyYlM2UTk3aHpzd0ktSlc1MlBXWG5vVEtfRW81THBLdk5IWEJueU01VUVjSy1FZUVDXzl1clI2NWZMUUVLZ25nTUY2QVQ4R0ttdXdlYTZGd3hvdnZCNkZuRHc1SFBJ?oc=5",
-   "date": "Fri, 25 Dec 2026 08:00:02 GMT",
-   "vu_le": "2026-12-25T08:10:45.990301+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "NVIDIA Corporation (NVDA.MX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tQ2RGM3VwT2xMZ0E0LUJrcS1ESFJHUmE0M2NSMV9LR0tPMjFrRHFOM3d0SjdxUnR6cVNXbU1vSXRKTDY4LXZFZjdOOWdkbUt0elBOaEt3?oc=5",
-   "date": "Fri, 25 Dec 2026 05:56:20 GMT",
-   "vu_le": "2026-12-25T08:00:41.532937+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 25, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHQzSlVjWWtSMUNCeVB4aGhTQ1E0dENJbG9vTDJYMW1DUHZBQng2RXYxdklWeU90dGg3eXFyZ3pscUVQUVlCclJzV05iY2dKRFNxa0FQUnc5aGFoaDFVZ3ZDT0daOVFmUnlLcTBCc1Vja0J1LWFiZVhGalhrX0FEUlpscnh3d21CZjJzTjU2UmJaVVRZSUF5RlFPVXViMlV2c2l5dldBUThQMnNLcHc?oc=5",
-   "date": "Fri, 25 Dec 2026 07:02:46 GMT",
-   "vu_le": "2026-12-25T08:00:41.532937+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Hits a Fresh 52-Week High After a ~92% Monthly Surge: Three Reasons Behind the Rally - Kotak Neo",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUTE1bE84U0tRZzNDcG43NjBLaWVDdlZEM1NnVFJtU19QLVU2WV9EN2dRQ3lWal90eUJOWGI2YlhBTlI0cmdPdjVBcTV6LVpKaWJEN21aYno2MEtUaG5tZFRjTmQtR1J4NTZFVWVlVVV5OC1xRjd4RUNzSmhzNFd3dFJVenJiNzYwQkc4QVpHOC1rd0V6QTc3OFJpcnctSy0wV3VMNXBBb1NLdkVkYUZQRVhJaU9ILURxNG9yLXB3UmNDRE9FQnhSaG44Y1JHam5ZYjRNLUZzMFI0TmFseUZ3T0Zpa0RPUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 05:29:11 GMT",
-   "vu_le": "2026-12-25T07:50:39.094935+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "JT Shares Rise Against the Trend as Talks to Acquire UK's Imperial Brands Reach Final Stage; Joint Bid with Altria Group Advances - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpNlVsek1qVkZ5dEtyU2YtZG9MaU9kM1dGWXlFSzZRdURVVkgxQVVrQ0U5OXR4XzUyTjJKbW5uMVEwU05VU3RHZEJCMDA0UzloSWdJY1Zka25KQVkzRmFOOUV3MURaeXgyZnN3clhlQjNWQkNxd2c?oc=5",
-   "date": "Fri, 25 Dec 2026 06:55:00 GMT",
-   "vu_le": "2026-12-25T07:50:39.094935+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 24, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMHhZT1BqVk1sbnR0VzdESTY1Z1ZtNmNucXAyRUs0MHBzaDdhTmd0aXdWN3dYaGNNZE1aNXBpTWZkb0V4M1E3UG4wanpON2JYRHkzUl9mTDFMT1VsdUtoekp6c05xbE5ac0o4OWdXeVpFZXJiSkVvQ0FOdlRkalVkSjNDTUxuVDU2cGVSVThrN09TbWhRX2dXbno3NzZnX1pfNU5BNGtiSkQzYzkyTXJBV2hMQkZ2UQ?oc=5",
-   "date": "Fri, 25 Dec 2026 03:08:02 GMT",
-   "vu_le": "2026-12-25T07:30:39.922708+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHJmWXAyUVczWGM4OXhndS1uMWlXMHpWa1JVMG5uMmwwSGNBdFdreWJqc1lQcG8tbWhuUzA0d0pPbUNZamNXTnZZWnlLclVja3FQeF8wVnVHbG1tdC1tTmVxeG1PRkRZZWwyd3hkQWlyMUJueUVRSC1nTWh0c2hlb3llSlhlSEFGTGlueWpHVUtFYnJ3M3c?oc=5",
-   "date": "Thu, 24 Dec 2026 19:05:02 GMT",
-   "vu_le": "2026-12-25T07:20:38.826967+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "FuboTV (FUBO) Stock Looks Reasonable Against Its Sales Base - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdFd2QXhoRzN0Zy1wU25xLWxrejh3M1B4ZERrcW96XzdBMzl1Tm1fNzFHU1gzZkFBRW5SeFZZSnlCc1pQQTZLVGx6eUxIRkdIaXU0ZW90UldDMTNiNU5fUnR5TTY3MnFZTE1PaGptZTlGWVV1c0dVaXlqcmRWYjk3QXFLY3BYVm9NS1A2clBKa0F0Yk5JR0NXOXRrd0UwUzkxa3JzU3dMdnQwZzdPdTh5VVdoZXljMnpu0gG-AUFVX3lxTFBTYlVvcUgyT1ZFZnhBNGZ6VjFNNlQyT2J5a2ctVlg4YWFZd09RMURXREsxOXIyZVJobDRqd2Y0VDlRUk1NX1d0a2xEUTB6cTY1TWN1SmVYMHZWLWJOVmMydmFGT295bFFpa2JfQWZ1bnpBa1BzVmd2UDM2NWVaZDRNaUNnRy1oRXZ3TWQtLWNfOTdPbWN3a3FIUkxHZG1YWjduWEFSVUh3aGNrOWw5WFJYLTI5OGFVSHBEbTk0U2c?oc=5",
-   "date": "Fri, 25 Dec 2026 07:12:45 GMT",
-   "vu_le": "2026-12-25T07:20:38.826967+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "R12.2 billion NSFAS shortfall spells trouble for thousands of students in South Africa, and Anthropic hits an all-time high - Daily Investor",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQazJlcmluN2M3dXZuUmhLWTEybzlpcDZWM2IwREQ4TkkwZmkxMVNSbEd1MEpTMHpRa21ZQ191Y2ZvTVZBY3RXYWpXUWNnXzRBMnYtTEp1S0luUHdEVlN1cXNTVklrRHY1aXZuYjEtdGluZWRVZ2JHY0dmZnFJZkxUMG1rY2RHSkxnMVQ1ektTa2ZfWWw2Z25uSmVSODU2Sk1XRHFodnlwaVplbUEzMmpjNVhfeGRFajhvMVkxeTVKck5zcld3bDMtTjVYLVJqc0NHcGVTcTVWQVI3d2FmX3AzRmZMckQtWEJ1NC1iQ295LTg3S25tOUphOG9B?oc=5",
-   "date": "Fri, 25 Dec 2026 07:00:00 GMT",
-   "vu_le": "2026-12-25T07:20:38.826967+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjBYVnRFY2FhVDhxbTZBVzVaSHFncjBIN1EtdWdGaDNyS3lQenJRTHZUX2RRS3hFMVlYRUFKWk9DME1YaklyeDg2dmNnT3ZFWEZRdl90amVsY3ZrLTJQZEdTN3pPYmttamNkLWhDZ2tibG9CM1gzd1NOeGNNVW9DNVN0U3lsamExNTBHcGdwQ2tQUnhkbVRsckhVQVFhYUpfUW52dTNUUVZJdl95TFHSAbMBQVVfeXFMUFduUmNKdEFRZW12bU43d21MR3FMVms2QnJTNmI0QTk1TGNfVVFDaV9TckJ3UFlpLThJNC12Zk1lRWNTTjRHREtzUmpBajhFNml6WUdmOVZiWWpUSlJ4aWJvS0ZJYmpTTS14SFg5UC1VZ3BNWXNpbzlDMnFNbXRsMktuV0hUa1lLYzMyR3RVNXJIcGN3bXYweXFtbEdYTkhoeEJXcXM2SklnWTFSWnI2TEFreEk?oc=5",
-   "date": "Fri, 25 Dec 2026 06:54:00 GMT",
-   "vu_le": "2026-12-25T07:10:39.335898+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 25, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWdLdWFQSmlpaDJ1elJ5RDI5MzBrNUNCS0Jid3hKcEl3QjFLVlB6MVhRc2pZZFh5c29KYktTSjJqRlJPREpIZUdNd21HV2hxYnh3NDFscTBYZWM3TDZtUC1KVEtRNXZFOFlkZFBQN0ZjUXphVXhNSDIzVjVlZ001T0JFblZvb1ItVm1RS0FIUll6Nl84Y0xnaWt1U1Flb2VvX0xISVpUSE1rZm5OQWc?oc=5",
-   "date": "Fri, 25 Dec 2026 07:04:45 GMT",
-   "vu_le": "2026-12-25T07:10:39.335898+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 25, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMS13MkkzU3ktNzlpZzJ0azRYc29pc2JLRm10cDJKeWxONDJpaHVPdThUQWRCV2o2WUJvRXE0SU9uSGtKSFlBSlV5ZVFuSUxSZTRsYkdqU21CNUwwSThET1ZGU0gwby1GWFMwejlqQWtXaUhodk5sdWJSdDBVUWxhSmlvcThZTklpMENhMU9UODJHS25qR1hrZm0ySXJ2bUJYTVZwbktEVVZlckc1R2tj?oc=5",
-   "date": "Fri, 25 Dec 2026 07:04:45 GMT",
-   "vu_le": "2026-12-25T07:10:39.335898+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why Is Anthropic Stock Up Today? AI Buyers Drive a Record - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oUk5TRGNCUm5fbUhuOHQwZ0N5RlNYem1zOFpRQ1VYakRfTDEzV0o1Yi1GWXJQLXBVSTZMaXg4MnB2ZjZtTW1oOWFxeWJiZTBBQVNSR19VZXR2aHl6Wnp0eFlZNVRnbVlLN29COThObUhXUnV0?oc=5",
-   "date": "Fri, 25 Dec 2026 06:53:56 GMT",
-   "vu_le": "2026-12-25T07:00:42.804052+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India's GCC Market: Growth, Trends & $250 Billion Opportunity - Kotak Neo",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRGhMTVlFU2dmMUZ2aEh2eXh2b2hQQUQzOWdJQmU0cHloQ29NTlJJZU13QTdsRnNRU2xfTHhYcGpjczFZQTRqOWdTU28wTHBEWW80VWVjQVBTdzNSdlhXVkdMaDc5cWxvZzJubVBjbC1pWEh3NlhtVnpmbmJkeTd1RkJsRjZqR3BB?oc=5",
-   "date": "Thu, 24 Dec 2026 11:59:07 GMT",
-   "vu_le": "2026-12-25T07:00:42.804052+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "NVIDIA Corporation (NVDA.VI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mS2g0aUNTd1N6UlNiYWpzQS05dGpEanBMM19Oc1lONEJraDc4emV3TTBRRFRBTDY3UXZzUkFVc00zRDRTUnNZWjVFQ3lTTjI4WkZURjVR?oc=5",
-   "date": "Fri, 25 Dec 2026 04:44:28 GMT",
-   "vu_le": "2026-12-25T07:00:42.804052+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "China’s bitcoin mining ban could reach factories supplying BTC miners worldwide - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTV9vY3FuRXJzTjlMSXFvYVpSQWp3SXg3QkJ5cTZLTXlZd0hWTEpab0ljSHlqeUNHMWpHSGxxeDBYczNOVWJUeURSRGNxNFNoWDJrbGpOVVJqMXRUc1RMZzJBSlJiOW1MUnZ5ckhVcUYyQjkzdjdiNXBFUGZhenMzNHdITzQwZkVqTG1ncDV4VDVpRDhqNFhpdkJfUi1tVUtDeUg1WDdMeV9PZ2h0SUtfR1FncnhCcHRO?oc=5",
-   "date": "Fri, 25 Dec 2026 06:45:19 GMT",
-   "vu_le": "2026-12-25T06:50:40.423456+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 24, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdE9qOTlNdUhlNFA1MTU1Tm9OdElqNkhmUFNwNzl4MmxUVUlRUGxQUGV2RGVJSXdpXzd0TWIzSnptNlo3OU1UR3VfeDJsd3AwSE90bE9kVDJKX081d1M1S3JId2phV0pVWjlYQ0JNdndlenY1a1NINGF0Y0c2MkpaYzlaRUJuQVlURVY5a2tRR1NOc1hBU180b01hcTlaWVEtSlFvazNsNjN5Z1ZnN3JDOVRDbHU?oc=5",
-   "date": "Fri, 25 Dec 2026 01:11:21 GMT",
-   "vu_le": "2026-12-25T06:50:40.423456+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUy1QdFBTNmlTYi1ONF92ZWo1MzgxR3NKTXpjbWZBNTAzOXNTSU1mdXJOZEZHajI3QlE1TGF1bmk4Tlk5cU5KUnI3ZjNsQ0FJb0RtSDM3b2kwSnlObjZlWkZPaXNWcm1zNTBtQ0NvVkU2blNucDdSaG1GRGZlQjZPS1dVeEZtM19oZkFKXzV0NndSdDVodHJtRkNRd3Z0T2RwSjJxN016VF9sTXVCaE5XTGU4OW52cm5WLUZQYlhMYUVsS1FqOWllOThCYVlRUmpTNW80ZTBSUkM1d2JZeG5XZUxxS2tqVXZUM3I2V3hyVWh6bFI5TzZMTTNjUQ?oc=5",
-   "date": "Thu, 24 Dec 2026 16:22:00 GMT",
-   "vu_le": "2026-12-25T06:40:39.328049+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "[Chronique des marchés 2026] Édition de septembre — International | La Fed relève ses taux pour la première fois en trois ans… le Nasdaq signe un record historique - www.theconnectmoney.com",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0Y1lhcjdkc0JTNE5ORTNNZERvcklOc3RXak9NeVVQeEwxWE1HcE9ZU09sSU5XNGtmWFVraWVyUWQ3N0dkMXFmQlE1LWpOX1ZFcjUyTUFKYzcyUGlycUNpbQ?oc=5",
-   "date": "Fri, 25 Dec 2026 05:16:00 GMT",
-   "vu_le": "2026-12-25T06:40:39.328049+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Is Trump’s New AI Chip Law About to Trigger Another US-China Trade War? - Modern Diplomacy",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjZFTlhGQk9RMG5JdXcyaVVIZUJMa1JwTjJ6TFdjRWpQU1lpNGIzWFZoZmx1MUJtcUpDLVVJUVVFTEN6M1MzUHY2WHBIenNPVGhJSnJFTVR3TzlKOWRhcTNvekEzMll4QnNySkpFV21pY2NRRzgwMDFYT1RFdHRyVGdkTFVPRWNQcS1oSGlIZ2I2aFdEZ055NXNJT0Z3QXEtTU11Tlk1VmZhSzkz?oc=5",
-   "date": "Fri, 25 Dec 2026 06:35:37 GMT",
-   "vu_le": "2026-12-25T06:40:39.328049+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "FullBeauty reaffirms 20 million dollar tender offer commitment in proposed DXL merger - FashionUnited UK",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWERHVXdhcWZpb0JZRUdsR1h2SzBfbVBMNXZMRFduLXhJZlBZdjZkQXlnWkNjT0tPZm9qdV9ITlJkQ25MN0FMUDctVEtfZkI2NWJ3TDBqa21MUlZDdDBISEpmaXZVbGRDUDJseV9DZzBSdUp2UnVNQUJUa2hjWVdCdDlsbUF2RnpobE0tTVltaGZWeUJQa0ZtZUp2aFJqcGI5ZWJka3kyMks0OXNncWd4Rlh5d0lfRXR5YWtpYU1IS0g3M2RHTHJ5OGtFTUkzSUd0UHJTRA?oc=5",
-   "date": "Fri, 25 Dec 2026 05:48:03 GMT",
-   "vu_le": "2026-12-25T06:40:39.328049+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "S&P Global's Africa Ratings Stake: Does 26.1x P/E Add Up? - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNek1qMXRUMzJIb0NiTl9XMDFnMklyUWdSWE5QX1hVM2ZHWUJHNWRYMHRRYndab0hzd0g2NEFMenp0cG5rLVliWU4ydGIyamswYWRDNmpPVnk2dk82cTNCUWpNNjh2b3ZSQnZ2VzFiTHdHeXdHaG1XVTljbWZaUUFtdXVXR29KZW1VcGNUcGpvcUFobElTZ25vX3I0aEZqMS1EOW9VMDdWSkFobHZwRHZodFFjZk5OZw?oc=5",
-   "date": "Thu, 24 Dec 2026 16:24:00 GMT",
-   "vu_le": "2026-12-25T06:40:39.328049+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin nears $50,000 in holiday rebound as oil prices slip, tech fears ease - Anadolu Ajansı",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM290R01DX3ZaR1FlZk1NbnQ2WW9vZC1wNTJlVC1rT2hORlQ0UjlBa0c4d2l3QTVfVGFQN2ZKYlRXUEJ2dlZNbEM4dFk5WG1YbkoyckFmcElPZ3hsSXUwYXJSR0VJT1ZaelIxb1FHQWgwaXQzRFVKMXd3b3ZuR0VWQU1Gc1hISWtYdFdXZl9aVGFBYXpQd01rRkgwaXlEQmhkYUFVU1ptb2xDa202UUVHNEJ1MHB0UQ?oc=5",
-   "date": "Fri, 25 Dec 2026 06:37:09 GMT",
-   "vu_le": "2026-12-25T06:40:39.328049+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street progresse à l'approche de Noël, les valeurs technologiques soutiennent la hausse des indices - IDNFinancials",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWU1DM1RDTC1HMGlEekxWLThCRmZ2Z3M3aC01RXpHVkp6UENDclc3OE9VOS1ZSm1odFZwM0dxc0R3bHhzN1k4QVc0VTllSDlPNjM2cXdlTUlQVTA0UEFNQnIzd3I0Vm1DLU81RVNCUGotR0VScjIwdWphRDdsQ1ozOUtlXzRJcnNOR3ZoU00wTEl3UWJRczBfZDE2eFBPWGYtdERmQ192eXQzSXNOMmhFYldtOEM1SjFxUUktbkxfdEtuMUl3eWlEakU4ZHJPbFQtTEhURXhnN0RKQUpOWkhiVU96WmIxN1Jna0pwSQ?oc=5",
-   "date": "Thu, 24 Dec 2026 23:30:00 GMT",
-   "vu_le": "2026-12-25T06:20:39.201009+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Year-End Review of Asian Stock Markets: South Korean and Japanese Indices Surge Over 20%, While Top Performers Experience High Volatility - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnhZLWNvMDEtdWN3OTFTQ1VxS05SdXRGZHdDbFN2b0M5S24yV0lwYUcweHlQTmpXR2VCc2hMeEtEc1Qxb1JGNWpHeGlGczhRLWp6Rlk3Q2NVWm1YZnFjekxodWdHUktHb3FFOW03S2U3cXNnOUM0SEV0dHlZSzVOaF8zdkJNY1QyRTNpN0t4NDhZZlZDUDFLR3lWLVZjQm9r?oc=5",
-   "date": "Fri, 25 Dec 2026 04:45:38 GMT",
-   "vu_le": "2026-12-25T06:20:39.201009+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian central bank turned net seller of dollars in October, data shows - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUVZBNFdlc3BNWkUyS1UyM1pGaTUtTm1Ec1NMQk5wR19OX0pUQ1lfV0I1TjVPX0RSRU0tSkJHeWJIdTVZWkJleWZ1dXpWT3paWHQ3Y2dtbEVsclZRRTkwMl9DcUJ1Nk10ZDFPOENuSi1WS3VjWEpXSFozX0Z0WXB1MnJLdzRGX21KdWZtLUJGdTU0Wm1uckNTbVUtMzdlWDhOd0licFRsbEVHQmlrNHU0dUVn?oc=5",
-   "date": "Thu, 24 Dec 2026 13:22:23 GMT",
-   "vu_le": "2026-12-25T06:20:39.201009+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "BTC price news: Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUVMVkdndWJJWm5yVVRPbUY1VGxPOWdMbzZxWDUzZDczSEVRdURfWTUxYmw0S0NYeXFERU50S1F1YnAxSjRYWVRiMnJfUmdBbzRFS3JkSl8xcURHaWJXTmJrRGFUZzR1ZjhfWjhGY2EteDZva1RfMnk4QUo1VFMzd09GU01USnNMWHhKUXVYYzVNZzhhRVhHelVYN3RyOS01MUxvZC15UW1UTmpGd3ZuU29n?oc=5",
-   "date": "Fri, 25 Dec 2026 06:12:21 GMT",
-   "vu_le": "2026-12-25T06:20:39.201009+00:00"
   }
  ],
  "erreurs": []

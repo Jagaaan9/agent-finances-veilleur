@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46201.06 EUR, jour 0.39 %, mois -15.19 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46204.5 EUR, jour 0.4 %, mois -15.19 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,33 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Barchart.com
+- [Bourse de Paris et Europe] GTA 6 : la vérité sur les 5 nouveaux chapitres - Le Revenu
+- [Bourse de Paris et Europe] Cyberattaque : le ministère de l’Intérieur visé par deux piratages informatiques - Le Revenu
+- [Chine et Asie] NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Singapore
+- [Introductions en bourse] CY2026: Performance of Healthcare IPOs in India - The Financial World
+- [Introductions en bourse] Ujin Pharma Shares Soar 9% on Stock Market Debut - Rediff Money
+- [Introductions en bourse] How the 5 biggest IPOs of 2026 fared: NSE up 44%, SBI Funds down 13% since debut - The Financial Express
+- [Introductions en bourse] Transline Technologies IPO: Samsung entities among 12 anchor investors as firm raises Rs 129 crore - The Economic Times
+- [Introductions en bourse] Carlsberg India Shares End 18.54% Above IPO Price at Close - Multibagg AI
+- [Introductions en bourse] IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom? - IndiaIPO
+- [Introductions en bourse] Carlsberg India Shares Soar Over 18% on Strong Market Debut - Rediff Money
+- [Introductions en bourse] Quest Global IPO: OFS makes up 55% of Rs 10,766 cr issue—What investors should watch - The Financial Express
+- [Introductions en bourse] Carlsberg India holds 18.5% gain after volatile debut - Multibagg AI
+- [Introductions en bourse] Business News Live, Share Market News - Read Latest Finance News, IPO, Mutual Funds News - The Economic Times
+- [Introductions en bourse] Sagar Defence IPO Allotment Date: How To Check Allotment Status Online, A Step-By-Step Guide - News18
+- [Introductions en bourse] Stock market holiday: Are NSE, BSE closed on December 25 for Christmas? - IndiaIPO
+- [Introductions en bourse] Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026 - Inc42
+- [Introductions en bourse] Christmas holiday: Stock, currency, commodity markets closed today; trading to resume on Dec 28 - IndiaIPO
+- [Introductions en bourse] Ananya Birla-Led Svatantra Microfin Lists at Rs 112 on BSE, NSE: Analyst View & Target Strategy - PUNE PULSE
+- [Pays émergents] India's MSMEs face Rs 29.2 lakh crore credit gap despite growing digital and technological capabilities: SIDBI - https://www.indiagazette.com/
+- [Pays émergents] Top 6 Semiconductor Stocks In India To Invest In December 2026 - Samco
+- [Pays émergents] 46 Best Stocks Under 100 Rs For December 2026 | Investment Insights - Samco
+- [Défense, énergie, matières premières] Palantir secures $300M Poland defense deal as Thiel buys shares - scanx.trade
+- [Crypto] XRP price at Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - Yahoo Finance
+- [Crypto] HYPE price on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake - Yahoo Finance
 - [Anthropic] Why is Anthropic stock climbing to a 52-week high today? - Investing.com Australia
 - [Anthropic (FR)] France 5 visite l'Élysée et les ateliers qui le meublent le 30 décembre - Mediaterranee
@@ -431,30 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Après l'Alsace, une artiste bretonne réclame ses Playmobil en costume - Mediaterranee
 - [Bourse de Paris et Europe] FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama
 - [Bourse de Paris et Europe] EURAZEO Cours Action RF, Cotation Bourse Euronext Paris - Boursorama
-- [Chine et Asie] Stocks rise on US-China trade truce in light trading - 香港電台新聞網
-- [Intelligence artificielle] China threatens retaliation over US bill restricting access to Nvidia AI chips - The Jerusalem Post
-- [Défense, énergie, matières premières] QinetiQ Group plc (QQ.L) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] What Has Bitcoin Historically Done in the 30 Days After Christmas? - Yahoo Finance
-- [Bourse de Paris et Europe] VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama
-- [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail
-- [Rachats et fusions] TALCO signs $29.54m deal for 60% stake in Saudi aluminium extrusions firm - AL Circle
-- [Pays émergents] Four ways Nigeria outperformed African economies in 2026 - Business News Nigeria
-- [Crypto] Coinbase exploited for $80 million after attacker identifies bug at crypto exchange - CoinDesk
-- [Crypto] Bitcoin’s Biggest Crashes Ranked — How Long Did BTC Take to Recover? - Yahoo Finance
-- [Anthropic] Anthropic IPO Filing Shows Customers Paying Over $1M A Year Has Nearly Doubled Since April - Stocktwits
-- [Anthropic (FR)] Débrief Transatlantique : les mots de 2026 et ce qui nous attend en 2027 - Mon Carnet – de l'actualité numérique
-- [Chine et Asie] Xiaomi to Invest Nearly $100 Million in CALB as China’s EV Battery Race Intensifies - International Business Times
-- [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail
-- [Introductions en bourse] How the 5 biggest IPOs of 2026 fared: NSE up 44%, SBI Funds down 13% since debut - IndiaIPO
-- [Introductions en bourse] SMEs account for over 60% of India's IPOs in April-November: SEBI chief - cfo.economictimes.indiatimes.com
-- [Rachats et fusions] Key facts: STM signs AWS laser deal; completes PICadvanced buy; Citi and BofA recommend Buy - TradingView
-- [Petites valeurs en croissance] Is XP (XP) Fairly Valued Following Its Strong ROE Growth And Buyback Update? - Yahoo Finance
-- [Pays émergents] 5 Robotics Companies in India to Watch - Equitymaster
-- [Pays émergents] Dangote’s Wealth Hits $68.2bn as Refinery Shares Dip 5% on Second Trading Day - THISDAYLIVE
-- [Défense, énergie, matières premières] Position Exited in Kratos Defense (KTOS) Amid Heavy Reinvestment and Delayed Cash Flow Conversion - Yahoo Finance
-- [Crypto] What Has Bitcoin Historically Done in the 30 Days After Christmas? - 24/7 Wall St.
-- [Anthropic (FR)] Netflix diffuse en direct deux matchs de football américain ce soir - Mediaterranee
-- [Rachats et fusions] Basis agrees to pay ¥1.248bn for disaster-prevention firm - Tokyo Brief
-- [Petites valeurs en croissance] XP (XP) Following Strong Q2 And Buybacks Looks Undervalued But Is The Rebound Priced In - Simply Wall St
-- [Défense, énergie, matières premières] Aegis Critical Energy Defence Corp. (QESS.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Anthropic (FR)] À Bethléem, Noël retrouve des visiteurs et le patriarche pense à Gaza - Mediaterranee
