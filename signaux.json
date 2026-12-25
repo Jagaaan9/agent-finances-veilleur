@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T17:00:39.477784+00:00",
+ "mis_a_jour": "2026-12-25T17:10:39.005707+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46310.32,
+   "prix": 46309.17,
    "devise": "EUR",
    "jour_pct": 0.63,
-   "mois_pct": -14.99,
-   "volume": 94.42376123,
+   "mois_pct": -15.0,
+   "volume": 94.60135392,
    "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "La confrontation technologique entre Washington et Pékin s’intensifie - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWmVwbmx6RWpVUE1hdDZmUHN0Y1J6RFg3VUR6aVFJeVNFWDVBZGI4LVdOMHZacDdYaFVndHBUS3pISV9NLVUwZDRxLXVzbGFmVDAyRndrWnBxdW9jMVc5aWpjcE9PVEtDQmdRMWpleVN0WDVSMEgzRTk2RXRYVDd4TTZMWlI3VGF0Sm9BUFNDWXFtc1RZZGZBb1pQUXZhTGF2UWw3amZDRUNyYjlDRGw3NW13T1piOTV5YTZmNmljNA?oc=5",
+   "date": "Fri, 25 Dec 2026 17:00:00 GMT",
+   "vu_le": "2026-12-25T17:10:39.005707+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips - The New York Times",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXExaHRoc245STdTLUhlZl9HeUZaZXIzY3FUOFFDNnlqUGp3Yktza1NIQVZjY19fZ2RCVUlLVlJ3cWl6RmZucFFycTMtbFI2blVVUW9qSUh5VzUwOFNnTWttLXJ5LTRuYi1lOGQyU2VQc1RzUHZPbm1oZEVfb0FOZjdjSlZXR2pNMG16bG5xOWJWeW5ndzJR?oc=5",
+   "date": "Fri, 25 Dec 2026 05:01:20 GMT",
+   "vu_le": "2026-12-25T17:10:39.005707+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Spanish PE firm Senda launches defence rollup with Aicox stake and €250M fund - Dealroom",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlhDQjQ1a0pSTHpWbkVzTS1iNlM4RVUydXJMTWlxQmxsdW5JRmdzQVpQR2drT1pJVnJieGFDOGR5dGdBUjE3cm5Ga0tFUUppRUVTSk1RV3JxTkdubGdEUXI0VlRDaEpXQkhSMUNrVEZoSnlhUUZ3dVJaV1hjTTFoQXpGaEdoSkdoVWJMbXN1dDBwQzg4Nll4bGk0bTFTR3FFcmdJazVpQjZKZE9rMDA0?oc=5",
+   "date": "Fri, 25 Dec 2026 06:41:40 GMT",
+   "vu_le": "2026-12-25T17:10:39.005707+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Sebi's certification reset gives SIF distribution a boost, enrolments rise - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcUtpbTVlQ0VNZ3hYOXFlZDdXbnRPbVRUQ0g3Q1JvTTcyV0dxM2swMnNxYkFDU0tBMlBHRWF4X1VQYU5ETFhkbTI2TDNab21nMGcyV1U4Y3B0MVRUS2p4dkxnUE5xTEZIN1BEWGhVZHBvbDZHaWlGak0xbzZ6aktwMWJMb3RWZGFtWXROS2NUU2RjNzRVRERqX1ZGQ3lMMVVJUmVFSGpuQkp3ajNCMV91S0JvaldzM1VtWW9aS0xsU25tUGJWOVhSSnNzUXVhSWVzSDF1ZEdpc9IB3AFBVV95cUxNN2FRYXFGWTZLMk01bVQ4WmtBVU8wZW9Na3Y4TVBCXzF1WmgwdURUeExDQnhzSVlSRmVDU3RHOHBMSzFlQmZ0VHNpa29Pc1JqZGgxTUJBTHdYUTlhVk03WnFxR0JNaS0tNkw2M0tGYktHUXhqSU5hSllDMWc3LXR1YTEyaG5UdU9ZTzRLWE41VkROaGJpTDRhSGVLVy1kNkcyc3JsTXhjQ3N5U2pOUHBFZjVxREJTdG81OEJzcm9PNDZhYnJndDhRcXl0TC04VXFDZFRhVW5rYldkRGlv?oc=5",
+   "date": "Fri, 25 Dec 2026 16:42:58 GMT",
+   "vu_le": "2026-12-25T17:10:39.005707+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0lkdHQ1Y3BzZ2NjOXI2d0o3Nmd2b3FTaWxvS2d2NGlaTGFsQm5mbU42aWJoaFFvOW1HRGptSXE0d3FkMEpoTGhuT3hPMEdERUVVNnI2VjZ5azhJang4OEhOQ1ZzNU9CMm5KRVNleWw4UjdBZXNPZlVGVHBaVkJNMm5rTkI3N2VRZnB6ZzhMVUFNODVqWWVnUkxiQXF1QllCSmxEOA?oc=5",
@@ -6397,37 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdGx4cGdOZEMtaHJyRktQQkFMMXh1aWs3dDczbDJkWUU5U0xWVEI2a1lQakdYZVpEcDYxNldmQVlhUHg4eURIeG9MdkRQN1g3em1JU2tDeUotN1M4dmhyT0hDWVFEX09vQWxqM2RlRXJ0ejhzQllGZmZLT1NvSnpzZUNmbVJsR3IzdGZ1QkFHbXR6N2p3czc3NXJrWVRXU0NzYVNucmdPM0Q0b1BuaFFweHc4Y2lHRVo3MzRYcnJWRU9Hd3B3R2NmZHBtOW0zYWhYMWxZ?oc=5",
    "date": "Thu, 24 Dec 2026 12:58:20 GMT",
    "vu_le": "2026-12-25T04:50:41.462302+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hang Seng Index Closes Up 103 Points in Christmas Eve Half-Day Session; Lenovo Leads Blue Chips Higher as AI Stocks Rally - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83LWFfVUIxNlVMS0lzbXRJLUEtT3RJRFdNM1JGaDkxWmdQalBHNDYxZUZ5X2tfZjdKSDZSMWk0LUpEODlCSzU5MVJaQ2c1VlFNUXp2Y1U5Y0paTTBvU2pwVGo4NHU5bW8xN0lvUC1qdWlCb2JmX3c?oc=5",
-   "date": "Thu, 24 Dec 2026 10:55:00 GMT",
-   "vu_le": "2026-12-25T04:40:39.885640+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump says he will sign a bill curbing China’s access to advanced U.S. computing chips - Spectrum News",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcTdxLUlRN0FPUVdBMlExbEJ0WWpLYXdJTDVtZ1lCZUdQbmJQa2gxMnJHbW43NDk4TTNnaENWUlZ4T3JUbnRjSGNHMUMzWnNiT1o5a19TVkd2Z01MbndFN0Z1d21DUklMSGdmV0RyUlhRZTFSX3NzdkNPdmtFZ0xGU0JHUTF5YXZ2blpHTlhhNHViM29qUW44WmcxeUtTQVpIb1o0X0RvQjBubDNkaC0wc19uWEIyUFZnekg0alBVd19pb2dncmFNeXR2dEUwSkRXdzI5S0o5U3h2UQ?oc=5",
-   "date": "Thu, 24 Dec 2026 21:57:00 GMT",
-   "vu_le": "2026-12-25T04:40:39.885640+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONWZlbE0teHlMZ0xtX0YydjM3SEJGc0ZUaTctYVh0NnRjTlltMVl0cmlmbHVBdTk4WjhEMkFpamt1N0JKZ1g5dnYxOUxiMkpwRzllRlltdnN3akRybVJCSXQ0cmJoZXVSZ1V4T1BjUXAxRG81RHlCYkkzdUgwZkhMamEzdHFCRThTa012a0tURE93NWZKcVNSQXBvTDVxRHRwRXprd0pfUzF2bllNcnd6R2lkT00za2lVenJDaHFpZ3R1RTdBNGt4eXViTWJiSzdX?oc=5",
-   "date": "Fri, 25 Dec 2026 04:30:00 GMT",
-   "vu_le": "2026-12-25T04:40:39.885640+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Imperial Brands ready to back £30.2bn Altria and Japan Tobacco bid - Business Matters",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXl1UzFxQS05Y0I1d1pKcldpcjNYMGZvM055MWlBQkxYX2NuS2djdlRaM0JYSUp2a2dWLUNIek0wY052Ym5YS0djNWRSSEMtVl94RS00UEpNSWd0MllmbEFkY1FtYjZOX05qa2MtX2xWS1RETjZTVDBOWTI0eVlYYWtR?oc=5",
-   "date": "Thu, 24 Dec 2026 14:00:01 GMT",
-   "vu_le": "2026-12-25T04:30:40.965261+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

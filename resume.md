@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46310.32 EUR, jour 0.63 %, mois -14.99 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46309.17 EUR, jour 0.63 %, mois -15.0 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] La confrontation technologique entre Washington et Pékin s’intensifie - Le Revenu
+- [Chine et Asie] China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips - The New York Times
+- [Rachats et fusions] Spanish PE firm Senda launches defence rollup with Aicox stake and €250M fund - Dealroom
+- [Pays émergents] Sebi's certification reset gives SIF distribution a boost, enrolments rise - Business Standard
 - [Marchés mondiaux] Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Yahoo Finance
 - [Bourse de Paris et Europe] La pression acheteuse s’intensifie sous la borne haute du triangle - Bourse Direct
 - [Chine et Asie] Bitcoin taps $50K for first time in 2 weeks as Santa rally holds - Cryptonews.net
@@ -452,8 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Stocks rise on US-China trade truce in thin pre-Christmas trade - AFP.com
 - [Anthropic (FR)] Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com
 - [Anthropic (FR)] Un jeune de 19 ans sera jugé pour la fuite des données de journalistes - Mediaterranee
-- [Anthropic (FR)] Un vol direct Mulhouse-Sétif sera étudié, selon le ministre algérien - Mediaterranee
-- [Bourse de Paris et Europe] UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama
-- [Intelligence artificielle] 2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Nasdaq
-- [Petites valeurs en croissance] Ceres Power Holdings (LSE:CWR) Stock Looks Discounted Relative To Future Cash Flow - Simply Wall St
-- [Pays émergents] From Soldier Field to Brazil: Netflix's big sports push (NFLX) - Seeking 
+- [Anthropic (FR)] Un vol direct Mulhouse-Sétif sera étudié, selon le ministre algérien - Me
