@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T09:00:38.811391+00:00",
+ "mis_a_jour": "2026-12-25T09:10:39.800757+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46771.89,
+   "prix": 46677.53,
    "devise": "EUR",
-   "jour_pct": 1.64,
-   "mois_pct": -14.15,
-   "volume": 37.07780362,
+   "jour_pct": 1.43,
+   "mois_pct": -14.32,
+   "volume": 37.4737005,
    "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 538555111,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic : les 3 000 milliards de dollars en ligne de mire ? - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY0JXN1MwcVc3dEJYdWxLX25pMjZtNHJsTTM0QWpBUE1jZS1Pb0tFeG8wbktsOV9KZjBiS0Z2bEhJMFlQYnZubjdxdXlaYW5OOGs0RENqMHdYU3FIaWswYWUxTDJSbU02WUlMQ0t0bUF2QTNLZUdHT0swUWtVcktrZkhtQjhydkYwTl90N3NMR2prRUd0MmdzSWZ1d00wdkhnWVM3RVotNFRrWEhjcUJ5LXhuZ2g2TlU?oc=5",
+   "date": "Fri, 25 Dec 2026 09:03:00 GMT",
+   "vu_le": "2026-12-25T09:10:39.800757+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Trump Plans to Sign Bill Tightening AI Chip Controls; Chinese Stocks Fall 2.2% for Worst Week in Nearly Two Months - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpRUp2ZHlOb1c5YURxSmRneFlpZ29QRmR3amYzbU1hUWxKRjNfc2pHNTd3Rm5ncGxnMDljT2lQSDRJbHRVeVFUV1pmNWlpUVBKa1VDV2NkcGN5MEN5akVsb09zZHBPR296aERWVVAtaUxHQjhNSlE?oc=5",
+   "date": "Fri, 25 Dec 2026 08:25:00 GMT",
+   "vu_le": "2026-12-25T09:10:39.800757+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump set to sign bill seeking AI chip curbs on China: What we know - Al Jazeera",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
+   "date": "Fri, 25 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-25T09:10:39.800757+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "NVIDIA Corporation (NVD.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uTU1JTGN0bkExOC1KZWRrRy0wNmFLOWZFdE9jUElKbVZtTWdwR0tYVmttWXFkZnA1a3pWSF9VNUZpS2xTNk9aaUJnOUpvRVRFckhF?oc=5",
+   "date": "Fri, 25 Dec 2026 06:38:41 GMT",
+   "vu_le": "2026-12-25T09:10:39.800757+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "ZEC Surges 15% to Lead Crypto as Santa Rally Sparks Short Squeeze; Anthropic Tops $160 to Hit Record High - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcVNHMWlBOEVmSDNfcElyUDVZYU5VcWtQTzRPQndabXJkaXBDTzc5VG9pclczS2h1RktzN2p4cDNELTBidGlreUktUk9EeV80THhTX01YcEowNjc0Q2dQd0FaZkluemlMb0s5Ty1xN3dWVFhoT0pfNGprVDFlSmNZYVBEQjlaUEdxSWxvak1XOWRPeTkzUlNmal84TjFXNDhhdnJTTTBXVVpnV2Uza29KU19sSVl5RzZUWDlBY0VSNkZjemctTmwzMU9nMUlGajZRSFgxUkZjLW1aektqdUlEM1BfcFJNSnZEWW9tQmQ5bjZmVEl3M2c?oc=5",
+   "date": "Fri, 25 Dec 2026 08:25:39 GMT",
+   "vu_le": "2026-12-25T09:10:39.800757+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Beijing Saimo Technology Co., Ltd. Class H Market Cap – HKEX:2571 - TradingView",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOLTBUVXFwUXB5dF9oZENkeG9UQWxvR1k4XzZ1UFFOdHozX2NiMS1oUFBXVUVGdHZlMkdtYVU0UDRrTnI3VXFpOGlHb0d3SVB6dlM0VVE1NUU2RWZnSHJiY3lwU3FyWmVVYU1PeXpyazJlWWNsX19DTHZZUlhpQU5MZXE2OXlXcmZEUUpDR0g3RTJuSzBpeWFmb3BkbDhIQ0tSRWpZVGZodVF0OE9QRFl6ZHl1aTJRVGxqaEY5RGczanVuSXpVNWNSbU43THVCR1FDSDF1REh2YUZzVXVhMmU0VzhyZUoxcFJxNlM2X1diVFpjNFpKX0pROTI0YW1PNlhyQXQzSFg2SVlfS0s2MTR6T01ra2ZVVmpU?oc=5",
    "date": "Thu, 24 Dec 2026 13:13:00 GMT",
    "vu_le": "2026-12-24T16:30:40.700483+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris en hausse, pour une séance écourtée - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcklvLXNvUEpUQkptUS11amNHa1FiSlBNanNraU9jNFBHQXAzOVNZVzk3NE9UVFNkRHRKTWJrTEp4ZmxCMFh6ZXZSb3EzN0JTbmNrQnpfa1ptRE9lY3BnVFpTLTZGaVc0RGJLMDNjdnA2N0FJTjhJekdpWU5pT3pXYVlDcnpocFRZYVB1MDFnX3BSQU5tWkUwOF80eXc0T2RJa1RTaTJJUkZ0aXkyT2lLLU9uS3l2VktvQ1dqNk1nOTIwZHFpSWZody1kYzllaWFzVFpzTGFJSHJqZ0t2QU5sYmpRQzdxVGc?oc=5",
-   "date": "Thu, 24 Dec 2026 13:35:00 GMT",
-   "vu_le": "2026-12-24T16:30:40.700483+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVFmamJFUFJYcmxFanFldDQ5MjQ1elpueThBakxwSVh1UmpyRDJ4OHRlSlc2NEwxLW5QZHB4Qm5RZ2ljTXVBTFZWdmV6WV9aUzJjZFNzZno2X2I0TlhJT2VMYnlfSWhEeGpRQlJuRE1xTHgyS0ZaRU1HdUtHeE40NTNjeDNQelZUa2l1b1l3MGJzdndHTkE?oc=5",
-   "date": "Thu, 24 Dec 2026 16:20:02 GMT",
-   "vu_le": "2026-12-24T16:30:40.700483+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Comfort Systems USA (FIX) Leans On AI Backlog Growth, Is It Still A Bargain? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNakdUM1FEc3BLYUwzMzBjbWRuQ1hKcHVuOUdpMUI5bFljVnZrd01OdEJzMmlLV3ZaS213NUl5QlVobFNzREZtbV9ha2h2RDFvVVFlenVGV1g5S1ItWFFaMVlORWtzRHEyZ292MXNGVUtNN19UTXJ2a2ljck9FOEFSd0hvOVFTSVdESVQybENPRS1nNzZBWGFlcUpWRDlaSktGbzlaNnFwbFVRWnBtWGdQcXZEY05Ja2t6Mjh3ajlwb2xpYVZxQUFRdlZHVGZkd2wxYVI2ZEZxVdIB3AFBVV95cUxOWkl1Q1U1MFNCdFNqN2ZxYnBlUjdYbG9UYXR2a21RMlRxRmtLLUVnaWdXUklrODhmXzZvVzFqS0RwQ3M2SkF0NFc0Y0g4VU5UM2d3Mm1wUDlJQ1hqa0dpRVBhaDBnSzRIV2VibVNGRllJVHhSNU5vSUdzNEFSR0JfN1p4WDZkdEloUUdkNVZqTFhPUEhSWEZpTXFUczNOcTFPR0JMZlBTaVdDUE10S0U0emNzU1R0MkFDeDF3a05VUVRQTm5ZOXNFQXpQcGlMcTM5YW1rdmZSMFliYXND?oc=5",
-   "date": "Thu, 24 Dec 2026 16:10:07 GMT",
-   "vu_le": "2026-12-24T16:30:40.700483+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic : bientôt 3.000 milliards de dollars ?... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdWFBaFlZSlAwZGM1UTFOVmM1Y3dEV1RQcXNTdkdNS1pNZVIyYWZwSUVzU0FSbEhyYjVORk1YVlNjRXdXSE9xekU1MGE1czJXOVY2TWk3N09lZHZjSW1hUG9Ba05Xd0w4bUhramhhWUNoRUVmb1hyVUctZS01VGNOYm1hUi1TOU1SS1VoakNwNzJFLWNE0gGaAUFVX3lxTE1ZUzcwc2xFbU9uNDg0eFd4X0tCcUR3UF84Tm5ZV2hjcURFVEttQTd4VTZZOEVBaVUxdjNhUXZYQ2RtMURIa1puZUN1d2F2eE5JVklqa3gzcTE5djNHYU5VcFB4VVhMb0NPdTdFYlZ0dVNqUDJIa0M3ejRQQnc5M3dUNmtkcGVNOFpDM3F4OVJfTmRxalJjQ05BQWc?oc=5",
-   "date": "Thu, 24 Dec 2026 15:09:00 GMT",
-   "vu_le": "2026-12-24T16:20:39.003860+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourse de Tokyo : le Nikkei termine en hausse de 0,7 % avant Noël - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMXk5ZEVTaG8wd0FPZTNRRG5JMlhvaXE0bnBPalZNZjdzQVoxSjVkWmw4RWU1LUFRWWVYeFZJaFJNazV1VElaWVBXOW5tcmJwNDUxY1h5MjU0UXpMbzJsM0RsQmNBeUt3SHVWcnVmTXdieG55dUVYV1NYZzNtRkk2bXdrcDJhUWdyNWdndjFWT3JWR3VELXpxeEFUZEYxd3hzSzZzWjRYQlhodw?oc=5",
-   "date": "Thu, 24 Dec 2026 08:37:00 GMT",
-   "vu_le": "2026-12-24T16:20:39.003860+00:00"
   }
  ],
  "erreurs": []

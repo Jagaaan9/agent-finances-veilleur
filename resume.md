@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46771.89 EUR, jour 1.64 %, mois -14.15 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46677.53 EUR, jour 1.43 %, mois -14.32 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic : les 3 000 milliards de dollars en ligne de mire ? - Le Revenu
+- [Chine et Asie] Trump Plans to Sign Bill Tightening AI Chip Controls; Chinese Stocks Fall 2.2% for Worst Week in Nearly Two Months - BigGo Finance
+- [Intelligence artificielle] Trump set to sign bill seeking AI chip curbs on China: What we know - Al Jazeera
+- [Défense, énergie, matières premières] NVIDIA Corporation (NVD.F) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] ZEC Surges 15% to Lead Crypto as Santa Rally Sparks Short Squeeze; Anthropic Tops $160 to Hit Record High - NewsBreak: Local News & Alerts
 - [Chine et Asie] Beijing Saimo Technology Co., Ltd. Class H Market Cap – HKEX:2571 - TradingView
 - [Intelligence artificielle] China threatens 'resolute' response as US moves to curb AI chip sales - Fox Business
 - [Pays émergents] Global Investing Outlook 2027: Top Trends and Risks - Barron's
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] ENGIE Cours Action ENGI, Cotation Bourse Euronext Paris - Boursorama
 - [Bourse de Paris et Europe] VINCI Cours Action DG, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] La Banque centrale européenne pourrait ne pas relever ses taux d'intérêt en février 2027. - Vietnam.vn
-- [Banques centrales et taux] Atlanta Fed lowers Q4 GDPNow estimate to 0-handle territory - TradingView
-- [Rachats et fusions] Alaska-Hawaiian airlines merger advances in 2026, but work remains - The Business Journals
-- [Intelligence artificielle] Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail
-- [Rachats et fusions] Review: the XPLR piece holds every number to the wire text, and its one soft spot is a retail-float guess - Quantisnow
-- [Intelligence artificielle] Donald Trump set to impose export controls on AI chips to China - Financial Times
