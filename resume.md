@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46987.37 EUR, jour 2.1 %, mois -13.75 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47068.79 EUR, jour 2.28 %, mois -13.6 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] L'indice des prix PCE conforte la perspective d'une hausse de taux - Bourse Direct
+- [Intelligence artificielle] Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - The Motley Fool
+- [Intelligence artificielle] 2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Motley Fool
+- [Intelligence artificielle] 3 Winning AI Stocks to Double Up On for 2027 - Yahoo Finance
+- [Crypto] Only 2.3% of Moved Dormant Bitcoin Reached Known Exchange Wallets - PrimeXBT
 - [Anthropic (FR)] OpenAI contre Anthropic en 2026 : la course à l’IA a changé, qui a pris l’avantage ? - Invezz
 - [Rachats et fusions] Why is XPLR Infrastructure stock surging today? - Investing.com
 - [Résultats d'entreprises] NetApp Q1FY27 Results: Revenue up 30% YoY to $2.03 billion - scanx.trade
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Trump, Denmark, Greenland to sign deal in bid to end Arctic standoff - DD News
 - [Pays émergents] Carlsberg India shares surge on debut, boosting interest in liquor IPOs - Reuters
 - [Rachats et fusions] Christian Dior restructuring: Arnault Family announces 426-euro per share cash offer - FashionUnited
-- [Chine et Asie] Hang Seng Index Closes Up 103 Points in Christmas Eve Half-Day Session; Lenovo Leads Blue Chips Higher as AI Stocks Rally - BigGo Finance
-- [Intelligence artificielle] Trump says he will sign a bill curbing China’s access to advanced U.S. computing chips - Spectrum News
-- [Crypto] 1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen - The Motley Fool
-- [Rachats et fusions] Imperial Brands ready to back £30.2bn Altria and Japan Tobacco bid - Business Matters
-- [Rachats et fusions] Nasdaq Composite Stock in Focus: MiMedx (NASDAQ:MDXG) Clears the Antitrust Gate for Its Sanara MedTech Deal - Kalkine Media

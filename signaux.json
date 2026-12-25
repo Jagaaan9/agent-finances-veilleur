@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T10:10:42.209626+00:00",
+ "mis_a_jour": "2026-12-25T10:20:41.819480+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46987.37,
+   "prix": 47068.79,
    "devise": "EUR",
-   "jour_pct": 2.1,
-   "mois_pct": -13.75,
-   "volume": 61.63462247,
-   "volume_relatif": 0.29,
+   "jour_pct": 2.28,
+   "mois_pct": -13.6,
+   "volume": 64.04701793,
+   "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "L'indice des prix PCE conforte la perspective d'une hausse de taux - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRmlpOGdtOVdUR3MyaEs4YkRBX0tFckkwcGtfNDJYWVE5MGdsX2c4QW9XbHNXUXF1MEQwbmdqa3NCYkhOOGZkR1ZjQUFjLWRFYk9vTjFLTVhkZnpma3FZS2RKaDM5VDJiZGhibGE3Sk51cjdOclgyWkVQS2JCOHBKd05mM3c4ZGVKaDR2T1NWbElLQktKNkxPelZVeW9pX1FkVF9Nd1hKTEc3dU5RZTZmbFd1alE5TV8wb0VhbDh0MG4ySTljY3VuMmxmNGVnSXFfNXk2YWhNeklSTENObklsZFQtVko0LU9LOWkzay16TDh6SjEzZFYtM004R01ZT0VtWnFnOTloeUVTSW1jTEI5aHlqR2d6TlB3S0ZTZGkzMXIxRGpmbXc?oc=5",
+   "date": "Thu, 24 Dec 2026 16:17:00 GMT",
+   "vu_le": "2026-12-25T10:20:41.819480+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVBFYlhUenhQeDRSQ0ViWUZpM204QWVmZFNhbUFFWFBXSW13bXFkOGZDSEp2ZXRIR3BrSTNaQXV5dUhyUjR6cFVCZGJNMVdVeVN4YXdFQ0ptbV9JQjhsdTVLSzk5SkJyVEt2bFpBU2JEVExaNkVmazNhWU1pd0JtUFdtenVCODZ1cU0wOEotMGdrQ3pBa2lVc3NQQWV6ZHJ1UURLTXFsZm9fVDVzQUVJb0NPWjlYYmpVRGtPb3RCRlN3aU1Mc2FnaTIzMkNHbnhqVklvWDBQekZRTy0tdmc?oc=5",
+   "date": "Fri, 25 Dec 2026 10:09:02 GMT",
+   "vu_le": "2026-12-25T10:20:41.819480+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWs3RDBiTmpCU09qSzM2UVhKcEtoeWRydWRpVlZYTkt3VzJIdHM3c3BjRGNpUXBiMFJwYWV6a3VFcDVDNXpXVVNwLV9BXzV4bV9vQVY2MGNKSXdWTmdBb1NKQkh3VjFzY0xlUVduaV9Rb0MxRW52RVpLQUJUR3dSSjJlOTF4TWc3TWhSdEtsd0pxbEFVTVE0dDF0OC02ZDNRR3VqTFNkOElwTGRZY3VSQ2hMY3RIZw?oc=5",
+   "date": "Fri, 25 Dec 2026 10:09:02 GMT",
+   "vu_le": "2026-12-25T10:20:41.819480+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "3 Winning AI Stocks to Double Up On for 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaWE5U0c5UkFzXzdOVUx1OFZTX0RCN2o4d3M0WWxJZUNLS01zNjBDQnBuWUExX0FNaXVoZEhNUDRaeUVjYnkwTU04NGZxTXcwMEhCREd5aE5wcUtlS1hpUHdWUXNETXN5YXptOU9tMVlwbGJQd3hZc0NIQnBtb01PaC0tcVRLbFM2UHFFeGp3U1NUSGFR?oc=5",
+   "date": "Fri, 25 Dec 2026 09:43:01 GMT",
+   "vu_le": "2026-12-25T10:20:41.819480+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Only 2.3% of Moved Dormant Bitcoin Reached Known Exchange Wallets - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUFZ3RzhDNmJPZktramU0TDFUTEtxMklaVEhxVzl6aEl1d3RCV2ljYmh4OWlGelYwbGxOYTZ5ajZDS3d3WFktWjB4emFoSFRUMXNmWEt3TlJaWU12WEtCVTYzS3dTUFZldHVtSjdWaVphREtxa0RxSXVpUjFEdnduc19taGRKcHk2Qy1fR0FQSnQtSzJiVlE?oc=5",
+   "date": "Fri, 25 Dec 2026 10:01:58 GMT",
+   "vu_le": "2026-12-25T10:20:41.819480+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "OpenAI contre Anthropic en 2026 : la course à l’IA a changé, qui a pris l’avantage ? - Invezz",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTFRKazI3NzYwSHF0LXZEQ1FEVnB5SkFuR2NzUXdneDhFUDRJYzJfcVNZWjRWTWRjRkxTY3dJaVlteGZET1pBRUhEajgxTklsSGk4bzhZTWFjNEt3TGVSTExkTGkxVnFTVUloSFhFc1hQejh3TjBldnBvS19pY2t2ZjQtdFJQWXBJUThROHNfU08tY2ZGNUhEcw?oc=5",
    "date": "Thu, 24 Dec 2026 17:37:59 GMT",
    "vu_le": "2026-12-24T17:50:41.466825+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Sensex, Nifty Fall In Early Trade As US Inflation Data Strengthens Fed Rate Hike Bets - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMEhZYUVwM3h5OG5iSDlNMzdVbHUtZnhTdzF3QmhoMDcxbHRHMTF1VEZXd25nQzJxeGVHVTNOY2dpNmNMSUQybndWMllLWEZjQ25HQ3lhbGFwZUJBSnhMcXFzTUFBTVdfazlPU0oxVjJITDVOWUxDVTZRMHRpVzVURTF1dUVtajBDVWlBNTNEZU9fa0piUXFWSVJOTDI4OEF1VDduUWdIV1lGUXIxeGVKLVgteDJ3YnU5ZmhuUU5seEJWNTA4bFlFZXIzVmVMeHptczB4T3pnTQ?oc=5",
-   "date": "Thu, 24 Dec 2026 15:00:46 GMT",
-   "vu_le": "2026-12-24T17:50:41.466825+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian shares advance on US-China trade truce extension and a rally by US stocks - Audacy",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTTZwblJtODZ5RTdmZy1FTWp3dFdPTHF0WmhIWktuWVAtV01wYk5aTjMyeTJmRnF4VWkyMkEyYlBSVkVEUHBwQ3BUbjBETUV5SW9wN0VfOTdTVGVhWFE2cWJnQU1SWHY5bUtnNV9sdjNtbUM4d2h5YWpZczhobUhqWGFBdnQ2dmtVYjJoQkZPSVhoS0xraDAxbTkzNE0xamdXZlpmWFlhbFJvZzlOdlk5ak5hVUVpQVU?oc=5",
-   "date": "Thu, 24 Dec 2026 05:03:00 GMT",
-   "vu_le": "2026-12-24T17:50:41.466825+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU1ZuWnZPcy1QczhKSEJ0RVZMbTBfTG1ZSHU3SGFCZ2NFTTl1WVdtRFJ0OFNuYnB3aHJJT3NlQzlveEdFQWxKXzFtME1PZmlhcnJ3TmJQd3VmMlNUM09WMkdDWFVPbWdOaTNFZ2xHalpYWmdMRXZ2bHFydW54MGJYcDZJeVFJMXVpbHJJZjlyZXc?oc=5",
-   "date": "Thu, 24 Dec 2026 17:38:44 GMT",
-   "vu_le": "2026-12-24T17:50:41.466825+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "European shares extend winning run as defence sector leads broad-based gains - Sacramento Bee",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PUWczcnhqTzNSZmwydk1QTGhtQ3hwbzY0VHRSdjlZX0E3MV96LVBPMkFGTW9HVG9sOWtUZU5kbmxJMXdlZkFwcDhobXdOaHltTGhaMkIyZHF4OGhSZnRkeGpweHZlLUszYV9OQ3JMYXJpdzFsb19PLVUxUQ?oc=5",
-   "date": "Wed, 23 Dec 2026 18:13:14 GMT",
-   "vu_le": "2026-12-24T17:50:41.466825+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L’or progresse tandis que le dollar recule, les inquiétudes concernant une hausse des taux de la Fed persistent - EcoActu",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdE1aajMtSGZ0TmV2b255QW95STdRZzFtWVJIeE1idzFJY005TXVhSGpEWXZ2aDNOMF9EdV9oTEpKbXp4WGFtRmZFdkdUcGU2NWhMeEY0VnQ4S1ZabjhGX0djNzFuYVZZQ2lGakdGbno4cG5vdjN3LU9yT2ZiUU9SeE9hN1g5UENiZkYwMHVfTW5HMTlpaEpFSjJ2YkZ0SEFTUUwxTkdFSVhXejZJMlF6MENqWHNEa3dHQXlWUlA5N1Zzb1FkMDJWLQ?oc=5",
-   "date": "Thu, 24 Dec 2026 17:34:31 GMT",
-   "vu_le": "2026-12-24T17:40:40.977650+00:00"
   }
  ],
  "erreurs": []
