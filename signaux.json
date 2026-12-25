@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T09:40:38.229979+00:00",
+ "mis_a_jour": "2026-12-25T09:50:40.765326+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46853.94,
+   "prix": 47087.77,
    "devise": "EUR",
-   "jour_pct": 1.81,
-   "mois_pct": -14.0,
-   "volume": 40.74589428,
-   "volume_relatif": 0.19,
+   "jour_pct": 2.32,
+   "mois_pct": -13.57,
+   "volume": 52.21678989,
+   "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,9 +279,9 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
-    "capitalisation": 3519986763,
+    "capitalisation": 4323725302,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 538555111,
     "per": null,
@@ -693,7 +693,7 @@
     "mois_pct": -3.22,
     "volume": 691653,
     "volume_relatif": 0.63,
-    "capitalisation": 507106234,
+    "capitalisation": 521603988.99999994,
     "per": null,
     "bourse": "EURONEXT",
     "secteur": "Health Technology"
@@ -1234,7 +1234,7 @@
     "mois_pct": 20.06,
     "volume": 259987,
     "volume_relatif": 18.82,
-    "capitalisation": 35077461832.26512,
+    "capitalisation": 35174360478.90627,
     "per": null,
     "bourse": "LSX",
     "secteur": "Communications"
@@ -1276,7 +1276,7 @@
     "mois_pct": 0.75,
     "volume": 157048,
     "volume_relatif": 6.57,
-    "capitalisation": 3323198136.2224836,
+    "capitalisation": 3291639743.2043066,
     "per": null,
     "bourse": "LSX",
     "secteur": "Energy Minerals"
@@ -1518,7 +1518,7 @@
     "mois_pct": -25.49,
     "volume": 39620362,
     "volume_relatif": 60.5,
-    "capitalisation": 537465705,
+    "capitalisation": 378216585,
     "per": 38,
     "bourse": "HKEX",
     "secteur": "Distribution Services"
@@ -1616,7 +1616,7 @@
     "mois_pct": -15.07,
     "volume": 526000,
     "volume_relatif": 0.39,
-    "capitalisation": 610237332,
+    "capitalisation": 548329202,
     "per": 4.2,
     "bourse": "HKEX",
     "secteur": "Retail Trade"
@@ -1716,7 +1716,7 @@
     "mois_pct": -9.57,
     "volume": 62502800,
     "volume_relatif": 22.02,
-    "capitalisation": 1477810546,
+    "capitalisation": 1445833222,
     "per": null,
     "bourse": "HKEX",
     "secteur": "Health Technology"
@@ -1772,7 +1772,7 @@
     "mois_pct": -11.35,
     "volume": 16056000,
     "volume_relatif": 15.14,
-    "capitalisation": 10635307068,
+    "capitalisation": 11723979533,
     "per": null,
     "bourse": "HKEX",
     "secteur": "Non-Energy Minerals"
@@ -1872,7 +1872,7 @@
     "mois_pct": -13.86,
     "volume": 21348100,
     "volume_relatif": 1.3,
-    "capitalisation": 1224058244,
+    "capitalisation": 1137654045,
     "per": null,
     "bourse": "SZSE",
     "secteur": "Producer Manufacturing"
@@ -2852,7 +2852,7 @@
     "mois_pct": 18.17,
     "volume": 1699394,
     "volume_relatif": 5.88,
-    "capitalisation": 1926095320435,
+    "capitalisation": 1716673011475,
     "per": 64.8,
     "bourse": "BSE",
     "secteur": "Producer Manufacturing"
@@ -2866,7 +2866,7 @@
     "mois_pct": -13.59,
     "volume": 210000,
     "volume_relatif": 1.45,
-    "capitalisation": 811565602,
+    "capitalisation": 729033458,
     "per": 21.4,
     "bourse": "BSE",
     "secteur": "Commercial Services"
@@ -2952,7 +2952,7 @@
     "mois_pct": 0.96,
     "volume": 605146,
     "volume_relatif": 165.49,
-    "capitalisation": 183024239644,
+    "capitalisation": 197640664694,
     "per": 323.7,
     "bourse": "BSE",
     "secteur": "Non-Energy Minerals"
@@ -3022,7 +3022,7 @@
     "mois_pct": 12.73,
     "volume": 3355430,
     "volume_relatif": 85.65,
-    "capitalisation": 108612107806,
+    "capitalisation": 116981466283,
     "per": null,
     "bourse": "BSE",
     "secteur": "Health Technology"
@@ -3050,7 +3050,7 @@
     "mois_pct": -13.94,
     "volume": 981819,
     "volume_relatif": 70.85,
-    "capitalisation": 13522446931,
+    "capitalisation": 13509214766,
     "per": null,
     "bourse": "BSE",
     "secteur": "Finance"
@@ -3066,7 +3066,7 @@
     "mois_pct": 206.35,
     "volume": 12980477,
     "volume_relatif": 1.76,
-    "capitalisation": 3519986763,
+    "capitalisation": 4323725302,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -3094,7 +3094,7 @@
     "mois_pct": 139.67,
     "volume": 19567018,
     "volume_relatif": 0.33,
-    "capitalisation": 563905345,
+    "capitalisation": 547661118,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Electronic Technology"
@@ -3136,7 +3136,7 @@
     "mois_pct": 119.09,
     "volume": 1018518,
     "volume_relatif": 0.2,
-    "capitalisation": 18178633445,
+    "capitalisation": 18082662629,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Health Technology"
@@ -3250,7 +3250,7 @@
     "mois_pct": 36.62,
     "volume": 4661373,
     "volume_relatif": 1.1,
-    "capitalisation": 27249761180,
+    "capitalisation": 28571818562,
     "per": 15.9,
     "bourse": "LSE",
     "secteur": "Consumer Non-Durables"
@@ -3292,7 +3292,7 @@
     "mois_pct": 25.29,
     "volume": 215182,
     "volume_relatif": 0.8,
-    "capitalisation": 907864500.3363316,
+    "capitalisation": 901956941.3719202,
     "per": null,
     "bourse": "LSE",
     "secteur": "Utilities"
@@ -3320,7 +3320,7 @@
     "mois_pct": 25.05,
     "volume": 128642,
     "volume_relatif": 0.25,
-    "capitalisation": 1121922847,
+    "capitalisation": 1125801574,
     "per": 46.1,
     "bourse": "LSE",
     "secteur": "Electronic Technology"
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3548,7 +3548,7 @@
     "mois_pct": 15.07,
     "volume": 886000,
     "volume_relatif": 0.13,
-    "capitalisation": 45852625792,
+    "capitalisation": 45879210267,
     "per": 11.4,
     "bourse": "EURONEXT",
     "secteur": "Communications"
@@ -3604,7 +3604,7 @@
     "mois_pct": 12.0,
     "volume": 364998,
     "volume_relatif": 0.16,
-    "capitalisation": 120762415858,
+    "capitalisation": 120930373974,
     "per": 30.3,
     "bourse": "EURONEXT",
     "secteur": "Health Technology"
@@ -3618,7 +3618,7 @@
     "mois_pct": 11.26,
     "volume": 513877,
     "volume_relatif": 0.31,
-    "capitalisation": 1645825355,
+    "capitalisation": 1659260720,
     "per": 97.1,
     "bourse": "EURONEXT",
     "secteur": "Consumer Services"
@@ -3626,6 +3626,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "ANT: Anthropic Stock Hits All-Time High. Is That the Gift That Keeps on Giving? - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQTNDeXc1TG9IUWFuMVFpZndudTVGX1dheHppSFNkVG1KWlFDYlZ3N1F4M0hBRzFaS051M0pJdE5FclNiVGFjQUt0R0ZmZC15cU5xVFVjVHNfdWtPQk5NeGxkY2p3ZDRwemp6VDBxeE9oTVp6ajNKbmlQXzI0QnhvbGF3WWUxd0dYMGY0TlcyQ1BDazA0clFBRXl6TWZuT0hCRmZLU1ZJSFRTSEd6TThNdTdmQzgxNlFPaWNGWlF3eGpILUxqMzBZV1FhWjhkaHc3UVpISA?oc=5",
+   "date": "Fri, 25 Dec 2026 09:19:26 GMT",
+   "vu_le": "2026-12-25T09:50:40.765326+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le yen japonais recule vers 162,00, les données américaines confortant les anticipations de resserrement monétaire de la Fed - www.tmgm.com",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWURCTnJ6aDJiSlRBYzVRMUlzU0cxQ3pxVVprQmZpZVRJVjVLS3RhRG5oNjVRTm1kYjVTVVMyZFlWNVA3OVQxOTcxWWNtWVN2M1k2N0hHUWlYVWYzMTd5S3QtWFdyWE51eFA1ME5wZzFObnVWdFhoa1dJWmFWTTU3dXJ4RzZBR1VYWFc0Tm5LTElUZnREVmNZaDlESm4tOElNZ3JTbG5Fc1NKb3ZpTFFWVGFiREw4RjktN2JCZjd4OWRrdU9BYnlRUV9NNG5qOU0?oc=5",
+   "date": "Thu, 24 Dec 2026 11:55:29 GMT",
+   "vu_le": "2026-12-25T09:50:40.765326+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian shares advance on US-China trade truce extension and a rally by US stocks - Bay to Bay News",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTWx0Ti1ZRGpBdl9jX2RhM3d1bnBWSnluSnN1cHUxNkZTUmpsZXdxMllBTUh3WkJQMWxkRWltTXhIOWgxY0xkT2dBbjNQdnNjNmE1ZmJISUZVeGpxdzl5Y2dRT21vRV9WODFiU2NQbElJNy0wM21SYjYxQl9yRVNOcGlGUEk5VEFsanE1bmk1MmpFRW5OaUtoY0pzdl9aNDNtRXA2ZWVwb0ZHMG9rNXFUZGpMNXhLLVBoN2lF?oc=5",
+   "date": "Thu, 24 Dec 2026 21:50:18 GMT",
+   "vu_le": "2026-12-25T09:50:40.765326+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Bitcoin taps $50K for first time in two weeks as Santa rally holds - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa25kMnU4dU02Q181U1FZMW5iM19XWW91S2ZrZmFOM0JwNVk0elZTamw1dld1ck9IWVBiV3pLNlNIMzNrbXdlWFR1dHJ6UGJZaklDc2ZfaHRBUUt4YVhhV3lmVUhReEF3alEyWWxwWHJYUkNpWndSckozajJqYmluNktDSXV3a3UwWVN3aGFBUkpaUzdjRTk4UThMQWREOGFMRVlGeGNKekVaTGF6QmhNZXhmdExNWjRxN3ZqelJzeFVoa1JSTmhWbw?oc=5",
+   "date": "Fri, 25 Dec 2026 09:42:25 GMT",
+   "vu_le": "2026-12-25T09:50:40.765326+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump plans to sign sweeping AI chip export bill as China threatens countermeasures - Fox Business",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnlFdGJ1LWF5c2IwS2hYVXdTblRIdk1DVk1RN1cwNkt1YVg2TE1tR0tRT3pUeHFyaU9tblkyQzRIRkJ0SnQ3ajQxVU5ySWZkekY1VUZnTjlDN3NsTTZoWVlXNlh3emRocjhETFpOVDJDbmQtb2IxQ2tSTV9NbkFVdUVNR3R4TUXSAYwBQVVfeXFMTXBIaFc4bjdXbkZJYlNBMzNseGxEWHlRMGdhUEZBd2hoZl8xQTAtc2h5aEZnYTNESVRSTmdfMloyTzVIMVdkT250ZzQtUXRua2RZNUtzSEFDTG1oLVhIQU5vN282a2NfYW4tUWdNZkIzY1g2cUNYaS1NV1JhaFNjMFJoeWFpR3RzdzlBWmU?oc=5",
+   "date": "Fri, 25 Dec 2026 08:51:00 GMT",
+   "vu_le": "2026-12-25T09:50:40.765326+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Higher borrowing costs, rising prices to make housing demand more selective in 2027 - https://www.indiagazette.com/",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmZtQkk4ZGRuREwxajVIX1VremZ4NTVlZk0zYmxVRm93cGFjaEpoMEZkclBlWkFPSF9mZGJHaThmZ19WVzhpdnlJN0piaDlad0w3V1loTi1HX3o1Q1dNRmNSSlZIdkk2N1RIUmpYNXVReGJvRTVaSHRlWDNMaVY0N2ZkQTNOclhQMURpaC1hWnJzOVpVclBpT2lONGFqWTVpeEV2SW0wdVNvZk52dmR3MHR0UFlkTF8wY1FWemk0MGFZYUdM?oc=5",
+   "date": "Fri, 25 Dec 2026 05:06:00 GMT",
+   "vu_le": "2026-12-25T09:50:40.765326+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 25, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTV9KNnN2Ni05bjZyVXNQRGpwNXNRMElGS2otaHlOWFlYMnlvYktyME02Umd6bUZQLVlRZ2RyVXVEMnFoc2FRemV4ejhvNHNUV3lPd0ltMjBILVQzbDdtWUhRWXcyb1o5SGpSTEpkRG9faTU0SGQtbEo4RzI1TDBRdXNFSkJsRG51VDVFX2JuVFZieHFrUmdNTU8zSGVUb19WWHg4UmdHQ1Jha25wZGc?oc=5",
+   "date": "Fri, 25 Dec 2026 09:08:17 GMT",
+   "vu_le": "2026-12-25T09:50:40.765326+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Cardano asks ADA voters to update its constitution ahead of a major upgrade - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLXk4bFRQVHdJa09iT3pwWERaRGJrR2I5WGhkckxfdml6RmtIZ19FaEtIQ2M4T290ZFBvdkpSeFQ2ekJKR3Y1eVpCVTdpVld5UkxrMWVITXBmVHAzR0c1Y29ocFpnMXBHYmRtUWRhV1pfeU1tNGQxbEF1VGZlcHNuR2FjSE8zODE3bzA3eDBGcFlsdm10aUVBTzJpakVEU3Zmd0xhTnZGLXVGejVCTS1IVE4tSzNKb3BnR2c?oc=5",
+   "date": "Fri, 25 Dec 2026 09:37:58 GMT",
+   "vu_le": "2026-12-25T09:50:40.765326+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Supermicro Becomes Key Channel for AI Chip Smuggling to China - 조선일보",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWEhNNVI2aUNmN1l0NndvUk14eGRFRWhSRHR3TkczQlV0aU8yVktTQWpERklId3FWLXRweUNlR01wT3hNSThTR1RKNTEwaFR6SkROTkhYbkZlRGdSSW9ZVFZ0aUNrbWtUblVqeVdONU15VElnVlF1YXAwdmIxVEExTVZTZzVpWUx3VExRdDZJUVdCU2JQNGZiaFdPUm5WSjgwd3AtSQ?oc=5",
    "date": "Thu, 24 Dec 2026 16:43:59 GMT",
    "vu_le": "2026-12-24T17:30:41.432441+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTmxtV0dXOFA5UWwxN05PaWNBczk2VmNJN3ZiSEhHbkUyUHZkeGlGVThVWFo0cldEVWhrSmFsaXZPNlVDY0RQZHM4NHJHUzJVM3RoVHRTRWhpbDVpaEhzQmZVZ2puU3QyNW1Ud1pranVoZEkxdVVCdXA2TzJNQnZlTV9uR3doV3l6RVo1eVZVeWFNTU9HbzIwSFU3YjlwME5FUGpSMU5sc2huY3JXbTVBMl85VzIyTGljdWZCN0NuU2FLLWN5V2V3RGFQY2F1Z2tNMGF3?oc=5",
-   "date": "Thu, 24 Dec 2026 17:08:33 GMT",
-   "vu_le": "2026-12-24T17:20:40.066936+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNSUpwU01mZHVLems4andsVGlTODduUkRRekc2UGY4aVEydXFjSndwcUp4RUE0eWpzcGJFUjNTSzVxSEdrdzNtakhoUVRKQ1A3YUdzREdpbHJhWWJDREZjUlJXZ1hoUGZWLVBoTURrNHVSNkdfSE82bw?oc=5",
-   "date": "Thu, 24 Dec 2026 12:17:15 GMT",
-   "vu_le": "2026-12-24T17:20:40.066936+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Citigroup: No Longer A Turnaround, But Still Priced Like One - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYWZ1X040RVRXZThDNmJFN0EyT1YySjZnTlZGbnNYc3VTbkNHdVBrMUFmZ190c3BKYnZXWDRsYUp6NE5vT0s5SkJ4T3Y3Z0pLcHEtSlBveXNGMW1MbW5kTS00NTg4akFhRklKejdNWG5PakZqZ1lKaXdNSWg0UVZBY1JMRHYzeUpHcVktU3B0b0FHNm5BQkhRdll0QnZad3Fq?oc=5",
-   "date": "Wed, 23 Dec 2026 20:40:00 GMT",
-   "vu_le": "2026-12-24T17:20:40.066936+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Uber Technologies (UBER) Expands Berlin Robotaxis, Is The Stock Cheap? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWEdkS0NWc2dWNkRZU09RZlBRM19VZHY4TGR1TnRzUFhhTzVuMmRwOU9MaE5iSGFZWDJEZEVNdjQ4TUk5V2ZkWXdzRG9aMlNfNFVyX3ZmRVpKNWtUZjJHQ1htd3VZZl9aLWhaTFByYkc3ck90QUN0ZFlWb2RXSUZjbVYtTC1VcHZkNk55bUIyTmlJMlZiWGpzRkx4dWJjbTFrODZNckNkdTVCZC1jaFctMGY5UmhfclBwYzl6M3NIbzV5ZEJvTU1BTmdqYWo4S241eHpsek1DNNIB3AFBVV95cUxNTGtZeHJ5bjdnZWZ4RmtMLWs2WW5VaVFQU1RlUkozNEVpSHZYRTI1X3JMSk4zT1k0QmhDT0ozTG10YjA5MHhabk5SS0Z0eWJjME9WTUVERFlENW0tWVJIZHc3cnZJWjFoVF9BWS1GMVo1c0Njd3dfOW1zX2pZaWVJQWt1T3pwd2lHcmxtRy1BblJqMjdyTVVmek5IUDktd1FTUWFVMlNpaGJRR001RUFSOU9DRU1LWEZZRUhCTGRGRzNhUXdTYWZKeGZjNERkcnFZTWtWRnU5cmFhZEs0?oc=5",
-   "date": "Thu, 24 Dec 2026 03:14:18 GMT",
-   "vu_le": "2026-12-24T17:20:40.066936+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Lumen Technologies (LUMN) Draws Fresh Valuation Attention As Modernization Frees Up Cash - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeUtKWFBXMS1TbEVOUlVaXzRyZVdVclZyTEs1M1Z3TDljSWhRWUtRQ2IxaXcxNUlkSDVwSldmRW0zQ0xZOEY5UDlqN0QxZ3Uyc2hJdVFza2oxbGdRQ2EzYzNTSmUxWUtqYnJ0WXNWcXJidU40WjRuSjE4VnRCTnRFQUV3clNfdVF5cFQzQ3dlekFsRERGYWJFazBsQVdualhEaU55Sk1KNjB6S2RrUGZ3OUZxNkFJMVM1SmE1TldJYlRQZE53SVRvZUZkbVRnc1FxekHSAdcBQVVfeXFMUDM3QUlQWUZvNTQ1OWJTd183LXY0UEpINjlucWxiYnNSeXQxS2Nxc3JoM1NWaFFIUzZzbF9GcE95azB6cEsyREtkbU1sbEotSE9lemRRMVhvam13Y0xwN19tM3hKbGJULW9IY1hwdjRNTFEySFcybGRTcmhkU2NTaEhQcHJkNkFfd0lwT1RHRVNzNTJ1WHVxdmgwS1hjejdoYy1zQTUyVXNvMkFTR2tYeEFFVGxvUU1NYmZLekU4VlpveTBPbHBCRUFGRzBjWFVRY01sc1BpZTQ?oc=5",
-   "date": "Wed, 23 Dec 2026 21:11:55 GMT",
-   "vu_le": "2026-12-24T17:20:40.066936+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSTZoNERkNEJPU2N3VkFqV2dYODE0ejd2b2hjU25iM0NnbWlXNFFYOTN5QXlKVTdQZWJpYnhHNnFLM3puOWUxTmE4RHB1Ti05TnNrTGNTN2JNSExJT3FrWng2UjQ2TUExOHVILXF2anVSSktKbDQ2X3hBOEFvaGt0MGN6SnE2ak81Uldac1JFZ2VXNnlFNmVRNlZ3?oc=5",
-   "date": "Thu, 24 Dec 2026 15:52:00 GMT",
-   "vu_le": "2026-12-24T17:20:40.066936+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Zcash Is Up 39% in 2026 While Bitcoin Is Down 46%. Why Has ZEC Outperformed BTC in 2026? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObVo0OU81N2drZ1FjQnJoSjJ0T2dyUFRqS0piS2RBWjNCY3BuZnBXMVhzUUNoY21YY2tTUW5ub1pBbVVQUjhKekNoVFMyZm9nbTB2MTJiRldWbzJ3bTAxQ1pLbG5OVUZ4OEcxVktpY0M1OVZYM2JfcnZYakNORFpRTXJzR1IzWWZmU0o3VUFVQTlqeGYwanAyU2k0ZFVPWGM0UGF0aURZVkFraW5fRVU2dTFUWVJfanp5VWZPUmxiMVFYT3VIVzAtRm5TNFZZcXVFUURnZXEyMW85Ymc?oc=5",
-   "date": "Thu, 24 Dec 2026 16:59:00 GMT",
-   "vu_le": "2026-12-24T17:20:40.066936+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Un nouvel acteur de Wall Street concurrence les altcoins pour 2027 - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeW9vdmlBM1ZPOFJuTUtibkwyeDFPc3JFTzhiQV9MWkpCTFZpNUJ2TEFnYVp3NXNWWnFkTjdCUEhfY0d2c1M1WVljM1BVZklYTy1OVDRzeTlhRXQ2OWZGU0Y5V3dyLVV6WmtOdGwxeWpvZkQ1eGF0Ti1PN05TMWJrZzY3V1NMekU2LU4wbFBFRVN3bHNjZDRF?oc=5",
-   "date": "Thu, 24 Dec 2026 10:00:00 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
   }
  ],
  "erreurs": []
