@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T23:20:46.311239+00:00",
+ "mis_a_jour": "2026-12-25T23:30:56.200893+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46725.04,
+   "prix": 46602.01,
    "devise": "EUR",
-   "jour_pct": 1.53,
-   "mois_pct": -14.23,
-   "volume": 147.06689331,
+   "jour_pct": 1.27,
+   "mois_pct": -14.46,
+   "volume": 147.35751017,
    "volume_relatif": 0.7,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Japan's Kajima to Take Fudo Tetra Private in ¥62.6 Billion Tender Offer; Bid Price Roughly Double Previous Close - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWOFVaUUZjeHF4YmU5NTVicEdwM2JjQ05yd0xIQUdkaFVscnNvTUtzakUxMTNOSkZzU0FEd1czNmxiSXJlZ2ktVnp1cjRHU2g2bGZvbzRPcFFkWXJpbWQ2V01lSzdUenViZWVaVDJKUGFhQVRja2c?oc=5",
+   "date": "Fri, 25 Dec 2026 11:25:00 GMT",
+   "vu_le": "2026-12-25T23:30:56.200893+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Trump says AI leaders signed a 'constitution' to police themselves - ABC News - Breaking News, Latest News and Videos",
@@ -6418,14 +6425,12 @@
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVHpPd255Ymd4MVFUNGhvckttR0c2Z0ZGc3MyVjBpa3BVUVpQMkxqdHhFWldaMmdyaFFZN2lSMkdfVW4wSGVjZ2dPRHZoQ1VVM2ZZVmVxYUR4RDR1ZjZRa0RQbTBuNHBlb0JaZFgwd3Jfa2Z1NWp1TjBINTdNRURtdk02TmNRaFN0bWdsRnpHd3BISkRDSjg4MWMxX0l2ZWxGMXJKb3Njc1RtQQ?oc=5",
    "date": "Fri, 25 Dec 2026 11:19:49 GMT",
    "vu_le": "2026-12-25T11:30:47.783186+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le ministère de l'Intérieur coupe les mails de ses téléphones de service - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMGZoUkd6bnhvRFV1Q3lUTHVRQ3lyYVhnQ3hEYlJqb2tST0xWQTFDaDdjQmhGeGdIY2NqcGx3cTQyMmFLVzBlaW1LUm5rSW83NGNqeW1GRHczUG1JMzhaYzFaS0hQanRFem5vdldjZGlod3M4UmRUSzlEdW9uQWlzVXBzSjFKa3phOVAzQ1JCQzE0SmNsWXpBemtBaHB4LVRFaEJkakFaaTloSmJJQlFWNTZhX0E?oc=5",
-   "date": "Fri, 25 Dec 2026 11:19:48 GMT",
-   "vu_le": "2026-12-25T11:30:47.783186+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
+ ]
 }
