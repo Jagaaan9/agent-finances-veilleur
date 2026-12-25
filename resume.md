@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46272.31 EUR, jour 0.55 %, mois -15.06 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46272.69 EUR, jour 0.55 %, mois -15.06 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Comment une IA plus puissante pourrait remodeler le marché du travail en 2027 - Invezz
+- [Anthropic (FR)] France 3 enchaîne « Meurtres à Chartres » et « Meurtres à Colmar » samedi - Mediaterranee
+- [Marchés mondiaux] MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks? - Yahoo Finance
+- [Petites valeurs en croissance] Luckin Coffee (LKNCY) Stock May Be 38% Undervalued On Stake Filing - Simply Wall St
 - [Marchés mondiaux] Dow Rises 0.86% on Santa Rally Day as Trump Signals Semiconductor Export Control Bill - 조선일보
 - [Banques centrales et taux] Taux d'intérêt légal 2027 : 3,33 % et pénalités à 9,99 % - www.comptanoo.com
 - [Intelligence artificielle] Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - 24/7 Wall St.
@@ -454,9 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Ouzbékistan : le président annonce des privatisations bancaires et des introductions en Bourse en 2027 - Le Revenu
 - [Banques centrales et taux] États-Unis : Meta, Google, OpenAI et SpaceX sous pression sur la protection des lanceurs d’alerte - Le Revenu
 - [Banques centrales et taux] Altria - Japan Tobacco : 38,5 milliards de dollars pour racheter Imperial Brands - Le Revenu
-- [Banques centrales et taux] Automobile : Nissan se rapproche de ses rivaux japonais pour fuir la concurrence chinoise - Le Revenu
-- [Banques centrales et taux] STMicroelectronics termine l’année en tête du CAC 40, + 89 % en 2026 ! - Le Revenu
-- [Banques centrales et taux] Orange et Morrison officialisent leur alliance dans les datacenters français - Le Revenu
-- [Banques centrales et taux] Palo Alto Networks renforce son arsenal contre les cyberattaques dopées à l’IA - Le Revenu
 
-Sources indisponibles ce passage : 2 (exemple : actu Anthropic: HTTP Error 429: Too Many Requests)
+Sources indisponibles ce passage : 1 (exemple : actu Introductions en bourse: HTTP Error 429: Too Many Requests)

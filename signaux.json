@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T18:20:39.279492+00:00",
+ "mis_a_jour": "2026-12-25T18:30:40.173661+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46272.31,
+   "prix": 46272.69,
    "devise": "EUR",
    "jour_pct": 0.55,
    "mois_pct": -15.06,
-   "volume": 96.00016996,
+   "volume": 96.28264197,
    "volume_relatif": 0.46,
    "capitalisation": null,
    "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Comment une IA plus puissante pourrait remodeler le marché du travail en 2027 - Invezz",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYmpKa2xKdUYwRVFqRHVKcU81d3MyRjRZc0dTbk56b0Z1V2g4U01BVUlSelo0NkpuYjd1TWcyRVZ4M1NwVVh0N3pjR0FtNTJRcXNPcUpfa3VjX2dISE5fdlpkMWlkSHJNcG44Z2JLZHZBZWZVVHRDOVV1enl1TWRDVjl3dUpCSnpiWktIQmlIcFVuZmVTUDhGUVJWSzBNeV9rR3QtZ0h6bTRQdWtVWlQxa2JLZ0FwamlIMUdPZDhnRQ?oc=5",
+   "date": "Fri, 25 Dec 2026 05:20:00 GMT",
+   "vu_le": "2026-12-25T18:30:40.173661+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "France 3 enchaîne « Meurtres à Chartres » et « Meurtres à Colmar » samedi - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEpNSWhEREt5bWFjdmZCWXItRjJoVEFwYUZkWVV4a2YxcldoOTZfNVA3SV9jS2dMQ1VOc2pqT3pNa1NTRHZlaWIyQVRNOEtzTWdiUmNseURaTUtUNDBRNTZxeEJtbWhIWWFFNkVlYkFUcmZpeFNXWTZpeTNGNTVnX053ZnVIUFBRTzZSM0lud0JmQnVzeWtyLWZoclFWa2FTMUprQ1Ftaw?oc=5",
+   "date": "Fri, 25 Dec 2026 08:55:02 GMT",
+   "vu_le": "2026-12-25T18:30:40.173661+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWVoNWhJaWZrbUlma3pxSDZhUUtGdlhmc21Qb0o0T3dJMW91M0ZEVUhXYmFhekxyRUZYWHFMLVk1dUR6UmtVSmUzNG5QSENXWU82SmRrQ0lVcjF5ZVl1alFUdkxjQzljU2t5Z0plNWJydjhEWnEzdlZEbVZ1amEwS29POVptcG5QTmd1YU12eEFidEU?oc=5",
+   "date": "Thu, 24 Dec 2026 18:32:00 GMT",
+   "vu_le": "2026-12-25T18:30:40.173661+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Luckin Coffee (LKNCY) Stock May Be 38% Undervalued On Stake Filing - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa3R1ZldVZ0JuWXBJUFBKQUxUb3RoZTl5ZVpaV1JQa0dqQmNXNHVfNU9wYzhvdV9mVWE2MGJuYTVqUFNLdzJPaEliUnlDUkN6R29UUXpFNmRSdWoxQnRkV3JGUlllUk03eGczX3NicE4zbzZqU3FsYVdycTRCYU1XN0VqTUlzQUZnR1ZabXNfVy1BU3FzQUVDZWtpRmQyWmdtaExPUEl5cnVucWtBMzZ0NXlsaHdRdjFDMlc3WUNWNDlIZGQxblBqVU9CMUh6cW1HWGhCd1gyb9IB3AFBVV95cUxNZW94VmNUZERMSWpIb0N2aHhQSEtNWUZyamtpV2ZDQjBaemtRZFJ4dkI3U2xyd0tlcHVMOVVkcWhWNW1nTVlaZXd3SXR3Um9xdFctUVZZRXlDZFJ2NDJIMG9hM19vZVloaXlCb3VZaGRkU3Y2R1lPcDM4VWhVak1ob3QzQUhUcHp1M1VwaG1OdVh5WDBaUFRmZWFRc09SamxGZmdySHEtQkQwcFhwMG52Q2VId21vTklXM01GRXJiUlpWQ05RQk53a2Z1VmZ5TUduM1U0MjhrQzFvNzJh?oc=5",
+   "date": "Fri, 25 Dec 2026 18:09:21 GMT",
+   "vu_le": "2026-12-25T18:30:40.173661+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Dow Rises 0.86% on Santa Rally Day as Trump Signals Semiconductor Export Control Bill - 조선일보",
@@ -6397,38 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaWRMbkxVZFRpZ1dPSnZQNkpVRWFsWUd3eHBRSmswbjI0U1BDLXRzbGhTSWFTR0pZNThxS2V6ODg0NnhwWGppcDVLd2o1WkhwZ3daM2o0WmNfOVlodHhnTEpaZUg1amp2X010WVEtYWZIeEtHczl1R3FMRGVUdlNoSGFEeXRmU2NFMHU2Q1piT3VCLW1Ta01yeDhoTlJDbmV3dFhfTGxqZk9ycDNFRU5KQg?oc=5",
    "date": "Fri, 25 Dec 2026 02:09:46 GMT",
    "vu_le": "2026-12-25T08:30:39.904714+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Shares advance on US-China trade truce extension and oil prices fall - The Batesville Daily Guard",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaHdLTFBydHRYY3N0dnZJcjlUaGZjZ2h2MHdZa09rdUdFNllzNURXU3JibUI0TC1aT0laN3BFazZHUWRSbHpZTGdEa1RKbWtSaVFIcGpMSUp3SFk4eVhyRHlzNThJSW92WWFXLUpGZkJXVjF6U0tfRnRLNlVuZHVSbnRxWE91dDBKUVExZ1QtbDVKVkRCbkpEaERtYW96VFhuaWpHdFByWjVDWnRDWXRrV0w3YktxTEJRay1ZMkFPMVJMd2hXWEpUaTR1Tm5BMDFzVmthcm9BdzB6eVZSeXZxWWgyMWlMbWdmUTJDb05TdWZCQjF5?oc=5",
-   "date": "Thu, 24 Dec 2026 09:22:22 GMT",
-   "vu_le": "2026-12-25T08:20:49.798773+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Basic earnings per share (basic EPS) of XTX Technology Inc. – HKEX:6678 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZXhBd2VYa2h4T1ZteDFZd2F3ZnZIQmt1ZWNfUUU4cG96MWxhOWlkNXpJZS0zRC1taXpMTFgyNHB4Vzl6VmdfMVdNX09YZWtkaGVIUkt5VkVHazVXejRseGR0azdTU0FVdFR3NUxXajA0MDdHQ1pmbHRUQmV5TEZCNEhodkFXcmtsbjY4X2dpb3EyNmdPYVdhTEpXZDdZSF9x?oc=5",
-   "date": "Thu, 24 Dec 2026 08:24:51 GMT",
-   "vu_le": "2026-12-25T08:20:49.798773+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian Stocks Mostly Higher on US-China Truce Extension; Taiwan Weighed Down by Semiconductor Export Curbs - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iUGJpV3NWVDhacXBhcjFpaTFLUnRaSXFjWkpodl9zcGNlMEVxWWx6Vmk1d1NFYlotVEZNemFqLTd2VjFFbE9KT05hTlNfdE5mSVRrZDdMMWUtekV3V0VoQnFlODlHUEtIX1l5ZFJhLVFVazVCQVE?oc=5",
-   "date": "Thu, 24 Dec 2026 19:34:40 GMT",
-   "vu_le": "2026-12-25T08:20:49.798773+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "US Expands Chip Export Controls: Nvidia's Official China-HK Revenue Drops to 8%, H200 Shipments Halted - VOCO News",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhUjN6R2pPY2xQS09SdWJDOXR6bjBpWUFTR0tiYWtnNUFJbDJRNndVaVFWWFQ1YkVVb2J2TjNiTHQ4VTd3c1dZdFRrWHRkX0cyMk9qN1J3MGdjUzd2alBkZ3BUY0R1dXdCcncxVlM4LVFQc3dLeTM4cTJGVQ?oc=5",
-   "date": "Thu, 24 Dec 2026 22:46:02 GMT",
-   "vu_le": "2026-12-25T08:20:49.798773+00:00"
   }
  ],
  "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Anthropic (FR): HTTP Error 429: Too Many Requests"
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests"
  ]
 }
