@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46232.43 EUR, jour 0.46 %, mois -15.14 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46310.32 EUR, jour 0.63 %, mois -14.99 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Yahoo Finance
+- [Bourse de Paris et Europe] La pression acheteuse s’intensifie sous la borne haute du triangle - Bourse Direct
+- [Chine et Asie] Bitcoin taps $50K for first time in 2 weeks as Santa rally holds - Cryptonews.net
+- [Pays émergents] India's premium over emerging-market peers widens despite valuation dip - Business Standard
+- [Pays émergents] Think Emerging Markets Is Just Asia? Think Again - Seeking Alpha
+- [Défense, énergie, matières premières] Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto? - TIKR.com
+- [Crypto] Bitcoin taps $50K, but Glassnode warns the market bottom may not be in - TradingView
+- [Crypto] Fidelity’s Jurrien Timmer Says Bitcoin Is Missing Two Tailwinds. What Are They? - 24/7 Wall St.
 - [Anthropic] Anthropic Stock (ANT) Up 89% Since Its $83 IPO; Added $990B - FourWeekMBA
 - [Anthropic (FR)] La Caf peut désormais réclamer cinq ans de pension alimentaire impayée - Mediaterranee
 - [Chine et Asie] Tianda Pharmaceuticals Ltd. Market Cap – HKEX:455 - TradingView
@@ -448,13 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama
 - [Intelligence artificielle] 2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Nasdaq
 - [Petites valeurs en croissance] Ceres Power Holdings (LSE:CWR) Stock Looks Discounted Relative To Future Cash Flow - Simply Wall St
-- [Pays émergents] From Soldier Field to Brazil: Netflix's big sports push (NFLX) - Seeking Alpha
-- [Défense, énergie, matières premières] Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem - Yahoo Finance
-- [Défense, énergie, matières premières] META_TITLE_SECTORS - Yahoo Finance
-- [Crypto] Bitcoin Is Down for 2026. Is It a Buy for 2027? - The Motley Fool
-- [Anthropic (FR)] Un débiteur vous paie en retard ? Le taux légal monte à 7,57 % en janvier - Mediaterranee
-- [Marchés mondiaux] Why The Santa Claus Rally Is Make-Or-Break For The 2026 Stock Market - Forbes
-- [Chine et Asie] Billionaire Chase Coleman Bought 602,700 Shares of a Luxury Car Company Already Taking Orders Into 2028 - The Globe and Mail
-- [Crypto] XRP price at Dec 25, 2026 at 9am EST Crypto Prediction Market - Robinhood
-- [Crypto] Tokenization Weekly: The SEC is breaking down the barriers between Wall Street and crypto - CoinDesk
-- [Marchés mondiaux] Santa Claus
+- [Pays émergents] From Soldier Field to Brazil: Netflix's big sports push (NFLX) - Seeking 
