@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T19:20:41.241458+00:00",
+ "mis_a_jour": "2026-12-25T19:30:39.848886+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46223.15,
+   "prix": 46212.22,
    "devise": "EUR",
-   "jour_pct": 0.44,
-   "mois_pct": -15.15,
-   "volume": 98.03387752,
+   "jour_pct": 0.42,
+   "mois_pct": -15.17,
+   "volume": 98.4496758,
    "volume_relatif": 0.47,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Prévisions EUR/USD du 28 au 31 décembre 2026 : l'euro faible face à l'ultime test de la Fed - Admirals",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZElaMXYtaU54REktRk9LLUk0bXl4X0FXV0FQNzJLOG9nRG9nQ2hOckRxQ2hKTzNvQ2hCNTg5WmhNcGctTmR0ZnFXaXFMbWJldEp4VFpMTFFhNEY5YTFfM0ZuWlRmeWk2bHdxbHY3TlhlVGc5TlBnV2MxdVBfUk53VF9NS2d4LUlsREgzam9mZWJaaWhmanZEQjB1UQ?oc=5",
+   "date": "Fri, 25 Dec 2026 09:27:46 GMT",
+   "vu_le": "2026-12-25T19:30:39.848886+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Trump Backs AI Chip Export Curbs as China Stocks Slide - cwibc.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oaUxBTEtUcGZHNXZUYkwtSEduSm1RWGZMMG50Ny1DcUtEMTl3UGI3UFVaMzN0NUo3VTNGYlNZUmdzVDFMa3IxZ1k0TjBjMC1uM0pqRlFXSVp6ZkJUOUE?oc=5",
+   "date": "Fri, 25 Dec 2026 19:18:00 GMT",
+   "vu_le": "2026-12-25T19:30:39.848886+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic stock soars past $2 trillion as its AI agents put each other to work - Investing.com India",
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUnFPYVhPNjhPcEM0SWFXd2dQa2Z4WFJITHd6MjV0WVFTbFdnQlQyVFN6SE1TRGg5WEFoMEdxNHZPUlRpMTBIeVFtLUppRnQ4eVdtYnpPcHNmZmJucFBGdTlHYVRLaU9DV2pwQkc2aTNrSEZ4bE92bUJNeGJYbzBmVkp2Z0ZwZWhrUUNPQ0NDcGRQTGpOTlBYOHExWlRWUlhJS2tiT2cxRFZNY0hvdjRzT3BQalZ3TDc2d0xQVlFzcF9uTVdVOTZ6MlFjMmRSUQ?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "Emerald Resources stock: Manda closes A$26.5 million IPO - AD HOC NEWS",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEZNbVB2RnhtQnNCR3hrX0pRLTlSMnFXUmJtY1p3MVJaOXUtRTB6VHlSb2kyNnJCYzZBLW9hazFFZm43MGtpYWhqd1VqLXZLeElIa0xLWElQeXhNaVpmVUppbFMySm5peDc2UnE3WjJpWDV0OGRHOW9qZ1Z4NlByN2QtUjBueXctalZseERMMEh1cjFnTFZKUWV6V05rM0FiV041NjNPbG1PenN1bHhjMzNKbnc?oc=5",
    "date": "Fri, 25 Dec 2026 01:03:49 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "GSE: MTN and Ecobank lift composite index 2% on Christmas Eve - NewsGhana",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NbzE5aTY3Zm1uQmpCUkZjQlJTNGg5UU5QekdQY1d2Wm9tWjhYeExmUVZYdlhQODd1bHQxRnBKMmhocUxSVDhPUGVjWWxxdklSUlllM3BzNVRqQjRJdXJzc3Y4YVNiTjBsNkVHNzR1aXJqaHc?oc=5",
-   "date": "Thu, 24 Dec 2026 17:54:03 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "APPL Containers shares debut at 4% premium on NSE; here's how much investors made per lot - Dailyhunt",
-   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOHlJQWZTWHVFa1NLOUNxSzhTcjNPLTl5QlJWMTdOUHlISTBqSEFvLU9XT1lWNG92MldxUWVrUWVGNGZ3OU45R2I0akc4WHc5dzl3N1hCREtyTTRNakVaZE16bXRubWlrTzdRbVYxMW1zdGFKTmJNZTF5WWh4Zk8xRkRCcDQ3UnhLRGVjbXE1QmtNQ2pFRU83RDdsTzFxVW00YVNTM1lDZFhqbV9TaDRJd01hVDN5cUhuSlgwejhyRkZrX3k5UHRhbkRESUk4OVFrbWVkbTVUZ2UtY0ZBQzZFUEI2bl9BcHZyUElfeGo1M0s3UFpldGJERWRiMA?oc=5",
-   "date": "Thu, 24 Dec 2026 10:09:00 GMT",
    "vu_le": "2026-12-25T09:20:38.384261+00:00"
   }
  ],
