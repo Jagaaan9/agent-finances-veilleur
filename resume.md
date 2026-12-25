@@ -2,7 +2,7 @@ PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'ana
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
-- iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 132.06 EUR, jour 0.6 %, mois 4.26 %
+- iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 132.06 EUR, jour 0.6 %, mois 5.99 %
 - S&P 500 (SP:SPX) : 7430.93 , jour 0.71 %, mois 3.61 %
 - NASDAQ Composite Index (NASDAQ:IXIC) : 25187.1508 , jour 0.63 %, mois 6.07 %
 - CAC 40 Index (EURONEXT:PX1) : 8382.2 , jour 0.32 %, mois 3.97 %
@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46994.8 EUR, jour 2.12 %, mois -13.74 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46503.73 EUR, jour 1.05 %, mois -14.64 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Un débiteur vous paie en retard ? Le taux légal monte à 7,57 % en janvier - Mediaterranee
+- [Marchés mondiaux] Why The Santa Claus Rally Is Make-Or-Break For The 2026 Stock Market - Forbes
+- [Chine et Asie] Billionaire Chase Coleman Bought 602,700 Shares of a Luxury Car Company Already Taking Orders Into 2028 - The Globe and Mail
+- [Crypto] XRP price at Dec 25, 2026 at 9am EST Crypto Prediction Market - Robinhood
+- [Crypto] Tokenization Weekly: The SEC is breaking down the barriers between Wall Street and crypto - CoinDesk
 - [Marchés mondiaux] Santa Claus Rally: Will Wall Street break its three-year losing streak? - WION
 - [Chine et Asie] Evergrande’s downfall to HSBC expansion: our most read business stories in 2026 - South China Morning Post
 - [Chine et Asie] U.S. Stocks May See Early Strength On Extension Of U.S.-China Trade Truce - Nasdaq
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Joby Stock And Its $450 Million Defense Deal - Trefis
 - [Défense, énergie, matières premières] Ro Khanna’s Stock-Trade Defense Isn't Working - Bloomberg.com
 - [Défense, énergie, matières premières] Is Applied Aerospace & Defense (AADX) Stock Fully Priced After Its 54% Fall? - Simply Wall St
-- [Défense, énergie, matières premières] Swan Defence shares jump 5% on securing order worth up to ₹1,500 crore from Norwegian firm Wilson ASA - Upstox
-- [Défense, énergie, matières premières] What Did Howmet Do That RTX Stock Did Not? - Yahoo Finance
-- [Crypto] Who Is the Richest Person in Crypto? The Answer Depends on Who's Counting - Yahoo Finance
-- [Anthropic (FR)] Anthropic : les 3 000 milliards de dollars en ligne de mire ? - Le Revenu
-- [Chine et Asie] Trump Plans to Sign Bill Tightening AI Chip Controls; Chinese Stocks Fall 2.2% for Worst Week in Nearly Two Months - BigGo Finance

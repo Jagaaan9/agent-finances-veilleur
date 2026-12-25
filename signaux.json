@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T13:00:40.234278+00:00",
+ "mis_a_jour": "2026-12-25T13:10:40.179876+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -23,7 +23,7 @@
    "prix": 132.06,
    "devise": "EUR",
    "jour_pct": 0.6,
-   "mois_pct": 4.26,
+   "mois_pct": 5.99,
    "volume": 52481,
    "volume_relatif": 0.4,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46994.8,
+   "prix": 46503.73,
    "devise": "EUR",
-   "jour_pct": 2.12,
-   "mois_pct": -13.74,
-   "volume": 78.83550452,
-   "volume_relatif": 0.38,
+   "jour_pct": 1.05,
+   "mois_pct": -14.64,
+   "volume": 82.08468662,
+   "volume_relatif": 0.39,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Un débiteur vous paie en retard ? Le taux légal monte à 7,57 % en janvier - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONXNpVW1XYWV4X0VJeHhUNGRDZnhsRWRUUXlBNWRJYldEOURSMVBIdTdtODA4c2FINFZWUkRBSG5BQTZwYklKbVJUbTZFUG9tbklWUDJCcU00MEJEZzRTNjlvRm1tYlhrWHpFOXpmQ1VaczBmcEJVQ2JzNnl1LUlMcHpoVHdZODNKZEVBTWxid1RUWVRxRGRlOERDVzVUOEtEa2ozQjY0NWN0dTB3c0E?oc=5",
+   "date": "Fri, 25 Dec 2026 13:02:22 GMT",
+   "vu_le": "2026-12-25T13:10:40.179876+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Why The Santa Claus Rally Is Make-Or-Break For The 2026 Stock Market - Forbes",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSDU4bGN5OV9tcXJrTHRYNmtJVmpTNEJhMkRGS0JRTUlKSl9haWpwNWJKbGdFYV9WNVI2TXQ2cjJUSERkRll2NmlWMVYxd2hnbHNaS1c0bmpINnN2NUlsT3Fua084bGo2dTRTNWYtaUR3VmNEeEZEeV8tZVZOYTh6UTBDNFd0MHM1S0VKUmJaY2V5N2Mybm5McTdiN2RQQ3ljdk5NX205QmhldmNjQS1hOVU1YVFsMjlmZ2xkU1lhUzl0dkZjVUJtMjNBWUhpREVlYzJXYVlyVmZmaXQwcS0yQ09yNA?oc=5",
+   "date": "Fri, 25 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-25T13:10:40.179876+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Billionaire Chase Coleman Bought 602,700 Shares of a Luxury Car Company Already Taking Orders Into 2028 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMVBENkRIMlFneURVcmR0ZTRZMUNPRjlhUnpGZERNYV9VWkpmdGZ6OHlLZ3NmLTZpVTNGTXFHdGVFb1lyN0tRUGxZbmdJeWp5RUgycWVFUFF3QUVKandOYUx0eXNGUVplaXNHR3BPLTJYWGZEM1NMRkVmbmlhYWV4bmFmcWNoWkJZM2t6d0pvNjQwNWdtRXVQc0RhYm1sTzQtdmltc29yaW4wczJadVZINC1lWjJYV2ZuT3B5TUpBTWh2MXpkT194dExiZTZ5ZEJfaW5zTTB3a1I1TGxDeTRLNWJ4cG9LNU9ySWRjNFNUemZUZFZfUDV5cGo4S2dtbXE3WC04WnRoTGlOUVE0Qjl0NXZrSTZLQQ?oc=5",
+   "date": "Thu, 24 Dec 2026 21:04:09 GMT",
+   "vu_le": "2026-12-25T13:10:40.179876+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 25, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYlp4Vm1nc1F4OW0zVGk2czFDU1BndXpYeW9hS3ZqSjRjUU83MXJPelZJc3A4cXlkM3NiM1F4d2VzZTR0QUh3ODgtellkTl92MHdaUkZxQVdtQVN3eHdsTFFaNFlNYnM0OHhMSVZjXzM2dFhKRUNDX1pMVUlzaTJHZngwZGlTanZJcUNXM0dFVVRzSXR3R05qQ3Y2Y3QyaVg3TEVSYU5pN0dTazBMdHc?oc=5",
+   "date": "Fri, 25 Dec 2026 13:03:19 GMT",
+   "vu_le": "2026-12-25T13:10:40.179876+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Tokenization Weekly: The SEC is breaking down the barriers between Wall Street and crypto - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTVOV0R6VWR6dE5BUW4waU9IZTFEWUtXUWFfdXh3VnhfTTVqSFJVc24wSTVPUHRSVU1GRTlvZ082RDN6SlAxdk1jSVpMWlNmZHJ6WXFNcWJVNDRJZ0RSUmFBblZfQ2tvaUE0MFYyWk9Vc3ZrdDVDLUQtS2JSZTAwVEFKNVpFRlNTM0xrNXZ5eFRLQ0VjdExyRkw0OFBOSGFOTG1uaF9uVDB2bmVwc0thcTRrWnk0X3RB?oc=5",
+   "date": "Fri, 25 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-25T13:10:40.179876+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Santa Claus Rally: Will Wall Street break its three-year losing streak? - WION",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX0luLXNkeVJYZkdGcnEzckF4SVdIQVFsVW02Tm9PRkcwWDM2d1locXZXd2JIVUJSOXlLV0JBWXlVbjFNR3NqUUpybUxFQTdBQWltN3RSNE1DMXBLWVlxdGRubUQxWnNxMURlUWlxaC0wQl9WdThRVmZGeWk5MVc1OWctUDJtUDJuTjN5anZ0VWxEM1k0UFQzd1ROQWhOSld3RVZ1RjFwNHQtRkRCVGMxblA2eFZjWUdRR216Y1FaNFB1SVBBSnFZcVR1NA?oc=5",
    "date": "Thu, 24 Dec 2026 21:00:00 GMT",
    "vu_le": "2026-12-24T21:30:51.148840+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump says he will sign AI chip export control bill into law - upi",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQendZazhSbzJGUUxmVHlrRHZFY2w2VWZqWXJiYVN3N3VrTldSV1c3czM0aXFJdG9MdXRYemFiUHdWNGEtOEhTTlpGNktEQ3NwM1JzcGtTWll5Nk1xRmRZdTNWRU1nUTVkQk5TSXloUWstRGdSWDhmMHdtYUowSU16eTVPVDEzVGxySWZMUjhGUkJobURXT0ZuLdIBngFBVV95cUxPdElaT2pYZlhkdWZidEk1dDU3NThINGJORXpDdlRmdElCeUVJS25HY2JCS1VzSVFidG9oejNpdXdqOEdETXlIXzd3RkpQclJRVUE5RWo3dUFYZE5TdU9ZczFCREduZGJQRVZCbk1BaWtINko1RURmNUlVM0ViZWxyWmFKNnVVbFRDc3VIcGF1RlJ4VXZ6ODFBbWYyN2h6UQ?oc=5",
-   "date": "Thu, 24 Dec 2026 20:27:44 GMT",
-   "vu_le": "2026-12-24T21:30:51.148840+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 24, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYWVMUE9EOTVyOXppNEhvWk10Wk1TMEZ5dXYzb3JoV3BHei13YkRZYjJCY1N3VXBOcWtJWjRCeVgxRlVNX1kwRW5WdW1aNVl0bUZWMU1QQXdGcXhvM1NIVnh3OHM1TGxZQVdUZnpHN3VQTGZJTC04Z1BBSWhKVW02M211bEJsTllPUDRhUnlGY3lNSEVaN24zdEdQQjQzRHlQMTNZcENwRW9tQTEzUXc?oc=5",
-   "date": "Thu, 24 Dec 2026 20:03:54 GMT",
-   "vu_le": "2026-12-24T21:30:51.148840+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "U.S. stock markets up on 'Santa Claus rally' in shortened week - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONVRYRFlidDdJZ01iY0VvM2Naa1lnNHp5TXdtRWpmVDM3cFd2VjNYekpvbmdmWER4MGpjRkZ6WVM1SmNxeXB2U1hkb0hLNHBkRjdHOFU4ZHF2MHA0X0VPM1U0ZFBWMjJrVWZPaDJIT3JxYmZEUW81X3NIMXUxTlhiaXdCajZWdFZtOVI5Z2pIMGdMY0ZOakgyTnc1U1NsVGRDZWNiSm5NcVdJY3ZRa25FRy1pTVlkdw?oc=5",
-   "date": "Thu, 24 Dec 2026 19:55:13 GMT",
-   "vu_le": "2026-12-24T21:20:39.454773+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Imperial Brands is inclined to back a £30.2 billion takeover by Altria and Japan Tobacco - Quartz",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CRFFxLXpJSjRuVW9hcU9PYlVIUV9kRkYxRF9TV1EzeEsxR2FhekFNeGxBZURLblFPcV9KNmlfRmpJOU1sWEtXYV9MSEYxMExBQndsWjdTLVlBdmZFbS1kaHlUbERIWFpGZDg3TzdjTGw4WXNBTm9lV3Y2SDNDQQ?oc=5",
-   "date": "Thu, 24 Dec 2026 13:44:53 GMT",
-   "vu_le": "2026-12-24T21:20:39.454773+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "5 Cryptocurrencies That Could Explode in the Next Bull Run - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ0tQS2MwWG84RTRkU1AyNUJzTENOcUUtbnlzTG5TVjZmc0ZYZGpFelBaM3BwT0RqbVNveVQtUXpiQnRJazNlT19NZFBtQlhkdEVNWnM4Yjd0TkR2cU0yOThCc3pOOWZlektHZE9UZzhidW5xV29ZSHIzMlhIc3M0RjNUeDZQZzVOemVIUlN6Y1pDR2Vwa3pna0xuZ24tTXJ4UzhvbUR2Q2pvdV9RaE5uLXBPSzczN0ZG?oc=5",
-   "date": "Thu, 24 Dec 2026 20:59:00 GMT",
-   "vu_le": "2026-12-24T21:20:39.454773+00:00"
   }
  ],
  "erreurs": []
