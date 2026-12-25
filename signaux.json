@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T14:40:39.492317+00:00",
+ "mis_a_jour": "2026-12-25T14:50:39.886973+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46292.08,
+   "prix": 46235.52,
    "devise": "EUR",
-   "jour_pct": 0.59,
-   "mois_pct": -15.03,
-   "volume": 87.07485745,
-   "volume_relatif": 0.41,
+   "jour_pct": 0.47,
+   "mois_pct": -15.13,
+   "volume": 87.26448617,
+   "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,62 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Buy Anthropic Near $153: Jefferies Calls for $165 After an 11% Pop — Scale In Above $140, Trim Near $185 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcW1RMnFyRXVCbGVHSjhsTHdKb3dtWTkyNGRuaVJPZG5NQXpQd2VqNFEwVWtzT01qSVFIaFQzN0hZZjhyMVpZSTNwRm1SczFDUDk1YjNSWnhWNGh0eWdwUG5ZalpLOW9CSTZFbjliZzNLbVRHN3gyYmhjUmMzenM2ajBJbnItcEVFVXVjNGRzX1NHRHJ3aWx3UlpVM0NvUQ?oc=5",
+   "date": "Thu, 24 Dec 2026 17:46:54 GMT",
+   "vu_le": "2026-12-25T14:50:39.886973+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Après l'Alsace, une artiste bretonne réclame ses Playmobil en costume - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNG1Zd3Q4c1ZxRFZyVjBReDZFdGZRU1RFT2hWdnd2emlNMDlKc2RGdWFtWU1GSko0T3hnazRubVFhQUJGbUhoaVV0V1pBVWJGVVdicXNaUVZ4Y3dpQUdhZWJWdmF1WWlicjhMblZEUVVIcUhMNVAtcjlVUThid2tCcno0enZXQnIyRGktYkVYeUhCODhyV2FaUWxlTHpjTy1ZV25paUVkZ3ZpRkhIOGZJ?oc=5",
+   "date": "Fri, 25 Dec 2026 10:00:48 GMT",
+   "vu_le": "2026-12-25T14:50:39.886973+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vcmRTeE9nVWlNRVMtRTlucjdHZnVSZF9jbGllNUE4NlllQVJhaW53VW8wZURSWjJ1VU00WFJPc1phdEphdEpuQksxaVZGTlZOeVZr?oc=5",
+   "date": "Fri, 25 Dec 2026 11:59:47 GMT",
+   "vu_le": "2026-12-25T14:50:39.886973+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "EURAZEO Cours Action RF, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01QXBrSTFmMWRDV3pZTWNNeVhndE5ReFFsS0lYUGN1ak5saEIyRk1YYm9fdWppTy03UW9ROF9MdlIwU3paSzdxaFplblN3ZnRN?oc=5",
+   "date": "Fri, 25 Dec 2026 09:25:20 GMT",
+   "vu_le": "2026-12-25T14:50:39.886973+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Stocks rise on US-China trade truce in light trading - 香港電台新聞網",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wblRydTVNaTZZbzdZUkhRbXFmUmx3X0JCcmlWdkxpWDJ5NUhldjNmZDZtTUtXY19jMmxFRXJiMWJQQkNZbkFHbkVlUnJ6Vm4yRmFrZVFWaGtxYTZxMXdmSnNXRXFpd2l0eldqOW5naw?oc=5",
+   "date": "Thu, 24 Dec 2026 22:48:00 GMT",
+   "vu_le": "2026-12-25T14:50:39.886973+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "China threatens retaliation over US bill restricting access to Nvidia AI chips - The Jerusalem Post",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RMzNzcHhTaWVlMVVQZi1xTXpzbXRKS3ZRVHdEcXZNaVZiX2lzMUlxbFdxY1llakk2M3FzTkJldlJjWHJTU1ZjMkhsWHZqWENlSEtCQW42NnBjS3Q3M1dJcGNNaWJ2ZkttdEVibQ?oc=5",
+   "date": "Fri, 25 Dec 2026 14:38:31 GMT",
+   "vu_le": "2026-12-25T14:50:39.886973+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "QinetiQ Group plc (QQ.L) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1SVpSd2l2LUQxZlZac1NPUm9RWGxJYlpjS3ZCNUpwcG1SNDZkSmY0TDItVTZiTEJkTmVKOXJXdHBPSTFFQmp4NTRoaXQ2TU8zYkE?oc=5",
+   "date": "Fri, 25 Dec 2026 04:18:42 GMT",
+   "vu_le": "2026-12-25T14:50:39.886973+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "What Has Bitcoin Historically Done in the 30 Days After Christmas? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUjItRUJ0clJ1c21oYjV3Y3g4VXpnRndRZDluOU41TUVEaUZId3VyRVdlbno1NU11bXBqTXBhMGN6UjAtMHdDMkVxUGVBV2lHYXV5LW04V05FbndOakxyTTA1YWIwb1NmV1BpMWJJc05RM3ZHNXhfTHdOZjQ0M0VPZUwwODNXWnB5QkhHeVl3ZmhQcUdjZkNSQWZjM3RwS00?oc=5",
+   "date": "Fri, 25 Dec 2026 14:25:51 GMT",
+   "vu_le": "2026-12-25T14:50:39.886973+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM3Zlc2R1WG9yWXZ2Q0oxTmY3Y1NKT2V3YVBxeWVHWUFZSmpnSThJM1ZtVXU5RFhfUFlCS3dQd19kU2xtYjhyMWNSREpuU2NlZk1DUzFnM3IxR294SzJRY2haUHk1bnN6eUhjX2hSbGpjU0YwWUhKcHJQenNGblhoMmt3Y0ZWUDJyeVR5SEFEeDZqeVJ3UUxqUHhFSVVEbEQtVnpTRFVxWmlOSFFGMGNRTGpiUVphWTd6Sk4zWWdnQTMtbnFCWlhTUWMwUUdrZ3Npc1VIeWln0gHbAUFVX3lxTFBwVVNhSW5EaG9MTEdsQjc4aE1YQ1JPMUd2VU9pc1lPcFdiRDdKM1BtSjVNWWxNWmMxVmNZTmJQbW9iSlFSZm9hZS1XV3pGRTV5Z195U1ZQZmtjRkc5VjJMSU9KTVQ4VGttN1JDbVQ0N21KUGRVM1pud3lkVVdpLUVLWEZqZ2JGRjJFRUpVOEtBQUtMc0pHNE55TVNMRUFBOGFEUjFUNHdGdUJROTNOVjRtVk0wT3dKWnBhWWV5RGZxd3BVQk5XVHdER3VhcWdNRnNyVjI1NzZpMFJtdw?oc=5",
    "date": "Thu, 24 Dec 2026 23:12:21 GMT",
    "vu_le": "2026-12-24T23:20:38.335460+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "What Is Drawing Fresh Attention To Cisco Systems (CSCO)? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQXBSNGt5ZE84NVVNVDZmS2hJWmNMOFhkdkZfNmJsSmtwN0JaeWFMTHdBdUxpX0phaHkxZ1JNa2FpQnpyUS1KcjhjSGVvMGxvNnZBSDBNeUc4LWRMaHRoZEpQbTlhMUJ1eTl4TVZtZ2xLVzBtZVpkcDJEY2JYREQzUWFwV082TWdfSEoyZlpFYlM0ME1ocmZTUi1zQU41UDFXeUtUUGRpdGdGQ2tDM2ozSk1LNEZpdy0tMGlLYU930gHDAUFVX3lxTE4tZUNESWtaTDY5dFZQdEdpMk1qMTV4c1MzUjZFWHhwbHh2bnEtcGIwcF96QTJKWHMxc0p3blBoN1lWWUoyUV84WjFFZEVOSXBKLUxlcmlscXNPbV9PSjhXN3pTWjdxVWxtT1BITU14Y0pjQWZtSFVsUHZZNkFLNVNJUjZsYUd2SXVWUlVyRGFCWUYzUUVEVDlvMG9DWlBMeHhWUmZ5OUlGeGpkYnFSQ0dzR3UwSFotUVdxZ21YendTS0pZOA?oc=5",
-   "date": "Thu, 24 Dec 2026 23:12:26 GMT",
-   "vu_le": "2026-12-24T23:20:38.335460+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Leonardo DRS, Inc. (DRS) latest stock news and headlines - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LR1l0ZXdyRnlQekdRRUhaOFJSZndTejZlYm96Z2pSdXNSUlkzbnRhZVNlWG9kUlRLMEpwZERxWE90cUJDVVJicURPeVZ4RVVyNUY2dmtIRQ?oc=5",
-   "date": "Thu, 24 Dec 2026 16:21:36 GMT",
-   "vu_le": "2026-12-24T23:20:38.335460+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 24, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSHJlY3RrdmpWajFrZG0tS1FMQVFsTmVabDNxS1RCTGNiWGh4Vktzb1VjLUtpQnMtN0t3cGc0VGwwclhJTWJMMjFxNlZZb1NuSkhDSWRvWi1JV1NKQUNLNWxKTFo3ZmtvbVVqRjNxUmQ3NEtvYXAwc29wWWE3RGpRRUhZMm4zR2RjbUo5dGVYOGFUeVllSkZwRGV3NzFhZWhSLUZzbjB0VThPa2FkOWpMajV1YUY?oc=5",
-   "date": "Thu, 24 Dec 2026 23:14:58 GMT",
-   "vu_le": "2026-12-24T23:20:38.335460+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 24, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ2ZkUXhqYlZwcGUxOTN4eGQxekxJaTBBeGh0eEpfTTllVHJWOGVnb0NDdm1vSkowTE13RzU1TVpHd1NfRnFnUnEyTk5sMkxkUmtLaHJTLThsVTJmbFhIOTBrU1lCcXdYcmI3UnR1anZ4X0VGb3FveUhKZGR4ay1EY1JqNWNESHN2ckVhUTBJVng2X3hWaFIwc3VOQ0dGVnpoODVMbnVHeGo1dXBDd3c?oc=5",
-   "date": "Thu, 24 Dec 2026 23:02:48 GMT",
-   "vu_le": "2026-12-24T23:10:39.817514+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmcyUW9NOHRyOXgxeS1fdGRrWGhLczhEMHhqQVVSMy1nMjgtSHVldW4tRFdBT3ozU2oxdHkyT01yRXg1MS11ZEh5YWpncms4bGhhd0lBWDBCTkRTTUVaYUlzMWFGTmJVT24tNWNMSDIwTy1oVER4SVRINjZ0UXBOeDRVaTN4bi1CTmFhTGtsNGZGZ181aklxaw?oc=5",
-   "date": "Thu, 24 Dec 2026 21:20:02 GMT",
-   "vu_le": "2026-12-24T23:00:38.718338+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "China’s Huayou eyes $322M Andrada takeover - The Northern Miner",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVG1EU2dWX3lJQTR1Q1B0ZkJ0V196WnNDQmswZkd1cm8tSmNSUnBKd2Y3enFuT2xxNGRyLXZUZ01MV2pGZnVQdjdwV2FNUHVVWUNrUFpxUjNoVnFTdGZIOHhVZUVXRDlaazBpR3Jld19IVkpFV040SzNtdW82MmNWdXlHVXBJREJqWGcteTdlTl8?oc=5",
-   "date": "Thu, 24 Dec 2026 16:19:54 GMT",
-   "vu_le": "2026-12-24T23:00:38.718338+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1pWak52OXFBUFZvU2dYN2VtelVkVTZoNnYyVmRwczBmbktoanlPdy15N3NBMUVuYXVNakk4RDRqR21ORGpkWDVoV1ZYc3RiSktTdnV1bmtSR0xwU1BxQ1RIMHdzNXlGUk9GbkhSdzJMVmUyNzUxSTVJVENaem9BWEdvUTVVMmRpeUc3TFE4ZzkySmtLSXByZjcweEhVTkRocDFPQURwejB3dTZUSlJERFpBdUkxanVOVm5sOEgxMA?oc=5",
-   "date": "Thu, 24 Dec 2026 22:41:00 GMT",
-   "vu_le": "2026-12-24T23:00:38.718338+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic atteint un sommet historique après son introduction en bourse et talonne la capitalisation boursière de SpaceX - 재경일보",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4ZWU5NC1sMlc5X2UtdmszS0dvZUIzUmcyUzlsVjVRNWl5YWRlckxRYzhHRENXR3FGWkhFV3JuTXZic0gzc0Jmc0I0UFlJcGotaXhwbDBVaEZjYnlQUVctUw?oc=5",
-   "date": "Thu, 24 Dec 2026 22:46:00 GMT",
-   "vu_le": "2026-12-24T22:50:40.800584+00:00"
   }
  ],
  "erreurs": []

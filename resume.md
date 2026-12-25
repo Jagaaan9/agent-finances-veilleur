@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46292.08 EUR, jour 0.59 %, mois -15.03 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46235.52 EUR, jour 0.47 %, mois -15.13 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Buy Anthropic Near $153: Jefferies Calls for $165 After an 11% Pop — Scale In Above $140, Trim Near $185 - Yahoo Finance
+- [Anthropic (FR)] Après l'Alsace, une artiste bretonne réclame ses Playmobil en costume - Mediaterranee
+- [Bourse de Paris et Europe] FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] EURAZEO Cours Action RF, Cotation Bourse Euronext Paris - Boursorama
+- [Chine et Asie] Stocks rise on US-China trade truce in light trading - 香港電台新聞網
+- [Intelligence artificielle] China threatens retaliation over US bill restricting access to Nvidia AI chips - The Jerusalem Post
+- [Défense, énergie, matières premières] QinetiQ Group plc (QQ.L) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] What Has Bitcoin Historically Done in the 30 Days After Christmas? - Yahoo Finance
 - [Bourse de Paris et Europe] VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama
 - [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail
 - [Rachats et fusions] TALCO signs $29.54m deal for 60% stake in Saudi aluminium extrusions firm - AL Circle
@@ -450,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 25, 2026 at 7am EST Crypto Prediction Market - Robinhood
 - [Crypto] SOL price on Dec 25, 2026 at 7am EST Crypto Prediction Market - Robinhood
 - [Banques centrales et taux] Le marché américain du crédit privé aborde 2027 avec des signaux contradictoires - Le Revenu
-- [Banques centrales et taux] Zone euro : la confiance des consommateurs progresse pour le deuxième mois consécutif - Le Revenu
-- [Bourse de Paris et Europe] Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse
-- [Banques centrales et taux] Trump affirme que les taux les plus bas au monde réduiraient rapidement la dette américaine - Cryptopolitan
-- [Banques centrales et taux] Ce qui attend Kevin Warsh et la Réserve fédérale en 2027 - Invezz
-- [Intelligence artificielle] 2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Globe and Mail
-- [Banques centrales et taux] La BCE penche pour une pause dans son resserrement monétaire - Le Singulier
-- [Banques centrales et taux] Le dollar se dirige vers sa meilleure année depuis 2022, porté par les perspectives de taux de la Fed et les gains du yuan - Zonebourse Suisse
-- [Banques centrales et taux] Tru
