@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46929.96 EUR, jour 1.98 %, mois -13.86 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47034.93 EUR, jour 2.21 %, mois -13.66 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] US stocks rise to the finish of a second straight winning week - seMissourian
+- [Intelligence artificielle] Qnity expands Taiwan footprint to meet AI chip demand ... - eeNews Europe
+- [Défense, énergie, matières premières] [2026 Stock Market Year in Review] September: South Korea | OpenAI Tailwinds Push Stocks Toward 7,000, Then Rate Shock Hits After Chuseok - www.theconnectmoney.com
 - [Anthropic (FR)] Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com
 - [Anthropic (FR)] Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com
 - [Banques centrales et taux] Trump Wants “the Lowest Interest Rates Anywhere in the World.” Each Point Would Cut Berkshire’s Operating Earnings About 6% - TIKR.com
@@ -455,6 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] FullBeauty reaffirms 20 million dollar tender offer commitment in proposed DXL merger - FashionUnited UK
 - [Pays émergents] S&P Global's Africa Ratings Stake: Does 26.1x P/E Add Up? - JournalArta
 - [Crypto] Bitcoin nears $50,000 in holiday rebound as oil prices slip, tech fears ease - Anadolu Ajansı
-- [Anthropic (FR)] Wall Street progresse à l'approche de Noël, les valeurs technologiques soutiennent la hausse des indices - IDNFinancials
-- [Pays émergents] Year-End Review of Asian Stock Markets: South Korean and Japanese Indices Surge Over 20%, While Top Performers Experience High Volatility - Moomoo
-- [Pays émergents] Indian central bank turned net seller of dollars in October, data shows - Reuters
+
+Sources indisponibles ce passage : 3 (exemple : actu Anthropic: HTTP Error 429: Too Many Requests)

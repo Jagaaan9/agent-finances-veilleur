@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T11:10:39.718708+00:00",
+ "mis_a_jour": "2026-12-25T11:20:56.669978+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46929.96,
+   "prix": 47034.93,
    "devise": "EUR",
-   "jour_pct": 1.98,
-   "mois_pct": -13.86,
-   "volume": 71.73644948,
-   "volume_relatif": 0.34,
+   "jour_pct": 2.21,
+   "mois_pct": -13.66,
+   "volume": 72.5806744,
+   "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "US stocks rise to the finish of a second straight winning week - seMissourian",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTnBXNGwzWHE0Smx1V2RKemVuVi1MTkxYSmlNU1NNaW5GSmM1empPVXNIcXJfQzRWc092XzlNdG9hVjRwOHNHOG0xTzdvMXZCcDVBWEY3NDJxa3Fpby1NSlJBV3hMZ3BubnNsVnhnSkFsdXpsUzdzeGN5VGFNNkZJelFvdUd1SElFWld4eWlzSEdzclhQMi1tU0pPUWhfdFJZelJZVC1aOFEwVlhuY0t6VF92aDBFdXZsdDR0WXdxUE8?oc=5",
+   "date": "Fri, 25 Dec 2026 09:56:50 GMT",
+   "vu_le": "2026-12-25T11:20:56.669978+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Qnity expands Taiwan footprint to meet AI chip demand ... - eeNews Europe",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYy16T29HMnJiWFhaeE90b2hWcXViOEJnUFA2RkFIZFFqOUJCdktmb2tRWDBWMk41Qlk4Mk96bWlvT01yLTcyc2RFaHpRWGh0VlV3X2lzOGRhUkktdS04eFlvaXB6QWd5NEU0bF9XMHhxMkZCTnkxRWNHU3ZGRnZwVTVaZ05mMENxNFlVaFJxMA?oc=5",
+   "date": "Fri, 25 Dec 2026 09:22:15 GMT",
+   "vu_le": "2026-12-25T11:20:56.669978+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "[2026 Stock Market Year in Review] September: South Korea | OpenAI Tailwinds Push Stocks Toward 7,000, Then Rate Shock Hits After Chuseok - www.theconnectmoney.com",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JRWljQ0ZPVXNwLUxHUUc0akNCNnNxaFhiU0ZVNFd2RkhNTWVrWlpycmJEcVlXS0tNRlQ5TWlRMXlOWnZvTGY1amtWSk9ac2g3b3ZOUWdRdFF2Qlc4blRFZQ?oc=5",
+   "date": "Thu, 24 Dec 2026 23:16:00 GMT",
+   "vu_le": "2026-12-25T11:20:56.669978+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcldQbFhpV3dqLUVacnYxTUh0Nzc0SGFnYzhxVFl2SnpWcnpPUlU3a3VLdTYzNEphRmZKWklXbm1aVE82YWxKVnY5eXM5SDRZdjFfcTZCS3FwMXV1VEY0MVNaUEFIUHMwX0kzLTc0R28zM1ZTWTZzb19ZRWpFWnV5WGRiTllNVDR3VzUzN012ZENYYi1vMllzZ3hHbU15RmVYVkpITlJDSUFTZFI0WjJyWEdxNk80WERRQW1DcHdjbmdGVnloejZMc0IyYw?oc=5",
@@ -6404,28 +6425,11 @@
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcTJWOUt0cWhYbXVxaDhod1pUZ2ViczdEQTh1d19uaDNNeGNyckc2NnVmaUtwRFp5bHFtSUVTdlItVHI2OFRnM2xsZXR0eFVYOEFKRGdWSXN0Z2huV0hqOV9ZMHBGT194MnY4NEVTRThTODdGUXE1c0JVUUw3bzFuNHlPTWg4dkozdnN3MDlYVHF0bFRhMGxTTERmVFdzZGZieVk5YnB3?oc=5",
    "date": "Thu, 24 Dec 2026 17:40:00 GMT",
    "vu_le": "2026-12-24T18:40:42.258986+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "U.S. stocks rose for the second week in a row for the first time since September - Oninvest",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlctZjdkbXR4bjNiS19aRFVwdGhKOV93c1ZjUVZ5UG5yeUt2bEo2ZFk5MlVFc1VoME1vUEZheDJQVWI2UzFtZnJ2R1RRREcxczlDR3FQTFJMQ3RjbGROUWFwZFlaMF9HZEZ4c1k1VXVicnZPUTBuLUI4RUFFMUl1VlhVLVY0LThZUnNDQVBrWmNDSk9UZ2p0cjE4MXc4b2NDVll5YUNkVjNWbUZGLVBGZA?oc=5",
-   "date": "Thu, 24 Dec 2026 18:29:15 GMT",
-   "vu_le": "2026-12-24T18:40:42.258986+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump says he will sign law restricting China's access to US AI chips, NBC News reports - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-   "date": "Thu, 24 Dec 2026 18:23:41 GMT",
-   "vu_le": "2026-12-24T18:40:42.258986+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump says he'll sign sweeping AI chips export bill: Report - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZUc0enJaWU13bTFEQnlYblU4Y1pSRHFVTmJOZVliaDZtWDc3RXdQQVRaSUZZUE02VTluUXJBbl80VmVFNDRjMzQzYjVpU3lHTlk4N1NjeXJReWJHRnJQMDNEcmtBTWlraGRZcWVHLWZUY1ROb1RGcTFSNVdpbzZlM0RqRllhaTY3dU5aS3R2dVc4UDVodi1xbndSRXJQZmp3YWk2RzVMeE12cEtTckpsaTZ2QTYyMklW?oc=5",
-   "date": "Thu, 24 Dec 2026 18:33:42 GMT",
-   "vu_le": "2026-12-24T18:40:42.258986+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests",
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
+ ]
 }
