@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46740.71 EUR, jour 1.57 %, mois -14.2 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46813.74 EUR, jour 1.73 %, mois -14.07 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,21 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - The Messenger
+- [Chine et Asie] China Isotope & Radiation Corp. Market Cap – HKEX:1763 - TradingView
+- [Chine et Asie] Macroscope | Why the future of Asian economies and markets in 2027 is K-shaped - South China Morning Post
+- [Chine et Asie] Global Strategic Group Limited Market Cap – HKEX:8007 - TradingView
+- [Chine et Asie] Asian markets mixed as US-China trade truce offsets chip tensions - Yahoo Finance Singapore
+- [Chine et Asie] Qiniu Limited Market Cap – HKEX:2567 - TradingView
+- [Chine et Asie] Zhitong Statistics on Abnormal Fluctuations in Hong Kong Stock Connect Holdings | December 25 - Moomoo
+- [Chine et Asie] Wall Street ticks higher on China trade truce extension ahead of holiday weekend - Daily Jefferson County Union
+- [Chine et Asie] Smart-Core Holdings Ltd. Market Cap – HKEX:2166 - TradingView
+- [Chine et Asie] Is this the end for Nvidia in China? - AFR
+- [Intelligence artificielle] 3 Winning AI Stocks to Double Up On for 2027 - The Motley Fool
+- [Petites valeurs en croissance] Celsius (CELH) Stock May Be 46% Undervalued On Cash Flow - Simply Wall St
+- [Petites valeurs en croissance] USD Coin Margin Could Be A Game Changer For ICE Stock - Simply Wall St
+- [Petites valeurs en croissance] Onto Innovation (ONTO) Could Be 47% Undervalued On TSMC Dragonfly Qualification - Simply Wall St
+- [Petites valeurs en croissance] Royal Gold (RGLD) Stock May Be Near Fair Value After Royalty Deal - Simply Wall St
 - [Introductions en bourse] IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom? - Livemint
 - [Introductions en bourse] Carlsberg India Shares Debut 20% Above Their Offering Price - Vinetur
 - [Introductions en bourse] Scripbox IPO Came in Limelight After Wealth Management Platform Files Confidential Draft Papers With SEBI - Kotak Neo
@@ -443,18 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Anthropic va brider Claude pour les chercheurs, mais pas pour ses propres équipes - Le1.ma
 - [Défense, énergie, matières premières] Ondas climbs 8%; recovers from recent slide (ONDS) - Seeking Alpha
 - [Défense, énergie, matières premières] Sectors Bracing for a Pivot as US Midterm Elections Loom - EnergyNow.com
-- [Anthropic (FR)] La première récupération complète de Starship renforce le potentiel de valorisation de SpaceX, avec Starlink et la location de capacités de calcul pour l’IA comme moteurs de croissance à court terme, et des centres de données spatiaux en perspective ! - www.tmgm.com
-- [Petites valeurs en croissance] 3 Japanese Infrastructure Stocks Backed By Record Public Works Spending - Simply Wall St
-- [Petites valeurs en croissance] Lundin Gold (TSX:LUG) Stock May Be Fully Priced After Record Production - Simply Wall St
-- [Défense, énergie, matières premières] 3 Japanese Stocks Backed By Rising Infrastructure And Defense Spending - Yahoo Finance
-- [Anthropic] Anthropic stock forecast: AI model delays raise profitability concerns - www.equiti.com
-- [Banques centrales et taux] Trump qualifie la Fed de « plus gros problème » et fustige les hausses de taux alors que la probabilité d'un relèvement en janvier atteint 86 % - CEO Economy
-- [Intelligence artificielle] Jensen Huang Just Said Nvidia's Chip Rental Plan Will "Turn Out Fantastic" for Shareholders. Here's Where I Stand on the Stock. - The Motley Fool
-- [Défense, énergie, matières premières] JPIE: A Defensive Income Play Ahead Of A Potential 2027 Slowdown (NYSEARCA:JPIE) - Seeking Alpha
-- [Crypto] SOL price on Dec 24, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Banques centrales et taux] Stournaras (BCE) : la BCE devrait marquer une pause dans ses hausses de taux lors de sa prochaine réunion - www.tmgm.com
-- [Crypto] XRP price at Dec 24, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] US markets today: Up 92% in a month! Anthropic stock hits 52-week high; why is AI stock skyrocketing? 3 reasons - Livemint
-- [Anthropic (FR)] Le montant des levées de fonds lors d'introductions en bourse aux États-Unis atteint un niveau record, malgré une baisse de 38 % du nombre d'opérations - 재경일보
-- [Pays émergents] EM stocks, currencies gain as US-China trade truce extended - Moneycontrol.com
-- [Anthropic (FR)] Le best of 2026 de Vadot - Tech et IApocalypse? - L'Echo

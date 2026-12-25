@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T09:20:38.384261+00:00",
+ "mis_a_jour": "2026-12-25T09:30:39.086522+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46740.71,
+   "prix": 46813.74,
    "devise": "EUR",
-   "jour_pct": 1.57,
-   "mois_pct": -14.2,
-   "volume": 39.69623434,
+   "jour_pct": 1.73,
+   "mois_pct": -14.07,
+   "volume": 39.96093117,
    "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 538555111,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3626,6 +3626,111 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Shares advance on US-China trade truce extension and oil prices fall - The Messenger",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTzRSUzBseEMxdG9FS3BjVDVkZjNLcmpFcVROMDV5OW1ZNmhfS3pZcnF5NWNpQklKazVhWmlwZjBSd1huNlBRQWpFa0hFOWw4bVB0ejlMOUhnbU45YkFyNW1pUHVnX1E1WVp0dFNiYnNBN2RsSXpKQkw2UUQ2NUMyVmZ5d1RoMWo4cUNRYUhWSzVRbThL?oc=5",
+   "date": "Thu, 24 Dec 2026 14:31:56 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Isotope & Radiation Corp. Market Cap – HKEX:1763 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Sa2lablFMRFE0c0p1bjlzT1B4eElLcGtVazB0OWw0R3VESkdFZE0xYzBqZG54M2lLUGFuQzdaY2p3bEpTZU9feXlfQXlrZi1jUkQ1bEh5elpVZ19ZcmV6WVBWREQtX1I5QnpZTHNCYnZwNVNBMTBz?oc=5",
+   "date": "Thu, 24 Dec 2026 20:56:35 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Macroscope | Why the future of Asian economies and markets in 2027 is K-shaped - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNi1DYjBHaUt2RW9QcXBzRmhPWVBObnNHQmxTNU9Qd3loWmF1WEQxNUQ1b2ZyenNHVkhHZU91Yzg2VC1RMVBjWldVcU5VU3VpMWY5cU9KQlNDd3FuWjdNZi1BVXdaMjVsR09nbElzTENqeVdSZzY5Nkx3ZVFnc1JleVNWQmR3Z0NfUzhxR0JldXpXVGZFN1duSWtHVmhYdm1ocDNGeFBidzR1TnQ4NXpJ0gGvAUFVX3lxTE9vQXQwUTJWNm1LazJ2eVpZbkpLRG0xVmJFck4zcWJRQkl6ZXlpNVhtcEVkUFRmT1RnY0ctbDM4ZmNyemJLaGYxRzhTbG1HbjJPNU1xaHRoTEhyc2h4bDNybVhoQTFFOVJpcGdaN25MZDVsdUhQdFVtazNTaFpwc3NWdDdxSXVka3plZ1phUDlfa0N0czAwRzB0S3RhVUFyRjR2QXUtT2x1LWlTSWlBdk0?oc=5",
+   "date": "Fri, 25 Dec 2026 08:30:08 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Global Strategic Group Limited Market Cap – HKEX:8007 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tTFBfV1VsY2luenhjYWtWZS1OVGV5aW53RHJLNEMzWEprUWZZLUY5OUVEclZfR0FkZmRkaWc4R0VZQWZFZFZZdXMyWlQydFBRYk4xenBSOC1DS0hDOU9nSUxVV1dFbUN5dVdPX0NrRWlpV09oOUhj?oc=5",
+   "date": "Fri, 25 Dec 2026 02:04:23 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian markets mixed as US-China trade truce offsets chip tensions - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSk9yRTN2aGI4VV96UWFsZGgwUy1FRmJlVzJaR3F3STl1emcxMVRlNGlqX3FlSWJiMkljOEVoYjBvYmY3YVRwSW10ZDNhM0k2V2NsU3dXYkVZU2NpeEVhZUlnMW1SSHY5NlgyX1RxT0p1WlZZVHd5UjZIZGNMeDhUVkMyQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 08:58:59 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Qiniu Limited Market Cap – HKEX:2567 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBETlVkLXdyUUdDT2pyTjFoNF9pbnJfcW5YRTJRMFFZVmNlcGwyVzdiWUp3Zm5GdXd0QUlwUWN4My1SVGFKam1Eb1FobnBJWWYtM1hSbDZkT3kyNXhaaW5KSWdleC1QdXJCaUJhYmVhMEM2VzdkWFFv?oc=5",
+   "date": "Thu, 24 Dec 2026 19:24:16 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Zhitong Statistics on Abnormal Fluctuations in Hong Kong Stock Connect Holdings | December 25 - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjQxcXgxSGxmdVY2WlVnOWVneEUyejBWSXplOHRyQWJWbG1rQmdDMzFReWdPT0t5ajFuSHgwcmQ5NWE0dnhmd01UZkJnUFRtdkoxYTRERHl2d1N6anZRcVRoMFFMX3ZVUmM0NXJOS09qN29yNk02czFHQ0hHQjE1SnpxbUdjR0RNb3VBM0FBUElxbG0tYUpfc3pkX0xfTzZMMXhlZkJ2Qzl0WWRieEkzSDBVM2c?oc=5",
+   "date": "Fri, 25 Dec 2026 00:36:08 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Wall Street ticks higher on China trade truce extension ahead of holiday weekend - Daily Jefferson County Union",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNLXhkMW9hbHZaa3NFUE5LaXlPeU5iLXRiTHBfTUMwa3IzZTlqNUFsS3dvcEo1c2FHZzdQcURlUWtHMnVtN0MxT0llVHZTOHpDZWlieXliekV3WnJOVFpaVk90ZWtXVjREaGNEbUUtUG11dnktSEFfUlVLODV1MGphb3JkSXU3NXRuY2JEa2tSZGE4NXZkSWprNmxwdi1kajJtdnU1dGJWSXJ5cWdxSHZOa2xHcDBQcXo4LWV5Mk4tRERqa0JGaFBhN0hRUGFvYTk4dmZzYkJBWmJCMG4yd0V1MUV4LWZjNnEtSk9CRHRyTFJQRzJ1T01RUWRuUERpcUpHMXQ0dnNB?oc=5",
+   "date": "Thu, 24 Dec 2026 12:48:16 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Smart-Core Holdings Ltd. Market Cap – HKEX:2166 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1teUlqa0x1ZmQ0ejBxcXZEdENiU1FjcU5jX3JNeVF6QWxpMWlCb0RwanNUMUd2VXJ5RlNQeTV0UEE5OHRPaVl0akFMbW04MERUUEs2TzkxOEZYWmV5cFFLTXJLVFVwd3FfMkhyWkRraUJta3JVd0xv?oc=5",
+   "date": "Thu, 24 Dec 2026 14:55:49 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Is this the end for Nvidia in China? - AFR",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQmREbUNzYWVrY0x1aXdCTnZYdTBSVGNtQWJCalhVQ0tIY3RZcFlHdjkxdGNZSjd0NXNwR2cycWRIQXZTNW1TREo1ZW10cGw3R0dURHV6MWM1UDlfMWZCNXVJb3lWMmwtcDdkcF9VQ1VzYWxKMmpsYVlMMzdtbWxBZlduZTB5R3J0Wnc?oc=5",
+   "date": "Fri, 25 Dec 2026 00:17:00 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "3 Winning AI Stocks to Double Up On for 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa21ueFJpd1cxanR2V1MzR04wekI4XzJLeXJSVVlpc05kaDVPdGxDXy02NGtRaEhqNFFvSldTeG9MV0hVOVJPOURvR0djWjZPZGRhSXV0RVJ1YUExNmRWOGx4eWRMVTFPMWNxNG1BSi1jOTFTdVZGUVpmWmpKdml3dHhnTVNPTkJGY2M3R0RWaTVQdi1Jc0Zla2xNUUlmNWdqR0p5TDZ1M3JTVWlBdVE5LXd3?oc=5",
+   "date": "Fri, 25 Dec 2026 09:23:01 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Celsius (CELH) Stock May Be 46% Undervalued On Cash Flow - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb1hHcEc2OVZKLTNMUHNtMTZWSVkyUU9CZlNxZkdoajVpWnl1bWhiUVBKT0pJMkJubUVBQTRJNUhZT3BZaG1ETUlIQi0xTkpnVXpoWGxrY0dieUQ3TW9Td3lDVDc0VTBYVlRDWkhLbk0xN3dud2Vram96OHlXaERvOWhSOUwybUIzZUFmRWJ6ZXR2RmhHeUtsSTZZUUI0Q19OMWxwS0FxR1J0R3lVS2kxQVRkeU5EbjN2dFkzNVQ0c2I4LV9XallILThTbFBmSmtuQzBuZFdfaDjSAd4BQVVfeXFMTTQxd3l5NVFmckNCOEE0X2cycmUzNDJGVmczMktzNDd2M1NnWmtuel9TUUNzMk1jMW0zUmxHR2d6MG5RS2t5MFUxZWtGS0xmVGFMbUVCT0QzbUhmNUIyc1hXVjhaaFhNVlFlYk5KWVBjNloySS0tWUJhV0k4Wmlyd3lwVzJvVnVwaFloZWE0R0VoT0NyZW5lc2phVmZid3hBcDZ0THpxSF83M2tWRU53T0NBbXBaemF5bExCME11ZlV3WG1jNjE5MEtZeWRmOXU3UEROUzlsNW9HMXBCRzJ3?oc=5",
+   "date": "Fri, 25 Dec 2026 09:12:13 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "USD Coin Margin Could Be A Game Changer For ICE Stock - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM1ZCNmIzRjJsR0RHOFl5VlhDTVk3Qnh5QzYtUUZzd2xaRGsyaWUzazdBbGZud2RvbEhRWV95TGNkUXV5VVg2QW9IdVhkUHNXbUpxU044LXdVUmNTSW5ZSThoQm5UajJUclZocVkwcmNtZWFlRGlJWnFfVlIybTJoTEpKQktEeUpZVU1NUU1vTUx2SWx1VHJNSXB6RUV0a0xURnFvd1gyX2tvZ1VSNThyZ3lsQVZFci1Zbzdud1JzaGF6c1c3Wm9XUW5DS053TVJJUDRrSnNSRTRSOTl3bHhHdTln0gHnAUFVX3lxTE5Nd19YSVJ1U0oxWnhmZmF3LVdTMzFKaG1jdzc5MnJOOGJXakdDQkozTi1UdENZSGcyTXJQQXhDTnNvZGJEY1NzUWdfUE44aXBUbGd5T29vS0RsM3oxSEFBUEFjWkNPOHlKRjBIZndtOWFBQUhGWHk0U2hHTWtUS3RuSWN2UXZ1cVRIMVVNNG8zaU5EdDdsdUhRMVQtNWY2QVJOWmpaY2M4VFlUYVV3ckhLeGxZZi1TamxZMDc4X0JHTlBVSTdJOFhOeF9mMHBWWG5leEJHcl9wb0ljaXNic215ZDB2VW1ubw?oc=5",
+   "date": "Fri, 25 Dec 2026 09:12:28 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Onto Innovation (ONTO) Could Be 47% Undervalued On TSMC Dragonfly Qualification - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZWR6cEw5dnVHN3JVNXJNaW15TUhDVzZOR016VDBJay1CeVFfVmRCQ0pHTVZ0TG1ra0Y1UHdKS0lRWElONlJGUFZCZ2dOUUNub1ZhSzBGa0FONWtHV09YMHd4UkhzUEc4LWxxeEtUR2ViRUZET0ZyWDl4OEk2SlZYY0V5TVhEQ2Q4VW9xTnZFMnBmMUVRbEQwaHBrVHY3ZlJudVl4QUtrcGNSWlpVUHkzalhmNHVqU05uOXBSNEw0NU5ITlAyWVdfS2phRE1rOWlBbmgzWNIB2gFBVV95cUxOcnZuSWVZUmwzTlVOTDNQZnFUOHZ4YTV4YTRzdUpfQ0RvQ1hJWVBYNVNlVk55dG5rd3JrU0g4MTgzd2lZRVkybXFnTVduc0Z1dW01aWh6aWZZVEo3NmVfNm9BWGlTbnU0WVBnUkJqeXYwLVJ2RTRWdkI2S3ZvU2lkWEY2Vi1DZjRzdHUzSllROWVrOFdQZWs2RmxYNkJWTURMdFc3dDl4SFR4TkRneDA3UWl5cEFjdUFrcmZmOTR2d1poWU5Rc3FJZlVyYlVEXzRTZjZBd3BCQlJRUQ?oc=5",
+   "date": "Fri, 25 Dec 2026 09:12:26 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Royal Gold (RGLD) Stock May Be Near Fair Value After Royalty Deal - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdFN5V3g2V1I1SkxuT0hfc1BKeTNBSG5DbzlPTmRtSXVkZzNyRGc4MVVUMkpBMDlFU1pfaXd2ZHgzR0RsNmI5RVQ2RzdKZm83VVVuX00yb3ZvekFDdnhDSV9uVW8tTFVVR2ZkU194dTE3R29aVjYxZjRHcUtPVEdKbF9CNUNSMUhVb0dpLUU3SVRfdTVBV2tQTTZpN2xXdDJsYmFRbFlFWGluRjN2WmFRYVNxLS1BZGxkYUhaSlVCMUdwV0h2VDRnTkVB0gHPAUFVX3lxTE5nX3JvSlR6ZGc2eHZIbXlDQzJ4YjUtR0ZiWW4zUkJON1poVlhBYl9DM3FkRXRlOEFNQlZNQjBoYU56NVRaNkQ4T25Vd2l4cjdFYXktQTNsV0dLMHZkb2lCMnJNV2cyTXJhdmFzc3VBNjkxYzNMdldDZXpJZ1dmelVuUTY5RHE0WDIxQjNWdk1UQkJJRGxiaE5aa1lGMXpSbGktVjFJNFQ2ck5fYnFMYnc4MXpSclBiQWVwQXVGSmJ4VlFIa2JlOS0tSHV5Qk9qcw?oc=5",
+   "date": "Fri, 25 Dec 2026 09:12:55 GMT",
+   "vu_le": "2026-12-25T09:30:39.086522+00:00"
+  },
   {
    "sujet": "Introductions en bourse",
    "titre": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom? - Livemint",
@@ -6319,111 +6424,6 @@
    "titre": "Should iShares Morningstar Mid-Cap Value ETF (IMCV) Be on Your Investing Radar? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbHJaNXBSZXVfOFdlSFk0aU1reUFqbEFTY1djN2RBY202Y1lGVko2aW9QMHJzNjA0WFpaV3F0S2FDZGRGYVctTERXXzc5bDJGQzJjUjFuY1E4SkZiMnh2anFKb01pZVplcW1CaG1KOV9JekJiSTNPZUIwdE5XMmlwbEVGdHEyVjh1RmhST3phaHFvLVpZZUVncDBMYXl5QTQ?oc=5",
    "date": "Thu, 24 Dec 2026 10:20:02 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "The Best Low-Cost ETFs to Buy in 2027 and Hold for the Next Decade - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZDdBR19uckdVbTdtWndDeVd6UkdqMnI0YVdpS1ZzYnlpN282dC10eU1TdkJNTXFJYjBPbVJjck0yQ19LZzdPZmJ0anp3X0VrQTIwQ2hhTjhGS29rRC1wNHFiMk9vVFQ2UlJ0YTAxcjQ5NXZ4QkhDMHdJZ0x1UFM3R1Nid196TVVBMkthMksyeTJ3WTNNOS1nTjFqbGJyNllfc25BTzlpZGktaFI1OHc?oc=5",
-   "date": "Thu, 24 Dec 2026 09:24:01 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Holiday retail stocks: Revolve, Buckle, and small-cap value picks screened - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOVVscF9ZbFJxYjM2TVFuZlctakM0SWR4Z21rR25GZ2c2Sy1sMThsdmpwUGFvY2h1U2FOSmlLcFljbl8ySTNQNklKRm5wOTlmN1Y5ejBsTjg1VUhaaHJfSENvbFAwX2Fwd0JpYVNDZTh2NmRPT19XSy1xR3IyRHFaeHNsanFwVThoTEQ3SWRpUUlZT3gtQVdkZUlRcnk0THJCeDcxYVpkdjUtMXRiZ1ZwOGVJMnZ5U2RhekNnMnhRblVUYmhRMkZXQ3NSMTE?oc=5",
-   "date": "Wed, 23 Dec 2026 20:39:17 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Value investing still works, but stock selection is key: Fund managers - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVFBOZXhlSTlYZkdEZWVKNWMyNURGaW1Icm8wX0VfekhyTDdJY1AwRVdETDhzMThCODRKS0FaOTRuWWNyX3VWZ3FQdXpFQVpneFMtNG55WVZoQWVzbU1xTGFjRm9TY1JuVlhXRFZJSkpFS003THR3S25DLTd0Rk9JNGR4My1qQTV2LUI5cjJqbVlCQl9zMHBrb3VuYnp4bnpvYTdudXNiZndJOUE2aWtjYU1GOGlVZFdMMnBwYmp3UzB1YVBEU0FndjFrVWYtb2Rk0gHWAUFVX3lxTE5LVk5JQXRlbkx5alRSRlhMTGNkcEl0SmQ2LU1EbkQtYnFIWUpfLVNDNW1IS1huSkEzNHlVbzBMM3VycW5LTFhneDhsQndyVG5pR0ZiQzI0WVNBSVFyNkRWWm9GYVRhRTc1d2I3UW81SVQ5ZW8wQmZKc2EzNkZFQVl5VHBBT2NENjdiYi0xck1FZHBZbWpSWEZ4Wm54VHp4TmxfdE43VWpKcTRFUVdZaDl4Sl9vU3Yzd2xnYk9iSXRVVzR2WVc2M1dhc2tTall1NFhVbzhIMlE?oc=5",
-   "date": "Thu, 24 Dec 2026 01:06:00 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Why Jubilant Ingrevia Share Price is Rising - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRU1LWW1HU3V0dDZadi1aZ09KbFZxNVZtcEZ6Tkw4bzIzMHM4SjNpZEpPMm1CWWZkM203VU90SWpUZjB2MVVJTE5GQWd1ek9PT3Z4R2h0bGNYYmJjenliX3c4UjFqWldYV2k2RlJDbzFIaEtQdnFGZG9XdW5SUFRnS1k3dER0UV9KZ2F5aUhBdzNxXzludU5QVEJoTWlHUXRTb2p2X0I0N1BxVTFDbnR3SjhrZw?oc=5",
-   "date": "Thu, 24 Dec 2026 08:23:17 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "AMG GW&K Small Cap Core Fund Q3 2026 Commentary (GWETX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLUtXNWlyYTc3dVkwdFJabW5vYVhxQ29ManlXWG1mUnFfLS1kS1h0MlJENEJoRlVZQVQ0YUZVNGRwVzRoRnlWWEs5SWJ6TjQtU1QzVklJdER6X09Jd2xnblkydTNqN3o1R0VIbGRsZm9BVzZZRnhqeVFLOXhXclNMU3c2MjhDS1Qtd3VGNXlWSmgtaUVjeFhv?oc=5",
-   "date": "Thu, 24 Dec 2026 00:45:00 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "ASX Growth Stocks - Stocks Down Under",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uS2FrdExGOUhvSkRwLU1pZ1BYZU9FN0g4S3hVbHJBcjBudW5TZUhTZ0dTdU1HaVc4ek1iZWhzaklkTlBGNHk0ZGhjUFF3Z1FsTkdoZA?oc=5",
-   "date": "Wed, 23 Dec 2026 18:33:19 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "ITC shares down 25% YTD: Will market share gains lift stock in 2027? Target price - Business Today",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZmpGVnpFakJDcnhxQ0Y4VzN2WVlBTmxlczRtWFd6SUVGNzdYTXJqWUdfS3RZQWpZeXZBTHhLT2JFVzZXTlYyekJiWlhLMElLU3hzODU3LUFZcVpBWTFnSEEwZVVsc0NZZ2Q1aDVlZDJSeGdWcnRRTkliVHRwM05QTnNEMFBFdHp6eXl3M3ozWUdzV2hxZy0tQkNpUnk2U1plLUxHT0xSVXFLQTl3SXkxMVZoY054ZkpacGdxNDV5RlBuRWtZY1d3VmgzclVFMVFNTnBoQ3NzeTZhdFVybzJV0gHkAUFVX3lxTE5nQnZPaDItamF4a1lhTWlBSWVja1lGNVZoTl9vcmRhc05CU0JhOFhDTWkycjR1SWhlZU9yTTFfRFhYSi01TXBPTjg3VUpvWW5SOWU2MHlpaHo2YlpQOVhTUUlQU1lpMnlqdldqMGlvLXJwUjdWMmhZMmR1Y2wzb0tJNHp4OEZscGFQM2Fnd3l4MHNJSU5EQ2laNllKaUNVN01TWC1qNjlla2hSM2kwMW5nWjJvODZCZ0JKTHc3SzNnallrLThxeUQ4V0FxRGtoMkhhNlh0UGJNVFhlclhCZzFYeE5RTA?oc=5",
-   "date": "Thu, 24 Dec 2026 07:03:41 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Innio (Nasdaq:INIO) - Stock Analysis - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41T3l3SVNGVnhUZjd5Q2tvOTViSjJTQ3lFTGRBRHVpNk1HekNoNzBqbjFZMG9DdmdkMEVBQWhuU1N5OTNFV0xiYWE3Ukc0RnJHRFRXTHR5U253Snd4WW1sNG9sUi10X014OWFDZUdCXzE?oc=5",
-   "date": "Thu, 24 Dec 2026 11:21:12 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Franklin Growth Opportunities Fund Q3 2026 Commentary (FRAAX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeDBDZ193SFZJd2ZEMXUwRTBlNDFVdE9OSXZ6VmhiOEVyWjZ2VFY3UERKU09fdmZMNEhxYUg1T0FMenBXMXdnVFR6b0ZFWEpoV2RlUmNWNmx3al8tbFAtNlY0N1ZFRUVoZFRYWVRRSlRLNkY2ckhPOW5RakNLZ0ptMHRiTG1VaE11UkhJVXFVRkJkYmRYUEFFS3NB?oc=5",
-   "date": "Thu, 24 Dec 2026 01:15:00 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Lazard U.S. Small Cap Equity Select Portfolio Q3 2026 Commentary (LZCOX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ0tDXzlXbWpVNjl5cS01emU2TzVVeDdzdlVkUWhrLXI4X3BtOG1DaUJiaEdoVm0xdHd5M05Jc1JFQVBfajMycGZGWUJjZnZLbGlfX1F1aUtuaktKQi1Yaldyc3g3aS1pTFJaR25UTWdJc1RnNWhheHFKdnFRRHZzOU8wLXFSZjRPQVdPbWUyb1ZiNkVDNDVQdGh4MHBOYy1JZjB2dWNB?oc=5",
-   "date": "Wed, 23 Dec 2026 17:35:00 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Should JPMorgan BetaBuilders U.S. Small Cap Equity ETF (BBSC) Be on Your Investing Radar? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdzR1dmZQQi11YU9xMnJhMnNybWlRSFluRURCWm13eDlndXdGajUySWFlNmM3QXRNSFJWTkNnZVNyNDAxbWJDVWh6UjIzQmdiMUNKNnJzeXNWU1Z4eHYwa2FuanM4WTZFVTFHWmtPcVpSMHJNZFVrQVZTS3V4a3dwajBIbkZtS2dZMndTOU9JSkRYQ0VkMTA3QjRsUC15elU?oc=5",
-   "date": "Thu, 24 Dec 2026 10:20:01 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is First Trust Small Cap Value AlphaDEX ETF (FYT) a Strong ETF Right Now? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeV9DQWFuQkNhaTlocEJZazMyUkNIMFZmNFNReHRudXVrZkJ4TEFQeFFfNmw5cWJQZXI5dUZ5X0VZZWVTVm80WVVxLVFjRVNrQlNaeUVEZzhfd1RHcmUwNk5VcnIzQkhoRzg0NFNSSFpsSkdmN093ZVI5WjFYdlgteGlKVXhYd29aLXBiNzV5OUQ0cmkzVVFj?oc=5",
-   "date": "Thu, 24 Dec 2026 10:20:02 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 24, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZDJMcU00MzJaLVJLQWxLY0YzWmgwOHNFaUpkeEl0TE1tcnhzZzJCVFM5aFlRT01tY1BuYXZsSVRKOEY4SGU1TURKWnNfVnNqUUxyZkMzTlU3TjdQRjB1eC1EOHUxdGlST3RHZ216T0pLNjQzUTVBa3F0R05kcDdOb044N05mbjNKUlRmUFNEUUt4bkUwdFhjRDJjQzVXc3lPX28tbDA5bXdJZGhzSmc?oc=5",
-   "date": "Thu, 24 Dec 2026 17:08:32 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin rebounds to near $50K amid broader market rise, easing quantum worries (BTC-USD) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVmpyaVMtNTU1ZmNEdnhQNVJ4ajJhbWxGUVhiVW00WlVuSFBXejVLQ1l2V2ZZbVI3NWlCNWpFTGFnV29rZWtwaU5hMXhJUm5YTnJScS0zRjUtYU50VkhwNnNucnZDTGJGd0haSnp6Vjc3MlVUOFZLVmtkMjlKV1lDaHpCdkUza0R3U3BqR1RsVWN0WTBrdmZWVGxrWHJUZjNnMmRtR3NqaEh3OEVGU1VNc0FJZGE?oc=5",
-   "date": "Thu, 24 Dec 2026 17:00:53 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Robert Kiyosaki predicted $250,000 for Bitcoin in 2026 but sold 25 BTC. Why Did He Sell Despite His Bullish Prediction? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUjdfYms2TTFvbHpLTW52YWxDWXFRcDFEREkzVjJIcGwyU3p0MWJnQjhCUVNXelNMdmV4VVg0OERnNDgzeVcwVUV5NWoxd1BSeDZ4UXpmd0szbkE3VXNaUmhoNFlRQ1BLTzYzbjVTTjVkeGlIT1hvcVVpTFA5ZnNkRHdYT2dRQUJXODVQR0tIUFdNNEw1S1drZEhIcF8wMFk?oc=5",
-   "date": "Thu, 24 Dec 2026 16:41:39 GMT",
    "vu_le": "2026-12-24T17:10:40.630886+00:00"
   }
  ],
