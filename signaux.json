@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T14:50:39.886973+00:00",
+ "mis_a_jour": "2026-12-25T15:00:41.913664+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46235.52,
+   "prix": 46227.48,
    "devise": "EUR",
-   "jour_pct": 0.47,
-   "mois_pct": -15.13,
-   "volume": 87.26448617,
+   "jour_pct": 0.45,
+   "mois_pct": -15.15,
+   "volume": 87.47423357,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,76 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnBrbWNGVlNfYlY2elg1T3dlNWhfOEE0OUJON1pvN1NXbkNSSzdVUXNZaTZNd0hyN1IxZllpZGRSak11R2Z1VERxRmtiZGRGZTV5ZFV0RjVZSVBUbWNQZ0NZVEZrOEZWTlU1aGZDaFVLWXY0SWlFWGxUTnYydGg2OUI0bVJsbnBfX1lseDA1cEozRWM4LVNYV203eGVjVnZhaUFmVjBwQXlzZXFSUnM0ay1vckhicTVfemhsdg?oc=5",
+   "date": "Fri, 25 Dec 2026 14:22:00 GMT",
+   "vu_le": "2026-12-25T15:00:41.913664+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
+   "date": "Fri, 25 Dec 2026 11:25:28 GMT",
+   "vu_le": "2026-12-25T15:00:41.913664+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Ouzbékistan : le président annonce des privatisations bancaires et des introductions en Bourse en 2027 - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSXE1ZTYwRlR6M2xjdTU2NXMwVEZYQ1NsdjByaDJJdFYwSFBWWVBWMWhGZWJReXlvNkoyUlA4Rzc0WVBBNWMzYmNqdFIzUjFZTUtTeklwQ2ZxWDlYOWgzdmRJQlFYMjMwZVZTYkpGZ2NKQUR3NEFjSHduNF9ZLVhOMG0zanlsRGNlS2drVjBCcy1saW9IYXlVR0RSTHpzbWdxeDJoMExjRzhtMmRuU2p3UVExLUZTNGtZbEtoV2h1Q3hsNmZpYnFmOTJaX3pGYzFvc2gzdlp4NkU4ZTIwdkJUR1BISXYzbUto?oc=5",
+   "date": "Fri, 25 Dec 2026 13:31:00 GMT",
+   "vu_le": "2026-12-25T15:00:41.913664+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "États-Unis : Meta, Google, OpenAI et SpaceX sous pression sur la protection des lanceurs d’alerte - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGljR19VRmV0NXZrSW9CQTdxM01lSTA1V25lQ1Y4VUJYN1k1R2RUOW5hRWl3MDg1THpCYXdrVTY4ODBoc21DTUJPSXE5dklCWmFYRVdYTV9RbVFleS0xOS0tZEsxU3E2T3poTDNvc3Fmd1RVNXZyX1RQNFRBbDJGMkZTT0d0aDZYTVEyaTRRa3dMVjUxazhKcWN0SThleDFLeHdsSWphZ2Z2NGlBdDI3dm53QTQwZi1XVldyMDRuWFFuMVdYTk1fRDVrNFhTdXcyd0J3LVYyaERUWlBpVWRN?oc=5",
+   "date": "Fri, 25 Dec 2026 12:00:00 GMT",
+   "vu_le": "2026-12-25T15:00:41.913664+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Altria - Japan Tobacco : 38,5 milliards de dollars pour racheter Imperial Brands - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMi1aOEZ5Ml9ZZVpUYjBfUEprdjFraGhEdVZhME5BUzBXRHFWbTdDR0Rqb2tScmN3REdIVkNVRDNucnI1bzQ1Q05tbHZhSUFiQTYxOTdvMWttdnlqLWtwX0k3VXRuWm5VUHdlTEh4Q0Y1M3hGNFlTRzViNEp6cTVvR0NCMEs0UlpvUDJvSUtDNEI5ay11MC1VblU5TFQwT3NJRjBtRi0zY1BYR2tPWXN2V0VhVnZESWE1VWdOaDJEQ3NYUjBPUHpyUg?oc=5",
+   "date": "Fri, 25 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-25T15:00:41.913664+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Automobile : Nissan se rapproche de ses rivaux japonais pour fuir la concurrence chinoise - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOX2V0bVhSYjJGRkxRQjRCUUFGSUJvZU5XS01FR0FxTDh5Z2o0MzUyRThEUUl5bDBaVk1sV1ZMckVxWkV1VGozNUhSUmNPYTRGVXB0TDdFdFRDc1ZKalIweml3cmxNMkFjaGxaSm1EX0QtVDBsSmZGdWVVLUl3bEZGY3pmNDBpYzFkTWdncjJkS1k4QVVYeGlpSm45WVJpY2tDdDFsX0NWUTNxN0FTVFdvNGRzY0hOSG53UmZNM2lCaXJkVFNtdkFFQ2NxTFFGczhLeFBNU1A3d19weEg3NDl3?oc=5",
+   "date": "Fri, 25 Dec 2026 14:42:00 GMT",
+   "vu_le": "2026-12-25T15:00:41.913664+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "STMicroelectronics termine l’année en tête du CAC 40, + 89 % en 2026 ! - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN0RwTjFRMDV4V24wN3ItRmhkWGY0UjB5ZVVScWtuT0FpWTJHZE8wcHJBMjdGNWM4aVFyck1sRUNWaXBpa1Iwc1NLNXFNbW1zaHNodWhZc1dfZDlGUy10Wnh6YXBUQWt0MFVlV29PdElOaGZrdGpnazN2dmlZVmYzTEtSc1UyUWRpQmgyWVVBWjNCWWpiSzd0Vk45QzlLbXI2S3ZUaFhRQWJ4ZGZQYndRUDd0MzBjOEllM2VyNDZoNA?oc=5",
+   "date": "Fri, 25 Dec 2026 08:55:00 GMT",
+   "vu_le": "2026-12-25T15:00:41.913664+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Orange et Morrison officialisent leur alliance dans les datacenters français - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUXBvaXB5U2hNWHF6ZmtWNDdGVTBtVGpTR2FNVkpCb2RhcG9DZnNuNTdXNklSTGZKTzI2UXZycFNVQUVoNWR3WDlaMy1pdHY5SXVybjFJMWwydkw1aWFlNVRyUDBNdmR1Njd5ajFvS3g2akl2b1NhMURtZk5VMXlmRTJ1YU1ySmFybnRsc01BbXhJRm1UVncyT2pXb3ExaDNVTC1UcHMxSEVZRGxJcEEtWUlnYkVraTNVNXgzb19Kd1NXVWE2VmszOVNHbUExZmFp?oc=5",
+   "date": "Fri, 25 Dec 2026 09:20:00 GMT",
+   "vu_le": "2026-12-25T15:00:41.913664+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Palo Alto Networks renforce son arsenal contre les cyberattaques dopées à l’IA - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU3RlM0xLRzlBSEN0NlU1emU3clZDMDQ4XzIwX0N0YjZyemE1NHkyOEx2dzFTdEhCa0VZSWcyNzFPR3QzOW8zQ1hwOU5UaUV2Sk51bUY3em1QTE5qdFBWbndscDVxdG9uZmh1SklUajFGamJIUC1lR0JhdGFkbnFhSHRHUjBnVVZhaDl4UTlYRmx0YVdhZU9iNXhXdjJPYWpxVThRN1lIc0JtckpHQ01IQUcxZDFYNjdLbEdsSTRyYjc3Umk1bGlzY3JVSWtSVFY2bE0w?oc=5",
+   "date": "Fri, 25 Dec 2026 09:14:00 GMT",
+   "vu_le": "2026-12-25T15:00:41.913664+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Wall Street tente de prolonger son rallye de Noël malgré les tensions inflationnistes - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN2FqT3kwSjgwUUF5SlkyMm5hMzNqS1Zhem5PUlRtZUoybzV0WEFFMjVCQk1ZOEZBUHpRTF9DWTAzY2NYUGhjMUYxRVEtSENSNldLTXVkaWtPVFRsaS0xYUowOTRtUjdtMldBVFY2ZkV0RlBQRmFlSjE4czBialFRc1Q3ZjA0VDVxc3lqU2tjUFI1SUtwd0YzTk00VDdoY0xRRFVaRFBISWs0Mi01TzFIOHItNHdtYzZxTWozbFprbVFfdjkxRkp6VEI2dzBiS19RYVd5RlVPMEg?oc=5",
+   "date": "Thu, 24 Dec 2026 15:17:00 GMT",
+   "vu_le": "2026-12-25T15:00:41.913664+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Buy Anthropic Near $153: Jefferies Calls for $165 After an 11% Pop — Scale In Above $140, Trim Near $185 - Yahoo Finance",
@@ -6355,76 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSVRUZVJxZE1jeTZjcm14RmdYZmNJdjVjdUN2YTVxYWRGc0M5TTZRVDFvY3ZfWFRXSEE4dURRU2FUQVdrNlFIblBUUURJNHNHSGpQdEgwWjVnOWM4T2NYa214Smd6Yk1CeEIzOG55SXM2UWZOX0FxSWctUG9lQzNjblJGeUNuaGdRc3Y4ejlEZm50NFhYZV91X18zLTB2Zjgtd25ZYkFPaUJTSWs0WUppNEZvQmdlVzdTUV80alVqXzdDZy1oU3I0YjIwUFp0NlNNRXVIVA?oc=5",
    "date": "Thu, 24 Dec 2026 23:45:00 GMT",
    "vu_le": "2026-12-24T23:50:39.939740+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWxZRXVrTk1aQnFET2x4UjZYdElDV016cEJTSTUzclN0OG5XSjB1X1lBVm9DT1dJbGY2M1phanhFWXJ5cFEwX2U1a2k4aUdzdDMtVXlFdW1FRVFBbFFmRUtTLTY3N2VERkladExNcURuTExDdjN5dGxrSG9VU3JGaENyX2dxWllJNFlSVm1tWmJiN3FzVGVacTZjT3Fpb0E?oc=5",
-   "date": "Thu, 24 Dec 2026 22:11:26 GMT",
-   "vu_le": "2026-12-24T23:50:39.939740+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "AeroVironment, Inc. (AVAV) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RYmFndzVPRl94bjUzRjQtZUg4R2V5MzFTWmVZTGx3UlVqN19XcDlDNFdoVkhXempKSGJSMmE3dmNCRk5xSkhTYUlfYlVLNEtEVS05bzhvQVo?oc=5",
-   "date": "Thu, 24 Dec 2026 13:21:21 GMT",
-   "vu_le": "2026-12-24T23:50:39.939740+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Shares advance on US-China trade truce extension and a rally by US stocks - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb25BbHNqMm1kOTdGcm9yWEZNYmo1aFJEa1BSclVTVnBmanhJZWtKNzh3UGUwcVNJd01mMEJjLWk5VEZKYVVpbWtiNk1RaFlmbW5TZ1dsSTZaRFh2WG9EV1h6MnZmS0o0bk12dnlmT3NNSWJKOVVRRjhrZ3VvZ2ZKejJMWVE5dUE2c1Z4Y2xzS09vZnczdnp5N1N6WDdKeDBzRVhmRmlFdDF2cDE0MTVUUE9nTThhWUVyMFNQYm1wZ2JCeVZ0dVNseGdjeDhRWHJrNE1BUzhOa3hKUjhsYjFSMmhZclZQNXpLZF9VVGR4bkFETU5xMVNPU3lScFhSRWc?oc=5",
-   "date": "Thu, 24 Dec 2026 08:24:59 GMT",
-   "vu_le": "2026-12-24T23:40:39.650473+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Shares advance on US-China trade truce extension and oil prices fall - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVDVCZEM5X29XbFhwbEZJQkVuVlMtRVF2SGx4NV9ENTVCMktxRi1qSXBOVGNoRG5RZ2Y2SnhtYkxIYzhvblhGZm00VXpaeE5DMGhHTUtIN0R6Q3ZtZlNYVjVpV2E1Q0Y1S2QxWmFqSjBmYUppRWpLR3FHTXRPdkhSbkowekN5NTJvMlJDRVl6ZEZidG5iM0R6Y2FtNlZDMmdFQ0hVZUpEdi12WnlmekR5QzhPOWNFZDVQT1hlTk1LMnlBLWF5WlZCdE91MTFiM2VLb0pLYXBvWXVvRDdyXzZrWDNIRWdhUDljZHFhR3VNNFE?oc=5",
-   "date": "Thu, 24 Dec 2026 11:50:43 GMT",
-   "vu_le": "2026-12-24T23:40:39.650473+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Organigram and Aurora shareholders approve $400 million merger with 94–95% majorities - MMJDaily",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOE9GSHZ0WGtsZUFsU2VibE1QSEpnallkRExvMmVqc1VQbmNVSzNhT0NwMlR4UzB4YnFXR2tLZXNrOGdDWFJ6Q2JROTM1Z1E5c2x5cHY5bXhndjJxM3pESWkxRnpMNHhkeFlxdmk4Rzd0clpvck04Sk1sUWZFZnNoNmt2MEhkb19tZ1pVTFdWZUdPVnpnaTRmbTZwQVFtQjFRcEsxMFFDbng4Q1ZCVXB4OE9ZcXpTNGJ1aDdpelJZWjZoZWs?oc=5",
-   "date": "Thu, 24 Dec 2026 14:03:12 GMT",
-   "vu_le": "2026-12-24T23:40:39.650473+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNWQwX0RGSFlJczlCbTN6VWhnVG9qb2t3RkxGOHUwMWNiUEtkVS1IbXBlQ19waERDSzRPZEtjQ05Bd05vVFFIbjB1aGRvZ0Z0WEhVZlhfcVpSS1IyQUJkanYxZE5FQlZYdGZreTdxSkFrUkU0N3VuTmdldjVLcHZJV2ZxdWNNQUJyYjJNM2E2TkZjSlhhM2RvOW9VNGx4UXhBc3NKMEFka0lmVVhjR255ZEdRbGYxUG9PeHRTUjFvNnlBVWRsYWVwWVZOZW1jMEpfZWdwOEFDSjJXeWRhaThaTkxuOVJtcUY1bU84dWRfeklZYU03cDVTRHJ0cjBPbmFSZEZ4b3RZSldXVVRJcjdwQ1VUZG4?oc=5",
-   "date": "Thu, 24 Dec 2026 22:54:13 GMT",
-   "vu_le": "2026-12-24T23:30:38.990261+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ29kSHVRazNMVlpsR1FITnZqS1N5VHQtalFfaVd6bC1uQkdiRjVwM04ydVpkaWxVcG5EamxDV3FIbTUwYjNrYThkU25lNUNDMkswcVdsdzg0d0czZGNMYXZSdXhacXhoWk9EYjlfOWh3aWxlbnc0dHp6TEdOQ3ZTbzdpWkdMSjU1Q2ttV1RCLWQ2eklY?oc=5",
-   "date": "Thu, 24 Dec 2026 16:04:24 GMT",
-   "vu_le": "2026-12-24T23:20:38.335460+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Shares advance on US-China trade truce extension and oil prices fall - Audacy",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNi1hLTUxZ3JQWlRxRmZZbGh5Sk16U1ZyU1BsWmhBWHdkRFFEa3phdVdXeE9iYWlRY0djMENIbGQ2ZWJ5M3BDSmhIQnV6WWlodmNmNkFGZ2xVN05jMDh5a0VrVVJrQ2lwY2FQWUxxaTdWOGJZTHhyMDVWM3RzNU52X3lLcWhyQXN0OFFmMlJwMVZyeFptREdsOV9SMGxkWjhVM25maU1hQWluaHBjMkxyaWpLNEFTbEU?oc=5",
-   "date": "Thu, 24 Dec 2026 05:03:00 GMT",
-   "vu_le": "2026-12-24T23:20:38.335460+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "IonQ (IONQ) Stock Looks Stretched As Revenue Guidance Gets Raised - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUTdSNEtoN3U2ejlPWUtMa3EyZl9RbHdNemFoWE1XWWlaN3lNeV9RR1NoeDVzUVRjWHJDQkJBaklnYXV5Z0VjMDQwZUFuZFRXV0g3SXVqZ3BWUVM2WjNSXzZzZWZtMUdaeUxIYVFYU2ZZUnVtbDM3Wi1zR2NwTVRJME5qOW9zN3V5WUxnQlJJNk5YZXYzTUpLNC0zT2ZiNm0yUDBEZUtWSmhUMUdqVmZHSGIxakg5VTk2WTVTNDZ0WnRkRDBCY0HSAcsBQVVfeXFMUEhINFJwMkFPcnZnQ2xMaFBibmtRYmNnc29lSUhXeHJ5T1NWYzBkSklrRzU0dW1hYXFHakxUaGxDQjh0djN5QnFMWVRfdmlMZVprNlJyVDdZSS0tSHY3Mlh0d3Rla0pmejlhcGpTeVpGOXJuNjRlVnFBWkk2Y193bEVjNGpENk5wTXkxRFI0bjFvTXp5S1VHaF9zb3hyQUthSnZzVUkwQ29VVi1zeWlOM2I5UE41OWxZSllWOVk3dlNwOXFiRHd2M0swZXc?oc=5",
-   "date": "Thu, 24 Dec 2026 23:12:11 GMT",
-   "vu_le": "2026-12-24T23:20:38.335460+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Firefly Aerospace (FLY) Stock May Be Overvalued Despite Lunar Camera News - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM3Zlc2R1WG9yWXZ2Q0oxTmY3Y1NKT2V3YVBxeWVHWUFZSmpnSThJM1ZtVXU5RFhfUFlCS3dQd19kU2xtYjhyMWNSREpuU2NlZk1DUzFnM3IxR294SzJRY2haUHk1bnN6eUhjX2hSbGpjU0YwWUhKcHJQenNGblhoMmt3Y0ZWUDJyeVR5SEFEeDZqeVJ3UUxqUHhFSVVEbEQtVnpTRFVxWmlOSFFGMGNRTGpiUVphWTd6Sk4zWWdnQTMtbnFCWlhTUWMwUUdrZ3Npc1VIeWln0gHbAUFVX3lxTFBwVVNhSW5EaG9MTEdsQjc4aE1YQ1JPMUd2VU9pc1lPcFdiRDdKM1BtSjVNWWxNWmMxVmNZTmJQbW9iSlFSZm9hZS1XV3pGRTV5Z195U1ZQZmtjRkc5VjJMSU9KTVQ4VGttN1JDbVQ0N21KUGRVM1pud3lkVVdpLUVLWEZqZ2JGRjJFRUpVOEtBQUtMc0pHNE55TVNMRUFBOGFEUjFUNHdGdUJROTNOVjRtVk0wT3dKWnBhWWV5RGZxd3BVQk5XVHdER3VhcWdNRnNyVjI1NzZpMFJtdw?oc=5",
-   "date": "Thu, 24 Dec 2026 23:12:21 GMT",
-   "vu_le": "2026-12-24T23:20:38.335460+00:00"
   }
  ],
  "erreurs": []

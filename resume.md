@@ -1,4 +1,4 @@
-PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46235.52 EUR, jour 0.47 %, mois -15.13 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46227.48 EUR, jour 0.45 %, mois -15.15 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,16 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - 24/7 Wall St.
+- [Bourse de Paris et Europe] CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama
+- [Banques centrales et taux] Ouzbékistan : le président annonce des privatisations bancaires et des introductions en Bourse en 2027 - Le Revenu
+- [Banques centrales et taux] États-Unis : Meta, Google, OpenAI et SpaceX sous pression sur la protection des lanceurs d’alerte - Le Revenu
+- [Banques centrales et taux] Altria - Japan Tobacco : 38,5 milliards de dollars pour racheter Imperial Brands - Le Revenu
+- [Banques centrales et taux] Automobile : Nissan se rapproche de ses rivaux japonais pour fuir la concurrence chinoise - Le Revenu
+- [Banques centrales et taux] STMicroelectronics termine l’année en tête du CAC 40, + 89 % en 2026 ! - Le Revenu
+- [Banques centrales et taux] Orange et Morrison officialisent leur alliance dans les datacenters français - Le Revenu
+- [Banques centrales et taux] Palo Alto Networks renforce son arsenal contre les cyberattaques dopées à l’IA - Le Revenu
+- [Banques centrales et taux] Wall Street tente de prolonger son rallye de Noël malgré les tensions inflationnistes - Le Revenu
 - [Anthropic] Buy Anthropic Near $153: Jefferies Calls for $165 After an 11% Pop — Scale In Above $140, Trim Near $185 - Yahoo Finance
 - [Anthropic (FR)] Après l'Alsace, une artiste bretonne réclame ses Playmobil en costume - Mediaterranee
 - [Bourse de Paris et Europe] FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama
@@ -448,13 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] BYD's Hong Kong Shares Plunge 40% This Year as Noted Short Seller Burry Bets Against the Tide on Valuation Lows - BigGo Finance
 - [Petites valeurs en croissance] Fidelity Small Cap Growth Fund Q3 2026 Commentary (FCPGX) - Seeking Alpha
 - [Petites valeurs en croissance] Weekly Markets Wrap: Stocks Rise 1.7% as Communication Services and Tech Gains - Morningstar
-- [Petites valeurs en croissance] ServiceNow (NOW) Outperformed as AI Contract Value Crosses $1 Billion Threshold - Yahoo Finance
-- [Petites valeurs en croissance] Small-cap healthcare ETF gains over 30% in 2026, beating tech. What’s next in 2027? - Oninvest
-- [Petites valeurs en croissance] Jeena Sikho Lifecare: why a fast grower trades cheap - Value Research
-- [Petites valeurs en croissance] John Hancock Freedom 529 Portfolio 2025-2028 Q3 2026 Commentary (JEFAX) - Seeking Alpha
-- [Petites valeurs en croissance] 3 Software Stocks Built for Rising Cybersecurity Spending in Banking - Simply Wall St
-- [Pays émergents] Is Now the Time to Buy MercadoLibre Stock? - Nasdaq
-- [Défense, énergie, matières premières] Park Aerospace: The Big Pullback Offers A Long-Term Buying Opportunity (NYSE:PKE) - Seeking Alpha
-- [Crypto] XRP price at Dec 25, 2026 at 7am EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 25, 2026 at 7am EST Crypto Prediction Market - Robinhood
-- [Banques centrales et taux] Le marché américain du crédit privé aborde 2027 avec des signaux contradictoires - Le Revenu
