@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T12:30:53.453420+00:00",
+ "mis_a_jour": "2026-12-25T12:40:40.655855+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47112.87,
+   "prix": 47074.62,
    "devise": "EUR",
-   "jour_pct": 2.38,
-   "mois_pct": -13.52,
-   "volume": 78.50718274,
+   "jour_pct": 2.29,
+   "mois_pct": -13.59,
+   "volume": 78.65745354,
    "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras - ECONOMIE - - Journal Chrétien",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zTEh1U1Rmcm9QbDV1VE5LOWlpZDVWOXRYYnBFQWVIV1VWSXdOTWlKU1VmSFV3UGhiOHViVlMxcnB4SWt1TUFkZ3hrR1h2eTVNaFF6QUNFR3h2YnhjX2QtSEdDbFMydTFkMjdocVpNVVItZ0kwMVRnRDJB?oc=5",
+   "date": "Thu, 24 Dec 2026 12:46:04 GMT",
+   "vu_le": "2026-12-25T12:40:40.655855+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "OUVERTURE US : trêve commerciale prolongée, le discours de la Fed contesté - XTB.com",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWDUzVlh6Sm02VG1PWWFybzU3aVl4UndGRTlQNTJzY1JLZlJkb1hFSDBxZmZsUzRvXzl5eVlranBxOGpiVThKSDVHVTl4QXd0NmNCYVF2eTZKWTFveXgyMU1ZR1Z4UHBFVlYwY1pRdks2VDVmY29URGNmbTJYTmtSTkg4SnRKRGNZVkRFZnhodFBReGlRdTlITEV2ZE8?oc=5",
+   "date": "Thu, 24 Dec 2026 15:20:00 GMT",
+   "vu_le": "2026-12-25T12:40:40.655855+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Yahoo",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM1F2Y3U0aHl6Umt5SEotNUlkMkxDaHRVaGFLN0RQd0EwM3U2RHIwazBTMlU1TTl2cE1zNGFrdkxDQzVMNXFGcHN4NVhBSFpfQ0R0eVFFSXVZOVVWSkJQSlBYUk51dWdyOFBjMVNqVEd4bmJtVDRQRmJvOGxGNS1uMEFFNFBON2VnZnc?oc=5",
+   "date": "Fri, 25 Dec 2026 12:29:29 GMT",
+   "vu_le": "2026-12-25T12:40:40.655855+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Large-Cap Segment Sees Mixed Trends Amid Defensive and Cyclical Divergence - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQmRTLWUzRkF3TlVJT0plUkNLdF9kN24tdzR5cXM4VlNlN09TVElMMWxsMUswbXd6UjFCOEpuV2RoUVU5djk4djZYbXpXM3kwemttTnA4N3czdmhJYmJ5cHA3LUJRbnZSVUN1Rk5Ja0dfcGRscTl4M3Zlb2R5NkFMUnVLRXJjaVAxX0NJdmZzdlN2TzVMaE1XS1dnSmo3UFZ3UmFINXIzbDZybFQ2aGM2NGlyQ2F2b0JFYm10MndVdjFDQld1OEdsS2paSUVWUQ?oc=5",
+   "date": "Fri, 25 Dec 2026 06:30:08 GMT",
+   "vu_le": "2026-12-25T12:40:40.655855+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves. - The New York Times",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWFVvVmhDS1hhNmJpckVuaVk4NzFPUURacDdZSXJwcGNyN3lCdzNUaGZHMTNPVzh1VmlZQ3M0ZG9lQU5HdjBtRENPbV9qTFc3clBjSkpZbzZfQzE3eTFnNzR4NG9KSXlPdDZZTzhYS1VvaEJvUW5laGRaV1VvQnIxZFBxMEZnNFJJYU10a1laejg?oc=5",
+   "date": "Fri, 25 Dec 2026 10:00:54 GMT",
+   "vu_le": "2026-12-25T12:40:40.655855+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Russia’s largest bank opens bitcoin and ether trading to all clients - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa1RENE9rVktaX1IxZHV4ZVk1VnRoSnI0Y2s1aF9KRGd5RTE5OUNyOU9rVU54dlpNdENhb2hUNjREbEV4TkQ1eHNfQUQtbmxkbTRiLWl2NXlGY2o2Z3JzQjlqZ2Q5OUhoZ25pSWxtengyWk0zMFBfaDNYQm9TNFhidU5xdzB5bmxDS3hmb3J4OUFNVm01dGRBNnotVW5PcGNDaTNNTlRnUGZTR1oyUm1VV0Y0OXFYMFR4ZEs0Rkpwb0tPSVNk?oc=5",
+   "date": "Fri, 25 Dec 2026 12:30:00 GMT",
+   "vu_le": "2026-12-25T12:40:40.655855+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORlVWeGsxM05ObHo2cm1hZF9ybzdkZnJhRTFISFBzalNCdjNGcWgxSERxRzZFdzljckNiWGM2T05FYTRNSENfa0p6VG05OFNKSW1wbkRVemZMaHZCNWhtS0RYU1NOWjRzb0ZwVExhQXR3Mk9VZldDUEJpSG8yV0NpdGZBcTF4MVZGYkFSTVFHMmdlY0U5eUVuSV95WHR0d3J6YzhPeU1B?oc=5",
+   "date": "Fri, 25 Dec 2026 12:20:02 GMT",
+   "vu_le": "2026-12-25T12:40:40.655855+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras - Boursorama",
@@ -6376,62 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd04yUjctV2RHcTJwOXdtdXFKd25UQTJ4dDVKaVE2RHBuT3RIZjUtOHQ0cm5rZVgwQTI2dzl5Q0pBdThfS1BONDIwTTczX0QwOHFuS010VkRUMG1na3dfYkwwSjJzOS11bWV3M0kxTmhqZV9SeTRMYmFicFplSFBXazRKU3g0TW8?oc=5",
    "date": "Thu, 24 Dec 2026 18:21:00 GMT",
    "vu_le": "2026-12-24T20:50:40.056682+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Rail dreams: Will an $85B deal finish what 1869 started? (UNP) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXFmSUcyeFNWRUo5eklENWFXOUd2RFprcXl3eVFvcUs5ZkhLZG85clluQ2t0MUNDaFBOQTlHYU5RNzRfcWVuT1U2Q2JrNHhYT1FtR2prQXZxMjZNTmFJR1dKOGRMeHl0TWN6YXJVbC1YZzJibDE1RkNQelVja0xOVXhWZTNiNlU3STVJOVBCcEFuY3RzNEE?oc=5",
-   "date": "Thu, 24 Dec 2026 12:18:39 GMT",
-   "vu_le": "2026-12-24T20:50:40.056682+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Resource Minerals International Loses AU$7.5m Market Value But Insiders See Windfall Of AU$128k - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORUtRQjZfMU9wZmMtQ0V1RVVwV3dRMlBrc3JEa284MXI5dHRMRlJ6R3RtNW4xTFJWd2dRT3p2a2NVNTFFSDk3N2J6ZEhrMHk2ZFBXOHJLTzFOeFJlNzUtLTJfZ1I5V1FsdHZqTjNGaTVTcEJabHZEcFFPcDZlYXduUHlFRXBvNC10eHh2dGthcTNEX1Y1NmotcGRiVkc3cU9JMUx4eHc4Q0s5dXNIbzM4WExEOVRMVEFobkJrZi1qMWRlRXZvclRQYXpocXU4M2hVbXpRTHhaVEp4bFN6c1I4ZDJzTFNXMnRZaHfSAe8BQVVfeXFMTUp2ZTJDMjZMOW5OVFczY08wZS01UkZSTUNBZzVPQUNVZnhEWTNaS2hESEZheDRRYXpRWEFWZ0ZydE5aYjJYblF3RXdvQ21ZMkZlQ2RrODdYU2NQVC1sTG1PZEl0eDRIXzRKU2E3T0k5ZDlhSDFIZWdrcG5QOURIeW00MDNVbkRHaTVCZlg1ZlQzV1VQNGZVa0tJZ3FiNXZyNHduV2I2cjdaeFgxVWw0MXJNYUlxaTNwTGVfZ1kyTGhjRXhscFNRN1N2WkRpVFVKZVItbjFOR3k1REJmOTBaeEtwYThaT3ZrZWE2UHprWlU?oc=5",
-   "date": "Thu, 24 Dec 2026 20:35:16 GMT",
-   "vu_le": "2026-12-24T20:50:40.056682+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "HAL shares to hit Rs 8,000? Jefferies sees 4 big triggers for defence stock over next 6 months - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGtFRGJ4bmVtaHZGRmNCdjlRTTJpZVluWGhkbnRUcDJVZmJzMm1nZFFlb1FUUUhGRDhGVEFVRXNxVUM3MTVFajJFaEhoQTFLSldtY0pWd19Vc0FiMkppZm5oT3NUaHVhRGhzRVNOUGdPUlJBN3pmNXplOWx3eXBPM1JxOTdmaU9xdXJ0OEIxM2RrRHBVdzFZaTRra2tEMjlsYjhpZFF3eXNsVUc3RVpqbzdZczA5ZmFNbi0zeVJnakhrdkZOQ2tUMk1uYjNjNXZUUUlIdUpNZlA2MEFIaTQ0dVlDamNSLUVaakRLSzJac0lnbVZyM3VZeTNn0gH_AUFVX3lxTE1OaXEycElNOFozX3NEcEJWZ0Z0ZDNXVTc3bWpIMTJrSlBkRHd5VzJIUU5CNEx2RUxJSmZTRHBsM1hxMzY5LXVBRjdUZm5KTDRQR1hZOU9ISWhncnNub2pMVFJkdlFnS3VrVFJXcDE2bWl4a1R1eG5za3RFUjFVV3VHZTJTd19TZHNXRG9TQWdJTVFkQmx2SFFxNHFWZ3JNNmMxVlR6bzRYUW5IbHdOMlpTR1Fmc0c2dkRibGxXa1o2RkYteW9rdUgtSVdZems5RF9tQUR2cXpvcHlBOTFJVDJvMDJxWWJTSFhMTUtKZlpIVkJ2MUJkNGNrV1luMTBJSQ?oc=5",
-   "date": "Thu, 24 Dec 2026 07:56:06 GMT",
-   "vu_le": "2026-12-24T20:50:40.056682+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Is 0.1 Bitcoin Enough? Here’s What a Tenth of BTC Could Be Worth in 2030 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX1NSRm0xT1RsdWQyMVhXMDZ2NV9ldnI1RGU1TTdVTnM1NTJWUnNid0xiOFczRHIwZHFSMVdjU09VbENFX1dsYVV6QVNBaTRCZV9qMWNMQnNXeXBKeXV6dmx4RFNWMDNrVDN6dnp1aHZ3ZWt1dXMySDRqOHdSaUdqLTRXY0p4eVJ3LU1QZVdzX0VsM3VHcU02TzFCZFlwU2pnNDZxTjRNOXZyb3FyakRjZno1cXE5SVVOckpLM2NCd29IMGhsRlNwaQ?oc=5",
-   "date": "Thu, 24 Dec 2026 20:37:00 GMT",
-   "vu_le": "2026-12-24T20:50:40.056682+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Hits $160, Nearly Doubling Its IPO Price in Just Five Weeks - Coinpaper",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLW52bUpsbVg0YzRuMkpHVVZFbW5PUk1UbWd0V3pMb2Nfb3BrMmlydnZPeTZTRG1XR1lnNjFyVFhmUGtaY3B4UlNuN19WeUFrdkRDTGVlQWxOX0t2c2hJbFZQU0RDMkpwQ0Izbm5laDVRZ29vNEgxc0FfZTQwTE9keGlnWU1DYlROaXh6OGpid2Y0TVM2Y0F2XzRVWXBMZUpnZ1h3?oc=5",
-   "date": "Thu, 24 Dec 2026 20:18:24 GMT",
-   "vu_le": "2026-12-24T20:40:38.750916+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Market Quick Look | All three major indices rose, with the Hang Seng Index up 0.46% and the Tech Index up 0.81%; Hong Kong stocks are closed for the afternoon session; tech, banking, and physical AI stocks advanced, with Xiaomi and Agricultur - 富途牛牛",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdnZhVmY2UW9KNGtxRmdqdExFdnlfMjQzUFYyYWNUTkgxQzMtbmRqakdXT1JXSk5CMFdPVkgzUWEtYlA0TWNodEFYeDB2dEhqaDROSUV0TWJfMFhSU3ZEUVE2OWZBSnYzNkNiVy1iUTc1UFg2ZE0yUk5pMlJfQWtfMHB2M2NNX25GUk1fVG5tcU5pRUk1VWJjWEhQWlFhb0tV?oc=5",
-   "date": "Thu, 24 Dec 2026 04:20:00 GMT",
-   "vu_le": "2026-12-24T20:40:38.750916+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Can Construction Partners (ROAD) Justify Its Price With Cash Flow? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeTlfUlRkQk5Db3RPTlZTYXhDZC1ncm16ck5ZLW1VN1dXdUJRYmVpV1BZTElIdE9XUDB5bmNDcnd1MEYzd2Q2ZmRrcHd1Sk9ES3VPdm5kcG4ycWZIc3VXM3M3bEl0a29LWUVpY3YzSTBiTnFiWk1rckdBRjIxelZuNkVwTjBhNnczcE5vWUpDQ2RQcHViVWFwUmwxVzgxQmVXRzUwbDlpZEF0andEOEdMQUMzaVhUUjZwX3J2a29UNWt5WGo1ZVRQY0NweXBjdFdxa0tOcWlpZERPdXg3SWfSAeMBQVVfeXFMTm4wVndsUzFQOEZGaC1XVTdzQUJ6TDFxTmNOUzREeFJNcy04ZW84OWQtS2h6S3poOWVfOGhLMkxiOVFIU1Q4ZFU2QklOUnJySnp0UmN6SGJBd2txVlcza3lfRXV4QUM0MlJmal8xMzRUN3VJNUtnYWc2cVduMGdHdUF2MC1EZVo1dkhpSFBEN1NNMXJabmRlX2VXZDJDZFRkcXFTYVJrbmRlam1SNUV4aUJEVExHUmZaLXFMYks5Yk5UMTBwbEVKbF9oOThuTi02WlNvNGdBSUFlcVd0WGRqWnFZeFE?oc=5",
-   "date": "Thu, 24 Dec 2026 20:15:19 GMT",
-   "vu_le": "2026-12-24T20:40:38.750916+00:00"
   }
  ],
- "erreurs": [
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

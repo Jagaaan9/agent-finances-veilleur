@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47112.87 EUR, jour 2.38 %, mois -13.52 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47074.62 EUR, jour 2.29 %, mois -13.59 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] La BCE doit marquer une pause dans ses hausses de taux - Stournaras - ECONOMIE - - Journal Chrétien
+- [Banques centrales et taux] OUVERTURE US : trêve commerciale prolongée, le discours de la Fed contesté - XTB.com
+- [Intelligence artificielle] Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Yahoo
+- [Défense, énergie, matières premières] Large-Cap Segment Sees Mixed Trends Amid Defensive and Cyclical Divergence - MarketsMojo
+- [Défense, énergie, matières premières] Russian Threats in Europe Are Rising. Companies Want to Defend Themselves. - The New York Times
+- [Crypto] Russia’s largest bank opens bitcoin and ether trading to all clients - CoinDesk
+- [Crypto] 1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Yahoo Finance
 - [Banques centrales et taux] La BCE doit marquer une pause dans ses hausses de taux - Stournaras - Boursorama
 - [Banques centrales et taux] La Banque centrale européenne va-t-elle faire une pause dans ses hausses de taux ? Stournaras évoque un "atterrissage en douceur" - 재경일보
 - [Banques centrales et taux] Les cours mondiaux de l'or s'orientent vers une troisième semaine consécutive de baisse. - Vietnam.vn
@@ -451,12 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] DEG’s 3xG Fund secures more than €80m in commitments - Africa Private Equity News
 - [Pays émergents] International fund rankings: Why last year's No. 1 is now 50th - Value Research
 - [Bourse de Paris et Europe] ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris - Boursorama
-- [Chine et Asie] Asia Stocks Surge as Techs Enjoy Bounce - Baystreet.ca
-- [Intelligence artificielle] President says he will sign AI chip export bill - KTVN
-- [Pays émergents] Tokyo's $7bn India bet runs into rising rates - Yahoo Finance
-- [Chine et Asie] Nvidia Stock Forecast: What Happens if Nvidia Permanently Loses China? - CryptoRank
-- [Intelligence artificielle] Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom. - The Motley Fool
-- [Rachats et fusions] Mitshi India Completes Promoter Reclassification After Open Offer - Multibagg AI
-- [Rachats et fusions] First Hawaiian (FHB) Gets Final Regulatory Approvals for TriCo (TCBK) All-Stock Acquisition; Merger Expected January 1, 2027 - Minichart
-
-Sources indisponibles ce passage : 5 (exemple : actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests)
