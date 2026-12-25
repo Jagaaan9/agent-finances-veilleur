@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T15:50:53.296036+00:00",
+ "mis_a_jour": "2026-12-25T16:00:33.442338+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46110.74,
+   "prix": 46258.19,
    "devise": "EUR",
-   "jour_pct": 0.2,
-   "mois_pct": -15.36,
-   "volume": 91.21603167,
-   "volume_relatif": 0.43,
+   "jour_pct": 0.52,
+   "mois_pct": -15.09,
+   "volume": 91.44214546,
+   "volume_relatif": 0.44,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,104 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0FRLWg5SmZOdHFuTlV4SS1JZTFRUTgzdzU1cDh4TnIxbXlrTHZNemZYaWVmTXREblZtTTZFcjROWFJsQUp5SEFkeXAyWXhldE9HcnI2NEVydm5BUlRVSGZEcHVZQXhFNDJ6Um5CS1Z0QzhwWmxiMUU4TGxLNm5IbFE1dXZwRjVMOVhHaVBhTHE0a05lRUhZ?oc=5",
+   "date": "Fri, 25 Dec 2026 15:42:01 GMT",
+   "vu_le": "2026-12-25T16:00:33.442338+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdHJTNWxxWGYyaF9CSXpwRHdibk1BUlhSZmFoZHpLZEFMb3FlNHMzc3ZvXy02VUQ2aXUzTUtDV0JDaDkyMTgwRnJUU2NibXl6VG9Ld2EwLWFlY1phQjV1MUJ2M3pwRnlSTVNPUndkWHpCNGtfSy1UWlZpUDl1MktKQ2dqcFRlZ2FBTk9EMjB4RkFkWUZaamc?oc=5",
+   "date": "Fri, 25 Dec 2026 14:37:19 GMT",
+   "vu_le": "2026-12-25T16:00:33.442338+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Cette IA de Nvidia vous écoute et vous parle en même temps, en anglais - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1UxNGlSMnJjNUxkc2g4LXVvMUtwaDNjSVBLeUxNMlcxMS1WbXRfeWItSXZxUmUyMUlnX0RXYWd2bDJGZ0JMTGNCcTFpckUtNTVLdkdFTXdGSWV6clRSOXlONlRSSmJzanRlY1NYTFlELXR0cHhxV24yemJnSnJYWkxzSDl3bklwanhlRlUyVjhncGVxczBaY0JLRTRDT1V6WDhVOXptbVNacEZhY25hR3ln?oc=5",
+   "date": "Fri, 25 Dec 2026 15:39:14 GMT",
+   "vu_le": "2026-12-25T16:00:33.442338+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Les actions n'ont pesé que 8 % du volume affiché jeudi à la Bourse de Tunis - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTVRiWW9rU2M1UFJiT2lfWGF2V0F4dTlsYzZ6ajAtUHdlN201NDE2N0szZ1prdzBieTZ2T0pMd19TYmgzay05MU81T3BEakxtOUltZmE3b2ZzUDgtM0VJQjFSUUYyUnFoQ0RlenlzNk95enpaVE5kN0Z4emRwZXhDRFBBMjk5UmMzQ19MTzUzWTJfbXp5YmFnZ2I4bHkzdFpkMW04ejlBS3Z4NUx3U09CbzlKbw?oc=5",
+   "date": "Fri, 25 Dec 2026 08:24:38 GMT",
+   "vu_le": "2026-12-25T16:00:33.442338+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux américains: le risque d’une erreur de la Fed - LesEco.ma",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYm1wa1dVUTFYRHFReUZSSm1DUWhRdEZkMVdObVNiSGE0OTl3Wi1KTVgwYzA4QXJ2dDc4Vkp1U0c0bFFGcXZRbEp0WXlHc1BRN1hydUdvLVNOSXozenI5Z0FjLUZ5Qmc3VXljZUZvVVBzdGc3QUc3QlZURWJ2SUR0YWZYZ2doTlp5OEVRRg?oc=5",
+   "date": "Fri, 25 Dec 2026 15:45:25 GMT",
+   "vu_le": "2026-12-25T16:00:33.442338+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2dGcmNYaWxWTHlobjh2T2RfWUVOa2tXaFY1OVdZYVZsYVNBUW5ib1ZpTGc5WG1sbDRaZVR3TWh0YnVDdl9yM24wQ1hkNGVnMFFlQ0htR3lvZEhGTjFseGlvTjFOUk1hemxEVFlsWlBRc01xbzB2OUhRby1ZLThKRVV0a0VJcFF6a3B2cGdTQ2JHSGV2U0F5RUE3SDlLczk0bWJCRUdTWTIzaVFzRmMzc2czUzFnUFRBTk5GZlZrNmxXQS0xSWc?oc=5",
+   "date": "Fri, 25 Dec 2026 09:42:25 GMT",
+   "vu_le": "2026-12-25T16:00:33.442338+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "I'm Buying This 1 AI Stock in 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORHk3M2k1WkIxV19SY2ZDa051NGJTUEhjbTRiZlFnY0tEdG1FVmNjUjJNMUZiUG9yRy1iSTRUUi1tcHR4WnNvcjZ1Q0FqLVhYc1NvU0ZKcWJZN1BlS3otYmFKU0VvZVM4VTlBdHRROE9mM1AwbEpiZEtUOC1EaWxRZExxSUgzOFp4dW1aOXp5MDUwSWVHV1M2ZnVGV0U3RFdQTGVUMFNiZ0pkci1oUG5MRVp6RHphaWtYU0E?oc=5",
+   "date": "Fri, 25 Dec 2026 15:35:31 GMT",
+   "vu_le": "2026-12-25T16:00:33.442338+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Kakaku.com still backs ¥3,750 offer while weighing higher Bain proposal - Tokyo Brief",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOEtHb0VUZXQzRnNWalVmVnotTzQxdFJTUVNfVzVibjJLaGZUcXlpc0N4OVNYTUdrcjF1ZjNLekFpV296bHd3XzdYN0dNTXJmYVphRGxqYjZXNTVlbDVITWR6aUlrckJBbUJpSjExU3VHbnlvMy13Rmx1bVhUa1ZiTHZVaGRXMlhLZnVQajJZcjdmLTg?oc=5",
+   "date": "Fri, 25 Dec 2026 11:03:44 GMT",
+   "vu_le": "2026-12-25T16:00:33.442338+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "SMBC eyes over 51% stake in Yes Bank, plans Rs 40,000 crore capital infusion - bfsi.economictimes.indiatimes.com",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeWNBa1BGblBfeFlyemdFYzJFbkZFcHlyUUNuN1BkTTE3U19jQkt3Z1dhLVZweU9YUVdHN2hteFBkdzFES0UzUDJGNEVpcVFtR2JCMEJaR1I5dU4yLXB1WnVCWXVCMGxUWmFPVlhsc2FSbEVqRDNBM1JhcTYta1NCa0t3OEtxejFXcUpmeVh3V1NNSDFNNkNGdGtQRFIxTG9QNDg1SG13YTlHdGxWY0RkM3ZibFZMZWlrLWRoUTl2b1kwb0pVZGVsZWRoWG9CeXPSAdQBQVVfeXFMUENaYVJ3bGctT0s3RGJ0cjRNeWc1Sl9mQ2M2Y002d2pnTUtuR2w3amxyNE9PZzQ5YUM1V1ZKX2VSNWI3c21xUVB2UkN5MzFTeS15Q2hwOXZ3eTZiem9tc2EyQU51RHhhbnhuLXRlenRMcC04RUhDbmp1Z3VWbDhib1RtVnE4c1RmUWpDSEpKVk9hTlhFX3dla01fRmxYdXI5S1Z3UHdwVkVPdGQwZGRXUV9OczVFR1dsNXFTSXhaMzh5enVSTWdQbkpFRUs5alFCQ0xoaHo?oc=5",
+   "date": "Fri, 25 Dec 2026 05:28:53 GMT",
+   "vu_le": "2026-12-25T16:00:33.442338+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Darrois: a major French law firm targeted by hackers - FrenchBreaches",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOclZYYUFoODBWWWxXdDk3OXFJZlRPQ2dZa2otQkh2b1VzSVZyalg5Ynk4VndDS0ZhQTlrU0NEVDVzZDNvdmNreTNEM3VFcmd3cUJtSTdnWllIRHpyLXd1S2dLZTBRWUgwN0JyLUVKNG54aWd5MHF6VlU3dnFGYWVyY3ZaZW4wZ1kwTVlZOUNhcTFScW9HUS1TdzdPRVpPdmozSzlscl9GX1RaRDA4LTRjU0hZRzQ?oc=5",
+   "date": "Thu, 24 Dec 2026 17:24:00 GMT",
+   "vu_le": "2026-12-25T16:00:33.442338+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Harbor Emerging Markets Select ETF Q3 2026 Commentary (EMES) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWFqTmh5X01lNVJISjh6YV9peVVTM1RjRXlSdEpHbnpwZkVNb3BXSFktaC1VVjRuR0JWa21nT21IbGY3MGg5aXJTMnpWbjJPRVZnTnVzaFctX180Rmg5ei1VcmUzanVsT0ZGMHFCWHlkbEpIMFlOaFl6MXFFZ0w1cEJNMGJvM21KSWxVeVlPRVFXa09JcVFQVnZR?oc=5",
+   "date": "Fri, 25 Dec 2026 15:50:00 GMT",
+   "vu_le": "2026-12-25T16:00:33.442338+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Prediction: Defense Stocks Like Lockheed Martin, RTX, and Boeing Are Set to Soar in 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVjVZNGhlWk5NbmQ4d1dhUnJqN19CeWs4S0dnaUZIeDlEZVpkLWZhZHFUUzNrTkw5aU5oYVN3ZzBCZ1dNbVpyVjNqd0o2aEhZQWU3a2YtelNQdWc4dkpFOWN5QzRPWElvLVByZlNzV3FXcnBRODFSZEg3LW9Tdm10ZUNfRXZDTlJDT0JMN3l0YUFpcTFZajltWFFrZFgweGN2NkhWTFVpMDNRbVlsOGNfVklvUDJLbHA3NGptY1FKXzJlZlVCSXo2X25GUGtfRkJOcF9YUHUtVUNEb1BIU3FvZ2xZZ1VJa2V4MEc5ZE8tYXVmQkNFMFFB?oc=5",
+   "date": "Thu, 24 Dec 2026 16:01:33 GMT",
+   "vu_le": "2026-12-25T16:00:33.442338+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Can A Santa Claus Rally Lift Wall Street’s 2026 Returns? - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLXdXU0tYSEgzVEJEZEFYRFVKTGxsSnY5Ym1SMmlfa3FGazRncnBZMXRfRFEwQ0p1cm5yWnB4Y3R1MkFrLS1ZTjNjeV9aek5JN2ExaDhxSjV6bWVzMUlwSzh4aWNkX19fUlZOZHQ4TGh4c19sbUYySlFENDB1WXhfR0RYeG9TTGxadU8tMG9SZXBsa25aeUc5TjhPQllWNERvWkxLaUtENVgwdjlocHBPay0tQW9lVDRJQlUtZVhCZDhNRDljWXpCTVpwMW1waVU?oc=5",
+   "date": "Fri, 25 Dec 2026 15:31:27 GMT",
+   "vu_le": "2026-12-25T16:00:33.442338+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "NFLX,NVDA,META,GOOGL,AAPL,AVGO,SNDK,MU,ORCL,TSM,MSFT,SPCX,IBM,INTC,NOW,BRK-B,AMD,AMZN,PLTR,MRVL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRW10QjFqT3RBWFJ1M0dxaHZyZnVNRHBrNnlHaHh3QjBvOTlRb3ZrUXhUWUlUYlpTU3F6OWlQRlZmM1k3N3gydUk5eGMyT3Zra21wdmpOdEhQYUppRDFnRXN6VVlvYkUtSy1FclNNWnFrTk1fZklkRkJ5aDF6RFFHdGdvWndhXzQ2M2EycUpXZmxmWVZ2R0Q3elUteFk2b09GVGw5TFAwckFTTG5MR3VVUXE4U2Z0eWxBTDk0Y1ZwRktPcS1ZR1pIV05pZmI?oc=5",
+   "date": "Fri, 25 Dec 2026 08:48:06 GMT",
+   "vu_le": "2026-12-25T16:00:33.442338+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Own Amazon For Anthropic? Its Stock Has Paid Little - Trefis",
@@ -6327,120 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcmFGNjVCUEtIYmRERmZkS0w0T3VsczNRT3Q5M2tlY2ZSQXFha1kwMVZGUXpySXRCT3huX1VuM0dDZkd3Tm5pS04yRlh1VTBmN0ZLZ3ZrbUhkUl9pQ2hocl9MelBOeWFkVlRWUEJyb0ZhZ2p1VVY5RjAwQXpnVlF1V3pnUWU2V2dpR2ZZTE94QnplZ2ljYWRDelVmR09oakp6WG9lM19HX2VJLUN1RFhuSlZPbnVNTzZEOGJKU2l4bUZENjJ50gHKAUFVX3lxTE5Xelk2aHd6UlY2NUY4cm1yRUhWbzlvczZwVlJtb2UtaDlNbUFBU3Q5RXAwZmVjRm90bGx1VGpfU0F2bGVvWG4xZDZjd0tqNWwyNUtTV29mUHk1TE1HYWRGX2p1NzNGSVFNQnhSSnpDYnowR3hrOUhhb0RVNUtNbHp0bkEzTFhMWWpFNTA0TFhwZ1JUaS1kV2R5WXRBQ2p2T1M4eUkwOXdQNzF6Z25XZFl2am95TUtZZVN0UFY4UFFVV3lGTlY2dFo4UXc?oc=5",
    "date": "Thu, 24 Dec 2026 14:11:31 GMT",
    "vu_le": "2026-12-25T01:40:39.554415+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Lam Research (LRCX) Faces New China Export Curbs, Is The Stock A Bargain? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTzlyNlVOOUkxR2czWC11RXU4ODRsRkItVlhlYTRSOElzTi1ZcEpmbEsyVXNaMlhMbWFhWmx4cUwzVDY3eFBPeDZMSnF6eHZHeWk4X0RJVHdxSUJUY1RabnE0RU52YlRNOUJtd1JpNVROdEwzVGpEc2xtUWhqRWJrT2cwWDVnaW1XZkV1QjhUWkVQNXFqTVl0YVhzTE93NU1CUUNfMVlESGFabGJCY0FxSjllV1c4RjByNWZ0ZVVXV2t3RFFrQVJyTTlaUmtMSWdLY1HSAdcBQVVfeXFMT0lvR1JUWjZOTVRpcVg0N1VnNTVjX3RjejJJTFJqLW9SVjR3N0JOM0tvXzFqWURycFlSQ3dzS0ZselcwRzZoaEc0T0NuWGdCVVNyMjhjWlhXUDM1bEw0VHBNOWVPNVp3RmdPYlJyZl9uYXVuc3JnZUZRMFBrb1lCNXdySzVGVWxSVUJaUXlEVkVBa0N0RDZLcFJPeXFHUF9KUjdMT2l4dm0xVzR4T2ZFa0VBZEpMYV93ZzRoR0pKdU5FM1o4SHhKc2kyN3VyM290VjhDYmdGcDg?oc=5",
-   "date": "Thu, 24 Dec 2026 07:15:32 GMT",
-   "vu_le": "2026-12-25T01:40:39.554415+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cours mondiaux de l'or : Le marché reste calme pendant les fêtes de Noël, dans l'attente des signaux de la Fed. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV3dQa0djNTlrMldtekJZWEFoMUNyWkh4QTJlamJRend2QXl2N0Q5Q3M1aVJyNGE4cnpsZTZZT0tfa1g1b0cwRFZVejl4M1NITGI2cmRDVHgxQ1JSWjVfQk1DYnZ1eTlldUlUX09qUnVHamJ1WU44QUFMYTFsZjRBQWt5aklnQmlwREJudy05Z0ZyS0hBRlJDbTNwamdQZEk?oc=5",
-   "date": "Fri, 25 Dec 2026 01:04:00 GMT",
-   "vu_le": "2026-12-25T01:30:39.649864+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "ITV (LSE:ITV) Stock May Be 42% Undervalued On Cash Flow Prospects - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUVgzTm9oTEhXRE8xbkNuWEZDbmUzMlRYZXFWeDkyZHN6dG9PckZCU3ltMHNIcmcwVDNuZHBndXhCM0VZRnQ3VC1yYnNnb0d4ektra3JKSXRBUXZSZnJaMkRhRkFULWdLZFJHUldCTmY0NGhvZXRNMlN1d1JDRzZfUGZuSFVmX3piN1dsZGZwTmF0OHFRMzVGMGY3T3FHM2FudkVjRW91NzFmdkJoYnRIZkZIVXkxRGd0LXN6TmhSNNIBxAFBVV95cUxNNy1PelFZcmlUNXZGSUVlUEp1V1A3SzdiREJzV1NVUVZiRkZVczZVNjNWRjhzSG5oZjQ2ci1YeE5EeGtFMUhoNjVTcTVLQVBWY2F4R0pRaUNJM05Ec0p3dEdIYkp0bnJIclFCS0lXZGlkT0drS3diR3c2TGM0NVMzVFoyNzJCUUZ2LVZQMmhMLWhjT2xUdE9tYWxEQ3k3cDMwN3d6eVNaMHVpWmlqLTNzOTJsWEVLTWJtNGVFZklwQnVRZzJr?oc=5",
-   "date": "Fri, 25 Dec 2026 01:13:17 GMT",
-   "vu_le": "2026-12-25T01:30:39.649864+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVC1vMzkxTVpSeldGQzRuZF9yeXFKeWhoek5rVnJ1REVmOHNaVnJEYzhXWl9fRG1aQU00Z1QwcUl3QjFabjE1X1lZR2NhQTZIWS1yWGtjcnVqcmgxS1pGSUJSaDN0ZkcwM0xmRzVJdVcxVDEwVHUwdkJ6WEZhOW85QWUtMzhQTXdYRDhpcWt4UkRtZ0MteFhBZWx4Smg4WkZJdDM0ZmdR?oc=5",
-   "date": "Fri, 25 Dec 2026 00:30:00 GMT",
-   "vu_le": "2026-12-25T01:30:39.649864+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-   "date": "Fri, 25 Dec 2026 00:16:56 GMT",
-   "vu_le": "2026-12-25T01:20:40.192799+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures - Arab News",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWWh4NXVkd0wyNXpVZEhrNTZ3ckVCSG1OeEtLbW5VdEVVUnlZMUNlRXVBUHEzUUY1dHV5aHpQZ0NFR2VHMTh0UHIzV0RGZjVJYXpWTGY4SXBzaGE2aWl4RHdJbks1dVNoQWxxazZROElybXJ3WlFHa2NkS182Y0FrUC1IT1ZSdWt4Q0swaEQyYUVwU3JPakVsTzEyRWVjYjQzTWFGWlFVNnlnZWdPenhSOXZRYWlKVnV4YjRDY2dUNDNwMHl1OVBz?oc=5",
-   "date": "Thu, 24 Dec 2026 22:58:59 GMT",
-   "vu_le": "2026-12-25T01:20:40.192799+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Mondelez International (MDLZ) Names Haris Bajramovic To Lead Southern Africa - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTRkSWwzU2ozUVQ5VzZfR3pkWmZ5cGcwdUh5VUJ4OHlhcnZqOURGLUFwVXRPNDlVQ0xGOEZDNWx2a01xWGEtNVp2YWlyeGRpTHd2V2hpWDRRY2J6WjRHWDBxNERrTkdvRDJOV29ZdktQSk9QSDVfRkJKYXNPb0ZCNnM0cmRoR05KaDhyc0hUT1JvODFVbUFEZFI0QkJ1cWxHR0hHX0hPcw?oc=5",
-   "date": "Fri, 25 Dec 2026 00:11:00 GMT",
-   "vu_le": "2026-12-25T01:20:40.192799+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 24, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYThHb0xmbzdsX2lYUFFqSW5STzdQS1hOaGZSX1pCSkV4Yk9JRGxMZG1VdFdyR1F6NDVOM1phd1dWeGdpZFpXSkhqbWlyalpzQjJabUFoSGtjUlBYLUFHSjk5aWtpbTAyQ3E1TkZpa2d1UllhYkd3cVF1Tk5aR2EyY1FrVFlPWlJfY3ljcEtPd0NkUUstdEtpUXEwWXRjWW45Z0RuU01WdXBZVWpSVHc?oc=5",
-   "date": "Fri, 25 Dec 2026 01:11:20 GMT",
-   "vu_le": "2026-12-25T01:20:40.192799+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation - The Japan Times",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQczRMVmkwVnBNZERtZ1hiMURjYkw5MGljaVFMX3BwWkNVN201QzhFSzdjNU5qM0t2eFpCUlRlMV85MHJ3Q3otY1pXa1ZBRDVRRDhjb0tETnFpaWFDX0dmTC1odm5KR1Boc0ltWkdVUHFtYlViTVpMaFNxU3FybHhhcA?oc=5",
-   "date": "Fri, 25 Dec 2026 01:02:00 GMT",
-   "vu_le": "2026-12-25T01:10:39.477825+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SK Hynix will put $10B into an outside AI and chip fund next year - The Next Web",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnMGhGcTZhLXVsaktjcGN4cWFlaVFPd25PY1BfUGcxSXNZSUNDbGZIWnpERXY1YmlkdVo3Rnd4SVBUcFAzMFBibERaZGpZSlRXXzJ0WDhudmhwZVFKeGs1V1RKRk40cTVaQmU1MlZzTlc2UVJrS0E?oc=5",
-   "date": "Thu, 24 Dec 2026 23:13:19 GMT",
-   "vu_le": "2026-12-25T01:10:39.477825+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "EigenQ Merger Wins Approval As SPAC Holders Redeem 21.2 Million Shares - Quantum Zeitgeist",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TY1doSjBReTVFb0FWN1JtQ1UxY3M3MjVEZ1BzNk9fOGNqMEZReVN5TWhPcDYyY2I2NFZpN0hJXzNnX3FOSTVEeDZ3eGxCSGZwWXREd3E5Z3lQUzBaYTlLVzhzWGJRZFpBS0lDRDgtZ0hVMndDdFRwRg?oc=5",
-   "date": "Thu, 24 Dec 2026 22:48:52 GMT",
-   "vu_le": "2026-12-25T01:10:39.477825+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Year in Review: Devon Energy exiting Eagle Ford in sale to Crescent was a Deal of the Week - The Business Journals",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYnZ5d3NOQ21sM1Bfd28zb0ZjaW5zSEZMNXRyNDg2QzJ0dWcxWkxkNDFmdU5LQ1NfWGU5MlNCTjdlM0Y0WFNsZi1JSWFNRk9hTDZTd0ZGbDVzejZfYm05NmNZUUp2bTVoc3o4eEZOcDBRRzNYZGltY1RIRmw0TFQ1c2stR2VsdXhsUVAyaEEwWmJvYmZocUd6dXd4QjRpdG00NVE?oc=5",
-   "date": "Thu, 24 Dec 2026 13:00:00 GMT",
-   "vu_le": "2026-12-25T01:10:39.477825+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 24, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNy1XMk04SGtudzBIYTRRb2Z5Y3FRekE1QVZyS0xXdWdzSlRfb2V2Ry1XUVR1UHhHVzRtZW5Eem84OElZR2hVTy1NeUZjQW5mZTAtQ2VBNlVELUJfRlVRR1RGV29jSm82TzI3UGNBc1hUUVJTaDItRTZteHpvLTI3ZURuLURJbDQ5d016a3VQeDdEa1p0M1QwaC15T0paXzBxUWlLLUU3U3VvWC1Zenc?oc=5",
-   "date": "Fri, 25 Dec 2026 01:03:18 GMT",
-   "vu_le": "2026-12-25T01:10:39.477825+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les bourses en direct | Wall Street portée par l’optimisme commercial, les marchés mondiaux en réussite pour le premier jour du rallye de Noël - L'Echo",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZlRybno5a0ZURExoODR6aE5DbjJpbHlYMlpmY1BXaTQ0WkE5ekJERS1xeFZCRVJlNXp5SXEwOUVvRUp1cHFXaFJ6YklsVHVpOV9jOEllYXRUdEdiVUE5aGZkMl92RHZJYTBqYTRiaF9HYUltN2c5TkdLb0VHcnQya0g1RzdsUWRsWlo0Vkw1R1czQ1pSVHdGUFgzUE1vYWs2aGNvTDhfU0RuUV9KMV8wXzdMN3ZuZnRCaVAxbmZSMW8zenZIQXNvOFF1MU9Ocmh3WjItRTRlWmppVEdjYktDNXc0QU5TZjNWNXc?oc=5",
-   "date": "Thu, 24 Dec 2026 17:00:19 GMT",
-   "vu_le": "2026-12-25T01:00:49.505782+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }

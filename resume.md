@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46110.74 EUR, jour 0.2 %, mois -15.36 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46258.19 EUR, jour 0.52 %, mois -15.09 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,20 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - Yahoo Finance
+- [Anthropic] Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - Yahoo Finance
+- [Anthropic (FR)] Cette IA de Nvidia vous écoute et vous parle en même temps, en anglais - Mediaterranee
+- [Anthropic (FR)] Les actions n'ont pesé que 8 % du volume affiché jeudi à la Bourse de Tunis - Mediaterranee
+- [Banques centrales et taux] Taux américains: le risque d’une erreur de la Fed - LesEco.ma
+- [Chine et Asie] Bitcoin taps $50K for first time in 2 weeks as Santa rally holds - TradingView
+- [Intelligence artificielle] I'm Buying This 1 AI Stock in 2027 - The Globe and Mail
+- [Rachats et fusions] Kakaku.com still backs ¥3,750 offer while weighing higher Bain proposal - Tokyo Brief
+- [Rachats et fusions] SMBC eyes over 51% stake in Yes Bank, plans Rs 40,000 crore capital infusion - bfsi.economictimes.indiatimes.com
+- [Rachats et fusions] Darrois: a major French law firm targeted by hackers - FrenchBreaches
+- [Pays émergents] Harbor Emerging Markets Select ETF Q3 2026 Commentary (EMES) - Seeking Alpha
+- [Défense, énergie, matières premières] Prediction: Defense Stocks Like Lockheed Martin, RTX, and Boeing Are Set to Soar in 2027 - The Globe and Mail
+- [Défense, énergie, matières premières] Can A Santa Claus Rally Lift Wall Street’s 2026 Returns? - Forbes Middle East
+- [Défense, énergie, matières premières] NFLX,NVDA,META,GOOGL,AAPL,AVGO,SNDK,MU,ORCL,TSM,MSFT,SPCX,IBM,INTC,NOW,BRK-B,AMD,AMZN,PLTR,MRVL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada
 - [Anthropic] Own Amazon For Anthropic? Its Stock Has Paid Little - Trefis
 - [Bourse de Paris et Europe] La Bourse de Paris en hausse, pour une séance écourtée - Bourse Direct
 - [Banques centrales et taux] Puces IA : Trump promet de signer le texte durcissant les restrictions contre la Chine - Le Revenu
@@ -442,19 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris - Boursorama
 - [Intelligence artificielle] Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - Nasdaq
 - [Intelligence artificielle] Trump says he will sign the chip export bill and rules out a veto - The Next Web
-- [Défense, énergie, matières premières] 3 Aerospace-Defense Stocks Capitalizing on Growing Defense Spending - The Globe and Mail
-- [Défense, énergie, matières premières] 8 Best Drone Stocks To Buy In India For December 2026 - Samco
-- [Crypto] Bitcoin Is About to Do Something It Has Never Done. Can 2027 Fix It? - BeInCrypto
-- [Crypto] 1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool
-- [Intelligence artificielle] 2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Nasdaq
-- [Intelligence artificielle] AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny - Yahoo Finance
-- [Rachats et fusions] Rocket Lab stock slides 5.3% after $1.94B ATM offering dilutes shares - scanx.trade
-- [Défense, énergie, matières premières] Chinese shares end day lower with defensive high-dividend stocks leading gains - 巴士的報
-- [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - The Globe and Mail
-- [Chine et Asie] StarGlory Holdings Co., Ltd. Market Cap – HKEX:8213 - TradingView
-- [Pays émergents] Year-End Review of Asian Stock Markets: South Korean and Japanese Indices Surge Over 20%, While Top Performers Experience High Volatility - 富途牛牛
-- [Défense, énergie, matières premières] How the US Defense Budget (NDAA) Impacts Defense Contractor Stocks - Envanter Medya
-- [Anthropic] Anthropic Stock Smashes Record as Wall Street Support Grows - Yahoo Finance
-- [Intelligence artificielle] AI is changing what kind of computer is worth building - CTech
-- [Pays émergents] Year-End Review of Japanese and South Korean Stocks: Indexes Up More Than 20%, AI High-Flyers Retreat Nearly 50% - BigGo Finance
-- [Pay
+- [Défense, énergie, matières premières] 3 Aerospace-Defense Stocks Ca
