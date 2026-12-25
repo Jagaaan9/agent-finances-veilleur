@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46261.19 EUR, jour 0.53 %, mois -15.08 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46266.63 EUR, jour 0.54 %, mois -15.07 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
+- [Intelligence artificielle] The 3 Best Stocks to Buy Before the New Year - The Globe and Mail
+- [Rachats et fusions] New report digs into the off-screen drama of Ellison’s $111 billion Warner deal - Digg
+- [Défense, énergie, matières premières] Safran: Acquisitions Interesting But Not Transformative, Overall Quality Priced In (SAFRF) - Seeking Alpha
+- [Défense, énergie, matières premières] NFLX,NVDA,META,GOOGL,AAPL,AVGO,SNDK,MU,ORCL,TSM,MSFT,SPCX,IBM,INTC,NOW,AMD,BRK-B,AMZN,MRVL,PLTR | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada
+- [Défense, énergie, matières premières] NVIDIA Corporation (1NVDA.MI) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Rachats et fusions] Sun Pharma stock completes Organon deal, expands global reach - AD HOC NEWS
 - [Rachats et fusions] Noventra’s Engro Polymer public offer moves to February 10–16 - UrduPoint
 - [Petites valeurs en croissance] Fairfax Financial Holdings (TSX:FFH) Stock May Be Undervalued Following Its $5.6B India Bank Deal - Simply Wall St
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Large-Cap Segment Sees Mixed Performance Amid Defensive and Cyclical Shifts - MarketsMojo
 - [Crypto] SOL price on Dec 25, 2026 at 12pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Dogecoin price on Dec 25, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Crypto] XRP price at Dec 25, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - Yahoo Finance
-- [Anthropic] Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - Yahoo Finance
-- [Anthropic (FR)] Cette IA de Nvidia vous écoute et vous parle en même temps, en anglais - Mediaterranee
-- [Anthropic (FR)] Les actions n'ont pesé que 8 % du volume affiché jeudi à la Bourse de Tunis - Mediaterranee
-- [Banques centrales et taux] Taux américains: le risque d’une erreur de la Fed - LesEco.ma

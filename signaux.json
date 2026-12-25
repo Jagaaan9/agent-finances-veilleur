@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T19:40:40.090800+00:00",
+ "mis_a_jour": "2026-12-25T19:50:40.857309+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46261.19,
+   "prix": 46266.63,
    "devise": "EUR",
-   "jour_pct": 0.53,
-   "mois_pct": -15.08,
-   "volume": 98.6039719,
+   "jour_pct": 0.54,
+   "mois_pct": -15.07,
+   "volume": 99.19389481,
    "volume_relatif": 0.47,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNjdYSnB1b3ExSlN5blowNU94TGJvdDROaHloaHJXUWlQUGtrTzBwZGJDVTZWUl9RMEJnZnVLcGZ3Z3l4RDFXU3NRaW9UeW5LUEpnVHI1bi1pemtxeUViMVZMMzVSYVFuRmVPT2x5S05OT2Y1SEpsZ2ZqQUotMG93NEp4WEFyTm53QlRiM2xoRWV4cG94cUJKem1WS1Bac21KOFhJbjRVQ19kVzRfczYyeUZTRzVjaXpSVUk1djFkMWpDa24yWktmRU1lbVZiUmlJcHB6QllhOUFqYXRoUDdwc3B4c2tKcTRPbWY4?oc=5",
+   "date": "Fri, 25 Dec 2026 09:35:54 GMT",
+   "vu_le": "2026-12-25T19:50:40.857309+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The 3 Best Stocks to Buy Before the New Year - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ05KeE5rejc0ODRfSWJQMFZncFAtbmZDR2FZeTVOdzR6dEg0bHZhX0RrdE4xQUFLZ054YkhHeThiUlgzTU8zbEVqOWtJRDI0d256UnEwWGx6SGdyMVVKS05ZZk80elBKSVV6bDIwNFpCc0h2MVNzMl96U2ZwVE9WOTk2YkVwN0NRMF82UlNrb1FZS2ZTN2NrT01rNXdZLVVoOUtMaFEwTUNnX2xxcnlmYWgtYlNVVjZyT01Cem1RZ1dpbEFQS2pXbA?oc=5",
+   "date": "Fri, 25 Dec 2026 18:53:32 GMT",
+   "vu_le": "2026-12-25T19:50:40.857309+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "New report digs into the off-screen drama of Ellison’s $111 billion Warner deal - Digg",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SZlBhdk1uYjhZVkJYaWh2dnlwdU5LYjh6MEh4ZjFERmVaSldPWmFxc2pjWEEzM2hlTHFrenF0VV9vb2NCbjdnQ1ZicTRHakwz?oc=5",
+   "date": "Fri, 25 Dec 2026 18:24:43 GMT",
+   "vu_le": "2026-12-25T19:50:40.857309+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Safran: Acquisitions Interesting But Not Transformative, Overall Quality Priced In (SAFRF) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0tOS3JUT2FlN0sySDF4Q1owY0cxRXV1SFdMVUtSNENvOU5PbzBnMEhMZUV6Q2hnSThKdGNlaEFwUEVtM2thQmhHMU5rZU80UDBjWEdiYjl6akVrRm4xeDdtWVR4RWM0dDAzYnVOanA1cmZOWFY3cWNIS05DQVNramh5VHJPS2JOOEh0X0R0WUNCWlNpRWlOcG1qUWR3c1ZtQ0lReGk2YjZrMDQyNHozTHdjRHdRSE96?oc=5",
+   "date": "Fri, 25 Dec 2026 16:23:13 GMT",
+   "vu_le": "2026-12-25T19:50:40.857309+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "NFLX,NVDA,META,GOOGL,AAPL,AVGO,SNDK,MU,ORCL,TSM,MSFT,SPCX,IBM,INTC,NOW,AMD,BRK-B,AMZN,MRVL,PLTR | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNU9mR2JFN19HSjNRa3N4cjg3QWNyLXFIX0hscGtKbG5iVHAtMUliS0tXNUNaYnpnUWxMMzRjRlpGWFBFSmhUT2NxeTZDczZfTHlxYzlPSVZVVWY0M2lfQUxCdi14UHluUHpNMV91RFlYTE9lWXhWOFRDMVFLZXg0cFNLQVZ4ZmdoNWNjLTNUVEhtX3ZEbFFOYjlnRUFmdjBLd2tyX3dmN2J6QmFIQVlRdFhQUmxHcXFXU29MN014a2NmX3VYaVJNSEtsRDE?oc=5",
+   "date": "Fri, 25 Dec 2026 07:05:39 GMT",
+   "vu_le": "2026-12-25T19:50:40.857309+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "NVIDIA Corporation (1NVDA.MI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83RG1YbmR0WFVpY1g5Z3lNMUQyNWQ2MU8zQlgwMmozc1FaVGU0REQ5RC1WVmNYclNDWWYxT05oanBnMkRZWVFOYkNjX3dhaXBmX2E4Yl9HYw?oc=5",
+   "date": "Fri, 25 Dec 2026 18:18:47 GMT",
+   "vu_le": "2026-12-25T19:50:40.857309+00:00"
+  },
+  {
    "sujet": "Rachats et fusions",
    "titre": "Sun Pharma stock completes Organon deal, expands global reach - AD HOC NEWS",
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMHA5cmZRZll5MHhQSUloTkFUTkNVWjB6X2dfYlhrcm1td1hmVkV6U2w5eHlLOTZ2c0M1ZXk4VURydWNVeDA2VkRVOGdOMWF6NkRlRkRva3BvMnZKeTNWNEQ1eXM0ZVZzQTYzeDhraEVMbEk5YTN1SVhxZ25oRG1XaHhUWnpJb0FGeHRSM1JwRXZzZVJSTGNZUTFmbGRMTjVMbVpKRmZkVkFDMUNTWk94dEIxcDhMZlJaMUtF?oc=5",
@@ -6382,48 +6424,6 @@
    "titre": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom? - Livemint",
    "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWC1FNWVfX2xrVXJUeTljRndFNjhhbjRNT1ltS2FFT05RekxGeGVmZVdYYUVtUjhEa0s1RlhNTjBmVGpCUnZvLVhWWGpFWDF0ZjhhekpLQzU5cEdqX21YamtGenRUYW9ZSFNucVpDZFd5dWpHSUZJNkE2S2dHbmdJZjdORVBqa2MyOGRmeHR4UkhieGhrVF9FeC1lemJsSjNJdGktNkJvRFYtazNjTWo5WE56VHZ1emRscGpQU2xFaDhFVzIzWVg5ejVFN1dlVHJkdFRNamZpbkpSU3RXa25iMExXQkkxelpoUDZzVWFaLUlHcFRIN2k1dtIB_gFBVV95cUxQNTJhMms0bWp1Y2t3bEdDNHIyMkhOTUhpejlNb0JPQXZETDVGVzFGbHBscjJjcmp5OTlxRFEzVVNtTXI4Ync5czMyeTZ6eU1YTUNmalRlY09EMG5UcVZsOHpYWmluUmlFSG5Jc2Fzdnl5azBWYVFwcWMxSGFYRXphOWVCaGFyaHFBZmRFSGZnVjJVMHlnam9LUUJ6eS0zWVN0ZDZwQ3JpNGczSGo3U21TM1luOE5hR2VhX29YLTdnSFV6dFB6TFM2eHMwa1VJMVoxMG4xUl9SVVJOUXhtRFZuUnVkWjNUUHZEOGdQWnRjVU9fU0g5MnNETEFrQlFYZw?oc=5",
    "date": "Thu, 24 Dec 2026 17:52:05 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Carlsberg India Shares Debut 20% Above Their Offering Price - Vinetur",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT21yYTFaNE90aTBQekdSVm10NWZKVGZGdUpPaEJ5TUVtYlRxVi1NYzZEdnI5SDVwSXM4WXNwOHJkaW9iM09zNmhpUGdJR0ppcjhQSFFOQnp4TUMxS0RpSTBKY1paelI3bWxUTGtMdThpV1dnaFBuMm5nTU95OEtDV2lrWlNHMzRWcl80dWhhVVVNVERGM2YtVkVNZXpUcUVTNUFvYVZQVWHSAa4BQVVfeXFMTjl4QllQRlNMYVhxdUR1LVNBeTRNc0JvdDJ5dlcxWEhwLW93TTlueVRtblJxNHEzTV84NmxiM3pYLXl4LWJZZWMzZ0FrcFV3bi1OQ0dpOG1pNUJfc0owbzZTV21Nb1psX1NJX2d1SGg4UTRaTG1OMzFKTVRrS0RfdkUxRGd1bUU3OVlvSDJVaFRqMUttNVJCX3oyTERXMWt0Q0JKTVJ1Uzlna0p2dEpB?oc=5",
-   "date": "Thu, 24 Dec 2026 18:15:29 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Scripbox IPO Came in Limelight After Wealth Management Platform Files Confidential Draft Papers With SEBI - Kotak Neo",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbmtQbG5venpHdVF5UFFJdHBLb2JDaWhtczIwcmNVLXBBbGoyX2poZUxoY2J6UnEyV200U2ZGT2FhSzJycFdMMzhfNmFLdGRrQjNlclJ1VVUtZ09sUmxwMWFlU1FfUlBZN1V4VDFHX3lmYlZNMzlESEZRR2ZxQ1pwY3h2UGVURWc2Vi0zRnhoWFlZdGU5b2x0aVdSenlFQXJENk04Sl9GZzlpQkNmM2dOYWR6REVfSV9INzZhRERrWHhicEh0YkxLOTI1N0JoclNWRXRYU0N2UQ?oc=5",
-   "date": "Thu, 24 Dec 2026 11:54:56 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "SMEs account for over 60% of India's IPOs in April-November: SEBI chief - bfsi.economictimes.indiatimes.com",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZmtpYkotdFJQSUhRb0NkbGxvSkZkWnUybVY2a3NtZXNQUmpkUE1PS1dadTNkOURTSk5oMnpzajZMcXBueDJyTVdRcXQyVTZGMFlHOFVqTHdFLUVzZUlmQ3dHaDVtWHhaYmxyZnpSSmZHTC01XzdDWTE4YjdUV2xtM1BWRXJoUnFRZTl5ajZxRVJKSHlBNW5jTVhHU0UteWVJTFpGUWxNM0I4TmNmQ3lfOTBxMzFCU3NfcGJ1QWoxejdLOUN6NzNRRy14MDhCd9IBzgFBVV95cUxPZmtpYkotdFJQSUhRb0NkbGxvSkZkWnUybVY2a3NtZXNQUmpkUE1PS1dadTNkOURTSk5oMnpzajZMcXBueDJyTVdRcXQyVTZGMFlHOFVqTHdFLUVzZUlmQ3dHaDVtWHhaYmxyZnpSSmZHTC01XzdDWTE4YjdUV2xtM1BWRXJoUnFRZTl5ajZxRVJKSHlBNW5jTVhHU0UteWVJTFpGUWxNM0I4TmNmQ3lfOTBxMzFCU3NfcGJ1QWoxejdLOUN6NzNRRy14MDhCdw?oc=5",
-   "date": "Thu, 24 Dec 2026 10:40:46 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Sagar Defence Engineering IPO fully booked on final day of bidding - VCCircle",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVXNXT1N3STlENlBCWHBNUE9QdWxUNWpkblRrdWhYNldsaXE2anVwOHU1dzBNa2tyeHdkdkNLQXBsTl8wUk0wU1p3N2JfODVmbmlXcFk2eFhNM0YxbTlwb2J6cE5TVlBhZTB4bkloQnZ3c09EdFpzVE9mM2dFT2dZblIwVU9Cc0FkTFIzZGhBX08tbnFN0gGcAUFVX3lxTE9uXzFLUGZBVC10d1FHdTFUdlNXOHEzYTBNXzh6UnRHcU5XVkU0NnNlZDdUaDI0aTNFOGFjZFhGTVpqUWt5aHl3TllLSElTeWdBV3RsYTFFUER2ODFoQzgtcnYwMzN5Vll0ZVI5eEdKSHlkazAwZEp2dFcwNUNabXhYTGZfelVUNm1mMEJ5UGdfcXhONzVwbm0zMjZpTQ?oc=5",
-   "date": "Thu, 24 Dec 2026 10:35:52 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Carlsberg Share Price Live: Stock regains momentum after early dip, extends listing gains to over 22 - IndiaIPO",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT2ZpR3NCbzFnMDExOENUcTVaU3VVNUhYQmx2aG9UazRmZ3NZN3FUdGxyeHlfcWxleHFRUUgtMWR4TU1xSDRNSTYwMGFlT2hJWC04aENfQUhNU0duOW1qcGFTUHd6emRpRUxEV19UZnlYRVRYRl9iWkk2dU1hUlR0UFh1UEtzTkdVX1RhdmR3b1R3Z0JLVlBoRkJPOGs1eHoyMkcxM1RidVdsS0ZMaEdiZW5vTmt1aFlTcGdBdU1MU0I5cFR3WHhMZlJtM1hnT00?oc=5",
-   "date": "Fri, 25 Dec 2026 00:10:51 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Jio platforms lists at Rs 1,358, commands 21% premium over IPO price - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXY3S08zelFIcDhoNFZyeWVfaWx4bUlraGJ1aUtHNUVTczZxd1dNZHRZa2NFSFVGZWIwWVF1UmQ0TXdJSVE4U0NRUjhfelJMUy02R3djMG5SN01FZi1BVUsyRWNNdFlfakRKTjdtcndEa0V0eU1TMXU2eGFIcWtWN0pyQ0RkMmpSaE5PVTQ3Z0FFbWVTQkE?oc=5",
-   "date": "Thu, 24 Dec 2026 10:46:28 GMT",
    "vu_le": "2026-12-25T09:20:38.384261+00:00"
   }
  ],
