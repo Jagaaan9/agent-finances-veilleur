@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46131.48 EUR, jour 0.24 %, mois -15.32 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46170.67 EUR, jour 0.33 %, mois -15.25 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily
+- [Intelligence artificielle] Japan’s cabinet approves ¥160 trillion plan for AI, chips and other fields, mostly private money - CASRAI
+- [Petites valeurs en croissance] How Thinkorswim Outages Will Impact Schwab Stock Investors - Simply Wall St
 - [Marchés mondiaux] Anthropic overtakes SpaceX at $2.1 trillion valuation, shares rally 119% from November lows: What's... - Moneycontrol.com
 - [Petites valeurs en croissance] Investor (OM:INVE A) Stock Looks Undervalued Against Its Current Price - Simply Wall St
 - [Défense, énergie, matières premières] What’s Going On With L3Harris Technologies (LHX)? - Simply Wall St
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Stock Market Today: Nifty Falls 0.96%, Sensex Drops 786 Points - Multibagg AI
 - [Anthropic] Anthropic stock rises as new Claude launch and index-related demand support shares - Quiver Quantitative
 - [Marchés mondiaux] Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Yahoo Finance Singapore
-- [Chine et Asie] XPeng: Overseas EV Boom, Rich SaaS Opportunities, And Technical Bottoming - Reiterate Buy - Seeking Alpha
-- [Intelligence artificielle] I'm Buying This 1 AI Stock in 2027 - Nasdaq
-- [Intelligence artificielle] I'm Buying This 1 AI Stock in 2027 - The Globe and Mail
