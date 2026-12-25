@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T09:30:39.086522+00:00",
+ "mis_a_jour": "2026-12-25T09:40:38.229979+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46813.74,
+   "prix": 46853.94,
    "devise": "EUR",
-   "jour_pct": 1.73,
-   "mois_pct": -14.07,
-   "volume": 39.96093117,
+   "jour_pct": 1.81,
+   "mois_pct": -14.0,
+   "volume": 40.74589428,
    "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 538555111,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3626,6 +3626,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Supermicro Becomes Key Channel for AI Chip Smuggling to China - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0Z2STIzdU9sRDQzYmxCREJWSGxnMkRzcUlSVGJOejdtc2JCZ21aNURQVm5PVFpHLU5iOTRRQzZVQ1BFZVRwN1JJdHp5M2d6UDl1a0lidjJVZFJNN2ctbXg0TFNDNS1TVm4yeHJWTXdycWdIMTJGSmd3T2pPdUZ5Ul9jQnk5RTRM?oc=5",
+   "date": "Fri, 25 Dec 2026 08:44:17 GMT",
+   "vu_le": "2026-12-25T09:40:38.229979+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian Auto Stocks Extend Losses as Bosch Plunges 8.72% and Global Interest Rate Concerns Hit Market Sentiment - Kotak Neo",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbkNteE9qenR2VTJER3NfRnN1ZFJqRjB0SXpOa1dfbFpRU1J6RnRoTGRSUTBZOGkzdVFqQ0tEaThmZm0zbFRkckxhOXY1Y19RMHpnQTUyUDM5WjAzNnRFb0szN2RVUGRZT2lueGhGUFl1RWVxRTJhUF83Tmg3bG1rbGo2S1FvajVDeWtwWXV4M1hyVUNHeXExbHRqWWlTNDhJWmJJQ2Zqc1VCbklEMWNFZFZVY29wSkFkN1F6V1NQZFlHd3QyUHRxSmk4MUs5Wm9FQ213YWZJb1huU3l2VEFGbw?oc=5",
+   "date": "Thu, 24 Dec 2026 10:29:57 GMT",
+   "vu_le": "2026-12-25T09:40:38.229979+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Shares advance on US-China trade truce extension and oil prices fall - The Messenger",
@@ -6410,20 +6424,6 @@
    "titre": "Un nouvel acteur de Wall Street concurrence les altcoins pour 2027 - Yahoo Finance France",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeW9vdmlBM1ZPOFJuTUtibkwyeDFPc3JFTzhiQV9MWkpCTFZpNUJ2TEFnYVp3NXNWWnFkTjdCUEhfY0d2c1M1WVljM1BVZklYTy1OVDRzeTlhRXQ2OWZGU0Y5V3dyLVV6WmtOdGwxeWpvZkQ1eGF0Ti1PN05TMWJrZzY3V1NMekU2LU4wbFBFRVN3bHNjZDRF?oc=5",
    "date": "Thu, 24 Dec 2026 10:00:00 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "DISV: International Small Caps With A Value Edge (Rating Upgrade) (BATS:DISV) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTzlqNm5rRFhZbTV6bzJMbURucG5ycTJxR0pjdmxYakcwYXFDN1BaWmtKaWo0eHd3SU50OHpZQlFMbERsV2RNVkI0RDY2bm1OQ1dvbWVKZXBSRUpMMVhacEJrVTBHX2JOVmZFckVfdVpfc2g3MmRYd3kwRFBScUxPT29mWWN5ekhrVEE5QzRuQndxbDB6Ny0wc3RlMXQ?oc=5",
-   "date": "Thu, 24 Dec 2026 13:50:19 GMT",
-   "vu_le": "2026-12-24T17:10:40.630886+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Should iShares Morningstar Mid-Cap Value ETF (IMCV) Be on Your Investing Radar? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbHJaNXBSZXVfOFdlSFk0aU1reUFqbEFTY1djN2RBY202Y1lGVko2aW9QMHJzNjA0WFpaV3F0S2FDZGRGYVctTERXXzc5bDJGQzJjUjFuY1E4SkZiMnh2anFKb01pZVplcW1CaG1KOV9JekJiSTNPZUIwdE5XMmlwbEVGdHEyVjh1RmhST3phaHFvLVpZZUVncDBMYXl5QTQ?oc=5",
-   "date": "Thu, 24 Dec 2026 10:20:02 GMT",
    "vu_le": "2026-12-24T17:10:40.630886+00:00"
   }
  ],
