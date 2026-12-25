@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T12:40:40.655855+00:00",
+ "mis_a_jour": "2026-12-25T12:50:53.388443+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47074.62,
+   "prix": 46966.29,
    "devise": "EUR",
-   "jour_pct": 2.29,
-   "mois_pct": -13.59,
-   "volume": 78.65745354,
+   "jour_pct": 2.06,
+   "mois_pct": -13.79,
+   "volume": 78.72897964,
    "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "STI Index (^STI) charts, data and news - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2RVVLTWwwbXljUFZNNGZEZlhya3NDbXp1YmFyaUNrNW42VDV5WjEzcE0weWVGdDZ2NkVfTGFLVTQxR3lERlRmeG9ENnNLU0JRUUowdg?oc=5",
+   "date": "Fri, 25 Dec 2026 10:03:31 GMT",
+   "vu_le": "2026-12-25T12:50:53.388443+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Stocks Rise After U.S., China Extend Trade Truce - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
+   "date": "Thu, 24 Dec 2026 20:16:44 GMT",
+   "vu_le": "2026-12-25T12:50:53.388443+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZmg5S3dFMHl0ZDhqdnVCUGs4LXk2M1l3c0lkZzJqREdNa0RxbzhPc19FbFVISTRZQnEwRDlNRlUwTjN2NHoyeVFORjl6dWlNSVIwVWZOSkp6VnhfdVhoUnZiQ290ZUNQcGxtRHA3VXpOY2ZTQmI5SFN6Sm00U2YzUDF2M2NQcG1LbVNWWGVMUlJONFQ1bmg2ZWxEYkpHeGtxUjlYdmJtc2syZWRBRUV2OWo5ZjRENGp5?oc=5",
+   "date": "Fri, 25 Dec 2026 12:44:01 GMT",
+   "vu_le": "2026-12-25T12:50:53.388443+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2pqOVlkSFJ2cjMxaG84VDFITGhUcTFXaHUxeUlKYUZEbmFMZG5WaXJJV1g2ZUVScFQ1WVRtVWR3YkZRazlKckRKQ01IMmVTQmhBcm9UOW1kRVc1Q2RoeWJfSEdDbDdJaldGbk82SU5pamd2WTFSc2RXZWtJTmkwd3lrX0pITmRBRjByT3owR18?oc=5",
+   "date": "Fri, 25 Dec 2026 12:07:16 GMT",
+   "vu_le": "2026-12-25T12:50:53.388443+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras - ECONOMIE - - Journal Chrétien",
    "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zTEh1U1Rmcm9QbDV1VE5LOWlpZDVWOXRYYnBFQWVIV1VWSXdOTWlKU1VmSFV3UGhiOHViVlMxcnB4SWt1TUFkZ3hrR1h2eTVNaFF6QUNFR3h2YnhjX2QtSEdDbFMydTFkMjdocVpNVVItZ0kwMVRnRDJB?oc=5",
@@ -6397,35 +6425,11 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRk1HMEhqZENnS2RwWks2V3Y2Tm8zNjh1dFdLS1M2ZFlkcXViTnZ0ckNjb00yYnRWS19CcERZZXI3OUpUVEJ2QjhLMGlLSU4wVTE0RTkxUXFoekhGZm1oekc2TkExbXJWeXI2cEFtM1FXWE9IUjFUNWpMUG9xZ3kzVkRtakIxaEJGSVBTQTdMOFpwbk9BWWtiOHZ6OFdwUkVidkRJTW5ZVGZiREFBWDExaGZzZEpYTFdr?oc=5",
    "date": "Thu, 24 Dec 2026 21:00:02 GMT",
    "vu_le": "2026-12-24T21:10:39.697951+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "‘Naughty or Nice’ in AI. Washington, Nvidia & OpenAI. ARD #235 - AI: Reset to Zero",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBROVp1STk5R3hjOEN5TldnamRJZ1A5VmdmS2RscGJIV2ZCV3k4QkQxUDBTMENJSFpYQXlSeHFxc2pPQXVIblNJMmdUa0owZmtaLXV6dHhhS3hHSzR4aTROUzY1TzRMaHkwVzIybjdmMS1ySnZhbDZlag?oc=5",
-   "date": "Thu, 24 Dec 2026 21:02:29 GMT",
-   "vu_le": "2026-12-24T21:10:39.697951+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump to sign China AI chip crackdown bill despite retaliation threat - WTVB",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTEt3N1FhR1g5Rk9qVkNaYktpbFpSOEJGdWJJZkFBV1BFNHBfZTN4enRLWU8zRzY3Xy1IRTZZa0xPdUdJaHpQUHZUMnN3S1lDcFVmZTVKZ0VROUx1VGY0cXdJclBMX2hWamlWZkNMQXhLSC1KNXpVLUNEOVdQbzRTMWh1bXN1TU1HUUN6RHdrclltYURlMlpKUUhrV1Q?oc=5",
-   "date": "Thu, 24 Dec 2026 20:02:57 GMT",
-   "vu_le": "2026-12-24T21:00:40.892706+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Is 0.1 Bitcoin Enough? Here’s What a Tenth of BTC Could Be Worth in 2030 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQW1SVEtqZXQxc0J5UWpSTW9jT1hfb0o2XzJsSFI5cjFUbDVrV2t0SlhGRlIzdkh4UndXWWRxdTlXUERycVY0TXVveVA1dnlyRlZuMl84bDI1N1dhX0xiMFJ5ZHNMQXZhQmZLcWRXRDdaSFI2N2dtSkExVEhydDBURVo0dVpuVjFBeUVOREEwd2NHSTA?oc=5",
-   "date": "Thu, 24 Dec 2026 20:37:17 GMT",
-   "vu_le": "2026-12-24T21:00:40.892706+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Trade Truce Helps Extend Stock Rally - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd04yUjctV2RHcTJwOXdtdXFKd25UQTJ4dDVKaVE2RHBuT3RIZjUtOHQ0cm5rZVgwQTI2dzl5Q0pBdThfS1BONDIwTTczX0QwOHFuS010VkRUMG1na3dfYkwwSjJzOS11bWV3M0kxTmhqZV9SeTRMYmFicFplSFBXazRKU3g0TW8?oc=5",
-   "date": "Thu, 24 Dec 2026 18:21:00 GMT",
-   "vu_le": "2026-12-24T20:50:40.056682+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests",
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
+ ]
 }

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47074.62 EUR, jour 2.29 %, mois -13.59 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46966.29 EUR, jour 2.06 %, mois -13.79 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] STI Index (^STI) charts, data and news - Yahoo Finance Singapore
+- [Chine et Asie] Stocks Rise After U.S., China Extend Trade Truce - WSJ
+- [Intelligence artificielle] 2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Motley Fool
+- [Crypto] We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas - Yahoo Finance
 - [Banques centrales et taux] La BCE doit marquer une pause dans ses hausses de taux - Stournaras - ECONOMIE - - Journal Chrétien
 - [Banques centrales et taux] OUVERTURE US : trêve commerciale prolongée, le discours de la Fed contesté - XTB.com
 - [Intelligence artificielle] Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Yahoo
@@ -454,7 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] ZEC Surges 15% to Lead Crypto as Santa Rally Sparks Short Squeeze; Anthropic Tops $160 to Hit Record High - NewsBreak: Local News & Alerts
 - [Chine et Asie] Beijing Saimo Technology Co., Ltd. Class H Market Cap – HKEX:2571 - TradingView
 - [Intelligence artificielle] China threatens 'resolute' response as US moves to curb AI chip sales - Fox Business
-- [Pays émergents] Global Investing Outlook 2027: Top Trends and Risks - Barron's
-- [Pays émergents] DEG’s 3xG Fund secures more than €80m in commitments - Africa Private Equity News
-- [Pays émergents] International fund rankings: Why last year's No. 1 is now 50th - Value Research
-- [Bourse de Paris et Europe] ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris - Boursorama
+
+Sources indisponibles ce passage : 3 (exemple : actu Anthropic: HTTP Error 429: Too Many Requests)
