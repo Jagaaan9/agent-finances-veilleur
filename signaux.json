@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T22:30:39.145347+00:00",
+ "mis_a_jour": "2026-12-25T22:40:41.010582+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46567.82,
+   "prix": 46643.22,
    "devise": "EUR",
-   "jour_pct": 1.19,
-   "mois_pct": -14.52,
-   "volume": 143.08551488,
+   "jour_pct": 1.36,
+   "mois_pct": -14.38,
+   "volume": 143.29379805,
    "volume_relatif": 0.68,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSV96UUpUbXlGejhkVzNlbnR4STh0MFFuQ1NlWm9Land4akRTQVFYNXdqZ2g1ZTBIbG55bkhBc0IyNUladS1US2hBa1dfRUVTdjZSN3YwYThIMUduSkFDcEYtdk9GUUtybG9SQ1NEUXQzZThHVEtVV2NUXzNWdDVMSEVGbGl2OHFnWXZzX01VNDZjOFpSRmZUbA?oc=5",
+   "date": "Fri, 25 Dec 2026 22:07:49 GMT",
+   "vu_le": "2026-12-25T22:40:41.010582+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Imperial Brands Ready for £30 Billion Takeover - News Karnataka",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS2NKd3RlaER6Ujc2YzlCN2NJbndvRXBqZGc2MFMzTTdXd3dLTUlobzFDOHBvZkkwNk1FRThSNXV4SDcxQmNuMGZEWlFQR1RMRVhQeURicXZBUkRsN3RpZWxmRjFPRzJDVmhoRzdMVkwzM0RYRTZlTFJYMnRHeTBSMi1HOEs4VENHYXZMNDZfWEhSYnVq?oc=5",
+   "date": "Fri, 25 Dec 2026 05:34:42 GMT",
+   "vu_le": "2026-12-25T22:40:41.010582+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction: What Could $5,000 in Chainlink or Stellar Be Worth by the End of 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcTJNbWFVelNkU2NwRDlUYWtvSFVfTUxQbnFEVGwybVFXU3dRYUp4YnJ0NFdKSTVlNWZFNlFNZ0dQYmhMRHRfQ0d4RFVvcXhrZjd5VTVtd28tbWpNc1ZpOGp3QmhUR3FGVmo1S0hfU2NWdlhPR1l0REhQdFBEaG9IOExabDFmNjZBc2RpNXlPQWp2WXRjTmhWZnNsV2pqX0wzTC1qUXZlUHhWV1c1MFRrWWxVeUs4aVNaUUpTM0xUemJIUDg1dGlCOTRPb3J2cXBNR1pv?oc=5",
+   "date": "Fri, 25 Dec 2026 21:41:00 GMT",
+   "vu_le": "2026-12-25T22:40:41.010582+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "US Stocks Extend Rally as Investors Look to 2027 - www.suaralandak.co.id",
@@ -6403,27 +6424,6 @@
    "titre": "L'euro est confronté à sa plus forte dépréciation depuis plus d'une décennie. - Vietnam.vn",
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHV6d2czZ0RJUHhULTd4bVFxYXlKM295ZlN0aTVqQ3lvMXdZVXcyMEM0WFZwWUtVMHdOektyMFdZajNrMW9fTGRJdWpYYUJTeFhkam5SY3RsMGZuRzBua0tWVm55S0NGSlNwWDgtSHEwMHN2ZnBFb2pXaDdrTUNjeUU1cWw5djdv?oc=5",
    "date": "Fri, 25 Dec 2026 02:19:22 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Here's what's in the China chip curbs bill Trump will sign, World News - AsiaOne.com",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVEVkTmNBX1A3YklvaTI1Y1dweTZwbjZMeDRkN2tyRW0xenU1MTBjallKYTdJNnQ4ckpfT3BFTkc1QkVUOTVvM1I0bldWdDY0dXU1cVkteWVFVlBQM1Q5RnltRFVYSXdtNVMyNUEwZGtfQUNMSF81YTVoaWpJakpWZm53?oc=5",
-   "date": "Fri, 25 Dec 2026 02:04:00 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "BYD's Hong Kong Shares Plunge 40% This Year as Noted Short Seller Burry Bets Against the Tide on Valuation Lows - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YUnltSVBmMGRBQUVQNzNjbDU2RDNVemp3eThGWnRoaEF1NXpaVTNGTzRpY0g0RmNUQk8tVDEyenVScDAtUFBOQjRxSHFhcC1oOE9KN3JTWkR2amh1QlN1TW1UQlFTYkF0cnFzU3htNHMtalR3ZUE?oc=5",
-   "date": "Thu, 24 Dec 2026 22:05:00 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Fidelity Small Cap Growth Fund Q3 2026 Commentary (FCPGX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFlmTFdFOGJBd3RkRTI2RTMzVUhzeUdWZjNzUVRSdERVbTJnSFFwd196bVdvallyTkpzWTZXQk54eGFhLTR0Q1pvQlo2WlgyVGlsTlF0ZU56MDJSSVFxR1RYRWpWaTNWQnQ2ZnVrWWE5R29qd3M2VjBWN1RvaHZLTVBISlNJdTZadm5xc2tBYTJNcWY2?oc=5",
-   "date": "Fri, 25 Dec 2026 02:55:00 GMT",
    "vu_le": "2026-12-25T11:10:39.718708+00:00"
   }
  ],
