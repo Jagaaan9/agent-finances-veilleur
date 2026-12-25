@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46505.06 EUR, jour 1.06 %, mois -14.64 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46317.12 EUR, jour 0.65 %, mois -15.13 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -155,7 +155,7 @@ POSITIONS ET INDICES :
 - Jiangmen Kanhoo Industry Co., Ltd. Class A (SZSE:300340, secteur Process Industries) jour 20.03 %, mois 26.89 %, prix 8.21 CNY, capi 1903806600, PER None, volume x9.99 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 19.85 %, mois -20.71 %, prix 1.57 CNY, capi 432115423, PER None, volume x1.15 la normale
 - Sanchuan Wisdom Technology Co., Ltd. Class A (SZSE:300066, secteur Producer Manufacturing) jour 15.02 %, mois 31.92 %, prix 4.67 CNY, capi 4316137892, PER 606.5, volume x8.56 la normale
-- Motic (Xiamen) Electric Group Co., Ltd. Class A (SZSE:300341, secteur Producer Manufacturing) jour 12.39 %, mois 15.31 %, prix 12.43 CNY, capi 5709129958, PER 32.5, volume x6.15 la normale
+- Motic (Xiamen) Electric Group Co., Ltd. Class A (SZSE:300341, secteur Producer Manufacturing) jour 12.39 %, mois 15.31 %, prix 12.43 CNY, capi 5709129958, PER 32.5, volume x6.16 la normale
 - Ongoal Technology Co., Ltd. Class A (SZSE:301662, secteur Producer Manufacturing) jour 10.76 %, mois 31.53 %, prix 62.08 CNY, capi 6369559989, PER 80.0, volume x1.83 la normale
 - Shenzhen Neptunus Bioengineering Co., Ltd. Class A (SZSE:000078, secteur Distribution Services) jour 10.39 %, mois -19.81 %, prix 0.85 CNY, capi 1757989301, PER None, volume x2.49 la normale
 - Jiangsu Boamax Technologies Group Co. Ltd. Class A (SZSE:002514, secteur Producer Manufacturing) jour 10.13 %, mois -13.86 %, prix 1.74 CNY, capi 1224058244, PER None, volume x1.3 la normale
@@ -184,7 +184,7 @@ POSITIONS ET INDICES :
 - Hangzhou Zhongya Machinery Co. Ltd. Class A (SZSE:300512, secteur Producer Manufacturing) jour 2.83 %, mois 13.57 %, prix 6.53 CNY, capi 2492769205, PER 91.8, volume x6.48 la normale
 - Wencan Group Co., Ltd. Class A (SSE:603348, secteur Producer Manufacturing) jour -3.59 %, mois 7.01 %, prix 14.5 CNY, capi 4190910060, PER None, volume x6.18 la normale
 - Shandong Chenming Paper Holdings Co., Ltd. Class B (SZSE:200488, secteur Process Industries) jour -11.11 %, mois -11.11 %, prix 0.32 HKD, capi 3005754355.367656, PER None, volume x6.17 la normale
-- Motic (Xiamen) Electric Group Co., Ltd. Class A (SZSE:300341, secteur Producer Manufacturing) jour 12.39 %, mois 15.31 %, prix 12.43 CNY, capi 5709129958, PER 32.5, volume x6.15 la normale
+- Motic (Xiamen) Electric Group Co., Ltd. Class A (SZSE:300341, secteur Producer Manufacturing) jour 12.39 %, mois 15.31 %, prix 12.43 CNY, capi 5709129958, PER 32.5, volume x6.16 la normale
 - Minmetals Development Co., Ltd. Class A (SSE:600058, secteur Distribution Services) jour 10.0 %, mois 12.21 %, prix 8.36 CNY, capi 8103645334, PER None, volume x6.02 la normale
 
 ÉCRAN Japon : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] Dogecoin price on Dec 24, 2026 at 11pm EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - Yahoo Finance
 - [Petites valeurs en croissance] FuboTV (FUBO) Stock Looks Reasonable Against Its Sales Base - Simply Wall St
 - [Pays émergents] R12.2 billion NSFAS shortfall spells trouble for thousands of students in South Africa, and Anthropic hits an all-time high - Daily Investor
@@ -457,4 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto - Nasdaq
 - [Anthropic (FR)] Anthropic atteint un sommet historique après son introduction en bourse et talonne la capitalisation boursière de SpaceX - 재경일보
 - [Intelligence artificielle] Trump says he will sign bill curbing China’s access to U.S. AI computing chips - Spectrum News
-- [Intelligence artificielle] Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail
