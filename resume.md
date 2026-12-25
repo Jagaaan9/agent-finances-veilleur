@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46258.19 EUR, jour 0.52 %, mois -15.09 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46157.23 EUR, jour 0.3 %, mois -15.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,21 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - The Globe and Mail
+- [Banques centrales et taux] Ethereum en janvier 2027 : mise à niveau prévue, puis la Fed - Admirals
+- [Banques centrales et taux] Cours de l'or le 25 décembre : Les cours mondiaux de l'or ont légèrement augmenté, se maintenant à un niveau proche de leur plus bas en quatre semaines ; les cours nationaux de l'or ont légèrement progressé. - Vietnam.vn
+- [Intelligence artificielle] U.S. Chip Crackdown Could Buy Time in the A.I. Race With China - The New York Times
+- [Intelligence artificielle] China vows to counter US chip curbs - Taipei Times
+- [Rachats et fusions] Clairvest Agrees to Acquire Two Casinos for $940M as MGM Springfield Deal Looms - Hoodline
+- [Pays émergents] Hartford Emerging Markets Equity Fund Q3 2026 Commentary (HERAX) - Seeking Alpha
+- [Défense, énergie, matières premières] Falcon 9 to Launch US Space Force Mission After Christmas as SpaceX Poised to Extend Gains and Challenge Previous $175 High - TradingKey
+- [Défense, énergie, matières premières] Delek US Holdings (NYSE:DK) Lands A Rare Defense Production Act Grant For Fuel - Kalkine Media
+- [Défense, énergie, matières premières] The Biggest AI Opportunity Since 2023 May Be in Healthcare: 3 Stocks to Watch Now - MarketBeat
+- [Défense, énergie, matières premières] Large-Cap Segment Sees Mixed Trends Amid Defensive and Cyclical Divergence - MarketsMojo
+- [Défense, énergie, matières premières] Large-Cap Segment Sees Mixed Performance Amid Defensive and Cyclical Shifts - MarketsMojo
+- [Crypto] SOL price on Dec 25, 2026 at 12pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 25, 2026 at 12pm EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 25, 2026 at 12pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - Yahoo Finance
 - [Anthropic] Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - Yahoo Finance
 - [Anthropic (FR)] Cette IA de Nvidia vous écoute et vous parle en même temps, en anglais - Mediaterranee
@@ -441,19 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] La BCE doit marquer une pause dans ses hausses de taux - Stournaras - ECONOMIE - - Journal Chrétien
 - [Banques centrales et taux] OUVERTURE US : trêve commerciale prolongée, le discours de la Fed contesté - XTB.com
 - [Intelligence artificielle] Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Yahoo
-- [Défense, énergie, matières premières] Large-Cap Segment Sees Mixed Trends Amid Defensive and Cyclical Divergence - MarketsMojo
-- [Défense, énergie, matières premières] Russian Threats in Europe Are Rising. Companies Want to Defend Themselves. - The New York Times
-- [Crypto] Russia’s largest bank opens bitcoin and ether trading to all clients - CoinDesk
-- [Crypto] 1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Yahoo Finance
-- [Banques centrales et taux] La BCE doit marquer une pause dans ses hausses de taux - Stournaras - Boursorama
-- [Banques centrales et taux] La Banque centrale européenne va-t-elle faire une pause dans ses hausses de taux ? Stournaras évoque un "atterrissage en douceur" - 재경일보
-- [Banques centrales et taux] Les cours mondiaux de l'or s'orientent vers une troisième semaine consécutive de baisse. - Vietnam.vn
-- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui (25 décembre) : Le dollar américain se replie. - Vietnam.vn
-- [Intelligence artificielle] Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips - TODAY.com
-- [Petites valeurs en croissance] Innio (INIO) Stock Could Be 45% Undervalued on Cash Flow - Simply Wall St
-- [Défense, énergie, matières premières] Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week - Yahoo Finance
-- [Défense, énergie, matières premières] 3 Stocks Tied To Digital Resilience As Cyber Risks Hit Financial Systems - Yahoo Finance
-- [Bourse de Paris et Europe] SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris - Boursorama
-- [Intelligence artificielle] Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - Nasdaq
-- [Intelligence artificielle] Trump says he will sign the chip export bill and rules out a veto - The Next Web
-- [Défense, énergie, matières premières] 3 Aerospace-Defense Stocks Ca
+- [Défense, énergie, matières premières] Larg
