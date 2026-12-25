@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T15:30:40.487315+00:00",
+ "mis_a_jour": "2026-12-25T15:40:38.065139+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46069.08,
+   "prix": 46090.81,
    "devise": "EUR",
-   "jour_pct": 0.11,
-   "mois_pct": -15.44,
-   "volume": 90.32291991,
+   "jour_pct": 0.16,
+   "mois_pct": -15.4,
+   "volume": 90.41374805,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Own Amazon For Anthropic? Its Stock Has Paid Little - Trefis",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS0JuWV9paTJvU19WVU4ySEJOSWdNOW94ajhPeTh1TFdJbkgwbWVEdktPOUw0UDF5aFYwdVRGUVZySFVRNDVQeEJoQXR4dVU1a1BwX2dhQWU3MEtSSnFMUG9jZ3F3b0ZpWUxYTGloUVU0R3hXbm5rX25zV2ltVGpXQlRYSXZTcUJtLXNpaW9ST04zSnM5TVJ3TmhUWmNaRlE5cVcxN09KOTlrUXpMUmdKRA?oc=5",
+   "date": "Thu, 24 Dec 2026 17:34:28 GMT",
+   "vu_le": "2026-12-25T15:40:38.065139+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris en hausse, pour une séance écourtée - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdG5jQXM0a1BZSU5uY1c5Vm8tSnJkMUJ5RVFsTFRLRFJTblhtWnJiVE41QVdRLTUzaDZWSGR0YUZEYWhfMFVsRDRadm1jdmZyY09LRGxqbWxEa2UxX3dNdUdQazhWRDBNenRrZnAzUmYzMEFLem81RlJrUjBHcEhNNlVidlZURGlDZWVHSDMzeXRnMkRmZ2FXRUVablJ6VE9ETGpmUjA2SWJNeXJ4QjlGWnQ1WmFSNGwzcW9vTS1NVWFib0xEbTlib0ZvSFVpNTNDLUNsYVZzRmViZXlRLUlZYzM4bjRtdU1QSVZfckQyVlI?oc=5",
+   "date": "Thu, 24 Dec 2026 22:35:00 GMT",
+   "vu_le": "2026-12-25T15:40:38.065139+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Puces IA : Trump promet de signer le texte durcissant les restrictions contre la Chine - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVlEtVEFqYmtqNmI5elRJWFZ1OS1lVkZzWF9rdHNpa3lvbzl1UlBkbXBYaVFPNkR5UmN2VTRadVFvcm12U2JUb0VvQjFaOUhkcmlIQ2VDQ2dvZ2xrVDFCMlBEd3hXeFppZ0NNNEFLNjRMY0NtR0U4M29aVUxkbV9Ca3pzMERvTmR2VXpQMnY0SVcyT1NXTWNrNm5OX2xPWnVfbUtob0g4M1JvMDBPU0R5T2JiT1BTZmx1eTRubFJFc3R4NFVHbVc0cGJoOFNnUTlvVklz?oc=5",
+   "date": "Fri, 25 Dec 2026 15:15:00 GMT",
+   "vu_le": "2026-12-25T15:40:38.065139+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "SK Hynix : 10 milliards de dollars pour prendre une nouvelle longueur d’avance dans l’IA - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMUJ2QzlRYTNlbk1iV1JxaDhLQkx3MmZiRlRXQ09udW5la19FaVJMLVJ5c0RJNVVwTkgxQ1FnR042VWdkR3JmR0NVQkVtV3N2MS01QWcxTWxubEpHR1lwaUpkNkdRV05LcUdZdUE4VWpuOHBxQWFsMnltWERrUG9oRW9GRXVnaW10bzQ2WVNfd29WV2U1UmllV1NvY0t2blU5bkJQWGtpNmpXQlJ6ekFMZmMybjlESDBYV01paktIQUxlU3RXOXp4Uk16RTd3ZTlyZFppY3Nmb2FWVm9pYnc?oc=5",
+   "date": "Fri, 25 Dec 2026 09:08:00 GMT",
+   "vu_le": "2026-12-25T15:40:38.065139+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnZZRFNTQkx2THVhTFBiLWprbGNOVGRhbzljVzZEYmZ6Q1NHMjBtemF2d1hsaWt2emY5MUNyNlNXTF8zMXVxQkMxQ0taaUhScW5XNkptb0lQaUlyU0lfcXZzUDJBWEVUQVdMdEkxOHdmUTBadEg5ZFdpX1praEhfUGJvWE1vZC1VM0pPN29BM01LZGZrMEE3UVdpMHBrV1ZIVGc?oc=5",
+   "date": "Fri, 25 Dec 2026 14:20:02 GMT",
+   "vu_le": "2026-12-25T15:40:38.065139+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Prediction: Defense Stocks Like Lockheed Martin, RTX, and Boeing Are Set to Soar in 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSnMtZWpmVVN4d1Q3UDkzTVNjVVFCekVQVmd4UTBlWVA0ZVRqeFpmRTkzRy0xU2JmQi1GR2pnU1h5NU4tUldJalBUakE0TXVwTy1FSWNBcjVyN3ptcXhlMXcta3JJbVpaNjJmaUt6WDgxMks5YW9MX3VmNXNXazVpUW1yalpQS2NfZ2xNY2RDOHlpYk9WS3dHZktJMGZaaXRtUWpaZE52a0p3MDNacXdwRWZFMjBsYmlRSzM2X0R3ZVkxRDVYTC1jRWF6T0ZVb3ctTUE5WVoxUkw5Ym9aYzJCVlltbDRLc1A1M05CZVY5Rk4zZU16QmRaT3JJSE9zOEE?oc=5",
+   "date": "Thu, 24 Dec 2026 15:40:46 GMT",
+   "vu_le": "2026-12-25T15:40:38.065139+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why Northrop Grumman Fans Could Look To ETFs After Moon Base News - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWk0WU5zc3hGd05XaXJFTDVaNXdsM21CajJkM1RxX2dNaEVDME8yWldFalVaYXlWblJIdURiR0YtVXZZTUdMaUEtMTFBbER0X2M0QVJXbHhqN2VwbHhxOEc1NU9xWnFpYm1sVV83ZXc0aDdsbTNOd2EzYVZoZ3FGMHFyTjVPNlFVYzB5d2NXRUxnY1VIMThmN0Vkc3I?oc=5",
+   "date": "Thu, 24 Dec 2026 17:08:26 GMT",
+   "vu_le": "2026-12-25T15:40:38.065139+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRl9UZ2dkLXdRcHp1ZVktcUVmWF8xMVJEc2ZvbGl4U3o5OE5sNUdxYU9lWTlDY0RSV20yWlY2YzVXTlN5RDBnOThmVVJkRW9hUm45cC1UVmtsa2lJZHNHd1J6czBEOGpfbDhic0Q2UTRZZFRnWW9EX1RZUmV5T2NmeW8td0FRclFwVmVLRmFpdWYzTFdjcWpIYXp1b25xVVBncWk1cw?oc=5",
+   "date": "Fri, 25 Dec 2026 15:13:47 GMT",
+   "vu_le": "2026-12-25T15:40:38.065139+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "CAC 40 bloqué et trêve de fin d’année : Comment se positionner avant le rebond ? - Bourse Direct",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZlRybno5a0ZURExoODR6aE5DbjJpbHlYMlpmY1BXaTQ0WkE5ekJERS1xeFZCRVJlNXp5SXEwOUVvRUp1cHFXaFJ6YklsVHVpOV9jOEllYXRUdEdiVUE5aGZkMl92RHZJYTBqYTRiaF9HYUltN2c5TkdLb0VHcnQya0g1RzdsUWRsWlo0Vkw1R1czQ1pSVHdGUFgzUE1vYWs2aGNvTDhfU0RuUV9KMV8wXzdMN3ZuZnRCaVAxbmZSMW8zenZIQXNvOFF1MU9Ocmh3WjItRTRlWmppVEdjYktDNXc0QU5TZjNWNXc?oc=5",
    "date": "Thu, 24 Dec 2026 17:00:19 GMT",
    "vu_le": "2026-12-25T01:00:49.505782+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Billionaire Chase Coleman Bought 602,700 Shares of a Luxury Car Company Already Taking Orders Into 2028 - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORjFZNm9URTRkdWNkWHhPQ1RuQ0kxMlh2NEZ1T1ozM19YeHdEa2Vib1FfbEtUVGEzTUhRUnNHQU9EcXB5NWxpRm1UN0pJbFZYbjluWHhtMXhmYXZxQmpOd2ZsaFF0T2dkSEF0S3JFMjdKMUF0ckFzQmtKenFLVEZWZXZjZDJZdXc?oc=5",
-   "date": "Thu, 24 Dec 2026 20:36:29 GMT",
-   "vu_le": "2026-12-25T01:00:49.505782+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Emerging-market stocks and currencies rose afte... - Pluang",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNklNMkxISncyaE5mWm5ialVPVFo2T1I3R0V0czFoRUNKdGVGQVI1TGxqM3ItcHdwYW5UVXZnMlB1Y1R6UHdINHR4Zi02cGc2SXpIMWVFMUdEZVgydnhPNXNzMFhTQU5rSG9SMndoSDhpUUh5Q3pwajc1YVRweE8xdklLZ1Roc1FNblVVczJTMnV5RGpNZ0tERnFjaHQxVFQ2?oc=5",
-   "date": "Fri, 25 Dec 2026 00:26:31 GMT",
-   "vu_le": "2026-12-25T00:50:38.051129+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "ENGIE Cours Action ENGI, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90ZzVod2I0UkczbkNGZnVDSWV4WGhKLURFbVU1dVRSVGNPY3hYZ1Fnb096aG1MZFB0aWFDYXdSRTRKZWRveUU3TnVHdmxVSEpUMDVF?oc=5",
-   "date": "Thu, 24 Dec 2026 23:44:34 GMT",
-   "vu_le": "2026-12-25T00:40:39.810302+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "VINCI Cours Action DG, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oX1NuMnp3Q1Ezd2xRVlIzdFlYNm1xSS1JYVB4YWhHSlBKSUpGZ0stcTF3MEhfWnpVTW52TjhLSlpfYWsxRVdIUzFZSlFIa2Jz?oc=5",
-   "date": "Thu, 24 Dec 2026 23:30:07 GMT",
-   "vu_le": "2026-12-25T00:40:39.810302+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Banque centrale européenne pourrait ne pas relever ses taux d'intérêt en février 2027. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVUM4MU4yZlMyVGdmaV9mYXNJSV9WMXk2XzNuOFhQYVV6U2VuQVQtekpfbC1BLS1JRk9MaWdYOE9maXNMRUd0WU03Q29aWVdrZUpfOV9qMkpJaThja0NtZUNvX2VNWDhPWGt0YUVGTHIxcWRaTmt0VkREcnlHMEsxSmVUQXZRbGY4U0VqdElGUjdWa3M?oc=5",
-   "date": "Fri, 25 Dec 2026 00:31:51 GMT",
-   "vu_le": "2026-12-25T00:40:39.810302+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Atlanta Fed lowers Q4 GDPNow estimate to 0-handle territory - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRFhrV25keU91cXAyOXBMcndkSVRGUVViUTJqbFF6b1BOODd6Rk4ybDhhZVRMeEVKcGx0OE5rQWVndmt1X3VUYTFLN256WTh1bU9DU3NpRjhjbTM0aldLX2dUNDZZa1I2Qmc5dmNJZG9xRGo5dkVRc1lXNDg4ZnEzeF9OemM0Z1N2SVBiN0RRTFZCeGVuTXpxdmwwME1OaVJ3MnlPX0x3cXNNaFlrdmZrUWJ2eVZUcVZRZThWU1p3?oc=5",
-   "date": "Thu, 24 Dec 2026 15:46:33 GMT",
-   "vu_le": "2026-12-25T00:40:39.810302+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Alaska-Hawaiian airlines merger advances in 2026, but work remains - The Business Journals",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUxCNEFhNnplQk1LcEFGRG4xRHMxcXRyS2staUZnSDhnSnJhRWlTckVpb3VBV0wtMmJQeFRFdDVrSmkxQU44aV9pazlYc2UwdkRsTkRqOXFDNFhYVmUyNEpwYXJSWHRIUEhuY0dwUkpDNlZkRUo2TV9RZDR4NWlWZGtfVDhXWEd6TFRTNjBhRUg3MGNKa2Rn?oc=5",
-   "date": "Thu, 24 Dec 2026 22:16:00 GMT",
-   "vu_le": "2026-12-25T00:40:39.810302+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxNQUVuUVRHRThtYjhJRi1hbmNHSEpYVkFQQTdvZjBJbHkyQ0VvY21XNnpMU1dxU1JjdFNSTzZmNTBBVXlmSTd0akJmMEtSOGVLQk1vZGwyN0pIV21RT3ByTUVReTlIZEFvWXlyOHFKYnVOQXdvcGw1MHlUaWxlOHlDdXhjc3Z6QkF0OGpaQ3Q4a2dvWVhPeFgwZlpYeTRNdERuWlpEZnlFSHBuMEswc0xFcy1vN0FUS3VxQnRMRG5aaUQ0dWZDVFZRR1JCdFpLM1liMjA0Vl83ZmpqQVdzajNEY3JFSVFaQk54WEhWaHNPRktzRGV0Zkdna0Z5Sm5ZX0E4bTdsaUIwRkNSMzBPLU1GOVdZMGRBVlpsUDlNa1RB?oc=5",
-   "date": "Thu, 24 Dec 2026 22:26:57 GMT",
-   "vu_le": "2026-12-25T00:30:41.152684+00:00"
   }
  ],
  "erreurs": []

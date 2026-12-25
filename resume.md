@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46069.08 EUR, jour 0.11 %, mois -15.44 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46090.81 EUR, jour 0.16 %, mois -15.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Own Amazon For Anthropic? Its Stock Has Paid Little - Trefis
+- [Bourse de Paris et Europe] La Bourse de Paris en hausse, pour une séance écourtée - Bourse Direct
+- [Banques centrales et taux] Puces IA : Trump promet de signer le texte durcissant les restrictions contre la Chine - Le Revenu
+- [Banques centrales et taux] SK Hynix : 10 milliards de dollars pour prendre une nouvelle longueur d’avance dans l’IA - Le Revenu
+- [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - Yahoo Finance
+- [Défense, énergie, matières premières] Prediction: Defense Stocks Like Lockheed Martin, RTX, and Boeing Are Set to Soar in 2027 - The Globe and Mail
+- [Défense, énergie, matières premières] Why Northrop Grumman Fans Could Look To ETFs After Moon Base News - Yahoo Finance
+- [Crypto] Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque - Yahoo Finance
 - [Bourse de Paris et Europe] CAC 40 bloqué et trêve de fin d’année : Comment se positionner avant le rebond ? - Bourse Direct
 - [Bourse de Paris et Europe] La Bourse de Paris termine en hausse avant de prendre congé pour Noël - Bourse Direct
 - [Banques centrales et taux] Le prix de l'or mondial se redresse, les perspectives pour 2027 restent fortement sous pression - Laodong.vn
@@ -449,12 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic Stock Smashes Record as Wall Street Support Grows - Yahoo Finance
 - [Intelligence artificielle] AI is changing what kind of computer is worth building - CTech
 - [Pays émergents] Year-End Review of Japanese and South Korean Stocks: Indexes Up More Than 20%, AI High-Flyers Retreat Nearly 50% - BigGo Finance
-- [Pays émergents] Dell Shares Surge Sharply During the Year, Multiple Factors Affect Subsequent Market Expectations - NAI500
-- [Anthropic (FR)] Anthropic vaut 2 100 milliards de dollars en Bourse, un record en clôture - Mediaterranee
-- [Anthropic (FR)] Le CNRS débranche une vingtaine d'applications jusqu'au 4 janvier - Mediaterranee
-- [Anthropic (FR)] Le ministère de l'Intérieur coupe les mails de ses téléphones de service - Mediaterranee
-- [Bourse de Paris et Europe] La Bourse de Paris clôt en hausse lors d’une séance écourtée - www.prudencia.media
-- [Rachats et fusions] FullBeauty reaffirms 20 million dollar tender offer commitment in proposed DXL merger - FashionUnited
-- [Rachats et fusions] Apollo Micro Systems to acquire 41.33% stake in Premier Explosives for ₹1,550 crore - scanx.trade
-- [Rachats et fusions] XIFR Stock Nearly Doubles In Value On Ares’ Acquisition Deal — Retail Calls Offer A ‘Steal’ - Stocktwits
-- [Pays émergents] Aena Stock: An Irreplaceable Asset Priced For Perfection (OTCMK
+- [Pay
