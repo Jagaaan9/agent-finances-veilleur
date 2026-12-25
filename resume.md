@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46483.86 EUR, jour 1.01 %, mois -14.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46559.96 EUR, jour 1.17 %, mois -14.53 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Défense, énergie, matières premières] NVIDIA Corporation (NVDA.MX) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] SOL price on Dec 25, 2026 at 3am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Stock Hits a Fresh 52-Week High After a ~92% Monthly Surge: Three Reasons Behind the Rally - Kotak Neo
 - [Rachats et fusions] JT Shares Rise Against the Trend as Talks to Acquire UK's Imperial Brands Reach Final Stage; Joint Bid with Altria Group Advances - BigGo Finance
 - [Crypto] Dogecoin price on Dec 24, 2026 at 11pm EST Crypto Prediction Market - Robinhood
@@ -456,5 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Dogecoin price on Dec 24, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Crypto] SOL price on Dec 24, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - Yahoo Finance
-- [Rachats et fusions] China’s Huayou eyes $322M Andrada takeover - The Northern Miner
-- [Crypto] Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto - Nasdaq

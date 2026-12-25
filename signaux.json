@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T07:50:39.094935+00:00",
+ "mis_a_jour": "2026-12-25T08:00:41.532937+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46483.86,
+   "prix": 46559.96,
    "devise": "EUR",
-   "jour_pct": 1.01,
-   "mois_pct": -14.67,
-   "volume": 12.26423844,
-   "volume_relatif": 0.06,
+   "jour_pct": 1.17,
+   "mois_pct": -14.53,
+   "volume": 32.11575928,
+   "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 538555111,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3626,6 +3626,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "NVIDIA Corporation (NVDA.MX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tQ2RGM3VwT2xMZ0E0LUJrcS1ESFJHUmE0M2NSMV9LR0tPMjFrRHFOM3d0SjdxUnR6cVNXbU1vSXRKTDY4LXZFZjdOOWdkbUt0elBOaEt3?oc=5",
+   "date": "Fri, 25 Dec 2026 05:56:20 GMT",
+   "vu_le": "2026-12-25T08:00:41.532937+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 25, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVHQzSlVjWWtSMUNCeVB4aGhTQ1E0dENJbG9vTDJYMW1DUHZBQng2RXYxdklWeU90dGg3eXFyZ3pscUVQUVlCclJzV05iY2dKRFNxa0FQUnc5aGFoaDFVZ3ZDT0daOVFmUnlLcTBCc1Vja0J1LWFiZVhGalhrX0FEUlpscnh3d21CZjJzTjU2UmJaVVRZSUF5RlFPVXViMlV2c2l5dldBUThQMnNLcHc?oc=5",
+   "date": "Fri, 25 Dec 2026 07:02:46 GMT",
+   "vu_le": "2026-12-25T08:00:41.532937+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Hits a Fresh 52-Week High After a ~92% Monthly Surge: Three Reasons Behind the Rally - Kotak Neo",
@@ -6411,20 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdFIzd0ttdEdMY0IzcFZGTk5QX0pnRGdNZzZMSHpGaTJQR1Q2YXdzN0JoU09VelNvNkkwYlNpWVdNZzk2MkxIdnZ6MGlJczBEUnVCVExDTmZyWjh0M21SX2dKT2JlV0tzbl9PaEtBSzhyOE5MUkRmNHVCalBEcW1IeUt6eDQyeGZJWnRqZXRSU2ZEY1B5dmJoNXZla1ZDSXJNd0VZdVBoSTNMTDduR0ktdU5PV0FIdUxLQWc?oc=5",
    "date": "Thu, 24 Dec 2026 15:32:02 GMT",
    "vu_le": "2026-12-24T15:40:52.780692+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic : bientôt 3.000 milliards de dollars ? - Boursier.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU2RvT2VKLWlsX0NoakRwX3YtMGlvOTh5SDF0VnpESjlnUFFSdUhGNGl1cWg0ZV9ueTh6TE9xWms3d3BpcVB6UmJVN3pfSkVhZk5qNHlsZXZmbWNIcVAwT1ZTRXM2Q3hCd0d0R052UTJmSTNQUnJNdFFHbWFZY3Jvd1R4Qk0zTlRSeHI0RGM2enAyeDNob3V6bzNUd1RkT2FfVlhSLTFDTF80QQ?oc=5",
-   "date": "Thu, 24 Dec 2026 15:09:00 GMT",
-   "vu_le": "2026-12-24T15:30:41.623903+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les marchés européens fêtent Noël avec une sixième séance consécutive dans le vert - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZTdXcjJqU3JvbmRQdjlXUVZpUE1uMC1lSUh0WUxWTTlfTFpMZDVDbmtueEdwbl9CamQxQXc5ck1hS0llam4xc1NISERyd3JPRjh1RVdkWWRPZHZBZi1icExFeXNVS0pWUXNHOF9qREQxUno3N0VOTVVKeWxZaFlGcDBoMFpZTGpTY3VnSnUtZkl1YnJ2UkhCNGZuRUlfNTM2ZVNJeWVCNDJITGZkZHN1SlVOamE4SHl0Y3otc3hOT2M2a0VmX0dtUWltM1QxamZJWFN6TQ?oc=5",
-   "date": "Thu, 24 Dec 2026 15:23:00 GMT",
-   "vu_le": "2026-12-24T15:30:41.623903+00:00"
   }
  ],
  "erreurs": []
