@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46176.31 EUR, jour 0.34 %, mois -15.24 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46237.02 EUR, jour 0.47 %, mois -15.13 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Les Bourses européenne­s montent malgré les restrictio­ns américaine­s sur les puces chinoises - PressReader
+- [Rachats et fusions] Bangladesh signs fighter jet deal with China to acquire J-10CEs - Dawn
+- [Rachats et fusions] Jupiter Neurosciences Completes Vibes Acquisition and Signs $80 Million PIPE | JUNS 8-K - Minichart
+- [Crypto] 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool
 - [Anthropic (FR)] Une banque doit 8 400 euros à une retraitée piégée par de faux placements - Mediaterranee
 - [Marchés mondiaux] Wall Street rises as Santa rally period begins, while chip stocks fall - Chosunbiz
 - [Marchés mondiaux] SPX: S&P 500 Chases Record High as Christmas Rally Gains Steam. Can Santa Deliver? - TradingView
@@ -451,9 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Daily Voice: Carnelian's Deepak Malik bets on 15% earnings growth in 2027, picks 3 investment themes - Moneycontrol.com
 - [Crypto] Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027 - CCN.com
 - [Chine et Asie] China and U.S. Extend Trade Truce as Technology Hegemony Competition Intensifies - 조선일보
-- [Intelligence artificielle] World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs - Tom's Hardware
-- [Résultats d'entreprises] Should Russell Index Removal Require Action From Porch Group (PRCH) Investors? - Yahoo Finance
-- [Crypto] Crypto’s Worst Year Ever: Hacks, Scandals, and Bitcoin’s Crash - Gizmodo
-- [Anthropic (FR)] Anthropic : des agents IA capables de contourner la surveillance humaine - Le Revenu
-- [Bourse de Paris et Europe] Wall Street ouvre en hausse avant Noël - Bourse Direct
-- [Banques central
+- [Intelligence artificielle] World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated

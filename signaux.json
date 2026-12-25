@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T17:40:39.336936+00:00",
+ "mis_a_jour": "2026-12-25T17:50:43.621259+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46176.31,
+   "prix": 46237.02,
    "devise": "EUR",
-   "jour_pct": 0.34,
-   "mois_pct": -15.24,
-   "volume": 94.93713407,
+   "jour_pct": 0.47,
+   "mois_pct": -15.13,
+   "volume": 94.99228787,
    "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les Bourses européenne­s montent malgré les restrictio­ns américaine­s sur les puces chinoises - PressReader",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdGp3UXFXZG0zdG5DSHNkeWNQM2NHX0xNZ0FFdl9md0lfTmdBM3AzdGFFYm4ydmlEaFN6YnBBWVp5RjRkX2ZhTHI5cFdDRl9nTHVWSG8tZ1N4OEZMd0cxakQtU3ZFaE12X2ZmZ205aE5vSkNDVWNOaFRYMTdSbUJheWhQWFBxRXhsTmtmMA?oc=5",
+   "date": "Fri, 25 Dec 2026 16:21:14 GMT",
+   "vu_le": "2026-12-25T17:50:43.621259+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Bangladesh signs fighter jet deal with China to acquire J-10CEs - Dawn",
+   "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zUFJUand0ek5rdkxScjhuWGM0Mml4V0lOMk54RzBVV1RtSW4xa2lLT0pCa054TFhIVjcyWW5IQUxFWF9UREQ0Xw?oc=5",
+   "date": "Thu, 24 Dec 2026 18:48:53 GMT",
+   "vu_le": "2026-12-25T17:50:43.621259+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Jupiter Neurosciences Completes Vibes Acquisition and Signs $80 Million PIPE | JUNS 8-K - Minichart",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV3JYNEVLa2FyS05PZDQyUkZacHZaY3JVVEo1M2JwSmFLek5YNDlfcUFvVll2SjdJVmVscHVGNU4wWkd4S09EUGoxV182NU1nY0diRDlDQlF4R1VXbUVxQzQ0aFlZbnZraE4yeWtDVXJNTmJ1VDcyVzF2dS0tR0I3ZXhGZjEwOVVNblpJNHhpNU1lZE9lVkg0blBPSVBTY1VlNnJSbGI5WE9uUjBhSHZKQXNmY1hoNHY4TllJOWpvRTFaeW1mZm1xb0RDd2dDM0Rlb3g2ZmJpMmNjMW1jTkI4bjhpY3g0UzVlVndwdUVXUEx2dU9UVHo2RVZB?oc=5",
+   "date": "Thu, 24 Dec 2026 19:12:00 GMT",
+   "vu_le": "2026-12-25T17:50:43.621259+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbXJab2lhQzFQNkZDRjRiUVdjR2RDQnA2RVRtV3hIYmUzUzhDNDNPREZBUXJmS1h4UHFlbThITks3Uk10ZkdaR1JtMWFwTFJ4UGdHQXlSVEdIS2dJbEViMTN2UEpEdkR1WVFwTHpHMjJVX2hHaFd6eS1nMWJkT3NuVmhtOWpqQTVkODB0OF9OOWt6RmRFSnJXd1VxWV9PZVpDa0Jnc2lvUG5SR1V4emg2V20tVEMtYzI1YlRmT2Zn?oc=5",
+   "date": "Fri, 25 Dec 2026 17:43:01 GMT",
+   "vu_le": "2026-12-25T17:50:43.621259+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Une banque doit 8 400 euros à une retraitée piégée par de faux placements - Mediaterranee",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVIyLXZrN25yYmJMVmJQOXJIeFdUZ2dpdDFwUWY3NTlhZVVJSFJvOGdKX18weGU5dWZUMEV1TTYySzFJcTJrR3F1am1pMTVjbEMwcXJZc18wMXNqOXgxZ2Y5d1B2Z083R3pKWnNXSV8yYkhEamd6SDRIbkZGMVF3ZU9DM09JX3REYU9oczZUU2M1LWtQLTJ0RVE0NjQxY0huS2t6YThiQXdIdmxiMEpjM0tkWDE?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVlFdW95S05mVDJIdkxtOWVTcTE2NkxRbDF0WFUtMG9qb0p4YVZ4WjV2dk5XR1dEZ2pabEdSTkpLcDlEMEV2MHpUSDhDMTk0Mnc0UldQUDNrSFJnTDJPakJwc1llNzloZzV4MlVuZDk5dlpZcEloS0lUN1dSYWhTNG9FYTJHWDMycmt6UGxsUXZEbEMxZllOU0U4UGRxWnhLZVNDR3F3UF9TWEh0WDlwdg?oc=5",
    "date": "Fri, 25 Dec 2026 03:08:01 GMT",
    "vu_le": "2026-12-25T05:50:38.949728+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Hits a Fresh 52-Week High After a ~92% Monthly Surge: Three Reasons Behind the Rally - Kotak Neo",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV3lpRmp4VDh5WTcwZnhCUmRPS1h6QnozYUtVYnFOdGtfOHJENXVVbk8wWHV1Rm04TlpMSlFXNkxOSVhjRlQyNkdFMHo1WGhSMjZZT3RGeDFWUUc0alM2SmJCVkVGQWR6ZUZ6ZHNFSndPY1REZHp1c1VyeXF0VkI1b2RwSFMxUEpmMW5rNy1zdndRbFZaT1dQendfYnFacERLUHk3RklDdXdmOUcyUlpGSFNKc2h3amZieGJfSldDdWlSMW1QQ1FVYmhlWDZkNXNBX21EQ0RvSTRSdlZwMmVkMkhLS2E?oc=5",
-   "date": "Fri, 25 Dec 2026 05:29:11 GMT",
-   "vu_le": "2026-12-25T05:40:39.324531+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian markets climb on tech rebound, six-month U.S.-China trade truce extension - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUF9ULUdWUC1DbGhJT3VablRSQVEwV1VzeENSTG9iVmN2b3FPLU00d21TSEtvOHFZdWpzZjB0RWpGSi1qRUl3eDdXVWszNWpHd2lsSVdaVWxZNXUwcnVoOXpRbHl2VVZhak1vUWZvVjBfUTNLSDJsQUNraGphWUs0MS1QbVNGNWdsX0I5Zmp0TTRsR2kxSzduekI0cGxOWXBlNzM5QTBhWjdlQTRUWHIxNGppVVQ?oc=5",
-   "date": "Thu, 24 Dec 2026 05:57:48 GMT",
-   "vu_le": "2026-12-25T05:40:39.324531+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese stocks end flat, lagging Asian peers despite US trade truce extension - The Edge Malaysia",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4alVmY3piWFlQQ3JvZEZpd19tSTFQYmN6eVhXaGJTQXVGdGlQbWFKOHBDOU1SOWVZb28xQjkwa0RUSXAzYmw3NXUyV3VfM2Vq?oc=5",
-   "date": "Thu, 24 Dec 2026 08:33:17 GMT",
-   "vu_le": "2026-12-25T05:40:39.324531+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "GE vs. TXT: Which Aerospace & Defense Player Holds More Potential? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeVVab1JxWnFfbENXM2NqYktGbUNFWkFIa3Z5SkR4cDFYc01zRnczM082LXF6MnhWa2RvZXFGeG5iemZMTmlPbGdjcWlma29FVDVMN251LVBjc1VleUVjd251TmtXWnVMTy1iUmp2cUtBLUwwTWVMY3lDZTFjNEZBdW1NX2h4cjhRdmhyVDdmSElvWHJ1clhnNg?oc=5",
-   "date": "Thu, 24 Dec 2026 14:15:00 GMT",
-   "vu_le": "2026-12-25T05:40:39.324531+00:00"
   }
  ],
  "erreurs": []
