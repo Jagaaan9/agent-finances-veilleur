@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T19:30:39.848886+00:00",
+ "mis_a_jour": "2026-12-25T19:40:40.090800+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46212.22,
+   "prix": 46261.19,
    "devise": "EUR",
-   "jour_pct": 0.42,
-   "mois_pct": -15.17,
-   "volume": 98.4496758,
+   "jour_pct": 0.53,
+   "mois_pct": -15.08,
+   "volume": 98.6039719,
    "volume_relatif": 0.47,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Sun Pharma stock completes Organon deal, expands global reach - AD HOC NEWS",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMHA5cmZRZll5MHhQSUloTkFUTkNVWjB6X2dfYlhrcm1td1hmVkV6U2w5eHlLOTZ2c0M1ZXk4VURydWNVeDA2VkRVOGdOMWF6NkRlRkRva3BvMnZKeTNWNEQ1eXM0ZVZzQTYzeDhraEVMbEk5YTN1SVhxZ25oRG1XaHhUWnpJb0FGeHRSM1JwRXZzZVJSTGNZUTFmbGRMTjVMbVpKRmZkVkFDMUNTWk94dEIxcDhMZlJaMUtF?oc=5",
+   "date": "Fri, 25 Dec 2026 01:03:55 GMT",
+   "vu_le": "2026-12-25T19:40:40.090800+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Noventra’s Engro Polymer public offer moves to February 10–16 - UrduPoint",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOTE3RUtfQVJ6d2FNMEY1cFY4RF9VZHFwTTBpQzhNNEp4SU1QMjRNdGdjeElkdWpSOG96NTVFdnREZ0pCWFZYU2hPa1Y0V1JydkNMRkdINkRmYzF0LWF2X185a243eTllZ0hNeEVsNUxzNWsxTlhreGJfNWN6d1BCbHlzNTJfN0xrbUhnbDBsTkdKWHRzdm8tLWZaUFluSk9NazN1ams0TGJXdw?oc=5",
+   "date": "Fri, 25 Dec 2026 09:34:05 GMT",
+   "vu_le": "2026-12-25T19:40:40.090800+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Fairfax Financial Holdings (TSX:FFH) Stock May Be Undervalued Following Its $5.6B India Bank Deal - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTmd5a3hBYlBNT3B6a3BvcVpsSlVVb0Jvb3JqNG9FOU8yMkZBZDZjTFg5Q0c0QnBIQnlndWpoR3VlVjU3LS1TczFnVjZtVlgyTGwyM2N3a1ZEMzk1c0dWcGZ3dUJiamxNY0tGX2lITlVjbENOQnlYWkMyTElLSnZQM2VYVGNSVmxJR3dJSVRqWWc0RFZtdGlERENHeGpGbkNSdktNY2djd2hVTmRiRWJKTWhiSmJrekQ4Z281V0VJaHhhNEVOX2l2ZWQtRk45OXBCNHJ0M2l6SC0zc0tRU0h5MWxxc9IB6AFBVV95cUxNZDBndy1fWFI5dWs5ajJQUkthMDEzVnZlU0lJcFBjSF81NXNKZGhTZnNqam42RG52YmlWRnpCNV9CQW1Gd3kzVHd6SGVSY1ZjTVpMYklwdlctRHk3SWxIaXhieGhpa0dtdXl3R0VPQXJEVFU2c3cxSXVqTVd0blNOQkswS1NWMXZkRzJSN1NJZFJRcmktREhNV1FrTG15Sk1ndXp6ZURXZjlYdEozTExqS1NUTTFMU3VtV3I3X3BEejNsU05IU1BUejNZSHhPN1BhQTFnczFKNm45ck5JYlRoNlE0aGpabHRZ?oc=5",
+   "date": "Fri, 25 Dec 2026 19:11:03 GMT",
+   "vu_le": "2026-12-25T19:40:40.090800+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Sensex drops in early trade, Nifty below 25,400 amid negative cues - DD India",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZlZVMFpxWWpSWi1VNHlzUUpHZURtYUdoWlRlbF9UTXY1azJRSGptZ0ZFZnJ2VE5Sa21XVjBxZndlRUhUem9lWjF0NXJtb3RIWm5lUDloTlZUb08zcUkxbWpETlNTMV9TYmhOWVNKcWt5aUtfNjBjOTcyY0tXX0ZqbDFQWDEtUm56akQ3bGxycXFET1lScnlsLTJvTQ?oc=5",
+   "date": "Fri, 25 Dec 2026 17:02:09 GMT",
+   "vu_le": "2026-12-25T19:40:40.090800+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Prévisions EUR/USD du 28 au 31 décembre 2026 : l'euro faible face à l'ultime test de la Fed - Admirals",
@@ -6396,34 +6424,6 @@
    "titre": "Jio platforms lists at Rs 1,358, commands 21% premium over IPO price - DD News",
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXY3S08zelFIcDhoNFZyeWVfaWx4bUlraGJ1aUtHNUVTczZxd1dNZHRZa2NFSFVGZWIwWVF1UmQ0TXdJSVE4U0NRUjhfelJMUy02R3djMG5SN01FZi1BVUsyRWNNdFlfakRKTjdtcndEa0V0eU1TMXU2eGFIcWtWN0pyQ0RkMmpSaE5PVTQ3Z0FFbWVTQkE?oc=5",
    "date": "Thu, 24 Dec 2026 10:46:28 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "SEC Pushes Anthropic to Add Super Intelligence to IPO Filing - cwibc.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rci1zQjdpTk1oenFYZlVhcXJFSHFRMU1pZnlCaGRnMVNPdUg0SUFkaW85WkVZeTFmNjRHZWRkbjYtZGZQaWpVM3VOT1QybEtjSm1XUERpc01rNE1ReHdycw?oc=5",
-   "date": "Thu, 24 Dec 2026 14:22:56 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "OYO Shares Jumped 20% From Listing Price to Hit ₹16.20 on NSE Debut - Ahmedabad Mirror",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNDVUZEFPRzVWdWdvekJ6c3dJNnotcFRHSm1xNGJ3cHRQamVrRVNvU1lMZVo0ckRWd3hDWl9lZVJXcUlhS3BXR0JQakMtSkxReVlVbjMzS3JJdFpQX1lvSERLVjBmdGZwU011VmZJM0VVZ1B0YnZOQ1VTOXEyZFM2SktmUDhIWVpQNlA5SzBtYXAzdTRzZ2gxOFZTOHhkTWhKbFdPV2dkNm42NFl4REdr?oc=5",
-   "date": "Thu, 24 Dec 2026 09:38:52 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "SMEs account for over 60% of India's IPOs in April-November: SEBI chief - Big News Network.com",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbXdtMElveGJEVWtzdkhYemxpdUQzYWp3VnluMHlEODZQU0VvZWJkODB4SjhIU2lSb2VJVmZPT0U2Rzc0TFR6VmtzbWlSNUxCOUNzRXh5d3hBT3U2VFU5dmVicENKUncyMllhZkZLbUpTTmc2STFReXVUb2JlXzJucjFUMC0wZjZvYTJfYUZMY3lYUkRoZVl2cWhzRDBWSk9FSUg5YUpJb0hpR01kWjVZSHlHNA?oc=5",
-   "date": "Thu, 24 Dec 2026 10:39:00 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Emerald Resources stock: Manda closes A$26.5 million IPO - AD HOC NEWS",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZEZNbVB2RnhtQnNCR3hrX0pRLTlSMnFXUmJtY1p3MVJaOXUtRTB6VHlSb2kyNnJCYzZBLW9hazFFZm43MGtpYWhqd1VqLXZLeElIa0xLWElQeXhNaVpmVUppbFMySm5peDc2UnE3WjJpWDV0OGRHOW9qZ1Z4NlByN2QtUjBueXctalZseERMMEh1cjFnTFZKUWV6V05rM0FiV041NjNPbG1PenN1bHhjMzNKbnc?oc=5",
-   "date": "Fri, 25 Dec 2026 01:03:49 GMT",
    "vu_le": "2026-12-25T09:20:38.384261+00:00"
   }
  ],

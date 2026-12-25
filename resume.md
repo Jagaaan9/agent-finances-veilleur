@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46212.22 EUR, jour 0.42 %, mois -15.17 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46261.19 EUR, jour 0.53 %, mois -15.08 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] Sun Pharma stock completes Organon deal, expands global reach - AD HOC NEWS
+- [Rachats et fusions] Noventra’s Engro Polymer public offer moves to February 10–16 - UrduPoint
+- [Petites valeurs en croissance] Fairfax Financial Holdings (TSX:FFH) Stock May Be Undervalued Following Its $5.6B India Bank Deal - Simply Wall St
+- [Pays émergents] Sensex drops in early trade, Nifty below 25,400 amid negative cues - DD India
 - [Banques centrales et taux] Prévisions EUR/USD du 28 au 31 décembre 2026 : l'euro faible face à l'ultime test de la Fed - Admirals
 - [Chine et Asie] Trump Backs AI Chip Export Curbs as China Stocks Slide - cwibc.co.id
 - [Anthropic] Anthropic stock soars past $2 trillion as its AI agents put each other to work - Investing.com India
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Cette IA de Nvidia vous écoute et vous parle en même temps, en anglais - Mediaterranee
 - [Anthropic (FR)] Les actions n'ont pesé que 8 % du volume affiché jeudi à la Bourse de Tunis - Mediaterranee
 - [Banques centrales et taux] Taux américains: le risque d’une erreur de la Fed - LesEco.ma
-- [Chine et Asie] Bitcoin taps $50K for first time in 2 weeks as Santa rally holds - TradingView
-- [Intelligence artificielle] I'm Buying This 1 AI Stock in 2027 - The Globe and Mail
-- [Rachats et fusions] Kakaku.com still backs ¥3,750 offer while weighing higher Bain proposal - Tokyo Brief
-- [Rachats et fusions] SMBC eyes over 51% stake in Yes Bank, plans Rs 40,000 crore capital infusion - bfsi.economictimes.indiatimes.com
