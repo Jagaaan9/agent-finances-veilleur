@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T14:30:41.420688+00:00",
+ "mis_a_jour": "2026-12-25T14:40:39.492317+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46404.28,
+   "prix": 46292.08,
    "devise": "EUR",
-   "jour_pct": 0.84,
-   "mois_pct": -14.82,
-   "volume": 86.99530885,
+   "jour_pct": 0.59,
+   "mois_pct": -15.03,
+   "volume": 87.07485745,
    "volume_relatif": 0.41,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
+   "date": "Fri, 25 Dec 2026 09:43:01 GMT",
+   "vu_le": "2026-12-25T14:40:39.492317+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOSXdacTdtbnhUd25mblNxMFAxNjRHT2tyZlNmLVB1eFhpS3N0WmhTS2lXT3lXUlJBYTNMU05zaEpxRENaVjFWdTRZaG9hZDZKYmhXdlJiUkVtM3J6WEk3TjduZGZBQmx5Wk9zUmZxdjZpR2VRQlNYRU9nMktqTjRJdGRMbjBScEZ0amxaeWZZcTI5LVlRNDE2bDlDRVNQcEFZemZSZkdMcHhoX1V6bUNaUjNxTlBNbUVXSGtnRTJWVzNPNlBxZ3hWenZnOHc3QTBNbWJPTzNnNXZRSU1vU3k4YXhoWTg4NjU0Vl96eWJ0SXRiY29MaWVGbmdrRmpBUUJqd0ZTTFFlWEttZnU3anRnb1dqcEJOLWJtRDNkckFZZUZzZG5wVy1lX2dUc2FtbnZPYkttbmlWQ2U?oc=5",
+   "date": "Fri, 25 Dec 2026 14:20:45 GMT",
+   "vu_le": "2026-12-25T14:40:39.492317+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "TALCO signs $29.54m deal for 60% stake in Saudi aluminium extrusions firm - AL Circle",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQll1M3pDRW9neDVNODAwRzBNRV9NLUtqUmJ4QngzbjIzV1JYNVpIckRkc3R5T2dWV0kwMkZTaTVBalBpXzZINWhURm9YQzRUZVllN2g0SDZKeWk0cXItQUpVeS0ycTg2aWdCRmE3ZTJGRUlHX3MwQUJrTE5ZX0tQQTZCTXNSRGVmYzc4YlpCN05rc2NjRnJCSlhtTVNEc1o1NmJLXzRBN3NZVTJi?oc=5",
+   "date": "Fri, 25 Dec 2026 09:19:15 GMT",
+   "vu_le": "2026-12-25T14:40:39.492317+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Four ways Nigeria outperformed African economies in 2026 - Business News Nigeria",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWW1lOU5haEVaWUw3RFhQVDFHWkE1ck5YYzE0UXdKYldrZnJyQ1RyMzFmbjlzdnFTUVVNQUx0c2N6Y0FhVGZ6VUtHUGxEZkE0WFphcUtzd2FSUnlVV08wTlBpZWFEMlBVTmlJdTl5WHEyVVQ1R0NhSnFkLWFGTjk5VTh3RFhuR1JpNm5uUUpRVHVnYnhuRHdmMU90cw?oc=5",
+   "date": "Fri, 25 Dec 2026 14:04:58 GMT",
+   "vu_le": "2026-12-25T14:40:39.492317+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Coinbase exploited for $80 million after attacker identifies bug at crypto exchange - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcTdsZ3o1WGpPVFEwMEg2SDhXdnBHX0JCd2dkZlN4bnRMVW9Fa0JUbmdSbVB5LXBnRmQwSHlYZTU3azNtS0hYUXQwaGhNTnl0Qm51U1RCRlY4QmR0M1JRUkt0NHJ5ZDNTODJvRnlIbFVLcW1VVzA1UHRMUXdLVjFZWmpPeWxMUnRQ?oc=5",
+   "date": "Fri, 25 Dec 2026 14:24:30 GMT",
+   "vu_le": "2026-12-25T14:40:39.492317+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s Biggest Crashes Ranked — How Long Did BTC Take to Recover? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWRuT1k4RjdMWWdMeERQQmVMVndneXdmWTNaXzAzVWM1UE83cEN6MDljZ2xONE5GSzEzVlVhQkY1R2lBVEVXNU5fcnZaS1U1QW9VTlpOZ2J0bWp4dDZiUVZGd2ZzZmoybWlIOWtGdFFjLUlhUks4M1dfaU90ZUx4MDdZUXZUZWc3a1hsR2VlQXVtdXg1cGF0alNqT0VwRnVvSXc?oc=5",
+   "date": "Fri, 25 Dec 2026 14:07:15 GMT",
+   "vu_le": "2026-12-25T14:40:39.492317+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic IPO Filing Shows Customers Paying Over $1M A Year Has Nearly Doubled Since April - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWtJUEtHVG16c0xUdXc2aG54ZzJCc3hMYnFxZ1F1NTNkZHYycWZVNUlIVjR5ZFo2ajJjN1ZkSDZXazJULXVjdUpIUUM3R3ZHVldLa3lJb2p3NG9uVkQ1UERHbnNtOGpHa0UzdGhyQjFrTFpvRTVFaVRKSDhUZEdoQW1HaDIyVXJyQkxJVm00aE1LX1NaNVRqMUJIVklDUV9IM3FMbEZtSWFnOGFpZzN4MUt5SnFPSXVzVm5Nb2NTby15TmczNlNIRzQwVW1WQlFzTlE?oc=5",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4ZWU5NC1sMlc5X2UtdmszS0dvZUIzUmcyUzlsVjVRNWl5YWRlckxRYzhHRENXR3FGWkhFV3JuTXZic0gzc0Jmc0I0UFlJcGotaXhwbDBVaEZjYnlQUVctUw?oc=5",
    "date": "Thu, 24 Dec 2026 22:46:00 GMT",
    "vu_le": "2026-12-24T22:50:40.800584+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump says he will sign bill curbing China’s access to U.S. AI computing chips - Spectrum News",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa1lJOEZYdVY2d3AwY21LR2xTdGdqM294ZHItWTBsdXFmMk5qUzhaM1ktbVFfdnVpQ1BZLWd6VzJxUDA4LW5ISlZ5ZlN5ZkE4WE9ua2pCUWhKLVJ0cnhxLUowZnVtNGtlNDlNOVloUmN6LTY1TmQ2ZE56eUlqeGVYWTJDVnFiNUt6SGNPUGJqaEZzcWxSODFjdG9abWxTS2pPRTZmNzZLdGY5eGhuMUVfdHZia29xbTlSVUtUc0NLS0oteTI4SnhxNE13REZwcktfRjFjVzNBZTc?oc=5",
-   "date": "Thu, 24 Dec 2026 21:57:00 GMT",
-   "vu_le": "2026-12-24T22:50:40.800584+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxQcFY4MWhvQ1RDU2Z0ZXhDXzhnRmZldGVLWWc2blBSdVBaOFBEbW5rQi1LNGY5UkoxTmp4QzJZemt3cnFPVDZENDlKdF9sU01hbXJiaGR1WTdpLUZzNmJoa0c4QTNoOHNQY2dSV004T3gtV0twTWR5WGdzTHo5WV8tSF9uQlM5ZTVFX2psNjlCUkcyT2lYMVlhNGExeTZFX1VnWnF5R1B5U0lnZE1EWEtqSEdrUHdNbUpKb1F2a2c5RDZQdDcxTHAyU0kzUUIxbFVIZDRWY3U3ay1OMkhSSXFhd1pGMHFlbEdXdjlRODc4YnFCeFJOMmtDa0p4Y3pQU3I1N1JDdDBOYms3aGZqNTJzNnR6RHhiQWY5VmVGWkhB?oc=5",
-   "date": "Thu, 24 Dec 2026 22:42:03 GMT",
-   "vu_le": "2026-12-24T22:50:40.800584+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNTFZQjBqcmFycDUycVhYWEZaOFRGcW1GRV9JdHltYnNhSURteXhHMFktS0F4NzdVb1ZrSG1DUllYYmcxRFltT1RPQ0RORXpiRDYzNnd5bDlXaHI3RmV4c092ZWVIWlNvZXhLUFRveWVaMVpHYlVHdGItLUpWZ2J0Ml9qdjlDQndMOTRlNVBUbVV2QzVJaHFCcW1sVWVwaVE?oc=5",
-   "date": "Thu, 24 Dec 2026 12:39:01 GMT",
-   "vu_le": "2026-12-24T22:50:40.800584+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Generac Stock Surges 6.4% on US Grid Rule and AI Demand - Stocks Down Under",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PcVczdFp1RUItVVVZanQ0SndlMDNXZVpRZnh0X2p0TkljNmRiSlBfcWJFVlJOdHRjb0dMV2JOOVo3RUNNUjNxbG1pWUFXNnVsUDZEay02ZEtmeWxEcEVkYlc5NFRTR2JMM0dkMVZZU2QzSkZUMHJEcnFUUXN6dw?oc=5",
-   "date": "Thu, 24 Dec 2026 20:30:00 GMT",
-   "vu_le": "2026-12-24T22:50:40.800584+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Will Bitcoin Outperform Altcoins in 2026? Manifold Traders Split at 49% - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UTTNmb0Ixd3VhVXpRVDhhdTZOdl9NY29kUWFCZ0tTZHVQRng4RDE1QmRlbUJ0d1ZPNkxrWlg5SWRHUFF1SElFRUM3VlV5Q0VCaG5HMF9vZE5yclpyQmJTMnF6elRhbWI4a1Q4LS1hVXNnc3A5aFNr?oc=5",
-   "date": "Thu, 24 Dec 2026 18:18:31 GMT",
-   "vu_le": "2026-12-24T22:50:40.800584+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "L’action Anthropic dépasse les 2.000 milliards $ portée par ses agents IA - Investing.com France",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3VacXpRZVl1a18xN1hPMWg0TWw5cEU3bWxqN3RDWk5SaHBVWFVxUVJIYmhmUkZPd21aWF9qT1NjQ0xsNGhHZXNrOWlDNnItdmVkS0VpemVKeV8zdHlhMGpZaV80c1VJX3hYX0xwM0pydXIyM0kyMWFEY1ZiTDNxTnVRSFlFSVhtWDZ2aFZ4VlNsZy0yb2tCelhfSDJWcjNJUHc5Z2N3Mmw5OEpuY3JpbEpoVFI4dTlva3hqUDYtdUhzSGdB?oc=5",
-   "date": "Thu, 24 Dec 2026 16:32:00 GMT",
-   "vu_le": "2026-12-24T22:40:39.221248+00:00"
   }
  ],
  "erreurs": []

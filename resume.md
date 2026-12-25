@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46404.28 EUR, jour 0.84 %, mois -14.82 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46292.08 EUR, jour 0.59 %, mois -15.03 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama
+- [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail
+- [Rachats et fusions] TALCO signs $29.54m deal for 60% stake in Saudi aluminium extrusions firm - AL Circle
+- [Pays émergents] Four ways Nigeria outperformed African economies in 2026 - Business News Nigeria
+- [Crypto] Coinbase exploited for $80 million after attacker identifies bug at crypto exchange - CoinDesk
+- [Crypto] Bitcoin’s Biggest Crashes Ranked — How Long Did BTC Take to Recover? - Yahoo Finance
 - [Anthropic] Anthropic IPO Filing Shows Customers Paying Over $1M A Year Has Nearly Doubled Since April - Stocktwits
 - [Anthropic (FR)] Débrief Transatlantique : les mots de 2026 et ce qui nous attend en 2027 - Mon Carnet – de l'actualité numérique
 - [Chine et Asie] Xiaomi to Invest Nearly $100 Million in CALB as China’s EV Battery Race Intensifies - International Business Times
@@ -451,9 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] 2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Globe and Mail
 - [Banques centrales et taux] La BCE penche pour une pause dans son resserrement monétaire - Le Singulier
 - [Banques centrales et taux] Le dollar se dirige vers sa meilleure année depuis 2022, porté par les perspectives de taux de la Fed et les gains du yuan - Zonebourse Suisse
-- [Banques centrales et taux] Trump calme le jeu, l'inflation refroidit Wall Street avant Noël - Bourse Direct
-- [Banques centrales et taux] L’or se dirige vers une troisième baisse hebdomadaire consécutive, pénalisé par les anticipations de hausse des taux de la Fed - Zonebourse Suisse
-- [Petites valeurs en croissance] Realty Income (O) Stock Still Looks Undervalued Despite Its 21% Run - Simply Wall St
-- [Défense, énergie, matières premières] Magellan Aerospace Corporation (MAL.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] Christmas Rally Hands Bitcoin Back Its $50,000 - www.trendingtopics.eu
-- [Banques centrales et taux] L'indice des prix PCE conforte la perspective d'une hausse de taux -
+- [Banques centrales et taux] Tru
