@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46609.9 EUR, jour 1.28 %, mois -14.44 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46389.51 EUR, jour 0.8 %, mois -14.85 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - The Batesville Daily Guard
+- [Chine et Asie] Basic earnings per share (basic EPS) of XTX Technology Inc. – HKEX:6678 - TradingView
+- [Chine et Asie] Asian Stocks Mostly Higher on US-China Truce Extension; Taiwan Weighed Down by Semiconductor Export Curbs - BigGo Finance
+- [Chine et Asie] US Expands Chip Export Controls: Nvidia's Official China-HK Revenue Drops to 8%, H200 Shipments Halted - VOCO News
+- [Chine et Asie] Stock Market Today: Dow and Nasdaq edge up as US-China trade truce lifts shares - JournalArta
+- [Petites valeurs en croissance] FuelCell Energy (FCEL) Stock May Be 12% Undervalued On Cash Flow Recovery Hopes - Simply Wall St
+- [Petites valeurs en croissance] R R Kabel (NSEI:RRKABEL) Stock Trades At A Discount On Its 15% Slide - Simply Wall St
+- [Pays émergents] ETMarkets Smart Talk | Nifty target of 29,500: 5 factors that could drive India's next market rally, says - The Economic Times
 - [Marchés mondiaux] S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns - BeInCrypto
 - [Crypto] Bitcoin Has Never Done This Before. Could This Be the Biggest "Buy" Signal Ever? - The Motley Fool
 - [Défense, énergie, matières premières] NVIDIA Corporation (NVDA.MX) Stock Price, News, Quote & History - Yahoo! Finance Canada
@@ -449,14 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] AeroVironment, Inc. (AVAV) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada
 - [Chine et Asie] Shares advance on US-China trade truce extension and a rally by US stocks - The Globe and Mail
 - [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - The Globe and Mail
-- [Rachats et fusions] Organigram and Aurora shareholders approve $400 million merger with 94–95% majorities - MMJDaily
-- [Intelligence artificielle] Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail
-- [Marchés mondiaux] Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally - Yahoo Finance
-- [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - Audacy
-- [Résultats d'entreprises] IonQ (IONQ) Stock Looks Stretched As Revenue Guidance Gets Raised - Simply Wall St
-- [Petites valeurs en croissance] Firefly Aerospace (FLY) Stock May Be Overvalued Despite Lunar Camera News - Simply Wall St
-- [Petites valeurs en croissance] What Is Drawing Fresh Attention To Cisco Systems (CSCO)? - Simply Wall St
-- [Défense, énergie, matières premières] Leonardo DRS, Inc. (DRS) latest stock news and headlines - Yahoo Finance UK
-- [Crypto] Dogecoin price on Dec 24, 2026 at 7pm EST Crypto Prediction Market - Robinhood
-
-Sources indisponibles ce passage : 3 (exemple : actu Chin
+- [Rachats et fusions] Organigram and Aurora shareholders approve $400 million merger with 94–95% majorities - MMJDa

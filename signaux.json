@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T08:10:45.990301+00:00",
+ "mis_a_jour": "2026-12-25T08:20:49.798773+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46609.9,
+   "prix": 46389.51,
    "devise": "EUR",
-   "jour_pct": 1.28,
-   "mois_pct": -14.44,
-   "volume": 33.94397,
+   "jour_pct": 0.8,
+   "mois_pct": -14.85,
+   "volume": 34.22242189,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,62 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Shares advance on US-China trade truce extension and oil prices fall - The Batesville Daily Guard",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaHdLTFBydHRYY3N0dnZJcjlUaGZjZ2h2MHdZa09rdUdFNllzNURXU3JibUI0TC1aT0laN3BFazZHUWRSbHpZTGdEa1RKbWtSaVFIcGpMSUp3SFk4eVhyRHlzNThJSW92WWFXLUpGZkJXVjF6U0tfRnRLNlVuZHVSbnRxWE91dDBKUVExZ1QtbDVKVkRCbkpEaERtYW96VFhuaWpHdFByWjVDWnRDWXRrV0w3YktxTEJRay1ZMkFPMVJMd2hXWEpUaTR1Tm5BMDFzVmthcm9BdzB6eVZSeXZxWWgyMWlMbWdmUTJDb05TdWZCQjF5?oc=5",
+   "date": "Thu, 24 Dec 2026 09:22:22 GMT",
+   "vu_le": "2026-12-25T08:20:49.798773+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Basic earnings per share (basic EPS) of XTX Technology Inc. – HKEX:6678 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZXhBd2VYa2h4T1ZteDFZd2F3ZnZIQmt1ZWNfUUU4cG96MWxhOWlkNXpJZS0zRC1taXpMTFgyNHB4Vzl6VmdfMVdNX09YZWtkaGVIUkt5VkVHazVXejRseGR0azdTU0FVdFR3NUxXajA0MDdHQ1pmbHRUQmV5TEZCNEhodkFXcmtsbjY4X2dpb3EyNmdPYVdhTEpXZDdZSF9x?oc=5",
+   "date": "Thu, 24 Dec 2026 08:24:51 GMT",
+   "vu_le": "2026-12-25T08:20:49.798773+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian Stocks Mostly Higher on US-China Truce Extension; Taiwan Weighed Down by Semiconductor Export Curbs - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iUGJpV3NWVDhacXBhcjFpaTFLUnRaSXFjWkpodl9zcGNlMEVxWWx6Vmk1d1NFYlotVEZNemFqLTd2VjFFbE9KT05hTlNfdE5mSVRrZDdMMWUtekV3V0VoQnFlODlHUEtIX1l5ZFJhLVFVazVCQVE?oc=5",
+   "date": "Thu, 24 Dec 2026 19:34:40 GMT",
+   "vu_le": "2026-12-25T08:20:49.798773+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "US Expands Chip Export Controls: Nvidia's Official China-HK Revenue Drops to 8%, H200 Shipments Halted - VOCO News",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhUjN6R2pPY2xQS09SdWJDOXR6bjBpWUFTR0tiYWtnNUFJbDJRNndVaVFWWFQ1YkVVb2J2TjNiTHQ4VTd3c1dZdFRrWHRkX0cyMk9qN1J3MGdjUzd2alBkZ3BUY0R1dXdCcncxVlM4LVFQc3dLeTM4cTJGVQ?oc=5",
+   "date": "Thu, 24 Dec 2026 22:46:02 GMT",
+   "vu_le": "2026-12-25T08:20:49.798773+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Stock Market Today: Dow and Nasdaq edge up as US-China trade truce lifts shares - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMFFnNldybFhMYmNlX1RTUGp0SEFjcl9FYkZVM2NZbjdXeVNDSDVIdGp2MmlkNHFDSnRSZGFfMDZ1R1JpSGY4VjNKa2RSalh1OXFfdElHQjhjTUdpcjZGd1JzMlZVdG41YXZVSDVDcG9BVnNZUEk3bEF5c3BhTnpGOHBKcmNfNU1Ld0pRWFlvZC1DNmdDdDJERnhjZmhsbFZSdC1telhPUnRoWmwzQ0hLQ0x3aDFsa3Bo?oc=5",
+   "date": "Thu, 24 Dec 2026 21:16:49 GMT",
+   "vu_le": "2026-12-25T08:20:49.798773+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "FuelCell Energy (FCEL) Stock May Be 12% Undervalued On Cash Flow Recovery Hopes - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTFdTY2o2ZEs0NC1vcW4xZEpLYW10clVSV2gwcmRvNXVCejM2TU5ZN0dadnB1Y21PdVQ1azF6Tmw3eGlSQ0F1WERDZ3c5RUhrdVZjOUt0LWt4ZkNvWmsyWjBQS3FkcDh4RzJpM1JrQ1drb245MUl5NGtxREotaUNGZjhuN2NWMlllOHk1R3JuNFJmbU5Mb2k3bHp4c1RyX1FSbWFnRHl4MXo0MkhRRGwwU1pEWDFRNG5OamFERlF2cEl6RlZnN3h0Y3V2Nk1hRFZFdlJxeFdB0gHbAUFVX3lxTE1zb0ZvV2x2MzJfTy1RcVZTTHROVDN6cnE1blIyTWRabjFzT0c1Z3pDWHVBcjFRTm1HWFZZZzZGZzdpYTZlZUE4dUx6S3FKVFR4VTVyaTBUTC1uV2ozTUxkbnhULXVmeWxRMUQwUGFPVlhwLWMzNWFpbmhTZVF1MGtzOG1Ba1FXT25HQ1F1NFJ6WVpyREtEQ0tyc25XMlY1MGNyU1dXNlBVa2EwLWlBSGNnUmZtZVM4MkgwTTROYmplTVpNLVVwNjdoRWRFdXBWdzNCT3ladDdUSFBsYw?oc=5",
+   "date": "Fri, 25 Dec 2026 08:09:13 GMT",
+   "vu_le": "2026-12-25T08:20:49.798773+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "R R Kabel (NSEI:RRKABEL) Stock Trades At A Discount On Its 15% Slide - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQem5jSGdRVVhWaHZtbGlobEpqSEw3bTdDZTdxakdnVkw3Zy1ucnhUR3djenRoSnc1VEtlTTlvYTZwTnJDbXZFVlM0MFJIajdhZWxXV3JWTjJya1d2TFVqcFBsMDBvVnE5TDBUUHdlLUhIRVV2Z3hGcGs3ajFkV3hQUDRZSWJLQWh4ZUdEbjBsOXUyOUw2MHB0TXhkUTJ1X3hiM00xR2lSRng4YXRLMVNEUS1SUmdFWEdWNFR6SEZBdmFHeFdsTzFnSWRXRUhQV3pERE5wR2JFa9IB3AFBVV95cUxPUXFBUVVwS2RmZEp0LUlKdC1NeS1tSDZIY1lLMzZ6eVdBVW9sOGVGSk5sQmFpa3EwNWNKNnVJT2ZaTFdWUnA0WWdWWjhUUW5WeEtiYmV1M3Q0emhYRFlGeVVnajN5R01tVVp1TG43alBJMUx4WlBjNDByMXkzYXN4c196NlpsZW0wQU1NVkttdDl2d0VGNkc4eVlSeVd3OHljb0FfUk5vaURvSE5iWUJKSmhnUVZuOFotTGlCblRzMjA4X0JoSVM1cUZwMEZVZk9WMVVvSGM2ZmdZdzRv?oc=5",
+   "date": "Fri, 25 Dec 2026 08:09:47 GMT",
+   "vu_le": "2026-12-25T08:20:49.798773+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "ETMarkets Smart Talk | Nifty target of 29,500: 5 factors that could drive India's next market rally, says - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNc1NWOFhIOEh4bzI0c3M0Y2RLU1R3czhNUTdPYllTVlhwZ1kzQ20tb1g0VlBqWDM5Q1pGdXQ4b3NMLUE2aUhmNXRnVF9fYWZIQnZfajBfTzdDU09ISTMxeTdoVy0zVzZkWnhGMnQ3RUszaFVTNjBJYmozb1NBSlUzOTF2aF9YZnhFRTY3Mk83UG1xMWlJRk9abEtoQlp2QzZOMDd0NFNEMnZPdUZPSGpLSm9oTzJ4Zk9FVThDcUNBVllnSS1BRTNTdW9RbmZzbkNqMHE3cW9vcEEyRWpQRW9taFJSNVQ4WnF3TVF1azhyYVlWV0YxalhiUk9BRFlYWTF0QmJnYndZWmRyU0VYc1hUQXJ5bUpFd9IBmwJBVV95cUxOU2VyM2J0SkxoME5mT3F4Ry1FRF9MQTEyNEZIYVZ3aUNpUHhKeVJnYTVBSDZLNlU3RjB0T3ZlTk01NTJKT1BFVTNySTRTdVF6eXVoSTBHZTlERFo1aWNBRFA2MjFrVTBGVG9HdXJtQ0hiZGdWUmRuM3JZenVKYjU2d0dRMF9IUW1rX1U4akVJcEM0UzRyZFhHWkhJS0J1M1kzUU9RX0V3MjdIUGI1OXBkNWxYTlctUkQ4dUNOOGtudUpoYTRaZ0dLdmc0ODZGbmhuTnhTRHMyMEM1Y1Q0Tno5Y2w2TXpjdTVXejJpSUZBRWtxUGEzOWdJRXBndlVhWVlWd2xmdGFXWXROTTB2ZDFRbFFkRW9KT2hnbVJZ?oc=5",
+   "date": "Fri, 25 Dec 2026 08:14:47 GMT",
+   "vu_le": "2026-12-25T08:20:49.798773+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns - BeInCrypto",
    "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfQUpTdko2YVk3anE2QkZiT2ROejJ4Wmg5Qzl1T3VrYWx4RmZzTXNBcDByUnNBUVpRNDlhS01mRnlRdGhLcjVMXzRTRGNKakpvQThyeUlCNkFMVzdNdkxwdi11NA?oc=5",
@@ -6369,67 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNmUtemhvbzZXb2ZFQ1AycjdoVzlUVXdjU3V2cWpldG5WaFJqSG04MGZabXlRQVpQVWVYY0NLbWFpbXBYMlFabzM2WlFlN2x1MzdzbXBMZ1JWTmlDdmhWTTl4aENLMlZ0OGRRTzFoRTNGa0JCemZ5RkJRYjU5RTVwT2JkMHptRGd1S090ZmJlTVJaN1hpM19uUW1WX21EUQ?oc=5",
    "date": "Wed, 23 Dec 2026 21:05:02 GMT",
    "vu_le": "2026-12-24T16:00:40.120047+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L'inflation aux États-Unis reste élevée, les rendements obligataires dépassent les 5 % dans un contexte de perspectives de hausse des taux d'intérêt de la Fed. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQnBoRmhBVjBsSzFlMDdTRXlxWnUxZXhWdXU3TTFkMzNCU1ZiZlJCekNxY05fUW9WYlJsZldyRmlkN3lhdHEySm92Wm94ZDZoLXYxVUVaTEY4SU9aUEU2dm5xeDYxUWp4TUxZb2c0bFJSc2VzeE5GWXZGaVJ3LVNWRElFelJLSTE4eEdYYm5qT3ZuRko0Rmp3UExjNGNmb0lwa0luNXg0UXZHMjFR?oc=5",
-   "date": "Thu, 24 Dec 2026 01:35:32 GMT",
-   "vu_le": "2026-12-24T15:50:38.726271+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Santa Rally remains on track as China trade truce boosts stocks globally - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS180Z0RwaWlmTTEtZFFWVk91c09TWFVPZmlERUdnSFFLT1phajhFVFVuSzV0SXVjOWp2Y0JuckphaHJXbExDYTZrWDB1TzdHbHc1OWtnN0pNZjBiZWFqak9GSkJzTXJnZS0wY2tCakh6NUM1Ql9xMVoxd3FfMmM2cUcycnFxM3M?oc=5",
-   "date": "Thu, 24 Dec 2026 10:57:58 GMT",
-   "vu_le": "2026-12-24T15:40:52.780692+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Chasing the Santa Claus Rally: Wall Street, Tech Leaders, and Asia Amid Sticky Inflation and Truce - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmxlNjVucTBlX19ZSm12aHZ3WkFzekFvYUd4N3ltTThXdDRaR3BtQmY0cF80QjJfbUZKTzNHa2x2RWItcm5Qc3FVckNWZ3poTHBCb25XRHBLZWtZbnhSWWNxaTZWYVFhQVp2ZHh2dTBuYS1PaHZMZW9TSUFXSGZsUjVvWUMybl95Rkx5UDJSdm1XNm12RFNnY3hhUERyT2xWdnh4bFRzSi1pMVRpdC1OVzBB?oc=5",
-   "date": "Thu, 24 Dec 2026 13:18:51 GMT",
-   "vu_le": "2026-12-24T15:40:52.780692+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Brad Gerstner Buys Nvidia, CoreWeave as AI Chip Rents Fall - NVIDIA (NASDAQ:NVDA) - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOXdoQUxHNE82QkFCZjhkbExRVHB0RmI4TllUcmVyM21mWWdMYjUyeENnT1otMFlPc3piU3JRZllyS1FRTUE4WGhFN3MtbGlBTy1OZWlfeVU1UkNKelVoYWN0elAtWkZ6N1FNUXRQWkx4RlExY2p1MDNabzhYOWh3ek8yR3c2UzM1eGszcDY1WmxzZWF1Q2lFREJRTjc1VWYwSXB1NS1n?oc=5",
-   "date": "Thu, 24 Dec 2026 15:27:11 GMT",
-   "vu_le": "2026-12-24T15:40:52.780692+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "DoorDash risks a $1.25bn fee as US digs into its Instacart deal - The Next Web",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ3F4N19PQ2dHTHdaWVZLYUktWW9TNE9FZ3ZiTHlLUnZoSkNab1RiR3VVaXg0OFNtMVVDUFJnQ29sVEFfc1ZpcWQxbHl1RHpPS1V0eFpZMk50VndidzlaeW9wT0c3WXFSbDVOWkV2M2NZQS0xUmMtaTV1MGx0d19zV0plTWNrSzN6X0xz?oc=5",
-   "date": "Thu, 24 Dec 2026 15:35:19 GMT",
-   "vu_le": "2026-12-24T15:40:52.780692+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Altria consortium extends Imperial takeover deadline - grafa.com",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVJHSmJvR1BWT0pzZ2VxX2VIVTA3d1pmdEU2aEJNZmx6UzFsMkw0WU4wN1BXOUtjZ0xwMm0wcVpraE1fdGFlM2NSLVlZZmMwa0tFazlfeFk4ZzdLcWczcnRrQ2xkUVR5d0pMTUNoYzBnbTFPMGEtYTlnVDJFeWtlLXp3Mmc5UmhBYmVXU1lqTzNiT1RxMHpxQ3dn?oc=5",
-   "date": "Thu, 24 Dec 2026 13:16:52 GMT",
-   "vu_le": "2026-12-24T15:40:52.780692+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Opendoor (OPEN) Stock Looks Undervalued Even With Market Caution - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVG9fSzhMd1RvaE9uTmNwOWVDY3dFY1M3VGF0X3NyOVpkVlNQcFBRRnV5TUlHUlJ6ckpMTV9POGNHckJDNko4SGx2WkJuT1IzZnFfbW81MTAtNDU4WVpCNEZRUG1OeHBjcVA2QXg1QXZOWV9rV29nTl9adUQxMVkwamJuR0VtX0g1YnNkRXZ6S3FOZnhCTkFXMjFxT0tuRERCS19DLTdWVzJsUEZhU185dFZNejRhVnJOTzFmSlRzNEdhazB4aUo4cTRwaFpxSDVvb2hnb2lqRnNwQ3Z2cV9MUHFiOHN5QnpLS3o4ekp5ZjBzVE5mY3Z5Z293VTBUQ0HSAYQCQVVfeXFMTXJ5TG9JRGozc0V6TERkdWkxSmtSTG9na1pxaXNQQlJ2bFB0Qzk1UTh6cy1ZVVdtREk1WHNuSlBqY2lSd2M4a0FZaFRSUURxQmxmNkJwdmJITkExNzBvYXZtRkVvaVcxNkNJck9ncGcyUXoxVFFHY2Y3dVpIUjgybHNOcndsaDhMSjVLSjNUY2N1Y1YzV0VFb3VFczhwcmhFd3hIYTdlcU5DaU5EeUZVYlAzX05PdWV6Uy1MaW56LVZDT2lnUFVkLTJFN0MzZ0FuYlRYS25nTXBKT2NnN3l4SW5MY3VaMGp1aHpPU3VuZ2NiSHVGd3lLTHdHaVNkVU9RdHVTMUg?oc=5",
-   "date": "Thu, 24 Dec 2026 15:12:19 GMT",
-   "vu_le": "2026-12-24T15:40:52.780692+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Sensex Today Tanks 786 Points | Nifty Below 25,300 | 2 Reasons Why Indian Share Markets Are Falling - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaVpqR1c1LVZZUFV1WE9RS1k4ZUh5cmZHdmxld2Q3SGdNbDRoaUZXeVZzckVUSDR6MFhWcmtTUW12bDBJVUpWUElQTWpPcHFNU09FTHVnTnFESkdZLUxpdkJLRGg3MEUtc1hGbHBNamN0REJPekgzRmxDbFFKc0l2Y2Z2Z1BGYTVtZ2pReVRpblBwY0FlZ0pma1VnYTBCX1FNcmg2b3ZUckM1RTB3QVBEcDdYWGlBajl6MjBBLVljbGNHVUE0cldiVzFlZ0NCT3ZRNkdYX2RYTHltRk1CNHZWREJrQzFVeHRLekMtbWhn?oc=5",
-   "date": "Thu, 24 Dec 2026 11:25:27 GMT",
-   "vu_le": "2026-12-24T15:40:52.780692+00:00"
   }
  ],
- "erreurs": [
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
