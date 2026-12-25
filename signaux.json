@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T17:30:41.295767+00:00",
+ "mis_a_jour": "2026-12-25T17:40:39.336936+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46205.79,
+   "prix": 46176.31,
    "devise": "EUR",
-   "jour_pct": 0.41,
-   "mois_pct": -15.18,
-   "volume": 94.79810917,
+   "jour_pct": 0.34,
+   "mois_pct": -15.24,
+   "volume": 94.93713407,
    "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,76 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Une banque doit 8 400 euros à une retraitée piégée par de faux placements - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVVIyLXZrN25yYmJMVmJQOXJIeFdUZ2dpdDFwUWY3NTlhZVVJSFJvOGdKX18weGU5dWZUMEV1TTYySzFJcTJrR3F1am1pMTVjbEMwcXJZc18wMXNqOXgxZ2Y5d1B2Z083R3pKWnNXSV8yYkhEamd6SDRIbkZGMVF3ZU9DM09JX3REYU9oczZUU2M1LWtQLTJ0RVE0NjQxY0huS2t6YThiQXdIdmxiMEpjM0tkWDE?oc=5",
+   "date": "Fri, 25 Dec 2026 13:41:14 GMT",
+   "vu_le": "2026-12-25T17:40:39.336936+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street rises as Santa rally period begins, while chip stocks fall - Chosunbiz",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNkxFcXAzdnNfZEtESjRwRlQyZHRURWlPNWZyZmsyM2VIRFNtQ0ZlZE1VSXBsakZHQ3NfUWVhdjgxQjBmREctSzFmMldITkdtaUhyV2pWdTJPNUdTN25tajVsYklvNC1BNXp1ZnZDeW5tRmYtcHcyTERqNzFyWFNtX09uSGozZzQ40gGcAUFVX3lxTFB2S0doOXlwVVdsTWdkazdEYmROOFBOamU0Y1lDazhJQnBsQjBhLVU4WVpFdGtwTWhXSVFIR09QaGMtN3AzR1VCY09oN1J6OVpxeGZzUjZJTE1ETDVnX0VvS1NhU0cxOF9zLWtMYTBjUkZkdXZVR3hZWkxRNVBTRTN2Y0hKZk9US2FYelRTNlJ0bV8zNWJ2OTl6SDhkVQ?oc=5",
+   "date": "Thu, 24 Dec 2026 22:28:00 GMT",
+   "vu_le": "2026-12-25T17:40:39.336936+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "SPX: S&P 500 Chases Record High as Christmas Rally Gains Steam. Can Santa Deliver? - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOFpSb0pjSk5mZnI1YUdDazlNM2NkLW1JZkRjUGp0MFpSVE1xX3c2NXZVVVRZbHJmTnVsWW9SSVF6bnpEbFF3YmtJdHZpTjU1YXVaSkx3dXJQZ2JQbGota1I3eE42ckpmOFRPb2xheE5lTVk2UUJ0OWtyZ05uWlVKNVNyTC0xcmkyU2dfdWxtcXRuR2xvZllLdWxEeG16QmQxa1FKczRaWndZZ2ZlSUYtRG8xNFEydUhTUjBsZElIZk51ckVWdGNNeElFaHg4WGg4OHQ5QTJmYng?oc=5",
+   "date": "Fri, 25 Dec 2026 09:01:56 GMT",
+   "vu_le": "2026-12-25T17:40:39.336936+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "How to Play Nvidia Stock as Jensen Huang Unveils a Major New Business Model for Its AI Chips - Barchart.com",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWUtvTnR3V0ItdnQ4TDBDUlJ1SWRlNUFmS01sSnNxNUpMb01zTlZORjRERWhBQ3Jqem5JakRFRjhGMUVXcVExMV9jOWR0aEQ1bF9IU2E5d0JVN3FpUVN1WkRfaVdJNWtiNlZlVHI5N2pScHRvQW5wRngwQm8weGNjMTNjRFRvOUF2S0xkMjNQd0E4RkNaMG0zTUU2RWtJWGpqanRvQlZmNzZ3YWdwWFVpR284RVhwNTJraUZNaXJFSktvY1lNY3JYQnFZR1paekwtZmc?oc=5",
+   "date": "Fri, 25 Dec 2026 16:30:03 GMT",
+   "vu_le": "2026-12-25T17:40:39.336936+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Healthcare IT M&A Shifted from Software Ownership to Operating Capabilities in 2026, Black Book Finds - Digital Journal",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0hJS0lnNXFoRmxuNlU3ZGVKYjRPOGNoeWNVUFdYUVpScXlsQV9Qa2c3OHZITWE2a0tXMDROSEt4RmI4bmxqSVk2bGxsSERZWjdrQk9fWlVkWS1SXzQ5ZHNPY1FxU21wTnFzYktReW9LSmNma0dsQThqWldMSENCSVN0eVk5NFdibzh6WjNFa25qalRCUFNwQWhrZHhxektKdUN1VjBsOVRiMV9OUDBWc0pR?oc=5",
+   "date": "Fri, 25 Dec 2026 11:53:03 GMT",
+   "vu_le": "2026-12-25T17:40:39.336936+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "MTA let no-bid bus camera deal balloon from $20M to $302M: watchdog - New York Post",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZ3Q5U0Q3ODBlWW11YXIwVG0tMVRUNF9rRVRxai1DUGlrUlU0QWdaQUJGNmtzUkxjc3hiZjBmVVQ3REcwSUllOE1IOXAwSkRvT0d6QjEzdUNycV9NM09WS0xnUDU5TkVNSHRVTUZwM2FNSWNuek1uODQtZFdBLWUwNE1ySkJWMUNnRjI2MzM2SEI3NGdzUjVDTUVvLUFYbS1IRmdpRW9lREJWWVUyTkpZZy03Y3N3NzRfSDZoZXNZMnNjM2VLR1dIWjVMUllZRlRtZXREZWtFVVRkazQ?oc=5",
+   "date": "Thu, 24 Dec 2026 22:22:00 GMT",
+   "vu_le": "2026-12-25T17:40:39.336936+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "AIMCo, CCMP sell BGIS to NYC-based Veritas - RENX",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZOTNHejhfOFEtRUp4OWlMYXJtT3Yyem4xMWlxcVpmdV85OE9rOVM0WDVaeU9OQ2VCMWlQeGNYUTFSb1E1dm5za0hfTFgtaV8zSkxObm1Ra2taU1VHUV96NGtMbWRrNGZvckFEUmUyTE1Vdw?oc=5",
+   "date": "Fri, 25 Dec 2026 08:04:30 GMT",
+   "vu_le": "2026-12-25T17:40:39.336936+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Beyond Obesity: How Eli Lilly’s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbU8waEQybGh0YTNNMnd4d0dQeVU5NFgzSFVZc21KOE85NnJYcFBzSndnWUdYOFFkS1d2N1I3ZVN1MnFqREVlSUpuTGg0QV9XeGg0UE04NjFPQ3ZXNzlNcVU1dTBpSzBfck42WG9YZDFPa1FoZVdtbkhGXzFYb3JUVGpkNEJpdm5JQVF4V1IySU9IM2FYblEyeHNScDRtY0hzXzB6SXY0MlNUdTNNaUI4Mk12VzktenNzZXA2T1VuZlBMd2lINHNLdVFkN1hxRFNIX0xOS0lISkk0a055b3E5WEl2WQ?oc=5",
+   "date": "Thu, 24 Dec 2026 18:03:19 GMT",
+   "vu_le": "2026-12-25T17:40:39.336936+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "With 72 deals, EY becomes India’s busiest M&A advisor - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWHBwTWpaNmh1TVVLbnltU1I5UVF6SEJDeTQ1T1M5dlJCWW5jM0g2S1ZZYzQyZXg3bkRUd1Z6aWVRUk5nLXhsMVByQWw0bEY2MUc3S3p6WDJFY29yUnZMV0NMMEhPU214bEY5eFJyV0tBcVZOWlpsNHRUWmNsZHJmckY1TjFGeTE2am56Y0V3QmRacXlQM1B4M3hSQm96aDRZT0lsVUR6ONIBrgFBVV95cUxQUGtzRko3X3ZCNlZvSi1SeXlFdk9memZSQWdSemJ3SHhfckRZMUhSZlZIS0tBRlM3cjJhbkp6OVFBMl9yaU5iNkltX0FYWnROUFRoemU3N0tnS3RrWUN5QnlMRjRNa3FuMmV1LUM4b3hiVFNxRjNMWmE0UjhaLTljNldEek1PSmdUeFhteDdDZ2tjbmU3SDVOdkdZejlTTHQ3WVNKaWFTZlFJNkFpYlE?oc=5",
+   "date": "Fri, 25 Dec 2026 01:32:20 GMT",
+   "vu_le": "2026-12-25T17:40:39.336936+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin Price Prediction: How High Could DOGE Go in 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNajhwdFM2eTlROGd5NXV2b2JJTk5fNVhPVzBDUWpPVjBsTGVoTkt3OUZNTDd0R2V2TFFkVkhfVTEtVG5wMHdZamktN3JMX3A4emdyRERNQ3NsMEt5Qy1yNXZtelM3RDF6Ml9uc0k0alJOZmpfeFMwUFdwQTg0MmQ1RDR5Z0VMNUpzWFVHclRMZENoejMwU1IxdXhOU0ROay1EZzRHVldQYzdCQTVwbk1zU0tidVk4Tkd3U1E0Nk1nMFk3cy1XX0YyTXk5STJ6bE01alZCeURHXzVna1kwQ1h5WnY4RC0?oc=5",
+   "date": "Fri, 25 Dec 2026 16:37:00 GMT",
+   "vu_le": "2026-12-25T17:40:39.336936+00:00"
+  },
+  {
    "sujet": "Défense, énergie, matières premières",
    "titre": "Top Defense Stocks To Consider - December 25th - MarketBeat",
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNXzQzTzZCZm1id0JwdkRLRmtfSkJzckJBUEc5Q2E2b0ZhV3RBa2ZUMlJZWm1VYVZURF9GTDlSMFJ1cWNodTZiYVY4RkhCT3pMU2o2dGRrVThoaFRmQi1oWEItd3lRb0RfNG9vRm8xc0J2NVZ5QlpkSmhNNDFISnQ2M1EwVlNyNHFzdmZyM0t3Q09vQjQ2Nm9GaEU3ODNqM0Jla0JFMXBR?oc=5",
@@ -6355,76 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeVVab1JxWnFfbENXM2NqYktGbUNFWkFIa3Z5SkR4cDFYc01zRnczM082LXF6MnhWa2RvZXFGeG5iemZMTmlPbGdjcWlma29FVDVMN251LVBjc1VleUVjd251TmtXWnVMTy1iUmp2cUtBLUwwTWVMY3lDZTFjNEZBdW1NX2h4cjhRdmhyVDdmSElvWHJ1clhnNg?oc=5",
    "date": "Thu, 24 Dec 2026 14:15:00 GMT",
    "vu_le": "2026-12-25T05:40:39.324531+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China stocks slip to near 1-1/2-year low despite US trade truce extension - Business Recorder",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CZllGMnR6UVVNZEhZNDRlYmZGUjk1M3hRWG9uMzV3R0t3aVFvQXBYeFdSNDZDWHZJMW9vLWJqVVFTNkZzSTUwNWJ3bjRXVXpMMktaaVln0gFWQVVfeXFMTkJmWUYydHpRVU1kSFk0NGViZkZSOTUzeFFYb24zNXdHS3dpUW9BcFh4V1I0NkNYdkkxb28tYmpVUVM2RnNJNTA1YnduNFdVekwyS1ppWWc?oc=5",
-   "date": "Thu, 24 Dec 2026 05:39:28 GMT",
-   "vu_le": "2026-12-25T05:30:49.849578+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Cenovus Energy (TSX:CVE) Stock Still Looks Cheap Against Current Earnings - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbDNNc1NUUXFYOXc5YWItbF9xNDBUMlBsaFM2U0dBNlE0bnlIQ21FaU9KYThsaTRjVWlHTTN0SDhWLW9WckpiODlfc0cwemlBSV94enpTVVBkd19LOUZkVC1nS1VtN2dSZTRwTnBIbmctZnNoVUhSN2FxdHlGbWxVZjhrdU9ZZUZDMzRpclZGYXM2OTZnU2N0Q1VWdGREbklPRl9uZ2RTTk5nRnNRVkt1ZEdaOWQ2RUVRX3EzbGl2YW1mTFNuNEtHUnc1cE5GblnSAdQBQVVfeXFMTjVVYmNILUdUX1QwelAxN1h5OUw3WEFnRnF3TnpQVlBKc0ppUS0xeGdKNkUyX1J5WDR3YlNBSVlkTXh1TjlpQzBHYy02M2h2cFBIa0wxZEFYNVIxQ28wRk5OTzFHOGR1OHhJUFZFNURfSlFhX0g4M0NCaG9Zb0RhZUZzaTdkZzZQTWwtaURuRFFFVkpJMVZVRm45VHh6dTdFNlkzVXVBUmpiei1nVkFlLUdOZGJQaDR4RUdSUm9rR0M4MjRFakRTYzMxMDk5ZW9EWW53clc?oc=5",
-   "date": "Fri, 25 Dec 2026 05:11:45 GMT",
-   "vu_le": "2026-12-25T05:30:49.849578+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Wall Street Eyes Santa Rally As Taiwan Stocks Lag Behind South Korea, Japan And China - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcE53Y3RqeVpVT1VtaVQweGdrTzBRQ3IzbFVKdUhyNTFMMVNoa3ZqMnNFM3Jzbkwzakc5Q0QwcUJLNjJ0SFNGMW9zOEktYmt5MGpDNk92Sl9oOVk1QUxJU3VOSFpQWExjOG5oUFBwM3kxYWpoMGVkcG9UUklsV2YwcjdxSTFFbzRtcUZwRDBySHJtUjY5NDhhM3JEN3I1bkdhejRTVlM2a3UzY0ZfNTF2V1FfcEx0QW5rT0xJYXROWlh2TjVBUzhYRTU4ZDRRYUJNenBNSVFJNGRyQXZS?oc=5",
-   "date": "Thu, 24 Dec 2026 07:16:10 GMT",
-   "vu_le": "2026-12-25T05:20:43.370894+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Cheer for HK, mainland markets after truce extension - 香港電台",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWE85X0ZuV0RHczFXNEoyVXNzYVNCNUlPME9wZTNhYVVrU3lPUFgxdGE4ck9VbFhuSFJyQm9xTXNHV1VTeVM1eU1FWnlaLVB4bzd0LTk0NWpsMy14RG0tU0hOLUMwWHpqOHVXUS1FNFpQMHJ0dEFHd21SMWk1WGxqSUxhYUlyVkFkWE1IWWxxZ3ljaUVEU3ozdVZIaUVVbGxZR0pn?oc=5",
-   "date": "Thu, 24 Dec 2026 08:57:00 GMT",
-   "vu_le": "2026-12-25T05:20:43.370894+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian stocks rise as US-China trade truce extends to July 2027 - Azat TV",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kQ29idjk4UU9naTZLc0loR3Q0OFRtVzJNalZQOUVVWTlmeDFLSWtlNlExbnk4QXRITFNETkE4cWYtSVA0WVhDRFFyLXpvalAzbUxlNEREY242ZzNfZG0yczl4XzVieUVERm43WFQ3Vk9uUQ?oc=5",
-   "date": "Thu, 24 Dec 2026 11:45:00 GMT",
-   "vu_le": "2026-12-25T05:20:43.370894+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Learn Why The Bull Case For ONEOK Stock Could Change Following Credit Rating Upgrades - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGlya3RPWHlqakduX20yU0gxbkFPejNUSXBHTTIweEFwVE5YUFJZNi1wVzd2VU16NW1XNURUTDB6UEFEeE14LWFITjFiU3kyQkh4WG5nOGdCUkZHLWt0YU13aV9vUlhQQ04tcEZadjFTLXdzS00tRm9DR1ZwN0ZTMzVUNFFVM0d5OGdpNkxfd1ljZnhaeHhXWTVFbDYweHdJN0NPWld4NEp4dHJpdzhnU1BSSnNWZWlkYTMwWWxB0gHDAUFVX3lxTE1NMllUWUpoRmtGQVNzQ1lOcVZXU2FXMFViQmR6VEVVQzdhOVBreVhuMHpKNF9lb0stdlFBa3RUaHFrcm9KWlQ3MHdtNlVtRi1sQ1ZHMFFjdTNSOHRqZ0FIQ19PQW9oNTFMeGNhcnF0b1Qyc2t2QUZMUEo5MGY0VHNLc2Vlc21Qc2l0MnJZbDJleE1KZF9zTXZVZHNjTEtkdGxyRExoY0lHUHRmX1dqRnRMVHI5ZTh3NnpJSUhuX1JzN3ozVQ?oc=5",
-   "date": "Fri, 25 Dec 2026 05:12:22 GMT",
-   "vu_le": "2026-12-25T05:20:43.370894+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Smashes Record as Wall Street Support Grows - GuruFocus",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOandER3U0WkR6dEN3MFpOajdCYk9tbjF4aDNMRUM1SVJueHNkVTVxal9VRlE0WWN2SjNmdldNWW44VmlIa0hWT2hOZU10R2ZuVU9sUGpPd0RuQ05GeVhVOWlNMnBLUGMyN3FzQkdKOXFEcktNQXo0bE5lVmY4STR2VXZuSWo2UTRjemQ0b2FLaHVQekgtTXppTEdjRXFsUmc?oc=5",
-   "date": "Fri, 25 Dec 2026 01:30:00 GMT",
-   "vu_le": "2026-12-25T05:10:40.275593+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Shares advance on US-China trade truce extension and oil prices fall - The Herald Journal",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUjNaSy1ZeFZ4cGFJcGJkT2hWcFZlZnZqc0JsS2VjWlRxRXFBQ2lxVnlMUV9NSWFqOU9jS2lIeDFWMTVOQmJESUlKUzF6OXhuNWkwQk44cG1vd1o5OEZuNVdQQkxVUmVNT0h5cS0wZUJSYWZhemFDcWlvcXpWZ19PVlBadXZqZ2pyM1RTM0hQX0R6YmtEbkVmaGJuei1zWWNScnNtX0ttQU40ZHlxbmdIRTExZVdpX2I2R19fRE9abHlkb256dGp1SjI2ZUFFU3IwMjZjNGI2VkltVmp6Q0c1RkhSRFMwbDhELWww?oc=5",
-   "date": "Thu, 24 Dec 2026 09:22:22 GMT",
-   "vu_le": "2026-12-25T05:10:40.275593+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Shares advance on US-China trade truce extension and a rally by US stocks - The Killeen Daily Herald",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYWxULUJMTEJNVF82STFiOUNLakx2R1lDREdnVllhVVpwMWNWV3FvYVUwTnhVZmpFVWl2VV9KX0dxZVB2YlUza0lCdnFyTlVNSWV0NnBESVRjNmVtMTZVbGsyVHJxd1R5aDlBWTBEVklFWXRybU9HTjNqMjVQbGNTV0RuTUtzaXRzSm1tNDdwdUJFZnRjSHVhQ2hERjJYaDA4UWRZeW1sSnFqS3ZaaFlsQzNUUDYwOTEtYVRVb0dpb0tsZHZ5cWFiWkhNSVhzMWVlbVRmQml5VjZ2bFhKQi1PSTlwSmVhQkRWVEE?oc=5",
-   "date": "Thu, 24 Dec 2026 08:16:26 GMT",
-   "vu_le": "2026-12-25T05:10:40.275593+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong stocks close higher - 巴士的報",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbElUYVBxVXdSbTRoNXFJcHg2NDVPSndCbTlFX0FxOTZIMHNTQ1FPSndEOEIwTk5rM3pfTzhjZmJOcmpzREUyWEppZmRaU29oekJFc2tTeGR6ZG1zcU1URVQtazhOQWtmdnlXdk93S1A5eVB5ODFwVWNIQ0xMZ2NFelYtRXNvc3NNQmVrRQ?oc=5",
-   "date": "Thu, 24 Dec 2026 13:45:00 GMT",
-   "vu_le": "2026-12-25T05:10:40.275593+00:00"
   }
  ],
  "erreurs": []

@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46205.79 EUR, jour 0.41 %, mois -15.18 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46176.31 EUR, jour 0.34 %, mois -15.24 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,16 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Une banque doit 8 400 euros à une retraitée piégée par de faux placements - Mediaterranee
+- [Marchés mondiaux] Wall Street rises as Santa rally period begins, while chip stocks fall - Chosunbiz
+- [Marchés mondiaux] SPX: S&P 500 Chases Record High as Christmas Rally Gains Steam. Can Santa Deliver? - TradingView
+- [Intelligence artificielle] How to Play Nvidia Stock as Jensen Huang Unveils a Major New Business Model for Its AI Chips - Barchart.com
+- [Rachats et fusions] Healthcare IT M&A Shifted from Software Ownership to Operating Capabilities in 2026, Black Book Finds - Digital Journal
+- [Rachats et fusions] MTA let no-bid bus camera deal balloon from $20M to $302M: watchdog - New York Post
+- [Rachats et fusions] AIMCo, CCMP sell BGIS to NYC-based Veritas - RENX
+- [Rachats et fusions] Beyond Obesity: How Eli Lilly’s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline - TradingView
+- [Rachats et fusions] With 72 deals, EY becomes India’s busiest M&A advisor - The Financial Express
+- [Crypto] Dogecoin Price Prediction: How High Could DOGE Go in 2027? - 24/7 Wall St.
 - [Défense, énergie, matières premières] Top Defense Stocks To Consider - December 25th - MarketBeat
 - [Marchés mondiaux] Does GH Research (GHRS) Have the Potential to Rally 123.11% as Wall Street Analysts Expect? - Yahoo Finance
 - [Bourse de Paris et Europe] Trump : une loi américaine menace les appellations européennes protégées - Le Revenu
@@ -446,14 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Crypto’s Worst Year Ever: Hacks, Scandals, and Bitcoin’s Crash - Gizmodo
 - [Anthropic (FR)] Anthropic : des agents IA capables de contourner la surveillance humaine - Le Revenu
 - [Bourse de Paris et Europe] Wall Street ouvre en hausse avant Noël - Bourse Direct
-- [Banques centrales et taux] Le dollar américain est en voie de réaliser sa plus forte hausse annuelle depuis 2022. - Vietnam.vn
-- [Rachats et fusions] XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit - StreetInsider
-- [Rachats et fusions] A series of billion-dollar deals are shaking up Hollywood. - Vietnam.vn
-- [Pays émergents] Indian Stock Market Declines as Global Rate Fears Intensify - Multibagg AI
-- [Crypto] Dogecoin price on Dec 25, 2026 at 8am EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin’s Biggest Mystery: Could Satoshi Nakamoto’s $50 Billion Fortune Wake Up in 2027? Blockstream CEO Adam Back It Might - Yahoo Finance
-- [Marchés mondiaux] Wall Street Splits on 2027 Stocks: AI Rally vs. Tightening Slump - Seoul Economic Daily
-- [Bourse de Paris et Europe] Bourses asiatiques : une séance calme et contrastée pour Noël 2026 - Le Revenu
-- [Petites valeurs en croissance] Oracle (ORCL) Stock Still Looks Reasonable Despite Its 46% Five Year Run - Simply Wall St
-- [Crypto] Bitcoin Is Down for 2026. Is It a Buy for 2027? - Yahoo Finance
-- [Crypto] The state is bringing cryp
+- [Banques central
