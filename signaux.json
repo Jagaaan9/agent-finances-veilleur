@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T11:50:40.434652+00:00",
+ "mis_a_jour": "2026-12-25T12:00:40.053115+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47047.49,
+   "prix": 47056.32,
    "devise": "EUR",
-   "jour_pct": 2.23,
-   "mois_pct": -13.64,
-   "volume": 76.61819944,
-   "volume_relatif": 0.36,
+   "jour_pct": 2.25,
+   "mois_pct": -13.62,
+   "volume": 77.44557085,
+   "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtfU083NDA4SFYtUGZwVGQwNk81MmxVSWhCeGZpQmJvbGlKd0ljOW42MExZN0d5WHNIckRkSFdBdGExWk1sX183T3l5Q1AzUERmOXBscEVLNU9nYnhaTklYSzNSeDBHODd6akcyTmFZaDFMaUc0NjNDWml6M0tsR1B2VHhWbzlLLVlPbWRJQk9PYzQ3SXowTktJSWdXbTl1aTVkazNzYw?oc=5",
+   "date": "Fri, 25 Dec 2026 10:29:00 GMT",
+   "vu_le": "2026-12-25T12:00:40.053115+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWlfMVhvSFN4WVRTVUhhYlNFLTU3R1RPXzdXRFNLVFpzTGRUTnRBcVJ4Y3pmS3Z4SGhOc0dVbHBRZDk1MElRT0l2V0RraEw0RUxNaGI3aWJDQWRDOV9qRm1oR3dPVVY1MUlhSF9TWDZMbmNDOGxja3YyME9Xd2RwcExSazJkSF9GRldqT1ZvdE9ETVdjN3Zv?oc=5",
+   "date": "Fri, 25 Dec 2026 11:37:15 GMT",
+   "vu_le": "2026-12-25T12:00:40.053115+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Rocket Lab stock slides 5.3% after $1.94B ATM offering dilutes shares - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUUlGRjFUVHJDV0lSdldwc1BBYUlnVVpFRzJXSlByZ192RjFkWjZoLS1aOWZkNE9HS3VkWWVfNkpXZkt4T0RoNkVHRm1tcmtLVEh1VzFUYk15TkRlVkl2a1A2TjRnc1p2b2R4Mm92X3lBT2E0ZUtSSXBRU0psNTZHZ1ZEdEdYMHlEWXloM3hfcWIxSWpFSEFBaXpEMXVUUDhMUFRuMEJzbGNOVUhPbjc0UHJRMDVPQVcybkpwcnR3?oc=5",
+   "date": "Fri, 25 Dec 2026 00:55:26 GMT",
+   "vu_le": "2026-12-25T12:00:40.053115+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Chinese shares end day lower with defensive high-dividend stocks leading gains - 巴士的報",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNanFfTmptTU5wbWRmb2ctaTh0bzNVUzBGM3lQRXlNQjJ5cGlpTU5HQVRZSTlTYXF0UjhUXy1XQVpZYVl0MDFnYzc1VWthdWR1RGE3VFM3Z251b0hLU1VsTG8xajJpdER1U2FpQWluaERSeHFKQkF1cFhCQkVXbEFXTW0zSkU1ak5vU1lKbkZrbmttY201cXJCeUVrb0x5WGlmU2xxYWhLYl9KWHBNYmxsOHRzMFlxOGxSU1BqalBBUTAxYVNEdk84bEVn?oc=5",
+   "date": "Fri, 25 Dec 2026 11:28:00 GMT",
+   "vu_le": "2026-12-25T12:00:40.053115+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Shares advance on US-China trade truce extension and oil prices fall - The Globe and Mail",
@@ -6397,35 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbmhfWnNzSnhmSkJwdi1ZTmRVem9VNXBXSE5tMzZYNXJyaWhDN1QyN2k1SXI1Z1FHN0k3UWhnZG9ieS0zaS1waWlDdklTZG5BMC1LclExTkNXWjhtUXFmdWJNNGR3c3hoeTBsZ0JFUW9DdGNpT1JoVklfLS04djNXVG5za1NiWjBJUWI1d3NWOThUcEpyNV9IZnhwdkkxVlpaZmJUUlNGMWdTSC1hRExWMw?oc=5",
    "date": "Thu, 24 Dec 2026 16:10:14 GMT",
    "vu_le": "2026-12-24T19:40:38.502731+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Bourses européennes terminent en hausse avant Noël - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUHdUZmU1RFByOTBfUWpGa2JRWjNpTDdHc09EZ1hGZXNVdWtOd21rNXVKX0FHOFdOUWlmVk5vWFFSbXVWUVNnUnYzNEpiMklRUzV2WDlma0VKWDUtNEd0aUxRWXBFRFNydW1MOGtmZXlvcWNZSW9BRUJPZ19fV0NYVXlvbktnUXhtWU5xaWhadGZ5ajFJeFhaVHlCTW5zTDJ1YTY5Rlo1MllOZ0czTUFIWXpNQTM?oc=5",
-   "date": "Thu, 24 Dec 2026 13:17:10 GMT",
-   "vu_le": "2026-12-24T19:30:39.330959+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "AI Infrastructure Stocks Retail Investors Are Watching As Chip Export Rules Tighten - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORC1PN0VvMmNiZUNjNlM0aEdyZ2RiUGN0eDM4YUk4dVlfNzQ2OTRnTXFxLTFVMUQyTkZtRkF1TzVfNS10WXc5OEJjRU55Z19IbEFGSUVSdzhnaFF0SGhqTUJQOGNIempsS1hZdnJGV09Ba0hfMFZLMm9pVG5xczF3M1dfTmNVWWJOTWF5eWluTUJ4aUNmMGx6MVNwUF9odWJobmViVW5NcXpEd212QUVwN2dJOURib1E0bXIwZ3pOcjhGb3ZfaUZ2Tm9ubEo0dHNuYXlkWWZEUEd5VHNH0gHiAUFVX3lxTFB1dTUwV2FjT3FyeFR6TXFBUi1adXBOaGpmV1VmTE1UbnJMdGRfMjlYQW5EU3E5WWdKeHdjMU9XckF0bjluaThyZFNsT09mSmV2MGE5SnIyNjJVeHladlhXU2c4R0g3SkRhU3NtRnI4cW1ORE1CTE5aZXZxN1IzajRxNi1qazhUSXUyaEF2NkMzUHI5QS04TDFTci1PQ0ZmeTJweHpxaWYwd2I3aHR0b2pvX3J6dlVReDdTM3RNNEY4UU1FYjd4RU43c1NETkdrUmhUUml5RC01dGRDYzBxWXpUbFE?oc=5",
-   "date": "Thu, 24 Dec 2026 19:12:58 GMT",
-   "vu_le": "2026-12-24T19:30:39.330959+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les bourses en direct | Wall Street portée par l’optimisme commercial, les marchés mondiaux en réussite pour le premier jour du rallye de Noël - L'Echo",
-   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOWEFqandmeVJwWGo2YUNtbUFha2RwdlVKRXJNbWdFYmtnbDFxdUUzc0V0dTFjQkxLcTRTMGhxU0QzTFQtUThuZjVsSkIyMG5EZnBKeUdxRE94T3pzRlpPd1hMQkhBb2lvM1V0YUlTZldRQ3oySW5TMDZVdDNzSkV1bFlFLU0tMllZTHl4TFlBcWdsNWE0bFFRd3lMMFp0R01LSWpYa2hrTk1yTkliMW4zckdmUFFESjd3NjRzYTVRNEdpeS1GSHhjbW0xUXBQWDljSVRtUDJHTUlKSWZPZDVReXRvNkU4VTVJeFgyZVMyb09zSHJDTG1zTFV6RHRzSTZBOG1Bamx1eE15UWQtLTZ1Zm5sQlhQVV85aERrQUliaUctZw?oc=5",
-   "date": "Thu, 24 Dec 2026 18:15:09 GMT",
-   "vu_le": "2026-12-24T19:20:39.498227+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump to sign bill restricting AI chip exports to China - Anadolu Ajansı",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2EwUGtBVUM0SlBPNHlIWGZ1aTROM2NabnRFVW5ScnR4ODVKSFhldGlrNkotQ3VEZTdVNlZmOElGVERrOHlPcndncWlOX2s2U291M1cxRFZsdld1SGxHcjhRMWhMSFlLSnpBaXd5aEd5d2hIX3gyWWxQYUJMLUVvRllMYU9qcXQ4b0FFUE51eDVFNUhMS21lejhtVU9BR21PVnloWXBsSkRVVnc?oc=5",
-   "date": "Thu, 24 Dec 2026 19:00:03 GMT",
-   "vu_le": "2026-12-24T19:20:39.498227+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests"
+ ]
 }

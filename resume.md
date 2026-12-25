@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47047.49 EUR, jour 2.23 %, mois -13.64 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47056.32 EUR, jour 2.25 %, mois -13.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] 2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Nasdaq
+- [Intelligence artificielle] AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny - Yahoo Finance
+- [Rachats et fusions] Rocket Lab stock slides 5.3% after $1.94B ATM offering dilutes shares - scanx.trade
+- [Défense, énergie, matières premières] Chinese shares end day lower with defensive high-dividend stocks leading gains - 巴士的報
 - [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - The Globe and Mail
 - [Chine et Asie] StarGlory Holdings Co., Ltd. Market Cap – HKEX:8213 - TradingView
 - [Pays émergents] Year-End Review of Asian Stock Markets: South Korean and Japanese Indices Surge Over 20%, While Top Performers Experience High Volatility - 富途牛牛
@@ -454,7 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] R R Kabel (NSEI:RRKABEL) Stock Trades At A Discount On Its 15% Slide - Simply Wall St
 - [Pays émergents] ETMarkets Smart Talk | Nifty target of 29,500: 5 factors that could drive India's next market rally, says - The Economic Times
 - [Marchés mondiaux] S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns - BeInCrypto
-- [Crypto] Bitcoin Has Never Done This Before. Could This Be the Biggest "Buy" Signal Ever? - The Motley Fool
-- [Défense, énergie, matières premières] NVIDIA Corporation (NVDA.MX) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] SOL price on Dec 25, 2026 at 3am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Stock Hits a Fresh 52-Week High After a ~92% Monthly Surge: Three Reasons Behind the Rally - Kotak Neo
+
+Sources indisponibles ce passage : 1 (exemple : actu Anthropic: HTTP Error 429: Too Many Requests)
