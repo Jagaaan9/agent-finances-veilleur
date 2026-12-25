@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T21:17:07.518311+00:00",
+ "mis_a_jour": "2026-12-25T21:20:40.322566+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46261.12,
+   "prix": 46252.91,
    "devise": "EUR",
-   "jour_pct": 0.53,
-   "mois_pct": -15.08,
-   "volume": 102.26186346,
+   "jour_pct": 0.51,
+   "mois_pct": -15.1,
+   "volume": 102.27194093,
    "volume_relatif": 0.49,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Judge appears skeptical of Pentagon arguments in legal fight over Anthropic 'supply chain risk' designation - ABC News - Breaking News, Latest News and Videos",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeFFmS0tuRHY2cGZRaFRneEUwZUJzY2lmU0RiUm9YWjdGcjBqbHczcl82ZGdYS3hrNmxPLVM4WUZkeEViUThqZnBmXzFmb0std1ktckZyT3pXckZOVXJqTGZkMlZTS2s2UUlsRHVZQTNpdHlhQ0hBdHo0dWNGTGJHQ2xscGZrY3VUOVB3QU5POGtVRUVEc01EV0NsSFZVako5OVlia19PSGNMTmhsNndaaGl30gG3AUFVX3lxTE1rdlpUT192RDFETTA4cThDWVljVHl0QUpfNEN2OFpOSk9nTXVfWkQ0N2JtT2RialZOU3B2ZWxNUkt1NVl4SWY0VHRMeHRPaWI1SU9Zc1RtWkphSXVfT0ZNa28zSTE4clFRVEI1ZlJadGJwcW1ZOTVNa1hXSG91REpZaElCbW5fdTkzbTdOSFFDa2k4X1dDUVEybTN3dWhYMXJZTHV4d2ZmaV8xUWlJVHN0TGxUMmJncw?oc=5",
+   "date": "Fri, 25 Dec 2026 10:29:59 GMT",
+   "vu_le": "2026-12-25T21:20:40.322566+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The 3 Best Stocks to Buy Before the New Year - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNODRQNU1HM2xQTGg4NHZDeWtzTXVhRlIweEx0MGRvc0JNVElEQlZ0UVdpbzBLSnZBNmM2WGlVVFZrRFpNam8yLVl5LWF1TTBURUlzQkpQdFlrd0EzRFphQlRhWnUyX3VVbWg4cDZRRkxicy1maVN1eXljWXFiX1JaVjNwNjJoNF9xamFaa0k5R0pfSUlYMXBwbHZWTWo2dHE5U3hqOC1pWmo5dDhhbFVaZy0zc0FjSGd1RkRkS3BSVnRmMXZscG9tYXdKMA?oc=5",
+   "date": "Fri, 25 Dec 2026 18:54:21 GMT",
+   "vu_le": "2026-12-25T21:20:40.322566+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Evergrande’s downfall to HSBC expansion: our most read business stories in 2026 - South China Morning Post",
@@ -6411,20 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sTTZ3QnlHaFJHQzlLdUR4N0dxZWpFMV8xMUMxaHo4M0VTdnpVQWk2VFcwUUJBV0kybTlmZjhfa3dQUi1pMUtKMXFmbF9SNHc3eEJITQ?oc=5",
    "date": "Fri, 25 Dec 2026 01:51:04 GMT",
    "vu_le": "2026-12-25T10:30:41.101596+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Christmas Rally Hands Bitcoin Back Its $50,000 - www.trendingtopics.eu",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QaWcxWklYLVZWLXRWWUpVbzZlZXQybE9EQ05PWUlqclNhdWVDcnlCR2FOS05qaXZMTHpYNTFQeWExRHF4aFQ4d2J6TFV1VG9ZRF9qVUNqMUZqQmc3bWt2UlRyNENleTdqYXJSVm10NW5LTFR1MFVF?oc=5",
-   "date": "Fri, 25 Dec 2026 10:10:04 GMT",
-   "vu_le": "2026-12-25T10:30:41.101596+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L'indice des prix PCE conforte la perspective d'une hausse de taux - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRmlpOGdtOVdUR3MyaEs4YkRBX0tFckkwcGtfNDJYWVE5MGdsX2c4QW9XbHNXUXF1MEQwbmdqa3NCYkhOOGZkR1ZjQUFjLWRFYk9vTjFLTVhkZnpma3FZS2RKaDM5VDJiZGhibGE3Sk51cjdOclgyWkVQS2JCOHBKd05mM3c4ZGVKaDR2T1NWbElLQktKNkxPelZVeW9pX1FkVF9Nd1hKTEc3dU5RZTZmbFd1alE5TV8wb0VhbDh0MG4ySTljY3VuMmxmNGVnSXFfNXk2YWhNeklSTENObklsZFQtVko0LU9LOWkzay16TDh6SjEzZFYtM004R01ZT0VtWnFnOTloeUVTSW1jTEI5aHlqR2d6TlB3S0ZTZGkzMXIxRGpmbXc?oc=5",
-   "date": "Thu, 24 Dec 2026 16:17:00 GMT",
-   "vu_le": "2026-12-25T10:20:41.819480+00:00"
   }
  ],
  "erreurs": []
