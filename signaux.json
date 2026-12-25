@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T08:44:23.379571+00:00",
+ "mis_a_jour": "2026-12-25T08:50:41.452381+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46608.11,
+   "prix": 46705.87,
    "devise": "EUR",
-   "jour_pct": 1.28,
-   "mois_pct": -14.45,
-   "volume": 35.96846676,
+   "jour_pct": 1.49,
+   "mois_pct": -14.27,
+   "volume": 36.13953918,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3626,6 +3626,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "DEG’s 3xG Fund secures more than €80m in commitments - Africa Private Equity News",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS09xUEkyZkVOMlktU3NJTlplUzkzWWlIQ3d0RWs1ZTBqeU9EVllTMnFXWmdGU3ZVQnFoN2NNTGk3dmZRNG8tOWpnTkRjY0NRSW5kNTA5ZVF0YWZ2NGxQcE8ybGEyd2JLRlhXZ3JjOHRhcmhFbGVPN01fNTVLbWFyQWRwTQ?oc=5",
+   "date": "Thu, 24 Dec 2026 11:04:59 GMT",
+   "vu_le": "2026-12-25T08:50:41.452381+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "International fund rankings: Why last year's No. 1 is now 50th - Value Research",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ0tOeEstZDA5a24wMllkdFZLWHNRdmFUS0RDYkVKcnZ1NWx3SEpwTDdoWF9RaHB6OFdRdXZRbWh4WUx5dmJOZlNZVmtTWEk2STl2ZTlKWUxHdnNlYWJFYnYzdkppVGtvTWdiNGU5Y2NlV3djaXJXT2hlaXE0d2xqdl9JNkN3Z0RISFZlaw?oc=5",
+   "date": "Fri, 25 Dec 2026 01:00:00 GMT",
+   "vu_le": "2026-12-25T08:50:41.452381+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris - Boursorama",
@@ -6411,21 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU1poTWZydDg0aGZqM3phYktabGpjYWFPZGFmTlM4c2VxRGZSV09qSWNDYXVmM3FqR01jc2dvSm5CM216RE9oWUpmX2NtUWROU2hEd2I1Q0FLWnZ2YmpBTEd2eVRSdjZJb3djaUlUNWRjb053cWxkUGk1U2w4OGZYN0toWU5qdnJ1SWo2dUVDdGtJYnJiN2o1b3UtMVo1WmItZlhxX3ZRaUZXWFB1MkM4?oc=5",
    "date": "Thu, 24 Dec 2026 16:10:13 GMT",
    "vu_le": "2026-12-24T16:20:39.003860+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness—Either Way, I’m In - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeW5tbC1VU25ydHYxbFJYaGJOWmU1SFV2a0lFdWo1M1hKYndTY0lGZFNLR0N6ZHBSTzlKbks3ajRvdV95SDJSTW5YQWNTQ0owaVJUZmo0VmJkVlBsMExNbV8zX01xQndaX3JQb2FzVU1NMGNEWENWaWxrTTI4My1PdGhabURyNzQ0QmVrejUyNENHc0hJcVBPVjRqdWs3eU5hWWRz?oc=5",
-   "date": "Thu, 24 Dec 2026 15:57:08 GMT",
-   "vu_le": "2026-12-24T16:20:39.003860+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic : des dizaines de milliers d’agents IA pilotent l’entreprise, les humains tentent de suivre - Fredzone",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOekJ6YzE4aFFWWktmbTZXamRyeUswZHlSU09tZ3otTlVsOWRjcGFuamFQZ204dmd4ZFgzRmVocFFoOG8zT1BwNUliXzNuUGY5dGljU1VUNVRLbFhiZ3liUmgybUNBRTF0SlZFNzFyZk5sS3hjMVU0bUlGemdjU18tcUN2RUdrVHVXbUYxTERuMkJvUG1qS0hZV0ZrdEJ4aEVLbUFsUUhoT0RwdGJ4MDQxRzQ0bDY2SnJxNG9JbGJoYw?oc=5",
-   "date": "Thu, 24 Dec 2026 16:00:23 GMT",
-   "vu_le": "2026-12-24T16:10:39.025156+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests"
+ ]
 }
