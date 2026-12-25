@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46643.22 EUR, jour 1.36 %, mois -14.38 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46477.55 EUR, jour 1.0 %, mois -14.69 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] 5 Stocks That Historically Rally After Christmas - BeInCrypto
+- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
+- [Chine et Asie] Five new challenges for the AI industry in 2027 | Takeaways from the WAIC Hong Kong Global AI Conference - China Daily
+- [Intelligence artificielle] 2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Yahoo Finance
+- [Rachats et fusions] GoPro's Mission 1 Is RM2,699 at YL Camera Malaysia as a January Merger Vote Nears - ProductNation
 - [Intelligence artificielle] Should AI Chip Growth Require Action From Broadcom (AVGO) Investors? - Yahoo Finance
 - [Rachats et fusions] Imperial Brands Ready for £30 Billion Takeover - News Karnataka
 - [Crypto] Prediction: What Could $5,000 in Chainlink or Stellar Be Worth by the End of 2027? - 24/7 Wall St.
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - Yahoo Finance
 - [Crypto] HYPE price on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Dogecoin price on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake - Yahoo Finance
-- [Anthropic] Why is Anthropic stock climbing to a 52-week high today? - Investing.com Australia
-- [Anthropic (FR)] France 5 visite l'Élysée et les ateliers qui le meublent le 30 décembre - Mediaterranee
-- [Intelligence artificielle] Japan chip plan 'secured the predictability' firms need, PM says - The Next Web
-- [Rachats et fusions] SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal - BigGo Finance

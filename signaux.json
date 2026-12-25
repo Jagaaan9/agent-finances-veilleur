@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T22:40:41.010582+00:00",
+ "mis_a_jour": "2026-12-25T22:50:38.487328+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46643.22,
+   "prix": 46477.55,
    "devise": "EUR",
-   "jour_pct": 1.36,
-   "mois_pct": -14.38,
-   "volume": 143.29379805,
-   "volume_relatif": 0.68,
+   "jour_pct": 1.0,
+   "mois_pct": -14.69,
+   "volume": 145.93003814,
+   "volume_relatif": 0.69,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "5 Stocks That Historically Rally After Christmas - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MMEtwWEN1djgzUHFGRkpRUllwWkdVb0g2MXZLQm1Wb1J2WEFmaXE5aVFLSWM5NzZ3VUg5UXZlSF9qUnpZTDl6VTduRFlFOVlGRUNqVGZpLTZsN2Q2b3VoZ1kweG02SHQ0Ym16MU5GdGlkeWtX?oc=5",
+   "date": "Fri, 25 Dec 2026 21:04:37 GMT",
+   "vu_le": "2026-12-25T22:50:38.487328+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeHlMQVN3M09yd1pkeEphWFA3RTlocndQcDZvU1NYb1dkeVpyYklVb242bE43YmVIQjlTNmdQU2w2RkZpbnp0aUxGWGwtNzY5ejB3SjN1dTV6WWJHZmlkeE9PZ3dNZEVvdzEwcEpXSlpvaXZpMVZCRjhhQ1VvSzZ2UFlTdnV4OE1NbEhKNk55SHdzRHl2NVdKdXpzZzFPY0U0c1NETTdoMXZabHpsYTNFLUJ1TGRLR3F2YkhtNnJNMDRJTTJOYmtCbEc4NDRiSVdlalJZeXdfb0lpRE1IeUlQTzVDVFBYMGJUaG5N?oc=5",
+   "date": "Fri, 25 Dec 2026 11:29:53 GMT",
+   "vu_le": "2026-12-25T22:50:38.487328+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Five new challenges for the AI industry in 2027 | Takeaways from the WAIC Hong Kong Global AI Conference - China Daily",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GTzVLYnY4bzNqZnhsU1djS2xQdFdkTmh3amlTaXpTNEo2b0swdWQ1Tm14djIxQ0lQVGJaQzI0SXZwUzdmWVFFdHB1QURIX0ZmM2pzZEE1cDQ4ekNWU0NKaVdWOENpNWpxWHdRZHAzTTd3MEw0V280ZGpMMnUzZw?oc=5",
+   "date": "Fri, 25 Dec 2026 09:05:36 GMT",
+   "vu_le": "2026-12-25T22:50:38.487328+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXy01SG94QTV6Rkw3cTBOVVpqQ1BHYU5zeVliZ3pLOEppNjhZT1VIemFXcm0ybTBIRTgxZVFoQ3RTUUNuSkFISFN4N04yd241d1QydnlDUE9NMWFXR1dUOUx5Z1owcHF6RHNhQW9CdS01U184c3kyWldkZkhIYzZZRV9HZ2o4aGx1NmlpR25sZVBfbHRidU1leVlJSEh4OEdYWWc?oc=5",
+   "date": "Fri, 25 Dec 2026 10:29:02 GMT",
+   "vu_le": "2026-12-25T22:50:38.487328+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "GoPro's Mission 1 Is RM2,699 at YL Camera Malaysia as a January Merger Vote Nears - ProductNation",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTZnFCWjdUcUp5QjliQ2cwX3lBWllCV2tUalU1clkycnkyU3NZNEt6R0RmZFpON0pfU3JkZzhoREhiS2ZMaHQ1a3EyWkFMLVlNdGJsWjFERmFTZFZRRHRKOUVxcTU3dmFQWW5FT0xJczRRbEF1cllhWUlhYUs?oc=5",
+   "date": "Fri, 25 Dec 2026 07:50:34 GMT",
+   "vu_le": "2026-12-25T22:50:38.487328+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSV96UUpUbXlGejhkVzNlbnR4STh0MFFuQ1NlWm9Land4akRTQVFYNXdqZ2g1ZTBIbG55bkhBc0IyNUladS1US2hBa1dfRUVTdjZSN3YwYThIMUduSkFDcEYtdk9GUUtybG9SQ1NEUXQzZThHVEtVV2NUXzNWdDVMSEVGbGl2OHFnWXZzX01VNDZjOFpSRmZUbA?oc=5",
@@ -6389,41 +6424,6 @@
    "titre": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcldQbFhpV3dqLUVacnYxTUh0Nzc0SGFnYzhxVFl2SnpWcnpPUlU3a3VLdTYzNEphRmZKWklXbm1aVE82YWxKVnY5eXM5SDRZdjFfcTZCS3FwMXV1VEY0MVNaUEFIUHMwX0kzLTc0R28zM1ZTWTZzb19ZRWpFWnV5WGRiTllNVDR3VzUzN012ZENYYi1vMllzZ3hHbU15RmVYVkpITlJDSUFTZFI0WjJyWEdxNk80WERRQW1DcHdjbmdGVnloejZMc0IyYw?oc=5",
    "date": "Fri, 25 Dec 2026 10:50:41 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejVybVlOQkFWdFJ3TWxvV3luQ1lCZXk1ZGdrSjhqSnRfbE9ZNS1pblVGOHJXZFpqM25Ta1FDRDRyT2FEeE5tUkJJOWFvUUxUVVF0RGtXaXBTc3VIRDN2QUZMcWZ4MDBJQUcxTnhYTU90bHR5OHZLQWN4WXhyc1NYQlhuV3lmQkZSZ3o4cXkyZzRSQVVTZ1Q2LUpWVTdNUTRMX3VTNVUybmhDRkQ2UW5ncWUxRmdkT0kxXzJqQTA4NUItUEl6NjE0?oc=5",
-   "date": "Fri, 25 Dec 2026 10:50:40 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Trump Wants “the Lowest Interest Rates Anywhere in the World.” Each Point Would Cut Berkshire’s Operating Earnings About 6% - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYlVHLV9fYmRFcVpNa3pUb3M0MHJCam9TSDBLRkduRE8zcUxkbllzWVY0Tm1VYWhtWkROa1RhZzllYXRLcEljSTJuVUpCQzMzNkROekREc3BKZnQxOHRGWjdjSnA3d2JYOU5IS1pQbEh2RWpFQ2d2QWVRX3hiMS1aeXlvWEZLRG81bncyVnJyTzBvVjEzUmZRTHV0WDNLRHZFUWRoY0lsUW9abFRndklpdTBGWHF3dVowWDlVM1ZIMy1yazMxUk9xRmowMTdRVjVBdi1MV2JTdkZEMDA4MFlPYg?oc=5",
-   "date": "Thu, 24 Dec 2026 21:44:23 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les taux de change bancaires du dollar américain baissent depuis 5 séances consécutives, le taux de change central se stabilise. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFppVzMwRU5mcHFsOGNLMndXYTdsYnBNcVVMSzQzekVCZWhaZm01VTNXM2lQOVVjRTYwaEExUVNRSklKaWEzM0J3UTBqMUpZamRWMWluWXduQTZsZTZqbVlUa0lZR1M4MzZMMFdDTWllelJqXzBTRzRXTXVGcjVrRDExelpoZF80emNnX2Y1T05Wb2FyWURZ?oc=5",
-   "date": "Fri, 25 Dec 2026 07:23:19 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le rebond du dollar canadien marque le pas sur fond de forte inflation américaine et de baisse des cours du pétrole - www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdk5UZUNFZjJ3TWlXbWh3aHYzaUtuTWtVbTd5THFTZnZCbGRTa2VjMURLN0tkaXdWMk5jbklrY04yVEJMQlY1akZJaFYtc0hrcTJmRmFPSHRSTFhGTzNDSV9DS0hHWVhGSGpybnJWbGxYT01TVXpDT0lYNnhMMEd5VTNBQ2VZNzZlb3lmMHllcERHSzltRjgwbWFDSG9fOUFWcmZ0X1pzLTIybDFXYVRkSXRTY2RqYjlDWkY2Z0lGeF9WNnBrUC0wcjVMRXRHVy1ldUE?oc=5",
-   "date": "Thu, 24 Dec 2026 12:53:44 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L'euro est confronté à sa plus forte dépréciation depuis plus d'une décennie. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHV6d2czZ0RJUHhULTd4bVFxYXlKM295ZlN0aTVqQ3lvMXdZVXcyMEM0WFZwWUtVMHdOektyMFdZajNrMW9fTGRJdWpYYUJTeFhkam5SY3RsMGZuRzBua0tWVm55S0NGSlNwWDgtSHEwMHN2ZnBFb2pXaDdrTUNjeUU1cWw5djdv?oc=5",
-   "date": "Fri, 25 Dec 2026 02:19:22 GMT",
    "vu_le": "2026-12-25T11:10:39.718708+00:00"
   }
  ],
