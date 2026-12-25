@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T23:40:39.855319+00:00",
+ "mis_a_jour": "2026-12-25T23:50:38.185020+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46640.91,
+   "prix": 46689.1,
    "devise": "EUR",
-   "jour_pct": 1.35,
-   "mois_pct": -14.44,
-   "volume": 147.3765558,
+   "jour_pct": 1.46,
+   "mois_pct": -14.3,
+   "volume": 148.11030933,
    "volume_relatif": 0.7,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNE8xaVNURUx1WVFoY1N0Ti1CQXNpaWQyOFhFWUFzX3pVMWNyaEQySnVoSUl1YkZTU0ZuaEZldk0tblJaXzVxZmo4WlJocTBaRzROMWVqVGZFaklIT3VrZVdkUnRaOWQxOExyTHRQcVlGajBnV21hem14b1lCa2lOZHZRa1NmQWNSOXdBaGlDZHJ1OERQb2Npa090ekdBZTlqcXJ4Yk5RWmVEazA4UTZEQm50d1lpRmtoczJXOHFCMlIxOEJSWE0xNDBBVHVPa2lnaE9Wa0RnOTJvVUV0Qm5BTmRFaTNBcmpQZ3lj?oc=5",
+   "date": "Fri, 25 Dec 2026 21:02:22 GMT",
+   "vu_le": "2026-12-25T23:50:38.185020+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Japanese Stocks Fall As Tech, AI Stocks Weigh on Investor Sentiment Amid Reports Trump May Sign Legislation to Curb AI Chip Sales to China - www.marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQ0J2eTlrTDBfWVg0eWVjZERzMzJJLVUtb2JPSklmUmtRNnpTNXpTVXRwaW5xbFFDS1J6MXozc0tYNEFWengxWWxzc1hKZ2ZDcDJJbVFBem5ORlRfLVl2c2lGZGlySDRkbEpZU3VVbnc4WEZOckJ5aVVqeHBVQlVpY09mY2pFZ0JqZ3VmUm1oeGFoZHRlOVhQcWdvdjRJVU5WZHkzYlU3VXBId3BLR3kyT2l5SWJvTGVaSm5lYTF5bWRGVDlVYjZhLTNSNjBkU3pZaHljcEhXSkFjTVVXaWRNTWtzbnpYVVU?oc=5",
+   "date": "Fri, 25 Dec 2026 07:45:36 GMT",
+   "vu_le": "2026-12-25T23:50:38.185020+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "China Petroleum & Chemical Corporation (0386.HK) stock price, news, quote and history - Yahoo Finance Australia",
    "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYYWN5djZzUFpwS3lBWVNIMGlRbHhiVkxOa3pUalJSN1B4RjhaZVZteTV6dEdZMFoySEhKeFY2WW9NQUo2V0JJZ2JsNVlpU05wMmdlQ2xn?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "StarGlory Holdings Co., Ltd. Market Cap – HKEX:8213 - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14ekRQbFc1SERmUGtuaFNtTXlGQnhDbENKWDJIbl81a0V5NzV5SDF2X0Nyd2QyaHVxN20yV2tDa0xWcHRGYlRkVTJ1ek9wa0NsM1k4NTZvYXRZRC1fR3VaaU9MMzdVbW9SZzV6Z0M2aTRJX0NyNEVN?oc=5",
    "date": "Thu, 24 Dec 2026 15:42:02 GMT",
-   "vu_le": "2026-12-25T11:50:40.434652+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Year-End Review of Asian Stock Markets: South Korean and Japanese Indices Surge Over 20%, While Top Performers Experience High Volatility - 富途牛牛",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaU9rN1dvY1JTdWhpX3dzNjZ4VlFfWHZtd3dlNWZRMXo2QW1ta2R4ZXZodjZKendkVWliZWt3ZVZic2tLcU9aLW9FMV9GV0E1ekVtTzVmTXRJWGV6bVA1LXhGOUNHZHNZN0pvZFRVTlF1ZFljUEpjQmR6Yk42MlRqYV9DQ3NpLVI1ZmNpY0Q0VlJPYzRhd1FuZ25oVUwxdkk?oc=5",
-   "date": "Fri, 25 Dec 2026 04:45:38 GMT",
-   "vu_le": "2026-12-25T11:50:40.434652+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "How the US Defense Budget (NDAA) Impacts Defense Contractor Stocks - Envanter Medya",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTktaN0JBMUl2MkhRcGFIcUtVZVY4WkVSNmRxMl94M0RkblFxQjc0T0wxdnJhaE0tb211SVpLQjZZSmJoU3R5WUx3ZTZHYjRZWmhGZ1lnb3BDeDZ1TEZfNGR5OFM3c210Qk9ZRXhYNDg1RzRZVGI5V3JPVFpZZDZmVzVZNDFrOWk3LV9nUHlB?oc=5",
-   "date": "Fri, 25 Dec 2026 11:22:00 GMT",
    "vu_le": "2026-12-25T11:50:40.434652+00:00"
   }
  ],
