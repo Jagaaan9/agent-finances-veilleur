@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T17:10:39.005707+00:00",
+ "mis_a_jour": "2026-12-25T17:20:40.127389+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46309.17,
+   "prix": 46239.64,
    "devise": "EUR",
-   "jour_pct": 0.63,
-   "mois_pct": -15.0,
-   "volume": 94.60135392,
+   "jour_pct": 0.48,
+   "mois_pct": -15.12,
+   "volume": 94.76269091,
    "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Does GH Research (GHRS) Have the Potential to Rally 123.11% as Wall Street Analysts Expect? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU0tIMnVsWVc4UXE0THB5anhjV0FqU1gxajU4eFZsV1R2VzMzbXRzeDJQVnhmQzBGZDNKajVfWjAwX3JkdkQ1Ny1JUk5tNmhFbzluZnhqVjhlaXMwOUFyN0JleFR6UGh5dXVCTlVOTFFtLW9pYXJBQko5VjNsR3Q0OXFDeHAtQ19OYW51d0RnYnNuX1Zkc2FpTXdOSWM?oc=5",
+   "date": "Fri, 25 Dec 2026 13:55:02 GMT",
+   "vu_le": "2026-12-25T17:20:40.127389+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Trump : une loi américaine menace les appellations européennes protégées - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMEtER1A0OGdjTlRfWDdCX0dqSFVzQ3F6QWZiUWFvOVl1T21GLWlJUVdqU3UzVDlyUnlraFJPZWNyT3hXTkd2WXBLVEZ4dUthSlpXbmNyNGxGZVFTZVJ3eENmalZ4cWV1Q21rTkdWRHVDRS1kLXk2azVDcHFKdkxvSGhOemV1cEw1LV9qQUdWcFlSTlk5RDJpa0Fmd1RNX3BwVnRSX1pCYXpOcHA3QmVDMnlGM0VsQTdSQTU0c01wTnVheEd1Z1U3Y3dlX3VLY2M0OWtPcVlsNklpU1phNmc?oc=5",
+   "date": "Fri, 25 Dec 2026 05:30:00 GMT",
+   "vu_le": "2026-12-25T17:20:40.127389+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Tickets restaurant : supermarchés, nouveaux plafonds et changements en 2027 - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeDhjU2k4SldQdXBrYVd3cmZXVThFUnU1eHFUaW1jdko2eWM5MFYzZ1l3bVphc1N1enl0WTFrelZhN0l3Q09SVDlSbTVHY1pTbkxtSkpMMHE1cldBRmxNUkVTZk0yVjRfTEY3OEFCekwxeTBkSUhDS3MyVkw1UFJTLWdHdVZ6R1JQNEM2NkNMTktpRGJXSThTR0ZQRUlSU1UzeGpvY3N5RU1pam5lNWItcHQ5WVU3dkwyRm1ESngwc0VPcFBBWk5KaTNpLWNMSkNFRnQ5dDZFbElNLVFKaHE0aXpNcXVnLWdUZVZtNmdoRQ?oc=5",
+   "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+   "vu_le": "2026-12-25T17:20:40.127389+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Cyberattaque : 2,7 millions de contraventions potentiellement piratées - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNEN2WldnbElMbDFNVTNQRmc4cUotSS1NeGREc0p6dFQxQnRGYXd3U2tTWG5TVmNzVmpRNVpfSHdJal9YUHY4LWxlcUxfaDFYR24yUDkydnpZZDNmcXJrR3NHXzFiUDZWVFlRM0pMRkJtVmd1blhFUW80ZUJNY2FXSkNoWklTM1Y2ZWRLaldFN1BvV3BYbFZKa0dMUFcyaUcxWTkzVFJHSnBObjVKSFk4bXpGS1puSEttakVLRzNsdXVteEFmS0pPbjUyMWtGQy1YX3dXLXVqTTRob3M?oc=5",
+   "date": "Fri, 25 Dec 2026 13:58:00 GMT",
+   "vu_le": "2026-12-25T17:20:40.127389+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Meilleure année depuis 2022 en vue pour le dollar, porté par la Fed et l'IA - Tustex",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcnhzS1g0TUJNR1lLbkcwNHRiZnZfNG96ZHNQZ0pFZ1dNUUo4VURBOE9XNWp0YjNweVN1TXFuWHdsNFVIZHo4Q01sSE9FZU9ndkdVSERTOS1iWmctM29pZTRhZC1JSVVPTlZIUUNhTEhyQkJjU3pOWHpLbjFUVVhaWnFqeUNzM1NiUDRaaXFpSnQxd0ZETGh6Rl9DbTBrbTV2akJac04tbGJvd3AyNU5MYQ?oc=5",
+   "date": "Fri, 25 Dec 2026 09:54:00 GMT",
+   "vu_le": "2026-12-25T17:20:40.127389+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "International Business Digital Technology Limited Market Cap – HKEX:1782 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jbk9rU1pKWWlrUm01LUJndktsZWdVVk44b0FIdGt5Zk8zczdhUWFkZm9JNEI4eXJ3U1lJQUYwR3plX05ZR0c5REJXQWpSSXA2a1ZwMGVSbHoyNG1NaWIwc3M0NXp6dWpiTkY0TWhaY1JmY3B1Rzdn?oc=5",
+   "date": "Fri, 25 Dec 2026 16:04:48 GMT",
+   "vu_le": "2026-12-25T17:20:40.127389+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Independence Realty Trust Announces Anticipated Closing Date of Merger with Centerspace - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUFFQ25QVkFaQ2kzMy1BdEtod0V5V0s2WEV0U3Q2VVRXZFBmSFBIYXdtRUdMZUc3NmxlV1ZRUG53TnJ5WC1aZmVZc1hIZ25VRXJMLVYyc1I1Q0U5TjU5dGN4d2ZETGZNclFpX3ppakpZT0w4TUlfVGpiSzF4WUU2UDNvYmo3RDR3eEh4RXNJQjdiWVZ3WHhSTkxMMnlJa3JWS2VybmhadEVzWEJOa2RGVHFlTURHSTJHaXc?oc=5",
+   "date": "Thu, 24 Dec 2026 18:19:01 GMT",
+   "vu_le": "2026-12-25T17:20:40.127389+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Oracle Is Down 38% This Year While Michael Burry Issues a 'Could Fail' Warning. What Would It Take to Get ORCL Stock Back to $150? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWmoxcVp2Z0lMZmVCMzVyOTdsN2xjQUtpcUcycEstaGViQjRGTnVkZEhreFdXd2tVTmp2MDh3b1VUTzducGY4bFlBR2FseFRNa25ienl3WTNBLW5kSzVpbUl6cmpaZHBnOVZ2YW15Ym9uMGJNZnhZdlJudHlxZUJQOVlFOXlaYzRlOXV6NkNSdTlmX29mQnpyX0FtYl9nc2EzTGxlQzZMYm9CNzdwTi1ydjJuYnVuR1dzX2RIcnpiLUpLQkMyaXVaUnVNM09BeTR2OGNzR0Jsd1VJTGRUcUxiU28yVUtrWjQ3SkVJVjZzWHk0THZzQzJJdVhEVTI?oc=5",
+   "date": "Fri, 25 Dec 2026 17:09:00 GMT",
+   "vu_le": "2026-12-25T17:20:40.127389+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "La confrontation technologique entre Washington et Pékin s’intensifie - Le Revenu",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM2xwRUlNSDdEUUJYNHZlQ2dxbWlLYkJxSHE3M3Z1dVhRd05WLXlkWXU3cXg0MktrSDl2NmNOampKU1ZyZzVGdEdtNzBIQ0hRV04zN0VsOVBoM0otcy1wdTVDTkctSFZZaVkzOVdLaUZua3E5NFktejloYWtxa2p1QktCQ241SUlSa0hNNTJHcm5SNHVTaXN3Q0c0alY1UHlPNmU3OWgtcE5YU3BSc3RUU3NGajNvanhNQS1hR2hvVzNjeDZwVnJpd1FjN0htRGdZSmfSAdIBQVVfeXFMUGJscGxiTkwwcVJ4a1YyeW9lbEY3NGxneTZyQy1KR2g0dzFIUlJ1Y3lDQkQ2bDVTWTVpWEFqSF85MHhvbUpkZmxKMUpHMTRUSUhSb1NubVZ1Nlg4dlF3bk8yeUpucEpqaEtBRS1kY3ZUUE5FeDhESlJGU2JUN2ptODZObnIyUE9JYlBBQVFRUDBTbFVVZFdrQVI2a25pdXlXSk5OQ2w3N3NzN3JHS1VXa18wMk42QU50LVRtNTExTExhVGJZaUIzb29MUTVhMlMxLVZB?oc=5",
    "date": "Thu, 24 Dec 2026 08:00:10 GMT",
    "vu_le": "2026-12-25T05:10:40.275593+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian shares advance on U.S.-China trade truce extension and a rally by U.S. stocks - 朝日新聞",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5iYllhTmJ1SVFxWjM5TWVHQk5jcGdJYzREaC0tVU9idGF4dzVScEhzS3ZvU1dkclpmdGJKc18zMFpCVmJuOUJjODlBbldiaXYxQXhfcWFjRExDR1g2V3c?oc=5",
-   "date": "Thu, 24 Dec 2026 09:16:39 GMT",
-   "vu_le": "2026-12-25T05:10:40.275593+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Stocks Hover Near 1-1/2-Year Low as Chip Curbs Cast Shadow Over Trade Truce Extension - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tcEpUcXNPR3Y4d1R5Z1FuNkhqUkpDWmh5V25TcW50SXU4Wkh6QU51WXdfbGJXaGFwckdTTm43bnk3UEVVeFFDenJjOVB4dnRwbm5Dbl9GUUZaSElOOVhHNUd3d183LVg4OEVfZ1RSNm9DR0c4Qmc?oc=5",
-   "date": "Thu, 24 Dec 2026 06:25:00 GMT",
-   "vu_le": "2026-12-25T05:10:40.275593+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "US$19 Billion in HK Stock Buybacks Fail to Stop Slide; Tencent Plummets Nearly 40%, A-Share Buybacks Top 180 Billion Yuan - VOCO News",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12bDRsdFY3aWVob0I4c3FDNm5tVl9rS1FqVXQtY0lKR2VBaVhBLWc5MF9NOThieGgxUW1meFBzLWE4ZnNldGNQblMzRDA4MmFyYU5nV09lX2pUWW5DWUpabF9HQ0hGOFllNVZvbGZPQ2xrVF9jdG1pSDhPOA?oc=5",
-   "date": "Fri, 25 Dec 2026 01:45:15 GMT",
-   "vu_le": "2026-12-25T05:10:40.275593+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "What Happens to Bitcoin After a Long Dollar Index Streak Ends? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMUtLWGF4LUZvd2FYdF9va3Q0VUd6NWIzYWdvYXdaaDJFSENNb20zMmZlYV9aT0V2S3hIQllBUVhxOWdsYUw4Z2Y2UFpnMXF4YVBPSF9FTkx6aGN1U0FPUUF4azVjQ1ppN0ZWVnFONk5hUmt6YTVPbUdPSW8zbDZjcm1VYXdxT0JsTWZabmgzZEpBOWcyaXJrZURUNmV5VlU?oc=5",
-   "date": "Fri, 25 Dec 2026 04:24:00 GMT",
-   "vu_le": "2026-12-25T05:10:40.275593+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill - Al Jazeera",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUWRkc3p0bmRnLVNJU1E3VHA2eDRoVHBKYXdiTlp6dWxrSmtPLUdUTVp6ZG9FVG5XVkt2b2d0ZEU0STRIb1JWV1U4aTF1OG1vZUFweUI5RVBWWDNna1o0TFdUcm1ySERJNWdRUFVuSm5UUEFPWUF5em1jLUlXdkdEQ21sT1RWWVZDdnVYNzBqUzhhZWFrc2l3WE1USVZMaUxYM1MzWGVuUHBZdHNZdGpRTnU5SdIBuAFBVV95cUxNdFhfQVFtUVNnME9YYlJRUHZnSXBuU0RpR1pPOVlQN01SclpNTlVYMmlpQ0ZTOHhMV2c3MC16aWhLOEtoaWhlUVJScjEyaE1QYW93c24tVEFaRUltQ0FHXzNPUXhXX25nZGw0SHVSNUN2Mm9CdFhsdDVBZzExcHU2VHJBb0ZDdHF2cE9kUHNvMGVCZnZpYUhETnFLbzd6ZjFjaTZlUlpsMU80SVNEaG1MYjhILUlJYk9t?oc=5",
-   "date": "Fri, 25 Dec 2026 04:53:10 GMT",
-   "vu_le": "2026-12-25T05:00:41.161055+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Trump, Denmark, Greenland to sign deal in bid to end Arctic standoff - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSDRjdW5CcFVudjFHM0FnTTRVRUF4a1FKQm9RSFR6TzQ2S0UxLUJTS2o4Nmw1aG04dnI4YWJRMEhmMTV0UHJDOF9GWHQtYVBIclZtTldHTEdHMUFUUXBPT19yT0JKUHBRTWZJaF9Ia3I5bFRQRjBFUUNYa0ZWalE2WUYyMXBPQmU4eDQ1c29US1ZlSE5TSWtF?oc=5",
-   "date": "Thu, 24 Dec 2026 19:32:11 GMT",
-   "vu_le": "2026-12-25T05:00:41.161055+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Carlsberg India shares surge on debut, boosting interest in liquor IPOs - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0t0UjFEV01rZGpIV0J4Zjg0QW0zZnpBTTA5WElvQ2I0ajNkd1M4Y19VR1hvbU5XUkFlUks3c0pNUGZjbWtQWkxKZ2JKa0U1TWNqajZkd09CUFoyXzFHV0VkcWh4QlRCamZEVW5seFNOOWFXV1dBT1owUzhaeDU1MmYwYldpMVN1WkVialYxOTJsb1FJZEZYR2lfMjZDRUdLTHhoZDA3NWN0RU5QSDI3UnJaMFU1YU5rVVFMSTE2VQ?oc=5",
-   "date": "Thu, 24 Dec 2026 10:53:39 GMT",
-   "vu_le": "2026-12-25T05:00:41.161055+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Christian Dior restructuring: Arnault Family announces 426-euro per share cash offer - FashionUnited",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdGx4cGdOZEMtaHJyRktQQkFMMXh1aWs3dDczbDJkWUU5U0xWVEI2a1lQakdYZVpEcDYxNldmQVlhUHg4eURIeG9MdkRQN1g3em1JU2tDeUotN1M4dmhyT0hDWVFEX09vQWxqM2RlRXJ0ejhzQllGZmZLT1NvSnpzZUNmbVJsR3IzdGZ1QkFHbXR6N2p3czc3NXJrWVRXU0NzYVNucmdPM0Q0b1BuaFFweHc4Y2lHRVo3MzRYcnJWRU9Hd3B3R2NmZHBtOW0zYWhYMWxZ?oc=5",
-   "date": "Thu, 24 Dec 2026 12:58:20 GMT",
-   "vu_le": "2026-12-25T04:50:41.462302+00:00"
   }
  ],
  "erreurs": []
