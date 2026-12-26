@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T20:30:51.546146+00:00",
+ "mis_a_jour": "2026-12-26T20:40:39.172445+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46147.35,
+   "prix": 46184.57,
    "devise": "EUR",
-   "jour_pct": -0.99,
-   "mois_pct": -16.22,
-   "volume": 53.06246071,
+   "jour_pct": -0.91,
+   "mois_pct": -16.16,
+   "volume": 53.1023543,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQdDFwOGxGSXM4eDJ6bExxbmp6b09kbjduNXhRMy13TDc0OGtObS1TUUZxSlQ4ZVFHNzh4NGNVRUxnVWlrdk5XTFlEVDVFYTRGVHlCVmJDYlhxOUtSQ29DVnpVRnB5X0d6XzlPakJmTUNxR0xKT01lYXhuTlZjbklHak8xV3JmaUpvclhjbTJNVWpDZTRWTXFOWHVMZUJuQ05Ibk1MOHVTSFJSbW1xSkFfanU0UzZ2UHdLLWg0dHctenlnX0p5cWN0N0lpV3ZTd1ZxMnpMcWlmLWQ2aFB1OFF3RTBVUkZaMnNFN3BBOEVyVC1DQ2VNOTFoWGtxd0F5bDE2MEhuZ09zZ1kzU0FJODBobF9B?oc=5",
+   "date": "Fri, 25 Dec 2026 21:01:58 GMT",
+   "vu_le": "2026-12-26T20:40:39.172445+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "CALB: China's Battery Challenger Takes Aim at a Global Industry - EVWORLD.COM",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUHUtSnBiaU9nM1N6RHFITGp2Ym1FU2Z6VjRwV2dub2xVV2hVV1hMeENDTmVZNzZacjcyb190cTQ1Ukt6QVlmY3AzSGhYVlhMOFRTWmV3UFR1Y1ZGU2puRnVFUHFGY3N5MDR1R1BqUGNsZk5MaEM1cnd4a0g1d1d4TDFwa1Boc2k2UHJ5NVFQbzEtdHM1NjdYNWtFZDh0Vk9PU1RUNmplM3dSZkk3UXc?oc=5",
+   "date": "Sat, 26 Dec 2026 17:29:21 GMT",
+   "vu_le": "2026-12-26T20:40:39.172445+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Taiwan to remove Chinese drones and components from government supply chains by 2028 - ANI News",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMlVFYk0wU2dJVEhJUXAwRTJJRkpDd0VsUW55cnhZMjltcWhXRmY0emRPVDZzQjZ1cUFRNTVjeGlNM0pDdjg2aDZJbHhDUHhnMVJoNkhibEZvS0tVcTFpdnBhVEE4aFU3WVV6NWFULUVZNkNKZE12eVRLTE1tOVJBN19CLXRIRnpZeFMxdFBBMGpoTE1KWWVveUtDSVFHZ2hCVkl4aU9rNURGNTVLZ1BGa2M0bGRDZnZhMXVsTTM0NXVBZHNlM2ptWURnNlp6bmo5MGs0WA?oc=5",
+   "date": "Sat, 26 Dec 2026 09:36:00 GMT",
+   "vu_le": "2026-12-26T20:40:39.172445+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian Markets Deliver Mixed Weekly Performance Despite Wall Street Rally; Hang Seng Advances While Nikkei Retreats - Hindusthan Samachar English",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR3ZSNWRXcVR4WHBWaE1pUHkwdlEwVVF1SDZockg2Z3dGVHlBS1pnU3dSTW1OWXkxWmZBRk5fUHBIb2xfQVlzRVJMTl9Nb1h0WjB4a09vRnBRd3RGZDhPbU42UlBmdVZnM05Zc2RZZ2laZmgwQ1JDVzZPMG5XQVZ1Tm1TQVJTYnZQQXNCZUlB?oc=5",
+   "date": "Sat, 26 Dec 2026 10:49:01 GMT",
+   "vu_le": "2026-12-26T20:40:39.172445+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSEJfQW9XeEpIbTJseHlBMVp0ZW9fWHNqX1VNRENGMHdfSkx3UXYzTjA2Y2NXcWV1c2dlVzJVallnVHBOMlJ1WFVXS25kQ1hjczJ0cFRqRVNKUlRFeDM3b2QxbTN4ODE5WlhMVk9TNzB3M2VZQnFoRzI5cjUxYkxwZzFCYkJad1huc1VfMl9ZcV9vSG9iRC1KZmVaTlJOaldNa2dNQW93SV8wY1UzVE9namdVOTBCQUEyRGQzc3NQQWk1elU3UTNLemt6cWM2MWtWYUFjaUV6VDdWbTZWbkE?oc=5",
+   "date": "Sat, 26 Dec 2026 20:30:02 GMT",
+   "vu_le": "2026-12-26T20:40:39.172445+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWjFjcGljTEQxR2VrV0xaakdRZG5xaVd3V2dpNUtYZEpGZF9yWHZvRmdDR1RIdm1zWjluR1p1aDBHWnowRDBjcFRZSXZYdnFFSUtWT0xXVzNmUGd6MVcxOTEyQWNJWU93b3NMVDV2WF9vWnJmN24zdlpiaGgtVE45Sm83Mno5LVZSM0RqQjc3QmwzU3daV21FeGRqemloeWprQ01kWXlqQjFHOFUwQkU0aF9waUkzZWpkU255ZWJwRmNPaG01dTZvYzk2bGZHTFdnZGNQd0FQUW04NzZJQlE?oc=5",
+   "date": "Sat, 26 Dec 2026 20:15:02 GMT",
+   "vu_le": "2026-12-26T20:40:39.172445+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Coinbase CEO Brian Armstrong Takes On Stock Exchanges With Trades That Stay Open Overnight - Observer",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSi0wOXQyYkR3bUtIaGhrTVZYb1czTDBkbmd5bEN0UHZFN0d6RTNkcEZWaV85aEc1aHg3UVQ0elNJM0xjel9ERDRuSnpTRkpxelUtcEYtUVdLUWhhQnYwQy0wbk9WdFd6S3BEbkFnQkRDb2dyWTV4OEtiLU01SHNCVVp2YnZaWVFrS3BJNnktX0s3S2xPZTRINEczMFFNbUUwQjZndWFrQm9IWEJzMUx6ekhRNWJBb0hOTVFfbg?oc=5",
+   "date": "Sat, 26 Dec 2026 19:55:27 GMT",
+   "vu_le": "2026-12-26T20:40:39.172445+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "La controverse sur le déménagement de la Banque de Corée à Sejong soulève la question de l'indépendance de la banque centrale - 재경일보",
    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YOTlqb21XSVlGb21COEk0UTJMS0haa2t3N0g5Z0NVZ1Vha05SX1VGTE5JZlRiVkhIeFZ6T2NEZWRQY0p5dTdSaFNSZWcyNlN2ajliX3F2RHJrSy02VjA0Ng?oc=5",
@@ -6376,71 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNmF0QVhrNUZZOGlLTkx0T1g0eThLYTctVlJhTElETVFBTTRnZko1dWpfcEU3R01Vdzh6X3ltcUlJa1prVDMzVEN2SkN2TlVfRHAweDF5dWtBNkVxTXlSdXJFTmtEV2JjMkdLa18zVnR4ZlBtekJqM0pVVW9qblg1U2paUnA?oc=5",
    "date": "Sat, 26 Dec 2026 03:41:00 GMT",
    "vu_le": "2026-12-26T06:50:40.243735+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India’s premium over EM peers widens despite valuation dip | Business Standard - newspaper - Magzter",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMmVpRl9IY256WWFoMDdEcWp0amh1WFg1a3YtazNEVmRUMTdGbnNpOUJEMHJ0RHItM1lhNXJTZWJTQmVLT1VHVmRuaEs5YkhCaUlyUGI4Qjd6OV91WG5hSkhrcVlzRkNZUFdXTXJhakRUVWVIZjNFQjFTSVVqUHN0UGpRMFVIellxbFhsZDZ4alRvQi16dThCZGlRcUpZMGlnYTEwS25PMkJvRU5LcTRoSkp0UVNubDhaSHg2SnVwaVljUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 05:13:00 GMT",
-   "vu_le": "2026-12-26T06:50:40.243735+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "'Rishi putra bhi daru pi rahe': Baba Ramdev urges people to shun New Year celebrations - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOT1d5Qk9mYzFzZklQSmRNamhUbWZqZk5EUnFoYlc5MjRaRFF6TGVuOGNwalNqVWZvaWRDSExUdHJPdzBYVUFpajMxWjY3d3ZQSDFDeG1ocmZZekFMQjNUckRJdlpfaHhUcmliYlVHUkFUZ0pCVFE3VEZXZFpWWmE5NHJINzRSMVJSRDU1bmlka05VajU4Si1HT0MtV1hBZmlPR041clMwUHBReng5WmY0aWk5eU93RXNtRWg1WkU3NzNuWXpzNlBlU3lBYzU3Q3F5WVppWHNsUkpkdEJia2FfQ1lUNjFLaVotMTFTdEtHZVFQZ9IB9wFBVV95cUxQTmpKckpVUzBOVDNUY0pUSEtWSFVBVHJFWkctM3hDODBLUThmTHQzeHZVcThjd1JjeUlPTkhHeTdVbHhfQU1HTXJ0QnVERmhWWFpTc0E2VEdFWWV4YXpXYmloU0Rhc0V0UzN3RGdnQ2xYZDBpYm1CV3FkZkN1ZlJ3Wl9oT1cyaDh6VnU5OWxtU3JvMExrWUg0TDRDV21aWjVGVnVneFpCME9pUWNMOUs5c0JTazBFdERCRUdNNUMwQjU4Um1yNnlZU3JvOFpncGl1d2E3ckxaSE1aaUx5VS03N0VpUnl2S280NEFfRnJlWEZVV0RXWWhz?oc=5",
-   "date": "Sat, 26 Dec 2026 06:22:30 GMT",
-   "vu_le": "2026-12-26T06:40:40.655873+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin buying opportunity could be historic, says Strive CEO - Crypto News",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91OVFocHpWR3oyVzhiT1ZSdzdDSnZiM0dEVXl0OTZIYWJGNC1pNThTeVZwOVF6M1VqdThQbjBWXzA5NXVOVVotNlY2dmc4MlNCTnBfWG50cFNEMHUwb0R6anBHRTV3cXpUalE?oc=5",
-   "date": "Sat, 26 Dec 2026 06:35:00 GMT",
-   "vu_le": "2026-12-26T06:40:40.655873+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Futu Futures Daily Report | Trump questions the CHIPS Act, boosting sentiment in U.S. stock index futures; crude oil surges then retreats, with Brent crude falling below $90; watch for the release of the U.S. PCE tonight at 21:30. - 富途牛牛",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQmdVWDl3X3BJOW04U0YwWlZjQnZkRGRBRFo1VzcwLTdlRjVwNXB5M2N6OENrbXFGWkVGTF83ZUd3Qmtlal9vSUJKSHVtWXFKOTJ0NHEwa0d5ajZzTk1PZk5SWGQySEJnMGNvdlBIOVhsSGxJZnA3OU41bDZnb3E2UkFrSjE3bGhKSnFDMGU3MWkyNUJFeWtBQ01hVzBXSXJMam13SkhVb2ZPMDQ?oc=5",
-   "date": "Sat, 26 Dec 2026 05:14:18 GMT",
-   "vu_le": "2026-12-26T06:30:40.776672+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "‘Demon Chef’ Alvin Leung of Bo Innovation’s post-Christmas leftover turkey congee dish - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeVRYc2lVVUotTGI0b1JLNkI0MnZzVnpRZjNUX2puc096UGN4SnhxV290czIxcU1nX2dFTmdDQmNPXzZIMHVLUFZ5azNobTR5ZWZPVWFfYjNxSzcyVnowS01IWUFYVElHQlVyQy1nUVlTbm5RLXhmZm1nMGRYSk5lYjVIOXNXblE5VXU2a1pIRlFEY2lpSmI4U09TeEpObnZUX3lJNjV6czU4V2J1aEVTdy1LeVU1UUlIVzRJV0FNWllTbGJqQ0xZaWVHOHp3TXFrM3Z1bw?oc=5",
-   "date": "Sat, 26 Dec 2026 04:40:10 GMT",
-   "vu_le": "2026-12-26T06:30:40.776672+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 Chinese Tech Stocks Riding Beijing Support for AI Infrastructure - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWERUeEhSQURxWHFCTngyaDVuTkJuQWI5U1dQc1ZRVXRzQlJyaGtRWkdxbk5rV1hTSkFxTFQ2bk5sTy1NQjRnYklWVmw0aDhFc0M4a08wbGwtMENiMVpBVDFnOHRodUNPVVEyU0d4UmVDVzZuQ2pYdnlHT1c0ektFRk5YTWw3TjYtMXFBeHdfVF9hNUU?oc=5",
-   "date": "Sat, 26 Dec 2026 03:09:00 GMT",
-   "vu_le": "2026-12-26T06:30:40.776672+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India data centre growth hinges on compute demand, expansion beyond hubs and infrastructure resilience: CBRE - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQemU2aXM5d1czRUl0Z1BrdTNwMHMwV0FWYWdQaG1BZUlTZ003Q21tNWNKUzZDRWJIVnk5QWhsbDNicTViLXRWNjJtRUZ4Vnp1azhxVHpaWDlnb3BSeHp2ZmhCUnNQUWJPem9LSHNFVm1CM2JUNmk1bUhUTXAwWlR3eElLX09wT3g3cDZpZzg4X3FiWHFUTk9YRTRLNkFmTEJGMzFua1EwWVE5X3dUeU5lSTd5bV9BZ1hzVk9xRG94M1l2bjAzUnpIN0tvQVhhRDVZVXVUUmhmV1lIWWdnWkVyeEtUM19zb3BickFsaTdscG9hT3R0a19xX2tLZ2lYSXJvdndUYTRDMXgtb2ZWSkZoTjN3SEFpYlJ2SkE?oc=5",
-   "date": "Sat, 26 Dec 2026 05:58:00 GMT",
-   "vu_le": "2026-12-26T06:30:40.776672+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }

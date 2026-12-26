@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46147.35 EUR, jour -0.99 %, mois -16.22 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46184.57 EUR, jour -0.91 %, mois -16.16 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail
+- [Chine et Asie] CALB: China's Battery Challenger Takes Aim at a Global Industry - EVWORLD.COM
+- [Chine et Asie] Taiwan to remove Chinese drones and components from government supply chains by 2028 - ANI News
+- [Chine et Asie] Asian Markets Deliver Mixed Weekly Performance Despite Wall Street Rally; Hang Seng Advances While Nikkei Retreats - Hindusthan Samachar English
+- [Intelligence artificielle] Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead - The Motley Fool
+- [Intelligence artificielle] Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - The Motley Fool
+- [Crypto] Coinbase CEO Brian Armstrong Takes On Stock Exchanges With Trades That Stay Open Overnight - Observer
 - [Banques centrales et taux] La controverse sur le déménagement de la Banque de Corée à Sejong soulève la question de l'indépendance de la banque centrale - 재경일보
 - [Rachats et fusions] Ares Management Corporation (ARES) Stock: Rises as XPLR Buyout Offers 100% Premium - Blockonomi
 - [Pays émergents] Yearender: Global economy presses ahead amid mounting strains, shifting dynamics - https://www.indiagazette.com/
@@ -451,12 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.
 - [Crypto] CME Bitcoin futures clearing firms must fund weekend trades by Dec. 31 - PrimeXBT
 - [Intelligence artificielle] Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.” - 24/7 Wall St.
-- [Intelligence artificielle] Amazon's Chip Business Is Becoming a Moat of Its Own - The Motley Fool
-- [Crypto] SOL price on Dec 26, 2026 at 11am EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Action Anthropic 157 $ : Clôture record avant le déblocage de 303 M d’actions - FinanceFeeds
-- [Intelligence artificielle] Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027. - Nasdaq
-- [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - Yahoo Finance
-- [Anthropic] Artificial Intelligence, Real Consequences - MillenniumPost
-- [Intelligence artificielle] Bayer's CEO on AI: Empowering people, accelerating discovery - Reuters
-
-Sources indisponibles ce passage : 14 (exemple : actu Anthropic: HTTP Error 503: Service Unavailable)
