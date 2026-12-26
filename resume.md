@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46783.43 EUR, jour 0.37 %, mois -15.07 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46785.62 EUR, jour 0.37 %, mois -15.07 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] The SEC asked for ‘super intelligence.’ Anthropic’s IPO filing obliged, TNW reports - Digg
+- [Anthropic (FR)] Événements technologiques clés en 2026 - Vietnam.vn
+- [Marchés mondiaux] US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside - Livemint
+- [Petites valeurs en croissance] Rio Tinto Group (LSE:RIO) Re Enters 2027 Deal Talk As M&A Speculation Returns - Simply Wall St
+- [Crypto] HYPE price on Dec 25, 2026 at 9pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release - Forbes Middle East
 - [Chine et Asie] China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow - Bloomberg.com
 - [Chine et Asie] Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale - Stocktwits
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 25, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Dogecoin price on Dec 25, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com
-- [Anthropic (FR)] Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com
-- [Anthropic (FR)] Anthropic Just Gained 92% in a Month. Aschenbrenner’s Fund Sees Run-Rate Revenue “Plausibly Approaching $1T.” Take Profits, or Buy More? - TIKR.com
-- [Anthropic (FR)] Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com
-- [Anthropic (FR)] Broadcom Just Gained 32% in a Month: Take Profits, or Buy More? - TIKR.com
-- [Anthropic (FR)] Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com

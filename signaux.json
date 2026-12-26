@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T02:20:38.803063+00:00",
+ "mis_a_jour": "2026-12-26T02:30:40.020761+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46783.43,
+   "prix": 46785.62,
    "devise": "EUR",
    "jour_pct": 0.37,
    "mois_pct": -15.07,
-   "volume": 3.64480375,
+   "volume": 3.69098878,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,41 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "The SEC asked for ‘super intelligence.’ Anthropic’s IPO filing obliged, TNW reports - Digg",
+   "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA3RlpwVmEwTFIyQTZ6ZlVWQVJ2QjdmVUl5R0hkMGo3eS1QcUdaemVaYlQ4T1o2RzYyc1RNbDlWVnZtYkst?oc=5",
+   "date": "Sat, 26 Dec 2026 02:26:23 GMT",
+   "vu_le": "2026-12-26T02:30:40.020761+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Événements technologiques clés en 2026 - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zZmdGU2FIY1psbkR5a3JHME1aczM3RmRfb1dFcFZIdnMtdGtYS0Qtb0phTG9zYi1DSkdvMGdKbXBwUjhBZ1E3cEhHanFGSF9QQllkRHNuMkQxc19MQ2M5dEkxT0dGNVhzZHZZM0hwNW41dktDTHZOZi0wSmU?oc=5",
+   "date": "Sat, 26 Dec 2026 01:06:08 GMT",
+   "vu_le": "2026-12-26T02:30:40.020761+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOVnNQMnF3OXdGUi02cEthcGU2b0ZFaHRDcU00RjcyMWNnaEJGU1VhdWVaSTJyVUpwOE9HY1hwbTlzdUF1eFBtc1ZBTGFEcW12NnVvaHpCbno1WWh3NzRVUm9Nakd6X3NpMXpoWVVjZ01TbUE1WkJzeTVfVWdIZDgyRTBXLU9kVWVjR21Tb2RlSDd6Nk5YLUIxdE5FcmFkQ1ByUzJpd1Z4QjJVQmNFalVjUkVSWGQ0bUtDVllWa3dhdThTVC1aeTZmMnp5WkZNdEZic3NEVmM4YnZfZE05QkFSRGlWM0hNVHRoMTJCTF9nVlV2QmlqUHBZT3hUeWFCeDJmMUczc1FiMNIBjAJBVV95cUxOY2tNeVhWX1AxZkhwZmNLeVA0NlJycmswTk1EYjdZSnVLWUJoVnFncXZRQjJzLUxPOGFPQ3ZEUnJ1Q1I0Zmg4eDI1eHRaalBtcGwtMkExMVRCN2NJWlNSMnR4d29TalpMSEVtU1Rvd1h4NWxtdlo2S293TnZBTmp2THdaNHc5LVFlVFV2VlRWM0lRdWxvandGRUJtSWRzODc2cDd5bmJ1QmxlN0QzRjNxY3d4NzdMSU0yQmpCQ1pxOFh2M0ZOVEpZY2xYSEg0TUFuSnNsVjJpeXhPUmZBN3BHNks0N2tYMVhPRkdKTkszUmcxa2NycG1NTWYxUnB5V242bnhnSmV2bWNiVkVp?oc=5",
+   "date": "Sat, 26 Dec 2026 01:59:53 GMT",
+   "vu_le": "2026-12-26T02:30:40.020761+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Rio Tinto Group (LSE:RIO) Re Enters 2027 Deal Talk As M&A Speculation Returns - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMEdlVk16WHVIeEhldG9wd3N3YzBaajd2Q1BqZGwxdm0tY1hIS1JmUW82eGdQSGtGX0NsVFdBQmExT2lEZXNmbDdKUU14Ty1rcTI0X0YzSlFMWGFubHlZT2tIZU9yREZoNlRKQjRYR3ZSdm5BQ204T3hGLWpNY2VQRmxCTUxBYThEUzBDMl80R3U2Q3o2ZEhvc0ZpWGhERDFpcnNoYmFqV0NWMXAtVDEyYk5rOWVQX000TDBoYXBEZVluQVZ5X1NETDVDbFlaRjc0c3JRbdIB2gFBVV95cUxOekpNUTBfbDlnblgxV3lUZlM0akxCSUZJSkpqUVFOaHZEV25aUzVuQkhSR2x0WUhTelBTRHRrLTFnbURSaHFHVDlfR19EQ0h4V2VWMzhaWUZMcGJ6TFJoUVpXMEhsdE8yZXpLal8xU1BpM3RUd2szX2NjTHJPdzdyMG1XaHFRUGMwaXJiNlFqQzdvWTEzb3FaUU1mM29OTUNJYTNwbl9HWDdZdDhyTE5sN2hYcU5lcVRKUGxiakxBd1Z3YURxZElHX3RvRTFwQWc3b0VBalY3cVltUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 02:10:49 GMT",
+   "vu_le": "2026-12-26T02:30:40.020761+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 25, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOS1sU1k2MXZKQ3dtc2ZQWGV2NG1ibEdqS1RGVlRtMWlsTEp1S3lQeFlVb25QNkxXOFJ0VmpfTTdVNGtlb3JqWXlUT1dDUzJ3ZUVqQVdUM3lTcy1LazRYaUxaMmg1ekgzXzZjOXZRR3JlS3VvV1F5YndJT1pHR0NMMVVVZVNhakhpTXdPNVpVeGhMdDFpWndGTHJjeVlnd2s3MURNVUh5NTdNMW1NVDlF?oc=5",
+   "date": "Sat, 26 Dec 2026 01:03:43 GMT",
+   "vu_le": "2026-12-26T02:30:40.020761+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release - Forbes Middle East",
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjVRa1JldmdZUnE3VDFzdXZqdFExYWE4Q0llS0NBcnBhV25wR3pMc3Y2NThMMGpQQkRQdWpiVzVlYWlubTRQTndVVWFNc0VNSl9zWnhrU1RHNVdERzk0N2NEQWdoNDFYNlJYbnNRZ0VxOVZkMm95SUROMVBPMS1vNlI1TEwwS3FOZmUwMEZjdTNCOXVubnRTTVdLMG12eUVsMEJRUmdXSDFSa1NUOTk1LU01MWlXSGdsMmE5U3NGZw?oc=5",
    "date": "Fri, 25 Dec 2026 08:41:24 GMT",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNEd6TWI4OUR2YVpFMVdwMXpoSkZEa19VaTMxOUZxS01MMU1heGltOE4tc2dFLVlrenpjazFZRkY3UkdpQzduN2FwVGVackJydlNPdllhSFFoTzZJblRmYXpGMWxLRWdfXzNNZ0ZnYW9IX0hQRnZQOXpMTm9VSzAtcHhIWlJ6Z3AtRW5DMm5URFZyT2ViUnVnaG5VYzhGbF9OeXoxLVZqcjVfY3ZleVRjRm81VFY4SENFcDdnRWs1TFhKZ3BRZkxR?oc=5",
    "date": "Thu, 24 Dec 2026 16:55:24 GMT",
    "vu_le": "2026-12-25T13:50:38.615131+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "A series of billion-dollar deals are shaking up Hollywood. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUElGcVRTUVhKSGkxNjVaeEVwZHBGcmVTZkpRN2FVVXk5Q2RrZW9yN0xWUkQzZkRRbXNKVDNnNDFtMjF1YXBDdGdYbF91ems0QThWdmZlb1lWRDFPYkluRGw2YzBueGhoX1prSVpfMWUybjlpNTc0THVzR0VfN19CajZpdW0?oc=5",
-   "date": "Fri, 25 Dec 2026 06:53:49 GMT",
-   "vu_le": "2026-12-25T13:50:38.615131+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian Stock Market Declines as Global Rate Fears Intensify - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcUlLSlp6QWNYMEM2TlV6dG9JU0cwLTZidURvLTBqRzVIbEItd3pIbFY4V1FPNlBwaTdUNUwzSVBPV3QtOUZKaDZtNFBzSHdYRlYyTElNdFo2YUZXZXl0UDQtVm9INGc4QlR5aENoZzhqUHdvWHRmT1dkc25uWTJMUzFDTllvQQ?oc=5",
-   "date": "Thu, 24 Dec 2026 21:54:50 GMT",
-   "vu_le": "2026-12-25T13:50:38.615131+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 25, 2026 at 8am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV0ZqSTZ2V1ZZb1Bld05HRExUMzBGT0s2WW15bUMwWE1uZi0zTFJfcWtRa0NFeWlFQjNMdGhMTVZWZUJpOUZ1UzJXZTNfX1IyQVpsQWZZUS1jUGNUbkVSbm9DanlzaWhYb3ZneFNfMThXWFpCUGRhbTFHYVoybVFlU0p2M3Vvc1JBUmM5Y3lGeU0xMGVRNFBSbEIyT1lTekg0dXRLcjhnaGx1aDBrX3hGb3hweDk?oc=5",
-   "date": "Fri, 25 Dec 2026 12:03:11 GMT",
-   "vu_le": "2026-12-25T13:50:38.615131+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin’s Biggest Mystery: Could Satoshi Nakamoto’s $50 Billion Fortune Wake Up in 2027? Blockstream CEO Adam Back It Might - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSm5fRGRvZVEtSGY5aU95RDhaTE4yUHgxeW5fMDJYdGEyVlpDaWd0X2c4Q1NMS29vVzlmZWFFR3UyeG1xZC1PMDlFU1VRbjRMSExNamZUOWpVdTVRRFRJYmFQbGU5UGhDb0IyQmZKOENibllObEpnbVpfUXdWckZtcXhxSVZZWmw0TVhYSEVuZkxHUFhIa0dDU2MzYWpKXzFpVFlmdQ?oc=5",
-   "date": "Fri, 25 Dec 2026 11:45:04 GMT",
-   "vu_le": "2026-12-25T13:50:38.615131+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Splits on 2027 Stocks: AI Rally vs. Tightening Slump - Seoul Economic Daily",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmZ0TkU2bE5GNWVENlJDR201d0ZHdEhLVFZFcGtXWXdmM3BYTmhkNmxfeHJSWkluNndJWG9IaHhDUU1FaTVUVG5BOENkcmVEcWg1M1BoWmVzRzlNbXlSU09LenZmQzZUWlB6bnd6NTBxLU9yUy0zQjYyaFBYM3NTc2xOOE1Ha21hSndYUUxEcW9ZM3FMODFDdFo1Nk8?oc=5",
-   "date": "Fri, 25 Dec 2026 12:15:13 GMT",
-   "vu_le": "2026-12-25T13:40:40.473625+00:00"
   }
  ],
  "erreurs": []
