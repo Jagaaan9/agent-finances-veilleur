@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T15:10:38.970386+00:00",
+ "mis_a_jour": "2026-12-26T15:20:39.065481+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46078.4,
+   "prix": 46174.69,
    "devise": "EUR",
-   "jour_pct": -1.14,
-   "mois_pct": -16.35,
-   "volume": 43.91502685,
+   "jour_pct": -0.94,
+   "mois_pct": -16.18,
+   "volume": 44.19552324,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "FormFactor (FORM) Pulls Back Despite Undervalued Views, Is The Selloff Overdone? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3BhRmxwS0pCVHEzNFJLdlhFdU5kdW9oWE1UakhhalRQMkxPb0hpOFVGLW1hcmFDenU3YUs3Mk1BVFpfTDlzSWtYdXJvOVhaV0djMGdKUmRBS3I1c043M2kyeUFhTWVIN3dpVEh1Qm9NTzF3QzIyNlBKNGpxWGNGVm9PMWE4TEZrdXV4S3pDVTdLVU5GVUFWOU1DY3lmU3lD?oc=5",
+   "date": "Sat, 26 Dec 2026 05:08:00 GMT",
+   "vu_le": "2026-12-26T15:20:39.065481+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le cours de l'or continue de chuter aujourd'hui, 27 décembre 2026, dans l'attente d'un possible revirement de la Fed avant un retour au sommet des 5 000 $. Comment les investisseurs devraient-ils répartir leurs portefeuilles dans ce contexte ? - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRUc4M1VjZ0FsNTkzRnhySnJKa3hjcTZBbUNRX0V1T05sbTBPM3pPNTdIbjFXeGQwUkJTeWxyeENZU2JMM0E4QXhMRU9FRlNsRG5RTDFGWVdhMDdQeXJadExFVzhzcTRWZFBqNW5rbkJYdFZ2cERNazF4WExydURrMl9fa0c0UGVidjZzTjVRV1pJWGtQY3dubWtGWm5OUktOYVZRbnBINk8zNXBjWW04ZW1zZzF6dlc3MDBoVm1ZZkxHdVpqSDBhRG5rcmhBcFVHaTRQR01maktjNWZYZXZUNUxB?oc=5",
+   "date": "Sat, 26 Dec 2026 02:07:00 GMT",
+   "vu_le": "2026-12-26T15:20:39.065481+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "BI Rate at 6.25%: The stability-growth trade-off - Independent Observer",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KWTRjeGNMdHFlQ3RtWUZwRGEzTy0zZldsb19tU0pqaTZlYkNvMGhHUEstSWktSnB1bTRoRWh1MHdFYkpSUFF0Vy1MX2ZTWGJ2bnBwVGMtaUh4Tkx2YXRLcUtpd1lLcnFfMHRKRjJpWXBvbk50NWxLZQ?oc=5",
+   "date": "Sat, 26 Dec 2026 07:43:48 GMT",
+   "vu_le": "2026-12-26T15:20:39.065481+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR19ZcUFpbkVKb3FvUC1EY2ctMDBZNDFtUDZmQzhaYnNmeDZqZHZzWmtqRHp4OVhNOHZOMXQxanU4ZlBsZlhOZmIwckJ0MjctdjZqUDZfRWk5Z1FYYTY4TVlkYXliX284V0RRYXV0SzRIcVFMU05jVEJxbzJKQk5MTjFEMTg2Ul91cllkZnhWZ29WeWVYVmdzVUJ3MlA2TEF2MjVKdzlxMHU0NkVQajQ4QTFMMUdST3NYVWpNXzRqVi1MbDJrVHFfMkJ6V0NCZUFURGQ0TXRlRW42MFpWTldWOGppRDRoY2Ru?oc=5",
+   "date": "Sat, 26 Dec 2026 15:16:00 GMT",
+   "vu_le": "2026-12-26T15:20:39.065481+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "CME Bitcoin futures clearing firms must fund weekend trades by Dec. 31 - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGQtNDFnNWVEQjA4cG9jTVkzcTkxczFBOWs5cFMxcVFkOU9LLXZwcVlwem5jS0ZMbEx2ZVRZbWJBWWl3d1pRSUdlMlpjMTZqMnhScVVRWjRqbUhiNGxoVW5YOThQQ1ltWks2eUNPUEplRFp6dXVwdkR6aTdaZmktZ1NXWk1rZlcwc0JZcFp1Q3huOWk0Z3AzR1k2bS0?oc=5",
+   "date": "Sat, 26 Dec 2026 15:01:46 GMT",
+   "vu_le": "2026-12-26T15:20:39.065481+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.” - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWRHSmstS045TDR1SU5jSHNDX0NMVE1kLWpia0lmV19yZ0QyMDBTU3pqOURCazBKT3kxZ1VOX19OVHdoZkwzUmdjZzlHNnE4dmJMX2hieGx2UlRuNnlCLXAyeEhpelQ0UVQwamhMYTc0VnlXTXRoZEp5NERWNExtd25jdEwwZmQ0Qk9sNnJDcGFVeTdyZF96ZEROSjJMQld0Z3ZsemJGUEJXZEhXTzJOTVItOGJOd1hfUFh2SHZn?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS1FQeWljRDE1WHQ1VzhZa0w3MjlPWmRYTnNybWxBMFdUZjhFeWtoQ3BTYnVvU016SGU1UGQwNkdkYzdCNFc2ekpiUUx3TmtwTmYxS1lhMm8yLWFWdUhGZWc3M1ZlZlhMWVp3QkhpWFJUMzdqYm8zeWZZcjBsRk84NktJQ1B1b1h5VDF2cUhPOTZGcDJPVk41N212U3hvRGZsbDhEQThvU3BBN3ZPS0J3QVZKNzN6cU9JWWlvMjZCZFVDSS12dWc?oc=5",
    "date": "Fri, 25 Dec 2026 04:20:56 GMT",
    "vu_le": "2026-12-26T00:20:47.544036+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China's FDI drops 4.6% in first 11 months, high-tech sector surges - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPckdGZHNYUzRYVG5FUHNFWW0tczF6ZjNoMkNnVC1Fcy1pdjh2YWJJaXNMaUFUVFBfN0U0N214Z0lRNWlBLXJRdEtleWZEVVBubjJPclJxd0RHaUxwaHFSWVJBM2JqVW85V3QyTHc3dnhHajk1QTg1X3hmRURBejloRW9LMlpSdDZpMURYY3ltME0yWWRIZWVDbUVoZ2xRb00?oc=5",
-   "date": "Fri, 25 Dec 2026 22:05:24 GMT",
-   "vu_le": "2026-12-26T00:20:47.544036+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "KOSPI misses out on Santa rally as foreign investors sell - 동아일보",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aNWJQZFdwdUNrZTlNeEdCeVAzTjNZQktHZWcwV1pjWFduUlRkRU5JNnd4SURjcHlIekdsTGRrM2lhMm1wRU9JTDVzY2lab3RHWUE4SFFuZlc5UldoUGhKcFlPLXpHUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 23:08:08 GMT",
-   "vu_le": "2026-12-26T00:10:40.778088+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "X-Energy (XE) Catches the Santa Claus Rally Wave - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1pSWC1SUHBPN0hkbFd4SUlqcGk2R1VFc3RLbExkMU9nZ0JXSGpHM1F3NjVRZFdPY1FsZzVGMFVOU1ZjU28yOVJ1Y01aOXEzLTBBTGFfTXdHbFR6RV9waXZvS29CYlZLZFlPWUVGdXJjbFB0RHVRZ2ZkN1hBMnhvSlktR1pjc2N3MUpaTmdoTEhwLTdl?oc=5",
-   "date": "Fri, 25 Dec 2026 11:39:02 GMT",
-   "vu_le": "2026-12-26T00:10:40.778088+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Xerox Stock Jumps 42% as AI Cyberattacks Spark an Unexpected Paper Boom - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaREVpRnJkVjlFXzlKWW50d2JDVkcyWVNCZXhMMHlKRi1IWm9SQjRqMF9oR2NYZDk5SWlXdkY5Sko2dXFBQWNGNUFmQTZnUUFlUGl3MzVuQm5JWVhqSGI5NkNRbXFZZ0I0M1ozanZkZw?oc=5",
-   "date": "Fri, 25 Dec 2026 08:00:00 GMT",
-   "vu_le": "2026-12-26T00:10:40.778088+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux de change du dollar américain aujourd'hui (26 décembre) : Le dollar américain clôture la semaine de transactions sur une note positive. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMFhUZ21NbVpJZ1JjRFd0NGdWaUJFTEhJMXVhT1ZPcHdONUpObGZFcGgzTWZZU2NfSGNQMHpoVjNhY0g5R0VleG1ldXRDTHljbmt1eEtkZE9OcWk5NkJyd1VRMWtOaEJzeEhPQjNsbEhEcDJvOHliVzBxV2lScFVlMl9BWHVEYzFwX29BLXIwa0JJMkIwSVA4cTNWM3ZRRE9VOEJSTlAtd0JOYzQ?oc=5",
-   "date": "Sat, 26 Dec 2026 00:07:07 GMT",
-   "vu_le": "2026-12-26T00:10:40.778088+00:00"
   }
  ],
  "erreurs": []

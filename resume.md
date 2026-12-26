@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46078.4 EUR, jour -1.14 %, mois -16.35 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46174.69 EUR, jour -0.94 %, mois -16.18 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] FormFactor (FORM) Pulls Back Despite Undervalued Views, Is The Selloff Overdone? - Yahoo Finance
+- [Banques centrales et taux] Le cours de l'or continue de chuter aujourd'hui, 27 décembre 2026, dans l'attente d'un possible revirement de la Fed avant un retour au sommet des 5 000 $. Comment les investisseurs devraient-ils répartir leurs portefeuilles dans ce contexte ? - Vietnam.vn
+- [Pays émergents] BI Rate at 6.25%: The stability-growth trade-off - Independent Observer
+- [Crypto] Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.
+- [Crypto] CME Bitcoin futures clearing firms must fund weekend trades by Dec. 31 - PrimeXBT
 - [Intelligence artificielle] Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.” - 24/7 Wall St.
 - [Intelligence artificielle] Amazon's Chip Business Is Becoming a Moat of Its Own - The Motley Fool
 - [Crypto] SOL price on Dec 26, 2026 at 11am EST Crypto Prediction Market - Robinhood
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] The 2026 Lifestyle Stock Market: Pilates extends rally, but strength training could be next breakout - The Straits Times
 - [Intelligence artificielle] U.S. Could Widen AI Gap With China by Over Two Months - 조선일보
 - [Pays émergents] Dalal Street Week Ahead: Can bulls regain control in final week of 2026? - The Economic Times
-- [Crypto] SOL price on Dec 26, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Presque sans voix en répétition, Félix joue sa place ce soir sur TF1 - Mediaterranee
-- [Pays émergents] D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India - Livemint
-- [Défense, énergie, matières premières] The changing face of the FTSE 100: How a decade of deals saw big names lost from the UK stock market - This is Money
-- [Crypto] HYPE price on Dec 26, 2026 at 6am EST Crypto Prediction Market - Robinhood
