@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T17:50:41.096640+00:00",
+ "mis_a_jour": "2026-12-26T18:00:40.748897+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46108.68,
+   "prix": 46126.56,
    "devise": "EUR",
-   "jour_pct": -1.08,
-   "mois_pct": -16.29,
-   "volume": 47.44275467,
+   "jour_pct": -1.04,
+   "mois_pct": -16.26,
+   "volume": 47.69655362,
    "volume_relatif": 0.26,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Donald Trump estime que les taux d'intérêt élevés de la Réserve fédérale constituent un problème plus grave pour l'économie américaine que la concurrence chinoise - Business AM",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPX3hDU3VlTDdfYUZvSjVpOU8wRlNDX3Jvd1FGLXd4OGo3YjRSankxTnMxY3dGRHpFak9qUS1QVDBjUXVNN2FCQXVpOFFCT2hma3U2YTk0LWR4MVVOSlozcmt4ZkoxMFROdWR1ZGhPdU92dlhJNmxPR3FDcXBVRUNDTDA1Y183SVdfbHJsYmRNanE5NzlqLVNad21nOHM0UFpNblVYWm42eTk0bk92S0xaczFPd2RNSmRHNnNCcVE0QnNseUVPbGtjZGRUN3J0ZWFybVFrS29hWFlQYkJQMjJSOUhCY3M0V3FpanpycVhleHB6TzJtdGN6eFNaTlF4eUgxUXJCaW1ZMjdyT0pDeVliZFplQ1U?oc=5",
+   "date": "Sat, 26 Dec 2026 17:44:00 GMT",
+   "vu_le": "2026-12-26T18:00:40.748897+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Above $45,000? Manifold Traders Say 92% as Quantum Scare Fades - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa183SE50TmtFVFRsZlVpX3EyMmt3akZNdkhkZnB6c04ydUdXS1VES1NfQVpJUnRuZHY1N2xmWGVhQmtybDI5N3Y3Q3RlRTBXd00xWnl5dXpPbjB3OUszY0F5cXk1LUF4RjdHVDNsQ3lPVjEwSWxNc1hXcWNRSnkzcFFkM2EtVlVz?oc=5",
+   "date": "Sat, 26 Dec 2026 16:33:42 GMT",
+   "vu_le": "2026-12-26T18:00:40.748897+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Should You Forget Micron and Buy This Other AI Memory Stock Instead? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZFJzZUZNZjhzcWtlMHdxQlVqUUZQMjktMWJwMlVUMnduVVM5LWNncVl2S01WbGVJMUExZFV3X01LVmVMSG9HVExJWVV0b2NFZXBPSk5IX1U2eTQ2NGxoSV9VUzVRSWVSTWpyOTFNOFUzWWg4eC1KRHlZMjV5Q09lZV9vZV9meWJ1LXlJZUw1bFdmSG1p?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeXNwYXdMSDg1SjNUY1Z0b3dQRkc2RnQzamtEYjRHYWFNNXBydkM5RjRMVUFRY0t4SWZmeXBQVzU4RGE3YWNqR1ZDRUFUX0QtMHFBOU13dG95VDNma3hlXzNjX0t6bUh0TjlybEdFTURDekpuRmNnM0NpMUtKSEJIcUh6b3JjNnp6cGFVZWp4bERiTEwyLUtfYktYcTA2NzJfYXZRTHJUam5UV1hoa2s4RUNfQVlGUy1JVDZ4R01jbXNuSDZ6aGt5NWNRWW1uWlgyRi1Z?oc=5",
    "date": "Fri, 25 Dec 2026 14:30:19 GMT",
-   "vu_le": "2026-12-26T04:40:40.198697+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "'We're Essentially Going to Be Renting the Product,' Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here's What It Means for a 65-Year-Old With $150,000 in NVDA - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOTmdaNFc0LWE1UE9WN2tSSTlnbW95NHFua20yd1kyMURXYl9xRHJhME5wSG9PdjhyTXpzR1ZaRmp3QWFJaG1WRW5XR2JyR2poMEp5ZHY0NVBya2lhVXlRaHh1YzFhOC15YTBKb0JDYTVXYVpwTXNLb1dhaHdkVklqSENCVERPbDlmTFJzNHJlbDV6Vkk0bUpZT28xaUJYT0JtX0FqTlVTNUE1dUZxekdYZWRDWm41aW13Q3N0Zk01Mm5xY0w0R0N0ZXcxMURDWm43SXZ2eW1EeUFMcDBfU1NCUllSMXlNWXUwYTNic1JWRm5OZ3NpWmZXcHV5ZGI0VkdXYjJaTEhZejFrOG9sR3dQQVR0LVEzRkxQSS01cXAzRQ?oc=5",
-   "date": "Fri, 25 Dec 2026 16:05:00 GMT",
-   "vu_le": "2026-12-26T04:40:40.198697+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "GETLINK Cours Action GET, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SbDFSTFRKRkFzeXFKRmNOTWc1RFFraGQwZEpDakRZdG0zcjhjRU5IWHlaOUJRMC1wODBvVDJ6MkV6ZFFibk5BUTRPdFhvX0hLS1E?oc=5",
-   "date": "Sat, 26 Dec 2026 03:34:16 GMT",
    "vu_le": "2026-12-26T04:40:40.198697+00:00"
   }
  ],
