@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45752.53 EUR, jour -1.84 %, mois -16.94 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45797 EUR, jour -1.75 %, mois -16.86 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
+- [Marchés mondiaux] Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15. - Nasdaq
+- [Crypto] World Liberty Financial: $366M Traced to Trump Wallets - shattered.io
 - [Marchés mondiaux] SPY, QQQ Rebound As AI Selloff Hits South Korea Despite Government Support: What Investors Are Watching - Stocktwits
 - [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
 - [Banques centrales et taux] Fed : Le marché parie à 85 % sur une nouvelle hausse des taux en janvier - Cointribune
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 25, 2026 at 9pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Dogecoin price on Dec 25, 2026 at 9pm EST Crypto Prediction Market - Robinhood
 - [Bourse de Paris et Europe] VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris - Boursorama
-- [Pays émergents] Invesco Global Real Estate Income Fund Q3 2026 Commentary (ASRAX) - Seeking Alpha
-- [Défense, énergie, matières premières] Colorado's Toby Anene Earns Extra Opportunity to Boost Stock Before 2027 NFL Draft - Sports Illustrated
-- [Défense, énergie, matières premières] Ondas (ONDS) Stock Rockets Higher in a Christmas Rally - Yahoo Finance

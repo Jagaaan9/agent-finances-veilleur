@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T07:20:38.279273+00:00",
+ "mis_a_jour": "2026-12-26T07:30:40.131503+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45752.53,
+   "prix": 45797,
    "devise": "EUR",
-   "jour_pct": -1.84,
-   "mois_pct": -16.94,
-   "volume": 28.38744868,
+   "jour_pct": -1.75,
+   "mois_pct": -16.86,
+   "volume": 28.51281344,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,27 @@
  "actualites": [
   {
    "sujet": "Marchés mondiaux",
+   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLUN1MFg4TU45MnljZ0tYSjFHY0ZpX1VzTHdFZjRVbU1VLXFSSWZZOGNCQ0V2Q29Wd3QtOWNYSHBZZk1tTEdUOHloeC1qVDZlRWRSOGRqQWJWOUVndXBubkphWnVMaldMTW1kZ09JM0xfTUlzcVhFejRXOEZOaWZjdGJNRlEtajRoQm5yUklIdDJpaVdHczdGdlAyOGtZdWV6ZzRJa2oxbFFibVpPbTN2Wk9XaDdTQnNNQkJXaVZWUzdCTkVRajdlTk43ZTg5d2JxZWdYdUxUcjRxdTFJdDF2TkNldWpqbnhyRFlj?oc=5",
+   "date": "Fri, 25 Dec 2026 12:31:13 GMT",
+   "vu_le": "2026-12-26T07:30:40.131503+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3BrNEY4TXAzUndsZXZwejFhZkNyVlU4VG43cml6MDExeTdxVVZ0NmRCT1A2YVM0b3NpQk5FWVVENWRlczZ6emU4TmNBNVBvYXh6SmRfMUtPanRIbWYzbWFIbmcwNGJiWXliUThmajJLd09DbTNRNlM4RU9YczB0Mg?oc=5",
+   "date": "Fri, 25 Dec 2026 17:20:00 GMT",
+   "vu_le": "2026-12-26T07:30:40.131503+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "World Liberty Financial: $366M Traced to Trump Wallets - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanZQSElFVU8yREF1UmY1VzBqbVBGeU5Sd2NmejE1RmN1ZzEyblhic0JGUFAwd05BQkpiNHpVbHVZcHI4ZkVHOUlvcjAtR2NsUnQ4di0xSmFCZ2czQjExV29YbEFKVFZBOXhDRHdyRzB3cHUwdmhLMnJZNVVscmhreTk0T1RpUjdzQ2xUOUgwYUpJUUIxVFE?oc=5",
+   "date": "Sat, 26 Dec 2026 04:25:04 GMT",
+   "vu_le": "2026-12-26T07:30:40.131503+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
    "titre": "SPY, QQQ Rebound As AI Selloff Hits South Korea Despite Government Support: What Investors Are Watching - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWtaT3ZLaEhaemhGVjJ3U1ZpVVdFVTM2RU1kUVVyWURmTVBtUWNWQ21fcU5LRzMtT1RtVktzdlhMOVIwTC1RYTFiTDlCM3RaaDRlWm1CVXJhemg3djBucjVEWEZyRUJnMGdRX1BXNWJ2dXJ3LWhqd1hOU0hUOUc5SkV4bU1UOEg2alkyUGZpQVB4NWF3bkloWkx5SDFieUV0MnJPQ3Mtb2sxN3pQQzI2ZmQyVGtqWjA?oc=5",
    "date": "Fri, 25 Dec 2026 17:08:53 GMT",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQekRzRHZXYS02aEVxWTFaNVdLUXZXY04xLXhHZVIxQTZxUEJiV05ud0JMWGJCY1NaYmN1alhaMGZETUlXUnVuUHRpYmZZVUN0WHNrQ09FQnhEdG9FTmFyZElhMUlzdUplcml2bnh5WjZSMDB3Q2lUNEhXR3pvUlpPdVJGaHpEOVdp?oc=5",
    "date": "Fri, 25 Dec 2026 11:00:26 GMT",
    "vu_le": "2026-12-25T16:40:40.455560+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock rises as new Claude launch and index-related demand support shares - Quiver Quantitative",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkt1Qk8ySHNkV2JqMk1OcVhWeGh1Rk9yVmJHVnNfeFdQSDcxRmRZUllwZWdMeFdYZ0dxdWtVbjlrWjd4LU4yS3JpdGJCOEpZeWZibkhHdzNlaVBVWGZQbXdaaFkxLXpBNnpKZFBhTXJSUjJ4VVZKSlIycHJlQmxpNUxDRHUxUlRzREJNNUFQMy13Y3ppTEd4bmVIQWpCN1E4OWlfWWkyblRZRVBzN01PYkRfMjFKQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 16:16:00 GMT",
-   "vu_le": "2026-12-25T16:30:41.161545+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRjhaakxpd2JsdW9LRTI0XzA2X0VNMzRKeWtrZGNKZ3NNUWo1WllxQmIxVnRCYjNVc21SUFc3Q1UxZXZ1eUNaU1J6TTNISHFaLVNpVGtRT1RfUUgzRm9ZWlEtODBGTTdxQTJKdkZmOWlCMDFMNHZUcjZieHpkX09LUXdWbVRic2FPN0tFRktKUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 13:55:02 GMT",
-   "vu_le": "2026-12-25T16:30:41.161545+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "XPeng: Overseas EV Boom, Rich SaaS Opportunities, And Technical Bottoming - Reiterate Buy - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcDhlZEg5eDQ4ZDFtcks4N085M0JfZ0UtU1lRaUppY0cwR0QwbEZQNVozam5XT0pseFJiNl81NHhHSXFZNWpBNUJIQXM3c2VSY1hJbU1kV09nVk53ZkFTREZGQzhkeUpjMDJUM2o3RGh6SXJTSTdSRWt0VjVRRVB1T3hEaFduNlE1ZTlIVDlLSUdTSWlIeTNHTE1JT0JPQ1psX3lOc3ozUUxMaGhjRUZHc0dycUI0NUEyTjM3QWp4RjRRc2c?oc=5",
-   "date": "Fri, 25 Dec 2026 16:15:04 GMT",
-   "vu_le": "2026-12-25T16:30:41.161545+00:00"
   }
  ],
  "erreurs": []
