@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T02:40:40.483656+00:00",
+ "mis_a_jour": "2026-12-26T02:50:39.744383+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46722.58,
+   "prix": 46452.88,
    "devise": "EUR",
-   "jour_pct": 0.24,
-   "mois_pct": -15.18,
-   "volume": 3.75754162,
+   "jour_pct": -0.34,
+   "mois_pct": -15.67,
+   "volume": 4.17092515,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Geraldine Weiss Beat the Market Buying Blue Chips Only When Their Dividend Yields Peaked. General Mills Is Flashing Her Buy Signal and Her Warning Sign for a 68-Year-Old With $100,000 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOLUtGWG90anNnRDJZNl9scWlBcGlpeEQ5Wm0zZVFpbzZwSnJ0RnQ5N3pBeFdwT0daa3hhdWpENDhDaWkybllDaDhySllyalg0TktlUU5KYmowVTQ5UFVSSWh6Z0NydURfUFQ4MUs4dlpRT0ZoaWpLUFRxdWh6UTNyc1NBOTJHV3RzX0g5T0RtZmhTRmc2ODZwUUU4cVFPa0VwSVMxTEFDMWVRX2lVU0hBSF81UnI4NUwtMWNZVXV4LVpGeDQ1Wk5TMndabUd2UVNvd2lnTHAtUG9JZ1AzUHhZRUdib1BqYnBGLWtIam96R2psN1htNHlSR2s5Z2NVNDlYRlB3bWdiRXFmMVJzZWQ3LXlIb3lzNWYwbFFjLWVITktMVEFRLU9mYlBFYnY5MTYwZ2VoVHJMNWlBa2d3Q1RyRHFqNmdZX3owZHRXNHVFbnJFRzh3NUpTZEliWmliYktzbk5pcnkwaWl3MGQ4QmtxSmFzZ3NDQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 02:47:00 GMT",
+   "vu_le": "2026-12-26T02:50:39.744383+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - Yahoo Finance",
@@ -6417,13 +6424,6 @@
    "titre": "Anthropic : des agents IA capables de contourner la surveillance humaine - Le Revenu",
    "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal9OZ2ZPWnhWTF9razZtNTJKSVNKa012NTFTU1VxWEVrTzd3c3pGNkNJSllseTE3NjVJY1V3YkVNR1dXSzZlUUlrMGc4QVF6ZERLZ1UyUUVsUXhfUXVaNmVqS3lmeGROakVoWlZtU09DTjg2M0tLRlhMcnYtR3FBenQxa2FPSi1FZTRvTElUQzNWRDJ4d3VIM0xnUTlFZWJJMmhsaGJEMzdNeDR4MmE0UHBVMmEtZnJLS0tBbW9BaTc1QTBOQVEzaVZSajlDZnU0bE10eWNuMGp2R3AwMGtILWxYSXB1WU9L?oc=5",
    "date": "Fri, 25 Dec 2026 13:39:00 GMT",
-   "vu_le": "2026-12-25T13:50:38.615131+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Wall Street ouvre en hausse avant Noël - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY3dPLVl2blk2cU11SmpKSFpnQzFNOWpqei12UnBTQllzdnM2QXU5QnV4Znlld1dFTXM3cjIza3ZvaUNnQk1TT3ZFNmVicWlvQUNSRWRiVkU2YnN3bnNiQ1Q0N3lzQ0hfQThpYjJ3eWFDN0Z2VGYzUkN3MGVRVDN6QnRPZTFOQW85bXBhSlNyV3AwYm94OWpWei1lM2dMMDJ6OGJycnloazNtNWFCZVd4dHhwNVFpT1lwdm5LNlpIY1dQRUh0WW5tX25lYVUwQUJIN1RV?oc=5",
-   "date": "Fri, 25 Dec 2026 12:35:00 GMT",
    "vu_le": "2026-12-25T13:50:38.615131+00:00"
   }
  ],
