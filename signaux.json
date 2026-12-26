@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T17:00:40.922736+00:00",
+ "mis_a_jour": "2026-12-26T17:10:38.819833+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46106.52,
+   "prix": 46134.3,
    "devise": "EUR",
-   "jour_pct": -1.08,
-   "mois_pct": -16.3,
-   "volume": 46.71184059,
+   "jour_pct": -1.02,
+   "mois_pct": -16.25,
+   "volume": 46.79478396,
    "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,62 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic Stock Faces Valuation Concerns as Investors Await Price Drop - Peradaban.id",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GbkZrR0IxNVc5dFpBZ1FsNkpLNkZrZEEzR01fVDFNZzh3RC1tOU1QS2F6WDFLUktYcTQ2TzdEdkZObkNSOHAwQ0wxS1NQcXFrMFptR0pLUmJSWnF2TnBsNGZZUm85OXNtLVE?oc=5",
+   "date": "Sat, 26 Dec 2026 15:51:40 GMT",
+   "vu_le": "2026-12-26T17:10:38.819833+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "How Trump Eased G42’s Access to Nvidia AI Chips After the $500 Million UAE Crypto Deal - fish4news.co.uk",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YYjBYQUdfWHQ3MnNLelhZN0ZhR0EwZzJrN21WVEs5NV9GQ0FOelNhRUZUc1djVnh3aU1ZdEdoTXRRYVBxUkl3M1JmN29xbWhkREtSV1J6Y3JuN1VlUm1hZWFETFo0TTYybjJ1czVNUGplZlZ5?oc=5",
+   "date": "Sat, 26 Dec 2026 17:09:00 GMT",
+   "vu_le": "2026-12-26T17:10:38.819833+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Oracle Is Down 38% This Year While Michael Burry Issues a ‘Could Fail’ Warning. What Would It Take to Get ORCL Stock Back to $150? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOaGNBdnY4Y0FmT29rczVJenltaFVKLTJfSVBuaEc0X0VqU3pVOTVFeVhMb25lYk8tLUVMQ0N2alZkdU1aTUN5T1AxSURKeFNsLXpYOVRkbndlZ0tYYzlpcEtQOWJNQlhxVi05MnFVdFpjdF9TZUQzZnBiUHI2ejZhakhVQ3JuNTlhM2QySUE1TC03aGFvT1NTM05NOUU0S29JQjN5c0NWOWgyS1RpUTZXY2kyMGZ0MkhEZUxXWXFYWjc3bmluaWdQRzJVbThqUVlUTVJzODgzNW52M2ZqZ0U5VXBza2V0WExrcW9VOGs2WldSbFRCeTFWUEQxRTduTEp1bElSSFRRaHVyUU9XT21CWHVGal9LN1pvOWowc3VGRXg3U1oxbUxIV0FpQ25JY3d6dVZR?oc=5",
+   "date": "Fri, 25 Dec 2026 17:30:21 GMT",
+   "vu_le": "2026-12-26T17:10:38.819833+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Three stocks could take 57% of Oman’s FTSE inflows - Oman Observer",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVo4V3J4M3E0aGNUQ08tbVNGeGZNUDQySVVUUEg4dEtSOHVFWWNnQ1RtLS1McXhDVkVYN0k5ZWkwc1Z2SkNfUnRENlhJOTJuU1g2d0VtN2xWUzE2SW9abXRJMkFWMGdJYml5ZU1DOVV5NkNLZWUyTmdCVDlyclByemYtWm83cGZUdjhjaDZKR2VLOXlJNkhJQUx4clMtRXJWNVI00gFaQVVfeXFMTlhCdVJQal9TdUpUcTVlS2NyVE1pTWFxWExCSGEyTjZOMmdQNVNsaXVfQm9ib1VHN1M1cjU4eUdyWWxwV2tLZkJJNGpLNm9VV0dtOW1QR2pINVhB?oc=5",
+   "date": "Sat, 26 Dec 2026 16:57:01 GMT",
+   "vu_le": "2026-12-26T17:10:38.819833+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Columbia Small Cap Growth Fund Q3 2026 Commentary (CSGYX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTll1N1p1RnpJYlZiRGk0UVA2LTN5dWt3WVBmc3pHNmp3TzZ1SlU4TGZETzNUSEY4SFBibW9MalJyLVRPbklZMVBBNXNRdDJwMFpnLTh5S1E1VjlzcFFmTjZrT2d0NUl0Zm9LTFU2S1hzZTRYYjh0SWwzYUFmakZXS0Zxb3ZtcGpWUVI5ajF6UUo3RHBBM0hBbmNxTmh0VEVUNGpqUWdSX2ZFaTY4Nmc?oc=5",
+   "date": "Sat, 26 Dec 2026 17:00:00 GMT",
+   "vu_le": "2026-12-26T17:10:38.819833+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 26, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTE1JSTcwQk1zWFdwRkZwZENYdEFHdXF3U2tIZWpoRGNLTzNCTDA4d3ZoMk5LMWlYeUk2aUVzNVhxNVNuczB2WVZqOEF2bVBaR0lkQ3JHZW5IUkV4dXA5RjFWekhXcll5V1RGQlFqRk15cl9fbms1VEJvM3hzU0RGR3BsQUdzeTVXcmFFY3pCdVVuV3pjdlNFUXVIZ0Z4N1pnTXBNMGJkbG9teFJOMEE?oc=5",
+   "date": "Sat, 26 Dec 2026 17:06:40 GMT",
+   "vu_le": "2026-12-26T17:10:38.819833+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half - CryptoSlate",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHloYTE1bWJhWmxucFNfekh5T2VQXzRhZmlOX1NDYi1zZ1NNTE9aYlRjcmdwcC1IU0V5OWVtbHExMGJ3bUdoTDl0b1pnUk02a1ZEcmhQQUVFYS02LV84U2wyTWRJNTJxYndWMGtGdmZHMF9QdnlJRDNuU1dLNXBlMkI1QzZuYzBIY28xNUlZN3pVQXN2SjJzbDV6WjNjZldmOVlNbVVyeWZSaG5vVFE?oc=5",
+   "date": "Sat, 26 Dec 2026 16:30:55 GMT",
+   "vu_le": "2026-12-26T17:10:38.819833+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Circle’s USDC falls below half of Solana’s stablecoin market - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMG9PbHdfRnZZZ3l0eno5c1AxR3UyQUozYTJqSHU4X2xSdFQ3NDJIZzJaYTM5N0w1QjBPMWE0WjRMQmowX0xGaS1RbDBXTndLc1NmekdZejdSaTZLM3k3UFNfQjZ1SmsySF9sdkVqSG1EODdrZUZsSDdycW1vVGRVMTVqM2RScG8tMWpYVldB?oc=5",
+   "date": "Sat, 26 Dec 2026 17:01:48 GMT",
+   "vu_le": "2026-12-26T17:10:38.819833+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Where Will Anthropic Stock Be in 5 Years? - Nasdaq",
    "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IWmlRX1lqSG9rMmhpWU1uSkJGYlNVT0VvcEJpZ2NOMmRVTDdTRER3N0w5QW0wY3VQY2piaTRrVGlJSDhYLWdxQ3JEWGJOeWpsTExUQTU1ZXFFRmJ4M2Y4TzlDNHlXWUQwRDZHX0lUZ2FZTnA3XzB5RmhPTQ?oc=5",
    "date": "Sat, 26 Dec 2026 09:39:00 GMT",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd1dHZy1UQ3NDdjJCaF9lM2V4a0Y5eG5JdjhLbkMxazdqNzZ6bi1mV3FTSDRuWEM2NnJMSndIUTBPd1N6Y29FclBaX0hOUlgtUnloOEsxLWU5bDI1X0ZhbnBvSFRWVy1ncHo2YWthczVQWjhXNEJTOEJLNVJLd2doeHdtVG14Z0NDcDUtQnhUcVVQaUhLSEZvWjRGdTFUamZRR192RlNKUEVvYmNZa1p0elA3ekVnNFhxa2NVZE96Y0EtTGxZQ2tCRGRncXljRGkyREc3Z3d3SdIB3AFBVV95cUxQNlZEdC0zdmtGRGQ5c3JSZUJ6NHlqWGNNN2RTSlNiN3lGaDRNeG5pNU9xX0NsSTFHNWFlaW8wX1JTWUtzaUNkS192YU5VNkNrU0VyWUxkUy1pWk9mcGRGNDJ5U1JxWlVoR3B0RElUVzd0UFBqbG9LQW5qdHlPUXJHeHFLTEhNZ2FLSXlFRjRtbVlCeXNIVXVKRDc3RC1KVUFJN3N1VjUtX1FsSnB0QVFNSWFTQ2VFakNLV1RwRXhCNU04eUh3LVUtdDFJSnY0aXNFNkVacnRreExSTjlo?oc=5",
    "date": "Sat, 26 Dec 2026 03:12:45 GMT",
    "vu_le": "2026-12-26T03:30:38.992814+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTRtcWhRX2RQelB6ZlVTRDVKcG96S0FBb0hzSXNad001ZlpzWGE3MXc2Y3Y2cGhEZ1Y5MS14WFhDeHZ1N2dZZjhqTjdKQVhZWlNXT0xwN29JZ3hMc0ZVNXc3LVk1RWJ4V3h2d2RyRHpQYWpoa0lFc0RCRU1INzRNWDJFUk92M1NkQXl2NEh4SkxWTzJhOWFucmFhSmtENHZ2RzN4LUJ0LXg2ay1qWUY5NGR0M1N1M1U5OHlSVVdYZE84T2ptTFZKOHJJQWZuRGViOGpZ?oc=5",
-   "date": "Sat, 26 Dec 2026 02:00:00 GMT",
-   "vu_le": "2026-12-26T03:30:38.992814+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "US-China trade truce lifts emerging market stocks - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTXFJVzREWUtsYmNmcXZIdW1zQTU4a19TTUtsaGd0RVU2YU9EcmFDdDB1NXdUY3ZZemZPTTVzYWJvOG43SWIySzFEbVdRVlBGWW9VVWlyakQzQk5jWTlFVWhtNmhXWHZQbGswZWVMT0F3WXE2Tm9hNHl0aHV3djNpTDlQYjhFTDRlc21fN1hyTGl1VlpHcG9sLWxnQTJkUDVzbHhUU3pjSm1xN05HeG9zbktUY0FfTk5vb25DbVdMZEtUTWNH0gHKAUFVX3lxTFBXMlgxRG9JVklZUUEwdXB5cFRFblhsLXJxOWJLNHhoRE5mSnNRWEhLWjRGMW51b0R4SjhYODdWRU8wZWRRRUxnX3JIcm9BRHJ4NVBBWVYyVC1aa05fb2Zyd2lZN0l4Y3R6ZkZjMlJUNzRQNU11VDJhSjBqN1lLU1VLTEdaMGxjSUlWbXBSUkx4R096S3ZNdHFLdHFxWDUxUGthMUdsZ0p0bW0xVnRuTlZHRlo5bnA1SC03bV9IVHdBZVg2S19UUVBBTEE?oc=5",
-   "date": "Sat, 26 Dec 2026 03:08:11 GMT",
-   "vu_le": "2026-12-26T03:20:40.500920+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNamNzNktmcGlQNWFkc2NLR1doSjVqS2FUWUc1SS05bllNTGQtZVU0eHB6T3UzeXk2aG0xbV9aTGVTSWZiVGpvbmxubVIwSDVOZ25uQlp5MzBkQzNfZkxKRmd1Q25ianpmaTdTcHBobVhGMEpWWTF5TFNPZWR1Z0FpaWdaUUtsY1A5NHcwWUFWQkRWblpaQnF5TmVIS1Q1TWkxT1ZLSUdZZ0tGMnNtQjRoTVVGSGhGdXMyVE1YT3dpdm1ONmtZcE1IUm1XVnZSVnhxNkNfMGl4SWFPdw?oc=5",
-   "date": "Fri, 25 Dec 2026 15:32:30 GMT",
-   "vu_le": "2026-12-26T03:10:48.222880+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 25, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXBWaG90THAyS0Nxak1mZUhHZU54R3V4b0tCblFiTG9PLUFMV3gzQUFWUHhzckwwUGlmSzNxQU5rd3ZPNzluSGU5ellEUThidHFEUmpfSkFRdVp0YVA0WG1GSEUwZHlUbHVET2ZDT1VKYVlFelpiZmZ5cGp1QlVKelZmMzFrTVV3RmhvVUhnb1dIMnJ2bmNGNTIzczAyRkhlVUNmUnZsWlpoRXY5YktN?oc=5",
-   "date": "Sat, 26 Dec 2026 03:03:57 GMT",
-   "vu_le": "2026-12-26T03:10:48.222880+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 25, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOGxXWWxDZ2Q4UXFWQ3loLTk5OXBsa0JELUtPMjMxbUlTeTB5ZUZnbDBEUXhJeUExM2F5MEExZE52bnFrazhTQ2ZEYkZSbGJUOFR6QlJRb0p0Szk5RVdOa1hyUlN6am1sS2FLWW9adTFBSE8yZlZ0TEJXOWpNQkljbndiY0hXRUVfOTR1TFEyRlR2cTFOTDVTUi1abFdSQktjMy00UWpqZEQyM0d4ZE9XUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 03:03:56 GMT",
-   "vu_le": "2026-12-26T03:10:48.222880+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Zacks Investment Research",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNnpqYjFVcW1sd2NILWVSOTNFa0plVWU3UGhub2JsZFVjZHJEX3BnbXBMNm12NS1McUhiT05nNVV3WEJJSHM1eGgwTDU2RVcxYVlDdUUxZXgyMUdlcVU5Y3ZhX2oxUFJySWd5NUpXdmhPSl9uT2hNRGttX1Jvc2tKemZvZVRiOWRONWhmanZEVmE4TUpDQTJ1aVpPNXh1SFNoVUdIeVhkYmx6eW1wX09TMHBEZkh6T3F3cVNGTjdR?oc=5",
-   "date": "Fri, 25 Dec 2026 16:56:01 GMT",
-   "vu_le": "2026-12-26T03:00:40.006270+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Geraldine Weiss Beat the Market Buying Blue Chips Only When Their Dividend Yields Peaked. General Mills Is Flashing Her Buy Signal and Her Warning Sign for a 68-Year-Old With $100,000 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNajRCeU95RVJITHlQdHpEMHBIY2RjaW5qZXVvSE1YVm1JYWRvWk9RaDRFZ2ZuNmFITkdnU1JHQWJGRlhkT19EUHNLYVE4UXVpeEF6SFJ6OGJUYW4zYmJnLWFFZ045ZlY3WVlWR0JkQnV1Y0tjaVpJVjEzMHVlSDYwTzBaTWptZ3B0bmxhU0x4UVRNTVN1a1BJaVQ3V2ZudHNmbmJHbzgtNGhUMExXQ0pYUWZ1SEhsNC1TNHAyRDk5VENlVDRXTlliOHlnV0I0R2kyUmJxMlFDNDdTelRaSWVmUl9uYm96MVNSS0xJM0RYcGlRSmIyQ0Q1aU5DNXZkMXBqX2lxSjBGcU1qN01XdW0xRVBSTm9vSHphT1VWR2NrRlNaOGZRQ1VRcUhSTmk0YUp6UnZ3d3lQZy1UMmU4ZFlhbWYxUzlCZ0E?oc=5",
-   "date": "Sat, 26 Dec 2026 02:47:00 GMT",
-   "vu_le": "2026-12-26T03:00:40.006270+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Geraldine Weiss Beat the Market Buying Blue Chips Only When Their Dividend Yields Peaked. General Mills Is Flashing Her Buy Signal and Her Warning Sign for a 68-Year-Old With $100,000 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOLUtGWG90anNnRDJZNl9scWlBcGlpeEQ5Wm0zZVFpbzZwSnJ0RnQ5N3pBeFdwT0daa3hhdWpENDhDaWkybllDaDhySllyalg0TktlUU5KYmowVTQ5UFVSSWh6Z0NydURfUFQ4MUs4dlpRT0ZoaWpLUFRxdWh6UTNyc1NBOTJHV3RzX0g5T0RtZmhTRmc2ODZwUUU4cVFPa0VwSVMxTEFDMWVRX2lVU0hBSF81UnI4NUwtMWNZVXV4LVpGeDQ1Wk5TMndabUd2UVNvd2lnTHAtUG9JZ1AzUHhZRUdib1BqYnBGLWtIam96R2psN1htNHlSR2s5Z2NVNDlYRlB3bWdiRXFmMVJzZWQ3LXlIb3lzNWYwbFFjLWVITktMVEFRLU9mYlBFYnY5MTYwZ2VoVHJMNWlBa2d3Q1RyRHFqNmdZX3owZHRXNHVFbnJFRzh3NUpTZEliWmliYktzbk5pcnkwaWl3MGQ4QmtxSmFzZ3NDQQ?oc=5",
-   "date": "Sat, 26 Dec 2026 02:47:00 GMT",
-   "vu_le": "2026-12-26T02:50:39.744383+00:00"
   }
  ],
  "erreurs": []

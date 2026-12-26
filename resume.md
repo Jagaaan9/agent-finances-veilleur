@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46106.52 EUR, jour -1.08 %, mois -16.3 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46134.3 EUR, jour -1.02 %, mois -16.25 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Faces Valuation Concerns as Investors Await Price Drop - Peradaban.id
+- [Intelligence artificielle] How Trump Eased G42’s Access to Nvidia AI Chips After the $500 Million UAE Crypto Deal - fish4news.co.uk
+- [Résultats d'entreprises] Oracle Is Down 38% This Year While Michael Burry Issues a ‘Could Fail’ Warning. What Would It Take to Get ORCL Stock Back to $150? - The Globe and Mail
+- [Pays émergents] Three stocks could take 57% of Oman’s FTSE inflows - Oman Observer
+- [Défense, énergie, matières premières] Columbia Small Cap Growth Fund Q3 2026 Commentary (CSGYX) - Seeking Alpha
+- [Crypto] SOL price on Dec 26, 2026 at 1pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half - CryptoSlate
+- [Crypto] Circle’s USDC falls below half of Solana’s stablecoin market - PrimeXBT
 - [Anthropic] Where Will Anthropic Stock Be in 5 Years? - Nasdaq
 - [Marchés mondiaux] Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027? - 24/7 Wall St.
 - [Défense, énergie, matières premières] FITZ: High-Quality Strategy Worth Shortlisting, A Hold (NYSEARCA:FITZ) - Seeking Alpha
@@ -450,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Occidental Petroleum Stock And 2 US Energy Plays Built For Higher Oil Prices - Simply Wall St
 - [Anthropic] Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail
 - [Anthropic] Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - AOL.co.uk
-- [Chine et Asie] Skyrocketing bride prices in China deepen marriage woes for men - The Economic Times
-- [Chine et Asie] China's cheap lab diamonds and fading demand squeeze the global diamond industry - AsiaOne.com
-- [Chine et Asie] Chinese astronaut breaks his country's record for one space trip, with months to go - 3News
-- [Chine et Asie] Haidilao rewards nearly 10,000 employees with almost S$19 million in gold - 联合早报
-- [Intelligence artificielle] Congress Clears AI Chip Curbs Barring Top Processors From Chinese Military Firms - The Defense Post
-- [Défense, énergie, matières premières] Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did. - The Motley Fool
-- [Crypto] SOL price on Dec 26, 2026 at 8am EST Crypto Prediction Market - Robinhood
-- [Crypto] Are Bitcoin & Ethereum Preparing For Another Crash? - CryptoRank
