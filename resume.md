@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46728.09 EUR, jour 0.25 %, mois -15.17 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46733.96 EUR, jour 0.26 %, mois -15.16 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Asian markets mixed as US-China trade truce offsets chip tensions - Free Malaysia Today
 - [Banques centrales et taux] Le dollar américain est en voie de réaliser sa plus forte hausse annuelle depuis 2022. - Vietnam.vn
 - [Chine et Asie] Semiconductor stocks lead losses in China as tighter US chip curbs loom - 联合早报
 - [Petites valeurs en croissance] 3 Exchange Stocks Worth Watching As Bond Volatility Lifts Trading Activity - Simply Wall St
@@ -457,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Safran: Acquisitions Interesting But Not Transformative, Overall Quality Priced In (SAFRF) - Seeking Alpha
 - [Défense, énergie, matières premières] NFLX,NVDA,META,GOOGL,AAPL,AVGO,SNDK,MU,ORCL,TSM,MSFT,SPCX,IBM,INTC,NOW,AMD,BRK-B,AMZN,MRVL,PLTR | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada
 - [Défense, énergie, matières premières] NVIDIA Corporation (1NVDA.MI) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Rachats et fusions] Sun Pharma stock completes Organon deal, expands global reach - AD HOC NEWS
-
-Sources indisponibles ce passage : 1 (exemple : actu Anthropic: HTTP Error 429: Too Many Requests)
