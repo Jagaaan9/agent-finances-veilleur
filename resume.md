@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45734.71 EUR, jour -1.88 %, mois -16.97 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45837.41 EUR, jour -1.66 %, mois -16.79 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Wall Street analysts split on Anthropic stock after nearly 80% post-IPO run - Crypto Briefing
+- [Anthropic] Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - The Motley Fool
+- [Intelligence artificielle] Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Yahoo Finance
+- [Crypto] Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming? - Yahoo Finance
 - [Anthropic] Anthropic, PBC (ANT) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Chine et Asie] Options Monk Morning Brief｜China reiterates liquidity support; chip-export tensions persist; Christmas market closure - Moomoo
 - [Intelligence artificielle] ‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA - Yahoo Finance
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] China Stocks Reverse Rally as Major Indexes Fall Friday - cwibc.co.id
 - [Bourse de Paris et Europe] PEA ou compte-titres : ce qu'il faut savoir avant d'investir votre premier euro - MoneyVox
 - [Banques centrales et taux] Grâce aux anticipations d'une hausse des taux d'intérêt de la Fed, le dollar américain s'est considérablement renforcé cette année. - Vietnam.vn
-- [Banques centrales et taux] Les cours de l'or sur le marché mondial ont baissé pour la troisième semaine consécutive. - Vietnam.vn
-- [Chine et Asie] Bitcoin Holiday Rally Pushes Price To $50K For First Time In Two Weeks - Mena FN
-- [Intelligence artificielle] AI: A Chip Bill Yes, Nvidia’s Nice List, Agents Wed & More. AI-RTZ #1312 - AI: Reset to Zero
-- [Intelligence artificielle] Mexico’s drive to build a chip sector on back of AI boom - Financial Times

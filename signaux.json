@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T10:30:48.464238+00:00",
+ "mis_a_jour": "2026-12-26T10:40:39.975055+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45734.71,
+   "prix": 45837.41,
    "devise": "EUR",
-   "jour_pct": -1.88,
-   "mois_pct": -16.97,
-   "volume": 34.08205495,
+   "jour_pct": -1.66,
+   "mois_pct": -16.79,
+   "volume": 34.2448958,
    "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3628,6 +3628,34 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Wall Street analysts split on Anthropic stock after nearly 80% post-IPO run - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaVU3UlVMekNha0g0OXAyc1JpSWg3NnJ3QXgyWUF4bzJXeEtteFFZbG5Ealg1czNXUDRDaGxzZzBjNzBwRmFqS3ZKNVZIZTVtQTdjdkh1ZUdzc0JhZF9Ibk1yVHBncm1YUFhfRktxNU9OanZjaHhfU3VxVjBUMGpVZEFHMEM?oc=5",
+   "date": "Sat, 26 Dec 2026 10:37:46 GMT",
+   "vu_le": "2026-12-26T10:40:39.975055+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNalJGeXNHYXktcnJjaUdOT0t0VWNTUW93SjdRSVVhaWp0LVlmaUtQN1FIeXFqRkxuaXJHSVJueW5sSVpoVEcxX3UxdmxSUmVOYkc4cXh1SGVXRUJyVW9PR1kzdGJpVjNPMlYwRnhPS3JxRk03c1JuUlJxekEwWmVXRWZPXzlNdGxBWTZHSDBwQ0FyYmF1Z1d6UHhQQTBoSHp5ekVDcV8xT3RtbDJaUWRsOHlrVjRnRUR2U29VckY1bkRxUG5kTWlMZ1FRWTZjbUdRc3JsYVlnalB2bUpadkkwRFlnNE1PRjlkOTR2UTZ0bk8?oc=5",
+   "date": "Sat, 26 Dec 2026 10:28:01 GMT",
+   "vu_le": "2026-12-26T10:40:39.975055+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXd2eU00UGNyT0M0eEVGMGcyQkRwQWMyOWs4UGVWYUF1ZDN2aDRsU2gyT0VlNHl0amRVeGlRdkc1WmxNbGo0TGhYd2xRdjhkLUJxalY1WXV3WXk0Y1FIaUZSOUNEOHpvb3QwY2t3SFE4TGRXVmVpcVBya0F0SElscEVIV3lZYzkzRTBfSjN2c0tzLUFk?oc=5",
+   "date": "Sat, 26 Dec 2026 10:22:01 GMT",
+   "vu_le": "2026-12-26T10:40:39.975055+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSEVyckptNXg4dkNvZXhhOUdVWEVBaGRzbGwydkxlRDJIRTNSUE9rX0I4Z0pOTzRDSUdfc1hjT3VZZXRGdjRvVE8yeGlpaHNtZExiZG5iU1UxQXZJZU1NWDFPblFLd0hiemxuaTUtbEY3SzVNQ3hSVG9JeFdZYWRkWFUzMF9CbzQtSWdERzFPZ1pGN01tRW5wZ2Fua19RakRi?oc=5",
+   "date": "Sat, 26 Dec 2026 10:12:56 GMT",
+   "vu_le": "2026-12-26T10:40:39.975055+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic, PBC (ANT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012?oc=5",
    "date": "Sat, 26 Dec 2026 09:42:49 GMT",
@@ -6396,34 +6424,6 @@
    "titre": "Wall Street rises ahead of Christmas, tech stocks support index rally - IDNFinancials",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU3dIVkJYdWNobzlMMTRhbktEcmxDdWRsWWJfRElIZnUzODNYOURWYUFudkFVX2xGQlk5OWtoeVBlaVdScUNKYW5kcWswQXhydDhIRkZmc0RkZWZNRmlZWm5qeFBscS1MR01TQk5JUzZKcGZzdVNMTU9uR0dBd3lsRm93M2NXMURVMXlPa3ZXN1F0a09lNllxVFBfVjRWX1h5M09oWHZjekp3NWhBbHc?oc=5",
    "date": "Fri, 25 Dec 2026 03:40:00 GMT",
-   "vu_le": "2026-12-25T18:50:42.672474+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Court ordered Galaxy Digital to pay BitGo $100 million for failed deal - CoinSpot.io",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbk5DRGJsQ1UxQUljYlZZUzZmbkYxU2drMTF5QjNDT2xPRVhFbzBUc3Q3dlhMWGVPcTVqR3FxVlFmb3RtZ1ItejkxYnpYM1k5Wm51Y2JsbkliZ2FacHRQTVhVeUFFSlQtcHJyM1pLUXYwTHZMNWppalp0SWdsS3U4Z0RSbllVOG1JQUpDbXd1NWpqdHpLSjZQVnd0RnYtemV2UFE?oc=5",
-   "date": "Fri, 25 Dec 2026 17:14:58 GMT",
-   "vu_le": "2026-12-25T18:50:42.672474+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Imperial Brands board is ready to back Altria and Japan Tobacco's £40 offer - Startup Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1l3cFdweXpNSkVnMlVRcXhhaDdMaEpsN3lkcXFRUmhFQ20xMHExMmVhcDJ5bmE1M19EOXlMSU96bkpNbWdtWXIwZHg1eXFtMFBrSVlqclBPSFRnMTN2Sy1XdGNQcUZPU0tkTWkyaUFMOE9XZWdXR3BwbFRXZEU2V3ViYUdibzdrWGZORGNscWdESldSd2pvMWFiOVJyVVRPcnRR?oc=5",
-   "date": "Thu, 24 Dec 2026 20:28:21 GMT",
-   "vu_le": "2026-12-25T18:50:42.672474+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "JTAI - Reverse Merger And Spin Offs Will Refocus Business On AI Infrastructure Potential - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRml4c0R0ZllMNTVSYXlNMDFTd0RqVGYzUVVNbjI5dEtJNnE4WDdIRkRFWEdLbGtkdDZ2T1RLemhzdmd0WWdyTUlSLWNhaER5Mi1EMXdsMVJ5VmhWZWV0Qk5uSDlwNkxTb2pHM1Q1cnhqbUxjU3A4VGg3S3ROT0ZvWk0xZHdEM21zR2dnMHlkOE4wTHZNbEcwWGcxd2lod0pLNXFOd1VhMGhzMDM3Rml1NVVYQWRiRV9rTms2blpjR0c3dE1TaG5Pcy1UZUJ3X3pSc3NUb3g4MnV1blZRSV9vWFRtQnlRWkJxbjFJMlFDX2VseTVLMTZkblhxMktDZw?oc=5",
-   "date": "Fri, 25 Dec 2026 09:49:53 GMT",
-   "vu_le": "2026-12-25T18:50:42.672474+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Why Saab Stock And European Defence Shares Are Back In Focus - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTg0WWlMQ21VLUlKLUhyMWNlaDdnMVVQejAtQUlUYnU5dGpqM1BwYWNiTnp3WURCU2RybHFDQldmQjhLVTZaRVVKWlJJY29oaVhFZTNEM1U2em9pTXU5eVlnbjFZT280M2FHWWZJOWoxRlJucVNYTzdvUFIxUC1TOU1Od1Vzd1QtZjBiSkRSOEY1S21TVzhUQWZwa3g?oc=5",
-   "date": "Fri, 25 Dec 2026 18:07:07 GMT",
    "vu_le": "2026-12-25T18:50:42.672474+00:00"
   }
  ],
