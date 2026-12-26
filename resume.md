@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45718.29 EUR, jour -1.92 %, mois -17.0 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45720.88 EUR, jour -1.91 %, mois -17.0 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Immobilier à Frouzins : prix, loyers et tendances en décembre 2026 - Le Revenu
+- [Banques centrales et taux] Cyberattaque au Japon : 11 000 comptes bancaires potentiellement exposés - Le Revenu
+- [Pays émergents] Calamos Global Dynamic Income Fund Q3 2026 Commentary (CHW) - Seeking Alpha
+- [Pays émergents] India extends order for Tata Power's Mundra plant to run at full capacity until May 2027 - Reuters
+- [Défense, énergie, matières premières] Cut losses, ride winners: Richard Driehaus' timeless stock-picking principles - The Economic Times
+- [Crypto] SOL price on Dec 26, 2026 at 3am EST Crypto Prediction Market - Robinhood
+- [Crypto] Strive CEO says Bitcoin could offer one of history’s best buying opportunities - PrimeXBT
+- [Crypto] Circle’s $100 million Variational deal leads week of about $118 million in crypto funding - PrimeXBT
 - [Anthropic (FR)] Dans 500 études, des chiffres « mesurés » sortiraient d'un ordinateur - Mediaterranee
 - [Petites valeurs en croissance] X Energy (XE) Stock May Look Overvalued Following Fresh SMR Project News - Simply Wall St
 - [Pays émergents] The Iran War Is Reshaping the Global Sulphur Market - Yahoo Finance
@@ -450,11 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Taiwan rejects China's "one country, two systems" model, warns against Beijing's control - ANI News
 - [Marchés mondiaux] Intel Is Up 55% This Year but Has Slipped 4% Over the Past Month as Chip Export Fights Heat Up. Can INTC Stock Hit $70 in 2027? - 24/7 Wall St.
 - [Banques centrales et taux] Taux de change, taux de change USD/VND aujourd'hui, 25 décembre : Le dollar américain se déprécie par rapport au yuan chinois après avoir atteint un point d'inflexion. - Vietnam.vn
-- [Chine et Asie] Semiconductor stocks lead losses in China as tighter US chip curbs loom - 联合早报
-- [Marchés mondiaux] EXCLUSIVE: ‘Semis Flush, Then More Than Double’: Top Analyst Sees 110% Rally Ahead for Chip Stocks, Picks - Benzinga
-- [Marchés mondiaux] S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com
-- [Petites valeurs en croissance] Did Rivian Automotive (RIVN)'s Fall Catch You Out? What Investors Missed - Simply Wall St
-- [Anthropic] Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Yahoo Finance
-- [Anthropic] Palantir falls 4.6% as Anthropic IPO and rate hike bets rattle tech - scanx.trade
-- [Marchés mondiaux] Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring - Yahoo Finance
-- [Marchés mondiaux] S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com
+
+Sources indisponibles ce passage : 1 (exemple : actu Chine et Asie: HTTP Error 429: Too Many Requests)
