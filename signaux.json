@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T01:30:40.825880+00:00",
+ "mis_a_jour": "2026-12-26T01:40:40.162100+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46780,
+   "prix": 46812.47,
    "devise": "EUR",
-   "jour_pct": 0.36,
-   "mois_pct": -15.08,
-   "volume": 2.50078832,
+   "jour_pct": 0.43,
+   "mois_pct": -15.02,
+   "volume": 2.65957474,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le dollar américain est en voie de réaliser sa plus forte hausse annuelle depuis 2022. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OQkZpZWh2bkpmcWllM3VjR0tBOTRNc0RBcEMtQlFmMHlmX2NsQWdJWnVNSEZ5bnBJOWZ4WFJMWnRNWkRfaW5lQ1dRSHhyRzVoYkpBdFJIdFJuSzNBU3hNV3NCQmY5ekdSbG9ocWpQSldjSlA4aUttMjVycFk0Zw?oc=5",
+   "date": "Sat, 26 Dec 2026 01:28:06 GMT",
+   "vu_le": "2026-12-26T01:40:40.162100+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Semiconductor stocks lead losses in China as tighter US chip curbs loom - 联合早报",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOXRUbWU3WmRpTV9UXzl1dDZaZUJaMXlNVVVpUm50UkFHT1ZPeFBhTXo1NFprTW9TeG9pTEhxUVFkQmhQYjVHeXV2Ulp0Vzg3dnVlZVRBNWwtejRsRE5YYWpqblczaklMeGhaMEpqOWN5dFpLQTN5dGZ1OTY3VVJiMlpMbXdLX2JmSzhqLVo5Sm8yMGJhNk5ZVkNjQUtyX0xpZ1J2MVBOVllaTEJJeUk3enBaZWR6eExNS3I5YmNTX3Z2NG92?oc=5",
+   "date": "Sat, 26 Dec 2026 00:34:35 GMT",
+   "vu_le": "2026-12-26T01:40:40.162100+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "3 Exchange Stocks Worth Watching As Bond Volatility Lifts Trading Activity - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVHM0QkpUWnFaWlZnSjJTellGWkw3SDNJMmRHOFNHTEt1bGdiNmtvOWdSbHlIYVJoZHRvZHp3OVFyUDlib3RmMWI4SDhhSjFIZ2h6TmhxQVhPaUtYMWhnR3ptMEhBQmFCYTdRXzkwSmVDeWdtN0ZDQWoyeVA4REt2NldUUGhmd1YwRlBHMnI0MGk3aVNJc1ZHQnpFRTBkQkdqNTZpaUkzYTlUcnFwN3pwZ3RzNVBpM2lWemFWMG1DdDA2dFJoZEJ2akg0bXFNV19fM2pnbVM3VWFMbHptdHdpZGFQem84aFM2UDZv0gHwAUFVX3lxTE1sdjl4Y0ltWGl5U1lySXBfSF93MWRSOEpxb09lR2ZMazdBT0N1Zll2ZFp1ZFRhM2JJbUNRMmRFZHZidEN0SnBFR2RWV3RmSzVvMGxKak90U1lncGtxMUF5clY4ZVYxNXJQUi1tbkJGZ1hpSktLbndqRkJFdUY5VTRqSHJxeWJIWlRUMkFjOUxfc29GTjBOWUZIVTNnVjMzU1cxaktRTV9XTWpHREVPM09BZlFCSUd0MFpMMjV1WkVPVUszYTRuUGx2Qmx3S3U4c2huRUQxYml5QWE1Wnp3c1B4Rm1iZXM4Tnh2SXZMOEdJWA?oc=5",
+   "date": "Fri, 25 Dec 2026 23:11:14 GMT",
+   "vu_le": "2026-12-26T01:40:40.162100+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Filtronic (AIM:FTC) Stock Looks Above Fair Value After New Contract - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ2hJaTkwUmpfejQ0dnFVb1BKLWFLVTA2QkN1LVpRM2Uxa1NtNXR1M2NaU1BORVcwR25IS3N0dlpuaThuM1RYNzkxUlJWQ0w1VG13alFnYUI4eVpXQVpRLWEzZEVJRWhwekVvYlZRWkxwejdUNTFLZU5XY1FncWljTlJmRi1vcDlEY2pNSUhrclhaX2lFbnBwTkdDNzlaaWNZUG9BZVRWUlM3N1NFMGNxZmhWcnFQaUt4czNaS3ljdU11M0U0MEHSAcsBQVVfeXFMTUxpd0tvYVZSelhPclg1Z0pMUl9taS1iSG1fcGdaOWpKbHdUVjNyZFoxcE1hbzhkT243WXVQbldtLTRVQjZFTlQ3YXYwSTltbnVNYkl4QWlIUXkzbVpEVHN1eWVjMjc3V1JkRzZzOU5rSWFaM0hPdWJzdFF6UVhOTFM0NjRMa3BNaFhySjZ3bHpWbENhdnFFd3RiN0R2M080Zm93RERwdjZXZUp0U3NLZFh5YTFZcE42MHlKXy14ZmtMQnlkLV9yaWNJU2M?oc=5",
+   "date": "Fri, 25 Dec 2026 22:08:05 GMT",
+   "vu_le": "2026-12-26T01:40:40.162100+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Shares fall in Japan and China after US stocks finish a second straight winning week - WGNO",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjRnT20zWFRNbEM2WkZUNGd3OXVsWFlPQnR5ZDJZY0xoSmNOcEtPR1k5cU5LQUYyaUR1cVI0NDdwNFY4bHBqM29LSDF0VW83YXI0ZlpaXzNQeEhUQVE3VTBDemVXQnJZRWIyUjFZekd3WWh4OUI3bmxBMDZLTEhiUk9UNzJ0WnhmVHpuZV9EVkZtQzRGd0dSaW1BenpZdXB4VGVpdXlhaTNqbXR0Z2VjTnozblhUNXNlQWZJ0gHAAUFVX3lxTE5xa2hTNG9WbDlfdTNEZ29wWHZELWtuN3hlUF9TRTVPUzNzb3FjaWFreWlyWG9XamtfSlZUTWJuY3NuYjBSQ3pLUVlxMF9qNDZLZWEyQzVVM1F4QzFaNWdvalV5cTJTYkk2dFhNUk5LYVBrelYxRk4xaDlDYnhlQmxiN2M3UkU1QkxCMkVVVmtkVW5oeVFpR3BPSEltLXZwS1RFSy1Pa1BEVVNoTWlqTVJBYTMyaVlUWkdsUDBJMHc4Zg?oc=5",
+   "date": "Fri, 25 Dec 2026 08:47:57 GMT",
+   "vu_le": "2026-12-26T01:40:40.162100+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Trump s’en prend à nouveau à la Fed et juge ses hausses de taux « ridicules » - Cointribune",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGVwdkxGekVSaUQwSmZudVg1a01YblNib3poblVxN0VmQndPeTZ2R3BncUc1QURKMXFRTGpMOGZ1WGZMVl9aVHoyWXJPVG9WNEY0X1haWW0zdHR6VmhrdmwwWmNBSlJ3U3RNRUt0YnFjYzVGYk92VUpNY1VhOGgzM2tUYkZCN1E?oc=5",
    "date": "Thu, 24 Dec 2026 14:17:37 GMT",
    "vu_le": "2026-12-25T13:30:42.268260+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNblhXbkprUUxOSzA1bWtvYU9qb1JGcjRNR3dmbGdadWVuejAxTlNka3J1ZnUzS3Nid1N5NXNRRnRCdGZlb3dBZC1ZOGtPMWpVd0VDdU1TbW5WcmctQVh1U0M5SUVTSEVXWU9saldCLUJpazQ2aXdxeEgtQU9iZTV1cXpJX0RlWkJGa1V4QkRpb0Vqam1VNDgwcTlJRFZTWjgyRjNodTlTTS0tdGRjU09LUFpGN2U0RFNyMEtnZDRFZ0R3dnNOMThjNUtB?oc=5",
-   "date": "Fri, 25 Dec 2026 12:00:00 GMT",
-   "vu_le": "2026-12-25T13:20:38.957720+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Un jeune de 19 ans sera jugé pour la fuite des données de journalistes - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQThkeWlWLXp4TnlOcmdsdTN2cHNhSFR6c1djMHJ4Z2I2TFdPT0tLODhWSzVvdkNxNXJuOUNUMmFoTTVpZEsta00tTDNfSGdzcDNFQkY2RzY4aHVRM1AxRjkwYnVnMm1KVHZzcDFPMHkycUN6bVphdWdkU1JYSWJTcExLbTgxbVdLV0dDR2ZsWURwZEtPZG85VWY5cDhQaHcxTl9hY1JybFZqa2IwMWJBSlpmWQ?oc=5",
-   "date": "Fri, 25 Dec 2026 11:19:50 GMT",
-   "vu_le": "2026-12-25T13:20:38.957720+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Un vol direct Mulhouse-Sétif sera étudié, selon le ministre algérien - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX2ZBaGNqRnBFelpNSWduckJvWXhUc1hEUnZCNDV4eUdBdjlvTEs0Y25rYXBMTG5nOExUYU1jbWN4Q2lSVU1xX3h1SlMxanF0X29wN01Rcm5DMC1oOFQ2MngyVXgya3lnT0E4X29iN0NFNFczUFNjMHFERmJNdEtFOHlGRnFWbF9TbFFLM2k0SVpLMFJDLTcxbmpMdW1BZGNRdlN3NjdwQmJJZVpqZ1VB?oc=5",
-   "date": "Fri, 25 Dec 2026 13:02:23 GMT",
-   "vu_le": "2026-12-25T13:20:38.957720+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
-   "date": "Fri, 25 Dec 2026 10:42:41 GMT",
-   "vu_le": "2026-12-25T13:20:38.957720+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVZUVTZDVVhsaXEzVUh2UkVTTmJRRDdOZEVfMS1WT2pyNHpEQ0dhZ0plZlIwT29Pd2tGdzZ3MGRfaE90Qk53YldlUHpYbU8xWWJhakcxNC12dUdHcU52d2hkVVV2d2JEX05NRjF0WHNUYl8yNElzSEhLT0FrYnlOQUQ3cE1uZlRVTWRQajBRU2x5MnVa?oc=5",
-   "date": "Fri, 25 Dec 2026 13:04:00 GMT",
-   "vu_le": "2026-12-25T13:20:38.957720+00:00"
   }
  ],
  "erreurs": []
