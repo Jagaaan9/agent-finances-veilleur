@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T12:40:55.603403+00:00",
+ "mis_a_jour": "2026-12-26T12:50:40.250418+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46002.18,
+   "prix": 45989.26,
    "devise": "EUR",
-   "jour_pct": -1.31,
-   "mois_pct": -16.49,
-   "volume": 41.75918126,
+   "jour_pct": -1.33,
+   "mois_pct": -16.51,
+   "volume": 41.92220655,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - www.stonex.com",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzNxYzdHaTVCdUVxcTk2UGZIbThjSk1EYkV5alJ6M0hhMGdValFUOEFEQlhDUERVMFY5QUxvaTFfM1pnUjV1ejUtY2hPTEdLcURxVmZrQ2RUZHlnQlQ3OXotM3ptd25jRXRtY2JhUHJySU1BSE9sTlhpSjAyek41Y2pfcFREZzV6bXBXZ3BYREZpaWZFT1ltVG9EWFozdmo0Y1V6NVJCa1l0V2xwUGs2d0VpWmtjdw?oc=5",
+   "date": "Sat, 26 Dec 2026 05:26:50 GMT",
+   "vu_le": "2026-12-26T12:50:40.250418+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "USD Coin Price (USDC - USD) price chart - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FWk05VDg5QW1NY3VsQmNucE1OVUZPMDJlc1dHRERqVzk1VFhqNkNXOEhaWWdUNk1VcTA2QmpnOUM2ejJmZF9XcWNnLTVoZU83X2ptcGJUTkdvWDFUdWdqS1EzZmphZw?oc=5",
+   "date": "Sat, 26 Dec 2026 08:50:50 GMT",
+   "vu_le": "2026-12-26T12:50:40.250418+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Price Prediction: Options Markets Eye $62,000 by June 2027 - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY1N1bHJEMVR6RG94ZzBlRmRTZnNJSi11SWJQTE8yV3dDaENEaC1Td181MTJHYVpOMGw3NFJGM3kxS2pPalhqcF91QlV6NWVfWHZMakNqbkU4cXdCamRMNGhxVUYwMWtlTHdXM05HbTlGWFE3WTZLWHNZbXNkeFduODFGZjNYTE1lZUdfTmxBZ1RtYkx6ZGNTM3MyMzBjWnNycVJ3aA?oc=5",
+   "date": "Sat, 26 Dec 2026 11:44:36 GMT",
+   "vu_le": "2026-12-26T12:50:40.250418+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Asian shares are mixed after chip stocks sank on Wall Street - 朝日新聞",
@@ -6403,27 +6424,6 @@
    "titre": "China’s stocks log worst week in 2 months on tighter US chip curbs - Free Malaysia Today",
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUTE1RndLTjVCSkkyaTFZUnBWRVQ0LThzQU5nY2N2VF8tdXRESnVwaVJlc0tjVTJMa2JBV1NlYkNTZkl6MGpad1IzTVY1YlBja0R5U1E1dU1GZmlWNlNlUkFUWjVNbUZSRkFzYXdkQ0ZndmY0YXFHNVFFd1p5Y1BMRjZzNGU5S0d3SWNHNU5tRHdab2RhTno2VVFfZkdjcEpMWTh2YXl3WEVyLXNXNGctaldnN1MtXzJvaGdxaUNTLWYxcVJUTUVJNw?oc=5",
    "date": "Fri, 25 Dec 2026 07:46:45 GMT",
-   "vu_le": "2026-12-25T21:10:40.282028+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Galaxy Digital stock faces USD 100 million BitGo judgment - AD HOC NEWS",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQzNwelMwTUdBeVdUNDZMYnN4SHg3Q0VPWllaeXdmTXliNDZtcjNJbUZPNjFLVi11SUpDQWZDNGl0M0dvZktSQ2tjcUxrOU5lOUJzWkR4Tkl3ZDBTN2Q2Y2N1Zy1UQS0tNm5NMWxETElBckZqNEZYX1VtNG9TVGQ4UHFxeDBIS1ppZGhGeGQ1TU5SWWRkSmlEdGFnTGJqWGZtQnB2VTlraGYyenVnZzlfNDIxQmhuc1JhS1dqVA?oc=5",
-   "date": "Fri, 25 Dec 2026 21:02:17 GMT",
-   "vu_le": "2026-12-25T21:10:40.282028+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 26, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmh1c2VqYTFuTjlMUVlNanM1MWwxLW5LZW04NE9RbGJ5Yl9PLUd5R3dISHRQZmp1TWNMaFVvOWdTM0JTOHBOenNRVFExcTBoa25TT2ZCMVhseHhDZl9HZ3QtTVVfS0FfYzR4dVJPUWVLR1oxN2xEZlJCUG1KcXg4TnFfbU1sY3ozNDNYaXY0LVdVOTd2QjJ6MXM1dC1VbzlncFM5LWFEMVpSVVlIR1E?oc=5",
-   "date": "Fri, 25 Dec 2026 21:03:03 GMT",
-   "vu_le": "2026-12-25T21:10:40.282028+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 26, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON2ROUkJuZ0xiY3IyZ2l3ZEs3ZkpIajNtNkYzWVloTkRRMk9HNzFfT2VXdlk0R1BHUGs4bnV3QkVvRjF4RnFSdXFId29VQXYybXE5SGhJS2s0MzB3eDZqcUNlOXRzRWpTOEh3VkxmMHJRa0pqa0pmNDRBVmk3UVlfSG9sLXViaHVNMWZtSUxndUUxOWFOZElNY3pvUENHdEtISHp5ZWk2d0NwN0JXdElGZjFBRWo?oc=5",
-   "date": "Fri, 25 Dec 2026 21:03:03 GMT",
    "vu_le": "2026-12-25T21:10:40.282028+00:00"
   }
  ],

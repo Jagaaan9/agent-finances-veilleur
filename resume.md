@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46002.18 EUR, jour -1.31 %, mois -16.49 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45989.26 EUR, jour -1.33 %, mois -16.51 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - www.stonex.com
+- [Crypto] USD Coin Price (USDC - USD) price chart - Business Insider
+- [Crypto] Bitcoin Price Prediction: Options Markets Eye $62,000 by June 2027 - CryptoRank
 - [Chine et Asie] Asian shares are mixed after chip stocks sank on Wall Street - 朝日新聞
 - [Pays émergents] Vietnam's single-exchange shake-up leaves most Hanoi stocks in the second tier - IntelliNews Lambda - IntelliNews
 - [Pays émergents] Ukraine's business lending boom fades as 50% bank tax and war risks point to 2027 slowdown - IntelliNews
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Glencore keeps Rio Tinto M&A open in aluminium, critical minerals market - AL Circle
 - [Rachats et fusions] Imperial Brands proposal gains conditional board support as deadline moves - London Daily News
 - [Petites valeurs en croissance] Credo Technology Group Holding (CRDO) Dropped, So What Is Driving Attention Now? - Simply Wall St
-- [Anthropic (FR)] Toulouse reçoit Toulon au rugby dimanche à 21 h 05 sur Canal+ - Mediaterranee
-- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
-- [Intelligence artificielle] China Threatens Retaliation Over U.S. AI Chip Export Bill - Radio Rebelde -
