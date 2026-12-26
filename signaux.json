@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T21:40:39.521610+00:00",
+ "mis_a_jour": "2026-12-26T21:50:40.014508+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45912.2,
+   "prix": 45973.95,
    "devise": "EUR",
-   "jour_pct": -1.5,
-   "mois_pct": -16.65,
-   "volume": 53.66446962,
-   "volume_relatif": 0.29,
+   "jour_pct": -1.37,
+   "mois_pct": -16.54,
+   "volume": 55.13344555,
+   "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRkdmQTNyN09SOXZ1TG9hT1FOM3E2S2VvMEhFZy15Z3c5bFdHR3VlZ1gyT3JRSVdhYzRHQlJoei01dTZFbm5lb1pBdnNiLU5RRU9weHZEa2lEQS13T2Z4clFqQ3BYUDBuWGp5dEMwQ2JvcEt0a3pfOWRCWVNoQVptQldZbWdLdHhFN3QyMjIwcXJ6bFVtbWVvR1FsUklRaFNtc09lRzYyLXlqbTBsUkpmRXRFOXRDUl9iS0syR25FS01FNjRfZEdjZEhGZ3hiQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 15:23:00 GMT",
+   "vu_le": "2026-12-26T21:50:40.014508+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Manifold’s ‘Bitcoin Below $25K in 2026?’ Market Sits at 1% With Five Days Left - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEtzVlhtaEx1M3d5U0daNnpDMEI5T0ZGRndtUzdXWS1Mcm1nZ3ozMGNSTTZRc3E0SGZKTjMtbHFQcDZuT3M2clFQMHlPakhFQ2ZDaWxtV3BNZTZyVGZvajZjcU0zRmIzSnFSU0lXMU9uRXlsUEpQbTRlOVlYWE5IbGFqa1JrNDJwc1R5Tw?oc=5",
+   "date": "Sat, 26 Dec 2026 15:23:42 GMT",
+   "vu_le": "2026-12-26T21:50:40.014508+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 26, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0xkQkFFMG0wMWhSWGZNUm1vd2hUTnpUVTd4aUFHZnVUaGJFenhSZ3A2NHNJeGlhbGJvV0hEcVkxbWc0MFpRa1lTeks0bnB0TlRyV243VXBBSC1MUXpnZkl0NHZZb2tBTFhzYzNrVHB1YkJqbDlLblNocDNWNDJUT2JxLTBwckpNVUE3eUJOa0QzZ1Z5Qml6b3BRcjhJQmN6QlE5NXZXN1FwZ2IycG1z?oc=5",
+   "date": "Sat, 26 Dec 2026 12:09:30 GMT",
+   "vu_le": "2026-12-26T21:50:40.014508+00:00"
+  },
+  {
    "sujet": "Défense, énergie, matières premières",
    "titre": "Why Energy Fuels Stock Rocketed 14.2% Higher This Week - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcXNIQmxjSjJJRmxWZUl0TlRvb3Q1ZkxXNE5SRm84TVpDSmhTX0hwSXBDaVRMVHBDLUNGaHNnQXdqR1ZRdTlmM1JPUGdYbVU3OHBPb2pkNHRjbGFVbVhHLTdpdjJJQ0tCRVhXeTRUQWlDcVNPYzVucnMxTFlIa0N6YjJ2ZkdNMUJKdDh5Ui1fU1daWXMyemFjMVhOUEs?oc=5",
@@ -6403,27 +6424,6 @@
    "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
    "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbjBpMXNjWmcyTjQ5U2xMUDc0b1MxTVBfcDM2Zkx6QWxpcElTd3VCTmJIc1NqcEpOMVRUdzR1dzREVjZCM3pna3FNd2kyYXBEb3R3NHBpRnJBOVg5V211WlJhV0xicXJsSE5YVkZNTDVxdXBHV1NEV3V6cWZVRWdObmVfbExINGhRUndvcnFWYmNTeF9udzB0a29pYjN2WFRGWi1aMmdTc3Q5S3JqWnJqN1Y4Qm5zWEh6QkV1c0FyY3Q4cEIyZDNtQXhJcUJzUEJBZ0J6SlNuWFhZYi1SQm9YN1pXWkZGT29IaGkw?oc=5",
    "date": "Sat, 26 Dec 2026 03:47:28 GMT",
-   "vu_le": "2026-12-26T07:20:38.279273+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Fed : Le marché parie à 85 % sur une nouvelle hausse des taux en janvier - Cointribune",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDVadUZiY0MydDlDTkJXc0FyUnhzd1cwdEpvQzc0OHZSSHhwbzRiMnowaTBzRXdQRzRLSURCSHF4d2txOWFMYW1sVXdaMUtNYU00Y1ZBeVE2SnZHRVVtdC1NUmJZR0RvRUwzbEFTcXdtY2hkSTBEbGNUQkNzalVXWlZnUmYtbUVuNXNabnlKbG4wOUsyUy1HM0k2aFA3QQ?oc=5",
-   "date": "Sat, 26 Dec 2026 07:00:00 GMT",
-   "vu_le": "2026-12-26T07:20:38.279273+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian stocks rise as calm returns after CoreWeave shock; Indonesia faces market downgrade - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0IxekoxZWtvQ0tXQ3I5a203dDNfVl96al82bnFlLWhIcFBxelVPMW5SMmZfMVh6Z3hjcktHT2ktaFNlUThBM3A2TW8zWUZZZXUwU0RRTzB2NXd2RHY1NTNuUGQzOXU5LS1ycXA1SjFhcmVRajY4Nk5zNTRCanJ0VXQtTHV0LUlEa3p0cUJqWDZqVnNpYjRkcFFlcFZGazRFZ2dZY0RlT1lyS2Fzc3JsX2ZKaW8?oc=5",
-   "date": "Sat, 26 Dec 2026 03:31:23 GMT",
-   "vu_le": "2026-12-26T07:20:38.279273+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China ships 50K humanoid robots, but nearly 30 makers have closed - Dealroom",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR3NxcWVQWldjR0JqRE16Y2xiZXhBd3FKeTRMNVFZaTB2T3dqcmgwSElUUTdiWkRCV3BBY1VKR21lRml5UUlHNk9uWnBBc3lxM2RMTTREYXlhdjhMWm9ZclFua2NVWXB5T1BVX0dBR2ljamJHcDhDb29zOUJvQ3RPdktBMnc1b21DSWN4T0ZnVzdheVZyT0xiaGpJbnV2QWc?oc=5",
-   "date": "Sat, 26 Dec 2026 05:28:25 GMT",
    "vu_le": "2026-12-26T07:20:38.279273+00:00"
   }
  ],

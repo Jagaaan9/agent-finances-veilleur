@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45912.2 EUR, jour -1.5 %, mois -16.65 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45973.95 EUR, jour -1.37 %, mois -16.54 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] 19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - 24/7 Wall St.
+- [Crypto] Manifold’s ‘Bitcoin Below $25K in 2026?’ Market Sits at 1% With Five Days Left - shattered.io
+- [Crypto] HYPE price on Dec 26, 2026 at 8am EST Crypto Prediction Market - Robinhood
 - [Défense, énergie, matières premières] Why Energy Fuels Stock Rocketed 14.2% Higher This Week - Yahoo Finance
 - [Crypto] Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - 24/7 Wall St.
 - [Crypto] Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash - BeInCrypto
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Where Will Anthropic Stock Be in 5 Years? - Yahoo Finance
 - [Chine et Asie] Asia stocks edge higher as Trump casts doubts on sweeping chip curbs - DD News
 - [Rachats et fusions] Zscaler Stock Trades $5 Below CrowdStrike’s Offer. Free Money or a Trap? - Yahoo Finance
-- [Rachats et fusions] Zscaler Stock Trades $5 Below CrowdStrike’s Offer. Free Money or a Trap? - 24/7 Wall St.
-- [Rachats et fusions] Navigating AI M&A Transactions In Today’s Rapidly Evolving M&A Landscape - Legal 500
-- [Rachats et fusions] Kenrik Industries Limited open offer receives no tenders - Multibagg AI
