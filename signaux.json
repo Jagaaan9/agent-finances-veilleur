@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T07:40:39.095261+00:00",
+ "mis_a_jour": "2026-12-26T07:50:40.242577+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45836.38,
+   "prix": 45863.23,
    "devise": "EUR",
-   "jour_pct": -1.66,
-   "mois_pct": -16.79,
-   "volume": 28.63003232,
+   "jour_pct": -1.6,
+   "mois_pct": -16.74,
+   "volume": 28.70278771,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Toulouse reçoit Toulon au rugby dimanche à 21 h 05 sur Canal+ - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbWN3ZGJNZ3NIYjJ0UGN0RFJ2UUZYUVVlTHFnU3ZwQmJhMXdnUmFzdW5sZHdaWWZtTWZMdWp6N0lvY3JGWTRucV9rN2c4S1JEb09QSVBVV1BNLXpQanVDWGVkQXpiNnAwNVFqbDFsbXdxdkUyLTZpZ3BFd1VRNDhsMHFaRndkVFhNczVlVUFPU1BtN3JyTU1hTWRpZDNMZlB0ZExR?oc=5",
+   "date": "Sat, 26 Dec 2026 07:13:09 GMT",
+   "vu_le": "2026-12-26T07:50:40.242577+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdE1Pb25vN3hNYjZzVXBiOW9NSk5TLUFRUHNvRWpkTzV1VGtqcGhkR3huc1dpVHhIVll0QTAyejNxLUVCVWRLbU9VVnNWLVJEWWltcXlZTks5RmxHNEdsMjNfX0NzdW96YXItSS05MF9NbTZUNkgtaWprVEJlUFpkUTAzN1Y1Z0RrcmgzQmNFMDVGVElMbnVJdXJWcWZkdmpLdGd3S0gwclBzWmZwVFl0LWRFTGVCcmFHNkhNYkkxLVg1cThDNi1jYnVMXzdIdTd4NTB4VlN3MVJOTUlvT2p0WHZsQUlPOE9FTEw5RA?oc=5",
+   "date": "Sat, 26 Dec 2026 04:56:58 GMT",
+   "vu_le": "2026-12-26T07:50:40.242577+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "China Threatens Retaliation Over U.S. AI Chip Export Bill - Radio Rebelde -",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMzBLSFpRV1J0T1ZRT1VTMDZxZ0N1LTdiSC1yMG5ydmpwVmNXZUszTFBreHl0dUdBdlR2c2RwbmJPT3JuWWxKQ2M0QXRKQkM1TjZqLWgzZlN4Y3BzLUNiRzJBYUl0T1JadE5HX1VPUlhjNmM2M1BYNERDNUJjZTR0TjJyUVdEOVhlYmNKa0RTd081aGZlb0RMcVNSdTJVcjZqVXAySA?oc=5",
+   "date": "Sat, 26 Dec 2026 07:09:36 GMT",
+   "vu_le": "2026-12-26T07:50:40.242577+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Motley Fool",
@@ -6404,30 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQk82c052QldfNHdRVVUyTE1Jd3pySm1pZmNOcl83WnRRRVRnLVJlQkFiMFVielFSWmo3OTd1YzZNd0Zrb1k1UkJQZmlpUzc2YlFlVW9WVjVkTmdZdWtNSUhMVklKMlRCRlZJc1hlQTUwX3dPTnJVSTJ3MXdnckpWNDlCQTlkUmRadjVNejlhaHpIbEFRcHVxcFY2WXQ3X2F6ek52OUhRS1BBTXJiSWhpU1Jrdkxvb2xYV3kta1pUbndTS3JpZFVwb1h0RWttWmh0ZmdGV9IB2gFBVV95cUxPMVB6Uk43bndyRnRqZUZpTVJWUU5rbjBOWktYeWdlckhiR2FhaFVqS1Q3ZENWdFZVM3hybF9JZWdVNUVmZDcycU1mcDRfT09GaHdzVGRORGZ3NURGOTAyb0h1RXpGZEc2dmdZOEtGeWNpNXNTdmZ5b0hQSUJTdnZ5UTdFYXlFUFc1QzRqcEtOemJZcEVfaTdfUVVHdDVRRkloMy1nTk5uaUpVNzRvdnAya2NIam5rZ2xJTGFPcUp5NVpiajdWZ3k1S2pkdmNUdWVabU1rQTlLOS1Hdw?oc=5",
    "date": "Fri, 25 Dec 2026 16:39:58 GMT",
    "vu_le": "2026-12-25T17:00:39.477784+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Think Emerging Markets Is Just Asia? Think Again - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORWlSRktYUGFneGJRNVBUazNrUWRfWGVlbVpSRzRkXzdxN0k0TWZyeUVrM3Yxb3ZSTHpkQldHMGQ3YmhpZmtNNmxVV0d6QkJGcFpUcEJFREF1X053bXN3WWNQY05jSDE0bm1sSXRZOWJ4alJYNjhjMVdjcUQ3bmhFS0Y3Y2x1bzJsTFA4alI2R2xXQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 15:20:00 GMT",
-   "vu_le": "2026-12-25T17:00:39.477784+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto? - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12T1Rualo3b0xqQjU0WDI4LUZPajlnMUpiMFYyaDEyeTZVV1paSVpoWEp5NDBUcjVnOXhfYk81QjRxNXgtR0hTalI1SmVrWUxBYUlmdjhNMllZcHJhRWdNSjRUQm9sQ243b2RwVnJ1djJGcjVmUkQ4aXhIUHVfUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 16:27:47 GMT",
-   "vu_le": "2026-12-25T17:00:39.477784+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUGtEOFNnQmdIcFRHN056bDhHVGp4ZnV4ZjRsLVZfZ0JJMjhFUzhxQjZHXzE5VHVLSHM3OGNBSzVydGNrQVA0UXF2czh6ajctN2F6U3cxTVNIYzNpTlZjWW52eHEzRUJqRzhtcnQzWnc4X3RBQU5ITDFtcFhLTERSb25YTmN2Yk9zeTFwMnhmSzRHcTFWOVVYWElSaTI5TVlRUEZEOEF4OVR1NWNZdFpyUW9nNVRPYWc5OUJwdlBMeFVLYWpMWkNCOThOd0s?oc=5",
-   "date": "Fri, 25 Dec 2026 16:04:58 GMT",
-   "vu_le": "2026-12-25T17:00:39.477784+00:00"
   }
  ],
- "erreurs": [
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
