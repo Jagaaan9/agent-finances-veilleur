@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46149.3 EUR, jour -0.99 %, mois -16.22 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46170.15 EUR, jour -0.96 %, mois -16.19 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic (ANT) Surpasses Meta (NASDAQ: META) In Market Value Despite Earning A Fraction Of Its Revenue - www.foreignpolicyjournal.com
+- [Marchés mondiaux] Is This the Most Undervalued Stock Heading Into 2027? - 24/7 Wall St.
+- [Résultats d'entreprises] Does First GAAP Profit Change The Bull Case For Unity Software (U)? - Yahoo Finance
+- [Pays émergents] Fidelity Emerging Markets Fund Q3 2026 Commentary (FEMKX) - Seeking Alpha
+- [Défense, énergie, matières premières] Top 19 PSU Stocks In India To Buy In December 2026 - Samco
 - [Rachats et fusions] DoorDash Needs $13 Billion in Cash for Instacart. It Has $6 Billion - 24/7 Wall St.
 - [Défense, énergie, matières premières] Patriots stock watch: Who’s up, who’s down, and who to watch vs. the Jets - The Boston Globe
 - [Défense, énergie, matières premières] Turkish defense authority shares KAAN fighter program engineering and production gains - ssbulten.com.tr
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Why Hong Kong-based expats are looking to build up overseas property portfolios - South China Morning Post
 - [Intelligence artificielle] Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access - Forbes Middle East
 - [Crypto] Cowan: Window for Bitcoin’s Historical Low Closes on January 14 - Moomoo
-- [Crypto] Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - www.stonex.com
-- [Crypto] USD Coin Price (USDC - USD) price chart - Business Insider
-- [Crypto] Bitcoin Price Prediction: Options Markets Eye $62,000 by June 2027 - CryptoRank
-- [Chine et Asie] Asian shares are mixed after chip stocks sank on Wall Street - 朝日新聞
-- [Pays émergents] Vietnam's single-exchange shake-up leaves most Hanoi stocks in the second tier - IntelliNews Lambda - IntelliNews

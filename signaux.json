@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T17:20:38.616472+00:00",
+ "mis_a_jour": "2026-12-26T17:30:46.881706+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46149.3,
+   "prix": 46170.15,
    "devise": "EUR",
-   "jour_pct": -0.99,
-   "mois_pct": -16.22,
-   "volume": 46.91763466,
+   "jour_pct": -0.96,
+   "mois_pct": -16.19,
+   "volume": 46.93213951,
    "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic (ANT) Surpasses Meta (NASDAQ: META) In Market Value Despite Earning A Fraction Of Its Revenue - www.foreignpolicyjournal.com",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMVRuajZRWmJBRXJVYTFObGdnSF9EemR4bnlYVXZzb2xqeFNTV2J3Smx4dnY2NXgwTzNieW1CQ1ZYVmVheUVVR3ZRSHJBLWVPenVsT1c3TXowMzRqNEpYbnF4TmxjN0hVT0s5RE1zb0JDWFhQWDhMTndTb1dhTzBFeXhDU2YwU2YzYVkxWU9DcGZrdlBmc09RTHN3RzJHbFR0aFFQZ2FEZlN6ZmhMUEZKSDNFdC0yUzFNWUlCbkNSNS1jRkl5eEtiMzFqYnlLdGp0bVkwMVBxWTRQZ2VDdFFvcQ?oc=5",
+   "date": "Sat, 26 Dec 2026 17:27:00 GMT",
+   "vu_le": "2026-12-26T17:30:46.881706+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Is This the Most Undervalued Stock Heading Into 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd2YxdURXVlZnRVNlTDV0aEZ6aUxjaTRya0VIdkFJWlRVZ1RlZ1ZUelpmLUVBd3JPVWF5b0c3UkJ4OGY2OGFqVkJFZTlNQWt6VThWdzhuQ1hQQzMwdDc4RGFjXzBScWdlQjlabUladW1LazFaYTdfV2l1Y2l0bmRXNnpMcmoxeGY3UThkdlVDQkRfeUwwNFkxN2VRWWF6UFd4RktBNUF1NkFoYTJPYkFLUllBdWFEbmpTQTRKOWV2RDF0ZGUxSXZTSEVMbw?oc=5",
+   "date": "Sat, 26 Dec 2026 16:04:00 GMT",
+   "vu_le": "2026-12-26T17:30:46.881706+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Does First GAAP Profit Change The Bull Case For Unity Software (U)? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHBOb2FmZjNCaUdTc0RMdUlPOTB5dXQ4d2xVNFJmWER3N2RVZUxXRUJLSUhtbm1Ra3pLdFFxMWtSOC11dndZVmxiX3lNSXJJSEFFczdndWp1dHBkaGZkbEtpaFk3cVJKWUI1dEhMQ2g1S2lFdmU1UXFqVEU5ejdPdHNlLWNTVGc5YVFzLWVHQTFTYzd5b0dMZ1dB?oc=5",
+   "date": "Sat, 26 Dec 2026 17:08:24 GMT",
+   "vu_le": "2026-12-26T17:30:46.881706+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Fidelity Emerging Markets Fund Q3 2026 Commentary (FEMKX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ3h4Yll0RGZmTGhMRkJJa1FfQ3JyY0JxM0FaTGl2NDNoOTgyLUNnYWRSZU1oZXRNVEgwYTJadWRlLVRDLVRFOVptaHdOM2xEVlpQQXRkZGtydDJ4WUg2U0RUT19kS0dmbXVVaW1vZ0F1UGxzSVo2VnFyNEtLTExwb3Bkby04OHY1T1dlR2FZdzFUS1lQ?oc=5",
+   "date": "Sat, 26 Dec 2026 17:20:00 GMT",
+   "vu_le": "2026-12-26T17:30:46.881706+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Top 19 PSU Stocks In India To Buy In December 2026 - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14aGtfQTlCVjdRUHNUazZWXzBOU0xzZU5KNEpXTHRJTTMxbU9ueVVIWml1bmFFdktuQTNsZklJWFFkSGtGS2FqMzRxd2Q2TERKTjdqYklQWnhNV2I2dEs3eV9uOWh1bU1HV1JlMWRuaUowUjNZNGNxLUlR?oc=5",
+   "date": "Sat, 26 Dec 2026 06:50:57 GMT",
+   "vu_le": "2026-12-26T17:30:46.881706+00:00"
+  },
+  {
    "sujet": "Rachats et fusions",
    "titre": "DoorDash Needs $13 Billion in Cash for Instacart. It Has $6 Billion - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaGZWWmZGNVlvckRuLWhNeE9pVUdBZUNGZVlJamp4ZFVqQTBUUXphdEcxVUROWkdlaXE2cWhkSjdtdlBHeGJVWTJneWtTcHZoT08xXzJLc1dzYkNmbkZ2b0VxQTh1My04NVNsNUhRa21FVHFXeHFoZDdmdklTRWVyb3B4dWpRN2NWWlpPN3kzeW1pU2tqdEVnaklqb2g0dUY3ZGh1NkxLc3dHaWQ4SVRmbDdiVDIwRi1od0NCdENVUVVyLUlOcWVzTmlsbTFPTFZ3c25LOGJKekF5RGM?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY3RKVUFiQzZtOVZFbUdYWlU5TEZ6eG44T0UtNGRlODI2aEpyZk1aWjk1Unp2QUpWWFB2ZVEwWm1TWGtmcFFxMm9jS2djTVVldWRQWFY2WUF5QjRxZDkwMnNQcDNiXzBzV2loMnpDY2hwSG1qNFppVTZ4WWRxUHd6NTl4R2Zoa2xaczRIeTVCV0tGcmI5Sno1Szc1N0xyazhCUjhBdmVndVBMOGtZVHZzX0Zmc05BU3hRSFpWZFVDYWdBUHRRQXZraE5OR2tHS3B3TU9YTGtFa3VPR3JrVmVLUzBNVXhmX2lRdnVpcFRpbDhYdWluYWpUUw?oc=5",
    "date": "Fri, 25 Dec 2026 14:20:32 GMT",
    "vu_le": "2026-12-26T04:10:40.432654+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Huawei employee dies in fall; family alleges workplace bullying - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRGhYcUxLeG90eXVmTTR4SDlfdkFEQVN2dnRTWGZjR1NSejBNbHIxbXRjNDlsa2kyV3lOZDlxajhxX2VPeVFnSXhHVmZwdEZNWUJFd2xNRW52elV3SVZoVGJUazlFNmQyNkVpNk5oakhFYXhxS2tkUEI3RGI4UWFJdktNV3RLTUpBMUJiUWd2ZmlGMVF4bzh6X0VBaw?oc=5",
-   "date": "Fri, 25 Dec 2026 09:06:32 GMT",
-   "vu_le": "2026-12-26T04:10:40.432654+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide - WEEX",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObnlscVVrVHp0ZDQ3TGVtY3ZBQm44b0xzN1plLUhOWHRsS1h3UVozd0tuZWFDb0hkekU0ZHh3aWQzTGdJazByeE5jd1NaMmNmeHI0bG83bUhtV2hwNk0ya2hmZFVQckxSR2lmc19nSVFBS19wVUxua2gzN29vUW05WWJyNFNEcnE5UlExSTZxNDVCNHVBajZlVnZLWHl1bGtVUWtrMDB3ejJkYkJtQ18tMk83bWx4YzlZVldhdEpHRHQ2eUVSQnNXU2M2V0g5ZVdZZVQ4YlNKZlJkbkxKLVZwUTNpZw?oc=5",
-   "date": "Fri, 25 Dec 2026 23:13:22 GMT",
-   "vu_le": "2026-12-26T04:10:40.432654+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 26, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZEJKRTFLVE94S1V6cXFrYkd5NksxdndTVllRUWItODZWRmpMX215VG5LcElBSVZOcGsyMUJyU3o0YTJBX2VETzE4U19ZTzNpRjNYVEt2eUNjZ0dSRmVab0dydVZoRTRIU0tZd0RDb1ZSNWd3NHVPTWlPeE94X0RFZDNERG51aW5ySzd2bTNxYXJLMXIzWXd2WjBwMzBRckxBNzRUN3dzVHZJY1pFZkNjWWRVZFAydw?oc=5",
-   "date": "Sat, 26 Dec 2026 04:06:00 GMT",
-   "vu_le": "2026-12-26T04:10:40.432654+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 26, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG1PMXN3ZjI2OWNvQkhJUkVXVDQxa2ppMUJDM3RCLXdRYmZxT0MwQnZoZnJvOXpYTW5YS3ZtaXVpYzRkRk9HTzFQdVJhWG0xUS02SEJpMUhQcFBmekE1QlpuMU9IMTl0TmFzemFBT1VvYjBJRDVMQW9oZXEyaDc1S2ltUElrQ1kyVmpzY0E0QjJkYXB0TnlncDVFdmZNM1dqRXFRNXlUSnZDODZMa25j?oc=5",
-   "date": "Sat, 26 Dec 2026 04:06:01 GMT",
-   "vu_le": "2026-12-26T04:10:40.432654+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 : Paris recule face aux tensions avec l'Iran - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU2dsdDJRUXBPWlVlZTFfQkN3c195Y0t5TlBzVUNZTThEOUNDRFMwd0lIY0l1eEVCVlpVLW5LM3ZRcDlndlV2czdnVnVzdGRRVU11ZTJZb0xsMXBYdElidE9BX2c2ZEdBU18tOEVPdlBQTllXS1dkbFVucDgySmtiNmRROUNBU3NhUktWNmVvMzIzOFUza1R5bHdjVFFSYVo3V3hJdDdZZXUyaDF1UVZYLWJhU2J6WF9YSWlsRkQ0aDJmV0x3cm0tZmFzTXgyd3dGcWdObllGMDUxSG8yUmdmS0RDbUh0SlRGUnNV?oc=5",
-   "date": "Sat, 26 Dec 2026 02:17:00 GMT",
-   "vu_le": "2026-12-26T04:00:38.834266+00:00"
   }
  ],
  "erreurs": []
