@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T01:10:40.185418+00:00",
+ "mis_a_jour": "2026-12-26T01:20:51.065875+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46567.14,
+   "prix": 46686.23,
    "devise": "EUR",
-   "jour_pct": -0.09,
-   "mois_pct": -15.46,
-   "volume": 2.0021858,
+   "jour_pct": 0.16,
+   "mois_pct": -15.25,
+   "volume": 2.22259136,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "2027: 4 dirigeants « faucons » de la Fed perdent leur vote au FOMC - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXV2NjFMNERnRUR0Mjk3S25RUkNWTXZtMWpzS1NMWnhCX19yQnZ4WjRLdmZpbUNCYkRId2N6R1hmRm9aSkFJLUU1dVRnOXVMaTFtSFZCQ21wUGEyclRaSVlwUXE0dTc4TDJrcUFvd1prRUItY05BN2RNR3o3Z0ZvM00zaGcySENZZEItUFJLWi1lVVdHOExucTBIbVFCTDA?oc=5",
+   "date": "Fri, 25 Dec 2026 22:16:00 GMT",
+   "vu_le": "2026-12-26T01:20:51.065875+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views - Livemint",
@@ -6418,14 +6425,10 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONXNpVW1XYWV4X0VJeHhUNGRDZnhsRWRUUXlBNWRJYldEOURSMVBIdTdtODA4c2FINFZWUkRBSG5BQTZwYklKbVJUbTZFUG9tbklWUDJCcU00MEJEZzRTNjlvRm1tYlhrWHpFOXpmQ1VaczBmcEJVQ2JzNnl1LUlMcHpoVHdZODNKZEVBTWxid1RUWVRxRGRlOERDVzVUOEtEa2ozQjY0NWN0dTB3c0E?oc=5",
    "date": "Fri, 25 Dec 2026 13:02:22 GMT",
    "vu_le": "2026-12-25T13:10:40.179876+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Why The Santa Claus Rally Is Make-Or-Break For The 2026 Stock Market - Forbes",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSDU4bGN5OV9tcXJrTHRYNmtJVmpTNEJhMkRGS0JRTUlKSl9haWpwNWJKbGdFYV9WNVI2TXQ2cjJUSERkRll2NmlWMVYxd2hnbHNaS1c0bmpINnN2NUlsT3Fua084bGo2dTRTNWYtaUR3VmNEeEZEeV8tZVZOYTh6UTBDNFd0MHM1S0VKUmJaY2V5N2Mybm5McTdiN2RQQ3ljdk5NX205QmhldmNjQS1hOVU1YVFsMjlmZ2xkU1lhUzl0dkZjVUJtMjNBWUhpREVlYzJXYVlyVmZmaXQwcS0yQ09yNA?oc=5",
-   "date": "Fri, 25 Dec 2026 13:00:00 GMT",
-   "vu_le": "2026-12-25T13:10:40.179876+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
+ ]
 }
