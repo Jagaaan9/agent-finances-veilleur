@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T10:00:38.626395+00:00",
+ "mis_a_jour": "2026-12-26T10:10:38.037498+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45640.31,
+   "prix": 45590.6,
    "devise": "EUR",
-   "jour_pct": -2.08,
-   "mois_pct": -17.15,
-   "volume": 33.16192219,
+   "jour_pct": -2.19,
+   "mois_pct": -17.24,
+   "volume": 33.73910382,
    "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
@@ -493,7 +493,7 @@
     "mois_pct": 5.33,
     "volume": 272538,
     "volume_relatif": 1.53,
-    "capitalisation": 387209015,
+    "capitalisation": 387209027,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -1120,7 +1120,7 @@
     "mois_pct": 32.96,
     "volume": 505293,
     "volume_relatif": 1.59,
-    "capitalisation": 3260696946.7575073,
+    "capitalisation": 3260697036.476295,
     "per": null,
     "bourse": "TRADEGATE",
     "secteur": "Electronic Technology"
@@ -1802,7 +1802,7 @@
     "mois_pct": -20.71,
     "volume": 34083702,
     "volume_relatif": 1.15,
-    "capitalisation": 475690044,
+    "capitalisation": 570101809,
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
@@ -2028,7 +2028,7 @@
     "mois_pct": -26.87,
     "volume": 4364655,
     "volume_relatif": 1.91,
-    "capitalisation": 4320000000,
+    "capitalisation": 3739199982,
     "per": null,
     "bourse": "SZSE",
     "secteur": "Producer Manufacturing"
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Presque sans voix en répétition, Félix joue sa place ce soir sur TF1 - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdHFpaWY4dzZFdGZTekEyUWdqbmlQVkFwMEcwNlF2Mmw4Z0xDT05yQUd0NTNKUVMxYmpsdi1DZFhzeFQ4MFBwS3V5alE4TVRRMHM0LXBKOHBOY0ViQ3lHWmdaOGJkUTI1Ujl0aFJwVUFpTGtYYUdjQ0JObjZBd2NUVGhUUVNMODZJaEhrTHlEd0V6c29kQnU1ZjBpd3ZuaVA3YklmVGxZQTNUVVpJaGpJ?oc=5",
+   "date": "Sat, 26 Dec 2026 10:04:47 GMT",
+   "vu_le": "2026-12-26T10:10:38.037498+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPekhyRnVRN0Z0V0RxbDZMTnh0SVdSVEdqVEFXMHRqLWxHV2JtRTdOX2N3RGpIbDFmQ252UDZFcEZJdVQ3dl9nQzViSkJCME1NUUdqQW1NM3lwVXFWbFVkR21xWHY2TnliRVg5cmF1RHVNV3dVNktXWDVkakhnSHJabTQwVmE5Yl9YMENTdXE5UDdSOUVJUGhiLXMxRmVZZ1J4dXQ4NTl2VVRKX3lDSG9NNkZra3JXZGdkcnp4NDJkNUpzMEdwZ0liNERHaDY3QmF6Yzh6RFFTNHpmMGw4clFTODZ0OFlEVjROYmRFU1l3UzUwUGZXVmdObERQckZlMlRQdkFLa016OU14UdIBjwJBVV95cUxOZF85cEJzMVdmU29vc2c5SXBiazFRV3RkY1pMY0NaOEpPR3NoNGxFUmN5WGpzaXROMHN5aG1STlhsWTR5UXIzOWR5WkJBVm11WnZUWHBWZ0ZRdnFBNTV0aUdnREtHaTYyUmZWY3V0NGE1VkwtRExZVGZEWVNfanRvWUEyelRTQ0dwN1FlZVlFMlRRSmVfLXFTaDJVTnRtRXFxUUZFTlJxdExsTEJ6MzA2S0hQWVA3RFJMZDhGOFJEczRaZXg4MU5OdDMwdU5VcWxwT2UzSVhkQjRmWk5kaXNHWE1wVmxHWjBhY08tdVllN1ZKYUlXVUs2bU1ZdWJhb2hzTVZ1ODZrbW5WQVZ4a3BZ?oc=5",
+   "date": "Sat, 26 Dec 2026 09:47:48 GMT",
+   "vu_le": "2026-12-26T10:10:38.037498+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "The changing face of the FTSE 100: How a decade of deals saw big names lost from the UK stock market - This is Money",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVzllcllTQ2IzWnIyOXpzd2V3ZlhPbHJJZ2MxWUZBLS1mdF9qb1lVaXNKNDdJQlZZQTFFUm91c3F5bk1qby0yWnEtT0hwR0lCc0poNzBiZXcxYmx1LVJ0MkNjeFBiQktFTHIwb2FqeDFMeXhMY1oxdnZYdTEwdEQxUEZjT2I0QThwbU94REJUVzN1OFR2UUMyb2NRdkdaRE1fQUpnYXdzUnJUSC1qREcxdmhvSnhYU00ySzQzbFBncFNSeEVUaWdObUNBTExqLVBZcjRDclAwTQ?oc=5",
+   "date": "Sat, 26 Dec 2026 09:54:39 GMT",
+   "vu_le": "2026-12-26T10:10:38.037498+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 26, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZTNGb1Jza1gydzF2cGxSSFptM200OTFFSmJlWW1RaElvM1dzMzZMdHo0cUFiX2w3aXVlbGRuLXNUUWg5VzEzNTVQbHRneEJLTHFFbWRmRnJZMXpBVEg2bmJTZEZBM0hSbUc5WUtOajB5XzQ0aUhUS3FKUGM0bGR2ek5UV2lPN0ctYkVDTGdDcXcwMTlPYnlvNEdMbGNjbEtGdnJMVzRhVFl3cGRZYlpJ?oc=5",
+   "date": "Sat, 26 Dec 2026 10:03:18 GMT",
+   "vu_le": "2026-12-26T10:10:38.037498+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue - AOL.com",
@@ -6397,37 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa3R1ZldVZ0JuWXBJUFBKQUxUb3RoZTl5ZVpaV1JQa0dqQmNXNHVfNU9wYzhvdV9mVWE2MGJuYTVqUFNLdzJPaEliUnlDUkN6R29UUXpFNmRSdWoxQnRkV3JGUlllUk03eGczX3NicE4zbzZqU3FsYVdycTRCYU1XN0VqTUlzQUZnR1ZabXNfVy1BU3FzQUVDZWtpRmQyWmdtaExPUEl5cnVucWtBMzZ0NXlsaHdRdjFDMlc3WUNWNDlIZGQxblBqVU9CMUh6cW1HWGhCd1gyb9IB3AFBVV95cUxNZW94VmNUZERMSWpIb0N2aHhQSEtNWUZyamtpV2ZDQjBaemtRZFJ4dkI3U2xyd0tlcHVMOVVkcWhWNW1nTVlaZXd3SXR3Um9xdFctUVZZRXlDZFJ2NDJIMG9hM19vZVloaXlCb3VZaGRkU3Y2R1lPcDM4VWhVak1ob3QzQUhUcHp1M1VwaG1OdVh5WDBaUFRmZWFRc09SamxGZmdySHEtQkQwcFhwMG52Q2VId21vTklXM01GRXJiUlpWQ05RQk53a2Z1VmZ5TUduM1U0MjhrQzFvNzJh?oc=5",
    "date": "Fri, 25 Dec 2026 18:09:21 GMT",
    "vu_le": "2026-12-25T18:30:40.173661+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Dow Rises 0.86% on Santa Rally Day as Trump Signals Semiconductor Export Control Bill - 조선일보",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQXp0eDd1aWxjU21sV3otWUM2bm9wT0xYRG54aWxEWFoyRzJzVkR4ak42Rk9NMHlETUgwZDYxT1V2Nk9vbU5ieXQyQ2ZSWkh2VVBmd0xGR3loOUlLVklwakpBQ3g3UzRCdGRjYkVOaHZabEkxeWFpQWNKZEVpZ2RHWm9OVjhxU0NGY0xZT1VR?oc=5",
-   "date": "Fri, 25 Dec 2026 00:51:52 GMT",
-   "vu_le": "2026-12-25T18:20:39.279492+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux d'intérêt légal 2027 : 3,33 % et pénalités à 9,99 % - www.comptanoo.com",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yUVJ0SFladkRHMjBPZ0c1dExKcWY1ZnQ3cGxMV1h2dFZ2SXd1aFdkS2MzdktKeFFSUHJna3dQelVVTzhZRGh0TEFMNWw2QVFWSWlFRkc1OXMwMGl0MF9nRXM5dUR3U19DMFhDUVpZYw?oc=5",
-   "date": "Fri, 25 Dec 2026 18:15:28 GMT",
-   "vu_le": "2026-12-25T18:20:39.279492+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVEhnNUdRcXFPTW5uMTZ5VTJBTzJXYW41S0Y2VWJuYzJraUFNbS0yVTdoZldJX3pxa1NORjVqYl9EY3J0ZW0wUEFMWDVmUGRXa0haS0RrNUJVUnBLZUYxLXQ1dE0taEx1WTR1YklLbTZjMmxEVVdDRl8yV1RQZ2pGSnVWLVpiRUlPNmdpU2hrRjRzUjFrSnU1clV6a3o4em5TbnFCQ184TXRNYURRWE9NcjJsdWxIVnFxaWphcTcyb00?oc=5",
-   "date": "Fri, 25 Dec 2026 18:17:00 GMT",
-   "vu_le": "2026-12-25T18:20:39.279492+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Top 20 Shares For Long-Term Investment In India For December 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19lTDRSSlBMY0kzOUhFc2JXTGxaaE9FWld6VlNwMVZ6N3BENjZRa1FZdFFJbjdDQ1MwMHZ5eHFheS1abWJBZGRJMFJZM3h5OVNxYW04eE1WUjhLN0VBT0ktMDA1c21NMUc2TkJIb3ZpTUFXOFdYWUlWWDd5QlJtalRacl91WlVDOGgzUkxtUXNzUEd6WVB1NVZsZEtJZnpxZjBKbjBHN1F1ajZ1Sk9EZlpEX0JYYWNi?oc=5",
-   "date": "Fri, 25 Dec 2026 06:51:06 GMT",
-   "vu_le": "2026-12-25T18:20:39.279492+00:00"
   }
  ],
- "erreurs": [
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

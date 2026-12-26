@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45640.31 EUR, jour -2.08 %, mois -17.15 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45590.6 EUR, jour -2.19 %, mois -17.24 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -39,7 +39,7 @@ POSITIONS ET INDICES :
 - Slate Medicines, Inc. (NASDAQ:SLTE, secteur Commercial Services) jour -8.52 %, mois -99.78 %, prix 7.52 USD, capi 382609632, PER None, volume x0.54 la normale
 - Elmet Group Co. (NASDAQ:ELMT, secteur Producer Manufacturing) jour -8.07 %, mois 26.64 %, prix 22.77 USD, capi 698149665, PER None, volume x0.56 la normale
 - InSilico Medicine Cayman TopCo (OTC:ISLMF, secteur Health Technology) jour -7.99 %, mois -20.84 %, prix 3.57 USD, capi 2057725126.6511798, PER None, volume x0.15 la normale
-- General Fusion Group Ltd. (NASDAQ:GFUZ, secteur Producer Manufacturing) jour -7.96 %, mois 5.33 %, prix 4.74 USD, capi 387209015, PER None, volume x1.53 la normale
+- General Fusion Group Ltd. (NASDAQ:GFUZ, secteur Producer Manufacturing) jour -7.96 %, mois 5.33 %, prix 4.74 USD, capi 387209027, PER None, volume x1.53 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
 - NEC Corporation (OTC:NIPNF, secteur Technology Services) jour 0.49 %, mois 36.42 %, prix 35.755 USD, capi 49889633826.04953, PER 23.8, volume x910.31 la normale
@@ -95,7 +95,7 @@ POSITIONS ET INDICES :
 - Golden Agri-Resources Ltd (LS:A0NC6L, secteur Process Industries) jour -8.77 %, mois -8.77 %, prix 0.156 EUR, capi 2145248728.7019749, PER 5.6, volume x11.81 la normale
 - Plug Power Inc. (XETR:PLUN, secteur Electronic Technology) jour -7.92 %, mois 9.42 %, prix 0.9912 EUR, capi 1451152556.5181634, PER None, volume x1.04 la normale
 - D-Wave Quantum Inc. (GETTEX:RQ0, secteur Electronic Technology) jour -4.16 %, mois 35.27 %, prix 8.484 EUR, capi 3260697036.476295, PER None, volume x1.04 la normale
-- D-Wave Quantum Inc. (TRADEGATE:RQ0, secteur Electronic Technology) jour -4.13 %, mois 32.96 %, prix 8.398 EUR, capi 3260696946.7575073, PER None, volume x1.59 la normale
+- D-Wave Quantum Inc. (TRADEGATE:RQ0, secteur Electronic Technology) jour -4.13 %, mois 32.96 %, prix 8.398 EUR, capi 3260697036.476295, PER None, volume x1.59 la normale
 - Concord New Energy Group Limited (LS:A14QFY, secteur Utilities) jour -3.23 %, mois -3.23 %, prix 0.03 EUR, capi 267414732.85586116, PER None, volume xNone la normale
 - PATRIZIA SE (XETR:PAT, secteur Finance) jour -2.5 %, mois -8.52 %, prix 7.41 EUR, capi 636107206, PER None, volume x1.82 la normale
 - Sivers Semiconductors AB (TRADEGATE:2DG, secteur Electronic Technology) jour -1.72 %, mois 12.16 %, prix 1.199 EUR, capi 376354201.5546584, PER None, volume x0.41 la normale
@@ -153,7 +153,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangmen Kanhoo Industry Co., Ltd. Class A (SZSE:300340, secteur Process Industries) jour 20.03 %, mois 26.89 %, prix 8.21 CNY, capi 2261975775, PER None, volume x9.99 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 19.85 %, mois -20.71 %, prix 1.57 CNY, capi 475690044, PER None, volume x1.15 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 19.85 %, mois -20.71 %, prix 1.57 CNY, capi 570101809, PER None, volume x1.15 la normale
 - Sanchuan Wisdom Technology Co., Ltd. Class A (SZSE:300066, secteur Producer Manufacturing) jour 15.02 %, mois 31.92 %, prix 4.67 CNY, capi 4856955138, PER 606.5, volume x8.56 la normale
 - Motic (Xiamen) Electric Group Co., Ltd. Class A (SZSE:300341, secteur Producer Manufacturing) jour 12.39 %, mois 15.31 %, prix 12.43 CNY, capi 6451317011, PER 32.5, volume x6.16 la normale
 - Ongoal Technology Co., Ltd. Class A (SZSE:301662, secteur Producer Manufacturing) jour 10.76 %, mois 31.53 %, prix 62.08 CNY, capi 7201280220, PER 80.0, volume x1.83 la normale
@@ -171,7 +171,7 @@ POSITIONS ET INDICES :
 - SeeYA Technology Corp. Class A (SSE:688781, secteur Electronic Technology) jour -16.92 %, mois -33.5 %, prix 33.25 CNY, capi 33250000099.750004, PER None, volume x6.85 la normale
 - Zhejiang Whyis Technology Co., Ltd. Class A (SZSE:301218, secteur Technology Services) jour -13.99 %, mois -40.46 %, prix 50.31 CNY, capi 5737352665, PER None, volume x1.34 la normale
 - Kunshan TopA Intelligent Equipment Co., Ltd. Class A (SZSE:300836, secteur Distribution Services) jour -13.85 %, mois 20.03 %, prix 37.21 CNY, capi 3448831385, PER 36.0, volume x2.36 la normale
-- Jiangsu Tongling Electric Co. Ltd. Class A (SZSE:301168, secteur Producer Manufacturing) jour -13.44 %, mois -26.87 %, prix 31.16 CNY, capi 4320000000, PER None, volume x1.91 la normale
+- Jiangsu Tongling Electric Co. Ltd. Class A (SZSE:301168, secteur Producer Manufacturing) jour -13.44 %, mois -26.87 %, prix 31.16 CNY, capi 3739199982, PER None, volume x1.91 la normale
 - Suzhou SLAC Precision Equipment Co., Ltd. Class A (SZSE:300382, secteur Producer Manufacturing) jour -13.39 %, mois 14.16 %, prix 10.48 CNY, capi 6738217584, PER None, volume x1.22 la normale
 - Beijing Haitian Ruisheng Science Technology Co. Ltd. Class A (SSE:688787, secteur Commercial Services) jour -13.18 %, mois -5.05 %, prix 96.8 CNY, capi 5839477613, PER 284.0, volume x0.83 la normale
 
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Presque sans voix en répétition, Félix joue sa place ce soir sur TF1 - Mediaterranee
+- [Pays émergents] D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India - Livemint
+- [Défense, énergie, matières premières] The changing face of the FTSE 100: How a decade of deals saw big names lost from the UK stock market - This is Money
+- [Crypto] HYPE price on Dec 26, 2026 at 6am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Is Now Worth More Than Meta With 15% of Its Revenue - AOL.com
 - [Marchés mondiaux] My Top 4 AI Stocks to Buy Before the 2027 Rally Begins - Yahoo Finance
 - [Banques centrales et taux] Fed : Le marché parie à 85 % sur une nouvelle hausse des taux en janvier - TradingView
@@ -454,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] FRDM: A Better Way To Invest In Emerging Markets (BATS:FRDM) - Seeking Alpha
 - [Marchés mondiaux] CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead? - Yahoo Finance
 - [Banques centrales et taux] Semaine à venir 25-29 janv. 2027 : Fed, PIB US, ASML en 48 h - Admirals
-- [Chine et Asie] ‘Demon Chef’ Alvin Leung of Bo Innovation’s post-Christmas leftover turkey congee dish - South China Morning Post
-- [Intelligence artificielle] 2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Globe and Mail
-- [Intelligence artificielle] 2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail
-- [Petites valeurs en croissance] Is State Street (STT) Undervalued As New Mandates And ETF Launches Lift Growth Hopes? - Yahoo Finance
-
-Sources indisponibles ce passage : 1 (exemple : actu Introductions en bourse: HTTP Error 429: Too Many Requests)
