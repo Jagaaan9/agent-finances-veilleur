@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T16:30:41.924537+00:00",
+ "mis_a_jour": "2026-12-26T16:40:40.748520+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46070.29,
+   "prix": 46061.27,
    "devise": "EUR",
-   "jour_pct": -1.16,
-   "mois_pct": -16.36,
-   "volume": 46.51980437,
+   "jour_pct": -1.18,
+   "mois_pct": -16.38,
+   "volume": 46.52668917,
    "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTTNfT2Q2V2NRWmdrUFk5Z1owOFp1bW1XYldjOUpjM0FIMUN6NUJ5bUh0UzN4eGotVEkzV2lacXFjMWY5Qm8zeEp3QW1zQkpaYk8wdUZHS0dpYmtGM05FRTdxSTJtU2VCY3BfRHozYjdPWWVYeGRVWU03NGFMRjY0T2hfdUFEdWpqNDM4WXQ0R1hBRnF4NndxcHh2OFNUMm1qbGxDa2dad2U1Sk0wUVJZUTY3TFNtUnJuU3NmelpFdkJsb3B4Y3dfYQ?oc=5",
+   "date": "Sat, 26 Dec 2026 16:38:06 GMT",
+   "vu_le": "2026-12-26T16:40:40.748520+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "S&P 500 posts best four-day rally since April 2025 - The Edge Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55a0hieDQ0bzNqQ1YwSUdDUTJOcFByWlg5N3dyaDNpMmE1aXpLcGpTaFZ0NEVwSE9GRjNjZEx5ZU9kUkcwY1lOVHdoSlF5Z3JE?oc=5",
+   "date": "Sat, 26 Dec 2026 00:05:48 GMT",
+   "vu_le": "2026-12-26T16:40:40.748520+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le rendement du Trésor à 10 ans franchit les 5%, en passe d'afficher sa plus forte hausse annuelle depuis 2022 - CEO Economy",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVXJ6R1VCT2dvLWt5OVM4UFZBTnZaSGVfZXdWcFc2WVctbFJ3N3hEUEdMcllKMGFLQXo0Z0d4dy1IbmNQLUVpSlNiTUlqYWxPMGZEWnVNVVVGRFdid2szQUpNYzNtYmVpZTRsMXhHSkIwOUVwclB2RzJaUUwxeDFDbE1VZFZGMnhfdXBZQks4cUFtdnhTLUVDaFlsVnVodDlJcHVXRmtR?oc=5",
+   "date": "Sat, 26 Dec 2026 04:21:54 GMT",
+   "vu_le": "2026-12-26T16:40:40.748520+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "2026 In Review: It Really Was The Year Of Agents!｜Big Technology Podcast - finance.biggo.com",
    "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Rdy1WdWI3ZUlLenl6VGVRR2EyRmdic013QnhfNU5xZGozOHhKeFlUbHcxeHpLejFQVTJ5ZWxvNGM4el9YZmxkNGxkdVFHS3B2ZmxXWHFiTkJJckFIRWcw?oc=5",
@@ -6404,31 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjVRa1JldmdZUnE3VDFzdXZqdFExYWE4Q0llS0NBcnBhV25wR3pMc3Y2NThMMGpQQkRQdWpiVzVlYWlubTRQTndVVWFNc0VNSl9zWnhrU1RHNVdERzk0N2NEQWdoNDFYNlJYbnNRZ0VxOVZkMm95SUROMVBPMS1vNlI1TEwwS3FOZmUwMEZjdTNCOXVubnRTTVdLMG12eUVsMEJRUmdXSDFSa1NUOTk1LU01MWlXSGdsMmE5U3NGZw?oc=5",
    "date": "Fri, 25 Dec 2026 08:41:24 GMT",
    "vu_le": "2026-12-26T02:20:38.803063+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmx6V3owaUtWcHBTYktiZjJZRjc4eGl3dHVCYjQ5U3ZKRXlabTdVcFJGX2d3b0pFdERXTzVVRF9rVXh4d0NZVmtfbXk5aXVpYVJ4c2l3VmMyZVlHb0hKTmhEaEFSRC1vMHlPOVRwbC01eGdUSVlxRGZPVVVKTnRySGdSbjJEdEhVRzN4NmwtT2VZQ21DaTU4UXpWYXk4OEw0WEE2TnhPZEZ2WVJxdll3eG1ud2s?oc=5",
-   "date": "Fri, 25 Dec 2026 05:21:00 GMT",
-   "vu_le": "2026-12-26T02:20:38.803063+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYkZFb2g3aDhueDdjemdkb19heW8yWHAxT0JtRnNDOVVyMmFsWEItS2lGTjQySWxURFVRb1FjejVFRGplQVJHMWRnVS1IaXlJNU50V3FRVjcyOUtLVENpR3BfWFhhWXBoX2UtbEFla3kzbE9OcklWSm5KZkZwTGtja0p0T2kzdDNYVy04dC1Icmd6cGxZQUlleklBdDVGMV9RTkxWYXhsQmpZc0FlM3Y2ZE0tY3BkVTR6dUhUWktSTjNZRjdDdXc0XzR4c3p2R243S2hUQ1JDU204SFE?oc=5",
-   "date": "Fri, 25 Dec 2026 13:19:45 GMT",
-   "vu_le": "2026-12-26T02:20:38.803063+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Corning (GLW) Following AI Fiber Deals Looks Undervalued But Not Cheap - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNjdGNzA3ak1rcTRNVWM2SnRYN3Vqa19qMEtlR2x0bUtXbDFtMHhBRVFLUGQwaTM0a2c4TzhmeEQ3ZzkzYXQwRnpsTUVhdVJzNHl3ZXY2YjR1aHZ5Z18zcXR6RGF1VEYyWG9UNW1mNFlTLUhMV3RNcmEtN0NRT3JGRjJyYk9ZTFlPUDhUS2pDYmROQlFpaXAwUzZJcllNWW43MXlhSnN6MjNWdmVWem9tNWJfaTZvNFNGb1Jv0gHAAUFVX3lxTE1FX1FTNEd1T2wzRHpsWmtPS2lRdXc1V25iNXJsVWRkUVE4SHhPY0twM3o5NmVhZ1NDYV94Sm54VXZpQ0pQVkhsbDFDQl9kOFViS2h4dExhdm1HOGh5bEtMR1UxenZfM0ZSVXRWWVpMMzc1Q0ZfcDktRnVBNWl2MTRvREVzcnVlamFrcTlBT0QtaE1GVl85X2xDVFVLVkZSTXAxUzlPMEF2NVdzX2pPYXZsbGV3VHdpdFpSdlowdFBTUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 02:09:59 GMT",
-   "vu_le": "2026-12-26T02:20:38.803063+00:00"
   }
  ],
- "erreurs": [
-  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

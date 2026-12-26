@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46070.29 EUR, jour -1.16 %, mois -16.36 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46061.27 EUR, jour -1.18 %, mois -16.38 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com
+- [Marchés mondiaux] S&P 500 posts best four-day rally since April 2025 - The Edge Malaysia
+- [Banques centrales et taux] Le rendement du Trésor à 10 ans franchit les 5%, en passe d'afficher sa plus forte hausse annuelle depuis 2022 - CEO Economy
 - [Anthropic] 2026 In Review: It Really Was The Year Of Agents!｜Big Technology Podcast - finance.biggo.com
 - [Anthropic (FR)] Économie et marché de l'IA - ActuIA
 - [Chine et Asie] Huawei employee in China, 22, found dead after alleged workplace bullying - Mothership
@@ -455,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Kalshi Traders See $63,000 as Bitcoin’s Potential December Target - PrimeXBT
 - [Crypto] Ethereum Breaks Pennant Support as BitMine Pauses Buying at 5% of Supply - PrimeXBT
 - [Anthropic] Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail
-- [Chine et Asie] What Moved Markets This Week - Seeking Alpha
-- [Chine et Asie] IPO in HK fuels global push by fast-food chain - chinadailyhk
-- [Chine et Asie] 3 ETFs That Hold Xiaomi Very Differently After Its Q3 Update - Yahoo Finance
-
-Sources indisponibles ce passage : 2 (exemple : actu Marchés mondiaux: HTTP Error 429: Too Many Requests)
