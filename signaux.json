@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T00:40:47.949093+00:00",
+ "mis_a_jour": "2026-12-26T00:50:38.333199+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46648.04,
+   "prix": 46742.16,
    "devise": "EUR",
-   "jour_pct": 0.08,
-   "mois_pct": -15.32,
-   "volume": 0.69893038,
+   "jour_pct": 0.28,
+   "mois_pct": -15.14,
+   "volume": 0.81746885,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Why Is Anthropic Stock Up 14% in Two Days? What Claude Opus 5.6 Costs to Run - MEXC",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR1gzWkRHUFFFdkVfN3gyTWFNZjdhSFc3eTdzblZiVEtxcUhnVndIQnNNcjgtd1J2NmVXejhfaDJJUGVkUlE0bXB3X2d1N2QyQ3BSOTR2dDdOZHpjQUtLNUdTdlZNTlU0dzZvXzJmSktmRnFCSVoza1VFR3NYSk42NVNkbS11QXF5STVDODE0LXpMUzlTNzN6MF93SkYxN0RnYkZnak1veW9QM0RsdS1uVnhPR3NvYjFXbEwtQXZDMTM?oc=5",
+   "date": "Fri, 25 Dec 2026 09:41:34 GMT",
+   "vu_le": "2026-12-26T00:50:38.333199+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Music Publishers' Related Anthropic Suits Charge Ahead Into 2027 - Digital Music News",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQelpCa2tvZnJ5X1lBcXI2UG42MVZqcTVMSDh3TkNSY0NfTTNaM3pqZ2c4c2I0dFBabTlWVTM5cnFIckJmTUVjQVJ6RF9GcUNmNGdIYVdvaGdXZGx5U1FUUUUtek9LWk1aVTlJTjJWODhScWdpRTdQdHh5MG45NDU1OHgzaTE3b2c?oc=5",
+   "date": "Fri, 25 Dec 2026 02:59:51 GMT",
+   "vu_le": "2026-12-26T00:50:38.333199+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les prix de l'or et de l'argent reçoivent des prévisions inattendues en 2027 - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUFjdXdRZnN4ZG5PNXNHV1BHODVzaGdUblhLdkJwLTZjcUFHMHlwX19VdTJFZEoyY18xVFdGMk1mcmhtRERtdjFtNDNCcmRMcE5vOHJubUVkeFRadmRzZzVJZWpuamFmRGE0Zmg0bDR0S3gwOFI5VHRrYm1qRkZFNlc2ckhvT25HRVBmV3dmRjlxQnU4YW43SmJ4a24?oc=5",
+   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
+   "vu_le": "2026-12-26T00:50:38.333199+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Taiwan rejects China's \"one country, two systems\" model, warns against Beijing's control - ANI News",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORE52QzY4RTk5Q1FvY0pubTNTVkYzN0cwTXZrQWRvbHoyMGtGNWdWV2FUNDZSR2JvN2lORE13b29ZVTlpY3ktRDlZWFJ1TXlEV3FQU1c2YlE0RjRBTDBKZDdndU15eVFpMzNpOXZadElIM1BHYmJtWWhORW5NN2txUlZmVHpET2hYYmpwZjh1WDd0MmF1VVZRMThOeGJFV3ItU0JMeWRKN0Y5Z09YMWRwbmJ0LVpzaGRYdGlKT0ZKWGNxZGRFVDdMNjNJWDVuLUVhaEE?oc=5",
+   "date": "Fri, 25 Dec 2026 10:23:00 GMT",
+   "vu_le": "2026-12-26T00:50:38.333199+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Intel Is Up 55% This Year but Has Slipped 4% Over the Past Month as Chip Export Fights Heat Up. Can INTC Stock Hit $70 in 2027? - 24/7 Wall St.",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2pqOVlkSFJ2cjMxaG84VDFITGhUcTFXaHUxeUlKYUZEbmFMZG5WaXJJV1g2ZUVScFQ1WVRtVWR3YkZRazlKckRKQ01IMmVTQmhBcm9UOW1kRVc1Q2RoeWJfSEdDbDdJaldGbk82SU5pamd2WTFSc2RXZWtJTmkwd3lrX0pITmRBRjByT3owR18?oc=5",
    "date": "Fri, 25 Dec 2026 12:07:16 GMT",
    "vu_le": "2026-12-25T12:50:53.388443+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras - ECONOMIE - - Journal Chrétien",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zTEh1U1Rmcm9QbDV1VE5LOWlpZDVWOXRYYnBFQWVIV1VWSXdOTWlKU1VmSFV3UGhiOHViVlMxcnB4SWt1TUFkZ3hrR1h2eTVNaFF6QUNFR3h2YnhjX2QtSEdDbFMydTFkMjdocVpNVVItZ0kwMVRnRDJB?oc=5",
-   "date": "Thu, 24 Dec 2026 12:46:04 GMT",
-   "vu_le": "2026-12-25T12:40:40.655855+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "OUVERTURE US : trêve commerciale prolongée, le discours de la Fed contesté - XTB.com",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWDUzVlh6Sm02VG1PWWFybzU3aVl4UndGRTlQNTJzY1JLZlJkb1hFSDBxZmZsUzRvXzl5eVlranBxOGpiVThKSDVHVTl4QXd0NmNCYVF2eTZKWTFveXgyMU1ZR1Z4UHBFVlYwY1pRdks2VDVmY29URGNmbTJYTmtSTkg4SnRKRGNZVkRFZnhodFBReGlRdTlITEV2ZE8?oc=5",
-   "date": "Thu, 24 Dec 2026 15:20:00 GMT",
-   "vu_le": "2026-12-25T12:40:40.655855+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Yahoo",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM1F2Y3U0aHl6Umt5SEotNUlkMkxDaHRVaGFLN0RQd0EwM3U2RHIwazBTMlU1TTl2cE1zNGFrdkxDQzVMNXFGcHN4NVhBSFpfQ0R0eVFFSXVZOVVWSkJQSlBYUk51dWdyOFBjMVNqVEd4bmJtVDRQRmJvOGxGNS1uMEFFNFBON2VnZnc?oc=5",
-   "date": "Fri, 25 Dec 2026 12:29:29 GMT",
-   "vu_le": "2026-12-25T12:40:40.655855+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Large-Cap Segment Sees Mixed Trends Amid Defensive and Cyclical Divergence - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQmRTLWUzRkF3TlVJT0plUkNLdF9kN24tdzR5cXM4VlNlN09TVElMMWxsMUswbXd6UjFCOEpuV2RoUVU5djk4djZYbXpXM3kwemttTnA4N3czdmhJYmJ5cHA3LUJRbnZSVUN1Rk5Ja0dfcGRscTl4M3Zlb2R5NkFMUnVLRXJjaVAxX0NJdmZzdlN2TzVMaE1XS1dnSmo3UFZ3UmFINXIzbDZybFQ2aGM2NGlyQ2F2b0JFYm10MndVdjFDQld1OEdsS2paSUVWUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 06:30:08 GMT",
-   "vu_le": "2026-12-25T12:40:40.655855+00:00"
   }
  ],
  "erreurs": []

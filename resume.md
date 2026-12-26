@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46648.04 EUR, jour 0.08 %, mois -15.32 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46742.16 EUR, jour 0.28 %, mois -15.14 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Why Is Anthropic Stock Up 14% in Two Days? What Claude Opus 5.6 Costs to Run - MEXC
+- [Anthropic] Music Publishers' Related Anthropic Suits Charge Ahead Into 2027 - Digital Music News
+- [Banques centrales et taux] Les prix de l'or et de l'argent reçoivent des prévisions inattendues en 2027 - Laodong.vn
+- [Chine et Asie] Taiwan rejects China's "one country, two systems" model, warns against Beijing's control - ANI News
 - [Marchés mondiaux] Intel Is Up 55% This Year but Has Slipped 4% Over the Past Month as Chip Export Fights Heat Up. Can INTC Stock Hit $70 in 2027? - 24/7 Wall St.
 - [Banques centrales et taux] Taux de change, taux de change USD/VND aujourd'hui, 25 décembre : Le dollar américain se déprécie par rapport au yuan chinois après avoir atteint un point d'inflexion. - Vietnam.vn
 - [Chine et Asie] Semiconductor stocks lead losses in China as tighter US chip curbs loom - 联合早报
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Think Emerging Markets Is Just Asia? Think Again - Seeking Alpha
 - [Crypto] Two Market Experts Look Beyond AI Winners for 2027 Stock Picks - BeInCrypto
 - [Marchés mondiaux] Asian stocks mostly decline as AI shares fall following a retreat on Wall Street - 朝日新聞
-- [Marchés mondiaux] US markets today: USA Rare Earth to MP Materials—why rare earth stocks are rising amid Santa rally? Explained - Livemint
-- [Marchés mondiaux] Wall Street rises on Santa rally hopes; Anthropic closes at record high - 헤럴드경제
-- [Marchés mondiaux] Wall Street rises ahead of Christmas, tech stocks support index rally - IDNFinancials
-- [Rachats et fusions] Court ordered Galaxy Digital to pay BitGo $100 million for failed deal - CoinSpot.io
