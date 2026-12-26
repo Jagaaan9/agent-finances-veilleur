@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46711.96 EUR, jour 0.22 %, mois -15.2 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46783.43 EUR, jour 0.37 %, mois -15.07 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release - Forbes Middle East
+- [Chine et Asie] China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow - Bloomberg.com
+- [Chine et Asie] Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale - Stocktwits
+- [Petites valeurs en croissance] Corning (GLW) Following AI Fiber Deals Looks Undervalued But Not Cheap - Simply Wall St
+- [Pays émergents] Abrdn Asia-Pacific Income Fund Q3 2026 Commentary (FAX) - Seeking Alpha
 - [Anthropic] Anthropic Stock Surges 119% to $160, Becomes 6th Most Valuable Public Company - KuCoin
 - [Rachats et fusions] Dynamite Blockchain Completes C$7 Million Acquisition Of 10% Stake In SUBT3RRA AI Data Centers - Pulse 2.0
 - [Crypto] XRP price at Dec 25, 2026 at 10pm EST Crypto Prediction Market - Robinhood
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com
 - [Anthropic (FR)] Broadcom Just Gained 32% in a Month: Take Profits, or Buy More? - TIKR.com
 - [Anthropic (FR)] Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com
-- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
-- [Chine et Asie] Ferrari N.V. (RACE) Stock Price and Data - Business Insider
-- [Défense, énergie, matières premières] Midcap defense stocks: valuations and outlook for 2027 By Investing.com - Investing.com Australia
-- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
-- [Intelligence artificielle] The 3 Best Stocks to Buy Before the New Year - The Globe and Mail

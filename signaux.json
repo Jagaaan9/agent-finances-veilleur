@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T02:10:40.990605+00:00",
+ "mis_a_jour": "2026-12-26T02:20:38.803063+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46711.96,
+   "prix": 46783.43,
    "devise": "EUR",
-   "jour_pct": 0.22,
-   "mois_pct": -15.2,
-   "volume": 2.86808086,
+   "jour_pct": 0.37,
+   "mois_pct": -15.07,
+   "volume": 3.64480375,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjVRa1JldmdZUnE3VDFzdXZqdFExYWE4Q0llS0NBcnBhV25wR3pMc3Y2NThMMGpQQkRQdWpiVzVlYWlubTRQTndVVWFNc0VNSl9zWnhrU1RHNVdERzk0N2NEQWdoNDFYNlJYbnNRZ0VxOVZkMm95SUROMVBPMS1vNlI1TEwwS3FOZmUwMEZjdTNCOXVubnRTTVdLMG12eUVsMEJRUmdXSDFSa1NUOTk1LU01MWlXSGdsMmE5U3NGZw?oc=5",
+   "date": "Fri, 25 Dec 2026 08:41:24 GMT",
+   "vu_le": "2026-12-26T02:20:38.803063+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmx6V3owaUtWcHBTYktiZjJZRjc4eGl3dHVCYjQ5U3ZKRXlabTdVcFJGX2d3b0pFdERXTzVVRF9rVXh4d0NZVmtfbXk5aXVpYVJ4c2l3VmMyZVlHb0hKTmhEaEFSRC1vMHlPOVRwbC01eGdUSVlxRGZPVVVKTnRySGdSbjJEdEhVRzN4NmwtT2VZQ21DaTU4UXpWYXk4OEw0WEE2TnhPZEZ2WVJxdll3eG1ud2s?oc=5",
+   "date": "Fri, 25 Dec 2026 05:21:00 GMT",
+   "vu_le": "2026-12-26T02:20:38.803063+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYkZFb2g3aDhueDdjemdkb19heW8yWHAxT0JtRnNDOVVyMmFsWEItS2lGTjQySWxURFVRb1FjejVFRGplQVJHMWRnVS1IaXlJNU50V3FRVjcyOUtLVENpR3BfWFhhWXBoX2UtbEFla3kzbE9OcklWSm5KZkZwTGtja0p0T2kzdDNYVy04dC1Icmd6cGxZQUlleklBdDVGMV9RTkxWYXhsQmpZc0FlM3Y2ZE0tY3BkVTR6dUhUWktSTjNZRjdDdXc0XzR4c3p2R243S2hUQ1JDU204SFE?oc=5",
+   "date": "Fri, 25 Dec 2026 13:19:45 GMT",
+   "vu_le": "2026-12-26T02:20:38.803063+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Corning (GLW) Following AI Fiber Deals Looks Undervalued But Not Cheap - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNjdGNzA3ak1rcTRNVWM2SnRYN3Vqa19qMEtlR2x0bUtXbDFtMHhBRVFLUGQwaTM0a2c4TzhmeEQ3ZzkzYXQwRnpsTUVhdVJzNHl3ZXY2YjR1aHZ5Z18zcXR6RGF1VEYyWG9UNW1mNFlTLUhMV3RNcmEtN0NRT3JGRjJyYk9ZTFlPUDhUS2pDYmROQlFpaXAwUzZJcllNWW43MXlhSnN6MjNWdmVWem9tNWJfaTZvNFNGb1Jv0gHAAUFVX3lxTE1FX1FTNEd1T2wzRHpsWmtPS2lRdXc1V25iNXJsVWRkUVE4SHhPY0twM3o5NmVhZ1NDYV94Sm54VXZpQ0pQVkhsbDFDQl9kOFViS2h4dExhdm1HOGh5bEtMR1UxenZfM0ZSVXRWWVpMMzc1Q0ZfcDktRnVBNWl2MTRvREVzcnVlamFrcTlBT0QtaE1GVl85X2xDVFVLVkZSTXAxUzlPMEF2NVdzX2pPYXZsbGV3VHdpdFpSdlowdFBTUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 02:09:59 GMT",
+   "vu_le": "2026-12-26T02:20:38.803063+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Abrdn Asia-Pacific Income Fund Q3 2026 Commentary (FAX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbjdBS3NBUHpsdkZaSHpVQzJTcWZGc3RNSjVYNFZtbEhwZ0owdjRkNmZ5dHZoRlVtVXkxZTk0LU9uSFZEa3pCUnZ0LTg0MkVNT1RIdmJoYUJWVzMtNl9kYUYwR1Vub1VfSHExTjJnLS02R0JBeGxMU2NSaVFRN2twV1BmTTZOcXBTZ3dkaFdvNHF4ZXJ3?oc=5",
+   "date": "Sat, 26 Dec 2026 02:10:00 GMT",
+   "vu_le": "2026-12-26T02:20:38.803063+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Surges 119% to $160, Becomes 6th Most Valuable Public Company - KuCoin",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYmZ0TkU2bE5GNWVENlJDR201d0ZHdEhLVFZFcGtXWXdmM3BYTmhkNmxfeHJSWkluNndJWG9IaHhDUU1FaTVUVG5BOENkcmVEcWg1M1BoWmVzRzlNbXlSU09LenZmQzZUWlB6bnd6NTBxLU9yUy0zQjYyaFBYM3NTc2xOOE1Ha21hSndYUUxEcW9ZM3FMODFDdFo1Nk8?oc=5",
    "date": "Fri, 25 Dec 2026 12:15:13 GMT",
    "vu_le": "2026-12-25T13:40:40.473625+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourses asiatiques : une séance calme et contrastée pour Noël 2026 - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ2JIR2dNWmxoXzh3VDBXX2JhY2JWMUx2ckFSeUxTaTZlSTVUekZTNEVGbXNsTDJtckw3WWdnRGRzTmpmLXFOMnNzcTV5NGhTYlFxZ1lFcW95aW1OcVpFZHJRVG9TcFI1SjJ6a1hRTFpFcm0zV1loX1E1R05PYlQ5RHU3Rk1GOURONkptUW1UVlNrOVJWUDRpR0xRbWM1d3gyc2hZYUZVblZLc2tsUmxMZzJrRG5MQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 13:34:00 GMT",
-   "vu_le": "2026-12-25T13:40:40.473625+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Oracle (ORCL) Stock Still Looks Reasonable Despite Its 46% Five Year Run - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSV8tSEtzaE9XSjJrWXlYd1VUT1RBQjJraEhOeFA3eUhIUWk1TU4tbWh1UGRWTU5na2F0Rm5tb1V3VnNyTU1YdVFjd1B5R2Z4eXNrdXp1al83VWdrX09CWW80NEZjaGdMRVdIa1Z6ZFo4WUhONjdIRWFzYXZtUTBBckxBeHpNX1BlR2Zhd0lGcVpJYUlqUGFVMHVycmlMeHJia29XRmU2c0N5Tm9JTDFBSHhfWFhZVklJX0Nabmg3aHHSAcYBQVVfeXFMTWJ6MUJJNFY4QnQycW1lSHY5NXFEQVhkNjZ6dzN6WE9VSGtoY2dCendWOThKRVR1Qlg1THFxR0F4d1NWTmFKaVNqVlpsY3l6ZDRKRlJOa0RXb0hpamRvYmpJX1IzYWhzbXV1YktUdnFsMVRNcHRHbGp4dlRjLXlQN2pPS0VtSU5jSHVUZC04dzJ6WTNrVUF2UEJ4OEdNa0hGVVNhY2RHU251NWVnOFdQb25xNXNxV1NmbjJla3ZGai1MNWdNbHB3?oc=5",
-   "date": "Fri, 25 Dec 2026 13:10:06 GMT",
-   "vu_le": "2026-12-25T13:40:40.473625+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Is Down for 2026. Is It a Buy for 2027? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORVN4NWEtMHdQUmJPYmxoenFRV0NMTTN4aHN6UTBwdndOdW10ZlE4WmlnS2pXSnY5cTFfb042cHNrZEhINlJsa2VzUkc3Vl9VMWtQSUVFSDNjeHI2UU5WSWpkSlp3UXAxNzZaUTJNdEx5MW5jQUFJU0p0VW44TkxKU3pwbVQ4c1NQMk9IVDh5ZmFJZlpmM1E?oc=5",
-   "date": "Fri, 25 Dec 2026 13:28:02 GMT",
-   "vu_le": "2026-12-25T13:40:40.473625+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "The state is bringing cryptocurrency out of the “shadows”: what the new rules and market conditions will look like - Українські Національні Новини (УНН)",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQzZXQUtGWlhjU3IxbkptQjRJNGMtZnRJOHJ4LUI3eTBUTVgtZldualhRRi1NZWlXUWpSY1ZuSElsNjJYZU8zVXYyZFd2VV9HN09MWTF2Y2NDUUxMODNHTl9tV21TZ001T0x1OU5jWHpISDlTZWNqUVZsRHlzMEx4bkhiUEswVHJNZ1BSU3JXZjR2aEJlUktGNURTUFpUX3JidGkybUJTTlBXeTlaV1N1QTA3amJ1WjRlWEJhTlpDRURwVmhSOHJleUlnZUZMNW_SAc4BQVVfeXFMTURBNkhaOHEtSkw1Tkg5RWhGUVRNUkZrV2stOUhBa2djVjN6dVpHNUVCRm9tRWhpVWZkMWpaeUt5Rm9SNXpTcFB4c2ozSGVIWThkNnp0NVN2eGVCSHRabkRLcEhfblB3Ri14d211bGpCaTRmSjlFcjRPWmhlQTE2NVZqS1Y0WVViVXZIZlJoVWlOMU9DSkYtaFRWakl1dGxNbEQzZnZ5anpSNzBfM1Y0X1l0YUdRczZCUDFxb004UTJxbkE2U3FKbHpjRE8xS2c?oc=5",
-   "date": "Fri, 25 Dec 2026 13:34:53 GMT",
-   "vu_le": "2026-12-25T13:40:40.473625+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "La famille Arnault veut racheter les actions Christian Dior à 426 euros - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV2pqRjZiTDZlMWM0QmNQSVEzWGk0ekZVZnpzX3dfMzcyMmVrdUZwdFRSMkJadDY0dTcxckpKWm5vSWIwcVQ4NWtTNXBsMVE2SVVsdmhXS2hpZms1akV5ZzNMMks0bU1hYkdNdmlGNXFNZW1rdWpMSmlGRVpfRTRNQW1BUlVZVUt6cHdBNDJ2dGhrdHlPVUkwdWpmbzJhRUtCR09iTDhCWDVqN3VsWkRfRG5B?oc=5",
-   "date": "Fri, 25 Dec 2026 13:22:33 GMT",
-   "vu_le": "2026-12-25T13:30:42.268260+00:00"
   }
  ],
  "erreurs": []
