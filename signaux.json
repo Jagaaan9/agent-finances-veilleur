@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T17:40:52.956555+00:00",
+ "mis_a_jour": "2026-12-26T17:50:41.096640+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46143.37,
+   "prix": 46108.68,
    "devise": "EUR",
-   "jour_pct": -1.0,
-   "mois_pct": -16.23,
-   "volume": 47.06923805,
-   "volume_relatif": 0.25,
+   "jour_pct": -1.08,
+   "mois_pct": -16.29,
+   "volume": 47.44275467,
+   "volume_relatif": 0.26,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Should You Forget Micron and Buy This Other AI Memory Stock Instead? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZFJzZUZNZjhzcWtlMHdxQlVqUUZQMjktMWJwMlVUMnduVVM5LWNncVl2S01WbGVJMUExZFV3X01LVmVMSG9HVExJWVV0b2NFZXBPSk5IX1U2eTQ2NGxoSV9VUzVRSWVSTWpyOTFNOFUzWWg4eC1KRHlZMjV5Q09lZV9vZV9meWJ1LXlJZUw1bFdmSG1p?oc=5",
+   "date": "Sat, 26 Dec 2026 17:35:02 GMT",
+   "vu_le": "2026-12-26T17:50:41.096640+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Japan to Boost Defense Budget to ¥12.7T - Briefs Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYUs3aXFGSHhTTVdMVlJWT1l1d0xzYVBrLUtvZEVlcWl2X0lrUHVxVm4tbFlTMEE2WldBY0ZvU2Zybm9RTE1sNVp1NGxITDZaM1ltcTVPSEFBTWpKeTFsTnVzMjRnSmhTdGpaZ05LYk9Pel9FT1c3MnUwcFBkZ2U0SzQtdFBPWnk3ZkVNUWZEMnVHUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 17:38:00 GMT",
+   "vu_le": "2026-12-26T17:50:41.096640+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "EU’s MiCA register sends investors to 86 dead crypto white paper links - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUUFPbUVZcFVMWFAzQWVINlJrbXJIN1VnNEMwR1NSSmd0N0xuUnZiMzNUX1k3X1EzaXRUWXFiYmM2MDFvbWRidTV3TS1MZ2tRV2hVRnJlelI5SUE1WWJpMzRhQ2NERFVCQ0VNMlgwQnJyQ0cxdDMtdGg3R202YTJiTWlpVV96cy1PMnFucmItSDY5VWNuamNYLUgwcFcydw?oc=5",
+   "date": "Sat, 26 Dec 2026 16:15:02 GMT",
+   "vu_le": "2026-12-26T17:50:41.096640+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds - CoinDesk",
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU29SVllsUXhPYlVoMmY2MnZuMXF3SXBlXzdfb08wcVUxMWF1cVRlX2pkUHkzempuOWplUEZfaFpXM3pDaXR1QXRSVkJBT2lnWG1FQTQtc05zY3dCVFdZc1hyY0pyazY5OW1qV3V0ckFFSVR0cVlxQ1BuSUVlQUYyQXIwSWZ3WVRWWTl6a2ZDZ2ZKRU91THFxRFdQWXp2N2V2ZURmTVAxcHBhMGpMQlpzcHhneVVRdU5h?oc=5",
@@ -6403,27 +6424,6 @@
    "titre": "GETLINK Cours Action GET, Cotation Bourse Euronext Paris - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SbDFSTFRKRkFzeXFKRmNOTWc1RFFraGQwZEpDakRZdG0zcjhjRU5IWHlaOUJRMC1wODBvVDJ6MkV6ZFFibk5BUTRPdFhvX0hLS1E?oc=5",
    "date": "Sat, 26 Dec 2026 03:34:16 GMT",
-   "vu_le": "2026-12-26T04:40:40.198697+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "FORVIA Cours Action FRVIA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6clZHLUlSclJYak9MUW5vVUNROVg4WmN1Z3BOaTJMY0ZXX2xsUWRKMVhwUjJ5d1FPWGtCNVNCaWVsQXlKRFJiaTBUUzhwd2RBZlkwYg?oc=5",
-   "date": "Sat, 26 Dec 2026 03:35:30 GMT",
-   "vu_le": "2026-12-26T04:40:40.198697+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdnJJV1FqLWxlVjRoRUU3YmViTk9JQnBDT2RqeGZzZWRtLVk0S1lYT2VhSGFjMFpKRUYwQ2l1Z1hISmxtaXlQYWVoeFVaQ3J6aG4wSnpfU2tLMnowS2g3dm5CWjZjOGY3THN6UXlGZ3dmTnRGU2VfQS04LVF2eGxBU1V3WDBsM1pLV2FUYzAyZ2dKRmpodFVOLVlSQVN2X1U1Ukp1eF81Y2dEUnl3R29xX3BpRGt6a2VmR2VHdE1oVGxSbGN6T3RUU1d1bjZNenJvLWVjUG9GU01oM0xCRVZtUUlIVTc0TzdJWmc?oc=5",
-   "date": "Sat, 26 Dec 2026 04:23:36 GMT",
-   "vu_le": "2026-12-26T04:40:40.198697+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGwtc09PMDNoWWd5WDVoWmlTZExrZmFPbWI3NjFLYlc3NE9pakVSREdJckZreGV4Wk03YVFjeUloNHJvNWgtamJQU1pGSnc2b1FjNmhuZHp6Y09nMDNzMkVieTM1aGlna2NJUHhpUWRzblR1MG1GamFqZmYtc0VNeWRkNEVMM2xvZC1vbzZNNDVxcXNnbTlwaDRfZHdkR3pQRTlROWl2VXIyTXFMcWtJcnNRS2NGZw?oc=5",
-   "date": "Fri, 25 Dec 2026 15:03:00 GMT",
    "vu_le": "2026-12-26T04:40:40.198697+00:00"
   }
  ],

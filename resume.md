@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46143.37 EUR, jour -1.0 %, mois -16.23 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46108.68 EUR, jour -1.08 %, mois -16.29 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Should You Forget Micron and Buy This Other AI Memory Stock Instead? - Yahoo Finance
+- [Défense, énergie, matières premières] Japan to Boost Defense Budget to ¥12.7T - Briefs Finance
+- [Crypto] EU’s MiCA register sends investors to 86 dead crypto white paper links - Yahoo Finance
 - [Marchés mondiaux] Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds - CoinDesk
 - [Marchés mondiaux] Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue? - Benzinga
 - [Marchés mondiaux] "The Bulk Power Overhang Is Over": Why Generac Stock Keeps Surging - 24/7 Wall St.
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] U.S., China Extend Trade Truce for 6 Months. What It Means for Stocks. - Barron's
 - [Petites valeurs en croissance] Is Lumentum Holdings (LITE) Cheap After Its All Stock Deal? - Simply Wall St
 - [Pays émergents] Russia’s retail investors put 11 times more into bonds than shares as yields near 18% - IntelliNews
-- [Défense, énergie, matières premières] The Melancholy of Semiconductor Equipment Stocks｜池田伸太郎 - note
-- [Anthropic] Unusual Whales reports Anthropic stock up 10.2%; TheZvi isn’t buying a tidy explanation - Digg
-- [Intelligence artificielle] SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker. - Yahoo Finance
