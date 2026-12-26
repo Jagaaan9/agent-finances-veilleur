@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T21:10:40.338753+00:00",
+ "mis_a_jour": "2026-12-26T21:20:38.743408+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46124.15,
+   "prix": 46056.86,
    "devise": "EUR",
-   "jour_pct": -1.04,
-   "mois_pct": -16.27,
-   "volume": 53.47798483,
+   "jour_pct": -1.19,
+   "mois_pct": -16.39,
+   "volume": 53.53294891,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "‘Hamilton’ Says It’s Not Being Allowed to Tour China - The New York Times",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQenNzNFV6d0RwU2ZtUUZWMzktcy1vZmkxOVpHZEVmaFlzZkpGdUk0QVBFa3ZyeTRRUDJNTzB5UkctVml2emJJaFhzMWRuR0c1aUVqZjJldFFwYWczOFZrb3NKenl4SW9aNFdsSnAwbFJLQ20xRE9UcUNpRTMzRWlQSGJ6NA?oc=5",
+   "date": "Sat, 26 Dec 2026 14:00:06 GMT",
+   "vu_le": "2026-12-26T21:20:38.743408+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Moderna and memory chips lead gains as global stocks diverge - Chosunbiz",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTZKM1ZSRFVEbE1Mck82ZHdkaFVNN1hjQi1LaXZXRklOVjY1aGlkb0tjX09ySFpkVHFnLVVuRWNWZkRGRy1ESnhocXBfT2Z6eEtyZjJPUEpwLXZCdEFaNTNybTE3bm5nMk94dllMcUFVOEZwbnVqcGhCTjdOOXBfbk8wRkZoZ2JJ0gGcAUFVX3lxTE1mY0lqYlBXbEFnR0FWYk9pQWdUa3JmYzZPbkZaWDc2VkhXdUxidVpINEEtYkp2NEdIZnozUmlucUhfOV92UVQ4Wnp2RXlraDczaFVyYUZ4TVJOOUpueENzU0xQbmdmXzlmNUlYcWFra0FYNGZlVHJmWHBXSlFMOEQyTE9iVVVPTDdIN2lMM1pIM0t1S1FCRmVyRnpCSQ?oc=5",
+   "date": "Sat, 26 Dec 2026 21:00:00 GMT",
+   "vu_le": "2026-12-26T21:20:38.743408+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "In the final 2 years of Xi-Trump, what can they do for each other? - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcm1zaDRkYnZoa1cxNURSRzQ2ZVFad2V6S3BDM1VUaDBxbjR3ZDBRT3l6VEhaaUk1Nks0bDYxZDZzdHB0a3M4WWdIdm1XWW05bTFnVTBCSnl6ZnFRcmZtdjMxRWxpMndfSDdKeTNHU2FIbHllUnk1eXU3QlFGTGtMTzhmWEpfNkdnZGdQQm8xUWpKRjJzMHpTaWVoem91UF9MQlhyaDd1YTlpdUctb3Nr0gGvAUFVX3lxTE9ybXNoNGRidmhrVzE1RFJHNDZlUVp3ZXpLcEMzVVRoMHFuNHdkMFFPeXpUSFppSTU2SzRsNjFkNnN0cHRrczhZZ0h2bVdZbTltMWdVMEJKeXpmcVFyZm12MzFFbGkyd19IN0p5M0dTYUhseWVSeTV5dTdCUUZMa0xPOGZYSl82R2dkZ1BCbzFRakpGMnMwelNpZWh6b3VQX0xCWHJoN3VhOWl1Ry1vc2s?oc=5",
+   "date": "Sat, 26 Dec 2026 14:00:08 GMT",
+   "vu_le": "2026-12-26T21:20:38.743408+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "How AI Concerns And Mailchimp Questions Will Impact Intuit Stock - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFpMd2xzZzFlQ1ZlQWVjdk5sdGxhNEx0TEJMazhyRUVDMU92dF8zbHZPTW9PTDJtS2laWWU1SkJMR1p6WURBTEpnQXFZeHZQeWY3cWY3VElGRnBEU0ViQTZCdlNfZzJqbjZLMzAzRmI3czV6YWdQU0k2enVvNEptOGd5a2drYnNIejVObVlfaXNPZGFZMGlVcnlaWVVBTTgwMnFvemNCTWljNjB0NlpsRTFNbDYtT3ZJdFI2ZnZCM0xjMGvSAcgBQVVfeXFMUGNhRzR3czZYNnhSbVNwZ1NKSUc3bmYtSXpTLW5fcGhZVzFQaXZPUHlxZEk1M3k4V1dIbDV2SDR6MjB3MGZGQ3kwWjF3djVXQ1lET0tvR1E2cmFmdDdETHdvX0ppOHU5VTNnVU1KdmxHNjRSWnJRX1dJTTRmYlAzejB3d3k4bXZ5ODYwUG9LUjJfSHNDTVhGanFfT2hKYVN4Q19RNkNnakFJOUNidlNiQ0dSSUJ3eTI0UHlmLThtMGhtc0VIMjFKaUI?oc=5",
+   "date": "Sat, 26 Dec 2026 21:09:50 GMT",
+   "vu_le": "2026-12-26T21:20:38.743408+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market 2026 Scoreboard: Bitcoin Down 43%, Ether 47%, XRP 56% With Five Days Left - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVZ4cF9Xci04UnFoLXZsRE9yRVBSSkdIY2ZqNGFMeDYzU1VaTnphWWNhVHNZeHl0QzdiZDhKLVRaTVNidlRZRk9PaHNKdjc5b0dPZDR4eVRYQ19BQ0dNS3Y4QmRiZE1mSkhWSUNMWUhvNFdmaHlkWjhCOVdUMnFtbkhKYTJTOENTbWhTRE16WkpPS0c4eXdPejhaZ2Mxejc3dHZheGVONmp0TEU?oc=5",
+   "date": "Sat, 26 Dec 2026 21:08:15 GMT",
+   "vu_le": "2026-12-26T21:20:38.743408+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "iShares Bitcoin Trust Tokenized bStocks price today, IBITB to USD chart, marketcap and volume - CryptoSlate",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qdXhOME9nMm40SDRIbG5Fb2E0Rmh4YTdiN2MtS0RsZWh0QWpVOE5QMUtnaGwxVlk4ZGVNY0toeHRSZFQ2aEVNXzJ3emxrZ19PelZULTNKTEtTWnh6bW41X0JHa2tDUnpRdmNwaWxvTng0QzZLNVl3UDN3?oc=5",
+   "date": "Sat, 26 Dec 2026 18:57:48 GMT",
+   "vu_le": "2026-12-26T21:20:38.743408+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOaklaWTBOZHNvN01ON1ZyRDMzUXZWQVFwZUJqamt0ajRScW5RWTBVX196bnFOeF9CRzVPZ0l3RWg4TkluSVh3ZlFwOGRuV1JsLVcycllNMl9xWFZhQnpQcVNRbHh6OUU3d0ZLZVhyYlhyTVhlbEVsU0xmdjExb0UyQS1MVU1tUXFYclJuV3dySmRuNnpQX2xubHhFbEhYd0E1cWxTTmVqcEhoX3huWUo4MDVZVHlzbnNtYUc5dk4zNnFjaHB1a2pBWXVoaW00Ni14a3lCZzZHSnJfOWZNd1phSG0zN1RYS0xsMGl2eDgwZ2hVNDc1b21oZXVkSjVER2dDSlJwblRsbw?oc=5",
@@ -6382,48 +6424,6 @@
    "titre": "Cyberattaque au Japon : 11 000 comptes bancaires potentiellement exposés - Le Revenu",
    "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeVJsWTZkX2pBMzkxOGNSVjdjcUx5WkF2bFAzREdpMEdNeWZka29vMDFxU29RbUtUOHFMTkpBSFE5RUFKVC1vOWJLdnJPUGQtdVV4b3M3Y2x6NG9YdHYxZEozT1lneHgzZWNicVRWZXlEd05YY182ZmZha0Q0NXAtZkQ4MFM3MVIzYTNjRXhxUnVSUkFpWGg2YzR4M2JEOU5KV0pRYlB1OVFPcGY3bWxhaG5QR2RqNEktaERDMGR3Qk1OcW5UNDJtVnNRTC1GSkVrbEJzYjlCRQ?oc=5",
    "date": "Fri, 25 Dec 2026 13:24:00 GMT",
-   "vu_le": "2026-12-26T07:10:41.061507+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Calamos Global Dynamic Income Fund Q3 2026 Commentary (CHW) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGhfNC03c2tmbUJDYmNGcGc0RzlrNDNnQ0ZPMmdZdDRrV09yU1hsTnBseGhiVVJzVGRVV093NDk5cy1CRHZTMF9XXzN2LWFrUm9QdjhWRmZYVHJ4QW5UVnhSeHFUUk9VVklZamtTYUFteS02NnBfdDJoTkY2M3RSQTNqa1pPY3RwSXhaZ3IzTk8wOGNzejdBZVVn?oc=5",
-   "date": "Fri, 25 Dec 2026 16:15:00 GMT",
-   "vu_le": "2026-12-26T07:10:41.061507+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India extends order for Tata Power's Mundra plant to run at full capacity until May 2027 - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2pRUUR4Vk84eE84NF96NGJnUEZKamhWVUdSVkJtLWdhV0VBLVVaNFZBN2xJZkVYSkFLVWJhUzhhaXNldm1SR1FEWk51a0I2SHlYMjJNX3Rxbk5YU2JlSmJRdlY5U1BhYUlwN19KTVc4V3Z3ZVR6TW1HSjRqN1RKa0FEd0hzYzJ5WUEybkVmWWo1UGJ5ZXU3UEtzSGVZaWtjTDIxald3MF9ldmJtcXlIV29mRklaT2JpYlNCVGh2MlZmT3FTUXU3Mw?oc=5",
-   "date": "Fri, 25 Dec 2026 07:14:35 GMT",
-   "vu_le": "2026-12-26T07:10:41.061507+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Cut losses, ride winners: Richard Driehaus' timeless stock-picking principles - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQVGxwSzUtNVYxQjdvQjdJWUV5eS1tSWUzVW5aSlRCNEVfSzVKU3lIVVBrY3ZXMGVSWXhfc0VjaW8xbUtmSE93NHQxOUhhbW1tSF9RMGZXWXFTcTdNQkRUZ2RyZW45djFQalVFLUNwc1Z4eUVYSlM3UnBldFhnXzNtZkEtUDI0NzY2MElQTmRsRHlVR3pUQ0lwWTJlM1VZUnM5MUtHbE56ZXVuS1BTVFBycUVJSjJyZ0V0bVA1cmxrTE1fUktaOVZmbFJya3dBaHkzMExrWjJZbHl2U1Y4S25kSVREVXJWYU5xTm5ramZicW9Xd3hQRmhV0gH8AUFVX3lxTE14OG1iREpna3Z5U1FJQVh3eEhjSDNoeVRnOFFBODMyaHJlY25MOWhrX1JWYUp0ZjRSTXZZNVNkdU5ERF84czgzRDMzU0FZVWhPdEY1X3NZN1RYV0RjTFlrMlFndUJ5dmVUUnZXdm9hV2Z6UkRla0JQblJneUhZcnlFM0g1TWM5X19ibFg0VWtabklzUjBWT1ZDLXhhdUJmZUF6aF9fdUJOc1BnelhqbVBiVERDZXNDTUtabjNfY1otVU5TOEtzYVdfc3RuT0QzUWdLZFk4YjdWY19WNHFoWGtyelUzNkl6OXNkYTJpMUtuaE5QajZZaGFIQU52Wg?oc=5",
-   "date": "Sat, 26 Dec 2026 06:58:51 GMT",
-   "vu_le": "2026-12-26T07:10:41.061507+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 26, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM25vdFNGWDVXQjhFV0NKWERYMXFxVE1FWURna0hkSG9VT21iNzctbmpzcmoycVlCbWxpd0xiNGRicDVFZlljSDRKenhXZ0hNVDV6SkpPb3A4bXQ1OV9NcHh0RnB2dTB3MUJwancwXzhWbm9sVW5BSnBDZnpOYlNYMjRCOU9FeUtvT3drckl4SlllVGhCaThuaWJ6RDdDSkx1YlFlZWQ5S1pEdlhBQ1E?oc=5",
-   "date": "Sat, 26 Dec 2026 07:08:34 GMT",
-   "vu_le": "2026-12-26T07:10:41.061507+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Strive CEO says Bitcoin could offer one of history’s best buying opportunities - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPekhrdWc3NjVGMGxLb2R4SUpCeUNiMFFPaUtCRFRHQl96dUZTcTNUSDBvR2R5cVV1NkVzX1FGcVoyOS1oR0tJc1BRT2N6a1A5RVZEMUxEZmVQYm5LX3IyTkdrekNjQ09nWUJqeUdCTjFQaGl6dTNIc2NFaHIzZWtTN3oyN1NPd3BubkJxREtfdWpmRm1PcnVFZjg4T0hDV1lhXzAxWEl1OA?oc=5",
-   "date": "Sat, 26 Dec 2026 07:02:16 GMT",
-   "vu_le": "2026-12-26T07:10:41.061507+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Circle’s $100 million Variational deal leads week of about $118 million in crypto funding - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRlFNZTJhSGtxY0diZVpzQXVNZTg5N0lta2htRlN4anlMZHdIT1hUOURmUmJMWVgzRHdnOVZjcWVrTzY5RFdwQlBFVHNTSVItZXc1d3h6SDJscU1CTS1lalhQOUYwQjVXd2tsS3I2ZDNIenNaM1IzRUlpX3lhSnJYSWtwcHBmSVR0OGpDR2ZiMmJRNkxGTnpWX1JSWm1DYXFfcl81eTJhV2RoR0U?oc=5",
-   "date": "Sat, 26 Dec 2026 07:02:17 GMT",
    "vu_le": "2026-12-26T07:10:41.061507+00:00"
   }
  ],

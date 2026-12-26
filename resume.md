@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46124.15 EUR, jour -1.04 %, mois -16.27 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46056.86 EUR, jour -1.19 %, mois -16.39 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] ‘Hamilton’ Says It’s Not Being Allowed to Tour China - The New York Times
+- [Chine et Asie] Moderna and memory chips lead gains as global stocks diverge - Chosunbiz
+- [Chine et Asie] In the final 2 years of Xi-Trump, what can they do for each other? - South China Morning Post
+- [Petites valeurs en croissance] How AI Concerns And Mailchimp Questions Will Impact Intuit Stock - Simply Wall St
+- [Crypto] Crypto Market 2026 Scoreboard: Bitcoin Down 43%, Ether 47%, XRP 56% With Five Days Left - FinanceFeeds
+- [Crypto] iShares Bitcoin Trust Tokenized bStocks price today, IBITB to USD chart, marketcap and volume - CryptoSlate
 - [Anthropic] Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail
 - [Marchés mondiaux] Is This the Most Undervalued Stock Heading Into 2027? - 24/7 Wall St.
 - [Intelligence artificielle] Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Nasdaq
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Oseaspre Consultants Limited Open Offer Found Fair at Rs 48 - Multibagg AI
 - [Rachats et fusions] Oseaspre Consultants Limited independent directors back Rs 48 offer - Multibagg AI
 - [Rachats et fusions] Altria Group stock: Altria sets GBP 40 final Imperial offer - AD HOC NEWS
-- [Pays émergents] Indonesia’s Danantara puts 0.5% toll on coal, palm oil and ferroalloy exports - IntelliNews
-- [Crypto] XRP Price Prediction for January 2027 - 24/7 Wall St.
-- [Crypto] Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It? - Yahoo Finance
-- [Chine et Asie] Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right - TIKR.com
-- [Anthropic] 19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - 24/7 Wall St.
-- [Anthropic] Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak - Yahoo Finance
