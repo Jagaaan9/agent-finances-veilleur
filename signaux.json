@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T12:50:40.250418+00:00",
+ "mis_a_jour": "2026-12-26T13:00:39.808412+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45989.26,
+   "prix": 46003.42,
    "devise": "EUR",
-   "jour_pct": -1.33,
-   "mois_pct": -16.51,
-   "volume": 41.92220655,
+   "jour_pct": -1.3,
+   "mois_pct": -16.49,
+   "volume": 42.04375999,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Why Hong Kong-based expats are looking to build up overseas property portfolios - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmZnZFZfTm5sbC1JUVd0WDliZTE3cFEtaDNJNkRlOWl1cVViS0NEQVdHdExyTGxqSkk1d0hzTjFHbHMyTVFJbm5uTWRjT1JadTVZSEhLa0FtSUxNUTB2Vmt2S0p1RU9RcFBYTW9BdEN3Z0J5bDFJWHdZeWRqekdPYktGekV1UXhHZ2NkOW03cllyRlpPNERRZjJhb2dlNFVWLUJBbGNLOEVJU1RaeWgwNU1PZmZUakhVQnJj0gG7AUFVX3lxTE9VREdXRktKcGZ4YVFUUVlwcXhVY2QxNHJqTnc2cWdXWm1rS3NsT3gwMENzVU90SzdTVHJ5c0FIMlF4V1AyLXRFejFlUDhLbkwteHhSdURlRi1sNE9TSHA4QTBKaE51TXRmV3pPN2F2OVBzVDVXbldqeUgtaDRQQ3RjRFBxWTNZUmRFY1hQMVVNaURCdjdZR0I0NklHUzdEcmo2dFgzSWhfeEpHZzhicVBmLVh6emt1VzJDZG8?oc=5",
+   "date": "Sat, 26 Dec 2026 02:00:11 GMT",
+   "vu_le": "2026-12-26T13:00:39.808412+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORVpBQ3RrVGtFSmoyaXdTT3lzQ1hXd0poZlEtY3hrY3gyU0g5anNrU3JLQnZVLVFGT1NGX1M2Ym1UNUJUaFZkUWN0bHlSd2ROZjFGSGZJSDIxTUx1NC1nLXdxSG90T3BkMVB3NFQtQ0c4QzRjMHkzTkdYMi10MlNrOWxLbS1tUHJuYkNrV2UwV0I1R2xrSFpuTXI3YkJpblgzRGxjdmtESzZVLVYybVRUay0taHBqRzNZVHl5Yw?oc=5",
+   "date": "Sat, 26 Dec 2026 12:56:32 GMT",
+   "vu_le": "2026-12-26T13:00:39.808412+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Cowan: Window for Bitcoin’s Historical Low Closes on January 14 - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTmJROV9RUjJHbTVtVm15WEx0VmhxSDYwZHJYNC1oOWE1MktLT1hPVkp1OUlQanUwNVJlcmJEZU5hMFUtZ0NsVzVKc2t1QmNMdU1uQ3ViZGpwNkhFWlNRaHAtci0xWmtCdWd6bGJUUjdOMHBkMlY0RlN2Ym05UXdXNk00TVBJaWloSUtqeEVmeWFyWURJNmdiOVp0QzE5dlhic0NVejBR?oc=5",
+   "date": "Sat, 26 Dec 2026 11:26:14 GMT",
+   "vu_le": "2026-12-26T13:00:39.808412+00:00"
+  },
+  {
    "sujet": "Crypto",
    "titre": "Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - www.stonex.com",
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzNxYzdHaTVCdUVxcTk2UGZIbThjSk1EYkV5alJ6M0hhMGdValFUOEFEQlhDUERVMFY5QUxvaTFfM1pnUjV1ejUtY2hPTEdLcURxVmZrQ2RUZHlnQlQ3OXotM3ptd25jRXRtY2JhUHJySU1BSE9sTlhpSjAyek41Y2pfcFREZzV6bXBXZ3BYREZpaWZFT1ltVG9EWFozdmo0Y1V6NVJCa1l0V2xwUGs2d0VpWmtjdw?oc=5",
@@ -6403,27 +6424,6 @@
    "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYVJ0ZU0xMlMwUl9mSWtiWkpGcndiUDFhektaYkVOUGI4UVZmZEtheDdWUkxCQUdmYmhjaVFNVDVfb29LWjZFSE1XRlVnM3dzNFJwczIwalZzWDJ3UXVRdWx3UDlPX3lSOF9Eai1VVjJ2ZmpvVlhrZHNFeG5TRWlSdzlLdC02NUk1X28zS2c4dUdmYXBtNHJWNjFsMkIwczdrZ3lYTWkxM1Izb0xDZUh6TkI1TzhmeGdxSVU3d0NoRF9rWG1Tc1MzdFlWOGQxTW5vaWtlaEZGaw?oc=5",
    "date": "Fri, 25 Dec 2026 20:39:02 GMT",
-   "vu_le": "2026-12-25T21:10:40.282028+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027 - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpUVRoOGl1NTh1RjVDbnUzdEtGUWFyX01qZ19wcGlJLU1FYTNTSE1DZmwwbTVFX1JJWFJOa1pYUFA1SUtxMTRfOUdyc2VlVVBkOExOUWJmVkVlRkFlS21USmJrUnVCUmRIVmp2T3FNSllxY0lWbU8wdk1LekdrZw?oc=5",
-   "date": "Fri, 25 Dec 2026 16:32:57 GMT",
-   "vu_le": "2026-12-25T21:10:40.282028+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 bloqué et trêve de fin d’année : Comment se positionner avant le rebond ? - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOaTdsVUtFeURsZEJWZ19wUXpqUU5wbjZCdm9mT1FFREwxOWdtcWgtOFdUSF84a1REeGNiallKOUFGTVUyZ1cxRE9PdlRiWnd2SzNSUkx3OEx0S3U5MVRpVEJISFVDSHlzSVpwLWRIVDdaODYwb3FYSzRyQjAydjQ3emttLTY5dXdNSF84cFJITVhMcEVMU2EwaFJJQThScmhOaEpXNGFTblVEcWpTdk9fSldFSHBvNXpXWURwZ1lOZUU2N3N6dUYtQWx2V1Vub1NXdTV5Nkg1OHNGVS1iSElLZ3FqLVJmRVJqdjlGcndJZEhMcFdpc3NhcjVzLVo4RnIwWjlhWVpHdDJIMXlFbGhlZ29FdXl6RGNEUk9nWW55Nld1R2EtRFE?oc=5",
-   "date": "Thu, 24 Dec 2026 22:35:00 GMT",
-   "vu_le": "2026-12-25T21:10:40.282028+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China’s stocks log worst week in 2 months on tighter US chip curbs - Free Malaysia Today",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUTE1RndLTjVCSkkyaTFZUnBWRVQ0LThzQU5nY2N2VF8tdXRESnVwaVJlc0tjVTJMa2JBV1NlYkNTZkl6MGpad1IzTVY1YlBja0R5U1E1dU1GZmlWNlNlUkFUWjVNbUZSRkFzYXdkQ0ZndmY0YXFHNVFFd1p5Y1BMRjZzNGU5S0d3SWNHNU5tRHdab2RhTno2VVFfZkdjcEpMWTh2YXl3WEVyLXNXNGctaldnN1MtXzJvaGdxaUNTLWYxcVJUTUVJNw?oc=5",
-   "date": "Fri, 25 Dec 2026 07:46:45 GMT",
    "vu_le": "2026-12-25T21:10:40.282028+00:00"
   }
  ],
