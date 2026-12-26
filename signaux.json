@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T04:00:38.834266+00:00",
+ "mis_a_jour": "2026-12-26T04:10:40.432654+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45807.35,
+   "prix": 45736.69,
    "devise": "EUR",
-   "jour_pct": -1.72,
-   "mois_pct": -16.84,
-   "volume": 23.07813772,
-   "volume_relatif": 0.12,
+   "jour_pct": -1.88,
+   "mois_pct": -16.97,
+   "volume": 24.69998102,
+   "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "ONDS, KTOS, AVAV, UMAC, RCAT Stocks Rise Overnight: Pete Hegseth Says Pentagon Wants To Move From ‘Years’ To ‘Weeks’ In Drone Procurement - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY3RKVUFiQzZtOVZFbUdYWlU5TEZ6eG44T0UtNGRlODI2aEpyZk1aWjk1Unp2QUpWWFB2ZVEwWm1TWGtmcFFxMm9jS2djTVVldWRQWFY2WUF5QjRxZDkwMnNQcDNiXzBzV2loMnpDY2hwSG1qNFppVTZ4WWRxUHd6NTl4R2Zoa2xaczRIeTVCV0tGcmI5Sno1Szc1N0xyazhCUjhBdmVndVBMOGtZVHZzX0Zmc05BU3hRSFpWZFVDYWdBUHRRQXZraE5OR2tHS3B3TU9YTGtFa3VPR3JrVmVLUzBNVXhmX2lRdnVpcFRpbDhYdWluYWpUUw?oc=5",
+   "date": "Fri, 25 Dec 2026 14:20:32 GMT",
+   "vu_le": "2026-12-26T04:10:40.432654+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Huawei employee dies in fall; family alleges workplace bullying - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRGhYcUxLeG90eXVmTTR4SDlfdkFEQVN2dnRTWGZjR1NSejBNbHIxbXRjNDlsa2kyV3lOZDlxajhxX2VPeVFnSXhHVmZwdEZNWUJFd2xNRW52elV3SVZoVGJUazlFNmQyNkVpNk5oakhFYXhxS2tkUEI3RGI4UWFJdktNV3RLTUpBMUJiUWd2ZmlGMVF4bzh6X0VBaw?oc=5",
+   "date": "Fri, 25 Dec 2026 09:06:32 GMT",
+   "vu_le": "2026-12-26T04:10:40.432654+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObnlscVVrVHp0ZDQ3TGVtY3ZBQm44b0xzN1plLUhOWHRsS1h3UVozd0tuZWFDb0hkekU0ZHh3aWQzTGdJazByeE5jd1NaMmNmeHI0bG83bUhtV2hwNk0ya2hmZFVQckxSR2lmc19nSVFBS19wVUxua2gzN29vUW05WWJyNFNEcnE5UlExSTZxNDVCNHVBajZlVnZLWHl1bGtVUWtrMDB3ejJkYkJtQ18tMk83bWx4YzlZVldhdEpHRHQ2eUVSQnNXU2M2V0g5ZVdZZVQ4YlNKZlJkbkxKLVZwUTNpZw?oc=5",
+   "date": "Fri, 25 Dec 2026 23:13:22 GMT",
+   "vu_le": "2026-12-26T04:10:40.432654+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 26, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZEJKRTFLVE94S1V6cXFrYkd5NksxdndTVllRUWItODZWRmpMX215VG5LcElBSVZOcGsyMUJyU3o0YTJBX2VETzE4U19ZTzNpRjNYVEt2eUNjZ0dSRmVab0dydVZoRTRIU0tZd0RDb1ZSNWd3NHVPTWlPeE94X0RFZDNERG51aW5ySzd2bTNxYXJLMXIzWXd2WjBwMzBRckxBNzRUN3dzVHZJY1pFZkNjWWRVZFAydw?oc=5",
+   "date": "Sat, 26 Dec 2026 04:06:00 GMT",
+   "vu_le": "2026-12-26T04:10:40.432654+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 26, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG1PMXN3ZjI2OWNvQkhJUkVXVDQxa2ppMUJDM3RCLXdRYmZxT0MwQnZoZnJvOXpYTW5YS3ZtaXVpYzRkRk9HTzFQdVJhWG0xUS02SEJpMUhQcFBmekE1QlpuMU9IMTl0TmFzemFBT1VvYjBJRDVMQW9oZXEyaDc1S2ltUElrQ1kyVmpzY0E0QjJkYXB0TnlncDVFdmZNM1dqRXFRNXlUSnZDODZMa25j?oc=5",
+   "date": "Sat, 26 Dec 2026 04:06:01 GMT",
+   "vu_le": "2026-12-26T04:10:40.432654+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "CAC 40 : Paris recule face aux tensions avec l'Iran - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU2dsdDJRUXBPWlVlZTFfQkN3c195Y0t5TlBzVUNZTThEOUNDRFMwd0lIY0l1eEVCVlpVLW5LM3ZRcDlndlV2czdnVnVzdGRRVU11ZTJZb0xsMXBYdElidE9BX2c2ZEdBU18tOEVPdlBQTllXS1dkbFVucDgySmtiNmRROUNBU3NhUktWNmVvMzIzOFUza1R5bHdjVFFSYVo3V3hJdDdZZXUyaDF1UVZYLWJhU2J6WF9YSWlsRkQ0aDJmV0x3cm0tZmFzTXgyd3dGcWdObllGMDUxSG8yUmdmS0RDbUh0SlRGUnNV?oc=5",
@@ -6389,41 +6424,6 @@
    "titre": "How the 5 biggest IPOs of 2026 fared: NSE up 44%, SBI Funds down 13% since debut - IndiaIPO",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQVFHOC1ZU21aNS1PNVhKbTNRc2twdkszU2pEUHBYZklmc3phOGNCSjBYYjdzTDFJZW81RnF1aWJmdjY4YWdmRDVlUmh5SEZKckkyZmZaTk1YeldfMEEtcDFpaXNWc2VLQTRib3ZUMWNJS0VtT3FLQ2MxX2VVTmF3Y2RHcFcyMUZOWF9CZnJDSEM4dDZuZEFESk5mblhaMG4wU1hYYnViUVJBT2NpbGtEZ1Z3?oc=5",
    "date": "Fri, 25 Dec 2026 10:33:10 GMT",
-   "vu_le": "2026-12-25T14:30:41.420688+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "SMEs account for over 60% of India's IPOs in April-November: SEBI chief - cfo.economictimes.indiatimes.com",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOXlMcG5RM3E5Xy1qN1MyNU1mNmVUM2ZKLTZMbWtGYWFjaXU2QXZHU24zVzVuWXdrVzBBT2VJVllueEl4TWlobWlfRU9yWEViUU4wdkxmcHZGak53SWF0T2pPLURPdGd3OEd2VTN4SW5TSy1fUTkxdDZ2Y0Y5NHZQNzdkYy1FMkhYWFRSak1QWHZuWGlKYXVpUFIwRGJwTWNsVTBNQW41eFlTb05EWVRoNzhDd2FmYWlWd3RfNno3bUxLSWdnSE1vZ1p0bzcwNk5jZThGLWNjSlBHd9IB3wFBVV95cUxQa2JpcnFUNUVCeVZVMG8wbUFOZVpoS1ByN1p1d3pfNzRZMlBKUmk5eFltcVdsY1NkYWFNV2psYk04Umg2YVQxZVBmWlE5Z2lIeEpHbFh5dEI2OEZzT0NrYWNUWGV5cUZiNTljX0RIMGxPYTFJNERmNUZlRUhnZ0JqZW5Zbl9zRzZ4MU9CMGpWOURFTHF6dmJTSU8zVGt3cmREZ3ppMWIxS2s1dXl0TWdlQVM3SnBGeUZUb1diYXNCQkpWSGxhVjNYQnZZUU01WEFpYUpBY3V4dWljN1ZMQzFj?oc=5",
-   "date": "Thu, 24 Dec 2026 15:16:29 GMT",
-   "vu_le": "2026-12-25T14:30:41.420688+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Key facts: STM signs AWS laser deal; completes PICadvanced buy; Citi and BofA recommend Buy - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZm9nWHQzSE1GaW40dXAtYUNZMkNVNjB0elZoMTkwNnNkZmttVlYtQXhtRTZ1UkhHcTY3TGJfX2dGTktwSUdqU2lhQlJiVjZVeWlhWENTdVlMYndmeFcyRmFfZEdvdnVZTmZvb3YwOTRyX3poeWg3bjNTTVkwNWhCTnRwbGdtS0tBQmFYVmQycGFiWXNWbFU4bG1LM1Judi0zdzR3TGdSX1dDY1paNjVYbHB6RUItNnJTTlQ1Y2JXeC1aUDBhczBFeXptOGMzNEVaUGtYWV81cjJfUGUwMWF6dUQ4NGE?oc=5",
-   "date": "Fri, 25 Dec 2026 08:00:00 GMT",
-   "vu_le": "2026-12-25T14:30:41.420688+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is XP (XP) Fairly Valued Following Its Strong ROE Growth And Buyback Update? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWFVcmprM3Y0c0huNTBUakNNNmpQWVplVVhZbkE1VDlBX0lsWmp4V2NfeWxWSVctc0U1bnRMMXljU2J3emZBZV80QXlZYVFwN0JEa2M1Qm9OZ21FLTZreFJUck5uTUV5R1ZLcDhqUTFua21PNGYtcDlIajJwSXh2NUJiZUpqSEp5NWpyU0JIaTFMeTVDR1k1Z05B?oc=5",
-   "date": "Fri, 25 Dec 2026 12:09:09 GMT",
-   "vu_le": "2026-12-25T14:30:41.420688+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "5 Robotics Companies in India to Watch - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMFdYczFQcXJjdG1hb1ViM1NraEhkMllGbTFLcTVoNmRyRmZheHBnWlptQUVBZ3puRWJTRXJqTmFnNkRhUkJmRWF5ekpiWTN2ZXVBd1VuWDlDSWRES0k5SEtaUWdMUlhPTW51b2s2bVByeWJnWnhGaC13LTV5ZUZzbm1VMEU0S2JvT092Mm9CTzV1bHVkSUFURnczalZfR0lWZC1yOEJucmxpRHZ1?oc=5",
-   "date": "Fri, 25 Dec 2026 05:00:00 GMT",
-   "vu_le": "2026-12-25T14:30:41.420688+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Dangote’s Wealth Hits $68.2bn as Refinery Shares Dip 5% on Second Trading Day - THISDAYLIVE",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkFzeUVUbFNGbmdBNjZGbG1CU2xYeWEyQkZLcFFvSm51TTNfVW1kQWtEWFkyeU96YmxlN3p1X09GR2Izb05YdndCWktpb3IzRlI2eXM1MHdOaFRjRWNvLTZMeHd6NlUtOHNVOU0yc3QybzJ3NHFXeFMydDdINTdCM0xfTW1HcUhRc29RYkRiNnpMLVY2ZnJtSEdyNU5LY214dG11SkdtNFpKLWN3Q1g3MlN1bmE?oc=5",
-   "date": "Fri, 25 Dec 2026 05:01:01 GMT",
    "vu_le": "2026-12-25T14:30:41.420688+00:00"
   }
  ],
