@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T18:20:42.707572+00:00",
+ "mis_a_jour": "2026-12-26T18:30:38.463034+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46314.53,
+   "prix": 46367.32,
    "devise": "EUR",
-   "jour_pct": -0.64,
-   "mois_pct": -15.92,
-   "volume": 51.14114182,
+   "jour_pct": -0.52,
+   "mois_pct": -15.83,
+   "volume": 51.39134949,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "Bitcoin's 'Santa Rally' Reputation Is Mostly a Myth, an 11-year Review Finds - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdUFBM0pRZU9ad1pOeFdtWWxTeG14Z1BKVzVqWXBoSEVMczZVNjVDbmhzNGNZdUhXMHJxVkRhYldVQk84YXhQcXMzZExmaHZUYm9xRzZlMHlMT2g4a1dHaUFXaDgxcFNDUzJOMXc1dHozYzV2QUFjNnp6NXp1M0pfY3lLNE1kTEI2MldpZkVEbHBIVjVhYXpDQ1g3WXY?oc=5",
+   "date": "Sat, 26 Dec 2026 17:49:13 GMT",
+   "vu_le": "2026-12-26T18:30:38.463034+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Should You Forget Micron and Buy This Other AI Memory Stock Instead? - Nasdaq",
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnhDQ3lGVWpiTnpTM0JHaE9DeVFNY0JuSVI4bDl2bkFaVVFPd1I1Vkprb1VUNVZkMldCaVljQXBacTNyY0o0QWs2aW43NzlVLW1KOTVBRWJxN3B2RFhRXzFtLVBwRWdvREVxc1BLajNuTWdvSEF2NGZXQ0JmM1FIOXlJOEtSSE1sbGxJMDhTTjlOVFEtM2QwMm1n?oc=5",
@@ -6417,13 +6424,6 @@
    "titre": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWjZFQURTb19IYVhHdFE4OWE2a3ZWeG9JcDI4a1JPM1R6WkpuSVJpNHRGVUdXRjAzRFpvaElLOUt3ZVVUMHBZa2JLUXdoM3JYOUI0ZEQ3ZHhHdGQ0SFhJbElFdnBxTWpJSFA4RkJDYW5JSmFKckpsbnhudWc2VHpMYWpWUjRNMjdQNVFQaWhGZXNWbFZBYjdzblZmVmtmaUpid29CdU9GcmcwRHVNbmFGYVN5ZjVQSlV4cjJXd1FHcE4yLTROR25rMjRXc3RJOHJUNVhRakMzVEY5RmM1a3dUN01ia3VXM2VuY2toNUtOeGx4YVdv?oc=5",
    "date": "Fri, 25 Dec 2026 13:07:22 GMT",
-   "vu_le": "2026-12-26T04:50:39.680177+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZEZxLUppcjVqSVp6dGx1ZlJDNFJCWWl5QWNRTkRHSkhtSUF1cGp4c2Zjd1JINXhrdXpjX1RfSEU2SGxCaHRTVFZ6Vjc3SklMa09OSms0LUllVVVtVnpYamNOYnBZNkJsYUdyM0s5WEhPY2NpWXh3TDFhSEdkLWZQeVJja0k5U1JUSDNfd2FIeGtXX0tLeHNIWHlmc0pRMTNaRlFTY1dtbVpKZnM4LW0xTlVSNlRzVm0tMTh1SmdvZWt5UnVscG9hdVJqVGI4LWRjbmEtNXFMSHp6ajg2NU9sWmJRbWJraTdjWklGMA?oc=5",
-   "date": "Sat, 26 Dec 2026 04:28:53 GMT",
    "vu_le": "2026-12-26T04:50:39.680177+00:00"
   }
  ],

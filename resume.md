@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46314.53 EUR, jour -0.64 %, mois -15.92 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46367.32 EUR, jour -0.52 %, mois -15.83 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] Bitcoin's 'Santa Rally' Reputation Is Mostly a Myth, an 11-year Review Finds - Moomoo
 - [Intelligence artificielle] Should You Forget Micron and Buy This Other AI Memory Stock Instead? - Nasdaq
 - [Défense, énergie, matières premières] Isaiah Hartenstein News: Records four defensive stocks - RotoWire
 - [Défense, énergie, matières premières] AI Hacking Sparks Analog Revival as Printer Stocks Surge 138% - 조선일보
@@ -457,4 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Indian stock markets shed over 1% amid FII selling, weak global cues - DD News
 - [Anthropic] Anthropic Stock $157: Record Close Before 303M Share Unlock - FinanceFeeds
 - [Marchés mondiaux] El-Erian Says Stock Market Is ‘Overdoing It’ On AI Fears: SNDK, MU, AMD, NBIS Hit Multi-Month Lows - Stocktwits
-- [Marchés mondiaux] Catalyst Watch: Santa Claus rally hopes, Tesla deliveries, and M&A votes (SPY) - Seeking Alpha
