@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T22:00:40.713180+00:00",
+ "mis_a_jour": "2026-12-26T22:10:37.919842+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45964.31,
+   "prix": 46106.46,
    "devise": "EUR",
-   "jour_pct": -1.39,
-   "mois_pct": -16.56,
-   "volume": 55.2039198,
+   "jour_pct": -1.08,
+   "mois_pct": -16.3,
+   "volume": 55.70085976,
    "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,55 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "China threatens retaliation over US AI chip export bill | NewsNation Live - Yahoo",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQzg4bGowZnI1bGtnczM1enU1RWw0ekhGdlRHOGp5MkFJUnRlQnNSaUhCbTgzOEdPZzBBVDR2Q0laOW5PSFZ1TlZCSzRRa0xVQ25BcEJheHFSdVJOVlpQUlpvTFE5Q3hVa0NYaXRxclBWMVBTSVhKS3c0T19abHQtYzgyOW9UZVNvQk83bw?oc=5",
+   "date": "Sat, 26 Dec 2026 21:47:24 GMT",
+   "vu_le": "2026-12-26T22:10:37.919842+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "How Kassel Site Deal Will Impact Rheinmetall Stock Investors - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa3Zyc2lXREo1Qi1NLWc4U05nemlrV05QMXJ4eEI1M1JueFRLbGdha1dwd2RKNmZTZmJSU2VmeWpnS3Bvbmh2ZkZHSUhKdlNGbS13eFhSdEhLS0N5bHNJODF3OU1FSFF4RWVydUFabUtGb244M0JERXZlM0R0VmRiemJ4dENSZ1FjNHF3TllqVENjVDU5bWl4S016UXlCMkVObFgyeXV2TTd3cDQ5VVcwbWpwZFktTGN1X0NuTU1VWjY0V1FOc1JiOWliZncwWHp6X0xiTtIB2gFBVV95cUxPUzlWM0ZBcy1taDNaaTZaRDF2a1RERjcwaVZrQnllTFBLMkk0bFdVQlcxcVR5MG9pc3o2R2hzNVBtbjhkdWdpOVNRWXpRMnFGbzhZZlNCbXoyaWxvSElMTThQYnVseTNFUlNZek9aMm9jdFRVVHEybzVtbEdDejEzTGxWZlEzeVFMYm5POFRrZ2hlWHBHV0FRclRkczNnNk92OGZjc2ppZThjM1V5UGJOUmNtWTB4R1ZHRThVbTA2QUMzT1hlOTNZaDBLMm1zSFRCUENFTkUwbkVydw?oc=5",
+   "date": "Sat, 26 Dec 2026 19:09:39 GMT",
+   "vu_le": "2026-12-26T22:10:37.919842+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "INDO-MIM (NSEI:INDOMIM) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1Y3RKTkNfSXNTTGVWVzFjeWFiTXpiMWo1SjNITmh4MkFoXzdvdjJEam5iN3JZSkdiR0w0Zko4V1RKVzZLcXdzNDZXWE5IcUNjazNvYVZZamVQN2hBRGdfQ0ZCS2V6cWxkbGJzY24wYmp1ZFFhZGM2M19ILU0zUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 21:23:28 GMT",
+   "vu_le": "2026-12-26T22:10:37.919842+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why Energy Fuels Stock Rocketed 14.2% Higher This Week - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RIRGNVNFlSY09CUG81S0NYZUVoRzM5ZU14Sk9zLW4zVWZmYVp4SU1wUFdpS1Y2X0ZoT0J4VFRyd2RjNm9wVWg3LVlNRk5RT0dEOEpEM3FRMGh6OFpSOFZTR1oteF9kZXNSc2pPTnBob1FhVE9hN0NCX3JZYXZyc3l0eWlaRW90bDhYa0xIOWFlZ0ZIeHZTWUlJNlQ0YzNFUmJFM21hbnhZSWc3UkE?oc=5",
+   "date": "Sat, 26 Dec 2026 20:45:24 GMT",
+   "vu_le": "2026-12-26T22:10:37.919842+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbk5IN2NHQVVBeHBPYndzWVl5YWtHa2pVX1lXSmZWVXFHWkZEMWIxNmdhRk1Wd1pwa1BLVnJzQ2M2Q2FwQmFEYlI5eXVuMGpBeVpMblVOY0Nfb0NGZVVCZlpzbEZneGJ6ZFdoaE5tU3FwODM5c0RZcWxNVENmWk5xN1NmTnZBQ0w2Zk9ZQmxxRHkwVnAzekt1VVI3LUE2TEw2WEpWS2JSSjhPS1d0TVhMckpOb1dqSXdSV2hsSS1oWGJ0cFlpYk5MV0RTbjdYTWxfMlhEYnU0aGo1YldDYzZfUW8wWEQxTzc5NEplOFBiMHhSR3VTVG04UjlrSXljMEl6?oc=5",
+   "date": "Sat, 26 Dec 2026 21:56:03 GMT",
+   "vu_le": "2026-12-26T22:10:37.919842+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 26, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmVVUTdtekRZcm9VaWtscG5STjlsX0Q0MXhsdjBuOExYWEpxdkxhWFF5cE1tdXVBS2FLNGdtaFQ3MjVvd1FIZkZfMmgzUWhJa2YwMTU3cW10SXhET0p5TjB6RUhrSzU0X3JDNFRwdmtYOC00TVo2ZFdRNVdUQV9fRi04ZUQxU3FTenJxUUxlQlVpTlZDUmNwMjVsQVB4NGlXeVZvalpyX1hjYmE5cmc?oc=5",
+   "date": "Sat, 26 Dec 2026 22:09:14 GMT",
+   "vu_le": "2026-12-26T22:10:37.919842+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 26, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORVBod280TFpwODVyMXlXNDFQZmtXdlBHQzJWbDFMZW5YUkJlOXhFSkJKYWpFN1psLXVGejU0OTR0NXVsTll4cXZfUDVjT0ZXZi1BZjM0Qk9FYXBQazNkbjBmNEU5M1g3ZGl6d2N5d2ZCeDNPT2locE4xY3FjcFJRR2l6bW1CUDB1RllpMXNfRjBmQmhxcUdxYU01YXN5eWNVT1Y1MHI2eDJEOE9Eenc?oc=5",
+   "date": "Sat, 26 Dec 2026 22:05:12 GMT",
+   "vu_le": "2026-12-26T22:10:37.919842+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next. - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2lOeUdTeWxQc3BRd0YyTXhKUnozUlUzN3AtUG84M2VvV3FVVkpzckR0S3hWREFzYldvSjZBSjBGcWNaYmJhZGVtMVlBQTczNFAyYmhxelQtSmNpWmRPYlcxaEFMU0lHLU43N3BrUEFxdVlPMmIxRXRUc2dXRDhsTlEzelZBdkk1RGs0RkpLN2I3Vzc4aXdzUzB6QW5ydw?oc=5",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVjdRU3o5U2hxSWFVWVFmT3FISXFuS1ZWSU1yOUdJRl9mZmFYMjJIUTdWNFJOR1JqRzZ5YklpX01kamhWcWY1N18taWc4dFpJOTdod3NfQVJXLWV3SmxHTlFMX2E5UU0yODFIZnhxV2xET2VKQ1RUUXlHakVEX2F0MlFLTnlWSFNpbnE2cF9PTDMyeHJsTW9ad1FNMDlXaDdBZENwbmxuOVpMdkFiV1M4a3MtMjJOdUtGVFlrNmhzWW8xajd3dGNsUTdJTXV6VnpRczhOLUN4NDJRa2ZkTVEyYlhwRzhQTlMyY1R30gHwAUFVX3lxTFBrU3NfNHVJV0ZKRWsxTkJ3SlBPaXhvZkwyNXEwOWZGa0kzeTJhMVhJMWFqTUo4aDhiYTNpSkdsNzNQajNaNVJ5Z1V4ZHlqNlFJSUZhZTBNNllyVXoyQmFUQkZSb18taUtHc3A0MkZDLXhHVFFpUG51LU9KaVFEMjI4a0UyTDRNZ2REU0gzcDZzZ2NFNDVJR0tRdDRFNXNtb1RDcHdpNWRROTRWM0Qtalc0Rm1GNWZIQVNCTXVuZWZKT1dGSUl4VElFWUxfM0pOYVJFTkZic09KdThSZWVNZlgtN3ZKQkNKcHJHdWR6YU5vQg?oc=5",
    "date": "Sat, 26 Dec 2026 01:08:03 GMT",
    "vu_le": "2026-12-26T08:00:40.594712+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Toulouse reçoit Toulon au rugby dimanche à 21 h 05 sur Canal+ - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbWN3ZGJNZ3NIYjJ0UGN0RFJ2UUZYUVVlTHFnU3ZwQmJhMXdnUmFzdW5sZHdaWWZtTWZMdWp6N0lvY3JGWTRucV9rN2c4S1JEb09QSVBVV1BNLXpQanVDWGVkQXpiNnAwNVFqbDFsbXdxdkUyLTZpZ3BFd1VRNDhsMHFaRndkVFhNczVlVUFPU1BtN3JyTU1hTWRpZDNMZlB0ZExR?oc=5",
-   "date": "Sat, 26 Dec 2026 07:13:09 GMT",
-   "vu_le": "2026-12-26T07:50:40.242577+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdE1Pb25vN3hNYjZzVXBiOW9NSk5TLUFRUHNvRWpkTzV1VGtqcGhkR3huc1dpVHhIVll0QTAyejNxLUVCVWRLbU9VVnNWLVJEWWltcXlZTks5RmxHNEdsMjNfX0NzdW96YXItSS05MF9NbTZUNkgtaWprVEJlUFpkUTAzN1Y1Z0RrcmgzQmNFMDVGVElMbnVJdXJWcWZkdmpLdGd3S0gwclBzWmZwVFl0LWRFTGVCcmFHNkhNYkkxLVg1cThDNi1jYnVMXzdIdTd4NTB4VlN3MVJOTUlvT2p0WHZsQUlPOE9FTEw5RA?oc=5",
-   "date": "Sat, 26 Dec 2026 04:56:58 GMT",
-   "vu_le": "2026-12-26T07:50:40.242577+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "China Threatens Retaliation Over U.S. AI Chip Export Bill - Radio Rebelde -",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMzBLSFpRV1J0T1ZRT1VTMDZxZ0N1LTdiSC1yMG5ydmpwVmNXZUszTFBreHl0dUdBdlR2c2RwbmJPT3JuWWxKQ2M0QXRKQkM1TjZqLWgzZlN4Y3BzLUNiRzJBYUl0T1JadE5HX1VPUlhjNmM2M1BYNERDNUJjZTR0TjJyUVdEOVhlYmNKa0RTd081aGZlb0RMcVNSdTJVcjZqVXAySA?oc=5",
-   "date": "Sat, 26 Dec 2026 07:09:36 GMT",
-   "vu_le": "2026-12-26T07:50:40.242577+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeld1QzVoU2FUbjNBUTIxTlBQY2ZMVlJlTWlOc0dYeUZURDNfaXBNdml0QzR1TkFraTB5N2pfeDhUNEFMX1hZN0N4U2x6bHN6VzNvTUdsX09lbjFrcDFaaTZENjR4ZThGNWJJRWtLMXQxZHcweGhkWTRULXNONmhWYkhMTWh6RHl1ZUpyeXZIT0ZOS2J1aXRHbkVESFhEYkpranNjbGl0RGhhS1NneE43RzBn?oc=5",
-   "date": "Sat, 26 Dec 2026 04:00:00 GMT",
-   "vu_le": "2026-12-26T07:40:39.095261+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SAFRAN Cours Action SAF, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tNVF0MmJpSmROaGUzdDJ5Ym1yeVdNSHo4Nm91TzdZNDdWQjhIb1FqcG9yY0dxSDNDejh4VUlydFNEa1FWSm5OclY2MlIwQmplTUE?oc=5",
-   "date": "Sat, 26 Dec 2026 01:06:57 GMT",
-   "vu_le": "2026-12-26T07:39:06.913748+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "China vows countermeasures as Trump prepares to sign AI chip bill - Nation Thailand",
-   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qWVo3d0hYLWF0NWhSNEpoVzRRRzZCT0xveVZGUzNuUlFjYXNHRTF0VFkzSDhIbjZMQ2NGNzNJTGtwNGgtWGxSY2VFN1JNTXJUZzNXZnFBUWxfeUo0OEE4?oc=5",
-   "date": "Sat, 26 Dec 2026 06:59:00 GMT",
-   "vu_le": "2026-12-26T07:39:06.913748+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "MU Stock Slides Even As Chipmaker Expands US Critical Minerals Push - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOHBCR3BUMTFiQ0RKV1pZT3poR0oydGtSSjVIT0lpUWVMVmZ1aGFlSTBRU3gzWmNRN0RsZ1hzNW5JNUVJc3YtX1BuaXRwMmdnRnlXa1duWVhXdlh1bXMzRm1FR2tJbTdEX3ZpQ0ZvZFJfdUk1ZzR0Yktkak9pRjhMamJXSEZyWkN2ajFmYnRKWlR6ZTBOc0pGUm1VT0syakJXOFVqbjBncllwRHRORVFhVGN3cm5hTDl0R3dxUnZRS0RkVzctQjJyZG9GQXFRUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 14:43:43 GMT",
-   "vu_le": "2026-12-26T07:39:06.913748+00:00"
   }
  ],
  "erreurs": []

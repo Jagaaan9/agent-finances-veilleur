@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45964.31 EUR, jour -1.39 %, mois -16.56 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46106.46 EUR, jour -1.08 %, mois -16.3 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] China threatens retaliation over US AI chip export bill | NewsNation Live - Yahoo
+- [Petites valeurs en croissance] How Kassel Site Deal Will Impact Rheinmetall Stock Investors - Simply Wall St
+- [Pays émergents] INDO-MIM (NSEI:INDOMIM) - Stock Analysis - Simply Wall St
+- [Défense, énergie, matières premières] Why Energy Fuels Stock Rocketed 14.2% Higher This Week - The Motley Fool
+- [Crypto] Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - The Motley Fool
+- [Crypto] XRP price at Dec 26, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 26, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next. - Yahoo Finance
 - [Intelligence artificielle] China threatens retaliation over US AI chip export bill - NewsNation
 - [Pays émergents] Indonesia’s Stock Market Warning: What Emerging Economies Must Learn -By Kresna Kusumawijaya and Rif’an Hanum - Opinion Nigeria
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Learn Why The Bull Case For Dycom Industries (DY) Could Change Following Earnings Beat - Simply Wall St
 - [Petites valeurs en croissance] IES Holdings (IESC) Stock May Be Undervalued On Its 7x Five Year Run - Simply Wall St
 - [Pays émergents] New to The Street Show #786 Premieres Tonight on Bloomberg Television with SafeSpace Global, Roadzen, CleanGo Innovations and The Metals Company - FinancialContent
-- [Crypto] Six of crypto’s 10 biggest buyback tokens fell in 2026, though all beat Bitcoin - PrimeXBT
-- [Anthropic] Anthropic Enters Nasdaq 100 as CoreWeave Loses Index Spot - cwibc.co.id
-- [Intelligence artificielle] Amazon's Chip Business Is Becoming a Moat of Its Own - The Globe and Mail
-- [Intelligence artificielle] What's actually in the AI chip bill Trump is about to sign? Things it would change, from China sales to your stock - AOL.com
-- [Intelligence artificielle] Microsoft-Backed Chip CEO Challenges Space AI Cooling Naysayers - SpaceX (NASDAQ:SPCX) - Benzinga
-- [Petites valeurs en croissance] InvestingPro’s Fair Value model spots 60% gain in U. Y. Fincorp By Investing.com - Investing.com India
-- [Défense, énergie, matières premières] Sangdong Goes 24/7: Almonty Strong Buy Reaffirmed After 40% Drop (NASDAQ:ALM) - Seeking Alpha
