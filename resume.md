@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46207.66 EUR, jour -0.87 %, mois -16.12 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46220.78 EUR, jour -0.84 %, mois -16.09 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -458,3 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] L’économie de l’IA : levées, introductions en Bourse et risque de bulle - BlogNT
 - [Défense, énergie, matières premières] Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did. - Nasdaq
 - [Crypto] United States dollar - Internet Computer (USD - ICP) price chart - Business Insider
+
+Sources indisponibles ce passage : 14 (exemple : actu Anthropic: HTTP Error 503: Service Unavailable)

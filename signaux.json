@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T19:50:40.474417+00:00",
+ "mis_a_jour": "2026-12-26T20:00:57.020578+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46207.66,
+   "prix": 46220.78,
    "devise": "EUR",
-   "jour_pct": -0.87,
-   "mois_pct": -16.12,
-   "volume": 52.66242678,
-   "volume_relatif": 0.28,
+   "jour_pct": -0.84,
+   "mois_pct": -16.09,
+   "volume": 52.84841148,
+   "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -6427,5 +6427,20 @@
    "vu_le": "2026-12-26T06:00:40.741885+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 503: Service Unavailable",
+  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
+  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
+  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
+  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
+  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
+  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests",
+  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
+  "actu Crypto: HTTP Error 503: Service Unavailable"
+ ]
 }
