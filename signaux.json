@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T13:30:40.894945+00:00",
+ "mis_a_jour": "2026-12-26T13:40:42.155595+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46070.92,
+   "prix": 46120.22,
    "devise": "EUR",
-   "jour_pct": -1.16,
-   "mois_pct": -16.36,
-   "volume": 42.6915402,
+   "jour_pct": -1.05,
+   "mois_pct": -16.27,
+   "volume": 42.83538348,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNTNrU1FkUE5OTVR4YWtBZmQtdEsyb1EzUzhPXzZQckZVWTM4NnBLUGtTT1hxVlhHdVNub0FTVU5oRE81dFJtNTVXLVFxZUQyX0ZNSkpCNnNzSjlvNUtISmkxZVlCMWQ3UVQ5VGhYNjZTRnQ1Mjk3YnhFWlV4akdQUHdmZDk4dC1ZMlkyUEhIRFJGbXdkVS1fN1A4OTIyNjROaVpnMmZta0ZROUdTc1hseXpkdlFWOGtzZmJ6XzdZZTdHVWpFV0JVNFlqUEh2SDB2VnFNYmYzMkJTUWpnaG1wSlFFdTNLcjlGX3NSM3Z1TElVZG9sQm1Xc0M0VE9SREduQTdrN2NTZDJic253WTNpVTVB0gGXAkFVX3lxTFBqdXhBeDNLTE9tdUVybkhkLUNBSEZzR29QYXRlUWF2a1UxeDJnSW5sTTI0MXMzTExNdVZVMXdIWG92d2haU3hqdkgwY1Fwck9MRXExd25rcGp2dnNVVGp6TDBtbzd0bUdqaXJyRUtLbGJiSTBSb0N3UzhxTHZMZ1JpNFVEQU1QdTZxUDBGeWZtblkyOG4xX00tV3FsZEdUYUE4V016dG56YnZyV3o5c0ptUHZaQXdUM3pXMW5SUWVGYTh5eS1hUzhWakEwSGJ2U0xVOHptSXJDRm9xWl9rN25WNkthVExtZjljSndKV0dDQWcyMHB0X2pWT0lZbC1pYTVvQzg1VFRKOEE1VzBmcGxqT3lVNFZXZw?oc=5",
+   "date": "Sat, 26 Dec 2026 13:33:50 GMT",
+   "vu_le": "2026-12-26T13:40:42.155595+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Santa Came Early to Wall Street. Did Investors Already Miss the Rally? - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CS0xDVFdYZC1rZVpDVWdFaE1jbGhhNW5jVlJVZ1lVcVY1ZnJkR1FJajJRbk8yYll2aUExalRUR05EWHEtUDNCY2owckkyQnktWTFjcWxiWlFiVVVnTUJsWTNSUmVkbVE?oc=5",
+   "date": "Fri, 25 Dec 2026 16:32:57 GMT",
+   "vu_le": "2026-12-26T13:40:42.155595+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "A $1.5 Billion Hedge Fund’s Stock Portfolio Is 51% in 3 Stocks. Alibaba Is Down 21% Since Sept. 30 - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLUdFUGxkZFI4QThzMUQ0eEFhQnh2TGx3enVhaTBzRWcwb29oZjVxamJ0NDdIN21oU2Zkek9MU1dXN05LRllteFdrZFR4RHRnQ25IcHpkY3NkMjlmM3JzNk4yVGdEb1lqU2M1MHlZT1lGREZ0eTJVdHVLQ2w1U3p6UVAxZExCZFdxaUs1dWZqX3VGMVBEOXROb0hteTJlQzV2cGhtNnJtWjNwNXhnV25KOUNwT0l2SERrOVVFRGlrSkRkeHBBYmh5UGgxUWFyOUs2UlRPOVZVYzFXRXl0RldhWEdGNG10bzZkcGZZZTZuVEY?oc=5",
+   "date": "Sat, 26 Dec 2026 13:30:00 GMT",
+   "vu_le": "2026-12-26T13:40:42.155595+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian stock markets shed over 1% amid FII selling, weak global cues - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0xENFBGZUdFS2ktWFpSckRxNng5M09tdEVGWEIzWEVHTzBuMjl3OHpPTTl0dHVwaG1tamtkRVE4eUNGM3RwQWctcTZmdG9FeEdjcUlmaEJ6T1cweWlYcmdPek9EcWhTS0FVUUxPZ3I4czZwejRiRnZhVUlsOURkb1VDUGpIUDBSZS0wdlh2aHZQR3JwZHRBc3Z0dw?oc=5",
+   "date": "Sat, 26 Dec 2026 05:09:24 GMT",
+   "vu_le": "2026-12-26T13:40:42.155595+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock $157: Record Close Before 303M Share Unlock - FinanceFeeds",
    "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORVNhN0hJSHkzS21LZFRockJBT3Nud3R0Z0tGWkRPYjhkZDRub0FRa3ZPTGNYc3hmR0xEQU9yamRzRzhUNUtWdW5UbUNubVBFdmhubmtTQ3VPU0wyMzRUTmt4M01nb0x2M0FCc3pmVy02cU9JS2hfWHd1X0hjRWNuU2NUbHh5Wm8zM3hIVENnODhWdjVzODZMdTl6dzhxRjhST0o4cHR5Ym0?oc=5",
@@ -6396,34 +6424,6 @@
    "titre": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPekpBb3hXbXBCTXBtQ08zYllDOWNMenFFbXAtVUpRVDZZbFhkLXJRb05SNkpKSktFRmtkX3VsOWJOWHlmbUVWc3ZTNVNSX2xBTzk5VmFpZWZPT1FDeTd6RURFOFlFNG1SSHZseEUwZURiYmdXWGpJSjJkTTFyX1BQUk5NcEQ?oc=5",
    "date": "Fri, 25 Dec 2026 16:03:51 GMT",
-   "vu_le": "2026-12-25T22:10:40.088810+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Just Gained 92% in a Month. Aschenbrenner’s Fund Sees Run-Rate Revenue “Plausibly Approaching $1T.” Take Profits, or Buy More? - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMFFYNnFST1BqNTNpQzZLQUZTcTdpSGtiUC1jMm9hVV9PaXMwUk9pN204eXlmM1FIR3NySjNvVG13SHdTNjlkcGRoQ0hYSlc0YUZsQTRVd2lJeEVCU2FGblNZbTB1Sk9zUlpzS0U0ODBvTEZMNEZJTHdHZzVXa1VtSXM0QUJJUnlSc1AtT3U4ZGRXYzhWUHFyNmUtemRrT2hycDB1cnI4eUFBODFRdEtSR2s2ZGFmZWozbHNmdTB0ZVlSRFNuNnZ5UUN5SVROd044Qms0cDVidjNPSjVFVGNyZmFyNTBRVXExM21EUHF4bHczbk1SVDJoNDRn?oc=5",
-   "date": "Fri, 25 Dec 2026 15:11:15 GMT",
-   "vu_le": "2026-12-25T22:10:40.088810+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "JPMorgan Research: US-China Chip Rules Tighten, Trade Agreements Weaken; Short-Term Truce Expected Extended, but Supply… - 深潮TechFlow",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN25hZ2JydmJxckNvT01CNEh0MGRpZ2oyaG51VktVLVYzZ2lNLUZVX0RQYzQ5Tm02SUZNMHJCa3VhWERNQjVhb2lJYnktbVVKTG04M1RnT2ROYzdiT1JqWWM5aTZRM2JGd0QzdzA0UGhQd01jWUFWQU5kOU0yd2Y0SC1NQjBuV1g1QUtsM0w4djdRY05XT3Y0WXAzSG9iWUlwVkY3NFVQZGdhWlhVNjZncjY5MEo3R28?oc=5",
-   "date": "Fri, 25 Dec 2026 11:37:23 GMT",
-   "vu_le": "2026-12-25T22:10:40.088810+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejU1MXQ3Zk0xNS1mdkFMYWw2QzMxMk80bFJaQVRzZFBYRGMxbHpCZ2NLN3I3VGVhS3o0NW56ZkRSTDFXRm9yYS1IVXpHTEEzUGZMdFNYQzhUS0JiNzJwQkM2bnlLNUlGLVk0OXRmVUNJZVZTajRTYWtGMTFfZjg5ekpXR0NPUVZKU2JvV0drWnRzQWh6ek5mNXZnRE5MZV8wYTFuTkRUQXZLRkZxMmM1MXl6QQ?oc=5",
-   "date": "Fri, 25 Dec 2026 19:15:16 GMT",
-   "vu_le": "2026-12-25T22:10:40.088810+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNa3RqN0tkSjhPS0xPZ2R2Zno5UE54SWlvdWZsVTl5ZElSSWJfa0xtREUzMno4OW9SLUdheUY4dUpBX0lPT1JPa3RZcVhPZWRobnd5ZUNzRlBSbFk2UHp5cW5wdDYtVnU5RExPNzUxckw2MU5BR2VjYTNwamlEYnJuNWh3UU1pRnZ3dFhzd3l0dWFBV1ZjT052dHZQOGMxN0FLd09Ga3RoYWRpZ0ExMmw1Vy1sNWZTdW8xUERoUlBvUlNwTUhBUjVCcDNRWjU4Sng1N1pjbFZlbndDNzhnc21WMENaQjBvMmk2RUZPZkFqZmZwOGlNU2V4ZFZ0a0w4NGNWV1lsYzI5VFFlREh1MFNF?oc=5",
-   "date": "Fri, 25 Dec 2026 20:44:42 GMT",
    "vu_le": "2026-12-25T22:10:40.088810+00:00"
   }
  ],
