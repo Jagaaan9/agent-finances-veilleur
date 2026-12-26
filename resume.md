@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45644.9 EUR, jour -2.07 %, mois -17.14 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45764.88 EUR, jour -1.82 %, mois -16.92 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - AOL.com
+- [Anthropic] Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com
+- [Marchés mondiaux] 'We're Essentially Going to Be Renting the Product,' Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here's What It Means for a 65-Year-Old With $150,000 in NVDA - 24/7 Wall St.
+- [Bourse de Paris et Europe] GETLINK Cours Action GET, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] FORVIA Cours Action FRVIA, Cotation Bourse Euronext Paris - Boursorama
+- [Intelligence artificielle] 2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail
+- [Résultats d'entreprises] Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow? - 24/7 Wall St.
+- [Pays émergents] Foreign Investors Pull Out ₹13,800 Crore from Indian Equities as Market Sentiment Weakens - Bold News
 - [Anthropic] 3 Winning AI Stocks to Double Up On for 2027 - WEEX
 - [Chine et Asie] Oil rises 41% as Thai stocks beat Wall Street and Bitcoin falls 43% - Nation Thailand
 - [Intelligence artificielle] 2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail
@@ -450,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Defense Stocks 2027: Rally Over or Second Wave? - AktienCheck.de
 - [Défense, énergie, matières premières] Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto? - TIKR.com
 - [Anthropic] Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus - Yahoo Finance
-- [Chine et Asie] US stocks tick higher in their final, abbreviated day of trading for the week - ABC News - Breaking News, Latest News and Videos
-- [Intelligence artificielle] Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail
-- [Défense, énergie, matières premières] [This Week in the Stock Market?] South Korea Stocks Retreat From 5,300 as Santa Rally Fades - 파이낸셜뉴스
-- [Anthropic (FR)] Action Anthropic : record à 157 $, +89 % depuis l'IPO - EduBourse
-- [Chine et Asie] BYD teases a city-driving update for its cheap God's Eye C cars - Startup Fortune
-- [Intelligence artificielle] Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail
-- [Anthropic] Judge appears skeptical of Pentagon arguments in legal fight over Anthropic 'supply chain risk' designation - ABC News - Breaking News, Latest News and Videos
-- [Intelligence artificielle] The 3 Best Stocks to Buy Before the New Year - The Globe and Mail

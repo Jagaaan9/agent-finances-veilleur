@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T04:30:39.779146+00:00",
+ "mis_a_jour": "2026-12-26T04:40:40.198697+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45644.9,
+   "prix": 45764.88,
    "devise": "EUR",
-   "jour_pct": -2.07,
-   "mois_pct": -17.14,
-   "volume": 25.72232008,
+   "jour_pct": -1.82,
+   "mois_pct": -16.92,
+   "volume": 25.81960805,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,62 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - AOL.com",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HdVd0R0t0V0RGYTlyckZNMUo5OEpPUm5odVAyOGNUTHZGN1hsSW8tdWMwMUtoYU9DUTlDWlg1NnlRNDUzWDJUajlsanA0SktnNWxfMlN0a19fVF94UzBTUmI3SGludDY0Y0ZfUEFhczZPcTJXcTN0UWFkajk?oc=5",
+   "date": "Fri, 25 Dec 2026 15:42:01 GMT",
+   "vu_le": "2026-12-26T04:40:40.198697+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeXNwYXdMSDg1SjNUY1Z0b3dQRkc2RnQzamtEYjRHYWFNNXBydkM5RjRMVUFRY0t4SWZmeXBQVzU4RGE3YWNqR1ZDRUFUX0QtMHFBOU13dG95VDNma3hlXzNjX0t6bUh0TjlybEdFTURDekpuRmNnM0NpMUtKSEJIcUh6b3JjNnp6cGFVZWp4bERiTEwyLUtfYktYcTA2NzJfYXZRTHJUam5UV1hoa2s4RUNfQVlGUy1JVDZ4R01jbXNuSDZ6aGt5NWNRWW1uWlgyRi1Z?oc=5",
+   "date": "Fri, 25 Dec 2026 14:30:19 GMT",
+   "vu_le": "2026-12-26T04:40:40.198697+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "'We're Essentially Going to Be Renting the Product,' Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here's What It Means for a 65-Year-Old With $150,000 in NVDA - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOTmdaNFc0LWE1UE9WN2tSSTlnbW95NHFua20yd1kyMURXYl9xRHJhME5wSG9PdjhyTXpzR1ZaRmp3QWFJaG1WRW5XR2JyR2poMEp5ZHY0NVBya2lhVXlRaHh1YzFhOC15YTBKb0JDYTVXYVpwTXNLb1dhaHdkVklqSENCVERPbDlmTFJzNHJlbDV6Vkk0bUpZT28xaUJYT0JtX0FqTlVTNUE1dUZxekdYZWRDWm41aW13Q3N0Zk01Mm5xY0w0R0N0ZXcxMURDWm43SXZ2eW1EeUFMcDBfU1NCUllSMXlNWXUwYTNic1JWRm5OZ3NpWmZXcHV5ZGI0VkdXYjJaTEhZejFrOG9sR3dQQVR0LVEzRkxQSS01cXAzRQ?oc=5",
+   "date": "Fri, 25 Dec 2026 16:05:00 GMT",
+   "vu_le": "2026-12-26T04:40:40.198697+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "GETLINK Cours Action GET, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SbDFSTFRKRkFzeXFKRmNOTWc1RFFraGQwZEpDakRZdG0zcjhjRU5IWHlaOUJRMC1wODBvVDJ6MkV6ZFFibk5BUTRPdFhvX0hLS1E?oc=5",
+   "date": "Sat, 26 Dec 2026 03:34:16 GMT",
+   "vu_le": "2026-12-26T04:40:40.198697+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "FORVIA Cours Action FRVIA, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6clZHLUlSclJYak9MUW5vVUNROVg4WmN1Z3BOaTJMY0ZXX2xsUWRKMVhwUjJ5d1FPWGtCNVNCaWVsQXlKRFJiaTBUUzhwd2RBZlkwYg?oc=5",
+   "date": "Sat, 26 Dec 2026 03:35:30 GMT",
+   "vu_le": "2026-12-26T04:40:40.198697+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdnJJV1FqLWxlVjRoRUU3YmViTk9JQnBDT2RqeGZzZWRtLVk0S1lYT2VhSGFjMFpKRUYwQ2l1Z1hISmxtaXlQYWVoeFVaQ3J6aG4wSnpfU2tLMnowS2g3dm5CWjZjOGY3THN6UXlGZ3dmTnRGU2VfQS04LVF2eGxBU1V3WDBsM1pLV2FUYzAyZ2dKRmpodFVOLVlSQVN2X1U1Ukp1eF81Y2dEUnl3R29xX3BpRGt6a2VmR2VHdE1oVGxSbGN6T3RUU1d1bjZNenJvLWVjUG9GU01oM0xCRVZtUUlIVTc0TzdJWmc?oc=5",
+   "date": "Sat, 26 Dec 2026 04:23:36 GMT",
+   "vu_le": "2026-12-26T04:40:40.198697+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGwtc09PMDNoWWd5WDVoWmlTZExrZmFPbWI3NjFLYlc3NE9pakVSREdJckZreGV4Wk03YVFjeUloNHJvNWgtamJQU1pGSnc2b1FjNmhuZHp6Y09nMDNzMkVieTM1aGlna2NJUHhpUWRzblR1MG1GamFqZmYtc0VNeWRkNEVMM2xvZC1vbzZNNDVxcXNnbTlwaDRfZHdkR3pQRTlROWl2VXIyTXFMcWtJcnNRS2NGZw?oc=5",
+   "date": "Fri, 25 Dec 2026 15:03:00 GMT",
+   "vu_le": "2026-12-26T04:40:40.198697+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Foreign Investors Pull Out ₹13,800 Crore from Indian Equities as Market Sentiment Weakens - Bold News",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTU5pSXlfTjA2WF9UUWJpTjR3RkEyNVVaT2NNb3JFUnRULVM4YkF5RkNLZjBLV1puRWQ4THpSa1ctOVU0TGItbEVjckNfY0lJU3lKYWlvdlpzY3BQM05zcnpkdkt6aUQ3VTBOMFNPNzRtSGdaTlVXSFRxMnFTSjJlQjN3cklHQVpUV0NSSmJ3UEs0Tm8zX3lNb0cxb0ljWXpibExpT3ZYV0pxREJOVEtMbWg3QVhKcC1WQThTWEdDOWRTUQ?oc=5",
+   "date": "Fri, 25 Dec 2026 06:31:38 GMT",
+   "vu_le": "2026-12-26T04:40:40.198697+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "3 Winning AI Stocks to Double Up On for 2027 - WEEX",
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOFhOTXBmaExMRlhRejFxUG1PU0hIcEI2enhGZElnZlR5RE1tZTZPQ3dHX1hUWklNMjdSU0JNaElPUmFNbG5XY2FoNUJWTHlUdE5oYVRwaXplNml5bXhWVU10cFRvNlRlY2xYN1Q5SmZmUWFLY1BKUVBMTU9CVjdCeHVWVkl2dVAwX2RBVzdKVVpNRHUzbUxPMGZOa1hYNzJiUlZUNg?oc=5",
    "date": "Fri, 25 Dec 2026 10:50:38 GMT",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wblRydTVNaTZZbzdZUkhRbXFmUmx3X0JCcmlWdkxpWDJ5NUhldjNmZDZtTUtXY19jMmxFRXJiMWJQQkNZbkFHbkVlUnJ6Vm4yRmFrZVFWaGtxYTZxMXdmSnNXRXFpd2l0eldqOW5naw?oc=5",
    "date": "Thu, 24 Dec 2026 22:48:00 GMT",
    "vu_le": "2026-12-25T14:50:39.886973+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "China threatens retaliation over US bill restricting access to Nvidia AI chips - The Jerusalem Post",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RMzNzcHhTaWVlMVVQZi1xTXpzbXRKS3ZRVHdEcXZNaVZiX2lzMUlxbFdxY1llakk2M3FzTkJldlJjWHJTU1ZjMkhsWHZqWENlSEtCQW42NnBjS3Q3M1dJcGNNaWJ2ZkttdEVibQ?oc=5",
-   "date": "Fri, 25 Dec 2026 14:38:31 GMT",
-   "vu_le": "2026-12-25T14:50:39.886973+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "QinetiQ Group plc (QQ.L) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1SVpSd2l2LUQxZlZac1NPUm9RWGxJYlpjS3ZCNUpwcG1SNDZkSmY0TDItVTZiTEJkTmVKOXJXdHBPSTFFQmp4NTRoaXQ2TU8zYkE?oc=5",
-   "date": "Fri, 25 Dec 2026 04:18:42 GMT",
-   "vu_le": "2026-12-25T14:50:39.886973+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "What Has Bitcoin Historically Done in the 30 Days After Christmas? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUjItRUJ0clJ1c21oYjV3Y3g4VXpnRndRZDluOU41TUVEaUZId3VyRVdlbno1NU11bXBqTXBhMGN6UjAtMHdDMkVxUGVBV2lHYXV5LW04V05FbndOakxyTTA1YWIwb1NmV1BpMWJJc05RM3ZHNXhfTHdOZjQ0M0VPZUwwODNXWnB5QkhHeVl3ZmhQcUdjZkNSQWZjM3RwS00?oc=5",
-   "date": "Fri, 25 Dec 2026 14:25:51 GMT",
-   "vu_le": "2026-12-25T14:50:39.886973+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
-   "date": "Fri, 25 Dec 2026 09:43:01 GMT",
-   "vu_le": "2026-12-25T14:40:39.492317+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOSXdacTdtbnhUd25mblNxMFAxNjRHT2tyZlNmLVB1eFhpS3N0WmhTS2lXT3lXUlJBYTNMU05zaEpxRENaVjFWdTRZaG9hZDZKYmhXdlJiUkVtM3J6WEk3TjduZGZBQmx5Wk9zUmZxdjZpR2VRQlNYRU9nMktqTjRJdGRMbjBScEZ0amxaeWZZcTI5LVlRNDE2bDlDRVNQcEFZemZSZkdMcHhoX1V6bUNaUjNxTlBNbUVXSGtnRTJWVzNPNlBxZ3hWenZnOHc3QTBNbWJPTzNnNXZRSU1vU3k4YXhoWTg4NjU0Vl96eWJ0SXRiY29MaWVGbmdrRmpBUUJqd0ZTTFFlWEttZnU3anRnb1dqcEJOLWJtRDNkckFZZUZzZG5wVy1lX2dUc2FtbnZPYkttbmlWQ2U?oc=5",
-   "date": "Fri, 25 Dec 2026 14:20:45 GMT",
-   "vu_le": "2026-12-25T14:40:39.492317+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "TALCO signs $29.54m deal for 60% stake in Saudi aluminium extrusions firm - AL Circle",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQll1M3pDRW9neDVNODAwRzBNRV9NLUtqUmJ4QngzbjIzV1JYNVpIckRkc3R5T2dWV0kwMkZTaTVBalBpXzZINWhURm9YQzRUZVllN2g0SDZKeWk0cXItQUpVeS0ycTg2aWdCRmE3ZTJGRUlHX3MwQUJrTE5ZX0tQQTZCTXNSRGVmYzc4YlpCN05rc2NjRnJCSlhtTVNEc1o1NmJLXzRBN3NZVTJi?oc=5",
-   "date": "Fri, 25 Dec 2026 09:19:15 GMT",
-   "vu_le": "2026-12-25T14:40:39.492317+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Four ways Nigeria outperformed African economies in 2026 - Business News Nigeria",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWW1lOU5haEVaWUw3RFhQVDFHWkE1ck5YYzE0UXdKYldrZnJyQ1RyMzFmbjlzdnFTUVVNQUx0c2N6Y0FhVGZ6VUtHUGxEZkE0WFphcUtzd2FSUnlVV08wTlBpZWFEMlBVTmlJdTl5WHEyVVQ1R0NhSnFkLWFGTjk5VTh3RFhuR1JpNm5uUUpRVHVnYnhuRHdmMU90cw?oc=5",
-   "date": "Fri, 25 Dec 2026 14:04:58 GMT",
-   "vu_le": "2026-12-25T14:40:39.492317+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase exploited for $80 million after attacker identifies bug at crypto exchange - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcTdsZ3o1WGpPVFEwMEg2SDhXdnBHX0JCd2dkZlN4bnRMVW9Fa0JUbmdSbVB5LXBnRmQwSHlYZTU3azNtS0hYUXQwaGhNTnl0Qm51U1RCRlY4QmR0M1JRUkt0NHJ5ZDNTODJvRnlIbFVLcW1VVzA1UHRMUXdLVjFZWmpPeWxMUnRQ?oc=5",
-   "date": "Fri, 25 Dec 2026 14:24:30 GMT",
-   "vu_le": "2026-12-25T14:40:39.492317+00:00"
   }
  ],
  "erreurs": []
