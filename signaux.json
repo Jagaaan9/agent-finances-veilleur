@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T14:30:41.116627+00:00",
+ "mis_a_jour": "2026-12-26T14:40:45.525720+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46097.91,
+   "prix": 46182.16,
    "devise": "EUR",
-   "jour_pct": -1.1,
-   "mois_pct": -16.31,
-   "volume": 43.64274817,
+   "jour_pct": -0.92,
+   "mois_pct": -16.16,
+   "volume": 43.66076847,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYkNjR2JzUF9sNWtqbXdZVVFxMl9za1dmTW84dDZTeG5iSVhudXBPMThtX0ZZZTdiblA0SUhlWTIxcmtxRnR3Z2xDSEZPX1NpTUFQQ1FmTkVLcExybmhJTVRwc2pHVjROcDFmWFZXaEZzZWVQRjdJWGdDVnBMenFSLTRBWGVueng2dXFaa1NxVUtfNjRhR0F0cXdET2U1Zw?oc=5",
+   "date": "Sat, 26 Dec 2026 14:22:26 GMT",
+   "vu_le": "2026-12-26T14:40:45.525720+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "L’économie de l’IA : levées, introductions en Bourse et risque de bulle - BlogNT",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GOG4ydUtOWlFDYTBDYldhbVBQRzlYZWdVdnhKNGZFc0pwQkdzQ1kxOWhOSXZTdVI3UzNlWnoyUTdnZmM0cGJ3Yzd5TVIySHRWUzdjMlNwOWdiNUpwZ2JGSUhGcUQwZw?oc=5",
+   "date": "Sat, 26 Dec 2026 14:32:12 GMT",
+   "vu_le": "2026-12-26T14:40:45.525720+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMnBFb0tnZDZDZnVYcWhIUjdPME56dkt0NzJGTVdVenJTS2hEZWw2NG1hSVRJRHZsY3BqRGIzcGU5cWZCTWRhZ212Wm9PWGNpaGtqbHRCS2twMDN5dF9WOGJuODcxZXFvTFlBTVU4RERzV2Z2dTFPUXVVWjc1ZE8tamh4aXgtcFNRSHhqSVVMVV9RcFVQR3paNWt5WlowejZlOHNVQVFYU3U?oc=5",
+   "date": "Sat, 26 Dec 2026 12:27:00 GMT",
+   "vu_le": "2026-12-26T14:40:45.525720+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "United States dollar - Internet Computer (USD - ICP) price chart - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94TUVGN3V5S19NSkp6UkRZNTVDWmhmeFJmbEYwZTgzeVdPTFphcGZrT2xaaW40LXlkZG1YOHlFN1ItckZySEFTY3VuVXZnWXRHYU1ld0dZY0ZwZm5MRFJ2RUlCOWo?oc=5",
+   "date": "Sat, 26 Dec 2026 11:52:52 GMT",
+   "vu_le": "2026-12-26T14:40:45.525720+00:00"
+  },
+  {
    "sujet": "Défense, énergie, matières premières",
    "titre": "Sangdong Goes 24/7: Almonty Strong Buy Reaffirmed After 40% Drop (NASDAQ:ALM) - Seeking Alpha",
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ29ub2lycXhjR3RJZ0MxaDJ2aW1odEpiRUZPZFo4VWpobEdaanVMVkNZckVSN2t4OG9NaWJSM0x1Yzc0WHFDWE5SUTFBY0RxQnVHZkJBSDFvNHJocXlxOGp3Y1d2dWNUVHZQVlpMcVRHUHo4dWRlS1FmN2RCcHQ2Mm1ZRzF0S0JMOGVUcUVTRHFvenBDVGp5Z1ZpbzBLVUVGTUF2emlJXzhveWN2X2c0VGhycWxaRWs0VmtpMXJhTzJpWVFkOHpTd1hjRlRIa1RLQkxIbkdR?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RdHpLOHVVMkFMSGtZOHRrOHB1NHRkSEF5Znk3cTFlblhfTmFPalM5YXhsSzhlc09OaVdQMExmd0toQl90OGxpRzdpOEE1WHdIeURKN1l3?oc=5",
    "date": "Fri, 25 Dec 2026 10:21:36 GMT",
    "vu_le": "2026-12-25T23:40:39.855319+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "CNOOC Limited (0883.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByOXE0LXlYa3RCb1dKZVV6TUk1OTBfblZwTG9lNDA2TnNmODNnSlVEOGo1Rjgxd0tQUUVaSHA0QlJPanhMTmpndUMtVWpaNFdkUFNicF9n?oc=5",
-   "date": "Fri, 25 Dec 2026 06:45:05 GMT",
-   "vu_le": "2026-12-25T23:40:39.855319+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Space Exploration Technologies Corp. (SPCX) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FdjlSV3JDNDQyZmFXMkxBdjZ5WW8yY25sa09pb3lpeXAzVGxwcHdMSWpjZzJQRkpMUjY0NmdKWVBjYjBfZU01enNaRmI3ZG5PNlE?oc=5",
-   "date": "Fri, 25 Dec 2026 13:06:00 GMT",
-   "vu_le": "2026-12-25T23:40:39.855319+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Japan's Kajima to Take Fudo Tetra Private in ¥62.6 Billion Tender Offer; Bid Price Roughly Double Previous Close - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWOFVaUUZjeHF4YmU5NTVicEdwM2JjQ05yd0xIQUdkaFVscnNvTUtzakUxMTNOSkZzU0FEd1czNmxiSXJlZ2ktVnp1cjRHU2g2bGZvbzRPcFFkWXJpbWQ2V01lSzdUenViZWVaVDJKUGFhQVRja2c?oc=5",
-   "date": "Fri, 25 Dec 2026 11:25:00 GMT",
-   "vu_le": "2026-12-25T23:30:56.200893+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Trump says AI leaders signed a 'constitution' to police themselves - ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanlhb3luTWNPUUpYbzhHV2tQdUF1dEVhN3d5VDJZdGwzRU1fT1Nsb2ZrNjRNeHNiem1HNTZaSzdQcU80MTVwSE44a0pvR1J3eTZIRG0yRjhnSWdVVjJuek1qTDVIOVAwTDZRRXlPR25xUU83NWkyd2swVWFsbE5ELVYyNzFCU1RETWY2S21pVlNBYVEw0gGaAUFVX3lxTE5qYlFleHFIUHFxbnkxTDVvZmx5RmI5SHRCY1Bnc0wxejY5emRkd2RsWDA4WUNndklFbG1qVzBBRkdreUtGZ0VLc3hlNWVHc3d1NHdiUzRKZkhNczhTZTBBSXdzZlZGM2ZTbndUaFlob0R4Q2pQT0t0aXlUTnhfYnJPQkRNWlVGOG80U240NHR1U3hnSVpCN0Y4QVE?oc=5",
-   "date": "Fri, 25 Dec 2026 12:05:40 GMT",
-   "vu_le": "2026-12-25T23:20:46.311239+00:00"
   }
  ],
  "erreurs": []
