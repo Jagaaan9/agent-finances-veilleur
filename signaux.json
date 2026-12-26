@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T16:50:38.989459+00:00",
+ "mis_a_jour": "2026-12-26T17:00:40.922736+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46072.73,
+   "prix": 46106.52,
    "devise": "EUR",
-   "jour_pct": -1.15,
-   "mois_pct": -16.36,
-   "volume": 46.64108805,
+   "jour_pct": -1.08,
+   "mois_pct": -16.3,
+   "volume": 46.71184059,
    "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,27 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Where Will Anthropic Stock Be in 5 Years? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IWmlRX1lqSG9rMmhpWU1uSkJGYlNVT0VvcEJpZ2NOMmRVTDdTRER3N0w5QW0wY3VQY2piaTRrVGlJSDhYLWdxQ3JEWGJOeWpsTExUQTU1ZXFFRmJ4M2Y4TzlDNHlXWUQwRDZHX0lUZ2FZTnA3XzB5RmhPTQ?oc=5",
+   "date": "Sat, 26 Dec 2026 09:39:00 GMT",
+   "vu_le": "2026-12-26T17:00:40.922736+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORW9CcDNpdTJma0IyeUgzdG5zWDRaSFYzZ211b2dKRjE3WkpURC1QaXo1RV9XTW5fNTFpOC1fWllPWEtYdllPRVNwT08wMlZmU1Bjek9OaGd1VUpuM0FtYWdJSkVSTDZfZlFTZnVMZnJTX25xeTZmWndza1NDblpPV1U2WkFwTzRzZ29PTTRYd0Q5NlZZeF9weTBBZHRXMWV5N2l5R0F2SUlGUXJ0LUxqUE01d3dIX2JFejVOY3lMaFQ5R1Uwam8yOG5zS1B2RUlYNS1kTFFrVEJPOV8xTk5IcFY5dGhwRWs?oc=5",
+   "date": "Fri, 25 Dec 2026 17:05:00 GMT",
+   "vu_le": "2026-12-26T17:00:40.922736+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "FITZ: High-Quality Strategy Worth Shortlisting, A Hold (NYSEARCA:FITZ) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTlZJbVJuNGxWa2t1Vy1scDh1RUtrTzNaRG9jWk53QkZzdnQ1bEdnVHQxWUJ1VEJaVGc5N0JTZW9oVWQtSlJJUXNuQmFlNW1NOWkzRTRGMVZ6cm9aN3BHcUtBUWJTbnNDWktta2xDbnZ0MHROLS16a3loTFozaWZPRzJPc0pKcGNvT1AxYzl6d1dtNlNvcTVKbm92TnNRWWhtRHFYaDZJWGpVLTFWYnQwNXJLc24tUzBQeHc?oc=5",
+   "date": "Sat, 26 Dec 2026 13:57:45 GMT",
+   "vu_le": "2026-12-26T17:00:40.922736+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic jumps 10% intraday, nearing $2 trillion valuation, MarketWatch reports - Digg",
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yWTNLMGpsVjJfVExnOG9ZVDFNSWdBMEYwUmJEZUJLNG8xZFYtU19QZW9waWhtREpXRU5xSzRuYzBNdzQ3WnNvMVJJYnl3ZmcxRXc?oc=5",
    "date": "Sat, 26 Dec 2026 15:33:38 GMT",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOLUtGWG90anNnRDJZNl9scWlBcGlpeEQ5Wm0zZVFpbzZwSnJ0RnQ5N3pBeFdwT0daa3hhdWpENDhDaWkybllDaDhySllyalg0TktlUU5KYmowVTQ5UFVSSWh6Z0NydURfUFQ4MUs4dlpRT0ZoaWpLUFRxdWh6UTNyc1NBOTJHV3RzX0g5T0RtZmhTRmc2ODZwUUU4cVFPa0VwSVMxTEFDMWVRX2lVU0hBSF81UnI4NUwtMWNZVXV4LVpGeDQ1Wk5TMndabUd2UVNvd2lnTHAtUG9JZ1AzUHhZRUdib1BqYnBGLWtIam96R2psN1htNHlSR2s5Z2NVNDlYRlB3bWdiRXFmMVJzZWQ3LXlIb3lzNWYwbFFjLWVITktMVEFRLU9mYlBFYnY5MTYwZ2VoVHJMNWlBa2d3Q1RyRHFqNmdZX3owZHRXNHVFbnJFRzh3NUpTZEliWmliYktzbk5pcnkwaWl3MGQ4QmtxSmFzZ3NDQQ?oc=5",
    "date": "Sat, 26 Dec 2026 02:47:00 GMT",
    "vu_le": "2026-12-26T02:50:39.744383+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeGZDMWFoOFJaQmpRMnNGS2xaMHZDZTFlOGNnS2FNMmMta2U4UXJlM1Z4ajJGeVBzVEZ3NE9qWS15SE5yTVBYMTFadVQ1d1RpWWFDLUhpVEV1MVM2TjRpLVBndkdtMmlPUW1zdXhybU1kQTZxNEFiSzJBUktLT1FvckRncmVlZFR0MVNhd3lzeGw5YWF4bmpJWk5iMA?oc=5",
-   "date": "Fri, 25 Dec 2026 14:22:52 GMT",
-   "vu_le": "2026-12-26T02:40:40.483656+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Price Prediction: BTC Gains 11% in a Week as Bulls Target $55,000 - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk1vYzlZSVRnWXJab2JzV0xHWUNEVHMwdmxFOUdYMmtYWF9KN3MzUUNkckVqUnpUSWx5cVVEYjZFVGY0WlFIaG5qRWZCZEJHUFh1b19kbWVDYVhJYk0zOEpBa1V5QzFTdF9zYUEtS1hrRDlrZ0xlbzI0NjJKSkJyckRWamxXRXhKOHlhdFEycmN4XzA5Q0hnc1F5T2poeUlZQkhRR2JNSUc2RUlQ?oc=5",
-   "date": "Sat, 26 Dec 2026 00:57:43 GMT",
-   "vu_le": "2026-12-26T02:40:40.483656+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "The SEC asked for ‘super intelligence.’ Anthropic’s IPO filing obliged, TNW reports - Digg",
-   "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA3RlpwVmEwTFIyQTZ6ZlVWQVJ2QjdmVUl5R0hkMGo3eS1QcUdaemVaYlQ4T1o2RzYyc1RNbDlWVnZtYkst?oc=5",
-   "date": "Sat, 26 Dec 2026 02:26:23 GMT",
-   "vu_le": "2026-12-26T02:30:40.020761+00:00"
   }
  ],
  "erreurs": []
