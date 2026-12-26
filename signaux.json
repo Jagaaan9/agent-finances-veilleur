@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T23:00:41.666601+00:00",
+ "mis_a_jour": "2026-12-26T23:10:41.535117+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46017.2,
+   "prix": 46098.73,
    "devise": "EUR",
-   "jour_pct": -1.27,
-   "mois_pct": -16.46,
-   "volume": 56.50850864,
+   "jour_pct": -1.1,
+   "mois_pct": -16.31,
+   "volume": 56.5843868,
    "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "TCW Transform Systems ETF Q3 2026 Commentary (PWRD) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQVF1dXo3V0FBczJtbDZVY2VVZzN1eDd4R1MyZWRtenRFQ1dmMVFUblBFNExRaEF2YW5ZZHUxbUFYcHhJQXVTeFRLNm9keTRrelE5V3dQQUdMRzh3QkNCYzhra05qZkVNS3dlR3RyQ1h6Q0hSV0hHMFRSOWEzeDl5VEZYdjUwN1ExQ0VCMjdFLVNFYzg2YVQwMXZTSWZDdTZxNzVyS042T3ZYc1Q5OXVjWXlKWGcxcmg1MUhPWkc3R2V0RmcxTXc?oc=5",
+   "date": "Sat, 26 Dec 2026 01:40:00 GMT",
+   "vu_le": "2026-12-26T23:10:41.535117+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMkoxNWx0bDBkNHU3R2dOY0hfWjF5YUV2MlJPODQ1NFJldlVUMTB2dk95UkF6TzZHVVNPZGtpOFpxUEUwaWFCQTd2X25JeWVOd29OTVRWMV9wNk5OOWlEZEhFX3VaT0pQaWtDQ1gzTXE1Vm5UTWZXX0JaSWxKcmx6d29wUEtqYnZQYTVEbHZoLVFHSEowWHpodm4tT0RBdDFjSE0yV0pLVy1DTkE3eGhCTzZaajM2eEptcTNYSDkxaw?oc=5",
+   "date": "Sat, 26 Dec 2026 22:16:00 GMT",
+   "vu_le": "2026-12-26T23:10:41.535117+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 26, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXA0N0htNTFvVHNnVUZ4RTVoV19Ea2FhMnBzdXdHTHpyMTJZR1JSMW5CYWgzdDljS2g1dHl1eTJNYXgxT3M1dG1yTDVCNFYwZFVUNkJSYlllUEJPT0lfb2VaX1JiMVlTQUVFdzlYU2ZVYnZvNzM5MlFKOVdCU0FZT1p5U1llNnhPSldTSjBobG9sNlR4ZjZkZWc0LUJPTElKXzN1RXdrM25HWG8xdHc?oc=5",
+   "date": "Sat, 26 Dec 2026 23:03:51 GMT",
+   "vu_le": "2026-12-26T23:10:41.535117+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Market Cap Tops $2 Trillion After IPO: What Lessons for OpenAI? - TradingKey",
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzg0ckpIMHZaS0Zpc0NWR1VNRkljUTdocEZCczFzQWhBRFFJcGJzSEVPZXZZTl82UjBtcV8yUjdIbW1lOWhTLWhvYjhMNnVtY19NUWw1cmRYQndueGVTdllNY3JKdEphNjVHanlFQUZ6enRpNkc2Sk1acjNXNEpQZldlVlZfWWVaNHN4TG1UNkRtMEV3ZWk0X1BYNXlHeVR2RnRtRkxNT2U2QWwwTng4bzQtRHFkaTlSTXc?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcEd6SU9pdWdlaWoxRzBrckhYb0RPQm9zRGNlSW5hUUdtUWxBVEwxcGhYQThCSkRxTVpnTVM2bDZxV1ZZRXhtLUg2VzJyMlpVZ0V0LVE2OXBiZHdCT1F5TWMtT1FlRmctckRKLXhNRTdmMy10czdmd0pjY003WjRJUG1vcFJyVzRGbjdGS2RtVEU5OFlqaG1wcVN6clgwQdIBowFBVV95cUxQaVBPUkhzSE1DaVBiTUg1aXA3clZqRFVWbEV6V1hNaWNXaFRBb0Q0ejllNWRfNGVrYm91MFB4LW1ZanZIMWJCd050bUp5cTV0d3RQUFl5V1Z5eU1Idm04VkRIY014c0JqbEdtV0VQMGYtWmpGWDk3a2I2N3FrbXRlV3lleEFPd2ZjVy1neDNxZEJGUVpjZmJXN3Jod3J0TjJNYlpF?oc=5",
    "date": "Sat, 26 Dec 2026 07:31:30 GMT",
    "vu_le": "2026-12-26T08:50:38.198668+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Stéphane Bern mènera le réveillon de France 2 jusqu'au feu d'artifice - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNzhvdzJ5M0FTRFdnR242YTkzM010aTkyLTFySXBfVVk4QWtSS3JseXRndlNhT3dTbThocy0tQzdHYkV4SGNGYjdaRjJKQm1YQUE4dGtrckV0ZkI3enpBM25ld3Rqd0hkSzZyUDQyQlRJbzhLZWhXT0ZKejdMRE50NzlCbDZXTzJOSDlwTC03b2lRWWlpSGZBbXd6RjZXS2xQV2VqMllCVExHTWdrMFJJ?oc=5",
-   "date": "Sat, 26 Dec 2026 08:32:41 GMT",
-   "vu_le": "2026-12-26T08:40:39.925159+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Marché : Après le violent coup d'arrêt de l'année 2026 (avec une chute de 16%), l'or peut-il remonter la pente en 2027? Les analystes voient en tout cas l'once se rapprocher à nouveau des 5.000 dollars - BFM Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWENBUWNJRFZ2enhrcVJoV0tTaWRfQk1OV1h3SzJ3MUM5WV94WXY5R2RMT2J3QW9KMW95N2ZyUmNVcHM3YW92MzdPUXJxRTZXSnhvM0VRRGV2bGZhYVZ3SFhJNTBuVW0tV0NzZUp6d3FaOXgyS29hQ2Q1RDUtdzVxQkRfdUdDdW9iRGxvZ2Q5QjZQYmYycjlGZ0RDQ1gtaGNnS0tKcHFzRTlGSWRlSjJiOHo2bTRPZUQxSHNmX0RscDZOQ0pubnBZYWh2dXY0LS1QQ21Jc25ZS2dKR2dLR1FPd3hMMkVVa3BXX2c?oc=5",
-   "date": "Sat, 26 Dec 2026 06:00:00 GMT",
-   "vu_le": "2026-12-26T08:40:39.925159+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Realty 2027: Luxury housing, hybrid spaces, flexible workspaces set agenda - The Federal",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWx4TzhSdHdVR2VBWWh5Wnk3N0JkbzdtSHpQWkc2ZE02dHNJUl9BeE5sVlpGNUpnY2duYk81M2pzWE1hV2x6OTNya0hGOUEtbUt3V2hWdmFKcVU1SlBCN09Fc0J6UU81SEpORDZLUnYyeTgxWS1SQ2JHc2tjT1kxU0RaTGVBOVlSOUZ2QVFWOEQzak1oc3ZsSV8zVlZPTm9Sa2hwN1NWUENULUR5?oc=5",
-   "date": "Sat, 26 Dec 2026 01:00:00 GMT",
-   "vu_le": "2026-12-26T08:40:39.925159+00:00"
   }
  ],
  "erreurs": []
