@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45906.01 EUR, jour -1.51 %, mois -16.66 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45911.17 EUR, jour -1.5 %, mois -16.65 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic, le champion autoproclamé de l'IA responsable, face à ses contradictions - Les Echos
+- [Pays émergents] The good climate news of 2026: Emissions dip, clean energy gains momentum - Business Standard
+- [Pays émergents] Softa Technologies Eyes European Expansion and Rs 1.5 Billion Data Centre Investment as Zktor Targets New Markets - Dalal Street Investment Journal
+- [Défense, énergie, matières premières] D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026 - The Economic Times
 - [Crypto] Are Bitcoin & Ethereum Preparing For Another Crash? - Coinpedia
 - [Anthropic (FR)] Stéphane Bern mènera le réveillon de France 2 jusqu'au feu d'artifice - Mediaterranee
 - [Banques centrales et taux] Marché : Après le violent coup d'arrêt de l'année 2026 (avec une chute de 16%), l'or peut-il remonter la pente en 2027? Les analystes voient en tout cas l'once se rapprocher à nouveau des 5.000 dollars - BFM Bourse
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Geraldine Weiss Beat the Market Buying Blue Chips Only When Their Dividend Yields Peaked. General Mills Is Flashing Her Buy Signal and Her Warning Sign for a 68-Year-Old With $100,000 - 24/7 Wall St.
 - [Résultats d'entreprises] Geraldine Weiss Beat the Market Buying Blue Chips Only When Their Dividend Yields Peaked. General Mills Is Flashing Her Buy Signal and Her Warning Sign for a 68-Year-Old With $100,000 - 24/7 Wall St.
 - [Anthropic] Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - Yahoo Finance
-- [Crypto] Bitcoin Price Prediction: BTC Gains 11% in a Week as Bulls Target $55,000 - CryptoRank
-- [Anthropic] The SEC asked for ‘super intelligence.’ Anthropic’s IPO filing obliged, TNW reports - Digg
-- [Anthropic (FR)] Événements technologiques clés en 2026 - Vietnam.vn
-- [Marchés mondiaux] US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside - Livemint
