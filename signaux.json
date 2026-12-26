@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T21:20:38.743408+00:00",
+ "mis_a_jour": "2026-12-26T21:30:39.854495+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46056.86,
+   "prix": 45952.06,
    "devise": "EUR",
-   "jour_pct": -1.19,
-   "mois_pct": -16.39,
-   "volume": 53.53294891,
+   "jour_pct": -1.41,
+   "mois_pct": -16.58,
+   "volume": 53.63687756,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPY25QN0pSMlIzMDlkYzJ6Q0IzMXpvcmJpRjBuaGdjMk9mdEVabi14RXJMUm4wMkFmU2RnVFJ0NkNJaXBabDVxUEhJN1lsNGtUczltNUlrVVJPejJxMEtEdWRVRmFNczJiaG13TjdiSzE0VHI0Mkp5cHYxZU14dzVRc1ZVUUhZdS1zeThxd3RMUExvejRCNV92TlhFc2RJZDVPbkpNVHRaQzFkLXVpelBWRm9sLXdpWUZXdVBpUDB3SElBMFA1ZW1xZWZlOF9TdkI2RXc0ZkYtQTIycFA2VEhGQ0pCOEhHVkNpbVdHd2RqN0VLNENoVUx2dXRSTUpJNkk1YWt2RlcxQWVXOWVFTlVSRA?oc=5",
+   "date": "Fri, 25 Dec 2026 21:42:02 GMT",
+   "vu_le": "2026-12-26T21:30:39.854495+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "‘Hamilton’ Says It’s Not Being Allowed to Tour China - The New York Times",
    "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQenNzNFV6d0RwU2ZtUUZWMzktcy1vZmkxOVpHZEVmaFlzZkpGdUk0QVBFa3ZyeTRRUDJNTzB5UkctVml2emJJaFhzMWRuR0c1aUVqZjJldFFwYWczOFZrb3NKenl4SW9aNFdsSnAwbFJLQ20xRE9UcUNpRTMzRWlQSGJ6NA?oc=5",
@@ -6417,13 +6424,6 @@
    "titre": "Immobilier à Frouzins : prix, loyers et tendances en décembre 2026 - Le Revenu",
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVEREMHJRWWVUa2VQR0tzd3BDUW9BMmdUQXpKVlg2LXg3Wm5zcHVhOHVoRUR6V2kzRjF0MHhpWE5TdWpuN1NOQmdCQU1ULWVLUEpjSWs2ODVyNU9NT0VqejNPMDgyRWg2YXdTWHdpUnVkRER0aDd4d2l0R2Y5VzZKdS0xNXoxSkFRZlZLOXY1TXMyS19jUzduRDNlLUlNc3l4dldZZmNIQVNHeDY3eHJuVEhTWXNNd2VoUFVUQk5XcUg0M2R0enpzTG5ZdEI4SWFCN3RLaDU3amU4cHBNVUJaUg?oc=5",
    "date": "Sat, 26 Dec 2026 07:00:00 GMT",
-   "vu_le": "2026-12-26T07:10:41.061507+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cyberattaque au Japon : 11 000 comptes bancaires potentiellement exposés - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeVJsWTZkX2pBMzkxOGNSVjdjcUx5WkF2bFAzREdpMEdNeWZka29vMDFxU29RbUtUOHFMTkpBSFE5RUFKVC1vOWJLdnJPUGQtdVV4b3M3Y2x6NG9YdHYxZEozT1lneHgzZWNicVRWZXlEd05YY182ZmZha0Q0NXAtZkQ4MFM3MVIzYTNjRXhxUnVSUkFpWGg2YzR4M2JEOU5KV0pRYlB1OVFPcGY3bWxhaG5QR2RqNEktaERDMGR3Qk1OcW5UNDJtVnNRTC1GSkVrbEJzYjlCRQ?oc=5",
-   "date": "Fri, 25 Dec 2026 13:24:00 GMT",
    "vu_le": "2026-12-26T07:10:41.061507+00:00"
   }
  ],
