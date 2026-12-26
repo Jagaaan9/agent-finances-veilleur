@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T20:10:38.646032+00:00",
+ "mis_a_jour": "2026-12-26T20:20:39.706044+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46143.57,
+   "prix": 46116.23,
    "devise": "EUR",
-   "jour_pct": -1.0,
-   "mois_pct": -16.23,
-   "volume": 53.0019265,
+   "jour_pct": -1.06,
+   "mois_pct": -16.28,
+   "volume": 53.02524874,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "La controverse sur le déménagement de la Banque de Corée à Sejong soulève la question de l'indépendance de la banque centrale - 재경일보",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YOTlqb21XSVlGb21COEk0UTJMS0haa2t3N0g5Z0NVZ1Vha05SX1VGTE5JZlRiVkhIeFZ6T2NEZWRQY0p5dTdSaFNSZWcyNlN2ajliX3F2RHJrSy02VjA0Ng?oc=5",
+   "date": "Sat, 26 Dec 2026 12:50:16 GMT",
+   "vu_le": "2026-12-26T20:20:39.706044+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Ares Management Corporation (ARES) Stock: Rises as XPLR Buyout Offers 100% Premium - Blockonomi",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXdya1ZmbkF5RnBaZVZDUFlWQmxOaTRNYUZETTNKVWpoUmI0TzhJWlU5eWtvVHJxMnI2ZmNuOUt2OFNTRm41TFJTNHhkNWxwUGQ4ejJ3V2c3TVZFc3pjcGdkWDZ1cU4ya3MwT1p1bmNtR2IwckllY0V5Q1dkUUNxc01WX05xNElJUnR3dVVvREdWNTBjckUyY2VsVnRiTlpTTTR0Rw?oc=5",
+   "date": "Sat, 26 Dec 2026 20:11:59 GMT",
+   "vu_le": "2026-12-26T20:20:39.706044+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Yearender: Global economy presses ahead amid mounting strains, shifting dynamics - https://www.indiagazette.com/",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONFFZc0pyQ0ZnQ1dXSjh6RzN6MHpDc09GN1FiUkZxa2VOc3VWM2JMbktxb1lzX0ttOEwya1J2R2VrY1ZzdWhHcFpwR3JjdTE5cGdlRFhwOFVwRVdEcXQ0Q1VtcFJnUzNHcDhmdExzQVdWeFVOV0IzQmFBVWEwSzlKdGQwa3pZamxpcHB6RHd0c1ZxbURJcmtSSy1oT09zVnNBLW55eVhYb1kzSG9xbW4zNkJ2NDdJRE9tX3ZROHlCYw?oc=5",
+   "date": "Sat, 26 Dec 2026 06:15:00 GMT",
+   "vu_le": "2026-12-26T20:20:39.706044+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why USA Rare Earth Stock Surged 19.7% This Week - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHRMU19naXl4djdnUEJ4SHkwYkI1UTVUdXhBOWVtN2FGTUlXTzByY3lBUUZRNENoUFducVJyVVktVHFJOHBvcmR0RjFrbjRHQURNN1AwSU9tSG0wSnJuOGJWOGxHSExLRlFySW4wLWFZOW9VSDZtSEthWVNWLUNnNkxqNU4wUFhrcVZDZkNHYS04d3JUdDRRWUlxVmpFN0RhdWY2QWlHTzFYb0Iwam50T3Brd09Md1J3Skt0S2hEd3ZBRzJZLWZJd1Fn?oc=5",
+   "date": "Sat, 26 Dec 2026 19:28:56 GMT",
+   "vu_le": "2026-12-26T20:20:39.706044+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Solana or Sui: Which Faces the Bigger Supply Challenge During a Recovery? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmM3cGFlb0xHa2hhZktNemxkakpkbFJRQzdJcDRfZTJHbDRWWjRDWHY4cU5JTTl1Z3pCSzFNMnZTa3B5TlYzT21Sd2xKM2RONkRDa1l2QjRiYlo0WXJiNDFVa3BSWjBENlFyUjRvZ0lacEpRb0FkVUNlQ256dzQxSU5XX092Rl9uTUtUTDRLY1c2MWNKUk5BOHlYb2h1dmk0dFNRSE1qbW02SG85eTRfS1IwemprRVFSaDR2VVZ6dEI4MWpHY1ZrTXln?oc=5",
+   "date": "Sat, 26 Dec 2026 20:11:00 GMT",
+   "vu_le": "2026-12-26T20:20:39.706044+00:00"
+  },
+  {
    "sujet": "Défense, énergie, matières premières",
    "titre": "Saab AB (publ) (SAAB-B.ST) Stock Price, News, Quote & History - Yahoo! Finance Canada",
    "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Qc253bVRQWGVxU2NBN1MtRnQ2aHhSOWRYSW5TTUJOWjJ0N0RZWTFWNmRFcG1SaXMwU3o1N0VIMkdIU2J3V2hHaF85MUdvRlhwSHVlSWlybzg?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQemU2aXM5d1czRUl0Z1BrdTNwMHMwV0FWYWdQaG1BZUlTZ003Q21tNWNKUzZDRWJIVnk5QWhsbDNicTViLXRWNjJtRUZ4Vnp1azhxVHpaWDlnb3BSeHp2ZmhCUnNQUWJPem9LSHNFVm1CM2JUNmk1bUhUTXAwWlR3eElLX09wT3g3cDZpZzg4X3FiWHFUTk9YRTRLNkFmTEJGMzFua1EwWVE5X3dUeU5lSTd5bV9BZ1hzVk9xRG94M1l2bjAzUnpIN0tvQVhhRDVZVXVUUmhmV1lIWWdnWkVyeEtUM19zb3BickFsaTdscG9hT3R0a19xX2tLZ2lYSXJvdndUYTRDMXgtb2ZWSkZoTjN3SEFpYlJ2SkE?oc=5",
    "date": "Sat, 26 Dec 2026 05:58:00 GMT",
    "vu_le": "2026-12-26T06:30:40.776672+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Fermi: Data Center Deals May Still Be Possible (NASDAQ:FRMI) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWWk0eDJHUVBxZTVVWDUteGhQTk1rZmU0WFFEb3JfRHUyaEJzSVFDZUpwaXZBNXNNRUs2Mmo5R19hY3BPaXpTTHJwMEl3d0czZm1SbFBLZ21kQV8tOUJ0QTJFUURFZEpZSkdVX0lFUTVfMS1kdGpjdmhwalpNSGhwa1A5YThsU1Z2bERZbjNidGszUktFbmJ4c2tfalhWeTQ2M01Qd1hHQTc?oc=5",
-   "date": "Fri, 25 Dec 2026 09:30:58 GMT",
-   "vu_le": "2026-12-26T06:30:40.776672+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Learn Why The Bull Case For L3Harris Technologies (LHX) Could Change Following $6 Billion Radio Contract Extension - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS25YOHZKaHFFWlNzTWJWb0QteldjbHhBbmtxSDktNmdfSDVHalBMQl9jUlFLLXgtY0ZMNFB1MXFMUW1xdV9YeFM4NVlCUDd4QmJrcnI3T09Ba1lvSGJvX0NpX1VNSjhKR1JTZm9RaHhUSFJqbmE4UndTYkVxdXhQUlJnSkcyY2tESXRrRUZXSi1WY3VVc2Z1Ug?oc=5",
-   "date": "Fri, 25 Dec 2026 20:09:26 GMT",
-   "vu_le": "2026-12-26T06:30:40.776672+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Eastman Chemical: Profit Is Up, But Not From Selling More Chemicals - Hold - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUjljYWVMU2pyTjcwN1RIa0E2Y1JCQi1IbFlqVVBtTFdjWjYwN2R2X0w4LVQzOUpWT0J4SmdSRDlieTRYSlhLT3hWUEhtR25PTU9ndERJeWhkX3NJY05zczkxT2R5REdHNEhnTjNVVVY1ZWZmQkswdnplekl5elBmYWc1YTJreVpsRXRGcGFwREdKUkRqZDZxZjZHdkdQd2dxNjBscXc5ZTVuN1lrYjdBVw?oc=5",
-   "date": "Fri, 25 Dec 2026 09:08:29 GMT",
-   "vu_le": "2026-12-26T06:30:40.776672+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Asian stocks surge as Anthropic IPO lifts sentiment ahead of earnings, central banks - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdy1kS1hqU18xTUUxSkpKRmZmM2xDYzllOFJ2Z1JIc2FTY2NnOFl4OUtfTkpwY0tVSmFRWk5BeUtWMWJZd01FbVZJYUdma0NoVW0zVVMtWTNqd1JwSVppNVdfU0hvQlB2N0xQeDBzS3Q2Uk5RUXk3cmVHcDNjcEswTHA1c2xMQzN2NVJkSDFKQ2F5WlpyWmN0RzhFOGtZenZwTGR0dWwzZWVyRXRhSFE?oc=5",
-   "date": "Sat, 26 Dec 2026 04:11:16 GMT",
-   "vu_le": "2026-12-26T06:20:39.052584+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out? - Fello AI",
-   "lien": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDOTIyU1lXSE9mNHVFNWJ6QnJFMWwwV3lxa1VlcUxaUHdVTF80MnBRcl84YmlDMnM5WTZKaE1XU0FYTTA?oc=5",
-   "date": "Sat, 26 Dec 2026 05:31:54 GMT",
-   "vu_le": "2026-12-26T06:20:39.052584+00:00"
   }
  ],
  "erreurs": []

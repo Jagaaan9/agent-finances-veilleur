@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46143.57 EUR, jour -1.0 %, mois -16.23 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46116.23 EUR, jour -1.06 %, mois -16.28 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] La controverse sur le déménagement de la Banque de Corée à Sejong soulève la question de l'indépendance de la banque centrale - 재경일보
+- [Rachats et fusions] Ares Management Corporation (ARES) Stock: Rises as XPLR Buyout Offers 100% Premium - Blockonomi
+- [Pays émergents] Yearender: Global economy presses ahead amid mounting strains, shifting dynamics - https://www.indiagazette.com/
+- [Défense, énergie, matières premières] Why USA Rare Earth Stock Surged 19.7% This Week - The Globe and Mail
+- [Crypto] Solana or Sui: Which Faces the Bigger Supply Challenge During a Recovery? - 24/7 Wall St.
 - [Défense, énergie, matières premières] Saab AB (publ) (SAAB-B.ST) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Défense, énergie, matières premières] Why USA Rare Earth Stock Surged 19.7% This Week - The Globe and Mail
 - [Crypto] XRP price at Dec 26, 2026 at 4pm EST Crypto Prediction Market - Robinhood
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - Yahoo Finance
 - [Anthropic] Artificial Intelligence, Real Consequences - MillenniumPost
 - [Intelligence artificielle] Bayer's CEO on AI: Empowering people, accelerating discovery - Reuters
-- [Résultats d'entreprises] Is Deere (DE) A Bargain Following Weak Earnings And Cautious 2027 Guidance? - Yahoo Finance
-- [Crypto] Bitcoin Forecast: Is Fear Returning to the Market? - Forex.com
-- [Crypto] Linea Price Today | LINEA to USD Live Price & Chart - Bitcoin.com
-- [Crypto] Crypto of Thrones (cot.gg) price today, COT to USD live price, marketcap and chart - CoinMarketCap
-- [Crypto] Teller price today, DEBIT to USD live price, marketcap and chart - CoinMarketCap
