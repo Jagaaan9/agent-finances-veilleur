@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T13:40:42.155595+00:00",
+ "mis_a_jour": "2026-12-26T13:50:37.873930+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46120.22,
+   "prix": 46127.59,
    "devise": "EUR",
-   "jour_pct": -1.05,
-   "mois_pct": -16.27,
-   "volume": 42.83538348,
+   "jour_pct": -1.04,
+   "mois_pct": -16.26,
+   "volume": 42.91820693,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
@@ -3629,6 +3629,55 @@
   {
    "sujet": "Marchés mondiaux",
    "titre": "US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNTNrU1FkUE5OTVR4YWtBZmQtdEsyb1EzUzhPXzZQckZVWTM4NnBLUGtTT1hxVlhHdVNub0FTVU5oRE81dFJtNTVXLVFxZUQyX0ZNSkpCNnNzSjlvNUtISmkxZVlCMWQ3UVQ5VGhYNjZTRnQ1Mjk3YnhFWlV4akdQUHdmZDk4dC1ZMlkyUEhIRFJGbXdkVS1fN1A4OTIyNjROaVpnMmZta0ZROUdTc1hseXpkdlFWOGtzZmJ6XzdZZTdHVWpFV0JVNFlqUEh2SDB2VnFNYmYzMkJTUWpnaG1wSlFFdTNLcjlGX3NSM3Z1TElVZG9sQm1Xc0M0VE9SREduQTdrN2NTZDJic253WTNpVTVB?oc=5",
+   "date": "Sat, 26 Dec 2026 13:33:50 GMT",
+   "vu_le": "2026-12-26T13:50:37.873930+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Xphor nearly triples in Shanghai debut as China's other chip stocks sink - Startup Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRTY5S3FNd2F3c0RzWTJIeGM0WHhESHgzcTJNTVVKY1Z1RWwwT3VBTG9BMFNtb2JYMFUzWGt6UVgzZjB6ZUppZ0VadW1UdjBEX2daeloyX3BRbFlQd3FZVzlyR2gtVkVxSkxGbjdwdmNNcHhGVDJPM19fS2c2alZyMHN0bVVjZ1pIRzJOdFUxM0lHdmZ1cDlvZ3pzV2MtRWhV?oc=5",
+   "date": "Sat, 26 Dec 2026 13:40:51 GMT",
+   "vu_le": "2026-12-26T13:50:37.873930+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlVUWDVhV2RVMHRQYWVzYmdQWnNTc1JxQXBVU0NEX0JxTG5rLTNzLWsyU2oxcTBaazhDVEVUV29pdDZ6eTR2RjVwT2FlclpndEs3RkVJcHdtYkdtQlh0OUpBX1g3TVh5YUZQNVRYZ1Z3aTVzRGVkcUlpNkFxWWV4cW5iYVRybk1EZTVjWEpzUzgxRzUtUUtpMTNBZGJPQXhiQThRT01ZaUZLUWxpR0FmUkotVzFfUjdOakhtOThRZzQ0Zw?oc=5",
+   "date": "Sat, 26 Dec 2026 12:52:28 GMT",
+   "vu_le": "2026-12-26T13:50:37.873930+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Adtech Consolidation: AppLovin's $1.5 Billion Bid for Criteo - MarkHub24",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTVRcFFVZkg0TnNlb3IzQ1lHYnJwVWtaMTk4b3hFOGpLbktieGRRaDg2eWozb3pMTGF3SG1zNDBiLTZ3Q0x0OGgwTFNtR2FxemkyRjdRYlZiQnBYcnpaYU1yZ3ZicWFhMGpKa1dTa1l3bjVjQ1VZUlJ4cXVOT29UQ2JjX3ljRTNnOGRVd01id0o2dUU?oc=5",
+   "date": "Sat, 26 Dec 2026 13:14:47 GMT",
+   "vu_le": "2026-12-26T13:50:37.873930+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India data centre growth hinges on compute demand, expansion beyond hubs and infrastructure resilience: CB - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQemU2aXM5d1czRUl0Z1BrdTNwMHMwV0FWYWdQaG1BZUlTZ003Q21tNWNKUzZDRWJIVnk5QWhsbDNicTViLXRWNjJtRUZ4Vnp1azhxVHpaWDlnb3BSeHp2ZmhCUnNQUWJPem9LSHNFVm1CM2JUNmk1bUhUTXAwWlR3eElLX09wT3g3cDZpZzg4X3FiWHFUTk9YRTRLNkFmTEJGMzFua1EwWVE5X3dUeU5lSTd5bV9BZ1hzVk9xRG94M1l2bjAzUnpIN0tvQVhhRDVZVXVUUmhmV1lIWWdnWkVyeEtUM19zb3BickFsaTdscG9hT3R0a19xX2tLZ2lYSXJvdndUYTRDMXgtb2ZWSkZoTjN3SEFpYlJ2SkHSAZ8CQVVfeXFMT1Q3bVR5LXVjUWxqZHA3Q01BSnJkX3lWWENNV1ZwOFhadFhhX25CYWV2bXpkXzE0NkxibzdXc3FTS2ptUWx4bE9qLXBzR3dsc1JPblltZFBMa3hhR1UybHBwRkNSVmNHQVJrNUJGOEFodFZvT1NEbWJoaWE4QUU4ay1uRjVjREpHR0RlZ1QtS2VBbDVWdkZ5RUF4RmlYV1FYQlNKSVJ1UWNVWldXSER6RVNaTkZrWUtJazhwaWl4bXBCMHdMcEM0cEZYdWtrUnJyaVJwZFRnUTNoX0U4NzVhc2R4YTRjV3lLeW5TNENJSGNCUlV3eWlDdlpTS3pqVzFveTlyRnhBd3UxS3NqUU5MbTF2TTRuRE92RGpnTnhnSEU?oc=5",
+   "date": "Sat, 26 Dec 2026 05:58:00 GMT",
+   "vu_le": "2026-12-26T13:50:37.873930+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Forget the Charts: These 3 Drone Stocks Are Quietly Growing by Double Digits - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYVM1RTh6ME1PNkJKb09kazlTeUNNRk1Ea2FMTEk3ZTJHRHVkTHJRWGZlLVVlMXB0SkNuMTVtM2IxZ2NXQWJEYVJjUVBVUDFJRzg1c2pfLUJLQWRuem94a3VwTUhidlIzTXVQSTlVRkhBamUwVDFVdURSczRwZXA4Y2JIZkFXUmdraUNKdUxRbG9JUlFEdng5NTVtUVBaQkpSR1FfaW43T21kUXBUak11d1pB?oc=5",
+   "date": "Sat, 26 Dec 2026 13:40:32 GMT",
+   "vu_le": "2026-12-26T13:50:37.873930+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjlKTWVUSHVNNlhBRVNkXzR3Y2hVanpsMXdJa2tkN2R2NlNuX0xobjRRbXlheU5KMWVIVVZJN3VsMXMzTGJmbFJ3S1VudEl6czFLcmMyeE1JZUxUN1VPd1pSN08tcElWSk80dEl6bGJIT09hYnh6NkVUYTJsMmcxbFpzaTdqcFdCd2c?oc=5",
+   "date": "Sat, 26 Dec 2026 05:17:29 GMT",
+   "vu_le": "2026-12-26T13:50:37.873930+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained - Livemint",
    "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNTNrU1FkUE5OTVR4YWtBZmQtdEsyb1EzUzhPXzZQckZVWTM4NnBLUGtTT1hxVlhHdVNub0FTVU5oRE81dFJtNTVXLVFxZUQyX0ZNSkpCNnNzSjlvNUtISmkxZVlCMWQ3UVQ5VGhYNjZTRnQ1Mjk3YnhFWlV4akdQUHdmZDk4dC1ZMlkyUEhIRFJGbXdkVS1fN1A4OTIyNjROaVpnMmZta0ZROUdTc1hseXpkdlFWOGtzZmJ6XzdZZTdHVWpFV0JVNFlqUEh2SDB2VnFNYmYzMkJTUWpnaG1wSlFFdTNLcjlGX3NSM3Z1TElVZG9sQm1Xc0M0VE9SREduQTdrN2NTZDJic253WTNpVTVB0gGXAkFVX3lxTFBqdXhBeDNLTE9tdUVybkhkLUNBSEZzR29QYXRlUWF2a1UxeDJnSW5sTTI0MXMzTExNdVZVMXdIWG92d2haU3hqdkgwY1Fwck9MRXExd25rcGp2dnNVVGp6TDBtbzd0bUdqaXJyRUtLbGJiSTBSb0N3UzhxTHZMZ1JpNFVEQU1QdTZxUDBGeWZtblkyOG4xX00tV3FsZEdUYUE4V016dG56YnZyV3o5c0ptUHZaQXdUM3pXMW5SUWVGYTh5eS1hUzhWakEwSGJ2U0xVOHptSXJDRm9xWl9rN25WNkthVExtZjljSndKV0dDQWcyMHB0X2pWT0lZbC1pYTVvQzg1VFRKOEE1VzBmcGxqT3lVNFZXZw?oc=5",
    "date": "Sat, 26 Dec 2026 13:33:50 GMT",
    "vu_le": "2026-12-26T13:40:42.155595+00:00"
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS2NKd3RlaER6Ujc2YzlCN2NJbndvRXBqZGc2MFMzTTdXd3dLTUlobzFDOHBvZkkwNk1FRThSNXV4SDcxQmNuMGZEWlFQR1RMRVhQeURicXZBUkRsN3RpZWxmRjFPRzJDVmhoRzdMVkwzM0RYRTZlTFJYMnRHeTBSMi1HOEs4VENHYXZMNDZfWEhSYnVq?oc=5",
    "date": "Fri, 25 Dec 2026 05:34:42 GMT",
    "vu_le": "2026-12-25T22:40:41.010582+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction: What Could $5,000 in Chainlink or Stellar Be Worth by the End of 2027? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcTJNbWFVelNkU2NwRDlUYWtvSFVfTUxQbnFEVGwybVFXU3dRYUp4YnJ0NFdKSTVlNWZFNlFNZ0dQYmhMRHRfQ0d4RFVvcXhrZjd5VTVtd28tbWpNc1ZpOGp3QmhUR3FGVmo1S0hfU2NWdlhPR1l0REhQdFBEaG9IOExabDFmNjZBc2RpNXlPQWp2WXRjTmhWZnNsV2pqX0wzTC1qUXZlUHhWV1c1MFRrWWxVeUs4aVNaUUpTM0xUemJIUDg1dGlCOTRPb3J2cXBNR1pv?oc=5",
-   "date": "Fri, 25 Dec 2026 21:41:00 GMT",
-   "vu_le": "2026-12-25T22:40:41.010582+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Stocks Extend Rally as Investors Look to 2027 - www.suaralandak.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jbVIwYTVvR2RXay1oWmVKSW9RSTYzRzlONWx6N1g1NnJmMUJwNERCaFp5Q1J0bm9HY2lUNnA5c01wVWpxWmIyUlNDMG9zN0s0anUybUVnbzNqVDJFSWphLURTUVF4Ri00OHd6Wg?oc=5",
-   "date": "Fri, 25 Dec 2026 18:33:00 GMT",
-   "vu_le": "2026-12-25T22:30:39.145347+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Proche d’une réactivation haussière - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRVVhenhLNUVyVjdJQ2M4cmlfWUZlMjJPVThGR1lEUlY1aFhkN3JTRHZQR0I4UjhwdXRvOEt1Y1N2alAyc2N4SnNLSjNiSkdRUm9wbWM0LUlMQ2wySThQcUQ3STBjUUhJaURDRWoxbE9YNzU5Y19qRDduYmFqajRxQktIQVJudW9mdG5aWnVqYWIyUVZOdzI2UVFLeXJaV3dwaXN3N2xiVXhfTzVmcnRQVmd0R1h4clhvMzRHZ2s4Y0lVck9UblhSZ0U5QTMyTTdETkxlU01zLUtSMkwwbHc0ZmZGN1k5dw?oc=5",
-   "date": "Fri, 25 Dec 2026 20:31:00 GMT",
-   "vu_le": "2026-12-25T22:30:39.145347+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "HP Stock Is Up 7 Straight Days and 23% Above Analysts' Average Target. Time to Take Profits? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWDZOVGg2eG1SVW02eHpoOWhkcmRhYjVPd1N0Nko5WUJmX2pUd08wQWp6OWdDMUdkUGE1YVcxbmdZanRMXzJFOVpuQlRTdnZZUENDOFdDdjA0SUVuZkZMSE5Fc3BFSHZaNDFDSXdiLWdZSG1JS2YwUVhtcWhhbG9RX0twdnBVOEROeTY1enYwTERQb2NlU2taRjZyRkR2UE0xa0w2bmJjallTUXZVWUpaOTUwdXJ1YndpclVMM1VrRVRvd3ZhQlQzSHhRVWE?oc=5",
-   "date": "Fri, 25 Dec 2026 14:37:00 GMT",
-   "vu_le": "2026-12-25T22:30:39.145347+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40T0NSUUVMYXdud1lPMk8yOTdHVEw2MzJtNXVQN0syNnc1RVY4NkNzNkhHQ0RxQVROLVVpTFVRSGdaZVIxbURybWFzdXpzX2tBaUFVR3M3Y3p4SWxDdXVyU3RqNEdNVHQtTHRuSWM2UjJFSm5TRDBBeWRlNDJFVXc?oc=5",
-   "date": "Fri, 25 Dec 2026 18:17:22 GMT",
-   "vu_le": "2026-12-25T22:30:39.145347+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Stocktwits Zero To Sixty: Rivian Raises Delivery Guidance On R2 Demand, Tesla Expands Robotaxi Fleet, And Ford Advances Low-Cost EV Plans - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOV19ndld0cVZEWi1ReU5YandZc29TSFZLMDNxcFM5dC1VbjhTMThsSE9kR1BNaXczcS1MTC1HS3FQaEpVNzRRRFhaUnBZOUVEUnhGdW5xVDBFNXZRMjY4WnNNN1ZNMTM3VnA0bWt3X1NNMkJ6Qm9OWHdpWUFWc3g2anVTXzBQZXRJaTd5bnp1LW81dUVXWVBMWFBGNVpoekRwZi1rQnpuRWJhVlVrdXppcENRTzYtWGRCNE1rQjVBdWZ1QzgycElxVjFPc2syNFI3OU9jb0JIT0xtblIzQXM2NzBTQ0cxVW02NkVyY2NIRWxPY3doMGItNVRVZWZkX2FkODVHVjIwVmFMazd3bVBIajRlSmdweXJEbHdFVVVzNVN3WXRVUHFyUjNZZmgyYnA1enJrWGpfTXpmQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 00:05:08 GMT",
-   "vu_le": "2026-12-25T22:30:39.145347+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPekpBb3hXbXBCTXBtQ08zYllDOWNMenFFbXAtVUpRVDZZbFhkLXJRb05SNkpKSktFRmtkX3VsOWJOWHlmbUVWc3ZTNVNSX2xBTzk5VmFpZWZPT1FDeTd6RURFOFlFNG1SSHZseEUwZURiYmdXWGpJSjJkTTFyX1BQUk5NcEQ?oc=5",
-   "date": "Fri, 25 Dec 2026 16:03:51 GMT",
-   "vu_le": "2026-12-25T22:10:40.088810+00:00"
   }
  ],
  "erreurs": []

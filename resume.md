@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46120.22 EUR, jour -1.05 %, mois -16.27 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46127.59 EUR, jour -1.04 %, mois -16.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -309,6 +309,13 @@ POSITIONS ET INDICES :
 
 ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained - Livemint
+- [Chine et Asie] Xphor nearly triples in Shanghai debut as China's other chip stocks sink - Startup Fortune
+- [Intelligence artificielle] Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access - Forbes Middle East
+- [Rachats et fusions] Adtech Consolidation: AppLovin's $1.5 Billion Bid for Criteo - MarkHub24
+- [Pays émergents] India data centre growth hinges on compute demand, expansion beyond hubs and infrastructure resilience: CB - The Economic Times
+- [Défense, énergie, matières premières] Forget the Charts: These 3 Drone Stocks Are Quietly Growing by Double Digits - MarketBeat
+- [Défense, énergie, matières premières] Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha
+- [Marchés mondiaux] US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained - Livemint
 - [Marchés mondiaux] Santa Came Early to Wall Street. Did Investors Already Miss the Rally? - BeInCrypto
 - [Chine et Asie] A $1.5 Billion Hedge Fund’s Stock Portfolio Is 51% in 3 Stocks. Alibaba Is Down 21% Since Sept. 30 - TIKR.com
 - [Pays émergents] Indian stock markets shed over 1% amid FII selling, weak global cues - DD News
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Comment l’Europe a accueilli plus d’IPO que Wall Street en 2026... pour 16 fois moins d’argent - L'Echo
 - [Anthropic (FR)] Le concert du Nouvel An à Vienne ouvrira l'année sur France 2 - Mediaterranee
 - [Banques centrales et taux] Livret A, LEP, compte à terme… Pourquoi la rémunération de ces trois placements va augmenter en 2027 - maville.com
-- [Chine et Asie] Silver forecast: Is XAG/USD about to take out the $40 support? - Forex.com
-- [Pays émergents] Maruti Suzuki India Sell-Off Follows 35,000-Unit Risk - Multibagg AI
-- [Crypto] Bitcoin slips to $49,162 as rebound stalls, down 17.5% in December - PrimeXBT
-- [Crypto] SOL price on Dec 26, 2026 at 5am EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Anthropic, le champion autoproclamé de l'IA responsable, face à ses contradictions - Les Echos
-- [Pays émergents] The good climate news of 2026: Emissions dip, clean energy gains momentum - Business Standard
-- [Pays émergents] Softa Technologies Eyes European Expansion and Rs 1.5 Billion Data Centre Investment as Zktor Targets New Markets - Dalal Street Investment Journal
