@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T09:50:39.740622+00:00",
+ "mis_a_jour": "2026-12-26T10:00:38.626395+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45658.84,
+   "prix": 45640.31,
    "devise": "EUR",
-   "jour_pct": -2.05,
-   "mois_pct": -17.11,
-   "volume": 32.68918237,
+   "jour_pct": -2.08,
+   "mois_pct": -17.15,
+   "volume": 33.16192219,
    "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -395,7 +395,7 @@
     "mois_pct": -55.18,
     "volume": 556225,
     "volume_relatif": 0.41,
-    "capitalisation": 942643564,
+    "capitalisation": 942643553,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Finance"
@@ -565,7 +565,7 @@
     "mois_pct": 8.62,
     "volume": 347638,
     "volume_relatif": 73.46,
-    "capitalisation": 766240697.214,
+    "capitalisation": 766240679.1024,
     "per": 13.4,
     "bourse": "OTC",
     "secteur": "Miscellaneous"
@@ -1006,7 +1006,7 @@
     "mois_pct": 72.08,
     "volume": 414419,
     "volume_relatif": 1.2,
-    "capitalisation": 1961880029158.6062,
+    "capitalisation": 1961879993158.0078,
     "per": null,
     "bourse": "TRADEGATE",
     "secteur": "Technology Services"
@@ -1788,7 +1788,7 @@
     "mois_pct": 26.89,
     "volume": 42814501,
     "volume_relatif": 9.99,
-    "capitalisation": 1884520655,
+    "capitalisation": 2261975775,
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
@@ -1816,7 +1816,7 @@
     "mois_pct": 31.92,
     "volume": 107385858,
     "volume_relatif": 8.56,
-    "capitalisation": 4222534745,
+    "capitalisation": 4856955138,
     "per": 606.5,
     "bourse": "SZSE",
     "secteur": "Producer Manufacturing"
@@ -1900,7 +1900,7 @@
     "mois_pct": 11.91,
     "volume": 126365310,
     "volume_relatif": 1.57,
-    "capitalisation": 4536575387,
+    "capitalisation": 4992131571,
     "per": null,
     "bourse": "SSE",
     "secteur": "Utilities"
@@ -1914,7 +1914,7 @@
     "mois_pct": 1.24,
     "volume": 10533600,
     "volume_relatif": 2.21,
-    "capitalisation": 2422299791,
+    "capitalisation": 2665465020,
     "per": 100.2,
     "bourse": "SZSE",
     "secteur": "Process Industries"
@@ -2014,7 +2014,7 @@
     "mois_pct": 20.03,
     "volume": 8158905,
     "volume_relatif": 2.36,
-    "capitalisation": 4003091278,
+    "capitalisation": 3448831385,
     "per": 36.0,
     "bourse": "SZSE",
     "secteur": "Distribution Services"
@@ -2056,7 +2056,7 @@
     "mois_pct": -5.05,
     "volume": 6281717,
     "volume_relatif": 0.83,
-    "capitalisation": 6725654195,
+    "capitalisation": 5839477613,
     "per": 284.0,
     "bourse": "SSE",
     "secteur": "Commercial Services"
@@ -2100,7 +2100,7 @@
     "mois_pct": 26.68,
     "volume": 4226876,
     "volume_relatif": 8.15,
-    "capitalisation": 2475300085,
+    "capitalisation": 2704848012,
     "per": null,
     "bourse": "SSE",
     "secteur": "Technology Services"
@@ -2170,7 +2170,7 @@
     "mois_pct": -11.11,
     "volume": 4828100,
     "volume_relatif": 6.17,
-    "capitalisation": 2845905434.4247446,
+    "capitalisation": 2577747085.4793096,
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
@@ -2184,7 +2184,7 @@
     "mois_pct": 15.31,
     "volume": 30661551,
     "volume_relatif": 6.16,
-    "capitalisation": 5740270885,
+    "capitalisation": 6451317011,
     "per": 32.5,
     "bourse": "SZSE",
     "secteur": "Producer Manufacturing"
@@ -2214,7 +2214,7 @@
     "mois_pct": 202.37,
     "volume": 2303500,
     "volume_relatif": 248.49,
-    "capitalisation": 10966462781,
+    "capitalisation": 18719103565,
     "per": 19.3,
     "bourse": "TSE",
     "secteur": "Commercial Services"
@@ -2228,7 +2228,7 @@
     "mois_pct": 31.97,
     "volume": 1564300,
     "volume_relatif": 35.71,
-    "capitalisation": 5683535690,
+    "capitalisation": 7038840355,
     "per": null,
     "bourse": "TSE",
     "secteur": "Technology Services"
@@ -2312,7 +2312,7 @@
     "mois_pct": 0.92,
     "volume": 197800,
     "volume_relatif": 0.87,
-    "capitalisation": 440083344498,
+    "capitalisation": 514246361771,
     "per": 112.4,
     "bourse": "TSE",
     "secteur": "Consumer Non-Durables"
@@ -2326,7 +2326,7 @@
     "mois_pct": 21.31,
     "volume": 226500,
     "volume_relatif": 2.11,
-    "capitalisation": 11876591663,
+    "capitalisation": 13796040821,
     "per": 10.3,
     "bourse": "TSE",
     "secteur": "Technology Services"
@@ -2384,7 +2384,7 @@
     "mois_pct": -71.6,
     "volume": 2093500,
     "volume_relatif": 4.06,
-    "capitalisation": 3817140913.5082607,
+    "capitalisation": 3817141075.477811,
     "per": null,
     "bourse": "TSE",
     "secteur": "Health Technology"
@@ -2398,7 +2398,7 @@
     "mois_pct": 55.31,
     "volume": 668000,
     "volume_relatif": 3.23,
-    "capitalisation": 15008087021,
+    "capitalisation": 13227930714,
     "per": 25.4,
     "bourse": "TSE",
     "secteur": "Producer Manufacturing"
@@ -2440,7 +2440,7 @@
     "mois_pct": 0,
     "volume": 141746100,
     "volume_relatif": 0.86,
-    "capitalisation": 13840946411,
+    "capitalisation": 12303063477,
     "per": 10.5,
     "bourse": "TSE",
     "secteur": "Finance"
@@ -2498,7 +2498,7 @@
     "mois_pct": 202.37,
     "volume": 2303500,
     "volume_relatif": 248.49,
-    "capitalisation": 10966462781,
+    "capitalisation": 18719103565,
     "per": 19.3,
     "bourse": "TSE",
     "secteur": "Commercial Services"
@@ -2540,7 +2540,7 @@
     "mois_pct": 31.97,
     "volume": 1564300,
     "volume_relatif": 35.71,
-    "capitalisation": 5683535690,
+    "capitalisation": 7038840355,
     "per": null,
     "bourse": "TSE",
     "secteur": "Technology Services"
@@ -2582,7 +2582,7 @@
     "mois_pct": 10.83,
     "volume": 160800,
     "volume_relatif": 30.75,
-    "capitalisation": 4539976003,
+    "capitalisation": 4648474309,
     "per": 8.4,
     "bourse": "TSE",
     "secteur": "Distribution Services"
@@ -3066,7 +3066,7 @@
     "mois_pct": 206.35,
     "volume": 12982400,
     "volume_relatif": 1.76,
-    "capitalisation": 4323725098,
+    "capitalisation": 4323725302,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -3080,7 +3080,7 @@
     "mois_pct": 153.92,
     "volume": 246478,
     "volume_relatif": 1.9,
-    "capitalisation": 10745955109,
+    "capitalisation": 10745954871,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -3108,7 +3108,7 @@
     "mois_pct": 138.68,
     "volume": 605317,
     "volume_relatif": 2.0,
-    "capitalisation": 262615616,
+    "capitalisation": 262615613,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Retail Trade"
@@ -3150,7 +3150,7 @@
     "mois_pct": 117.46,
     "volume": 1421330,
     "volume_relatif": 0.42,
-    "capitalisation": 17017542968.999998,
+    "capitalisation": 17017542916.999998,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Electronic Technology"
@@ -3178,7 +3178,7 @@
     "mois_pct": 104.8,
     "volume": 116642,
     "volume_relatif": 0.28,
-    "capitalisation": 286863281,
+    "capitalisation": 286863266,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Electronic Technology"
@@ -3192,7 +3192,7 @@
     "mois_pct": 97.95,
     "volume": 3566533,
     "volume_relatif": 0.49,
-    "capitalisation": 758018127,
+    "capitalisation": 758018152,
     "per": null,
     "bourse": "NYSE",
     "secteur": "Producer Manufacturing"
@@ -3278,7 +3278,7 @@
     "mois_pct": 26.86,
     "volume": 271211,
     "volume_relatif": 0.32,
-    "capitalisation": 215343523.00101683,
+    "capitalisation": 215343528.99444664,
     "per": null,
     "bourse": "LSE",
     "secteur": "Energy Minerals"
@@ -3626,6 +3626,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue - AOL.com",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFMzNXRnVMc1dNZm9PbEZ2dld5c2hRN1F6SWp5dXoyQUQtZVdfUm16UEIycUhnRUZUbHd6QnpSVy1scWJ0aEtsb01qQVBnekxhNkNRQU95QVRRSTUyVUY2aDk0Zl80UDFxZmY1MWpTMm9weFRRdHc0OW54d2x4UQ?oc=5",
+   "date": "Fri, 25 Dec 2026 14:03:47 GMT",
+   "vu_le": "2026-12-26T10:00:38.626395+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDI3ZktZNzdyRHgwRFZlYWxUQXhDUFc2ZmZxcTlPaEVRc0steXZvRU1Gc2JCdWlWclE5ZWJnZ3A0ejFLc3VEeWs0WkhRN3F4MTFhazJlc2NpMWxZNUZvZXFpTUFDcG5LUTBjdll4RVNDYUtSY2xDYWphekRfUGdIWnlNc2dxSHhXUlRaVA?oc=5",
+   "date": "Sat, 26 Dec 2026 09:22:02 GMT",
+   "vu_le": "2026-12-26T10:00:38.626395+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Fed : Le marché parie à 85 % sur une nouvelle hausse des taux en janvier - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IczNhQmpWOU84VC1xTl9FZ2xIWGZUakcwNnB0MG5Obzh0d0p0OFB0UjlYUV9qZmxvTFB4S3hqZ2hoVVZqRDNUTUxuZ28xcU03NWt5OXppSExaNk5tS1pKaVNiQ1BOaUU2aTRhVlhR?oc=5",
+   "date": "Sat, 26 Dec 2026 07:00:00 GMT",
+   "vu_le": "2026-12-26T10:00:38.626395+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Targets Taiwan’s Semiconductor Industry Through Three-Pronged Strategy; Hsinchu Prosecutors Investigate Over 60 Cases in Seven Years Amid Fears of \"Copy-Paste\" Industrial Espionage - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IQ1NaVnJ0ZFZqdUJqN1EtZzJHT2lyZUs5c01HRkIyeTl1ZUJWRDd4OWNjQWVjbkVkRVR0aEtkSzBQenpOcWhiZWVnektWS1FTb2lpbzIxRnZmRHFXbnI5dk1DMFN0b3NSN1duT3dleXFxRVZxYlE?oc=5",
+   "date": "Sat, 26 Dec 2026 03:05:00 GMT",
+   "vu_le": "2026-12-26T10:00:38.626395+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPekhyRnVRN0Z0V0RxbDZMTnh0SVdSVEdqVEFXMHRqLWxHV2JtRTdOX2N3RGpIbDFmQ252UDZFcEZJdVQ3dl9nQzViSkJCME1NUUdqQW1NM3lwVXFWbFVkR21xWHY2TnliRVg5cmF1RHVNV3dVNktXWDVkakhnSHJabTQwVmE5Yl9YMENTdXE5UDdSOUVJUGhiLXMxRmVZZ1J4dXQ4NTl2VVRKX3lDSG9NNkZra3JXZGdkcnp4NDJkNUpzMEdwZ0liNERHaDY3QmF6Yzh6RFFTNHpmMGw4clFTODZ0OFlEVjROYmRFU1l3UzUwUGZXVmdObERQckZlMlRQdkFLa016OU14UQ?oc=5",
+   "date": "Sat, 26 Dec 2026 09:47:48 GMT",
+   "vu_le": "2026-12-26T10:00:38.626395+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "The changing face of the FTSE 100 after a decade of deals - This is Money",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVUFiV1VSYm9LZVExeEtlQTBrUGNRUGRnd3hKajU3WXdrY19KRlI4ZWJURFZJTjRlUFJjU2ZZYnFIRS0xMlN5U1IxOTgtNGRZZThiYWlXbmdsbTFZWkZ6eDNibDh4QV9nSldIZ3l1bVo2ekcyMFkxTVZiT0VPUTR5TmFCOFZ1N3JqRTlZZVJPY1Q0V09Tcl9FaWlTcXVnN3JSc0NJcDhMUkNSUGlXQXIxUTZOVjUtMFlpT2FKVzZkRnVyTnVKSmV1Q2RXbkpYS1VIQ3RKdENxYkhYYnM4ZnFtSkkxUy03bEI3eWJFcHZmQU1YTVNFVENpcGg3bkpObFN1MzR3Y2JEQkVNLV9OYzdJ?oc=5",
+   "date": "Sat, 26 Dec 2026 09:54:39 GMT",
+   "vu_le": "2026-12-26T10:00:38.626395+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Are Bitcoin & Ethereum Preparing For Another Crash? - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHdKTmUwZVUzR1RoUVg5QXluQU55UmlEaWVDRVBqZ0k0aFVLekctbVRuQnhyWHVJYTR5MW1qTi13LWJQTFZoaUl0WmFDeU9OcnlCVU1EQndfQnk0SlhVY2dsc1dNQ3JPVFlCRFQ5cXhfN2w5WlhjZXN1Q3Nna29ZajRxSEpzY1ZTQ3RGS2M3RVlOaXNIQXpyWGNQZFcza3I2WE83SXFjLXpBTktw?oc=5",
+   "date": "Sat, 26 Dec 2026 07:31:00 GMT",
+   "vu_le": "2026-12-26T10:00:38.626395+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic vs. SpaceX: Which Stock Is the Better Buy? - The Motley Fool",
@@ -6376,56 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19lTDRSSlBMY0kzOUhFc2JXTGxaaE9FWld6VlNwMVZ6N3BENjZRa1FZdFFJbjdDQ1MwMHZ5eHFheS1abWJBZGRJMFJZM3h5OVNxYW04eE1WUjhLN0VBT0ktMDA1c21NMUc2TkJIb3ZpTUFXOFdYWUlWWDd5QlJtalRacl91WlVDOGgzUkxtUXNzUEd6WVB1NVZsZEtJZnpxZjBKbjBHN1F1ajZ1Sk9EZlpEX0JYYWNi?oc=5",
    "date": "Fri, 25 Dec 2026 06:51:06 GMT",
    "vu_le": "2026-12-25T18:20:39.279492+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Top 5 AI Stocks To Buy In India December 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd25Nc2NpMTZTeHN1djNmQXF0d0RQN0NXazJDZ3Uxb0J0aGJYMEtMalJqOFBWbzgxdjZQWlRlVDhlbWdtRFg5QzdHbVFCM0REZW5kRzFmdUszNTBndzBhMC1Rd1JhcmxYWVhlRGV2UloyTGgtbG5VUVVkenZkMjdhSUg4di0?oc=5",
-   "date": "Fri, 25 Dec 2026 06:51:22 GMT",
-   "vu_le": "2026-12-25T18:20:39.279492+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Barchart.com",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzcwTU5zbFZ4NXUyc3BUTnREbUVMNm1FcDlkTHd2SU44dlpsd3JtYlExTWFFQm1lYUlCUkdGaWdNTWdwd3ZZUzU0M0N0NHNKdHpLd2dvZTc4dXJLNWlZTkFtUEZqMk13ckhUMktjWlF2QzhiNXFfUWRkeTZnWXhnODI2TGhqSGNWZkVyVFIxVGNPd0p1MDRVNlJYbndsbHBKVWdhRg?oc=5",
-   "date": "Fri, 25 Dec 2026 18:00:04 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "GTA 6 : la vérité sur les 5 nouveaux chapitres - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMkhoTVI2X29VcFNvb29CaTdLWlYyMkJ2VllPd1BvYmxRTnJrNDRYY1dsMndlaHY1eHgyRGRKeWVMOFliX2IxcUNjN2RWbTZ3SURDV0gwMjZaMWsyUm1fUlZrckFPUXo2VGVLWmUzYTctZ2NpR3FGNjg0Q25OOXZZNXFaTWlyQVFXUlpsSE1ha2RJZUdzWVZiZDB3d2NHeWNWcU1yRnNQRFcxX3JYSEdoQkFRYUxUSzRGRzdxd0ZKMFpWVHNvdkg3Y2R5c25uR1FJcUp0My13?oc=5",
-   "date": "Fri, 25 Dec 2026 14:05:00 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Cyberattaque : le ministère de l’Intérieur visé par deux piratages informatiques - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDA4bTk0aTBDNEEzZE5RRWxGalc0UFJqaUdQaTlEcjN4MXhWaXNmUnVrVlEwYzRMWmszSnAtZ2tHX2s2MWRkaGFhRW94bFZfOXI5N2gtSzNvRU1JT3kyUWNQb1BhMGNLQW9vbTdTa011VEJlOV9ySUlmazRONkdxaGJBVE5jNmYwRUM1TG9acGpFVlZHQld2LU1Yc20xcWVPVFItNVRQVzBUYXpNMjFRU2pR?oc=5",
-   "date": "Thu, 24 Dec 2026 21:02:00 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwR3dOYjE3WFNiWHJyVlFBM0NSRklETno5Mjh3YjFQbEhXVDNuU2FQWURiX2pPWjhXUjhkLURpSWE2X0hNZFVSb1RyNUxoX09HZ3c?oc=5",
-   "date": "Thu, 24 Dec 2026 18:57:46 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "CY2026: Performance of Healthcare IPOs in India - The Financial World",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTV9lMWFYOVFydnJOWkdBOU1ZMVNkQkt6OVdYUFZfc1BHeExZZHhROXZlTFdPa1F2d3VJNTE1NUxTRGNrUTU5c3dSUTlTZGc1OF9OMVZqbFR2dWlIN3JKcHdiUm1nSGVHYk1wT01STjlqSFEtd0gzdnYtZG1fZG9vVUFpd24wWjBR?oc=5",
-   "date": "Fri, 25 Dec 2026 10:17:14 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Ujin Pharma Shares Soar 9% on Stock Market Debut - Rediff Money",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX01FNVBpNmVucGIwakJvQ05mOUcxRERwYjFRam1GMTJTcGVhdnhMdUdnTVpqeDVnR0RwZ2pXMmdNU3FfVkhqVXhKSFJkRDgwa2VZTmdfSTNOM2kxZ25wcFpnY1NGSGpjNTdTdzA0LVI1YzctbkpPYUdxZXlvOE1HaGxOODFDRGY3S1AzMzdHbWY3c1Z2MlYtTzVodVLSAaIBQVVfeXFMTjQ4bVlvSHd0a09tNDVtaGJBMFJCVmZudVk3UUhhS0tMVE1Fa1l3UDRLTXF3SjdFZzVFM1c4b2RTeGQ5VjlXMGZIb2RrUUIyN1RidWxQUW94QmVGazMxOWd0SWtGeEJZZ0FwZUtUMkhmM3ZXUG5wanloMUF0MmZMVnNybnJhTlN6R3Z5bDRScWc2V2d0QVBPN3ZybGJ3OFV0bWNR?oc=5",
-   "date": "Fri, 25 Dec 2026 09:22:30 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests"
+ ]
 }
