@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T03:50:40.578179+00:00",
+ "mis_a_jour": "2026-12-26T04:00:38.834266+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46056.86,
+   "prix": 45807.35,
    "devise": "EUR",
-   "jour_pct": -1.19,
-   "mois_pct": -16.39,
-   "volume": 6.15613558,
-   "volume_relatif": 0.03,
+   "jour_pct": -1.72,
+   "mois_pct": -16.84,
+   "volume": 23.07813772,
+   "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -253,7 +253,7 @@
     "mois_pct": 138.68,
     "volume": 605317,
     "volume_relatif": 2.0,
-    "capitalisation": 262615613,
+    "capitalisation": 262615616,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Retail Trade"
@@ -323,7 +323,7 @@
     "mois_pct": 23.65,
     "volume": 1652680,
     "volume_relatif": 0.94,
-    "capitalisation": 225870234,
+    "capitalisation": 225870239,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -493,7 +493,7 @@
     "mois_pct": 5.33,
     "volume": 272538,
     "volume_relatif": 1.53,
-    "capitalisation": 387209027,
+    "capitalisation": 387209015,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -1120,7 +1120,7 @@
     "mois_pct": 32.96,
     "volume": 505293,
     "volume_relatif": 1.59,
-    "capitalisation": 3260697036.476295,
+    "capitalisation": 3260696946.7575073,
     "per": null,
     "bourse": "TRADEGATE",
     "secteur": "Electronic Technology"
@@ -2056,7 +2056,7 @@
     "mois_pct": 14.16,
     "volume": 54794131,
     "volume_relatif": 1.22,
-    "capitalisation": 7779812872,
+    "capitalisation": 6738217584,
     "per": null,
     "bourse": "SZSE",
     "secteur": "Producer Manufacturing"
@@ -2356,7 +2356,7 @@
     "mois_pct": -38.23,
     "volume": 141700,
     "volume_relatif": 0.09,
-    "capitalisation": 168222876663,
+    "capitalisation": 138553938980,
     "per": null,
     "bourse": "TSE",
     "secteur": "Health Technology"
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -3378,7 +3378,7 @@
     "mois_pct": 19.45,
     "volume": 620241,
     "volume_relatif": 0.28,
-    "capitalisation": 1883668507704,
+    "capitalisation": 1883668703125,
     "per": 2.0,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC 40 : Paris recule face aux tensions avec l'Iran - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU2dsdDJRUXBPWlVlZTFfQkN3c195Y0t5TlBzVUNZTThEOUNDRFMwd0lIY0l1eEVCVlpVLW5LM3ZRcDlndlV2czdnVnVzdGRRVU11ZTJZb0xsMXBYdElidE9BX2c2ZEdBU18tOEVPdlBQTllXS1dkbFVucDgySmtiNmRROUNBU3NhUktWNmVvMzIzOFUza1R5bHdjVFFSYVo3V3hJdDdZZXUyaDF1UVZYLWJhU2J6WF9YSWlsRkQ0aDJmV0x3cm0tZmFzTXgyd3dGcWdObllGMDUxSG8yUmdmS0RDbUh0SlRGUnNV?oc=5",
+   "date": "Sat, 26 Dec 2026 02:17:00 GMT",
+   "vu_le": "2026-12-26T04:00:38.834266+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "US-China trade truce lifts emerging market stocks - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVzJYMURvSVZJWVFBMHVweXBURW5YbC1ycTliSzR4aEROZkpzUVhIS1o0RjFudW9EeEo4WDg3VkVPMGVkUUVMZ19ySHJvQURyeDVQQVlWMlQtWmtOX29mcndpWTdJeGN0emZGYzJSVDc0UDVNdVQyYUowajdZS1NVS0xHWjBsY0lJVm1wUlJMeEdPekt2TXRxS3RxcVg1MVBrYTFHbGdKdG1tMVZ0bk5WR0ZaOW5wNUgtN21fSFR3QWVYNktfVFFQQUxB0gHKAUFVX3lxTFBXMlgxRG9JVklZUUEwdXB5cFRFblhsLXJxOWJLNHhoRE5mSnNRWEhLWjRGMW51b0R4SjhYODdWRU8wZWRRRUxnX3JIcm9BRHJ4NVBBWVYyVC1aa05fb2Zyd2lZN0l4Y3R6ZkZjMlJUNzRQNU11VDJhSjBqN1lLU1VLTEdaMGxjSUlWbXBSUkx4R096S3ZNdHFLdHFxWDUxUGthMUdsZ0p0bW0xVnRuTlZHRlo5bnA1SC03bV9IVHdBZVg2S19UUVBBTEE?oc=5",
+   "date": "Sat, 26 Dec 2026 03:08:00 GMT",
+   "vu_le": "2026-12-26T04:00:38.834266+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "MeitY AI paper silent on liability & weak on enforcement: Experts - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORlNBRTd4UGtPUmwzb0tvbzhkYWNhRndLYXdkeXo3N05BRVpGMXlrdzJkcUpWN3BfMGRoc01rLWVWM3M2cFVuOENWaGU4V0ZzSlpFbnlsazh5UjJZQ0Y3WlpwRmdzeUdPSUNhdEZOYk1NTUVhcXd2cFczX2plLXlSWVIzdUdXN0F0M0hKU0x2Vl9ieTBCaEtwVTlhT1dnOUhzYlBaMUsyYVFjMjJTSENIQzdLUWsydktlMXZ3eEYwLVFEbUstVUlpNy1ZbGhpSjB0YlHSAdcBQVVfeXFMTkgtNDJpU3c0NHkxT1NjQkc1cnhDSm5RSjVIcGdsdFdPUFZhSnZCbTdWQi1jdkxrNVhmLV80eUVGVHBoWmdkajRFcUd5V2tyUDRqSHlkcmJMYUZ2NENZZjF3cTEyTkhSeUpmejN1eWpTTWx5dUhrcllZSk90R0p5bHc3YkhfOG94bllyQ2JsTi1mRGJtNEgzZnNhcHJGNWszbXZUTURGb1pzM2hDRVdja0lzRElFRDA4U3pQNVRZRUdSd2w5b2JmeVNhbXZQbkozNTUzbnJBbEk?oc=5",
+   "date": "Sat, 26 Dec 2026 03:36:09 GMT",
+   "vu_le": "2026-12-26T04:00:38.834266+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Le cours de l'action Anthropic atteint un nouveau sommet ; les investisseurs coréens achètent pour 345,9 milliards de wons net - 재경일보",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkFzeUVUbFNGbmdBNjZGbG1CU2xYeWEyQkZLcFFvSm51TTNfVW1kQWtEWFkyeU96YmxlN3p1X09GR2Izb05YdndCWktpb3IzRlI2eXM1MHdOaFRjRWNvLTZMeHd6NlUtOHNVOU0yc3QybzJ3NHFXeFMydDdINTdCM0xfTW1HcUhRc29RYkRiNnpMLVY2ZnJtSEdyNU5LY214dG11SkdtNFpKLWN3Q1g3MlN1bmE?oc=5",
    "date": "Fri, 25 Dec 2026 05:01:01 GMT",
    "vu_le": "2026-12-25T14:30:41.420688+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Position Exited in Kratos Defense (KTOS) Amid Heavy Reinvestment and Delayed Cash Flow Conversion - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQekRtNlItWVlycHRuQ0diS0dvT2ZQSm1ZRkFxZldneGVUbV9TUGVDRFZ6M1hUYUl3RGxoMmw2dVBNazVhWERPdWRWbnRLelpMTmhzYjZJXzBvaUVGaXJOSEZiU0hfWWIxTmNjMG91R21UVGotXzdzN3cwZThSVk9QaUlrRHd0MC13ZnJpT1JzQkcwR2pyci1DLWstWnh0VHRkT1E?oc=5",
-   "date": "Fri, 25 Dec 2026 14:17:29 GMT",
-   "vu_le": "2026-12-25T14:30:41.420688+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "What Has Bitcoin Historically Done in the 30 Days After Christmas? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcTRKZV93NG95VXdsR2xXN3pRLURIOGZiRGs4cTQ0YjF1WkRmZWp1NVc0QzBNaHpMb2U2eVdFaVZRZWs0UUF6SVY3QXprQi1ydEcyTnlIUTM5SDFwLXZzeEh6aFI1WWtqT1hFWlg3dTBEWWZIV1hGcmNNN09zN0xlb2ZwNmVTN0JRZ3poeER2dFdILVZVRWhteHpaZ3hsdUd3RjVvSS1rbXBvb3VfOVNhdS1kZHpIY1RLX0tHZF9vc2d2dw?oc=5",
-   "date": "Fri, 25 Dec 2026 14:25:00 GMT",
-   "vu_le": "2026-12-25T14:30:41.420688+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Netflix diffuse en direct deux matchs de football américain ce soir - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdWtSR3hsSkR2NmlwUHJQWjFMUFg4SVluNkx4NjhPTUZqLUI4d3lVY2dxeHVxdXQ1TjJsVU5tOE9CUDJVZlExMF9zcG9CYzZfMkgwRHNVYlh5RDgtTjR6ckVCSzREVU9jYVZHOUZEdTZXdTlwX3IzX2loY1BUZndhZFgtT1Z5MWRLOXdGTUg4WEhZcVpLVXpuOUZNY3VnWTBCRTRqZHBfaU55R3VaaUg0?oc=5",
-   "date": "Fri, 25 Dec 2026 08:55:00 GMT",
-   "vu_le": "2026-12-25T14:20:39.767038+00:00"
   }
  ],
  "erreurs": []

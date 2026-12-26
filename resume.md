@@ -11,21 +11,21 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46056.86 EUR, jour -1.19 %, mois -16.39 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45807.35 EUR, jour -1.72 %, mois -16.84 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - XPLR Infrastructure, LP (NYSE:XIFR, secteur Utilities) jour 95.64 %, mois 69.5 %, prix 10.78 USD, capi 2081128834, PER 6.7, volume x8.95 la normale
 - Commerce.com, Inc. (NASDAQ:CMRC, secteur Technology Services) jour 28.0 %, mois 21.28 %, prix 4.16 USD, capi 348008845, PER None, volume x41.33 la normale
-- Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 262615613, PER None, volume x2.0 la normale
+- Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 262615616, PER None, volume x2.0 la normale
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour 25.16 %, mois 51.15 %, prix 9.825 USD, capi 735022079, PER None, volume xNone la normale
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 22.83 %, mois 206.35 %, prix 17.86 USD, capi 4323725098, PER None, volume x1.76 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3667629531.3917, PER 13.5, volume x2.58 la normale
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 18.94 %, mois 153.92 %, prix 24.3 USD, capi 10745955109, PER None, volume x1.9 la normale
-- EHang Holdings Ltd. Sponsored ADR Class A (NASDAQ:EH, secteur Technology Services) jour 18.25 %, mois 23.65 %, prix 2.98 USD, capi 225870234, PER None, volume x0.94 la normale
+- EHang Holdings Ltd. Sponsored ADR Class A (NASDAQ:EH, secteur Technology Services) jour 18.25 %, mois 23.65 %, prix 2.98 USD, capi 225870239, PER None, volume x0.94 la normale
 - Eos Energy Enterprises, Inc. Class A (NASDAQ:EOSE, secteur Producer Manufacturing) jour 17.01 %, mois 37.6 %, prix 1.72 USD, capi 630146114, PER None, volume x1.35 la normale
 - Enovix Corporation (NASDAQ:ENVX, secteur Producer Manufacturing) jour 16.81 %, mois 25.79 %, prix 1.39 USD, capi 295345856, PER None, volume x1.05 la normale
 
@@ -39,7 +39,7 @@ POSITIONS ET INDICES :
 - Slate Medicines, Inc. (NASDAQ:SLTE, secteur Commercial Services) jour -8.52 %, mois -99.78 %, prix 7.52 USD, capi 382609632, PER None, volume x0.54 la normale
 - Elmet Group Co. (NASDAQ:ELMT, secteur Producer Manufacturing) jour -8.07 %, mois 26.64 %, prix 22.77 USD, capi 698149658, PER None, volume x0.56 la normale
 - InSilico Medicine Cayman TopCo (OTC:ISLMF, secteur Health Technology) jour -7.99 %, mois -20.84 %, prix 3.57 USD, capi 2057725126.6511798, PER None, volume x0.15 la normale
-- General Fusion Group Ltd. (NASDAQ:GFUZ, secteur Producer Manufacturing) jour -7.96 %, mois 5.33 %, prix 4.74 USD, capi 387209027, PER None, volume x1.53 la normale
+- General Fusion Group Ltd. (NASDAQ:GFUZ, secteur Producer Manufacturing) jour -7.96 %, mois 5.33 %, prix 4.74 USD, capi 387209015, PER None, volume x1.53 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
 - NEC Corporation (OTC:NIPNF, secteur Technology Services) jour 0.49 %, mois 36.42 %, prix 35.755 USD, capi 49889633826.04953, PER 23.8, volume x910.31 la normale
@@ -95,7 +95,7 @@ POSITIONS ET INDICES :
 - Golden Agri-Resources Ltd (LS:A0NC6L, secteur Process Industries) jour -8.77 %, mois -8.77 %, prix 0.156 EUR, capi 2145248728.7019749, PER 5.6, volume x11.81 la normale
 - Plug Power Inc. (XETR:PLUN, secteur Electronic Technology) jour -7.92 %, mois 9.42 %, prix 0.9912 EUR, capi 1451152608.8541229, PER None, volume x1.04 la normale
 - D-Wave Quantum Inc. (GETTEX:RQ0, secteur Electronic Technology) jour -4.16 %, mois 35.27 %, prix 8.484 EUR, capi 3260696946.7575073, PER None, volume x1.04 la normale
-- D-Wave Quantum Inc. (TRADEGATE:RQ0, secteur Electronic Technology) jour -4.13 %, mois 32.96 %, prix 8.398 EUR, capi 3260697036.476295, PER None, volume x1.59 la normale
+- D-Wave Quantum Inc. (TRADEGATE:RQ0, secteur Electronic Technology) jour -4.13 %, mois 32.96 %, prix 8.398 EUR, capi 3260696946.7575073, PER None, volume x1.59 la normale
 - Concord New Energy Group Limited (LS:A14QFY, secteur Utilities) jour -3.23 %, mois -3.23 %, prix 0.03 EUR, capi 267414732.85586116, PER None, volume xNone la normale
 - PATRIZIA SE (XETR:PAT, secteur Finance) jour -2.5 %, mois -8.52 %, prix 7.41 EUR, capi 636107206, PER None, volume x1.82 la normale
 - Sivers Semiconductors AB (TRADEGATE:2DG, secteur Electronic Technology) jour -1.72 %, mois 12.16 %, prix 1.199 EUR, capi 376354201.5546584, PER None, volume x0.41 la normale
@@ -173,7 +173,7 @@ POSITIONS ET INDICES :
 - Zhejiang Whyis Technology Co., Ltd. Class A (SZSE:301218, secteur Technology Services) jour -13.99 %, mois -40.46 %, prix 50.31 CNY, capi 5737352665, PER None, volume x1.34 la normale
 - Kunshan TopA Intelligent Equipment Co., Ltd. Class A (SZSE:300836, secteur Distribution Services) jour -13.85 %, mois 20.03 %, prix 37.21 CNY, capi 4003091278, PER 36.0, volume x2.36 la normale
 - Jiangsu Tongling Electric Co. Ltd. Class A (SZSE:301168, secteur Producer Manufacturing) jour -13.44 %, mois -26.87 %, prix 31.16 CNY, capi 4320000000, PER None, volume x1.91 la normale
-- Suzhou SLAC Precision Equipment Co., Ltd. Class A (SZSE:300382, secteur Producer Manufacturing) jour -13.39 %, mois 14.16 %, prix 10.48 CNY, capi 7779812872, PER None, volume x1.22 la normale
+- Suzhou SLAC Precision Equipment Co., Ltd. Class A (SZSE:300382, secteur Producer Manufacturing) jour -13.39 %, mois 14.16 %, prix 10.48 CNY, capi 6738217584, PER None, volume x1.22 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - Jiangmen Kanhoo Industry Co., Ltd. Class A (SZSE:300340, secteur Process Industries) jour 20.03 %, mois 26.89 %, prix 8.21 CNY, capi 1884520655, PER None, volume x9.99 la normale
@@ -200,7 +200,7 @@ POSITIONS ET INDICES :
 - Accrete, Inc. (TSE:4395, secteur Communications) jour 15.59 %, mois 102.18 %, prix 1112 JPY, capi 7590732626, PER 21.8, volume x0.32 la normale
 
 ÉCRAN Japon : plus fortes baisses :
-- Oncolys BioPharma, Inc. (TSE:4588, secteur Health Technology) jour -17.64 %, mois -38.23 %, prix 4670 JPY, capi 168222876663, PER None, volume x0.09 la normale
+- Oncolys BioPharma, Inc. (TSE:4588, secteur Health Technology) jour -17.64 %, mois -38.23 %, prix 4670 JPY, capi 138553938980, PER None, volume x0.09 la normale
 - Beyont Ltd. (TSE:674A, secteur Technology Services) jour -13.09 %, mois 33.3 %, prix 2742 JPY, capi 9629355739, PER None, volume x1.02 la normale
 - MediciNova, Inc. (TSE:4875, secteur Health Technology) jour -12.35 %, mois -71.6 %, prix 71 JPY, capi 3817140913.5082607, PER None, volume x4.06 la normale
 - TOYOKOH Inc. (TSE:341A, secteur Producer Manufacturing) jour -11.86 %, mois 55.31 %, prix 966 JPY, capi 15008087021, PER 25.4, volume x3.23 la normale
@@ -286,7 +286,7 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 1.04 %, mois 5.4 %, prix 43.74 USD, capi 3559733851990, PER 2.3, volume x0.18 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.82 %, mois 3.93 %, prix 43.07 USD, capi 3559733851990, PER 2.2, volume x0.08 la normale
-- Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 0.79 %, mois 19.45 %, prix 57.72 USD, capi 1883668507704, PER 2.0, volume x0.28 la normale
+- Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 0.79 %, mois 19.45 %, prix 57.72 USD, capi 1883668703125, PER 2.0, volume x0.28 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -1.41 %, mois 13.56 %, prix 760.19 USD, capi 859512742278, PER 6.9, volume x0.37 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.81 %, mois -1.04 %, prix 311.5 USD, capi 827222396362, PER 13.1, volume x0.2 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -2.4 %, mois 4.59 %, prix 124.43 USD, capi 619696903509.2771, PER 6.9, volume x0.43 la normale
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] CAC 40 : Paris recule face aux tensions avec l'Iran - Bourse Direct
+- [Pays émergents] US-China trade truce lifts emerging market stocks - The Economic Times
+- [Pays émergents] MeitY AI paper silent on liability & weak on enforcement: Experts - The Economic Times
 - [Anthropic (FR)] Le cours de l'action Anthropic atteint un nouveau sommet ; les investisseurs coréens achètent pour 345,9 milliards de wons net - 재경일보
 - [Crypto] Dogecoin price on Dec 25, 2026 at 10pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 26, 2026 at 5pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Dogecoin price on Dec 26, 2026 at 5pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Dogecoin price on Dec 25, 2026 at 10am EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Zhitong Analysis of Stock Connect Holdings in Hong Kong | December 25 - 富途牛牛
-- [Anthropic] 3 Winning AI Stocks to Double Up On for 2027 - The Globe and Mail
-- [Intelligence artificielle] Trump says he will sign bill curbing China's access to US AI chips - Euronews.com
