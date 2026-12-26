@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T10:50:39.932771+00:00",
+ "mis_a_jour": "2026-12-26T11:00:40.682264+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45861.31,
+   "prix": 46120.8,
    "devise": "EUR",
-   "jour_pct": -1.61,
-   "mois_pct": -16.74,
-   "volume": 35.08581824,
-   "volume_relatif": 0.19,
+   "jour_pct": -1.05,
+   "mois_pct": -16.27,
+   "volume": 38.95515699,
+   "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,83 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Identifies Four AI Stocks for 2027 - cwibc.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxc1IzYmh0TjlWUUNoSWw2R2hZWDVmNTFhOGtsNTZwdHlZdm5USjJIWTBhZnBoQ3djS3JtaVRRTldxZ3F1SUdZU2Q2eFAtcmFzaXFVQ0lMZ0xwYzV3YXc?oc=5",
+   "date": "Sat, 26 Dec 2026 10:39:44 GMT",
+   "vu_le": "2026-12-26T11:00:40.682264+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Fidelity Stock Selector Small Cap Fund Q3 2026 Commentary (FDSCX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2o3dG9nREFxeGoxM2RJZFZWQUZVVDhjZ1dyaDNXcXpsQ3B6MlF4clNvVDg2MWZRQTVUMGZJdXl1Y1dXNXJFdE5wM0J1cUNwdnQyZ2h6Y1BOVS0xQ09MTnhkSGFBckRBNEk0NWREUy02R3dCUERhaDNKbVQ2YlFqSkJiX2VkaUlETU9USlpMY0tJU0IzZHVXU0FpY3l6VmM?oc=5",
+   "date": "Sat, 26 Dec 2026 02:30:00 GMT",
+   "vu_le": "2026-12-26T11:00:40.682264+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "3 ETFs I'm Buying in 2027 and Holding for the Next 20 Years - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONGRWSGNUbC1YNndUQnV0VzNDVTlzNnIyeHNCVVc4V2RTZVhiVlYxT0h1cHl5MF8tQ1lPTGtWUk9XODlhQUJfZEZDUDdwT2gyUThlVnB2TGVhZERESjZKMWY3ZTdkWlh3UnNVSjhsbDV5X1hNNHZvNEJ2ZmtOeG82QVcxTmhqSnRSM0hWSjBYVEJMY00xcDBaVjFPaWUxV3ZOWE9jQVRSLXdBbGpJbkxmdkJWak1XOUlaZFpUdE5uZDM3RkVJWXRXVERmNnJBSGQwWXVYLVR3Mk1xMTFKVEE?oc=5",
+   "date": "Fri, 25 Dec 2026 21:11:37 GMT",
+   "vu_le": "2026-12-26T11:00:40.682264+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Gabelli Closed-End Funds: Q3 2026 Insights From Value Portfolio Managers - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY3BGRjdzU0dSYUlVUmVyVUI4OXJTNml1clM2ai10ekg5aDNSN0hOWTJOQXhWWE9aTEtSbkRlSkhGOXV5azVXSEpZVnFDOEctOXR0YTZCZmQzM2h0SVVLUkN3QkRiQnFhUDFEVHZzcTlwbGhfNVBNUGI4cThvWGU1R0hkYmN4bWNkQ3BFVkQ4SXdRa0hYdnJleHRVTm1IS0FJb1BBTTA1dHIyNDJCa0xxNzhR?oc=5",
+   "date": "Sat, 26 Dec 2026 03:50:00 GMT",
+   "vu_le": "2026-12-26T11:00:40.682264+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Stock Market Today: Russell 2000 Outperforms the S&P 500 and Nasdaq in 2026 - Coinpaper",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPampSM1pZaXFCa3luT1JlZmRRWkNSOU1uSmdJZTRLMmJtWUplWVRNOHpEdjdUVVpsc25qUFNZczZSbXo4X1FHblVuWDNTeUxvWVZndm8tbnZUQkp5UjdtMC1hLUppSmE5XzZKR3RCdnd0ZXB3aDMyVWxDdjdFSGc1U3Zic284Q190TUlvM2J2TkJYOGZxY09Fa1c4NnVHZVhYLWFhanJueTVJdw?oc=5",
+   "date": "Fri, 25 Dec 2026 15:28:35 GMT",
+   "vu_le": "2026-12-26T11:00:40.682264+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Equity mutual fund AUM surge by 15% in 2026, smallcap funds lead the growth - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY1BsRndnMlZzeFI2VXpiNDJuN2lTM0xvYXhhTklGX1g5dG9hZEItV0dwd3E3SGtWWTRLQUNPYVJ2QmktczlQcVEtQmtYOXZ6WXM2T2wzRWZHTnQ2NFowWlB2U1FDb2NONklIeVNoME80WWFQTFprcVZHcUg0MXU2XzZyTW1TaFdfeFJzNWpxNFd6VkpNbDRZVElyUFVVQTFwcFlEWkF0Y2hmTDBVTWJRUWctNUZhQ0hWeDh6UzdrRzBEczQydUIwdWd2VExuV1pDT3BPVWJB0gHbAUFVX3lxTE9QSXdyc3ZqVHJUcUZpcDhhV05QYnhhay1Ic2pSTGh1azdibndIRGk0ZVNYTjM5a3BmVk9fNS12aUp6MUFKZEpYVFBZajU2SHc4bFJ3SUNCR3VmTFo4S2g1NjUtWlJLMFdEUEpFU0RvaDlDczNfTXRKZXZkeUtGbWJlM2Vfa1FfUndjMWlTUFQtOUZGUG1aWHBXMzE1RXFWMGVkS1pTMjlyRTVlb3FRREV2eTM1X2tXczhKaHF4YnJOTEV1bGptM0kwQWhmUndoSnN0MTJMdjluRUxVYw?oc=5",
+   "date": "Sat, 26 Dec 2026 06:42:00 GMT",
+   "vu_le": "2026-12-26T11:00:40.682264+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Voya MidCap Opportunities Fund Q3 2026 Commentary (NMCIX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTc4QWsyTW1pb3dTc1NDU2lvS2daTGs2RzUtZ2hhYjFaLXhwUVZiOW82NnpDbnUzYjNDY3M2LThiR2JyT3owX1ZkUHFubUtxUzl6cHFrbWJYTzV2MEg3MVF6d1QtMjVDTmVFc0F6RnltUDZvMl9oVktWQlI2RmFjZXdrRVlrQlM4M1I1a3hUZ2xCaVNv?oc=5",
+   "date": "Fri, 25 Dec 2026 16:20:00 GMT",
+   "vu_le": "2026-12-26T11:00:40.682264+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "POET Technologies Stock Could Still Surge in 2026, but the Bar for a Breakout Is Higher Now - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZUoybjJOZ2ZwZS1pMmNmM1hveUVCcFdtMm5PZ2NKUUJWeVZ0UmV2NE1nYUd4RjN4S3NtTDBkTUJsODFoSHkzcU1TZjQtakxSck1iV2tZYnRHQW1jU1pzMk0wV2k4LV8zSklaZHhyN21td1RuWFNVTUM0UGJabkNfUVJGSXlSVTdUX05BRFNCbUV4SEtqdXo3OGpKN0Z0UVRyMUNObzdfTzFOeHNabnVucHJLbHBXaEF6?oc=5",
+   "date": "Fri, 25 Dec 2026 20:51:02 GMT",
+   "vu_le": "2026-12-26T11:00:40.682264+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "3 Fidelity ETFs We Love for 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVB2a3pDN1RyZWcySmhWQUlDSFRWLUd1OXYxZFBzM3d3TTZGUjlrNFRTbFJyeURROG1HclJFakV6aUVXZXNDRDdaaENLN1BOaVFLaUUxaVRyR3JPNXhBYzNwUDFHSEpIN1BQZC1QZzRBRHpsb1JNaXd1d1BtYjBVX3BsYzhGRmhxU0EwTzlGal9URm9qcG1vRXBtUTVSMmNkX1NtdjVyaXdfYW9xTmxRbmZDeWpaX1Nq?oc=5",
+   "date": "Fri, 25 Dec 2026 13:55:37 GMT",
+   "vu_le": "2026-12-26T11:00:40.682264+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "META_TITLE_QUOTE - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mbWY1cHQ5MEJvWUhYRWtaWjBMdEVIMlB0cnRkdFpKNDRCMjVIWlJmWDVxdE5jUlhkWGFHeU9DSDFGamNwR2ROYmx6NDhZZw?oc=5",
+   "date": "Sat, 26 Dec 2026 09:19:48 GMT",
+   "vu_le": "2026-12-26T11:00:40.682264+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Cap Falls To $1.78trn As BTC, ETH, XRP Pull Back - MarketForces Africa",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnlnT2xscDcweFJmcUU3ZnJ0VEVRcExrdFpnTEJYRkppdzVSWUhDOVFtVTF2NHI4b1dNVUNmUUNVT00ySlVkdHYwRkFyempWTTkzSUVEWUw0X0lUOEVGTTBkOV9xRFdPMHdzQnRBQlpZa1k2N1hZUVlKMGF0c0dLOGMxYXRqZURBQUE4Q1MzSQ?oc=5",
+   "date": "Sat, 26 Dec 2026 10:56:54 GMT",
+   "vu_le": "2026-12-26T11:00:40.682264+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus - Stocktwits",
@@ -6348,83 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTm10RVBpcC1HUTNfbEZObDhMdEtUWG5FdE81LU5nMWNmM3JVVzFvVW9XSUR0aHRiRjZZMUVlcVlFU1B3TWpZX1B4U0NIdGJxdGtOQlpKMzQ2VEdJQk9rdzhzZXRVMlJ5SUpjc05rWU9ZVDFxMzN5Q2ZqdlpYTHNidG16Z1BIenRONzRLcWFRVDZ0N0FyY3MzVzR3MjJFcWtucWpVenEweXNIWGM2cnQ1MjZ0TXVBOUFPcGxGLVhCTXVNV1pGLUdB0gHHAUFVX3lxTE5ObXRFUGlwLUdRM19sRk5sOEx0S1RYbkV0TzUtTmcxY2YzclVXMW9Vb1dJRHRodGJGNlkxRWVxWUVTUHdNallfUHhTQ0h0YnF0a05CWkozNDZUR0lCT2t3OHNldFUyUnlJSmNzTmtZT1lUMXEzM3lDZmp2WlhMc2J0bXpnUEh6dE43NEtxYVFUNnQ3QXJjczNXNHcyMkVxa25xalV6cTB5c0hYYzZydDUyNnRNdUE5QU9wbEYtWEJNdU1XWkYtR0E?oc=5",
    "date": "Fri, 25 Dec 2026 08:00:11 GMT",
    "vu_le": "2026-12-25T19:10:40.437549+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The 3 Best Stocks to Buy Before the New Year - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcXJwYVNiRVpiT1pwTEpCalFQUnZKdWhveVkwWFNkdHJTbGJNdVl6ZkUzS1dvMUJ4YmxEWlh6dC1sZnc5R1lpcGJmYWZEblhDOERqRy1vdkpjc2ZvUzhlcjNmcmFGWU1OdEJsX2RLNG9sQnhNX0t3V3JnRG45OGVyVG55V2dBTGlZT19qMWFTQWxGN3E2MlU1ZU1rMUFsUVlrVjMtbFR1cmNwNllFUVE3N2JZWEZMQms2TnlYbTkybDU?oc=5",
-   "date": "Fri, 25 Dec 2026 19:05:33 GMT",
-   "vu_le": "2026-12-25T19:10:40.437549+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Midcap defense stocks: valuations and outlook for 2027 By Investing.com - Investing.com Nigeria",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGNWalZ3UUVMSm9PdDR3UkVQcTlWQUhrWS1RS2M4YUUzMEl5RDVNdDNUeFNWckRBMzFMU0JySVpHVm5oNUowaFJVYUkxT29VN3dCTTVoNHlBb0dhNXVnc3JhMm1sWFp2TDVGalE2UmQ1b1B0SUtxR1V4azdXUVh3M2oyTmNiNDBtNE5PVkRSdzBYcklnTHVfMkhTd0xMYnV6eWhHYTZnanlBakxFUHlsbThOSkU?oc=5",
-   "date": "Thu, 24 Dec 2026 19:53:40 GMT",
-   "vu_le": "2026-12-25T19:10:40.437549+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSUhFNzlJYlE2TVhpNGtzbXNLZGUzYnE1Nkw4bE42NmwxWnE4ZlRndjNkTHp4bGZNbHp2aXRvVEc2REh6eFA4TEtpX3pLOUhpN2tDeHhtam4wX193dHFtSkNtaWJxcTBuVXBVYnhNMkVCYWRHR1IwVEpfcUtCSzhXNmUtY1FMZ1RyZEdITGZpbk9XMHRWcENpalUxTklxUkJXLU5GdGE0dHB0ZTgwcVIyWlJBWUNLMk1uNkVROFN2S2ZwVU9TRUs3U1E4dkI5QnM?oc=5",
-   "date": "Fri, 25 Dec 2026 14:26:15 GMT",
-   "vu_le": "2026-12-25T19:10:40.437549+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlR1amdNMndjYl9icXUwbXVVSllDczRTZ0JsR3hMN2h0RV9NOVpvellGYm9BbUdPbTNyZDZQZ3VVa3hkV19uLWpkbDRSTTQ2dl9sWWJPeVhyTEJvOHJlcW9KWjAxekttV2pWVW01TzFqam1CaWpJcWRSWTNSeDNCVkJDLWlRMThrWnVCeDR1dVFZeWYwTklXdHQzRmc0T1VoMngyek5TWGFyWGhpSlE?oc=5",
-   "date": "Fri, 25 Dec 2026 18:04:29 GMT",
-   "vu_le": "2026-12-25T19:10:40.437549+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack - The Block",
-   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOd2p4UjhHZUNRU0dqaHRQb3ZqZHRQcVpkTnNjRnVmMkJ1RWRQaDV5ZGp1V19WakJXOGJCVV8wcE1DeGpuVGNQTWFkUC1acG9PY082Ykw4WjhjQ04xSXljay1MUlRoOFZSeENWQWxUMDVWenpRVVFOMDFkT2xEanI5SVpTY0ZCd19fSVZwWXpFNEItX2JrUGFSMlVrVVB6TGpvallfQkF4LW5PdkExTEUyV1B4aFFRODI3X2JMSjRKZzY5SV9uMHpFYzk1SDNoYXFublZyZzZ3VkpIcFk0cVJ2TG1zcWhUSWZMM19EbnhPQ1NqREZucExfdy1nWUtuazI0SEZSb1V2amJUcDZraF83VmxtOGF1UzA?oc=5",
-   "date": "Fri, 25 Dec 2026 19:01:00 GMT",
-   "vu_le": "2026-12-25T19:10:40.437549+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 25, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDhSdjVSZGVkOTI0dkJMUEdMU3VmekxlM09NTFpfd0pMeUcyLVlpWGtVWTBXOG1PRUJ0WW10dnNhU0I3Um1lZHpQYndTTVhwZmVBZ2p1bkhleHZsVS1qNmpXdWs2bnMyZjdnYkNuY3dIcE9xdHVwWUZJUDNQalUxeFlHbkg3LWVEQ0dmUDVWWnl1d3ZKVE1Qcm9RdkFjZzB1MG5QcHhqcXllWU1ZZnc?oc=5",
-   "date": "Fri, 25 Dec 2026 19:02:42 GMT",
-   "vu_le": "2026-12-25T19:10:40.437549+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Ares agrees $11-a-unit XPLR acquisition and wider recapitalisation - London Daily News",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0RYRTJPRWUxLXA1RHhQbzlsaE1FdVBZbmJROGt6cTJCYkFSUjh5YzE1X2dsLWpGUnRaUE56VVBLd09OeGRNZFJndnNaSDRPQ1I0SUt5VmtqR0lIb1F1c1dLdmFodWRWTFo5Qk1ZbjRNSnM0QWxtMDNkaU9Ec25STExLU2NkbUtmOU9PR3dTdVlEYmNKY2QyNF9zSQ?oc=5",
-   "date": "Fri, 25 Dec 2026 12:33:13 GMT",
-   "vu_le": "2026-12-25T19:00:57.435163+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Climate in 2026: Falling emissions, clean energy growth and legal victories offer hope - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTmkzSlpscXhweU1FOWh0WG05MjB5dkRTY19abmNwaDBLZEdwWWN6cWZIZlk2ZUlwRG9BNWpFcDhsVFVDMHZYcXRTcWx2MFJ2SURJcW5wY2hyRjZwOEJVcUZwR1R2VjhlckFReDNWYlFPdW92QlM4TzVlYUJLR0tiWm83aklqWFAydkdVOENJTlBQTVR2QU1VU3JyYnRYLWczZmdVZnZsWHB4NkNoYzBRSE41Z3NuOTQ5Q2o4bFBSOWNLa3B4YnpCcm14cm9ucXY3NDRuUXBGVmwyT1lkTnfSAd4BQVVfeXFMTk5pM0pabHF4cHlNRTlodFhtOTIweXZEU2NfWm5jcGgwS2RHcFljenFmSGZZNmVJcERvQTVqRXA4bFRVQzB2WHF0U3FsdjBSdklESXFucGNockY2cDhCVXFGcEdUdlY4ZXJBUXgzVmJRT3VvdkJTOE81ZWFCS0dLYlpvN2pJalhQMnZHVThDSU5QUE1UdkFNVVNycmJ0WC1nM2ZnVWZ2bFhweDZDaGMwUUhONWdzbjk0OUNqOGxQUjljS2tweGJ6QnJteHJvbnF2NzQ0blFwRlZsMk9ZZE53?oc=5",
-   "date": "Fri, 25 Dec 2026 17:44:50 GMT",
-   "vu_le": "2026-12-25T19:00:57.435163+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Think Emerging Markets Is Just Asia? Think Again - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaU1rTlBKaDByR1d4RmtQdE1zSzQ5SnJYY29QSzNHMG9hVXJpZ3doZE5kS0NodVdGajZKN05YSV8wVFJMbEducTJIUm5jNXhvQVVaZGVvQUtHLTJjOXpPcGczU3BJYm9GdFh3OWVXb3ZLUEg4M1ZWQXgwc20xMlc1Znh2STI3eE93NWQ1Q1NyVldWNTUxcGFILUdRaWlob0NjLTJqXzJNZVJITXl5WXBreTNaQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 15:20:00 GMT",
-   "vu_le": "2026-12-25T19:00:57.435163+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Two Market Experts Look Beyond AI Winners for 2027 Stock Picks - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53bWJaaG5qV21hR1dRNm4xUDBsSFo4bkFiTzRCbG1iRWlPTktzNDRvejRwV3hScXJfT201TUJ3eWV0OXdwcnRMYTJCU1Q2TTNjN3lUQlcwdE85OVE2cHRBUg?oc=5",
-   "date": "Fri, 25 Dec 2026 16:32:57 GMT",
-   "vu_le": "2026-12-25T19:00:57.435163+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Asian stocks mostly decline as AI shares fall following a retreat on Wall Street - 朝日新聞",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zRUd0M2ltVTJUdS1mNFRLR3NBUzNDRzZqbzBpZ21UeTNoTVI0VVFmeUpMV2R5dmZYUE9EMEV6eVBhcFU4Wk5RX3dyN1g4c3YyNkNCTUNUeW9zNURzaXc?oc=5",
-   "date": "Fri, 25 Dec 2026 08:16:23 GMT",
-   "vu_le": "2026-12-25T18:50:42.672474+00:00"
   }
  ],
  "erreurs": []

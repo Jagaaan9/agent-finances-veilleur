@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45861.31 EUR, jour -1.61 %, mois -16.74 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46120.8 EUR, jour -1.05 %, mois -16.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,17 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street Identifies Four AI Stocks for 2027 - cwibc.co.id
+- [Petites valeurs en croissance] Fidelity Stock Selector Small Cap Fund Q3 2026 Commentary (FDSCX) - Seeking Alpha
+- [Petites valeurs en croissance] 3 ETFs I'm Buying in 2027 and Holding for the Next 20 Years - The Globe and Mail
+- [Petites valeurs en croissance] Gabelli Closed-End Funds: Q3 2026 Insights From Value Portfolio Managers - Seeking Alpha
+- [Petites valeurs en croissance] Stock Market Today: Russell 2000 Outperforms the S&P 500 and Nasdaq in 2026 - Coinpaper
+- [Petites valeurs en croissance] Equity mutual fund AUM surge by 15% in 2026, smallcap funds lead the growth - The Economic Times
+- [Petites valeurs en croissance] Voya MidCap Opportunities Fund Q3 2026 Commentary (NMCIX) - Seeking Alpha
+- [Petites valeurs en croissance] POET Technologies Stock Could Still Surge in 2026, but the Bar for a Breakout Is Higher Now - TradingKey
+- [Petites valeurs en croissance] 3 Fidelity ETFs We Love for 2027 - The Globe and Mail
+- [Petites valeurs en croissance] META_TITLE_QUOTE - Yahoo Finance
+- [Crypto] Crypto Market Cap Falls To $1.78trn As BTC, ETH, XRP Pull Back - MarketForces Africa
 - [Marchés mondiaux] Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus - Stocktwits
 - [Crypto] Bitcoin market value surpasses $1 trillion amid holiday rally - Qazinform
 - [Crypto] HYPE price on Dec 26, 2026 at 5am EST Crypto Prediction Market - Robinhood
@@ -447,14 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 26, 2026 at 2am EST Crypto Prediction Market - Robinhood
 - [Pays émergents] DRDO conducts successful deep-dive trials of underwater autopilot vehicle HEAUV in Arabian Sea - The Economic Times
 - [Crypto] Coinbase (COIN.US) suffers $80 million theft; BTC retreats to $49,000 - Moomoo
-- [Crypto] Market capitalization falls below holding value; DAT companies turn to staking for survival - Moomoo
-- [Marchés mondiaux] Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet - Yahoo Finance
-- [Bourse de Paris et Europe] ORANGE Cours Action ORA, Cotation Bourse Euronext Paris - Boursorama
-- [Pays émergents] Sensex, Nifty trade lower in early deals amid mixed global cues - DD India
-- [Pays émergents] FII buying returns towards 2026-end: Will the trend continue for Indian stock markets in 2027? - ETV Bharat
-- [Anthropic] The hijacking of AI regulation - Washington Examiner
-- [Chine et Asie] Chinese eatery feeds overseas ambition - China Daily
-- [Intelligence artificielle] Trump Plans to Sign Chip Bill, but China Warns of 'Countermeasures' - Gizmodo
-- [Intelligence artificielle] Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - Nasdaq
-- [Petites valeurs en croissance] Freeport McMoRan (FCX) Stock Looks Reasonable Following Its 31% Five Year Run - Simply Wall St
-- [Crypto] XRP price at Dec 26, 2026 at 1am EST Crypto Prediction Market - Robinhood
