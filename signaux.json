@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T20:50:38.591322+00:00",
+ "mis_a_jour": "2026-12-26T21:00:54.637567+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46177.65,
+   "prix": 46161.47,
    "devise": "EUR",
-   "jour_pct": -0.93,
-   "mois_pct": -16.17,
-   "volume": 53.12783007,
+   "jour_pct": -0.96,
+   "mois_pct": -16.2,
+   "volume": 53.44237943,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "AI Safety Measures Workarounds Reported - App Developer Magazine",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HRVVRR0dVMWFxUXNlVzBYalk2S3VmM3FrenNsUHJXWXVCeEtGV1hHN01yeFRQNDh6dGJJZWtuTENTV0ttUU00Yll5YmNjX2JBT0RQLVR0b1UyVjdoSzU5V3p1WTJRUWp4WThjNjY2NU5ITkdpdk55cHRnYWFYZw?oc=5",
+   "date": "Sat, 26 Dec 2026 19:30:30 GMT",
+   "vu_le": "2026-12-26T21:00:54.637567+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRzN3cFE0N0tpcHA4N2tJZnBLd0JRb1RPVnhMdE1nM09BY2pVek9CMVUzYVhYZV9rbkhUZ19LcTJtQ0FQVXJBdDlPSEM1T2lyczIyM3o0Tmc5WXVjbC1GeDYwbS02Mk1GdVhTRlRHRVI0TkJ1M1cyRXFfc3VhbFp5bU1lNlFmZlpuNnFsdEJLcld2QnFMaHItTi1lWEh0bk1RZUlsNDQ1WDBITFB6dW5XbnMtcXNMQmFybmpWU29DZmc4NDd2elJmZEdvVmV3ejZaZ1dlRGNuZ2dKeUNvNDN0d09uZUtOXzVNaE84RW1tU2lRVjlWOFBvcGRWYm8zOXREbEtwaEo2RjRkSGkw?oc=5",
+   "date": "Fri, 25 Dec 2026 21:01:58 GMT",
+   "vu_le": "2026-12-26T21:00:54.637567+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTVMRlhvMDVlLU9fSUZKQjZ0Vm15NFd3OUcwZUkxdk85Qnd2ajhkY0JIdjVKX0NmOEFwTVB4UTJabDlYYXRfMUpwa1dMeHFPeWY2dWFBMS11Wkk1TTJwalBlLVMxbGJLRlBOUWljRTE1VW1RZk1mdS0yLWdxNWg5enlCRl8wblc2cnVIVGtMMDNxN2pPemdhM0J3bGpnc3M?oc=5",
@@ -6411,21 +6425,11 @@
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRzdYd0hWY2ZfQ3hoeU16c3MyMXZCWDUzWlZiYVF4WDVndzNYWlk3cXc0MUJHZzN1QzA5WU5zNWluWG1CNHBqWmlLd01VY0FrSzBwMG9xaXp2eXBNa3hHbXVOdHdQR2Z3MG12YXhrM1VQN3JKek5aVXFlN2JDSU1RT09YVDRIWUV6REcyeUVvRGRGbXpsVUFkdld1WktYUG9oS2FaWnRiTk9SUQ?oc=5",
    "date": "Sat, 26 Dec 2026 03:00:00 GMT",
    "vu_le": "2026-12-26T07:00:39.423805+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "IBN Stock Price and Chart — NYSE:IBN - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10RHNwOGJpVHlPZ1ZsUHdyUjFKcy0zRW5QSW1JeUVuOW1IZ1VYQS1mWm5UZ25LZEhpUGNZN01pR0wzVDdrOWhMYTJzREcxeC00aVdpMXJBbVA?oc=5",
-   "date": "Fri, 25 Dec 2026 10:08:01 GMT",
-   "vu_le": "2026-12-26T07:00:39.423805+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "100% Coal Tariff Puts Peabody Energy Stock And U.S. Coal Producers In Focus - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTlEbVI0Ul83WFhqTW15aF9PYWo0M1FTcEFjN2wzaGhQV2dZMGgxeWdBcTFRTHNMTFdYb3hldmc3NlFyRDNRVDRTTXBMN1hoZVI2MElkOEsyMTNaZlFhVFROUGNjX0tvcVVWMElsbHhUWVc2RWllbmdXQmVId0xublo4T2RtdVhXQ1JtdHlR?oc=5",
-   "date": "Sat, 26 Dec 2026 06:07:00 GMT",
-   "vu_le": "2026-12-26T07:00:39.423805+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
