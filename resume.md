@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45764.88 EUR, jour -1.82 %, mois -16.92 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45725.73 EUR, jour -1.9 %, mois -16.99 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead? - Yahoo Finance
+- [Banques centrales et taux] Semaine à venir 25-29 janv. 2027 : Fed, PIB US, ASML en 48 h - Admirals
+- [Chine et Asie] ‘Demon Chef’ Alvin Leung of Bo Innovation’s post-Christmas leftover turkey congee dish - South China Morning Post
+- [Intelligence artificielle] 2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Globe and Mail
+- [Intelligence artificielle] 2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail
+- [Petites valeurs en croissance] Is State Street (STT) Undervalued As New Mandates And ETF Launches Lift Growth Hopes? - Yahoo Finance
+- [Pays émergents] AI talent in India to grow to over 12.50 lakh professionals by 2027, IT sector remains net hirer - cfo.economictimes.indiatimes.com
+- [Crypto] SOL price on Dec 25, 2026 at 11pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - AOL.com
 - [Anthropic] Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com
 - [Marchés mondiaux] 'We're Essentially Going to Be Renting the Product,' Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here's What It Means for a 65-Year-Old With $150,000 in NVDA - 24/7 Wall St.
@@ -450,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com
 - [Anthropic] Anthropic Just Gained 92% in a Month. Aschenbrenner’s Fund Sees Run-Rate Revenue “Plausibly Approaching $1T.” Take Profits, or Buy More? - TIKR.com
 - [Chine et Asie] JPMorgan Research: US-China Chip Rules Tighten, Trade Agreements Weaken; Short-Term Truce Expected Extended, but Supply… - 深潮TechFlow
-- [Chine et Asie] Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions - WSJ
-- [Intelligence artificielle] Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail
-- [Intelligence artificielle] The 3 Best Stocks to Buy Before the New Year - The Motley Fool
-- [Crypto] XRP price at Dec 25, 2026 at 6pm EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 25, 2026 at 6pm EST Crypto Prediction Market - Robinhood
-- [Défense, énergie, matières premières] Defense Stocks 2027: Rally Over or Second Wave? - AktienCheck.de
-- [Défense, énergie, matières premières] Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto? - TIKR.com
-- [Anthropic] Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus - Yahoo Finance

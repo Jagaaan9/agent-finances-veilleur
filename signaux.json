@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T04:40:40.198697+00:00",
+ "mis_a_jour": "2026-12-26T04:50:39.680177+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45764.88,
+   "prix": 45725.73,
    "devise": "EUR",
-   "jour_pct": -1.82,
-   "mois_pct": -16.92,
-   "volume": 25.81960805,
+   "jour_pct": -1.9,
+   "mois_pct": -16.99,
+   "volume": 26.0802917,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,62 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdUpBV1VjSHdRY1hrR1QzanMtNTdBN1JiWHJoaXkwVGg4c0lPYUM4TU11Z083Vk15V1dGcmh3VVFOS1pzbUVvRnM5MWtzSWJTSjRQMlBtTkxOd3BYQTBESGM5dnBEZHJzR0lMdThoUWU0SUtfSFNxVmV4WU1jNTl0Zk9VZ3ZMa3g4RHdmNVJtV3gycW41LWU2SXp0NVVLV2c?oc=5",
+   "date": "Fri, 25 Dec 2026 11:28:26 GMT",
+   "vu_le": "2026-12-26T04:50:39.680177+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Semaine à venir 25-29 janv. 2027 : Fed, PIB US, ASML en 48 h - Admirals",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTJfaDdUeDVmdnpndnYzV3BSUUJyUkhNSlNCcVI2cmhHbTBMOGF4ckVMREZVNWdfbldYZDZtNTZGcU0tZFp0WG1HWmE1VjBDVE9OOWdBUHJNZGJOOEhOYmRFRmZhTmNYSmpyNDhZZGJRQ1ZZbHJSVFFfWWR1VWVwVWNkWWw1YVlZaW5GTldtaGExTUw0QlE?oc=5",
+   "date": "Fri, 25 Dec 2026 18:06:59 GMT",
+   "vu_le": "2026-12-26T04:50:39.680177+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "‘Demon Chef’ Alvin Leung of Bo Innovation’s post-Christmas leftover turkey congee dish - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc3N6V2VPRjVKcC0yb3hfSVhxWXl3SWtvUE45ZUtpNXJId0dlbFExdTBFNU5mcU1OUmRnTTdSd1RuSkE3MnJlMkR2d0tIek5URkJmU0QwaFF5MHQ4cFVJZU1qMVlfNW5mS0pueVB1Y0hwUHUyZTBJSFV3WnRjSDduMkxvZlVuazFha0duU0pEN1gzQ3hkd2VBUl9WYlhaUFNaOXlsaGt5U1JKQ0hDT0Y5bGdZSnlJRUkxa0Fjd1c1d1V2N2tK?oc=5",
+   "date": "Sat, 26 Dec 2026 04:40:10 GMT",
+   "vu_le": "2026-12-26T04:50:39.680177+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWjZFQURTb19IYVhHdFE4OWE2a3ZWeG9JcDI4a1JPM1R6WkpuSVJpNHRGVUdXRjAzRFpvaElLOUt3ZVVUMHBZa2JLUXdoM3JYOUI0ZEQ3ZHhHdGQ0SFhJbElFdnBxTWpJSFA4RkJDYW5JSmFKckpsbnhudWc2VHpMYWpWUjRNMjdQNVFQaWhGZXNWbFZBYjdzblZmVmtmaUpid29CdU9GcmcwRHVNbmFGYVN5ZjVQSlV4cjJXd1FHcE4yLTROR25rMjRXc3RJOHJUNVhRakMzVEY5RmM1a3dUN01ia3VXM2VuY2toNUtOeGx4YVdv?oc=5",
+   "date": "Fri, 25 Dec 2026 13:07:22 GMT",
+   "vu_le": "2026-12-26T04:50:39.680177+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZEZxLUppcjVqSVp6dGx1ZlJDNFJCWWl5QWNRTkRHSkhtSUF1cGp4c2Zjd1JINXhrdXpjX1RfSEU2SGxCaHRTVFZ6Vjc3SklMa09OSms0LUllVVVtVnpYamNOYnBZNkJsYUdyM0s5WEhPY2NpWXh3TDFhSEdkLWZQeVJja0k5U1JUSDNfd2FIeGtXX0tLeHNIWHlmc0pRMTNaRlFTY1dtbVpKZnM4LW0xTlVSNlRzVm0tMTh1SmdvZWt5UnVscG9hdVJqVGI4LWRjbmEtNXFMSHp6ajg2NU9sWmJRbWJraTdjWklGMA?oc=5",
+   "date": "Sat, 26 Dec 2026 04:28:53 GMT",
+   "vu_le": "2026-12-26T04:50:39.680177+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is State Street (STT) Undervalued As New Mandates And ETF Launches Lift Growth Hopes? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZWFmbEhaVjVUeVhtbTczYkxzdS1zbnM2cElaQmpJUm9Dd1YxaVptT2FBV0ZWNUluMTdtSUlnTFJkd3F6YlFlV1ZJMjB2Z2dvQUJvM05yUlpsMWg0RUJCVlJFdk82dk1CRDFGOVJnQ1ZqQTRoNGQ3YzRmeWdrdXdJVGMxVFgzRENWWmhveTB0b0VERlo1M0pkSFcxMThhejYxaDF0Wg?oc=5",
+   "date": "Fri, 25 Dec 2026 05:12:00 GMT",
+   "vu_le": "2026-12-26T04:50:39.680177+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "AI talent in India to grow to over 12.50 lakh professionals by 2027, IT sector remains net hirer - cfo.economictimes.indiatimes.com",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNkMyRUZEaW8yeHc0Nm1jcVlSNmdFWVhOSWtFUGpJZVFSM3M5cWR5MU54b1pVTW44cFExbk9FYVBiRzFHb2tpekx5NVBGSXdaaWcyWDZ4cEhibXQ4N2VDRTZYWHdhMHI2NEI3TTFCQUVmVHVrWkFBMGxSdUFnb1NVM2RXay1Zci1ZV0hjUDVtcURtNWxTc3FMdzZDdGNtM0VfN2xDM0FLSk5oakZTbmJnZFFOeDd6LVdKZjNSbEJiU0hXUUtXeEZDc25WbzN5VUJUcU5xWXVBSDRzR1B2VnlfRzFWTE9hbndzdkVmNTItazBiRHBHMjFoQW85bWJrQ0J60gGGAkFVX3lxTE1rVHBaMk0yclB1NUthRENxTlQ2Qmc1QmdsaTY2Yjl3YmdHNnR4QXR0OUp6WW91REMyT1puSUgwLWlkdkdvTzRybzl2d3pCNmlZTGY3VTFlX1NhYlB1bEdxcFpXZURZNnpCR0RHdnY0VWV3Q000d0hySU9yZXhHSTdaZUl2MHFjUFp3Uk1BNVBUNE1yQ1pIR1UtQ1FKTHc4Z3JUYVh3clF1REYxWVFMZWNZZVIxdlRaLUtuY25uRlJOYzViR3lWbGR2Qk1XdUdvbVl4dTJJalR1NV8taXQzQVkyMTY4czRmWGNoQ1doWWxFdzRoc3Z2VExCWGtGMzFvQk9va1pqYWc?oc=5",
+   "date": "Sat, 26 Dec 2026 04:47:55 GMT",
+   "vu_le": "2026-12-26T04:50:39.680177+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 25, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZHVsaS1hRmJ2VG92NmlwSmo1bG5ydGgxTDFJRURJV193eVBEWGR4X1ZPWFVEajd6VUotMzVkR0NnNmk2c3ZseXgxT0RyOWZmWlppb1NlUU9EYm1mLV9ZNGh4VlZkMm5neDE0dnNUcEZBNEM1eG1CRFlBZ2ZCRl9oako3a3ltc3lUcDY1R2VONUtsR0dLdmNieFVhTTBMa05VMmx5M2tWb2hvWkRLZm13?oc=5",
+   "date": "Sat, 26 Dec 2026 03:03:56 GMT",
+   "vu_le": "2026-12-26T04:50:39.680177+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - AOL.com",
    "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HdVd0R0t0V0RGYTlyckZNMUo5OEpPUm5odVAyOGNUTHZGN1hsSW8tdWMwMUtoYU9DUTlDWlg1NnlRNDUzWDJUajlsanA0SktnNWxfMlN0a19fVF94UzBTUmI3SGludDY0Y0ZfUEFhczZPcTJXcTN0UWFkajk?oc=5",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN0RwTjFRMDV4V24wN3ItRmhkWGY0UjB5ZVVScWtuT0FpWTJHZE8wcHJBMjdGNWM4aVFyck1sRUNWaXBpa1Iwc1NLNXFNbW1zaHNodWhZc1dfZDlGUy10Wnh6YXBUQWt0MFVlV29PdElOaGZrdGpnazN2dmlZVmYzTEtSc1UyUWRpQmgyWVVBWjNCWWpiSzd0Vk45QzlLbXI2S3ZUaFhRQWJ4ZGZQYndRUDd0MzBjOEllM2VyNDZoNA?oc=5",
    "date": "Fri, 25 Dec 2026 08:55:00 GMT",
    "vu_le": "2026-12-25T15:00:41.913664+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Orange et Morrison officialisent leur alliance dans les datacenters français - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUXBvaXB5U2hNWHF6ZmtWNDdGVTBtVGpTR2FNVkpCb2RhcG9DZnNuNTdXNklSTGZKTzI2UXZycFNVQUVoNWR3WDlaMy1pdHY5SXVybjFJMWwydkw1aWFlNVRyUDBNdmR1Njd5ajFvS3g2akl2b1NhMURtZk5VMXlmRTJ1YU1ySmFybnRsc01BbXhJRm1UVncyT2pXb3ExaDNVTC1UcHMxSEVZRGxJcEEtWUlnYkVraTNVNXgzb19Kd1NXVWE2VmszOVNHbUExZmFp?oc=5",
-   "date": "Fri, 25 Dec 2026 09:20:00 GMT",
-   "vu_le": "2026-12-25T15:00:41.913664+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Palo Alto Networks renforce son arsenal contre les cyberattaques dopées à l’IA - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU3RlM0xLRzlBSEN0NlU1emU3clZDMDQ4XzIwX0N0YjZyemE1NHkyOEx2dzFTdEhCa0VZSWcyNzFPR3QzOW8zQ1hwOU5UaUV2Sk51bUY3em1QTE5qdFBWbndscDVxdG9uZmh1SklUajFGamJIUC1lR0JhdGFkbnFhSHRHUjBnVVZhaDl4UTlYRmx0YVdhZU9iNXhXdjJPYWpxVThRN1lIc0JtckpHQ01IQUcxZDFYNjdLbEdsSTRyYjc3Umk1bGlzY3JVSWtSVFY2bE0w?oc=5",
-   "date": "Fri, 25 Dec 2026 09:14:00 GMT",
-   "vu_le": "2026-12-25T15:00:41.913664+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Wall Street tente de prolonger son rallye de Noël malgré les tensions inflationnistes - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN2FqT3kwSjgwUUF5SlkyMm5hMzNqS1Zhem5PUlRtZUoybzV0WEFFMjVCQk1ZOEZBUHpRTF9DWTAzY2NYUGhjMUYxRVEtSENSNldLTXVkaWtPVFRsaS0xYUowOTRtUjdtMldBVFY2ZkV0RlBQRmFlSjE4czBialFRc1Q3ZjA0VDVxc3lqU2tjUFI1SUtwd0YzTk00VDdoY0xRRFVaRFBISWs0Mi01TzFIOHItNHdtYzZxTWozbFprbVFfdjkxRkp6VEI2dzBiS19RYVd5RlVPMEg?oc=5",
-   "date": "Thu, 24 Dec 2026 15:17:00 GMT",
-   "vu_le": "2026-12-25T15:00:41.913664+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Buy Anthropic Near $153: Jefferies Calls for $165 After an 11% Pop — Scale In Above $140, Trim Near $185 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcW1RMnFyRXVCbGVHSjhsTHdKb3dtWTkyNGRuaVJPZG5NQXpQd2VqNFEwVWtzT01qSVFIaFQzN0hZZjhyMVpZSTNwRm1SczFDUDk1YjNSWnhWNGh0eWdwUG5ZalpLOW9CSTZFbjliZzNLbVRHN3gyYmhjUmMzenM2ajBJbnItcEVFVXVjNGRzX1NHRHJ3aWx3UlpVM0NvUQ?oc=5",
-   "date": "Thu, 24 Dec 2026 17:46:54 GMT",
-   "vu_le": "2026-12-25T14:50:39.886973+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Après l'Alsace, une artiste bretonne réclame ses Playmobil en costume - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNG1Zd3Q4c1ZxRFZyVjBReDZFdGZRU1RFT2hWdnd2emlNMDlKc2RGdWFtWU1GSko0T3hnazRubVFhQUJGbUhoaVV0V1pBVWJGVVdicXNaUVZ4Y3dpQUdhZWJWdmF1WWlicjhMblZEUVVIcUhMNVAtcjlVUThid2tCcno0enZXQnIyRGktYkVYeUhCODhyV2FaUWxlTHpjTy1ZV25paUVkZ3ZpRkhIOGZJ?oc=5",
-   "date": "Fri, 25 Dec 2026 10:00:48 GMT",
-   "vu_le": "2026-12-25T14:50:39.886973+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vcmRTeE9nVWlNRVMtRTlucjdHZnVSZF9jbGllNUE4NlllQVJhaW53VW8wZURSWjJ1VU00WFJPc1phdEphdEpuQksxaVZGTlZOeVZr?oc=5",
-   "date": "Fri, 25 Dec 2026 11:59:47 GMT",
-   "vu_le": "2026-12-25T14:50:39.886973+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "EURAZEO Cours Action RF, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01QXBrSTFmMWRDV3pZTWNNeVhndE5ReFFsS0lYUGN1ak5saEIyRk1YYm9fdWppTy03UW9ROF9MdlIwU3paSzdxaFplblN3ZnRN?oc=5",
-   "date": "Fri, 25 Dec 2026 09:25:20 GMT",
-   "vu_le": "2026-12-25T14:50:39.886973+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Stocks rise on US-China trade truce in light trading - 香港電台新聞網",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wblRydTVNaTZZbzdZUkhRbXFmUmx3X0JCcmlWdkxpWDJ5NUhldjNmZDZtTUtXY19jMmxFRXJiMWJQQkNZbkFHbkVlUnJ6Vm4yRmFrZVFWaGtxYTZxMXdmSnNXRXFpd2l0eldqOW5naw?oc=5",
-   "date": "Thu, 24 Dec 2026 22:48:00 GMT",
-   "vu_le": "2026-12-25T14:50:39.886973+00:00"
   }
  ],
  "erreurs": []
