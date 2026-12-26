@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45862.3 EUR, jour -1.61 %, mois -16.74 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45760.58 EUR, jour -1.82 %, mois -16.93 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,17 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] China Stocks Reverse Rally as Major Indexes Fall Friday - cwibc.co.id
+- [Bourse de Paris et Europe] PEA ou compte-titres : ce qu'il faut savoir avant d'investir votre premier euro - MoneyVox
+- [Banques centrales et taux] Grâce aux anticipations d'une hausse des taux d'intérêt de la Fed, le dollar américain s'est considérablement renforcé cette année. - Vietnam.vn
+- [Banques centrales et taux] Les cours de l'or sur le marché mondial ont baissé pour la troisième semaine consécutive. - Vietnam.vn
+- [Chine et Asie] Bitcoin Holiday Rally Pushes Price To $50K For First Time In Two Weeks - Mena FN
+- [Intelligence artificielle] AI: A Chip Bill Yes, Nvidia’s Nice List, Agents Wed & More. AI-RTZ #1312 - AI: Reset to Zero
+- [Intelligence artificielle] Mexico’s drive to build a chip sector on back of AI boom - Financial Times
+- [Pays émergents] Nifty's December blues: Vatsal Bhuva on how much more markets could fall and 2 stocks to buy - The Economic Times
+- [Crypto] SOL price on Dec 26, 2026 at 1am EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 25, 2026 at 3pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target - CoinDesk
 - [Anthropic] ZEC Surges 15% to Lead Crypto as Santa Rally Sparks Short Squeeze; Anthropic Tops $160 to Hit Record High - TradingKey
 - [Anthropic] Ant Group's DreamTamer Lifts Action-Conditioned World Model Recall From 72.7% to 90.6% on RoboArena - AI Weekly
 - [Intelligence artificielle] Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail
@@ -447,14 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027 - Yahoo Finance
 - [Marchés mondiaux] TSX rises as precious metals rally and trade truce extension lifts holiday mood - Investing.com Nigeria
 - [Marchés mondiaux] 5 Stocks That Historically Rally After Christmas - BeInCrypto
-- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
-- [Chine et Asie] Five new challenges for the AI industry in 2027 | Takeaways from the WAIC Hong Kong Global AI Conference - China Daily
-- [Intelligence artificielle] 2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Yahoo Finance
-- [Rachats et fusions] GoPro's Mission 1 Is RM2,699 at YL Camera Malaysia as a January Merger Vote Nears - ProductNation
-- [Intelligence artificielle] Should AI Chip Growth Require Action From Broadcom (AVGO) Investors? - Yahoo Finance
-- [Rachats et fusions] Imperial Brands Ready for £30 Billion Takeover - News Karnataka
-- [Crypto] Prediction: What Could $5,000 in Chainlink or Stellar Be Worth by the End of 2027? - 24/7 Wall St.
-- [Marchés mondiaux] US Stocks Extend Rally as Investors Look to 2027 - www.suaralandak.co.id
-- [Bourse de Paris et Europe] Proche d’une réactivation haussière - Bourse Direct
-- [Résultats d'entreprises] HP Stock Is Up 7 Straight Days and 23% Above Analysts' Average Target. Time to Take Profits? - 24/7 Wall St.
-- [Résultats d'entreprises] Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - AOL.com

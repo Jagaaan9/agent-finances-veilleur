@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T05:00:39.657582+00:00",
+ "mis_a_jour": "2026-12-26T05:10:37.965828+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45862.3,
+   "prix": 45760.58,
    "devise": "EUR",
-   "jour_pct": -1.61,
-   "mois_pct": -16.74,
-   "volume": 26.14060463,
+   "jour_pct": -1.82,
+   "mois_pct": -16.93,
+   "volume": 26.1547869,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,83 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "China Stocks Reverse Rally as Major Indexes Fall Friday - cwibc.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rQkpqNXBGdV9NektuMnFwTnBVbGtwVWdaanBsaHNNRzFmZ081Rk9UVHJTeEMxb3VjT19GTXZ3NmtxRnpIbkpLVWFfdmZYS1ZkX2g5M0xRRmRvdWJsRlloY2Jrcld3VUk?oc=5",
+   "date": "Fri, 25 Dec 2026 13:24:32 GMT",
+   "vu_le": "2026-12-26T05:10:37.965828+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "PEA ou compte-titres : ce qu'il faut savoir avant d'investir votre premier euro - MoneyVox",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdUhSMzFSY2N1TUtKMW5DcmlUMkFvUUg5OWVWYW9uczRHSk00aV91WUVpcm1la2g1T0dnRnl6T0FfVmVIUVZKZmVFRTQyWmpxd0sxM1FvM3locVU1R19mSTlvbGtpVmd1Z3pDWDc4bUdSc21UMjNHYnNpM1NFeExyZS03UWY1SHFkTUdLaUlGdXFrNTlXcWJYYXNtZDlQZy1uUmRoQ1l2TUZOUXFVWWhoRjI2bGZ2bjBkdWs2eFN5VTI?oc=5",
+   "date": "Sat, 26 Dec 2026 05:00:59 GMT",
+   "vu_le": "2026-12-26T05:10:37.965828+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Grâce aux anticipations d'une hausse des taux d'intérêt de la Fed, le dollar américain s'est considérablement renforcé cette année. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcW5rRjZ4M2tWNlVNeDdYSUVob1V6SGNpQ2dZTURwM2lRdVM1LVFrUHFPQS1MMWRhbk94RlQ4QmR1VkRaQVRWdDhuQjZEMnRubkJsQ24xMEtnNS1tcV90aUUydGNxdlU2YWlhZy1ja2k1ZDZwZ1MyS3MwMWZqWWxxd1kxU2VRVHZNMVl5ZA?oc=5",
+   "date": "Sat, 26 Dec 2026 05:05:30 GMT",
+   "vu_le": "2026-12-26T05:10:37.965828+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les cours de l'or sur le marché mondial ont baissé pour la troisième semaine consécutive. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWxkdTQwTG9BcmVtRkJrSC1YMzdBRWV3NzZCVTVLbTdfaW5kUGRfdGpxOEtCY1BDc3dsalFNdHV0UDJ4V2VYMDBqcDBVYkI5SFBNV0kwV3BWQVpHclNyUFplLXk5TE1GeGFramtOTjEtbE9hOVR6OVU2OVlRS2xlZmZ5WG1JUFl1dUVNTVFYZw?oc=5",
+   "date": "Sat, 26 Dec 2026 05:06:15 GMT",
+   "vu_le": "2026-12-26T05:10:37.965828+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Bitcoin Holiday Rally Pushes Price To $50K For First Time In Two Weeks - Mena FN",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkdub0dqaWt2Z1liS1d3dy1JYlRQbDdFR3VwUTBCbFBDaFg2cVBKR3NMT2V2akdib051cWV2ZTFUOTV3OWxjUzZFeVowR2NJNWk5ckRseDZWRnYzdURSTlBPbmlPUVRGYTkzRW5TVlpMMzJlS25RTnBwRjRyYlo3WHdWVENhZVdpZFJVVm5yQWM3UkpZMUhuSGdmbkVsSGRD?oc=5",
+   "date": "Fri, 25 Dec 2026 10:30:11 GMT",
+   "vu_le": "2026-12-26T05:10:37.965828+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI: A Chip Bill Yes, Nvidia’s Nice List, Agents Wed & More. AI-RTZ #1312 - AI: Reset to Zero",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GR19qSnZYbDNuUkxHUnBfaUdRbVZNQ3dzcVhtRW8wNWZPTWdEWm9hRUhYN0RONWdHcDJwbVprLXBnTmtLS053YW1nbWV5Qklad0xjLTdVOUt2UW1rR2FsWlczcFpfLWo4bmxKd2d0cGZCa090djM5UjJfQ04xdw?oc=5",
+   "date": "Sat, 26 Dec 2026 05:04:40 GMT",
+   "vu_le": "2026-12-26T05:10:37.965828+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Mexico’s drive to build a chip sector on back of AI boom - Financial Times",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFlndXk5aEVnbkVVaFRpWUdVbF83Z3ZRM25DTWNwdldlUk5vNW9tRFRkZU55eWFHZUVaeGlKZEk3Um5MVzkxWlk1akpoeWV5YTBFdUZRNW9SRmZuQVhFQ3h1MG1FcHlSLXBNYTlEUUFGNlRGZjhaQlFURWd6OENDZFI1TUs?oc=5",
+   "date": "Sat, 26 Dec 2026 05:00:10 GMT",
+   "vu_le": "2026-12-26T05:10:37.965828+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Nifty's December blues: Vatsal Bhuva on how much more markets could fall and 2 stocks to buy - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTFMzajVXVFp4M19rM3B4bjREaVlqUUlOZ1ZoOVZyX2xrSUpHTVlmOE8wZlNFWkNpRlVvSXB1UEJGNGM3Y25CV1RGajBUOWtLSDNnMzRWZWxISWpveGZQRnB5ZW9EYktPSDhwekFWdXhvNHIyMlBLMlBHMldBdEJnZW13elpnbGxtcmtheld1bHlrMEdfSHBKX1ZraHFpNE9OcUdWZllnM1UtaXRFd2gxUGROZUtKUTJEQW5QR0hhZUFZYThkTmRyTEpBVmpzWWFBVlNtSjdoeWZIZ0pJX0M2VDhSWV9fTEZBdnQ1bVg5ZFl0V0hWZnFz0gH8AUFVX3lxTFBSQmpxUjV3UFlPaW1xNWI1WkVXWkdqeWF4elNwMU1JT2I0MHJ1MldCU3k2QmtkOHBhQ0JJbWdTRUR4b09mVGNwWW92OUQ4UnRtN0JMel9KNU5TM21nZnZJT3I3NGx6eGZ2UWtHdGEwQW1hY0puRHZvaHozWHpxbWFvMERKaURuaVFZUDBKS1NCWWxZTkpwTGJIWUtnTnBSRlpIc1RPeHhCWGlhNnFveWUyYnEzcnNzVHZ2NDU5Z3ZXQ3pXNzhncFU1NVZVYjRRTzgwdzNSWDFRdkV5N25DYkg5WTIyNWNub1c0aDBlMlNqcFM5SEE1V0JwRFcwRQ?oc=5",
+   "date": "Sat, 26 Dec 2026 04:15:21 GMT",
+   "vu_le": "2026-12-26T05:10:37.965828+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 26, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY1l2S1lCaTRPTWwxY3poX2sxQTFTcFQ1LTMtbXZwVEk1TUZaWHF1amJvU1piRkxOLXZ3Ym9YWkZ4R3U4VHRuTWIzWUpDaGh0U3FTNmhXX2FocXJGMFR1VFdvY2NwN1N1Nm8wWVBLcG5teFlTbXZYU2NOQ3c2LWdKd21mMmRMWkFaR2hlX0gxUFJYQk1aRjNnRjJMR2JIOURmM1M4YkU2Yk1JbS1qc2c?oc=5",
+   "date": "Sat, 26 Dec 2026 05:04:12 GMT",
+   "vu_le": "2026-12-26T05:10:37.965828+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 25, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkM3UEJEOXo4MWxUdUVXaW1HdjdzSFcwekwycUFHYTZDaEdYR2pGN3UxdG5rZjVuaVdaYm5HeEVnak5DY1AwclZFUUVYSDZNRTlJZzFHVlQxVW1maUZfX2xTWXpBRHJGZExKNGpfai01akZ1OU92N2syOWs2NmdvdW93Z3dVcTB4d2lqMm1Mb3RidzV5ZjR6bXdBTGlmSldVZUZ6dDc4dm9COGpSb0E?oc=5",
+   "date": "Fri, 25 Dec 2026 19:02:41 GMT",
+   "vu_le": "2026-12-26T05:10:37.965828+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHE4U1NnY2c4YjZTY2hMVWZqWVY3M0VHbkRnVmpNVmZYZmdGNjRrckFxY0JvN2N0NzlkWE93U3luLVVTUjhveDR2YmltYjc4cjNQQWhXd1gwX2VJRnBaMFN1aHcxNmFfSklQS3h4Q3BjUmNqbDZfOFpjanNFYXVMeGJJVS0zV3dZWk1xeTJxdmRuOGkwOGJlbDVVbGsydlhrVUlhRFRzajB4ZjBob0FvNHZiajFvQ2pkb1ppZEtR?oc=5",
+   "date": "Sat, 26 Dec 2026 02:24:40 GMT",
+   "vu_le": "2026-12-26T05:10:37.965828+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "ZEC Surges 15% to Lead Crypto as Santa Rally Sparks Short Squeeze; Anthropic Tops $160 to Hit Record High - TradingKey",
@@ -6348,83 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUp5bkZwemptSVN3eE9YU2I1a0gtd1dSZUE1TEpiakIwZk53bGdSQ05WYVdjOUFZUHloeS1JNVFwSXZuWHNuTzY3dkpHRm1kOUpaTlVrQldjbTJxZWY0aGdVLVFLRkhrc3JHTFpqY0dyRlhrTFpoRW5BaFE3b2NIUFZiMzV4LXNfbWtYQ3o4THNWaEVkQnRLUVV2LUVCMzFEZzlWak55U2xMUlBGX19PYQ?oc=5",
    "date": "Fri, 25 Dec 2026 14:03:37 GMT",
    "vu_le": "2026-12-25T15:30:40.487315+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSThhVnFXU3JqSldCLU54WDJRS0RnLUVQRE1iMVVrWXNrUzgtMmNlVHA5bDJldmNNZmxyamstTlpMUXRWT0tIaGZxOExDVXM0bmpMcFJBdFJwMnRiQzU2REJBUExFdUxaMjhUcWRldGJPOVlxSUVfX0FYQlJ4TGY4dS1tcWNpNEt6dll5alNad3R2dl9CbmNweDdaQzlDQlpnRWk0Nl9pSGFiUnpvNWNEYmJUVWlKNE5iU2JWRmYxY01DUmExb0dDSEEwTTZpTWtrUW5FQUo3RVNSR3RiQ0Nn?oc=5",
-   "date": "Fri, 25 Dec 2026 15:13:55 GMT",
-   "vu_le": "2026-12-25T15:20:40.067194+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
-   "date": "Fri, 25 Dec 2026 07:54:13 GMT",
-   "vu_le": "2026-12-25T15:20:40.067194+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Que se passera-t-il avec les hypothèques en 2027 : de combien votre mensualité peut varier après la hausse de la BCE - Demócrata",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT1JPSzR5N3dFREVjQUFQMEtqY3ppbXFnaVBrelJGSDhWekkwSHRZQ291OVlySFBpRTFZekNWaVNGX0NsMGl5T3NFNDB2NHdsakU4LVl6R2R1cktqdktXWFUxZXhkbmpteGN4RFhMdHV5ZVd1NTk5TUU1TUNaQ0M5aVFMLU5pWXhXWDJPZ1ZfQWdST3dHal9BdTNET3FkUzNzd28xX01FN1hGOXlQdnRlU1RSOENXUl9FbUZBRVZESkItbElJdnBWazJNNEJ4bDFSNHNuRGlVS0I2T3NGWjlyRWpVai05TXVC0gHuAUFVX3lxTE5QXzJ2eVZtam5lY1RyTDhpTVYtempXbW15RExHZFAxcktuY2RaUUtPV1ZHRmVjYjJ4U3VKOGlzelduM0I2UnhNWWY4S1FMMUZHejRsaE9Zdm8wZDd1VzNBX2dSeUx0NVVDOU9IdDA0dWExcWxSY01Mc2dDSkg5MnVBWkYtUHJrQmlka1NZeHhjbGxmaGRTRkhGeW1pMDRUUE82ZUExQWZaV19SMzd2eDNDYjZsYWZNUHRuM2VHNHZ1T05KX3MwOFNMdlBtRV9IM0lWMXh0bEFLeVdqOWU4cG94TXIxRTQ2c1I5LVJ1YkE?oc=5",
-   "date": "Fri, 25 Dec 2026 15:11:10 GMT",
-   "vu_le": "2026-12-25T15:20:40.067194+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Matinée du 25 décembre : Le taux de change central et les cours du dollar américain dans les banques continuent de baisser. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX1RzVXVIb1djLUpBcXdrX1RzMnRHMU14dXR5UUZTQmhwREFjVllvQmxGWFZhdnYxSnBNVTZBMU9LTFUwZm92eFdLNWJyNUR0cUNNaV9KOVdKb3BrRHNpYXd2bC1BMWd0NDRZcWdMb1BMbnpvYXBNM3NkVE55WDYxVnRFZmFYUVFiLWxkTUVqM1dwOHkycDI3ZklSWV8?oc=5",
-   "date": "Fri, 25 Dec 2026 04:05:25 GMT",
-   "vu_le": "2026-12-25T15:20:40.067194+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNak1MMXd6SmJIaVBjMUFGaktHcVFoQmRaS2JvN0dqblBHakVGR2EwRktEQW5ETTcwY0hFYjR0T19SZWxJcEs5N2lZczZHVWlTbVc4M0VXcWhjQkljdWZrTW41dFBrSzJXdEUzMW5FMUZpWFZZMW8tTkp4UmlkeERDdFBETTRrSFVuMC1HdVBTaFJZX0ZUdUNBNk5sWDhMNDNkUnpQYUc4akl0VFVPNHBxV3BwYWVfajFyUG9EZm9NaWtDWDZrcEo4RW9KSW13ZUk4QXpMdkkzMDg0dC1BTU41aVBYdkRCRjQ2TU15UVZ2STZNTFVsQkxVZQ?oc=5",
-   "date": "Fri, 25 Dec 2026 15:09:00 GMT",
-   "vu_le": "2026-12-25T15:20:40.067194+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Chez le créateur de Claude, des IA auraient pu déjouer la surveillance - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHpxNjVaRHN1RWlkYkMtTm11SU10VFA4NVdTQm41Mm9MVzBDd3A1LXowZ3pzX3QydFFESlpVNmZveUFFUWREc3VMTmxQSkY3N1VJMVRndF9DRXhKVzczYXJyQ21oZVh4aHFuNmNBb2YxRXJrNW9OZjVMb1FGTlRXeEJwMXZYVlpBNVRzNkJFXzZTVkJaMU8tcktFR2Y3VFU5SjAzeWItVmxuLWRvcHhjbklB?oc=5",
-   "date": "Fri, 25 Dec 2026 09:00:15 GMT",
-   "vu_le": "2026-12-25T15:10:49.397844+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQVWI2UWliejQ5Q0hOVzBPY1c1S0RvMnUyVHIydjJRWXV5LWs0TlFBMk5XVS1OSW1Ka3ItSFBENnUxSzltTU9vWGtyWlowamFMZkJPckpCNHdlR0h2ZjlaeHZMWVE0UFpMRzd0OS1VWWxURHQwT1NHR3JhcHp6djVVQmxsVW9BM2ZCQVYtcWpsWkM4TEt5VjkyQUxsRWQ2aW1FS04tay1Md0MtZ2J1NVJFVzA1OFZER19ucWpicGE5M01DMmk4MTJPeGFNMk9yT3k5LTE0N0JrelFEWUUtYVNyTjhMS3JPNVBVcFkxaTJNQmJyOXUxdHhqTy1fSE1hRm1iZ2tJcHkxZDMybVV0YkhIYWRic3FfaTVSREI1NG9KUVkxTnhlUVJ3dlN2VHYzQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 14:32:49 GMT",
-   "vu_le": "2026-12-25T15:10:49.397844+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 25, 2026 at 11am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX3VEWHB0dEw1RjBJeXhlVnB6VXZldVZhNzdDVlhTcDA5RjlnX1NxTkRzT1l3eW9QVWstZDd2WkRZQU4wWHd5MTY4T0ZQWDBucjJBNEZyNmlwVHViYlllb2x6cUh1T1lSZ1VqOG5EcnJHZE13RDhtWlRLX1ZYM20weWZVQ3JYeFdvWjF4RmROangza1ViVFo2UmRZdzhwNG9JdV94ZzltbjJPelVDMzNsNG1ob3Vkdw?oc=5",
-   "date": "Fri, 25 Dec 2026 15:03:56 GMT",
-   "vu_le": "2026-12-25T15:10:49.397844+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnBrbWNGVlNfYlY2elg1T3dlNWhfOEE0OUJON1pvN1NXbkNSSzdVUXNZaTZNd0hyN1IxZllpZGRSak11R2Z1VERxRmtiZGRGZTV5ZFV0RjVZSVBUbWNQZ0NZVEZrOEZWTlU1aGZDaFVLWXY0SWlFWGxUTnYydGg2OUI0bVJsbnBfX1lseDA1cEozRWM4LVNYV203eGVjVnZhaUFmVjBwQXlzZXFSUnM0ay1vckhicTVfemhsdg?oc=5",
-   "date": "Fri, 25 Dec 2026 14:22:00 GMT",
-   "vu_le": "2026-12-25T15:00:41.913664+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
-   "date": "Fri, 25 Dec 2026 11:25:28 GMT",
-   "vu_le": "2026-12-25T15:00:41.913664+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Ouzbékistan : le président annonce des privatisations bancaires et des introductions en Bourse en 2027 - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSXE1ZTYwRlR6M2xjdTU2NXMwVEZYQ1NsdjByaDJJdFYwSFBWWVBWMWhGZWJReXlvNkoyUlA4Rzc0WVBBNWMzYmNqdFIzUjFZTUtTeklwQ2ZxWDlYOWgzdmRJQlFYMjMwZVZTYkpGZ2NKQUR3NEFjSHduNF9ZLVhOMG0zanlsRGNlS2drVjBCcy1saW9IYXlVR0RSTHpzbWdxeDJoMExjRzhtMmRuU2p3UVExLUZTNGtZbEtoV2h1Q3hsNmZpYnFmOTJaX3pGYzFvc2gzdlp4NkU4ZTIwdkJUR1BISXYzbUto?oc=5",
-   "date": "Fri, 25 Dec 2026 13:31:00 GMT",
-   "vu_le": "2026-12-25T15:00:41.913664+00:00"
   }
  ],
  "erreurs": []
