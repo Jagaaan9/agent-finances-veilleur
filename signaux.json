@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T12:00:39.524638+00:00",
+ "mis_a_jour": "2026-12-26T12:10:39.717351+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46033.71,
+   "prix": 46049.04,
    "devise": "EUR",
-   "jour_pct": -1.24,
-   "mois_pct": -16.43,
-   "volume": 41.34536338,
+   "jour_pct": -1.21,
+   "mois_pct": -16.4,
+   "volume": 41.39835308,
    "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourse : le bilan de la semaine de Noël, CAC 40 +2,79 % et record pour Anthropic - EduBourse",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KLXJUb2hweGxhRW5SUmJDblFpUktnYU1zU0NFenVaY1JOci13STZyS0gtdDBScmxObndITE9yYVZmZWU5WnJvZV9FQXBsWGlJbVFIWWZLYzZwOVE5N0dmYUQ2SQ?oc=5",
+   "date": "Sat, 26 Dec 2026 08:26:13 GMT",
+   "vu_le": "2026-12-26T12:10:39.717351+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Skyrocketing bride prices in China deepen marriage woes for men - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSHlyRG1QeVp0SW5ha2d1NVZSLUR5RVRkTURUZW1DMnA0VF85SThfcl9GM2pabkJKbVd6ZkYwS05PMVZQMGhYdDl3YnJ0RG0taUEydnA1US13UGI2aHkwMHBOMkhGR240QWliSGR5bGx0TGJpR3RaQ1JnTlBkT1d4ZW5aeHRtRVZGZGRqamI3NTNkQ1lNZFhQTVhoNmYta0txcGFZX3VVbDBZN0I2aDEwZExKZTNFcUNLMmxvSVNkNHA0c2gtNjRtTktmVWlVSkV0LVZxa2VFTlNmTnBpV3R5RA?oc=5",
+   "date": "Sat, 26 Dec 2026 12:00:36 GMT",
+   "vu_le": "2026-12-26T12:10:39.717351+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTE94bWV3NmVLMjZfMGJBY04tZEthZHM0Yi14Rzl6OEY1YWlndi02OFpBcko3cjRDOGFZMEo2dkRVUDZEV0xqQWJQVFlJQ3kwbWIyU2doaWVzbUlPblJJT1Vva1Z5VzdfZTdsN0V5Qk9xM3Zidjlfb29QR3hjWDdGTHM4emZRZndXU3hJd1NaQ3NCYXltMmV3cEpn?oc=5",
+   "date": "Sat, 26 Dec 2026 12:00:02 GMT",
+   "vu_le": "2026-12-26T12:10:39.717351+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "WHO KNEW BEFORE GQG SOLD? - BW Businessworld",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DQUQ0UzR4QTFiNVVXZ1l6OGxaU2JTeXdlYVN1TEZMeHg1a3B5cUIxczFsTjQwWTE0Sy16RWFsWjlYT1g5MTRxakF5XzBrTkMxVG1YR2FlWG9VQXpBUHEtOXk5dkZ4WngxZWdqaE1NQUVoTG56Sms4?oc=5",
+   "date": "Sat, 26 Dec 2026 10:59:46 GMT",
+   "vu_le": "2026-12-26T12:10:39.717351+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin price in 2027 and how much ground BTC could realistically recover - Crypto News",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjZzTUU3S25EV1d3bzc0b2EzaTZBVTFNWjJVdW1KUlhlRldSaTVCaTdfZ0tHTUdBaHVuckN4WlJNMU1YVjloa1FVM1NuNVpxNWxwQlZUelpfTzhJcDk3YV9GaGJ4Zk01S1FUUXZDbmYtYVg2dldvSTJOR1RZZ0VDeTBIbWhKUFljaVZJYWZhMC05Nm1MbnNaUkJn?oc=5",
+   "date": "Sat, 26 Dec 2026 11:55:00 GMT",
+   "vu_le": "2026-12-26T12:10:39.717351+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Kalshi Traders See $63,000 as Bitcoin’s Potential December Target - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSElEM0JCQWd4bUZnTXdOMGN2SFhlUFN5TXFlRzA5WWdtd2JuZEpLOGgtVTdySUx5c09saFNoZHlxSlhsWUZzODB1LUVNUVNQVTU0czZvcG9aMmJKUUlTcU4tOHpWcER3YmhBbVpzSmEzZ1lnWkdPNk5neWJvQmpLRjhTbWJ2UEpRTGQ1ekw3Q0wwNUU?oc=5",
+   "date": "Sat, 26 Dec 2026 12:02:08 GMT",
+   "vu_le": "2026-12-26T12:10:39.717351+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Ethereum Breaks Pennant Support as BitMine Pauses Buying at 5% of Supply - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLVdUUU5SQjgyZzdHV2NNRXc0Wjh0SFJVcGs1UjhzSkZWUnFmaWNndVhYNEd4cVhNZE12Y1htOHhTUlN1enUxVzZmLVVnc0VmMXR3dzI3Ty1DeHQyN0UxODhNb3VxYnBXSzZWYmFHX3lIT3ZNcHBHZjdtUXFlcXJQa3g4Wm40ZWpmVjF4Qnl3aWVJUlJZSWx2SE9QZTJaYk0?oc=5",
+   "date": "Sat, 26 Dec 2026 12:02:12 GMT",
+   "vu_le": "2026-12-26T12:10:39.717351+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOTlwbkNNeENPMUFwcFgwOUF2bnlHLXlrQ25wLWxpbG1GVGpIR1Z0VzJqYjk4Q3V5V2N6Rjk2dUVnYTExdEVjYmZiSU1KbzVKbFBBSVRqeXd5X1g0bW9UTFAtUVpBYm4tMVlSRXk2QjBHZ3BMQlpCZ0NOUDI3TF9PVFBXNVV5N1NzUFN1NUhNOHVwc3dyZXRPY2FZWXhMVVkxZU1LWDlpTUEwdVRZNEE?oc=5",
    "date": "Fri, 25 Dec 2026 20:04:55 GMT",
    "vu_le": "2026-12-25T20:10:37.885829+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 25, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZHJHZ1F5MUwwaXZnakRfbDIwdk5uRmNUS1U1cGJ1WkhoOUR3d0ZaV1FzQVNRTG4xT1VDQzByd1daMl9YejhzX1ctT0JFVThlWjZoV040QUVnVFFWOHVkazNQWnlKVXpfRDVVbWpJWC14dTg5WjYzck8xY2QxNDlpRFlVTDlwOUNUT0IxNTNIN2RnRFlybm9jSHJFblYyWGFmN0hEVU9ya05YX0ZwMDZnWnNzcnk?oc=5",
-   "date": "Fri, 25 Dec 2026 20:02:55 GMT",
-   "vu_le": "2026-12-25T20:10:37.885829+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVV9rSEUyR2ZYdWxWbklNbFE4MklyaGwxN09vWHBJUnd4R29FdHlKTlZaWVBqYzRzMGtOaWd6Umk1bmYxOUQyTGRkc0pncTByWW5zZmNUYVJLSlVab2U2MlJNTG9pcGx2dzV5YUpJSmNZVVhVWUdmcUpEVWpUWEszeXJpaHdCMFFXM3lYcXRwTVNiUGFfb3c?oc=5",
-   "date": "Fri, 25 Dec 2026 15:14:32 GMT",
-   "vu_le": "2026-12-25T20:00:48.424264+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzZWeHRXeVlHdmhxZ3FqTnFacUYySHpmLTJpUG1iVnM5QkhkVGt2RFFLMldmc0FoVm5hLUtKV1dWcE9fZHB1cU5RbXhzQ25GSldTR2FleXp1ZTNNQTkxUktKVUhwUjJJUThsbW1fd3pWYzl4U2EtTFJBRnlKejYwQnc1cUJVbWJ5?oc=5",
-   "date": "Fri, 25 Dec 2026 19:54:20 GMT",
-   "vu_le": "2026-12-25T20:00:48.424264+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic Just Gained 92% in a Month. Aschenbrenner’s Fund Sees Run-Rate Revenue “Plausibly Approaching $1T.” Take Profits, or Buy More? - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUlVqbHZsWkQ1dS1vSkR2V1N5bWtFb2tQMmpBOXRQamt2aUx6a085S3NQMXdZb0NvSllON1Z2YUJaVGFYTnplR0RtZWxTLUFvNVJ1RldseXpyaXczMkJiR0g1UEttMHI2al9UZ1BiZG1Rc0hOVnhTaFB4alNzeFlwamw0UE5FZ3pBb0h6RzFEN3BNY0JKWmlBZ21HOTNlUGtmakN2NXVub25WamJKclVQM3lYWHdVOF9LeTF2YUdxNFBSNFVibU1oTW9mQVg0UWY0eHpVNVVlRm1pX2ZjanQ5SVJkSXRYTWZaV3lKSA?oc=5",
-   "date": "Fri, 25 Dec 2026 19:54:20 GMT",
-   "vu_le": "2026-12-25T20:00:48.424264+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQXFlekd6Qm9abEZ4N21rQ1JfNFhiV09jYzZCYTQ1WVROcXNaZG5QaFRuUGc4cFpKR3Y2ejVzWGZOTXVFT1kyTmpXcHkyOWthQi1oVkVPUjBXWWI1WnE3WW5WaVZzRTMxd0xIZjZmelFQd1Z6SHcxMDNZWFZtQ2lsY2sxN2ItYUpLclBfZmxCakQyM1NrakFtdUwyTUtEd1Y2M1BsNnI4X05CUFE1NWM4Y1JKMDh2dFA0YUNZVGF2WV9nSFJacWN2UzNac0trZFdhMTJyR2NKT2xJMUV2QWc?oc=5",
-   "date": "Fri, 25 Dec 2026 19:52:30 GMT",
-   "vu_le": "2026-12-25T20:00:48.424264+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More? - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUGN2bkxtWGdjbW1Eb1FtZmdJR3N3X2FqRmtvX0JDWWg5WExCQVczS3hiYV94NU9tYmZ6ZFJaOWhzbXZKdVJvcWhfaTNBeFJMSE9kRzFlb0E4cGpJLV9BRHF2OWtfcGxDd3g0SjNKVnVtR2ZPcWFsTkRHeXgyLUliS29GRGk3RFNDcTVmcktMR0h0Zw?oc=5",
-   "date": "Fri, 25 Dec 2026 19:54:20 GMT",
-   "vu_le": "2026-12-25T20:00:48.424264+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR3VrellsNTEwQXkyY0w3Y292UVNrY21rZXdCNmNubXRER1hqVjlWcHBPNDJ2eENCMm1GTkFBQ09ZeUxGRXVDYnRoXzRlY0JTMzNKei1neXVyLW5TVXFSWWNqNFZSb2JPckkwNjJMQjZHb3dpNWVJTDdDWWdDdWdSRldoNjloRWFqR053ME5wMV9ZaVZuZG1iSU5LeVFBRGI2LVhDMnF1WWtic3I4clA2YXlVSDdZZ1JsWnRPSzMyWmpnTmVTaXc?oc=5",
-   "date": "Fri, 25 Dec 2026 19:52:30 GMT",
-   "vu_le": "2026-12-25T20:00:48.424264+00:00"
   }
  ],
  "erreurs": []

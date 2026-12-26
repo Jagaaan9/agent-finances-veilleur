@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46033.71 EUR, jour -1.24 %, mois -16.43 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46049.04 EUR, jour -1.21 %, mois -16.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Bourse : le bilan de la semaine de Noël, CAC 40 +2,79 % et record pour Anthropic - EduBourse
+- [Chine et Asie] Skyrocketing bride prices in China deepen marriage woes for men - The Economic Times
+- [Intelligence artificielle] Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027. - The Motley Fool
+- [Pays émergents] WHO KNEW BEFORE GQG SOLD? - BW Businessworld
+- [Crypto] Bitcoin price in 2027 and how much ground BTC could realistically recover - Crypto News
+- [Crypto] Kalshi Traders See $63,000 as Bitcoin’s Potential December Target - PrimeXBT
+- [Crypto] Ethereum Breaks Pennant Support as BitMine Pauses Buying at 5% of Supply - PrimeXBT
 - [Anthropic] Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail
 - [Chine et Asie] What Moved Markets This Week - Seeking Alpha
 - [Chine et Asie] IPO in HK fuels global push by fast-food chain - chinadailyhk
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Immobilier à Frouzins : prix, loyers et tendances en décembre 2026 - Le Revenu
 - [Banques centrales et taux] Cyberattaque au Japon : 11 000 comptes bancaires potentiellement exposés - Le Revenu
 - [Pays émergents] Calamos Global Dynamic Income Fund Q3 2026 Commentary (CHW) - Seeking Alpha
-- [Pays émergents] India extends order for Tata Power's Mundra plant to run at full capacity until May 2027 - Reuters
-- [Défense, énergie, matières premières] Cut losses, ride winners: Richard Driehaus' timeless stock-picking principles - The Economic Times
-- [Crypto] SOL price on Dec 26, 2026 at 3am EST Crypto Prediction Market - Robinhood
-- [Crypto] Strive CEO says Bitcoin could offer one of history’s best buying opportunities - PrimeXBT
-- [Crypto] Circle’s $100 million Variational deal leads week of about $118 million in crypto funding - PrimeXBT
-- [Anthropic (FR)] Dans 500 études, des chiffres « mesurés » sortiraient d'un ordinateur - Mediaterranee
-- [Petites valeurs en croissance] X Energy (XE) Stock May Look Overvalued Following Fresh SMR Project News - Simply Wall St
