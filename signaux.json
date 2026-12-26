@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T20:40:39.172445+00:00",
+ "mis_a_jour": "2026-12-26T20:50:38.591322+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46184.57,
+   "prix": 46177.65,
    "devise": "EUR",
-   "jour_pct": -0.91,
-   "mois_pct": -16.16,
-   "volume": 53.1023543,
+   "jour_pct": -0.93,
+   "mois_pct": -16.17,
+   "volume": 53.12783007,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTVMRlhvMDVlLU9fSUZKQjZ0Vm15NFd3OUcwZUkxdk85Qnd2ajhkY0JIdjVKX0NmOEFwTVB4UTJabDlYYXRfMUpwa1dMeHFPeWY2dWFBMS11Wkk1TTJwalBlLVMxbGJLRlBOUWljRTE1VW1RZk1mdS0yLWdxNWg5enlCRl8wblc2cnVIVGtMMDNxN2pPemdhM0J3bGpnc3M?oc=5",
+   "date": "Sat, 26 Dec 2026 20:35:02 GMT",
+   "vu_le": "2026-12-26T20:50:38.591322+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Russia’s brokers cut 2027 MOEX targets to about 2,700 after missing 2026 by a third - IntelliNews",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHJfSGhrWUY1X0wzWmNtdms1aHZRWU5xbVBYdE12MUZnSENJU1FSaWVLX2VjMWFVZ3lGMnVtUTVUWm5kb0NzUndfQ2NIdldfUFJSRHNmWlVYR014WjZSdlVWYWlDQW9CTHJOTUZJeV9wY1loVndCYlhGZ1g4RkdRZjBtZlpockM0THdfZ0F4TEFmU3VBYlo5OFNZOHBBZFYtWGRWWDRFLUZsUkxhWVRJ?oc=5",
+   "date": "Sat, 26 Dec 2026 13:08:15 GMT",
+   "vu_le": "2026-12-26T20:50:38.591322+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQdDFwOGxGSXM4eDJ6bExxbmp6b09kbjduNXhRMy13TDc0OGtObS1TUUZxSlQ4ZVFHNzh4NGNVRUxnVWlrdk5XTFlEVDVFYTRGVHlCVmJDYlhxOUtSQ29DVnpVRnB5X0d6XzlPakJmTUNxR0xKT01lYXhuTlZjbklHak8xV3JmaUpvclhjbTJNVWpDZTRWTXFOWHVMZUJuQ05Ibk1MOHVTSFJSbW1xSkFfanU0UzZ2UHdLLWg0dHctenlnX0p5cWN0N0lpV3ZTd1ZxMnpMcWlmLWQ2aFB1OFF3RTBVUkZaMnNFN3BBOEVyVC1DQ2VNOTFoWGtxd0F5bDE2MEhuZ09zZ1kzU0FJODBobF9B?oc=5",
@@ -6411,20 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTlEbVI0Ul83WFhqTW15aF9PYWo0M1FTcEFjN2wzaGhQV2dZMGgxeWdBcTFRTHNMTFdYb3hldmc3NlFyRDNRVDRTTXBMN1hoZVI2MElkOEsyMTNaZlFhVFROUGNjX0tvcVVWMElsbHhUWVc2RWllbmdXQmVId0xublo4T2RtdVhXQ1JtdHlR?oc=5",
    "date": "Sat, 26 Dec 2026 06:07:00 GMT",
    "vu_le": "2026-12-26T07:00:39.423805+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese eatery feeds overseas ambition - China Daily Global Edition",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcldYMGFkb2NnVk41cUd6QzVfelpya2wwUTJwYkIwQlRNS2twd0ZEWmJYQnQ2c2NhZ1VrSVhObjZfZHNGQl9FUlhwUEQyZDE4M3B4LTlQRlM4bFRZMURrMHQ4TVBjbUt5TTN2eGgtdXNiajgtX29wUm5tOEZranVDX0h3?oc=5",
-   "date": "Sat, 26 Dec 2026 00:26:14 GMT",
-   "vu_le": "2026-12-26T06:50:40.243735+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Activist launched a campaign after her friend was jailed in China. Then the online sexual harassment started - Yahoo News New Zealand",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNmF0QVhrNUZZOGlLTkx0T1g0eThLYTctVlJhTElETVFBTTRnZko1dWpfcEU3R01Vdzh6X3ltcUlJa1prVDMzVEN2SkN2TlVfRHAweDF5dWtBNkVxTXlSdXJFTmtEV2JjMkdLa18zVnR4ZlBtekJqM0pVVW9qblg1U2paUnA?oc=5",
-   "date": "Sat, 26 Dec 2026 03:41:00 GMT",
-   "vu_le": "2026-12-26T06:50:40.243735+00:00"
   }
  ],
  "erreurs": []
