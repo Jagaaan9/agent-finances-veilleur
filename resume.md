@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45762.2 EUR, jour -1.82 %, mois -16.92 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45726.92 EUR, jour -1.9 %, mois -16.99 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Futu Futures Daily Report | Trump questions the CHIPS Act, boosting sentiment in U.S. stock index futures; crude oil surges then retreats, with Brent crude falling below $90; watch for the release of the U.S. PCE tonight at 21:30. - 富途牛牛
+- [Chine et Asie] ‘Demon Chef’ Alvin Leung of Bo Innovation’s post-Christmas leftover turkey congee dish - South China Morning Post
+- [Intelligence artificielle] 3 Chinese Tech Stocks Riding Beijing Support for AI Infrastructure - Yahoo Finance
+- [Pays émergents] India data centre growth hinges on compute demand, expansion beyond hubs and infrastructure resilience: CBRE - The Economic Times
+- [Défense, énergie, matières premières] Fermi: Data Center Deals May Still Be Possible (NASDAQ:FRMI) - Seeking Alpha
+- [Défense, énergie, matières premières] Learn Why The Bull Case For L3Harris Technologies (LHX) Could Change Following $6 Billion Radio Contract Extension - Yahoo Finance
+- [Défense, énergie, matières premières] Eastman Chemical: Profit Is Up, But Not From Selling More Chemicals - Hold - Seeking Alpha
 - [Anthropic] Asian stocks surge as Anthropic IPO lifts sentiment ahead of earnings, central banks - DD News
 - [Anthropic] Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out? - Fello AI
 - [Banques centrales et taux] Livret A, LEP, compte à terme… Pourquoi la rémunération de ces trois placements va augmenter en 2027 - Ouest-France
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 25, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Crypto] HYPE price on Dec 25, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - AOL.co.uk
-- [Rachats et fusions] AI video startup Lumina to go public in $500M SPAC merger - Dealroom
-- [Pays émergents] Top ETF Losers: ETFs posting the largest losses today - Yahoo Finance
-- [Crypto] Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’ - Forbes
-- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
-- [Chine et Asie] Japanese Stocks Fall As Tech, AI Stocks Weigh on Investor Sentiment Amid Reports Trump May Sign Legislation to Curb AI Chip Sales to China - www.marketscreener.com
-- [Chine et Asie] China Petroleum & Chemical Corporation (0386.HK) stock price, news, quote and history - Yahoo Finance Australia
-- [Chine et Asie] S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com

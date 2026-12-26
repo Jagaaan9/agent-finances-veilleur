@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T06:20:39.052584+00:00",
+ "mis_a_jour": "2026-12-26T06:30:40.776672+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45762.2,
+   "prix": 45726.92,
    "devise": "EUR",
-   "jour_pct": -1.82,
-   "mois_pct": -16.92,
-   "volume": 27.46876676,
+   "jour_pct": -1.9,
+   "mois_pct": -16.99,
+   "volume": 27.474392,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Futu Futures Daily Report | Trump questions the CHIPS Act, boosting sentiment in U.S. stock index futures; crude oil surges then retreats, with Brent crude falling below $90; watch for the release of the U.S. PCE tonight at 21:30. - 富途牛牛",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQmdVWDl3X3BJOW04U0YwWlZjQnZkRGRBRFo1VzcwLTdlRjVwNXB5M2N6OENrbXFGWkVGTF83ZUd3Qmtlal9vSUJKSHVtWXFKOTJ0NHEwa0d5ajZzTk1PZk5SWGQySEJnMGNvdlBIOVhsSGxJZnA3OU41bDZnb3E2UkFrSjE3bGhKSnFDMGU3MWkyNUJFeWtBQ01hVzBXSXJMam13SkhVb2ZPMDQ?oc=5",
+   "date": "Sat, 26 Dec 2026 05:14:18 GMT",
+   "vu_le": "2026-12-26T06:30:40.776672+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "‘Demon Chef’ Alvin Leung of Bo Innovation’s post-Christmas leftover turkey congee dish - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeVRYc2lVVUotTGI0b1JLNkI0MnZzVnpRZjNUX2puc096UGN4SnhxV290czIxcU1nX2dFTmdDQmNPXzZIMHVLUFZ5azNobTR5ZWZPVWFfYjNxSzcyVnowS01IWUFYVElHQlVyQy1nUVlTbm5RLXhmZm1nMGRYSk5lYjVIOXNXblE5VXU2a1pIRlFEY2lpSmI4U09TeEpObnZUX3lJNjV6czU4V2J1aEVTdy1LeVU1UUlIVzRJV0FNWllTbGJqQ0xZaWVHOHp3TXFrM3Z1bw?oc=5",
+   "date": "Sat, 26 Dec 2026 04:40:10 GMT",
+   "vu_le": "2026-12-26T06:30:40.776672+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "3 Chinese Tech Stocks Riding Beijing Support for AI Infrastructure - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWERUeEhSQURxWHFCTngyaDVuTkJuQWI5U1dQc1ZRVXRzQlJyaGtRWkdxbk5rV1hTSkFxTFQ2bk5sTy1NQjRnYklWVmw0aDhFc0M4a08wbGwtMENiMVpBVDFnOHRodUNPVVEyU0d4UmVDVzZuQ2pYdnlHT1c0ektFRk5YTWw3TjYtMXFBeHdfVF9hNUU?oc=5",
+   "date": "Sat, 26 Dec 2026 03:09:00 GMT",
+   "vu_le": "2026-12-26T06:30:40.776672+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India data centre growth hinges on compute demand, expansion beyond hubs and infrastructure resilience: CBRE - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQemU2aXM5d1czRUl0Z1BrdTNwMHMwV0FWYWdQaG1BZUlTZ003Q21tNWNKUzZDRWJIVnk5QWhsbDNicTViLXRWNjJtRUZ4Vnp1azhxVHpaWDlnb3BSeHp2ZmhCUnNQUWJPem9LSHNFVm1CM2JUNmk1bUhUTXAwWlR3eElLX09wT3g3cDZpZzg4X3FiWHFUTk9YRTRLNkFmTEJGMzFua1EwWVE5X3dUeU5lSTd5bV9BZ1hzVk9xRG94M1l2bjAzUnpIN0tvQVhhRDVZVXVUUmhmV1lIWWdnWkVyeEtUM19zb3BickFsaTdscG9hT3R0a19xX2tLZ2lYSXJvdndUYTRDMXgtb2ZWSkZoTjN3SEFpYlJ2SkE?oc=5",
+   "date": "Sat, 26 Dec 2026 05:58:00 GMT",
+   "vu_le": "2026-12-26T06:30:40.776672+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Fermi: Data Center Deals May Still Be Possible (NASDAQ:FRMI) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWWk0eDJHUVBxZTVVWDUteGhQTk1rZmU0WFFEb3JfRHUyaEJzSVFDZUpwaXZBNXNNRUs2Mmo5R19hY3BPaXpTTHJwMEl3d0czZm1SbFBLZ21kQV8tOUJ0QTJFUURFZEpZSkdVX0lFUTVfMS1kdGpjdmhwalpNSGhwa1A5YThsU1Z2bERZbjNidGszUktFbmJ4c2tfalhWeTQ2M01Qd1hHQTc?oc=5",
+   "date": "Fri, 25 Dec 2026 09:30:58 GMT",
+   "vu_le": "2026-12-26T06:30:40.776672+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Learn Why The Bull Case For L3Harris Technologies (LHX) Could Change Following $6 Billion Radio Contract Extension - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS25YOHZKaHFFWlNzTWJWb0QteldjbHhBbmtxSDktNmdfSDVHalBMQl9jUlFLLXgtY0ZMNFB1MXFMUW1xdV9YeFM4NVlCUDd4QmJrcnI3T09Ba1lvSGJvX0NpX1VNSjhKR1JTZm9RaHhUSFJqbmE4UndTYkVxdXhQUlJnSkcyY2tESXRrRUZXSi1WY3VVc2Z1Ug?oc=5",
+   "date": "Fri, 25 Dec 2026 20:09:26 GMT",
+   "vu_le": "2026-12-26T06:30:40.776672+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Eastman Chemical: Profit Is Up, But Not From Selling More Chemicals - Hold - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUjljYWVMU2pyTjcwN1RIa0E2Y1JCQi1IbFlqVVBtTFdjWjYwN2R2X0w4LVQzOUpWT0J4SmdSRDlieTRYSlhLT3hWUEhtR25PTU9ndERJeWhkX3NJY05zczkxT2R5REdHNEhnTjNVVVY1ZWZmQkswdnplekl5elBmYWc1YTJreVpsRXRGcGFwREdKUkRqZDZxZjZHdkdQd2dxNjBscXc5ZTVuN1lrYjdBVw?oc=5",
+   "date": "Fri, 25 Dec 2026 09:08:29 GMT",
+   "vu_le": "2026-12-26T06:30:40.776672+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Asian stocks surge as Anthropic IPO lifts sentiment ahead of earnings, central banks - DD News",
@@ -6375,55 +6424,6 @@
    "titre": "Taux américains: le risque d’une erreur de la Fed - LesEco.ma",
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYm1wa1dVUTFYRHFReUZSSm1DUWhRdEZkMVdObVNiSGE0OTl3Wi1KTVgwYzA4QXJ2dDc4Vkp1U0c0bFFGcXZRbEp0WXlHc1BRN1hydUdvLVNOSXozenI5Z0FjLUZ5Qmc3VXljZUZvVVBzdGc3QUc3QlZURWJ2SUR0YWZYZ2doTlp5OEVRRg?oc=5",
    "date": "Fri, 25 Dec 2026 15:45:25 GMT",
-   "vu_le": "2026-12-25T16:00:33.442338+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2dGcmNYaWxWTHlobjh2T2RfWUVOa2tXaFY1OVdZYVZsYVNBUW5ib1ZpTGc5WG1sbDRaZVR3TWh0YnVDdl9yM24wQ1hkNGVnMFFlQ0htR3lvZEhGTjFseGlvTjFOUk1hemxEVFlsWlBRc01xbzB2OUhRby1ZLThKRVV0a0VJcFF6a3B2cGdTQ2JHSGV2U0F5RUE3SDlLczk0bWJCRUdTWTIzaVFzRmMzc2czUzFnUFRBTk5GZlZrNmxXQS0xSWc?oc=5",
-   "date": "Fri, 25 Dec 2026 09:42:25 GMT",
-   "vu_le": "2026-12-25T16:00:33.442338+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "I'm Buying This 1 AI Stock in 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORHk3M2k1WkIxV19SY2ZDa051NGJTUEhjbTRiZlFnY0tEdG1FVmNjUjJNMUZiUG9yRy1iSTRUUi1tcHR4WnNvcjZ1Q0FqLVhYc1NvU0ZKcWJZN1BlS3otYmFKU0VvZVM4VTlBdHRROE9mM1AwbEpiZEtUOC1EaWxRZExxSUgzOFp4dW1aOXp5MDUwSWVHV1M2ZnVGV0U3RFdQTGVUMFNiZ0pkci1oUG5MRVp6RHphaWtYU0E?oc=5",
-   "date": "Fri, 25 Dec 2026 15:35:31 GMT",
-   "vu_le": "2026-12-25T16:00:33.442338+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Kakaku.com still backs ¥3,750 offer while weighing higher Bain proposal - Tokyo Brief",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOEtHb0VUZXQzRnNWalVmVnotTzQxdFJTUVNfVzVibjJLaGZUcXlpc0N4OVNYTUdrcjF1ZjNLekFpV296bHd3XzdYN0dNTXJmYVphRGxqYjZXNTVlbDVITWR6aUlrckJBbUJpSjExU3VHbnlvMy13Rmx1bVhUa1ZiTHZVaGRXMlhLZnVQajJZcjdmLTg?oc=5",
-   "date": "Fri, 25 Dec 2026 11:03:44 GMT",
-   "vu_le": "2026-12-25T16:00:33.442338+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "SMBC eyes over 51% stake in Yes Bank, plans Rs 40,000 crore capital infusion - bfsi.economictimes.indiatimes.com",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeWNBa1BGblBfeFlyemdFYzJFbkZFcHlyUUNuN1BkTTE3U19jQkt3Z1dhLVZweU9YUVdHN2hteFBkdzFES0UzUDJGNEVpcVFtR2JCMEJaR1I5dU4yLXB1WnVCWXVCMGxUWmFPVlhsc2FSbEVqRDNBM1JhcTYta1NCa0t3OEtxejFXcUpmeVh3V1NNSDFNNkNGdGtQRFIxTG9QNDg1SG13YTlHdGxWY0RkM3ZibFZMZWlrLWRoUTl2b1kwb0pVZGVsZWRoWG9CeXPSAdQBQVVfeXFMUENaYVJ3bGctT0s3RGJ0cjRNeWc1Sl9mQ2M2Y002d2pnTUtuR2w3amxyNE9PZzQ5YUM1V1ZKX2VSNWI3c21xUVB2UkN5MzFTeS15Q2hwOXZ3eTZiem9tc2EyQU51RHhhbnhuLXRlenRMcC04RUhDbmp1Z3VWbDhib1RtVnE4c1RmUWpDSEpKVk9hTlhFX3dla01fRmxYdXI5S1Z3UHdwVkVPdGQwZGRXUV9OczVFR1dsNXFTSXhaMzh5enVSTWdQbkpFRUs5alFCQ0xoaHo?oc=5",
-   "date": "Fri, 25 Dec 2026 05:28:53 GMT",
-   "vu_le": "2026-12-25T16:00:33.442338+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Darrois: a major French law firm targeted by hackers - FrenchBreaches",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOclZYYUFoODBWWWxXdDk3OXFJZlRPQ2dZa2otQkh2b1VzSVZyalg5Ynk4VndDS0ZhQTlrU0NEVDVzZDNvdmNreTNEM3VFcmd3cUJtSTdnWllIRHpyLXd1S2dLZTBRWUgwN0JyLUVKNG54aWd5MHF6VlU3dnFGYWVyY3ZaZW4wZ1kwTVlZOUNhcTFScW9HUS1TdzdPRVpPdmozSzlscl9GX1RaRDA4LTRjU0hZRzQ?oc=5",
-   "date": "Thu, 24 Dec 2026 17:24:00 GMT",
-   "vu_le": "2026-12-25T16:00:33.442338+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Harbor Emerging Markets Select ETF Q3 2026 Commentary (EMES) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWFqTmh5X01lNVJISjh6YV9peVVTM1RjRXlSdEpHbnpwZkVNb3BXSFktaC1VVjRuR0JWa21nT21IbGY3MGg5aXJTMnpWbjJPRVZnTnVzaFctX180Rmg5ei1VcmUzanVsT0ZGMHFCWHlkbEpIMFlOaFl6MXFFZ0w1cEJNMGJvM21KSWxVeVlPRVFXa09JcVFQVnZR?oc=5",
-   "date": "Fri, 25 Dec 2026 15:50:00 GMT",
-   "vu_le": "2026-12-25T16:00:33.442338+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Prediction: Defense Stocks Like Lockheed Martin, RTX, and Boeing Are Set to Soar in 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVjVZNGhlWk5NbmQ4d1dhUnJqN19CeWs4S0dnaUZIeDlEZVpkLWZhZHFUUzNrTkw5aU5oYVN3ZzBCZ1dNbVpyVjNqd0o2aEhZQWU3a2YtelNQdWc4dkpFOWN5QzRPWElvLVByZlNzV3FXcnBRODFSZEg3LW9Tdm10ZUNfRXZDTlJDT0JMN3l0YUFpcTFZajltWFFrZFgweGN2NkhWTFVpMDNRbVlsOGNfVklvUDJLbHA3NGptY1FKXzJlZlVCSXo2X25GUGtfRkJOcF9YUHUtVUNEb1BIU3FvZ2xZZ1VJa2V4MEc5ZE8tYXVmQkNFMFFB?oc=5",
-   "date": "Thu, 24 Dec 2026 16:01:33 GMT",
    "vu_le": "2026-12-25T16:00:33.442338+00:00"
   }
  ],
