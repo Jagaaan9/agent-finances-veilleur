@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T17:10:38.819833+00:00",
+ "mis_a_jour": "2026-12-26T17:20:38.616472+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46134.3,
+   "prix": 46149.3,
    "devise": "EUR",
-   "jour_pct": -1.02,
-   "mois_pct": -16.25,
-   "volume": 46.79478396,
+   "jour_pct": -0.99,
+   "mois_pct": -16.22,
+   "volume": 46.91763466,
    "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,62 @@
  },
  "actualites": [
   {
+   "sujet": "Rachats et fusions",
+   "titre": "DoorDash Needs $13 Billion in Cash for Instacart. It Has $6 Billion - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaGZWWmZGNVlvckRuLWhNeE9pVUdBZUNGZVlJamp4ZFVqQTBUUXphdEcxVUROWkdlaXE2cWhkSjdtdlBHeGJVWTJneWtTcHZoT08xXzJLc1dzYkNmbkZ2b0VxQTh1My04NVNsNUhRa21FVHFXeHFoZDdmdklTRWVyb3B4dWpRN2NWWlpPN3kzeW1pU2tqdEVnaklqb2g0dUY3ZGh1NkxLc3dHaWQ4SVRmbDdiVDIwRi1od0NCdENVUVVyLUlOcWVzTmlsbTFPTFZ3c25LOGJKekF5RGM?oc=5",
+   "date": "Sat, 26 Dec 2026 16:12:00 GMT",
+   "vu_le": "2026-12-26T17:20:38.616472+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Patriots stock watch: Who’s up, who’s down, and who to watch vs. the Jets - The Boston Globe",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yMHFwV0w2NHZ1SWVKdTNEOUZFQllRNkg5MmZYVjRMT1VFMkdETUhsa3hSdC1vVVVrS1RHempWWmhhYkNPMGRYLW5TRDVJVl9IZFEzdXFGZ2hhb1E4NDZPNzMwQ3lxTF9keXpFaU5WZU5IX3ZCOEpWUXRlRkE?oc=5",
+   "date": "Fri, 25 Dec 2026 22:42:32 GMT",
+   "vu_le": "2026-12-26T17:20:38.616472+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Turkish defense authority shares KAAN fighter program engineering and production gains - ssbulten.com.tr",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcXU1V3FDZ1pKVEdObFRMdWVCLWpDNS10MmNHSGp1MUJ6N0RTc2g2NV8yN1RGMmZXUDFabXpfREtlTktUQThuTWxPZURKeGlOTTFaeG9DY3ljWkZDYmRRUWt1VzdZRWxLT2pVM2dJLXIzcGFVa0lxUE9MblJURDNGOXVnZGtEYzBYNll2TE82dUQ2MDRrNVZrOXh5bURobmdkSFU3Z1hGNlZuN1A3UUlFb3Y3UGE4NE84dXkzckNPVWh2ZXI0eUdpd1hDcHJ6UQ?oc=5",
+   "date": "Sat, 26 Dec 2026 11:44:08 GMT",
+   "vu_le": "2026-12-26T17:20:38.616472+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Archer Aviation (ACHR) Shares Just Moved, What Is Driving Attention Now? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON0VpMzQ0ZnZLcmRuQVNqZDdfWmhKdWllcmRTZGlzbUJoRFFKSWt0Ti1GMUxxSFUxMlRTeFFqY2RhaE1vZ0JSV1JKYnlGTkZPY2ZkM3I2WU16eE5MaUY2ZWxwTzBmR212Q2g4bzhyMHppYkZ0UGpVOW9RRmZ3Yy1qV2llaE1VTDR6U3FxTmpPYXBQMzFXelhKc09odDQ5Nk0tX1gxZ1RoVTRpbTNMbTYxckRwWTVvWHcyZlA3N1Q2eEtCdDZjdnBjR01zd1ZIWllETm8w0gHYAUFVX3lxTFA3aVA0X2VIamRXNUdWdjBHSTc3cXlQbHl2eFc0NEg1WnMyVXBIVTZPalJJY0lCd0hwZjJUTkI2REVKUF9pMHBSUWppY0pfazhaZE9HUGdhYWt5SkNKOWVBQU5GU1d5MTdMVmxKekxZaTZTY0FobFlmRGVVTmlGaGxNSlptT3dxUERpOV9yQjVZQmp5OGV2X2Y2U296QUZmb2ROR1VVN0NtTW9GWXdZZjdCbWJOTGJzMTYzc0tJQVM0RDJTS1FfcGR0NGtuNnZ5WGMwNy1wVkJnTg?oc=5",
+   "date": "Sat, 26 Dec 2026 12:08:43 GMT",
+   "vu_le": "2026-12-26T17:20:38.616472+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Saab AB (publ) (SAAB-B.ST) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Gdm1FSjdDRkFzd09NWE51THRHV3VYZWUzdGpwUnF5Y0RIemRIQTU1NmgxZWxqekdMMlFZazFJTUZfcDNObzAtOXF3WU4xOUtsTkphYU1PLVE?oc=5",
+   "date": "Sat, 26 Dec 2026 03:46:27 GMT",
+   "vu_le": "2026-12-26T17:20:38.616472+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Lockheed Martin (LMT) On New Missile And F35 Deals With Valuation Still In Focus - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHFHaWRiRmttbGRFN2VpMGZCWTFIbENpay1MVUl0VEo2aVk3Ti1NSUJuX2hsRlpQbnF4ZlFxSmhLcWFNaGpUYWZHZGIzekpydDhpd21BT2x3SXNpNUpuSW10c2QwS2U5WHExUVc3QVBBclNUUVlTM0djeC1PUGtrNEVyQVJvN0ZrSURia3BuSVA3em8tMkdhTW91b283bDdBLW5VbVBkbEZBLVlqM2RNcFkxdkVKVkVSTl9keng0dlp5WmJ5S0V0Rl9MZFhIQzlYLWfSAdcBQVVfeXFMTmkzcjNnZXFJbjhsYVF5Tmt0TXY5VDhsVHphRjNDUS1sYlF1Vm1KMVhRekVkYWxyX2FPMU1BYW83YlR1dy1pV3BCNUt5N0JRR1ZxUjRlMjdtNU1IM2tUVmI2R3ZPNE1fbmx2OGljRFMyd3JVbk11Mm9fNjZUZmlXQzZEbjBTWTJIdU93VzVuNnVCTTBKakNmWFBzbWU1eVp6M09EYkxLMTA2REdxZHhJRU83UTN3S1RpaVJCWm1oaHlPU3BNSENkZ2xxb0hkeDgwUFlWbDVtdnc?oc=5",
+   "date": "Sat, 26 Dec 2026 11:09:44 GMT",
+   "vu_le": "2026-12-26T17:20:38.616472+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Trump shares Christmas message on crime, midterm losses - The Hill",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1RnNl9DQkRZeDlCTm9yUkRVWm9ZaDJNUXROeUMxbU8tSEY5NDItdC11Um16ZDBYVFc4TmVQd3ZWTENoQXozMmYyY2RYM1Q2Q2ZsZnhpblN4VzV0RGVLV3p0SDd4SkNKa05Gc0tsX3djVzhOaUNPTi1sa2JuOHNjNXB6MzNQTjJwb0dZ0gGQAUFVX3lxTFB0ZldicEs4XzJndmR3SE5GTkZuSnd6aC10WmVvNnRsYzU3WTFuNkxEc2tXb05PVGhJc2duZ09Mc0dRSm1UWG1xSGZ3cUd1SVFYSjB4OEh5Q0VJeEdpcFZOdTBJRmhiWjRwSHhRTDhfSVVuMWVEY3U5ckNTXzgtdTNKRXpkUnhCUWxEdW9qbURnbA?oc=5",
+   "date": "Fri, 25 Dec 2026 18:11:00 GMT",
+   "vu_le": "2026-12-26T17:20:38.616472+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Lyntris (NYSE:LYNX) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjSTgyQVJpclpNSlRlX2M4c180Z0k0U09ycU5saVVoYk03TmVPYUhyaHFSa2lNWF96NE9nUHJZSE9jYy1WN2dzOFZMUThvVUQxV1gyUk92eG1wemVPQVVhbTNTZWNpQnVuSDhIMEd1VFM?oc=5",
+   "date": "Sat, 26 Dec 2026 01:16:32 GMT",
+   "vu_le": "2026-12-26T17:20:38.616472+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Faces Valuation Concerns as Investors Await Price Drop - Peradaban.id",
    "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GbkZrR0IxNVc5dFpBZ1FsNkpLNkZrZEEzR01fVDFNZzh3RC1tOU1QS2F6WDFLUktYcTQ2TzdEdkZObkNSOHAwQ0wxS1NQcXFrMFptR0pLUmJSWnF2TnBsNGZZUm85OXNtLVE?oc=5",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU2dsdDJRUXBPWlVlZTFfQkN3c195Y0t5TlBzVUNZTThEOUNDRFMwd0lIY0l1eEVCVlpVLW5LM3ZRcDlndlV2czdnVnVzdGRRVU11ZTJZb0xsMXBYdElidE9BX2c2ZEdBU18tOEVPdlBQTllXS1dkbFVucDgySmtiNmRROUNBU3NhUktWNmVvMzIzOFUza1R5bHdjVFFSYVo3V3hJdDdZZXUyaDF1UVZYLWJhU2J6WF9YSWlsRkQ0aDJmV0x3cm0tZmFzTXgyd3dGcWdObllGMDUxSG8yUmdmS0RDbUh0SlRGUnNV?oc=5",
    "date": "Sat, 26 Dec 2026 02:17:00 GMT",
    "vu_le": "2026-12-26T04:00:38.834266+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "US-China trade truce lifts emerging market stocks - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVzJYMURvSVZJWVFBMHVweXBURW5YbC1ycTliSzR4aEROZkpzUVhIS1o0RjFudW9EeEo4WDg3VkVPMGVkUUVMZ19ySHJvQURyeDVQQVlWMlQtWmtOX29mcndpWTdJeGN0emZGYzJSVDc0UDVNdVQyYUowajdZS1NVS0xHWjBsY0lJVm1wUlJMeEdPekt2TXRxS3RxcVg1MVBrYTFHbGdKdG1tMVZ0bk5WR0ZaOW5wNUgtN21fSFR3QWVYNktfVFFQQUxB0gHKAUFVX3lxTFBXMlgxRG9JVklZUUEwdXB5cFRFblhsLXJxOWJLNHhoRE5mSnNRWEhLWjRGMW51b0R4SjhYODdWRU8wZWRRRUxnX3JIcm9BRHJ4NVBBWVYyVC1aa05fb2Zyd2lZN0l4Y3R6ZkZjMlJUNzRQNU11VDJhSjBqN1lLU1VLTEdaMGxjSUlWbXBSUkx4R096S3ZNdHFLdHFxWDUxUGthMUdsZ0p0bW0xVnRuTlZHRlo5bnA1SC03bV9IVHdBZVg2S19UUVBBTEE?oc=5",
-   "date": "Sat, 26 Dec 2026 03:08:00 GMT",
-   "vu_le": "2026-12-26T04:00:38.834266+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "MeitY AI paper silent on liability & weak on enforcement: Experts - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORlNBRTd4UGtPUmwzb0tvbzhkYWNhRndLYXdkeXo3N05BRVpGMXlrdzJkcUpWN3BfMGRoc01rLWVWM3M2cFVuOENWaGU4V0ZzSlpFbnlsazh5UjJZQ0Y3WlpwRmdzeUdPSUNhdEZOYk1NTUVhcXd2cFczX2plLXlSWVIzdUdXN0F0M0hKU0x2Vl9ieTBCaEtwVTlhT1dnOUhzYlBaMUsyYVFjMjJTSENIQzdLUWsydktlMXZ3eEYwLVFEbUstVUlpNy1ZbGhpSjB0YlHSAdcBQVVfeXFMTkgtNDJpU3c0NHkxT1NjQkc1cnhDSm5RSjVIcGdsdFdPUFZhSnZCbTdWQi1jdkxrNVhmLV80eUVGVHBoWmdkajRFcUd5V2tyUDRqSHlkcmJMYUZ2NENZZjF3cTEyTkhSeUpmejN1eWpTTWx5dUhrcllZSk90R0p5bHc3YkhfOG94bllyQ2JsTi1mRGJtNEgzZnNhcHJGNWszbXZUTURGb1pzM2hDRVdja0lzRElFRDA4U3pQNVRZRUdSd2w5b2JmeVNhbXZQbkozNTUzbnJBbEk?oc=5",
-   "date": "Sat, 26 Dec 2026 03:36:09 GMT",
-   "vu_le": "2026-12-26T04:00:38.834266+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le cours de l'action Anthropic atteint un nouveau sommet ; les investisseurs coréens achètent pour 345,9 milliards de wons net - 재경일보",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16dEVWWDdjSm9Pc0JyQUJVcUZ3d1p3R2llY0txOGN5cFYxVFFtMHA3SFlsdzVPRXphS1lhS2x2SlBJMnZseWNDc01IbUVmMzBKUktWd1hPcDZpRVFWb0NkVA?oc=5",
-   "date": "Sat, 26 Dec 2026 02:30:55 GMT",
-   "vu_le": "2026-12-26T03:40:40.921144+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 25, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0daV1dZeXNJVjZqRFVfMy1icC1GWm9JMXlhbnZ6cFpOQVpXQVN2NlZFQURkSEZ0UnRhUEc4QnpHcWtJMGZNWEtEZElpN1MyVTdrTV8zRmFOWjFzR19ZdDV4QjEtSnY5SmxRWjNmWUs4ZXhfcVV5c04zc212UWNzMUNuQUhNY3dOT0ZQOThhaXVCemNwTlBPVno3RENPc255cklzODhJOUI5TmZlaHBKMjNXbVF6Zw?oc=5",
-   "date": "Sat, 26 Dec 2026 02:39:51 GMT",
-   "vu_le": "2026-12-26T03:40:40.921144+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOHdQLTBGdE9BQ0JQaTR6b3dhLXJnY1VWa04zRzNRTXJNSWxjaHlXU1RURERiY09fdFRaSndqQjlKUERhakcyeFBaVEpEck9HNHN3ajBra3NpeXY3cFItYUlFaGNKUGhJWGdsTzQ1OEVvQmVrc3hpQ2VCY29lMFhvSzZreWJwSWZ2UVVVMHJ3eFB2dWZzUHlBOXdnMjdoaWNzQTdLWWlZNWJ5X3pWOXFiTjJzT2o4LXV4NEdYQ1hZQ3RfekctSWc?oc=5",
-   "date": "Fri, 25 Dec 2026 10:40:40 GMT",
-   "vu_le": "2026-12-26T03:30:38.992814+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les cours de l'or ont baissé pour la troisième semaine consécutive. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvMjFjQ3YzZW1KM3pPYk13TkJYamtQOWRoVFVqc29wZTdFSHZtOXd0SmZkYTZYZjhFeXI3cTFpVUhXYjU4R25MY1h5OGg1dGdPYWJENnI2emdkVEs2cHRZY213NGZ0OGN1V2JPNHV3?oc=5",
-   "date": "Sat, 26 Dec 2026 03:21:33 GMT",
-   "vu_le": "2026-12-26T03:30:38.992814+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les cours de l'or SJC restent inchangés, toujours supérieurs d'environ 21 millions de VND/once aux cours mondiaux. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVWg4bGdLbTVZc3dJNm10YXl4N3dCaDZIb3VJbjlsSGdTQ0EyX0xZdlJodkNBNVVlODFtSzlVVW54ajFMemJDeUszWFlZZnA3R01hWHNzcXJjS01zaHJyakF1U3FSejJvZm5fNnBOOUhkN2tkLWtJREd5aVBmRlBPT2IwUGlKdnF0YnZYU012ZnNrTXU5WTQzOWJKSQ?oc=5",
-   "date": "Sat, 26 Dec 2026 03:21:33 GMT",
-   "vu_le": "2026-12-26T03:30:38.992814+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Lloyds (LSE:LLOY) Stock May Be Reasonable As Excess Returns Stand Out - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd1dHZy1UQ3NDdjJCaF9lM2V4a0Y5eG5JdjhLbkMxazdqNzZ6bi1mV3FTSDRuWEM2NnJMSndIUTBPd1N6Y29FclBaX0hOUlgtUnloOEsxLWU5bDI1X0ZhbnBvSFRWVy1ncHo2YWthczVQWjhXNEJTOEJLNVJLd2doeHdtVG14Z0NDcDUtQnhUcVVQaUhLSEZvWjRGdTFUamZRR192RlNKUEVvYmNZa1p0elA3ekVnNFhxa2NVZE96Y0EtTGxZQ2tCRGRncXljRGkyREc3Z3d3SdIB3AFBVV95cUxQNlZEdC0zdmtGRGQ5c3JSZUJ6NHlqWGNNN2RTSlNiN3lGaDRNeG5pNU9xX0NsSTFHNWFlaW8wX1JTWUtzaUNkS192YU5VNkNrU0VyWUxkUy1pWk9mcGRGNDJ5U1JxWlVoR3B0RElUVzd0UFBqbG9LQW5qdHlPUXJHeHFLTEhNZ2FLSXlFRjRtbVlCeXNIVXVKRDc3RC1KVUFJN3N1VjUtX1FsSnB0QVFNSWFTQ2VFakNLV1RwRXhCNU04eUh3LVUtdDFJSnY0aXNFNkVacnRreExSTjlo?oc=5",
-   "date": "Sat, 26 Dec 2026 03:12:45 GMT",
-   "vu_le": "2026-12-26T03:30:38.992814+00:00"
   }
  ],
  "erreurs": []

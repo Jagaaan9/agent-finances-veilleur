@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46134.3 EUR, jour -1.02 %, mois -16.25 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46149.3 EUR, jour -0.99 %, mois -16.22 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] DoorDash Needs $13 Billion in Cash for Instacart. It Has $6 Billion - 24/7 Wall St.
+- [Défense, énergie, matières premières] Patriots stock watch: Who’s up, who’s down, and who to watch vs. the Jets - The Boston Globe
+- [Défense, énergie, matières premières] Turkish defense authority shares KAAN fighter program engineering and production gains - ssbulten.com.tr
+- [Défense, énergie, matières premières] Archer Aviation (ACHR) Shares Just Moved, What Is Driving Attention Now? - Simply Wall St
+- [Défense, énergie, matières premières] Saab AB (publ) (SAAB-B.ST) stock price, news, quote and history - Yahoo Finance Australia
+- [Défense, énergie, matières premières] Lockheed Martin (LMT) On New Missile And F35 Deals With Valuation Still In Focus - Simply Wall St
+- [Défense, énergie, matières premières] Trump shares Christmas message on crime, midterm losses - The Hill
+- [Défense, énergie, matières premières] Lyntris (NYSE:LYNX) - Stock Analysis - Simply Wall St
 - [Anthropic] Anthropic Stock Faces Valuation Concerns as Investors Await Price Drop - Peradaban.id
 - [Intelligence artificielle] How Trump Eased G42’s Access to Nvidia AI Chips After the $500 Million UAE Crypto Deal - fish4news.co.uk
 - [Résultats d'entreprises] Oracle Is Down 38% This Year While Michael Burry Issues a ‘Could Fail’ Warning. What Would It Take to Get ORCL Stock Back to $150? - The Globe and Mail
@@ -450,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Price Prediction: Options Markets Eye $62,000 by June 2027 - CryptoRank
 - [Chine et Asie] Asian shares are mixed after chip stocks sank on Wall Street - 朝日新聞
 - [Pays émergents] Vietnam's single-exchange shake-up leaves most Hanoi stocks in the second tier - IntelliNews Lambda - IntelliNews
-- [Pays émergents] Ukraine's business lending boom fades as 50% bank tax and war risks point to 2027 slowdown - IntelliNews
-- [Pays émergents] Bangladesh sends central bank observers into 15 lenders as bad-loan exit scheme falls flat - IntelliNews Lambda - IntelliNews
-- [Défense, énergie, matières premières] Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did. - The Globe and Mail
-- [Crypto] CC Defies Altcoin Correction While Bitcoin Slides to $49K: Weekend Watch - CryptoRank
-- [Résultats d'entreprises] HP Stock Is Up 7 Straight Days and 23% Above Analysts' Average Target. Time to Take Profits? - 24/7 Wall St.
-- [Petites valeurs en croissance] Occidental Petroleum Stock And 2 US Energy Plays Built For Higher Oil Prices - Simply Wall St
-- [Anthropic] Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail
-- [Anthropic] Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - AOL.co.uk
