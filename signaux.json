@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T07:50:40.242577+00:00",
+ "mis_a_jour": "2026-12-26T08:00:40.594712+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45863.23,
+   "prix": 46011.73,
    "devise": "EUR",
-   "jour_pct": -1.6,
-   "mois_pct": -16.74,
-   "volume": 28.70278771,
-   "volume_relatif": 0.15,
+   "jour_pct": -1.29,
+   "mois_pct": -16.47,
+   "volume": 28.81413639,
+   "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -3626,6 +3626,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Luckin Coffee covers Mong Kok signs after funeral home jibes - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWtvRWVEcDUxRVJpbHowWUxGUlpjbExpeXBoejY1TGZMOTNDRVhPUFJmbXlDN3dGdlo3UVBJc2hNaHJydWxmMXBxYlFSbWpSM2xyOVhPNm5oWTZxREtCSlRsSUYtcEkxZ250MnFQcXlEN21rYUZXanQzN3RTSk1qcXMxSXA5M0ZDa3A2SWVzNHNTT250cmo4Rkl2NDNEMWZP?oc=5",
+   "date": "Sat, 26 Dec 2026 05:22:07 GMT",
+   "vu_le": "2026-12-26T08:00:40.594712+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Imperial Brands board open to £30.2 billion takeover proposal from Altria and Japan Tobacco - CEO Magazyn",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51dWM2OUU2SGFaeFJvYmRwVlBrRzBYa0VSWWVBWlIzM1ZhN0x1Rnp0RXo2TGlrQThsOHNrTjFWWHNKT1k3WlRaeUVuZVFzQ2RmU29SdDgzZG9vTXdCV0xIWlhIZFFNYjl2eE1XMzRTaWRVTXBnSXBtaWJOd2Mydw?oc=5",
+   "date": "Fri, 25 Dec 2026 22:32:45 GMT",
+   "vu_le": "2026-12-26T08:00:40.594712+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Marblegate Buys 27,467 Barrels of Kentucky Owl Whiskey in Bankruptcy Sale - Vinetur",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVM1OXdJa3NseGFLYVV3UFNwYUhLRDh6aUc0NXhqbDVFLVA3cE05bVNVaFcwVEZjQ1FOTUxUVGU4ekhKV0hyem1qbGxRN0pTMlZxOElDa0RjTV93Y1B0RzFIZGFiYUpoWDFvd243Q1dCS2s5QVlQbnFMa0RoTnJ2RlJ4Ym43Rmp3Z2JVOTJ5dVkxN3JUM3JGNkhMajA5ZktYX3hGRkVIZVVFT3dHUmVtcnRDWkZTTEx0ZlBF0gHAAUFVX3lxTE01cjk1RUhnaXNTeU81VTJnWDQyNnE0ZFpyTXg1TVFtLTVCc1oybGs3SE9mMUpmYU1IU1JfeFM3a1NudFAxTmFVY2NmSndieHZ5X1ZYMzRUZ0JWSHRJWWpFa0tUeUszX21vSklSUllqck9zaW5ZTDVRZTVlNjBGYzBzTHRvSUVSaEE0Z0tKTU1IZEpGUk5BakN1cXdDb1lHZE02SjQybzUyTFBYUUd2Tl9OQzVEYWNVekducmRpZk5Vdw?oc=5",
+   "date": "Fri, 25 Dec 2026 14:44:31 GMT",
+   "vu_le": "2026-12-26T08:00:40.594712+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "China's Huayou is ready to pay $322 million for rare earth assets of Andrada Mining - AKM.RU",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFZNNDRYd180SHJVNkFVemc5WVM4WFpjdk5PZ2pWZk5zZU1sU0hhUFhuWUtZWERKM3Q1ZU5LcmxVR0JqUDBhTVJEYjYxdDFqRWJpQk9QekRVVkdTM1otOV9FeE80dzB6ZUs4azlQX2ZiYngxX0NVNjM0MHFiRWpmVXFYbU5LUXhnOXVZc2RHcVY5N3dXN2pBRkhTT0dvajlFeE9xYTZJSkhJUXFHNmE0aw?oc=5",
+   "date": "Fri, 25 Dec 2026 13:21:01 GMT",
+   "vu_le": "2026-12-26T08:00:40.594712+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Deal for J-10CE Fighter Aircrafts: Wings of Sovereignty - Daily Sun",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13VklDX3ZrRUtYYXplQzJaRVhBd3R4VXMzcWhDckdXbWxEaHR1NkdwRmhic2lkQ2pJcElYZkg4bl9jOG8zYkFyWDQ1T1N4eHl2RHc?oc=5",
+   "date": "Fri, 25 Dec 2026 18:00:00 GMT",
+   "vu_le": "2026-12-26T08:00:40.594712+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Glencore keeps Rio Tinto M&A open in aluminium, critical minerals market - AL Circle",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNay0tdmJTakEzSjJudDV5dzYzY0ZFbWVhMjNaZTJWYzRjVE96bk9ZOVRqVGFmUTAyQUYxMGJqNE0tUENnQnltXzRyVGFzOHA4Tm5aRW80cmpqWnhWTmhZUHI3Z1U5b3h3T21SZ05ObWdkV245bmJLM1NQTllxWGpuaG9CUUVYV2lsaG5EWEViUjVKT2I0OTNKSWJiNzZOcG1qMUxkSnl5ZVh3VVdJ?oc=5",
+   "date": "Fri, 25 Dec 2026 09:45:00 GMT",
+   "vu_le": "2026-12-26T08:00:40.594712+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Imperial Brands proposal gains conditional board support as deadline moves - London Daily News",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGpkc0pUV3laalowSkFBWUh1UmZ5dnh6NFdzM1E5ZXZiU0xmNUV1N3hyakluNWVuMC1MWV9PX2N4ZGFadjZTR09kUThqRTdfYk00NTYxekIzNGxKRVNSYkpBQ2hEa1l6OVNOYjVMTExGUlVJdGloNGNQV1dsSUF4U0NsdVBReFVRa1RaWFEwQ0lWYkFtTHpJU1J1R2xydEd1VWxXdVdvVQ?oc=5",
+   "date": "Fri, 25 Dec 2026 09:19:38 GMT",
+   "vu_le": "2026-12-26T08:00:40.594712+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Credo Technology Group Holding (CRDO) Dropped, So What Is Driving Attention Now? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVjdRU3o5U2hxSWFVWVFmT3FISXFuS1ZWSU1yOUdJRl9mZmFYMjJIUTdWNFJOR1JqRzZ5YklpX01kamhWcWY1N18taWc4dFpJOTdod3NfQVJXLWV3SmxHTlFMX2E5UU0yODFIZnhxV2xET2VKQ1RUUXlHakVEX2F0MlFLTnlWSFNpbnE2cF9PTDMyeHJsTW9ad1FNMDlXaDdBZENwbmxuOVpMdkFiV1M4a3MtMjJOdUtGVFlrNmhzWW8xajd3dGNsUTdJTXV6VnpRczhOLUN4NDJRa2ZkTVEyYlhwRzhQTlMyY1R30gHwAUFVX3lxTFBrU3NfNHVJV0ZKRWsxTkJ3SlBPaXhvZkwyNXEwOWZGa0kzeTJhMVhJMWFqTUo4aDhiYTNpSkdsNzNQajNaNVJ5Z1V4ZHlqNlFJSUZhZTBNNllyVXoyQmFUQkZSb18taUtHc3A0MkZDLXhHVFFpUG51LU9KaVFEMjI4a0UyTDRNZ2REU0gzcDZzZ2NFNDVJR0tRdDRFNXNtb1RDcHdpNWRROTRWM0Qtalc0Rm1GNWZIQVNCTXVuZWZKT1dGSUl4VElFWUxfM0pOYVJFTkZic09KdThSZWVNZlgtN3ZKQkNKcHJHdWR6YU5vQg?oc=5",
+   "date": "Sat, 26 Dec 2026 01:08:03 GMT",
+   "vu_le": "2026-12-26T08:00:40.594712+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Toulouse reçoit Toulon au rugby dimanche à 21 h 05 sur Canal+ - Mediaterranee",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWmoxcVp2Z0lMZmVCMzVyOTdsN2xjQUtpcUcycEstaGViQjRGTnVkZEhreFdXd2tVTmp2MDh3b1VUTzducGY4bFlBR2FseFRNa25ienl3WTNBLW5kSzVpbUl6cmpaZHBnOVZ2YW15Ym9uMGJNZnhZdlJudHlxZUJQOVlFOXlaYzRlOXV6NkNSdTlmX29mQnpyX0FtYl9nc2EzTGxlQzZMYm9CNzdwTi1ydjJuYnVuR1dzX2RIcnpiLUpLQkMyaXVaUnVNM09BeTR2OGNzR0Jsd1VJTGRUcUxiU28yVUtrWjQ3SkVJVjZzWHk0THZzQzJJdVhEVTI?oc=5",
    "date": "Fri, 25 Dec 2026 17:09:00 GMT",
    "vu_le": "2026-12-25T17:20:40.127389+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La confrontation technologique entre Washington et Pékin s’intensifie - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWmVwbmx6RWpVUE1hdDZmUHN0Y1J6RFg3VUR6aVFJeVNFWDVBZGI4LVdOMHZacDdYaFVndHBUS3pISV9NLVUwZDRxLXVzbGFmVDAyRndrWnBxdW9jMVc5aWpjcE9PVEtDQmdRMWpleVN0WDVSMEgzRTk2RXRYVDd4TTZMWlI3VGF0Sm9BUFNDWXFtc1RZZGZBb1pQUXZhTGF2UWw3amZDRUNyYjlDRGw3NW13T1piOTV5YTZmNmljNA?oc=5",
-   "date": "Fri, 25 Dec 2026 17:00:00 GMT",
-   "vu_le": "2026-12-25T17:10:39.005707+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips - The New York Times",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXExaHRoc245STdTLUhlZl9HeUZaZXIzY3FUOFFDNnlqUGp3Yktza1NIQVZjY19fZ2RCVUlLVlJ3cWl6RmZucFFycTMtbFI2blVVUW9qSUh5VzUwOFNnTWttLXJ5LTRuYi1lOGQyU2VQc1RzUHZPbm1oZEVfb0FOZjdjSlZXR2pNMG16bG5xOWJWeW5ndzJR?oc=5",
-   "date": "Fri, 25 Dec 2026 05:01:20 GMT",
-   "vu_le": "2026-12-25T17:10:39.005707+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Spanish PE firm Senda launches defence rollup with Aicox stake and €250M fund - Dealroom",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlhDQjQ1a0pSTHpWbkVzTS1iNlM4RVUydXJMTWlxQmxsdW5JRmdzQVpQR2drT1pJVnJieGFDOGR5dGdBUjE3cm5Ga0tFUUppRUVTSk1RV3JxTkdubGdEUXI0VlRDaEpXQkhSMUNrVEZoSnlhUUZ3dVJaV1hjTTFoQXpGaEdoSkdoVWJMbXN1dDBwQzg4Nll4bGk0bTFTR3FFcmdJazVpQjZKZE9rMDA0?oc=5",
-   "date": "Fri, 25 Dec 2026 06:41:40 GMT",
-   "vu_le": "2026-12-25T17:10:39.005707+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Sebi's certification reset gives SIF distribution a boost, enrolments rise - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcUtpbTVlQ0VNZ3hYOXFlZDdXbnRPbVRUQ0g3Q1JvTTcyV0dxM2swMnNxYkFDU0tBMlBHRWF4X1VQYU5ETFhkbTI2TDNab21nMGcyV1U4Y3B0MVRUS2p4dkxnUE5xTEZIN1BEWGhVZHBvbDZHaWlGak0xbzZ6aktwMWJMb3RWZGFtWXROS2NUU2RjNzRVRERqX1ZGQ3lMMVVJUmVFSGpuQkp3ajNCMV91S0JvaldzM1VtWW9aS0xsU25tUGJWOVhSSnNzUXVhSWVzSDF1ZEdpc9IB3AFBVV95cUxNN2FRYXFGWTZLMk01bVQ4WmtBVU8wZW9Na3Y4TVBCXzF1WmgwdURUeExDQnhzSVlSRmVDU3RHOHBMSzFlQmZ0VHNpa29Pc1JqZGgxTUJBTHdYUTlhVk03WnFxR0JNaS0tNkw2M0tGYktHUXhqSU5hSllDMWc3LXR1YTEyaG5UdU9ZTzRLWE41VkROaGJpTDRhSGVLVy1kNkcyc3JsTXhjQ3N5U2pOUHBFZjVxREJTdG81OEJzcm9PNDZhYnJndDhRcXl0TC04VXFDZFRhVW5rYldkRGlv?oc=5",
-   "date": "Fri, 25 Dec 2026 16:42:58 GMT",
-   "vu_le": "2026-12-25T17:10:39.005707+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd0lkdHQ1Y3BzZ2NjOXI2d0o3Nmd2b3FTaWxvS2d2NGlaTGFsQm5mbU42aWJoaFFvOW1HRGptSXE0d3FkMEpoTGhuT3hPMEdERUVVNnI2VjZ5azhJang4OEhOQ1ZzNU9CMm5KRVNleWw4UjdBZXNPZlVGVHBaVkJNMm5rTkI3N2VRZnB6ZzhMVUFNODVqWWVnUkxiQXF1QllCSmxEOA?oc=5",
-   "date": "Fri, 25 Dec 2026 13:55:02 GMT",
-   "vu_le": "2026-12-25T17:00:39.477784+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La pression acheteuse s’intensifie sous la borne haute du triangle - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNWDBidlFKQlBVWjhTbmdEUHJwSnBTdkRURVJwaG83X3dWeFpwbnczbWhza3VDMmRnQ0dCR1RUNEpEaFN5WElMRnpMaDd3N0tuRGpzaFFtc1V4T29EdGp1MGRNb0Z2dFZhYlA2WHRuRVJWbUs2U0xEelRVSFAtNHJoTm1mMll3TVUtV3I4SVBuZDFoWkRhYnhEQ2VmUGxIRURIamFDVnExTGJ6RGU5QVBDRDg4T3VKdE9WTjQtcnQ4bmplSHlPVG5Rc2lZN0Z3NC05cml1Q1hJM25meVZnMUpBc0tKRnpLeGFQMG9uOUJyUlAzRjNkOFVXVmplT29CUXM0ZDVCMHR5bFYtZWdzUlFV?oc=5",
-   "date": "Thu, 24 Dec 2026 20:15:00 GMT",
-   "vu_le": "2026-12-25T17:00:39.477784+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds - Cryptonews.net",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iME5jLWs4dUpYQ3NvcUJVQmJBcnh4SnM3Y2w0MThQeElieW9UUkw3VkxSYmpvNlB1TnJ2RTBpWHA5a2hzdWo5bHJtd3k3SUJSeXFOSVJYd3U?oc=5",
-   "date": "Fri, 25 Dec 2026 16:41:14 GMT",
-   "vu_le": "2026-12-25T17:00:39.477784+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India's premium over emerging-market peers widens despite valuation dip - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQk82c052QldfNHdRVVUyTE1Jd3pySm1pZmNOcl83WnRRRVRnLVJlQkFiMFVielFSWmo3OTd1YzZNd0Zrb1k1UkJQZmlpUzc2YlFlVW9WVjVkTmdZdWtNSUhMVklKMlRCRlZJc1hlQTUwX3dPTnJVSTJ3MXdnckpWNDlCQTlkUmRadjVNejlhaHpIbEFRcHVxcFY2WXQ3X2F6ek52OUhRS1BBTXJiSWhpU1Jrdkxvb2xYV3kta1pUbndTS3JpZFVwb1h0RWttWmh0ZmdGV9IB2gFBVV95cUxPMVB6Uk43bndyRnRqZUZpTVJWUU5rbjBOWktYeWdlckhiR2FhaFVqS1Q3ZENWdFZVM3hybF9JZWdVNUVmZDcycU1mcDRfT09GaHdzVGRORGZ3NURGOTAyb0h1RXpGZEc2dmdZOEtGeWNpNXNTdmZ5b0hQSUJTdnZ5UTdFYXlFUFc1QzRqcEtOemJZcEVfaTdfUVVHdDVRRkloMy1nTk5uaUpVNzRvdnAya2NIam5rZ2xJTGFPcUp5NVpiajdWZ3k1S2pkdmNUdWVabU1rQTlLOS1Hdw?oc=5",
-   "date": "Fri, 25 Dec 2026 16:39:58 GMT",
-   "vu_le": "2026-12-25T17:00:39.477784+00:00"
   }
  ],
  "erreurs": []

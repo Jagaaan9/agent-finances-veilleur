@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45863.23 EUR, jour -1.6 %, mois -16.74 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46011.73 EUR, jour -1.29 %, mois -16.47 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Luckin Coffee covers Mong Kok signs after funeral home jibes - China Labour Bulletin
+- [Rachats et fusions] Imperial Brands board open to £30.2 billion takeover proposal from Altria and Japan Tobacco - CEO Magazyn
+- [Rachats et fusions] Marblegate Buys 27,467 Barrels of Kentucky Owl Whiskey in Bankruptcy Sale - Vinetur
+- [Rachats et fusions] China's Huayou is ready to pay $322 million for rare earth assets of Andrada Mining - AKM.RU
+- [Rachats et fusions] Deal for J-10CE Fighter Aircrafts: Wings of Sovereignty - Daily Sun
+- [Rachats et fusions] Glencore keeps Rio Tinto M&A open in aluminium, critical minerals market - AL Circle
+- [Rachats et fusions] Imperial Brands proposal gains conditional board support as deadline moves - London Daily News
+- [Petites valeurs en croissance] Credo Technology Group Holding (CRDO) Dropped, So What Is Driving Attention Now? - Simply Wall St
 - [Anthropic (FR)] Toulouse reçoit Toulon au rugby dimanche à 21 h 05 sur Canal+ - Mediaterranee
 - [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
 - [Intelligence artificielle] China Threatens Retaliation Over U.S. AI Chip Export Bill - Radio Rebelde -
@@ -450,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Semiconductor stocks lead losses in China as tighter US chip curbs loom - 联合早报
 - [Petites valeurs en croissance] 3 Exchange Stocks Worth Watching As Bond Volatility Lifts Trading Activity - Simply Wall St
 - [Petites valeurs en croissance] Filtronic (AIM:FTC) Stock Looks Above Fair Value After New Contract - Simply Wall St
-- [Défense, énergie, matières premières] Shares fall in Japan and China after US stocks finish a second straight winning week - WGNO
-- [Banques centrales et taux] Trump s’en prend à nouveau à la Fed et juge ses hausses de taux « ridicules » - Cointribune
-- [Chine et Asie] China Targets Taiwan Chip Industry Through Espionage and Smuggling - Peradaban.id
-- [Intelligence artificielle] Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - The Globe and Mail
-- [Petites valeurs en croissance] Xylem (XYL) Stock Could Be 41% Undervalued On Future Cash Flow - Simply Wall St
-- [Petites valeurs en croissance] UiPath (PATH) Faces Fraud Probe And Soft Guidance, Is The Stock 57% Undervalued? - Simply Wall St
-- [Pays émergents] ScanX - Stock Screener & Market Research Platform Built for India - scanx.trade
-- [Banques centrales et taux] 2027: 4 dirigeants « faucons » de la Fed perdent leur vote au FOMC - Bitcoin News
