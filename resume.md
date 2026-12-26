@@ -1,4 +1,4 @@
-PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46129.32 EUR, jour -1.03 %, mois -16.26 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46076.93 EUR, jour -1.15 %, mois -16.35 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Action Anthropic 157 $ : Clôture record avant le déblocage de 303 M d’actions - FinanceFeeds
+- [Intelligence artificielle] Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027. - Nasdaq
 - [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - Yahoo Finance
 - [Anthropic] Artificial Intelligence, Real Consequences - MillenniumPost
 - [Intelligence artificielle] Bayer's CEO on AI: Empowering people, accelerating discovery - Reuters
@@ -456,5 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic Is Now Worth More Than Meta With 15% of Its Revenue - AOL.com
 - [Marchés mondiaux] My Top 4 AI Stocks to Buy Before the 2027 Rally Begins - Yahoo Finance
 - [Banques centrales et taux] Fed : Le marché parie à 85 % sur une nouvelle hausse des taux en janvier - TradingView
-- [Chine et Asie] China Targets Taiwan’s Semiconductor Industry Through Three-Pronged Strategy; Hsinchu Prosecutors Investigate Over 60 Cases in Seven Years Amid Fears of "Copy-Paste" Industrial Espionage - BigGo Finance
-- [Pays émergents] D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India - Livemint
