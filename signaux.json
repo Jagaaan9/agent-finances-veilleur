@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T09:20:39.929802+00:00",
+ "mis_a_jour": "2026-12-26T09:30:40.137567+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45904.69,
+   "prix": 45878.84,
    "devise": "EUR",
-   "jour_pct": -1.52,
-   "mois_pct": -16.67,
-   "volume": 31.01185901,
+   "jour_pct": -1.57,
+   "mois_pct": -16.71,
+   "volume": 31.23263536,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Where Will Anthropic Stock Be in 5 Years? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONWtaUmZhVDRFY1hsb0w5RFJneG9yblVfeEc3dWNoUnRVY3YzRUticUJxb0pfSEdJelY1bTVCdlFDSEI2OXdNZVpfS2RBX21oYUdadmhpb01yT3FfbDNvcjZFTWhhV1l6TW5vMDdBLVJ4YXJGblY3UWFPZG9BVGJETnYySmlkXzZGQXRz?oc=5",
+   "date": "Sat, 26 Dec 2026 09:19:01 GMT",
+   "vu_le": "2026-12-26T09:30:40.137567+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "E.T. et King Kong occuperont les après-midi de vacances sur France 2 - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR0RSTGpFcXk5NVg0OTBqOHFzZWFLWmdnWmFyV1EwN1phcWdJMVZkLU52RXhkd2pxQ3NodklFTEUxOFRNcWdLd3FlWXFTYXk2XzhtOGh2dHBvMTZtbVhQNldBdEQ3VnRuS2RqTWxxRlE1NTJYbnhsTHJLRFpMNHNTMi12R2hyVE4zTDVzbE1JY3hpMWZRNHhVdVk4SGRsTTZqSnN6cWIydDgzWWphRGc?oc=5",
+   "date": "Sat, 26 Dec 2026 09:26:57 GMT",
+   "vu_le": "2026-12-26T09:30:40.137567+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Fervo Energy (FRVO) Stock Looks Overvalued On Its 81% Monthly Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMkdDUGNETXBFY3RYMmgwZFlRc24zS1h1VFFXVm5TZ25ZajR6Qnh2WUxiSW1qUkJ2c0NMclR4NUxGRVlZaDI0am4xejB4MThWZ25BN21NVDVTMXkzN0JKZDJ6Mmt6U2NqNks3R3d1S3dWTDl2MGNXYng5YlZRdnhVOFFNZTMwdGYxckFRclNReWNsa2hIOUtpLWwxdk1RY0JIVzlQQy1tLVFVZnhtSmo3cDhSd1p4MkdURUJjRWVqR09MWjdVTm1rLWxhbETSAdIBQVVfeXFMTk42dW1feWp1di1QcTFmWF80YkpXMksyeTk1YnY4Nng5Sk5xc3EtRGlPVmhjU2U1QU9BMEZhY2FLOGV5WkFIX2JUOVFvTW1PdXp1Q2NyZXZXRmxpeHVNbnRXd19PUlRwT3RFMHppZzVHem02MTFBN3gxTXE4Y0JFdjhxLTRjMDl6WHJPTzloRmZZU3BCbVdyRVJmR1k0LWF1TEFCRjFsU3VPRDdhVFRhRVd5TlBjWUlKNkswdWMxdjdBSG5lZjhsR1ota00zeWRhZWR3?oc=5",
+   "date": "Sat, 26 Dec 2026 09:09:57 GMT",
+   "vu_le": "2026-12-26T09:30:40.137567+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Fabrinet (FN) Stock Still Looks Below Fair Value On Its 194% Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWNnMHZFZnJNeDRfOTlHMmFGdnNsZ1lISmp2NWQ5dlZUQlJmT3dTVklrSXdmQl9kcWp0VnVUTUpTc19KQThiN0VyVG1vMkpLckRVWDJjUTlaT2dTdXJ5RDFaR0dEMkVWd0ZUVWVPSzlKcXZINW5ESWVQZXRGdF92R3hKcWZlcmtfblMzRzdZY3NsdGdZR3VObXpEYzQ1TmQybHQ4UFJtR2hiR25SNWUxLTU4RVpxU1Ftbnlr0gHAAUFVX3lxTE45aXdUWUtRdU16aU9WS1o2ZnlsR21lVUVMdEE1eERqcGZ3bW50ZEw1NmFERldManhkYnl1ZHJUMmlMVnVobHlncG5reWs2M1U1N0ZPVW51Ulh5aGZNWXJRSWx3R2JySU84U2tld25mSFhQSWpMZTRaeTh2d19rRHhNVEJlU19Rc09LSkhlSjgza1JKeFZld1ByTjd6aWYxVWhMTHFZeU5oVTdqSUFReU1Ka09PMWFJaGUwZnBidy0xeA?oc=5",
+   "date": "Sat, 26 Dec 2026 09:09:43 GMT",
+   "vu_le": "2026-12-26T09:30:40.137567+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Saab AB (publ) (SAAB-B.ST) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vT0xuTVZMSjE1bXFLWFY3UzlRdmlLX2E2dDhDUGgxMXpBYWZ1N2IxRThxQnE0Uml3ZlprWWYwZnZ6SWw0ZUROZnlQaEREd1VYV3dVNTdYNFM?oc=5",
+   "date": "Sat, 26 Dec 2026 03:09:14 GMT",
+   "vu_le": "2026-12-26T09:30:40.137567+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Open-Source Community Strikes Back: Chinese AI Firm StartLux Adopts MITNC License, Refuses to Grant Anthropic Rights - BigGo Finance",
@@ -6390,44 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlpkaHViZ3UteEpTRk12aTVkYnRSM0dPMU9rcmtBQk5DOHFpd3gtM3YyMkVQdmFCMC14NVJ5TDRuaEg0eEVYRWFOSTBOQ1Brc1haTXRDWDBlNjBRZHlTNE5DOTkxUWJtWHk5UkhRdGZuQjY3TlppUjVpd1NXT1d6SmpuOVR1RmYwd2NlaHQtWFlKZjFRWHlyLUZ1azExX2h0cl9FNlZQRUtnUXZrLWxkMzNSNmlpNHBzTW91aQ?oc=5",
    "date": "Fri, 25 Dec 2026 13:23:53 GMT",
    "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Christmas holiday: Stock, currency, commodity markets closed today; trading to resume on Dec 28 - IndiaIPO",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOFdjQlZ0bjk0emhzSEtEaFh4aDhPdmR4c2UyRGhhWU55OW95aHp5dGZmVGxteklJMlI1VkNCU3FyakN6bHVUWkk4aWJZMGtGeW1Eam5kdzRJSHk4ZmRzRXJfcHBNa05uczc2aVI5NldiQ3BfQUxXamlWbmhhcGxtWmlGMnV6R21DMUNRTmwtNGM1NzFSYWVCZDJIRUhRX0pfTDNtbGNpaF9RUDVRY2hfd0tOdUdTUVBnNXFqblBuU05HbU5zanc?oc=5",
-   "date": "Fri, 25 Dec 2026 02:32:30 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Ananya Birla-Led Svatantra Microfin Lists at Rs 112 on BSE, NSE: Analyst View & Target Strategy - PUNE PULSE",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmF2OFRwNUh2Njk0ZjlyX2tmSi0yWmdsaFY2OGtvUGJPWlpyNUdZdHJmZHdDaGI4RU91ZE96SkZWQ0FvOEdqR2FKamptYzc4OUtoN3ZTRlJXUEM5UEZSQ3VzU255SkFHRkxiOGNRT0YwSVFlUkhKRUZWcW5mYmhrb19vNUExZnNVNWViNm02SnhOWnFrSmNWMFJmZnJ4a0d2N2JUSmpQd0xLVVFpWnJmWTNkRE9MRmM?oc=5",
-   "date": "Fri, 25 Dec 2026 11:32:55 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India's MSMEs face Rs 29.2 lakh crore credit gap despite growing digital and technological capabilities: SIDBI - https://www.indiagazette.com/",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY2tXdW9BQ2IyNUZXQ2ZCdTBfSDZWejRjeGxvYjhlWmVlNnhHV3hjYmhMdEhoZk9rOTFGbFhEeVRlcU1zWjU2N2c3OGduZDNCQVBvR0JyY0JyR3hwbkZRYURHY0RNbmxIMDVPQzgzUmptRXZhbklKMm4xZUFrczk5LUxWYlBucEh0a1R6M0R1b2paTjlNMWNMdjVZbUlnN0FYNG1acUVEZE1BYjl5ZmI3ODd4aFhiZUlWeFdRZm9RcTYta2h3YURLc1N0Q0pibXNGZTB2aHRrd1JMejlIeXl6dkJ3Ym8?oc=5",
-   "date": "Fri, 25 Dec 2026 09:40:00 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Top 6 Semiconductor Stocks In India To Invest In December 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xOFhuZnFYcWNxdFVkbTdpbDdGSWtwcDVBSTZBbWpFYWdZVHBDVFRXOWtFb25GMnJwUjc3aFN3djc3TWNad190YzctNFpwR2FqMkFaU2F1c1hiZ1piR2h3cUNFNGZMM20xVGtOM3ZqVGVudElTRzM0?oc=5",
-   "date": "Fri, 25 Dec 2026 06:51:07 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "46 Best Stocks Under 100 Rs For December 2026 | Investment Insights - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Rdk9TU0pjbE9PcHN6QWd3Z3VmQjZ5THkyT21nSzgtdmZETDM0d21yMElwcW1GQlRzNUk2ZGRJNkZvZk43VHVXeTIxZVVVbV9VRzg4Nk50bHJ1eUthdDQ1VDd0ajZieGdNMGh4TkVuWFI5RE9tYkE?oc=5",
-   "date": "Fri, 25 Dec 2026 06:51:07 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
   }
  ],
- "erreurs": [
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

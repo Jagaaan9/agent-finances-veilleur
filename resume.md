@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45904.69 EUR, jour -1.52 %, mois -16.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45878.84 EUR, jour -1.57 %, mois -16.71 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Where Will Anthropic Stock Be in 5 Years? - The Motley Fool
+- [Anthropic (FR)] E.T. et King Kong occuperont les après-midi de vacances sur France 2 - Mediaterranee
+- [Petites valeurs en croissance] Fervo Energy (FRVO) Stock Looks Overvalued On Its 81% Monthly Run - Simply Wall St
+- [Petites valeurs en croissance] Fabrinet (FN) Stock Still Looks Below Fair Value On Its 194% Run - Simply Wall St
+- [Défense, énergie, matières premières] Saab AB (publ) (SAAB-B.ST) stock price, news, quote and history - Yahoo Finance UK
 - [Anthropic] Open-Source Community Strikes Back: Chinese AI Firm StartLux Adopts MITNC License, Refuses to Grant Anthropic Rights - BigGo Finance
 - [Anthropic (FR)] La Bourse de Paris a gagné 2,79 % en quatre séances avant Noël - Mediaterranee
 - [Marchés mondiaux] Wall Street Analysts Predict a 25.9% Upside in Barnes & Noble Education (BNED): Here's What You Should Know - Yahoo Finance
@@ -453,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] HANetf ICAV - Future of Defence UCITS ETF - Accumulating (NATP.L) stock price, news, quote and history - Yahoo Finance UK
 - [Chine et Asie] ONDS, KTOS, AVAV, UMAC, RCAT Stocks Rise Overnight: Pete Hegseth Says Pentagon Wants To Move From ‘Years’ To ‘Weeks’ In Drone Procurement - Stocktwits
 - [Chine et Asie] Huawei employee dies in fall; family alleges workplace bullying - China Labour Bulletin
-- [Défense, énergie, matières premières] If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide - WEEX
-- [Crypto] Dogecoin price on Dec 26, 2026 at 12am EST Crypto Prediction Market - Robinhood
-- [Crypto] XRP price at Dec 26, 2026 at 12am EST Crypto Prediction Market - Robinhood
-- [Bourse de Paris et Europe] CAC 40 : Paris recule face aux tensions avec l'Iran - Bourse Direct
-- [Pays émergents] US-China trade truce lifts emerging market stocks - The Economic Times
-
-Sources indisponibles ce passage : 1 (exemple : actu Chine et Asie: HTTP Error 429: Too Many Requests)
