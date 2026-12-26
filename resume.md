@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46220.71 EUR, jour -0.84 %, mois -16.09 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46181.72 EUR, jour -0.92 %, mois -16.16 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com
+- [Banques centrales et taux] Les cours de l'or ont baissé pour la troisième semaine consécutive. - Vietnam.vn
+- [Banques centrales et taux] Les cours de l'or SJC restent inchangés, toujours supérieurs d'environ 21 millions de VND/once aux cours mondiaux. - Vietnam.vn
+- [Petites valeurs en croissance] Lloyds (LSE:LLOY) Stock May Be Reasonable As Excess Returns Stand Out - Simply Wall St
+- [Crypto] Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life - CoinDesk
 - [Pays émergents] US-China trade truce lifts emerging market stocks - The Economic Times
 - [Anthropic] Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com
 - [Crypto] XRP price at Dec 25, 2026 at 11pm EST Crypto Prediction Market - Robinhood
@@ -453,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Trump says he will sign bill curbing China's access to US AI chips - Euronews.com
 - [Intelligence artificielle] 3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report - Yahoo Finance
 - [Pays émergents] Sensex sinks 861 points as hawkish Fed roils global markets - bfsi.economictimes.indiatimes.com
-- [Crypto] Dogecoin price on Dec 25, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily
-- [Intelligence artificielle] Japan’s cabinet approves ¥160 trillion plan for AI, chips and other fields, mostly private money - CASRAI
-- [Petites valeurs en croissance] How Thinkorswim Outages Will Impact Schwab Stock Investors - Simply Wall St
-- [Marchés mondiaux] Anthropic overtakes SpaceX at $2.1 trillion valuation, shares rally 119% from November lows: What's... - Moneycontrol.com
-
-Sources indisponibles ce passage : 1 (exemple : actu Crypto: HTTP Error 429: Too Many Requests)

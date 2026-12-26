@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T03:20:40.500920+00:00",
+ "mis_a_jour": "2026-12-26T03:30:38.992814+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46220.71,
+   "prix": 46181.72,
    "devise": "EUR",
-   "jour_pct": -0.84,
-   "mois_pct": -16.09,
-   "volume": 5.86273529,
+   "jour_pct": -0.92,
+   "mois_pct": -16.16,
+   "volume": 5.8989833,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOHdQLTBGdE9BQ0JQaTR6b3dhLXJnY1VWa04zRzNRTXJNSWxjaHlXU1RURERiY09fdFRaSndqQjlKUERhakcyeFBaVEpEck9HNHN3ajBra3NpeXY3cFItYUlFaGNKUGhJWGdsTzQ1OEVvQmVrc3hpQ2VCY29lMFhvSzZreWJwSWZ2UVVVMHJ3eFB2dWZzUHlBOXdnMjdoaWNzQTdLWWlZNWJ5X3pWOXFiTjJzT2o4LXV4NEdYQ1hZQ3RfekctSWc?oc=5",
+   "date": "Fri, 25 Dec 2026 10:40:40 GMT",
+   "vu_le": "2026-12-26T03:30:38.992814+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les cours de l'or ont baissé pour la troisième semaine consécutive. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvMjFjQ3YzZW1KM3pPYk13TkJYamtQOWRoVFVqc29wZTdFSHZtOXd0SmZkYTZYZjhFeXI3cTFpVUhXYjU4R25MY1h5OGg1dGdPYWJENnI2emdkVEs2cHRZY213NGZ0OGN1V2JPNHV3?oc=5",
+   "date": "Sat, 26 Dec 2026 03:21:33 GMT",
+   "vu_le": "2026-12-26T03:30:38.992814+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les cours de l'or SJC restent inchangés, toujours supérieurs d'environ 21 millions de VND/once aux cours mondiaux. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVWg4bGdLbTVZc3dJNm10YXl4N3dCaDZIb3VJbjlsSGdTQ0EyX0xZdlJodkNBNVVlODFtSzlVVW54ajFMemJDeUszWFlZZnA3R01hWHNzcXJjS01zaHJyakF1U3FSejJvZm5fNnBOOUhkN2tkLWtJREd5aVBmRlBPT2IwUGlKdnF0YnZYU012ZnNrTXU5WTQzOWJKSQ?oc=5",
+   "date": "Sat, 26 Dec 2026 03:21:33 GMT",
+   "vu_le": "2026-12-26T03:30:38.992814+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Lloyds (LSE:LLOY) Stock May Be Reasonable As Excess Returns Stand Out - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd1dHZy1UQ3NDdjJCaF9lM2V4a0Y5eG5JdjhLbkMxazdqNzZ6bi1mV3FTSDRuWEM2NnJMSndIUTBPd1N6Y29FclBaX0hOUlgtUnloOEsxLWU5bDI1X0ZhbnBvSFRWVy1ncHo2YWthczVQWjhXNEJTOEJLNVJLd2doeHdtVG14Z0NDcDUtQnhUcVVQaUhLSEZvWjRGdTFUamZRR192RlNKUEVvYmNZa1p0elA3ekVnNFhxa2NVZE96Y0EtTGxZQ2tCRGRncXljRGkyREc3Z3d3SdIB3AFBVV95cUxQNlZEdC0zdmtGRGQ5c3JSZUJ6NHlqWGNNN2RTSlNiN3lGaDRNeG5pNU9xX0NsSTFHNWFlaW8wX1JTWUtzaUNkS192YU5VNkNrU0VyWUxkUy1pWk9mcGRGNDJ5U1JxWlVoR3B0RElUVzd0UFBqbG9LQW5qdHlPUXJHeHFLTEhNZ2FLSXlFRjRtbVlCeXNIVXVKRDc3RC1KVUFJN3N1VjUtX1FsSnB0QVFNSWFTQ2VFakNLV1RwRXhCNU04eUh3LVUtdDFJSnY0aXNFNkVacnRreExSTjlo?oc=5",
+   "date": "Sat, 26 Dec 2026 03:12:45 GMT",
+   "vu_le": "2026-12-26T03:30:38.992814+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTRtcWhRX2RQelB6ZlVTRDVKcG96S0FBb0hzSXNad001ZlpzWGE3MXc2Y3Y2cGhEZ1Y5MS14WFhDeHZ1N2dZZjhqTjdKQVhZWlNXT0xwN29JZ3hMc0ZVNXc3LVk1RWJ4V3h2d2RyRHpQYWpoa0lFc0RCRU1INzRNWDJFUk92M1NkQXl2NEh4SkxWTzJhOWFucmFhSmtENHZ2RzN4LUJ0LXg2ay1qWUY5NGR0M1N1M1U5OHlSVVdYZE84T2ptTFZKOHJJQWZuRGViOGpZ?oc=5",
+   "date": "Sat, 26 Dec 2026 02:00:00 GMT",
+   "vu_le": "2026-12-26T03:30:38.992814+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "US-China trade truce lifts emerging market stocks - The Economic Times",
@@ -6390,44 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb3lDSTA5RDNBX0JtQ1Azcm5ZczNRazMwOC03TTIyZEpVRjhISkNqbXpLRFU2MlpFS0NMcjNWd3lZYmtwWWVYSmJpN1JhZDhyeWF2NGs3cS1yWlVKWTRxMmtIclVXLWF2UDVoSHRINGtpLVI0bjc4aW9YcVQ5bjB1QjdYM24zdE9lTnlHbnNCdHpkRWlxd1lLUUppdVlTWC01ckxkZS1tNGJvaEJfcFBqZHJOZjhUU2h1b282S1ZLTGs5MmxIcVhVOEw5MkN3d9IB0wFBVV95cUxNNlNySkVlWEl5OHJxa1ljQk5nUTU4QmxuVmNNYjJIZmZuaWtWVGxOU0dqYWJyZjk4ejRxNllCNUxIeHdSUGtWY25DRWcyMS1CME1yUXJVZTRZb2RMRnlCRE0tNXpHd1V0RmFOeUt1UVRoa2RNcHdBV0VySXgwN2YwV3JUTU02Y2Q4WFpJb0d3Q0hYMERpSmF1VlRaX2ZPYmxOdm50T3BUSzBDdmM2VTc4U3RHNW9Pb0lQUHFIRmswN01KQnYtdUphb1JpdmpxTFpIT3pN?oc=5",
    "date": "Fri, 25 Dec 2026 14:09:03 GMT",
    "vu_le": "2026-12-25T14:20:39.767038+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Aegis Critical Energy Defence Corp. (QESS.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fNy01OXZhT2FteHhLWWlCaG44YU9NWXlYcl8zZ3hNXzNJampIYnNBWkhZWDR0OTRuMUdTcnkzQzdxcFl2Z1NFcS1odGdKSGo0Q1pmRzl3?oc=5",
-   "date": "Fri, 25 Dec 2026 04:56:20 GMT",
-   "vu_le": "2026-12-25T14:20:39.767038+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "À Bethléem, Noël retrouve des visiteurs et le patriarche pense à Gaza - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFZ0c192Q1FhTFVEa0d3V1pObXpLMGdFMmVLeU1NZjB5Vk9WalFHMTFIZmhfZ2gxQ2tfOERIdUVXT055ak9lODZiZWJjdW1OcjE5Yi1LQk8ycUlXY2M0WS1oU0ZKM2hEZVVSMEtWTGNnRFBwb1RkQ3lZYUVvUWlwWHNSdE9WQkNTOE92VWM0M1Q3WHlickxCVDNaeVA1RVB6bG96dG9lcXhwaXM?oc=5",
-   "date": "Fri, 25 Dec 2026 08:29:56 GMT",
-   "vu_le": "2026-12-25T14:10:45.394130+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVBhUEQzUExMWjhnR2MzcUpxVGVrcjlkVWZSZ01hUTZHS0FxMF9YeFFKWHhwOGd4Y3FLbVJmRHdRMHBUUEhMcWNQdl9mTXpkcEgtOTJSOEFFVk9WVDAxZHN4aDJ4ZWQ4bGQtR2UySmNKbjFZaVNOTkQ1SmVTTHRTcXI2d0c1RVdEU2J2cy1QVWV5MWJFal85cjFQbnlMWVE1Rl9neWtVSWRyaldYSDBDOFp6aFVabU1ZVEFKS0VrVE41YXo2MzBKZUZvNEtQeFNWUjhr?oc=5",
-   "date": "Fri, 25 Dec 2026 14:00:02 GMT",
-   "vu_le": "2026-12-25T14:10:45.394130+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Masayoshi Son’s $500 billion data center bet tested by unit IPO pause - The Japan Times",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQVRuejB3bzVIZnVjX0kwdzJoTFlERDJ0czk3ZXFGanMyYWpPaG1mOGVCbl8wd1NNcm13NmJWazdrNVRFRXl6akxqa0F4Q0Y1bTlCTzF0bTVyUGg5NXlHcnlnb3daOWNDSGpYNlVXek9tNHJZcllWMEJvUXpKSjR4OU9jN1NwaTBYMUR3bWVmMDc?oc=5",
-   "date": "Fri, 25 Dec 2026 03:59:00 GMT",
-   "vu_le": "2026-12-25T14:10:45.394130+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Daily Voice: Carnelian's Deepak Malik bets on 15% earnings growth in 2027, picks 3 investment themes - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPalI4eE41UDJJQTFBTVUwQ1llRWZxSnUzOTIwRl95NGppd2FzTElCakZjWXc0UVBhTkgzMExMWlZoeklMYThUTG45cVI2aGtLOEw5THkyRWZLUW16WWxsZWJkYnE1R19vZF82WUVOMFo4Q1J1SEZybHV5TVVUNkNfcFQzZ1dxamdWZVNjdWE3V2NSUHYxVTFDb1lQZExmeWdPTHVfSmM4YzNPNXg2V0w4XzNiOHdXRmhkcXBpbC16ZVZZR2tCUVQ5bWhIa1pjbGVyNjB6RVkxVnJhQ3JGQ0N5TlJrYzFEeWZoRVZja3ZZN2lITkNJNUhWdzZn0gH6AUFVX3lxTE9qUjh4TjVQMklBMUFNVTBDWWVFZnFKdTM5MjBGX3k0aml3YXNMSUJqRmNZdzRRUGFOSDMwTExaVmh6SUxhOFRMbjlxUjZoa0s4TDlMeTJFZktRbXpZbGxlYmRicTVHX29kXzZZRU4wWjhDUnVIRnJsdXlNVVQ2Q19wVDNnV3FqZ1ZlU2N1YTdXY1JQdjFVMUNvWVBkTGZ5Z09MdV9KYzhjM081eDZXTDhfM2I4d1dGaGRxcGlsLXplVllHa0JRVDltaEhrWmNsZXI2MHpFWTFWcmFDckZDQ3lOUmtjMUR5ZmhFVmNrdlk3aUhOQ0k1SFZ3Nmc?oc=5",
-   "date": "Fri, 25 Dec 2026 00:26:16 GMT",
-   "vu_le": "2026-12-25T14:10:45.394130+00:00"
   }
  ],
- "erreurs": [
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
