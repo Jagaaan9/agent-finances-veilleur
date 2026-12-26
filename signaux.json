@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T16:40:40.748520+00:00",
+ "mis_a_jour": "2026-12-26T16:50:38.989459+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46061.27,
+   "prix": 46072.73,
    "devise": "EUR",
-   "jour_pct": -1.18,
-   "mois_pct": -16.38,
-   "volume": 46.52668917,
+   "jour_pct": -1.15,
+   "mois_pct": -16.36,
+   "volume": 46.64108805,
    "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic jumps 10% intraday, nearing $2 trillion valuation, MarketWatch reports - Digg",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yWTNLMGpsVjJfVExnOG9ZVDFNSWdBMEYwUmJEZUJLNG8xZFYtU19QZW9waWhtREpXRU5xSzRuYzBNdzQ3WnNvMVJJYnl3ZmcxRXc?oc=5",
+   "date": "Sat, 26 Dec 2026 15:33:38 GMT",
+   "vu_le": "2026-12-26T16:50:38.989459+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdE1aWW5DNEVOa09fN0pTNDJWdy1ZeTJSSVRQcGE2X0dsSXhMclU5WEd1N0x1YXozTHBndUpBLVdSaVk5QjdsdTgyZVZSS0d3VjVaeTRPZVZvSlV3QTZOQ3FwQlB2aExPTTl6U1NhM1BodWFSd3ZNUmZjUlY4MFhaeVo0QVJHOWE4d0Q1b0RlY3pIeTJ5MU5QOHNfUkZFYUozckVmbkU1U2xQN3FQbEZyU0FkVGR0WFBvdW42THc5dkhnajlZcTJ2bW1IWHZGcmtYYkE?oc=5",
+   "date": "Fri, 25 Dec 2026 17:47:00 GMT",
+   "vu_le": "2026-12-26T16:50:38.989459+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Trump's government portfolio set to end 2026 with stakes in 41 companies after 30 additions this year - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMDRpM01jQk9xTU1yOUk4VnBhSmRlMjRpTDU4U2FtUmlnajZHMEFBUUR4Y1cwcjRLaGdNRVFKcERWVjl1VEczVmlXdld3UkQ5RjhueVR6UktndVh6UGZUYXJhM2hINEQtMHpvWUQtcEs4OVBtdmVBbF9fUmcxaDRXeV9SM0kyV20wcUZIUFhYNGJxNGdSSHNPTWxkX2xYcWVaRGVuVjZUNC1CQWlJWWZWNjF1MjRhbFFTemVtSzB2WjMzM01sa2h3T28zTWpGQzd6dEdveGhNVzlMZVFfNmsxTjljRFNpMWlVTnNfNFpB?oc=5",
+   "date": "Sat, 26 Dec 2026 14:00:00 GMT",
+   "vu_le": "2026-12-26T16:50:38.989459+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Analysts See 69% Upside for Coinbase Stock by 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUzFPWnIxSGtYQ2hORWdYNDY3dURhdDBpcXZ6S0UzTFpCZVRDc25Qbm5idHUxSTBJdWlISnZFRW1IWWRMaTA4TWtqYUlOTTJQQk9hNTJFUXZCQUtBQVNxZ2dVYnc0YzN0VXBSbVdscEwtMlZLN05jWFNtQ3hVNVF3N1lPT1Y2MDNVNTdzeTB3ZVlNeVhXd05ZX1g1WnE?oc=5",
+   "date": "Sat, 26 Dec 2026 16:33:41 GMT",
+   "vu_le": "2026-12-26T16:50:38.989459+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Analysts See 69% Upside for Coinbase Stock by 2027 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0hiQ3F2QWpMQ0tlVXVzcUNiSzY5YjZNXzJvaWpEazNqM1BteVZGRllZNnBWT3hXR2xpOHcwVkdfcDJVSmhlUWtndFp4MkhOU3czVy1kM0NQLXZaa1JrT1NJM3pmMld6X3A2NWtCRGV3ellmX0tVUDhIT2lVZ1BYMWpIOEY5ZDBzSVAyaWV5cHIydU5udzBiVQ?oc=5",
+   "date": "Sat, 26 Dec 2026 16:33:00 GMT",
+   "vu_le": "2026-12-26T16:50:38.989459+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTTNfT2Q2V2NRWmdrUFk5Z1owOFp1bW1XYldjOUpjM0FIMUN6NUJ5bUh0UzN4eGotVEkzV2lacXFjMWY5Qm8zeEp3QW1zQkpaYk8wdUZHS0dpYmtGM05FRTdxSTJtU2VCY3BfRHozYjdPWWVYeGRVWU03NGFMRjY0T2hfdUFEdWpqNDM4WXQ0R1hBRnF4NndxcHh2OFNUMm1qbGxDa2dad2U1Sk0wUVJZUTY3TFNtUnJuU3NmelpFdkJsb3B4Y3dfYQ?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA3RlpwVmEwTFIyQTZ6ZlVWQVJ2QjdmVUl5R0hkMGo3eS1QcUdaemVaYlQ4T1o2RzYyc1RNbDlWVnZtYkst?oc=5",
    "date": "Sat, 26 Dec 2026 02:26:23 GMT",
    "vu_le": "2026-12-26T02:30:40.020761+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Événements technologiques clés en 2026 - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zZmdGU2FIY1psbkR5a3JHME1aczM3RmRfb1dFcFZIdnMtdGtYS0Qtb0phTG9zYi1DSkdvMGdKbXBwUjhBZ1E3cEhHanFGSF9QQllkRHNuMkQxc19MQ2M5dEkxT0dGNVhzZHZZM0hwNW41dktDTHZOZi0wSmU?oc=5",
-   "date": "Sat, 26 Dec 2026 01:06:08 GMT",
-   "vu_le": "2026-12-26T02:30:40.020761+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOVnNQMnF3OXdGUi02cEthcGU2b0ZFaHRDcU00RjcyMWNnaEJGU1VhdWVaSTJyVUpwOE9HY1hwbTlzdUF1eFBtc1ZBTGFEcW12NnVvaHpCbno1WWh3NzRVUm9Nakd6X3NpMXpoWVVjZ01TbUE1WkJzeTVfVWdIZDgyRTBXLU9kVWVjR21Tb2RlSDd6Nk5YLUIxdE5FcmFkQ1ByUzJpd1Z4QjJVQmNFalVjUkVSWGQ0bUtDVllWa3dhdThTVC1aeTZmMnp5WkZNdEZic3NEVmM4YnZfZE05QkFSRGlWM0hNVHRoMTJCTF9nVlV2QmlqUHBZT3hUeWFCeDJmMUczc1FiMNIBjAJBVV95cUxOY2tNeVhWX1AxZkhwZmNLeVA0NlJycmswTk1EYjdZSnVLWUJoVnFncXZRQjJzLUxPOGFPQ3ZEUnJ1Q1I0Zmg4eDI1eHRaalBtcGwtMkExMVRCN2NJWlNSMnR4d29TalpMSEVtU1Rvd1h4NWxtdlo2S293TnZBTmp2THdaNHc5LVFlVFV2VlRWM0lRdWxvandGRUJtSWRzODc2cDd5bmJ1QmxlN0QzRjNxY3d4NzdMSU0yQmpCQ1pxOFh2M0ZOVEpZY2xYSEg0TUFuSnNsVjJpeXhPUmZBN3BHNks0N2tYMVhPRkdKTkszUmcxa2NycG1NTWYxUnB5V242bnhnSmV2bWNiVkVp?oc=5",
-   "date": "Sat, 26 Dec 2026 01:59:53 GMT",
-   "vu_le": "2026-12-26T02:30:40.020761+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Rio Tinto Group (LSE:RIO) Re Enters 2027 Deal Talk As M&A Speculation Returns - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMEdlVk16WHVIeEhldG9wd3N3YzBaajd2Q1BqZGwxdm0tY1hIS1JmUW82eGdQSGtGX0NsVFdBQmExT2lEZXNmbDdKUU14Ty1rcTI0X0YzSlFMWGFubHlZT2tIZU9yREZoNlRKQjRYR3ZSdm5BQ204T3hGLWpNY2VQRmxCTUxBYThEUzBDMl80R3U2Q3o2ZEhvc0ZpWGhERDFpcnNoYmFqV0NWMXAtVDEyYk5rOWVQX000TDBoYXBEZVluQVZ5X1NETDVDbFlaRjc0c3JRbdIB2gFBVV95cUxOekpNUTBfbDlnblgxV3lUZlM0akxCSUZJSkpqUVFOaHZEV25aUzVuQkhSR2x0WUhTelBTRHRrLTFnbURSaHFHVDlfR19EQ0h4V2VWMzhaWUZMcGJ6TFJoUVpXMEhsdE8yZXpLal8xU1BpM3RUd2szX2NjTHJPdzdyMG1XaHFRUGMwaXJiNlFqQzdvWTEzb3FaUU1mM29OTUNJYTNwbl9HWDdZdDhyTE5sN2hYcU5lcVRKUGxiakxBd1Z3YURxZElHX3RvRTFwQWc3b0VBalY3cVltUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 02:10:49 GMT",
-   "vu_le": "2026-12-26T02:30:40.020761+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 25, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOS1sU1k2MXZKQ3dtc2ZQWGV2NG1ibEdqS1RGVlRtMWlsTEp1S3lQeFlVb25QNkxXOFJ0VmpfTTdVNGtlb3JqWXlUT1dDUzJ3ZUVqQVdUM3lTcy1LazRYaUxaMmg1ekgzXzZjOXZRR3JlS3VvV1F5YndJT1pHR0NMMVVVZVNhakhpTXdPNVpVeGhMdDFpWndGTHJjeVlnd2s3MURNVUh5NTdNMW1NVDlF?oc=5",
-   "date": "Sat, 26 Dec 2026 01:03:43 GMT",
-   "vu_le": "2026-12-26T02:30:40.020761+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Rockets To All-Time High Amid Bullish Coverage And Claude Release - Forbes Middle East",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjVRa1JldmdZUnE3VDFzdXZqdFExYWE4Q0llS0NBcnBhV25wR3pMc3Y2NThMMGpQQkRQdWpiVzVlYWlubTRQTndVVWFNc0VNSl9zWnhrU1RHNVdERzk0N2NEQWdoNDFYNlJYbnNRZ0VxOVZkMm95SUROMVBPMS1vNlI1TEwwS3FOZmUwMEZjdTNCOXVubnRTTVdLMG12eUVsMEJRUmdXSDFSa1NUOTk1LU01MWlXSGdsMmE5U3NGZw?oc=5",
-   "date": "Fri, 25 Dec 2026 08:41:24 GMT",
-   "vu_le": "2026-12-26T02:20:38.803063+00:00"
   }
  ],
  "erreurs": []

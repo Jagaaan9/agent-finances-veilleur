@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46061.27 EUR, jour -1.18 %, mois -16.38 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46072.73 EUR, jour -1.15 %, mois -16.36 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic jumps 10% intraday, nearing $2 trillion valuation, MarketWatch reports - Digg
+- [Marchés mondiaux] Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More - 24/7 Wall St.
+- [Défense, énergie, matières premières] Trump's government portfolio set to end 2026 with stakes in 41 companies after 30 additions this year - Yahoo Finance
+- [Crypto] Analysts See 69% Upside for Coinbase Stock by 2027 - Yahoo Finance
+- [Crypto] Analysts See 69% Upside for Coinbase Stock by 2027 - 24/7 Wall St.
 - [Anthropic (FR)] Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com
 - [Marchés mondiaux] S&P 500 posts best four-day rally since April 2025 - The Edge Malaysia
 - [Banques centrales et taux] Le rendement du Trésor à 10 ans franchit les 5%, en passe d'afficher sa plus forte hausse annuelle depuis 2022 - CEO Economy
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Bourse : le bilan de la semaine de Noël, CAC 40 +2,79 % et record pour Anthropic - EduBourse
 - [Chine et Asie] Skyrocketing bride prices in China deepen marriage woes for men - The Economic Times
 - [Intelligence artificielle] Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027. - The Motley Fool
-- [Pays émergents] WHO KNEW BEFORE GQG SOLD? - BW Businessworld
-- [Crypto] Bitcoin price in 2027 and how much ground BTC could realistically recover - Crypto News
-- [Crypto] Kalshi Traders See $63,000 as Bitcoin’s Potential December Target - PrimeXBT
-- [Crypto] Ethereum Breaks Pennant Support as BitMine Pauses Buying at 5% of Supply - PrimeXBT
-- [Anthropic] Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail
