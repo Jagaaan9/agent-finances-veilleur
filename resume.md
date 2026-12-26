@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45725.73 EUR, jour -1.9 %, mois -16.99 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45862.3 EUR, jour -1.61 %, mois -16.74 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] ZEC Surges 15% to Lead Crypto as Santa Rally Sparks Short Squeeze; Anthropic Tops $160 to Hit Record High - TradingKey
+- [Anthropic] Ant Group's DreamTamer Lifts Action-Conditioned World Model Recall From 72.7% to 90.6% on RoboArena - AI Weekly
+- [Intelligence artificielle] Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail
+- [Pays émergents] FRDM: A Better Way To Invest In Emerging Markets (BATS:FRDM) - Seeking Alpha
 - [Marchés mondiaux] CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead? - Yahoo Finance
 - [Banques centrales et taux] Semaine à venir 25-29 janv. 2027 : Fed, PIB US, ASML en 48 h - Admirals
 - [Chine et Asie] ‘Demon Chef’ Alvin Leung of Bo Innovation’s post-Christmas leftover turkey congee dish - South China Morning Post
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Proche d’une réactivation haussière - Bourse Direct
 - [Résultats d'entreprises] HP Stock Is Up 7 Straight Days and 23% Above Analysts' Average Target. Time to Take Profits? - 24/7 Wall St.
 - [Résultats d'entreprises] Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - AOL.com
-- [Résultats d'entreprises] Stocktwits Zero To Sixty: Rivian Raises Delivery Guidance On R2 Demand, Tesla Expands Robotaxi Fleet, And Ford Advances Low-Cost EV Plans - Stocktwits
-- [Anthropic] Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com
-- [Anthropic] Anthropic Just Gained 92% in a Month. Aschenbrenner’s Fund Sees Run-Rate Revenue “Plausibly Approaching $1T.” Take Profits, or Buy More? - TIKR.com
-- [Chine et Asie] JPMorgan Research: US-China Chip Rules Tighten, Trade Agreements Weaken; Short-Term Truce Expected Extended, but Supply… - 深潮TechFlow

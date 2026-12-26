@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T04:50:39.680177+00:00",
+ "mis_a_jour": "2026-12-26T05:00:39.657582+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45725.73,
+   "prix": 45862.3,
    "devise": "EUR",
-   "jour_pct": -1.9,
-   "mois_pct": -16.99,
-   "volume": 26.0802917,
+   "jour_pct": -1.61,
+   "mois_pct": -16.74,
+   "volume": 26.14060463,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "ZEC Surges 15% to Lead Crypto as Santa Rally Sparks Short Squeeze; Anthropic Tops $160 to Hit Record High - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVWFHbWZoM2ZnU3RNYnpqTzhheFNiYUFBa19kMUowZm5ZRGt1ZHlBcFVWamktWkVscFk3YzdCb04zS3hVVHVjMEZUUU84cnZ6VmFTRnFrMGVHaUFCNFdUb3lzN1ZDNkxWMlRXZDh2U3pqa0xMVGpHWkpZNnVHdFZ1U0hlYlcwdml3OEhXT2c4UHZpLXlVWjBsUzBtR1hKZk5FY0J0NkZJcndZZ3cwSE54dTdIdDhYNzZOR21nQUJDYndQVl9wNnQtaGpn?oc=5",
+   "date": "Fri, 25 Dec 2026 08:31:11 GMT",
+   "vu_le": "2026-12-26T05:00:39.657582+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Ant Group's DreamTamer Lifts Action-Conditioned World Model Recall From 72.7% to 90.6% on RoboArena - AI Weekly",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTjUxNWVlNG56NDE0aWdIbG40cy1FYzFSazRtRm80cnliWS0xV3JmVVNuTndQZ0c0WE1KV1I3MlFpVHVYOGxEZU5kSWVNbVZVOUItbjBYZ1RpR05HaWlRTWpqNzluZ2JOSzFib3pJZGVuUTFKZWVhTno2cUJidmdxZlpIN3BKSU9IemZRbWNJTDJqRng3NjFOZ3A4MGZUY2R3enIyYjcwNA?oc=5",
+   "date": "Fri, 25 Dec 2026 06:29:03 GMT",
+   "vu_le": "2026-12-26T05:00:39.657582+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWmhpdmZrUlB2dWdmUEZBSWRfOGlSV0pabC1KdmR0cG5udGUtbUxmUzVlN0RtN3RoWTVJZDJXTWo3a2NyVVBxOWpndm1pVW1aaXUxZTdWRGpXYjhPek5aYkJndUJEajdiakVYanZyc0s5SmUyRjZDcE1Cd1dBd3BIXzVGaVhjb01tZmp1bjd4RGlkckdzaGwyMkJIYmpNNzRNRHFOdDA1SUFBMktleDhNM2JoTVI3bXZfbkVKVzljelFwRUFzVVdDdzdoZllPUkJ4bFFGSVI0YjVtM0NoREtlQkcyWmpKRFY0aUwtUmI0VzFubVVRd09lZm1HQjBHNktmZTNvYklGYUMtandZ?oc=5",
+   "date": "Sat, 26 Dec 2026 03:56:15 GMT",
+   "vu_le": "2026-12-26T05:00:39.657582+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "FRDM: A Better Way To Invest In Emerging Markets (BATS:FRDM) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeXN3SjlRcmVPTExqRGdmbTZOQkE4c05LTUl6ZFlMaUFSRTQxTDFhTlJfQWROeE1SNDlCalpQdkVGNEFPaElxS3VrSkM5Z1lRZVJCVmF4QTI5QnZXV2UwTTI4dGE2ejVVV25mLWpqdk1QWEhFRTVBanhOQVRJUFpOU0szV0lTeU1TOXB6TENyNEZJdw?oc=5",
+   "date": "Sat, 26 Dec 2026 04:44:58 GMT",
+   "vu_le": "2026-12-26T05:00:39.657582+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdUpBV1VjSHdRY1hrR1QzanMtNTdBN1JiWHJoaXkwVGg4c0lPYUM4TU11Z083Vk15V1dGcmh3VVFOS1pzbUVvRnM5MWtzSWJTSjRQMlBtTkxOd3BYQTBESGM5dnBEZHJzR0lMdThoUWU0SUtfSFNxVmV4WU1jNTl0Zk9VZ3ZMa3g4RHdmNVJtV3gycW41LWU2SXp0NVVLV2c?oc=5",
@@ -6396,34 +6424,6 @@
    "titre": "Ouzbékistan : le président annonce des privatisations bancaires et des introductions en Bourse en 2027 - Le Revenu",
    "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSXE1ZTYwRlR6M2xjdTU2NXMwVEZYQ1NsdjByaDJJdFYwSFBWWVBWMWhGZWJReXlvNkoyUlA4Rzc0WVBBNWMzYmNqdFIzUjFZTUtTeklwQ2ZxWDlYOWgzdmRJQlFYMjMwZVZTYkpGZ2NKQUR3NEFjSHduNF9ZLVhOMG0zanlsRGNlS2drVjBCcy1saW9IYXlVR0RSTHpzbWdxeDJoMExjRzhtMmRuU2p3UVExLUZTNGtZbEtoV2h1Q3hsNmZpYnFmOTJaX3pGYzFvc2gzdlp4NkU4ZTIwdkJUR1BISXYzbUto?oc=5",
    "date": "Fri, 25 Dec 2026 13:31:00 GMT",
-   "vu_le": "2026-12-25T15:00:41.913664+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "États-Unis : Meta, Google, OpenAI et SpaceX sous pression sur la protection des lanceurs d’alerte - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSGljR19VRmV0NXZrSW9CQTdxM01lSTA1V25lQ1Y4VUJYN1k1R2RUOW5hRWl3MDg1THpCYXdrVTY4ODBoc21DTUJPSXE5dklCWmFYRVdYTV9RbVFleS0xOS0tZEsxU3E2T3poTDNvc3Fmd1RVNXZyX1RQNFRBbDJGMkZTT0d0aDZYTVEyaTRRa3dMVjUxazhKcWN0SThleDFLeHdsSWphZ2Z2NGlBdDI3dm53QTQwZi1XVldyMDRuWFFuMVdYTk1fRDVrNFhTdXcyd0J3LVYyaERUWlBpVWRN?oc=5",
-   "date": "Fri, 25 Dec 2026 12:00:00 GMT",
-   "vu_le": "2026-12-25T15:00:41.913664+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Altria - Japan Tobacco : 38,5 milliards de dollars pour racheter Imperial Brands - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMi1aOEZ5Ml9ZZVpUYjBfUEprdjFraGhEdVZhME5BUzBXRHFWbTdDR0Rqb2tScmN3REdIVkNVRDNucnI1bzQ1Q05tbHZhSUFiQTYxOTdvMWttdnlqLWtwX0k3VXRuWm5VUHdlTEh4Q0Y1M3hGNFlTRzViNEp6cTVvR0NCMEs0UlpvUDJvSUtDNEI5ay11MC1VblU5TFQwT3NJRjBtRi0zY1BYR2tPWXN2V0VhVnZESWE1VWdOaDJEQ3NYUjBPUHpyUg?oc=5",
-   "date": "Fri, 25 Dec 2026 13:00:00 GMT",
-   "vu_le": "2026-12-25T15:00:41.913664+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Automobile : Nissan se rapproche de ses rivaux japonais pour fuir la concurrence chinoise - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOX2V0bVhSYjJGRkxRQjRCUUFGSUJvZU5XS01FR0FxTDh5Z2o0MzUyRThEUUl5bDBaVk1sV1ZMckVxWkV1VGozNUhSUmNPYTRGVXB0TDdFdFRDc1ZKalIweml3cmxNMkFjaGxaSm1EX0QtVDBsSmZGdWVVLUl3bEZGY3pmNDBpYzFkTWdncjJkS1k4QVVYeGlpSm45WVJpY2tDdDFsX0NWUTNxN0FTVFdvNGRzY0hOSG53UmZNM2lCaXJkVFNtdkFFQ2NxTFFGczhLeFBNU1A3d19weEg3NDl3?oc=5",
-   "date": "Fri, 25 Dec 2026 14:42:00 GMT",
-   "vu_le": "2026-12-25T15:00:41.913664+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "STMicroelectronics termine l’année en tête du CAC 40, + 89 % en 2026 ! - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN0RwTjFRMDV4V24wN3ItRmhkWGY0UjB5ZVVScWtuT0FpWTJHZE8wcHJBMjdGNWM4aVFyck1sRUNWaXBpa1Iwc1NLNXFNbW1zaHNodWhZc1dfZDlGUy10Wnh6YXBUQWt0MFVlV29PdElOaGZrdGpnazN2dmlZVmYzTEtSc1UyUWRpQmgyWVVBWjNCWWpiSzd0Vk45QzlLbXI2S3ZUaFhRQWJ4ZGZQYndRUDd0MzBjOEllM2VyNDZoNA?oc=5",
-   "date": "Fri, 25 Dec 2026 08:55:00 GMT",
    "vu_le": "2026-12-25T15:00:41.913664+00:00"
   }
  ],
