@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46220.78 EUR, jour -0.84 %, mois -16.09 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46143.57 EUR, jour -1.0 %, mois -16.23 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Défense, énergie, matières premières] Saab AB (publ) (SAAB-B.ST) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Défense, énergie, matières premières] Why USA Rare Earth Stock Surged 19.7% This Week - The Globe and Mail
+- [Crypto] XRP price at Dec 26, 2026 at 4pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 26, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com
 - [Rachats et fusions] GoPro: New Nasdaq Notice and Serious Doubts About the Company's Future - PTTL.gr
 - [Rachats et fusions] Hyderabad tussle: IPL and PSL owners battle to acquire Melbourne Renegades - CricTracker
@@ -454,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Linea Price Today | LINEA to USD Live Price & Chart - Bitcoin.com
 - [Crypto] Crypto of Thrones (cot.gg) price today, COT to USD live price, marketcap and chart - CoinMarketCap
 - [Crypto] Teller price today, DEBIT to USD live price, marketcap and chart - CoinMarketCap
-- [Anthropic] A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - Yahoo Finance
-- [Anthropic (FR)] L’économie de l’IA : levées, introductions en Bourse et risque de bulle - BlogNT
-- [Défense, énergie, matières premières] Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did. - Nasdaq
-- [Crypto] United States dollar - Internet Computer (USD - ICP) price chart - Business Insider
-
-Sources indisponibles ce passage : 14 (exemple : actu Anthropic: HTTP Error 503: Service Unavailable)

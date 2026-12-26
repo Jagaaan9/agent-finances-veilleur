@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T20:00:57.020578+00:00",
+ "mis_a_jour": "2026-12-26T20:10:38.646032+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46220.78,
+   "prix": 46143.57,
    "devise": "EUR",
-   "jour_pct": -0.84,
-   "mois_pct": -16.09,
-   "volume": 52.84841148,
+   "jour_pct": -1.0,
+   "mois_pct": -16.23,
+   "volume": 53.0019265,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Saab AB (publ) (SAAB-B.ST) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Qc253bVRQWGVxU2NBN1MtRnQ2aHhSOWRYSW5TTUJOWjJ0N0RZWTFWNmRFcG1SaXMwU3o1N0VIMkdIU2J3V2hHaF85MUdvRlhwSHVlSWlybzg?oc=5",
+   "date": "Sat, 26 Dec 2026 13:33:43 GMT",
+   "vu_le": "2026-12-26T20:10:38.646032+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why USA Rare Earth Stock Surged 19.7% This Week - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV3lHV3Vrc2RPYk0tSEdaUmRZaE9NUFB5cGE0WDFUZ19pQ0VTdlpMRzRhQlE3S3NaYUhtNHRaUVQ4anB1Qm5ab3BkRTdYNmV2WjR4QzlweUUwbDE2TjVvN3dUVUNnSDJTbjBoSGZZZ3RmZ2tuR2lfUE1pTmtVRVV3UmlzaWZCaVVEM2Z2Q3pNWmZFTzN4Qy01amNnMXdZYXY1ZGZjbTRJVWFzaGh4YTB4ZU5xbzNRNFl0c3hpY2ZiSktXS05uUWVyZWRESXRYQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 19:28:56 GMT",
+   "vu_le": "2026-12-26T20:10:38.646032+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 26, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTZpRkxCWHZSQnZ5ZXd3VjBCNjFaZlhHRm1jNzRhdF9WZ2RxOGt2cFY4Wms2VDhUNTVTOVpEeW1OeFM2c1dqMXdaRG8xZXFtOUEwZUpmdGdxMHNldENVUkNVV1Fhb0gtcFpJRFZKZkFnZjR3S182WloyeklXeFZrUzA2ZElISVVUNmhPeXdWMnh6aWUyVkpoY0lCVk9xWHYya3ZRSVBSNlliYXpGN2c?oc=5",
+   "date": "Sat, 26 Dec 2026 20:05:00 GMT",
+   "vu_le": "2026-12-26T20:10:38.646032+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 26, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNakFDaGZ1czlfWnpLOEp4SzVzVlNxYlo3RlJBaHd1c045T3ZpaG0yc1VONnZGX3B5c2oyVi1NSWRnWmVUSC1NYUNjWHpUMkNzWE9VQ1BhX0RyT2NOMlZlbThyckZHa3NEWkY4emNNWEVFLWJxams3S1JMUGdtMWhrYW1qRW5yTkZ3SERaSFl2eWgzNGFWbHRGejdmSGVmLVBOSkdYUEVYb2dpUHo3anNF?oc=5",
+   "date": "Sat, 26 Dec 2026 20:07:01 GMT",
+   "vu_le": "2026-12-26T20:10:38.646032+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPam1NMXJJRk5FanpZbTlzakNnZ3RncEJHejU2NTRGcm1lRkpLSjBHMkF4OW8zaTVxWk10Tm51Y3NXSUxMNTU5VXNRZlZCQWdnR1FSLUFYaUdmNW9EaUVkUmZpci1hZjVHSFlxOEdUS2VMTkRpT2JyQ2hPNWVXVzlTMk05UkRveVlKS3FtRjdhX3ZmdjhpUThwZ2M1OVNpbC1UMnh0WGhON2FqbXM5LXhyOTFidThLSHhzU2NqNDRfVWJRN3R6?oc=5",
@@ -6397,50 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDOTIyU1lXSE9mNHVFNWJ6QnJFMWwwV3lxa1VlcUxaUHdVTF80MnBRcl84YmlDMnM5WTZKaE1XU0FYTTA?oc=5",
    "date": "Sat, 26 Dec 2026 05:31:54 GMT",
    "vu_le": "2026-12-26T06:20:39.052584+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Livret A, LEP, compte à terme… Pourquoi la rémunération de ces trois placements va augmenter en 2027 - Ouest-France",
-   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOaC1FQm1yakk1a2RmT3VkaWVfc2RvNllRRUhNaDA3Q1hfWGZRQ2J2T0ZVN3h2MF9rTmtsRk1lOU5KS3dhaDhSUmtrbXhkdmVaMHhxLUhkWjZvM2t3eDU3b1VvcHd1T0x4amRpRmdtemFiRkprc3BvRktVSTZISlVQUzRaMlBqQ1hyTmV1VzZ0eDdLOTdQUk9MOTZEYkdzUnM3VGlXd29hUjlfc1hfMUgtanAyRVlSalhYZmkwdDBuaVdlX0MxaG9pa1VCVDh6dmtfcjBjUUpKZUxSUHRETUloSUEzSlMxYURXWkQtSEI3Q29IUExaVkcxX1RHZ0FfSlBUVlotQjNEeXJ0NE0?oc=5",
-   "date": "Sat, 26 Dec 2026 06:15:20 GMT",
-   "vu_le": "2026-12-26T06:20:39.052584+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "AIRBUS Cours Action AIR, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84SlphRllEQkxmMkZGLUlPN01neURBczhoN29RNzBuTDhjVHNzT2N0bTlVUlRsdjJmT213R0RnTks4X3Z0dlNEcVh1VXNxZ0hiWnc?oc=5",
-   "date": "Sat, 26 Dec 2026 00:00:51 GMT",
-   "vu_le": "2026-12-26T06:10:40.028514+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 26, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2RhY1V3cmNsUHUyWkpiRWJMM3ZqMjhXNDhuMzJGS1FMbU5TdjlXRzRvenpMRlZSUE9YR1ZvMHphN2RfUU5QYlMzUmdqTi05RDZrWjdEeUpSZnJ5eDVGeFRSWlNmbUc0bGdqM0gySnIwQW5fUm1ZRGJkUHVFN3BCY1g4NkFfcWlUTUpnQjBDZWdwZjd0N1pnTFlCMTR4VEhLQ0lzMEtnZ2RLdGNhaVE?oc=5",
-   "date": "Sat, 26 Dec 2026 06:06:22 GMT",
-   "vu_le": "2026-12-26T06:10:40.028514+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "DRDO conducts successful deep-dive trials of underwater autopilot vehicle HEAUV in Arabian Sea - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNR2ozN21BRnNMSWpacXFLV2ZpOVd0dXF4ZWFnV3RGTktkRXN3WG5oSk9jZTFSb05GY1BEaWtyWUFjOHl4aG51XzhyU1F2Z3ZoUjVDSkp3R2tWUFZqUzJYQ2F5ZG5oSkhBZzlaUXFwUGUtajR1aFdTOWxBZTdJdmhqeE5nNzR2NkkteVhHdkxOYnlUSlVpNThUQi1JQWQ0Q0d2U1FzUU0zTHU2NXRiQ0czZEFsT0pEeTJDOEtQUk1NVnQ0YktydmF3MzlDU2Z4T2tBQnNoV3JiNjExUUpmZEhyZmNYMEZmYXYwVVZqR3V6Y0LSAfYBQVVfeXFMUENyWGw1UWozblgyOFFVUnBiV1ZOQXFGMlVMTkJxdGZRdjE1cklwdTlLVGlGX212cXZ6WkZBTHNnVG5pZFk5VmdxVENkWEV3c19JRGZqbmNwUk9lSk9ILXZ1QWtQRk15MV9INUVESml0WWJmTVYwQWhKZDZneUUyeFRKZ25JS2hRME1UclNmRnoxdHM0djlFbUlMeUFKQWtLcEE2alZQOFNjYmlTdkZtcFR4UTI2NVJUaW05QTVZUXFQWlMtM1FkWk5rUndHRzJ3NmtRU2VDN3lxWW05VjNWRTgtVEpWM0RLZl91TXNrYjNER2p0TVN3?oc=5",
-   "date": "Sat, 26 Dec 2026 05:03:45 GMT",
-   "vu_le": "2026-12-26T06:00:40.741885+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }
