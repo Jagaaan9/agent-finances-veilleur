@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45950.52 EUR, jour -1.42 %, mois -16.58 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45887.74 EUR, jour -1.55 %, mois -16.7 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Market Cap Tops $2 Trillion After IPO: What Lessons for OpenAI? - NewsBreak: Local News & Alerts
+- [Marchés mondiaux] Santa Claus Rally As 2026 Comes To A Close - Seeking Alpha
+- [Petites valeurs en croissance] Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds - Yahoo Finance
+- [Petites valeurs en croissance] Northern Small Cap Index Fund Q3 2026 Commentary (NSIDX) - Seeking Alpha
+- [Petites valeurs en croissance] ClearBridge Small Cap Fund Q3 2026 Commentary (LMASX) - Seeking Alpha
+- [Crypto] Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Yahoo Finance
+- [Crypto] How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price? - Yahoo Finance
 - [Marchés mondiaux] Rolls Royce Stock Gains for Sixth Session, Up 15.88% in a Month - JournalArta
 - [Marchés mondiaux] Wall Street Faces Rising Risks From Debt and Inflation in 2027 - BeritaJejaring.co.id
 - [Marchés mondiaux] M&G Extends Rally to Six Sessions, but Thin Volume Limits Conviction - JournalArta
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Huawei employee in China, 22, found dead after alleged workplace bullying - Mothership
 - [Intelligence artificielle] The Calculator Company Is Beating Every Magnificent Seven Stock in 2026 - 24/7 Wall St.
 - [Rachats et fusions] Last-mile delivery company UniUni placed into receivership after stranding packages over holidays - BetaKit
-- [Crypto] Mid-sized Bitcoin whales are about 2% from breaking even after BTC misses $50,000 close - PrimeXBT
-- [Anthropic] Anthropic Stock Doubles After IPO as Insider Gains 89 Percent - cwibc.co.id
-- [Marchés mondiaux] Top 5 IPOs Globally In 2026 - Forbes Middle East
-- [Marchés mondiaux] S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus - Stocktwits
-- [Marchés mondiaux] Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15. - Yahoo Finance
-- [Bourse de Paris et Europe] TP ICAP Midcap à l'achat sur Stef malgré une consommation en berne - Bourse Direct
-- [Chine et Asie] Best Hong Kong Stock Brokers 2026: Webull, IBKR - Longbridge

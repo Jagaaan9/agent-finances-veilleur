@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T22:20:40.038780+00:00",
+ "mis_a_jour": "2026-12-26T22:30:37.477563+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45950.52,
+   "prix": 45887.74,
    "devise": "EUR",
-   "jour_pct": -1.42,
-   "mois_pct": -16.58,
-   "volume": 55.87242439,
+   "jour_pct": -1.55,
+   "mois_pct": -16.7,
+   "volume": 56.2710868,
    "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Market Cap Tops $2 Trillion After IPO: What Lessons for OpenAI? - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHRlYjc2YzhBQ3R3YVpRX0FxaFBNVXpndEJSMC1HS3pIamM0SkVKTGxTTXVoekJSLWtFU0RibE82TjIxemVEVlVFb281U1lKUlFuajZzRGtiNzNIQ2pYRHJFYlNrT0VBNUdJVXBTdEd3XzdRalZiZGNRVjRKSDFTUmZlNElDTXk2R2paUnpRTHczUW0wdS1SYktjeEZrTFBmUXRQWHhXaUxkVDJoTG56YmZqZXRubzhKQjh3MkpER3N4ZU1yX2VXdjZNZw?oc=5",
+   "date": "Sat, 26 Dec 2026 22:00:26 GMT",
+   "vu_le": "2026-12-26T22:30:37.477563+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Santa Claus Rally As 2026 Comes To A Close - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWTNmMS1QdEZWZExURG1IOE1OdVh3dS1BOWZwdUU3dk95bEx1dE1Mb2pSYmZuQWJ6N21UbkhteFBvZ0Fvc2tESE9lQ01LcXM5UUh6WWFRcGVxSHhTY2I2OVlOcVFCYTJCS0N3dzV3SG9zZnNzOG93X0dDYlUzaEFScnJ0eXFYcXZC?oc=5",
+   "date": "Sat, 26 Dec 2026 03:55:00 GMT",
+   "vu_le": "2026-12-26T22:30:37.477563+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1Z2ODk0dE1FWFN3R1VrOWpOYjFNbS1FSWh3ZmxoSV9QOTZNNU5iV3dHd2E4azNMcDk1YVMzMS1EZUJUNXE2emNZbjdsRWVsY1VCeUM5aHBScGoyU2tCYUdSRk9zY19GUlQxSHA5Q1VZV0taR2NUOVFMVlBURHJ2OTJhZ3A2MklvTFdFeU52aWxja3JNVVA1dV82WXQ?oc=5",
+   "date": "Sat, 26 Dec 2026 21:30:21 GMT",
+   "vu_le": "2026-12-26T22:30:37.477563+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Northern Small Cap Index Fund Q3 2026 Commentary (NSIDX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMzJqV2ktaXQwNnJRYmtyZWFMZ19nLVJVTDVhcWRTZXlVTl96Z1BBaTVkb3V5bVBhY0d5NVVVU1Q0NUZZTmNTN2MxdWw2aVcxVEk2alBZWFM0RThvcTF3NUpBb3J1dHNnRnd2T1lmZWNYU3hFalZWRlBiTUQ3a0VMNEpUSlVwbnpLenpBZlpkMlhrYmc?oc=5",
+   "date": "Sat, 26 Dec 2026 15:30:00 GMT",
+   "vu_le": "2026-12-26T22:30:37.477563+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "ClearBridge Small Cap Fund Q3 2026 Commentary (LMASX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXJFR0tnSTBjRkpuWHptVjI5SmZodTFteXlhekVCV3AwdktjN3g4QTZ2dEdlaFZTR1ZwbUpfb0pLdVFxTi1oQ1pZb2VNbVYwcVdxSFNIRmxLZ1dOMGRCbGt1emhLeXBwbHlreVBYTWktOTVLdGVhSXEwRXlacER2OUpIY3BMaUZ5R3RQRklzRQ?oc=5",
+   "date": "Sat, 26 Dec 2026 16:00:00 GMT",
+   "vu_le": "2026-12-26T22:30:37.477563+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzVvX0luOUl3QlBZVnBzazhPUWVRMDUyRTN0anFLYzBnX1RjQzZaWVN2Q1RfM0pHWjBnQmtTZFBUU1Btci1aS2c2ZXFmejlvb0xadTYzcm05TXhqd3ZMc1ZpUzRkSy12NF9aQW5yRmpWSGM3UVh2TFNpUWhJR1NOTktIX2tmb0xiWHhNb295dzktMDF5YVE?oc=5",
+   "date": "Sat, 26 Dec 2026 22:16:03 GMT",
+   "vu_le": "2026-12-26T22:30:37.477563+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdnNZSHdGMnV5TEx3M2xhSDNEYXcxSkRMZXNyZ21Eai04UGdBSWpwRThnWVBRdTJhWkNfT3h2c0NiODN3aDM4NHJVLXJRd3h4UXVvUURlak41Nl9NWC1hQWx0eG9HYmNOTWNodmptTEM2Mld0cGRjSGNBbHlNemFWZVE2ZlBvczdaNk1zLWloVUZZaXNWT19RRWJsUGMxMG9C?oc=5",
+   "date": "Sat, 26 Dec 2026 16:03:43 GMT",
+   "vu_le": "2026-12-26T22:30:37.477563+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Rolls Royce Stock Gains for Sixth Session, Up 15.88% in a Month - JournalArta",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVFR6cHRfWGIycEZEVmtrNEFBSjJJR3ZySHRrdnl6ZTUwZTJSUERsZmhZWkZZSmJDNGlOdEE2OEFfV2QwSUROY0RYYWdpT21nQlp3T3VvVmdlUjVBVnlxLXpzRTNTeExQNlFReExUcC11TWp4ZmZ2NWh3Z0lxaFp4X19DWnNVQnhNUmdlVU40NjNrdGRpQzVjTjJTNzZkWlB2QnRtMVc5OE9vMks0Nk0xdnRaQUM?oc=5",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQjVhQnpKMW5KdGtwMkRZbTZQVTVoQ2JIVHFDLU16cl9GaWhNVFhOTXo0bkRobm1ybndsZHNhVXBBMURNdU84TWxIQm92YWZBVVo1OGhlNmZVeWNzVUFEZVhqYVlBTG1PRnk1dFFXcU1NalNYMVZMa29qY01CTlE5YUNxSU9qclB0aUhHcnFkcmgyWUtDakF6cTB1cE9ObUxQMlIyZ3ZfWFRCc0ctREc4U0ZqblkzMUQtNHFKMzQxZnFfMlg0QVlGVndoblI2alFVVmd5Qg?oc=5",
    "date": "Fri, 25 Dec 2026 15:31:27 GMT",
    "vu_le": "2026-12-26T08:30:40.055484+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNanE1RGZMYzZZV1JfT0trazRwZWpTLTlOQmdtTlhWVjl4aUJPTnNEanpyQ0ZYZUxIc2R5Q1NqeUotYWRuN1F0azMtWlBQOUFCTm5hWVJ1dVRadVFqd01MaXRGakQwcU1TZzFvTjdNTVNNU3JwMFp1elNDcmxTYXJuX3dmanBzenVUNWNYbTFTMFVuX09ZZkNGQTFDY0VsRDA?oc=5",
-   "date": "Sat, 26 Dec 2026 08:06:30 GMT",
-   "vu_le": "2026-12-26T08:20:44.091291+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "La nouvelle formule de Nagui a réuni 1,8 million de téléspectateurs - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmdwcTV0bDJTTEZIdnFiWmt1aUJrTjdVMlE5RXY5YkFKTEJYNlF6UVZ2VlhBZXYwWGQwcFZYS3B6OGU3LW04dXZfM3VKZkRNbXh5SGt0Y0ZvRm8wNHhWMFVNemlKZl92VS0xMHNqVDRzWHR6Ym5NYVZ5OFdZUGxMSkREZllxaHl6di1ETFBmQkxLWW9OdFJPME5LbU9ybGY4ZE5VOEFrNkcwSW8?oc=5",
-   "date": "Sat, 26 Dec 2026 07:13:10 GMT",
-   "vu_le": "2026-12-26T08:10:39.088291+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Immobilier américain : les ventes s’effondrent face aux taux élevés - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSkYzY21Xcm81aUVnc3JMenBVV3hoeDREcF95RnNTcV9rbTE2azZxSE9pQmhMQVJDTjNTb19FUzAxZzhJejNMX1hRcXk3NFRHaUlJNzMzQVhfN3E5YTA0NTIyRklRb2p4WWxiTzhyR1N2Q0QwNkVUMzV4VkhZcTd6WExBTi0tc2lJNTlFNThrT0NHOURqNkxZVXNsZ3pXakRZMFBIWmFiRXRKVlVNcDF4bkg5dlByb2hGLU83YjIybE10Z2EyRllaUF9rNlhILXlVb0xNVjRIVzdlOTFlRmZObTd3?oc=5",
-   "date": "Sat, 26 Dec 2026 08:00:00 GMT",
-   "vu_le": "2026-12-26T08:10:39.088291+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNZ0NyMzQyOGZwNG0tUlBzMk91U1pKMmtsUHY5RGNDcEZsSUUybnM0OFRpY1VSb1JCMWhzZUxsNTlkQndBYW1HTG1DRHFRMEZual8yTm5raEZfc3dQTWdfT01UQ3U0dzdZMDZjeXNpSE1fdVoySDVvODh5VWtkOFZ3U2Nva192LTVCNTJMV1NhUm5OMXBjdVNzallWeDRDMmcyWFkxdkNldVZZbTFaRS1uY3FZSml0S1pGLWRlZzdhN3ljYVAwSTlmZTktRHJyN0hsa1NBaUpEWXZiMTQzTnJObGVsT0wtVDVvM1gzU1JQcFJLdDRUbGt4LS1vVDJhVlF0MzRrYTRLcEJVbV84NDJUbFJoQ1Y4YmRZX0libHdrMGx2c2E0Uk1Hb1hxd056ZEE2Q3c?oc=5",
-   "date": "Sat, 26 Dec 2026 07:30:28 GMT",
-   "vu_le": "2026-12-26T08:10:39.088291+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "North Korean Hackers Reportedly Used Four AI Platforms in Crypto Theft Campaign - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3BvZ1Bnc1ZRcWFSbWNZSVdZWG9zMGdGRUMtN3I4TmkwUFZFNElrXzJMQ2ZETW9yZE56TlJjODlSMlFFeUc1YUc2eEtmNHZvRkdiV1Utem5fSEtLUkdfMGNDUm9LcExDcnAzX2VOb1IxTktWMlJ2djBfZzZ1clRycVVtU3FpSlE1MVBkeHNJaHdvcU5jcU8tNWFHZ3BUREJhZm1VSUlLTHU2Zw?oc=5",
-   "date": "Sat, 26 Dec 2026 08:01:46 GMT",
-   "vu_le": "2026-12-26T08:10:39.088291+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Luckin Coffee covers Mong Kok signs after funeral home jibes - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWtvRWVEcDUxRVJpbHowWUxGUlpjbExpeXBoejY1TGZMOTNDRVhPUFJmbXlDN3dGdlo3UVBJc2hNaHJydWxmMXBxYlFSbWpSM2xyOVhPNm5oWTZxREtCSlRsSUYtcEkxZ250MnFQcXlEN21rYUZXanQzN3RTSk1qcXMxSXA5M0ZDa3A2SWVzNHNTT250cmo4Rkl2NDNEMWZP?oc=5",
-   "date": "Sat, 26 Dec 2026 05:22:07 GMT",
-   "vu_le": "2026-12-26T08:00:40.594712+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Imperial Brands board open to £30.2 billion takeover proposal from Altria and Japan Tobacco - CEO Magazyn",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51dWM2OUU2SGFaeFJvYmRwVlBrRzBYa0VSWWVBWlIzM1ZhN0x1Rnp0RXo2TGlrQThsOHNrTjFWWHNKT1k3WlRaeUVuZVFzQ2RmU29SdDgzZG9vTXdCV0xIWlhIZFFNYjl2eE1XMzRTaWRVTXBnSXBtaWJOd2Mydw?oc=5",
-   "date": "Fri, 25 Dec 2026 22:32:45 GMT",
-   "vu_le": "2026-12-26T08:00:40.594712+00:00"
   }
  ],
  "erreurs": []
