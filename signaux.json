@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T19:40:41.668678+00:00",
+ "mis_a_jour": "2026-12-26T19:50:40.474417+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46185.04,
+   "prix": 46207.66,
    "devise": "EUR",
-   "jour_pct": -0.91,
-   "mois_pct": -16.16,
-   "volume": 52.43947856,
+   "jour_pct": -0.87,
+   "mois_pct": -16.12,
+   "volume": 52.66242678,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPam1NMXJJRk5FanpZbTlzakNnZ3RncEJHejU2NTRGcm1lRkpLSjBHMkF4OW8zaTVxWk10Tm51Y3NXSUxMNTU5VXNRZlZCQWdnR1FSLUFYaUdmNW9EaUVkUmZpci1hZjVHSFlxOEdUS2VMTkRpT2JyQ2hPNWVXVzlTMk05UkRveVlKS3FtRjdhX3ZmdjhpUThwZ2M1OVNpbC1UMnh0WGhON2FqbXM5LXhyOTFidThLSHhzU2NqNDRfVWJRN3R6?oc=5",
+   "date": "Sat, 26 Dec 2026 19:41:15 GMT",
+   "vu_le": "2026-12-26T19:50:40.474417+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "GoPro: New Nasdaq Notice and Serious Doubts About the Company's Future - PTTL.gr",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2QUVzN2JtVUVocHpQM3BnbmpIRXJMbkJYNG81NjVsOEdJOFYtUzJCQUZmZGFmZ0EwNVRwR2hoSE5jbEhwRUFTb2FWMFB0a0ZwS2ZpemJRVGk2cENscW81di13U1VmMURYRWg3MVdBSFhJU2tycFpxUA?oc=5",
+   "date": "Sat, 26 Dec 2026 16:07:30 GMT",
+   "vu_le": "2026-12-26T19:50:40.474417+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Hyderabad tussle: IPL and PSL owners battle to acquire Melbourne Renegades - CricTracker",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOanA4Tm43MGFWOHZlek41WXVzS0VLckVDMndzZS1TMkVUM2w2WURDXzlUb0NYbGtiTS1vbWhGVDhURlJQQUo0ZnMyRjluZGJmcXdSekdrVFd1b3ZKYVpMTm85Q1NwV0R5ZDJaQ3FsZV9zLW1uLWlIc2lwX2k5blJnSHU3d1hEaXd5VXJkYXcyWmp1NTNFeXNDU19GbTFOSDA2OTlkUldkMVFXUG9Ba09jV0pHZ0xtQdIBvgFBVV95cUxQRlNheWo2eVJmbGZyc293X0tDSERXLWQweFlZZ1BNYWxLZEFjYWpqRWNaaVJwNVhOaFd3cFU0dF90dHNvNW1QbkthNk5oOG8wNDctdWZmLTVPS2pKTXhIT0xFblhuQWhab1FpeDN4dzFWUUJFNEtqNDM4c2wtcjZBdE9HQjRaSHhYX01ObC11Z1BtdlJEM1VYakJFYWR4dmZlWFVHaDgyZmJoVEJqaWlGdWNyRU1oMWduTWU1SlpB?oc=5",
+   "date": "Sat, 26 Dec 2026 16:50:00 GMT",
+   "vu_le": "2026-12-26T19:50:40.474417+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "InDrive Group Acquires Majority Stake in Krave, CCP Grants Approval - TechJuice",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0hVelJEMWphTmhYNFlsZEotVGlmQjFkNElYb3dFbWtFZDlvMl80NUwxVkJCSzd6ZVE1RjNQaWcxOTNsRF9MUGNPTkY4MUN3RzlBamZfS1RwbFVvRTNxR3BWNk9vVGxDTHlmX2hWa25RcU85Z1RvcnVHaUV1Y0dCSk9teFVzWDA1SU5jVkpub3hpNHREaEVJ?oc=5",
+   "date": "Sat, 26 Dec 2026 11:17:17 GMT",
+   "vu_le": "2026-12-26T19:50:40.474417+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "EssilorLuxottica stock: New Look Vision deal broadens North America - AD HOC NEWS",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTXM3X2o3WEtJblZqNDJjT0R0N3JrbU9JWkswbmZUUkZhbFNPZkd6OEV3dG5qR3dRUEpOMDNDZno4ZTF4S09NdWlMX1pxMmVYbFdNTUVRSWZodm01MVFRclptT2RmRjZ1NVc0MzNfY1BuRWdPZVpUSmxORm5pTVBPZW1qQzF1R0RKY2lSMzV3V29LS0Rlai1zWDI5QW5CWUtnSnRqMm5uOFM4Mk5qMXp4RmlvNGtfOEJhVFhUR09lUkh1TU1FTm40Yg?oc=5",
+   "date": "Sat, 26 Dec 2026 10:37:51 GMT",
+   "vu_le": "2026-12-26T19:50:40.474417+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjY3LTVJTml3S3BrcmhEM0N2T1B2QUFvYmlTdTBoUkpUb0lnM3UxaGdWeU0zdTl5R3FianNCbGNNZy1YVV8yNGFjQjNfeUdlT0RvbG1Xek0zdDFyTG5UTW1Wa19KaUJMd1lBc3hydTd0RS1sNVhMMGZLem81MzE4a3BuMzFvMUZlM2V4NGdSQQ?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNR2ozN21BRnNMSWpacXFLV2ZpOVd0dXF4ZWFnV3RGTktkRXN3WG5oSk9jZTFSb05GY1BEaWtyWUFjOHl4aG51XzhyU1F2Z3ZoUjVDSkp3R2tWUFZqUzJYQ2F5ZG5oSkhBZzlaUXFwUGUtajR1aFdTOWxBZTdJdmhqeE5nNzR2NkkteVhHdkxOYnlUSlVpNThUQi1JQWQ0Q0d2U1FzUU0zTHU2NXRiQ0czZEFsT0pEeTJDOEtQUk1NVnQ0YktydmF3MzlDU2Z4T2tBQnNoV3JiNjExUUpmZEhyZmNYMEZmYXYwVVZqR3V6Y0LSAfYBQVVfeXFMUENyWGw1UWozblgyOFFVUnBiV1ZOQXFGMlVMTkJxdGZRdjE1cklwdTlLVGlGX212cXZ6WkZBTHNnVG5pZFk5VmdxVENkWEV3c19JRGZqbmNwUk9lSk9ILXZ1QWtQRk15MV9INUVESml0WWJmTVYwQWhKZDZneUUyeFRKZ25JS2hRME1UclNmRnoxdHM0djlFbUlMeUFKQWtLcEE2alZQOFNjYmlTdkZtcFR4UTI2NVJUaW05QTVZUXFQWlMtM1FkWk5rUndHRzJ3NmtRU2VDN3lxWW05VjNWRTgtVEpWM0RLZl91TXNrYjNER2p0TVN3?oc=5",
    "date": "Sat, 26 Dec 2026 05:03:45 GMT",
    "vu_le": "2026-12-26T06:00:40.741885+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase (COIN.US) suffers $80 million theft; BTC retreats to $49,000 - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWM4ZFlPbmplMjNEam9wa09uV3VuUXpKRzhRaHN3NFhlLTlFekdXb3NmYk5kb21TNmNrRUlOdC02aGRWdXFxY1BYQmtuc1d1akJIM3p6RkdYVEgtc1RwbHZwYkQ3OWh4eHdwMFoyaFBnSTk2dEZua05lWVVzS211UHNia0o0aGFGcGhKN2xRSmU0aTkxLUxaWXo0OEZXVnJha1U4SXYyN0ZVQQ?oc=5",
-   "date": "Sat, 26 Dec 2026 03:11:05 GMT",
-   "vu_le": "2026-12-26T05:50:40.995218+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Market capitalization falls below holding value; DAT companies turn to staking for survival - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ3kwZVFFU2s3eWtqMkJxRkZ4a1RabW1zOUpfWGVuRFRxZTcxT1dkWjQtbjRvSVNMVkppQlNESjVsQXgxd3M3dEp6UTkyUVhMa3lVM3Jwc0ZpR2xueUlHX0kzZUJ3Mng3TFVYQWl6QmtkQ01zVUo5Y0YyamNXOFZKLU5aM3RoR2lLRlFXWUYzVjV4YTRhSE52RWJmUlR0dWJwT0FNOU5JVGRFeDRHNVc4RW1Tdw?oc=5",
-   "date": "Sat, 26 Dec 2026 02:35:12 GMT",
-   "vu_le": "2026-12-26T05:50:40.995218+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjRpZXpQT3FnNF85a0szalFKV0l5OE1HZXZWSVMzby0yTzRURlFzTDMtMVNUaHFpcEpiTVN4anNqTDczODNfMVNOOGcwYTQ4Y0hMdmNaRGNjY1I5U3FHcDlLZzhGcUxJY3AzOEZ5Rnhra1FmWFZSLW9KRjFHVFkydTYwbVBqOGdRSzkybzdXMnBObmtWOXRUZGZ4REVnLTZaMFE?oc=5",
-   "date": "Fri, 25 Dec 2026 13:55:02 GMT",
-   "vu_le": "2026-12-26T05:40:40.408594+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-   "date": "Sat, 26 Dec 2026 00:18:51 GMT",
-   "vu_le": "2026-12-26T05:40:40.408594+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Sensex, Nifty trade lower in early deals amid mixed global cues - DD India",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdWZmUjBxNzNwVjJHYXdGQXpzUTQ5Z1E4akxxLTRWTklBSmFQUzVGRE9mMFRZeGNtS1JYRHNjbFZ3MEZrcVM5SFQ5NXFORkpDVUJlWGJvTFdzMGhZOFB6RjdXb2RKNmszY241VjlqYjVtaWkzMk04R05pTVAtV1JIbmF3TF9Yemp1XzhkNExmZWhaVVFZQmVzZg?oc=5",
-   "date": "Fri, 25 Dec 2026 12:00:44 GMT",
-   "vu_le": "2026-12-26T05:40:40.408594+00:00"
   }
  ],
  "erreurs": []

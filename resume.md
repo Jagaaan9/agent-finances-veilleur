@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46185.04 EUR, jour -0.91 %, mois -16.16 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46207.66 EUR, jour -0.87 %, mois -16.12 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com
+- [Rachats et fusions] GoPro: New Nasdaq Notice and Serious Doubts About the Company's Future - PTTL.gr
+- [Rachats et fusions] Hyderabad tussle: IPL and PSL owners battle to acquire Melbourne Renegades - CricTracker
+- [Rachats et fusions] InDrive Group Acquires Majority Stake in Krave, CCP Grants Approval - TechJuice
+- [Rachats et fusions] EssilorLuxottica stock: New Look Vision deal broadens North America - AD HOC NEWS
 - [Marchés mondiaux] Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha
 - [Intelligence artificielle] Why AWS CEO Matt Garman Saves Room for Startups as A.I. Labs Snap Up Chips - Observer
 - [Pays émergents] Iran suspends Jam Petrochemical shares over missing audited accounts - IntelliNews
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] L’économie de l’IA : levées, introductions en Bourse et risque de bulle - BlogNT
 - [Défense, énergie, matières premières] Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did. - Nasdaq
 - [Crypto] United States dollar - Internet Computer (USD - ICP) price chart - Business Insider
-- [Défense, énergie, matières premières] Sangdong Goes 24/7: Almonty Strong Buy Reaffirmed After 40% Drop (NASDAQ:ALM) - Seeking Alpha
-- [Anthropic] A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - 24/7 Wall St.
-- [Anthropic] If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy - Yahoo Finance
-- [Anthropic] Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - The Globe and Mail
-- [Crypto] Saturn price today, STRN to USD live price, marketcap and chart - CoinMarketCap
