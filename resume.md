@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46127.97 EUR, jour -1.04 %, mois -16.26 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46253.36 EUR, jour -0.77 %, mois -16.03 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Can the US block China’s access to AI chips? - Al Jazeera
+- [Défense, énergie, matières premières] Low Volatility Stocks For Higher Rates With Goldman Sachs In Focus - Yahoo Finance
+- [Crypto] Bitcoin’s Santa rally reputation leans on two big years, 11-year review finds - PrimeXBT
 - [Crypto] XRP price at Dec 26, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Qu'est-ce que Claude AI ? Propriétaire et usages (2026) - Fello AI
 - [Intelligence artificielle] Business - Denver Gazette
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] A year of market shocks leaves Wall Street split on 2027 trades - The Economic Times
 - [Crypto] HYPE price on Dec 26, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Crypto] Bitcoin long-term holders booked $212 million in net losses as price rose toward $50,000 - PrimeXBT
-- [Crypto] Bitcoin ETFs erase weekly outflows as IBIT short interest sits at a record - PrimeXBT
-- [Intelligence artificielle] Closing Loopholes: How the US Congress Is Expanding Chip Export Controls - orfonline.org
-- [Résultats d'entreprises] “Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - 24/7 Wall St.

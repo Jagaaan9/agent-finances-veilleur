@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T19:10:38.425091+00:00",
+ "mis_a_jour": "2026-12-26T19:20:49.420799+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46127.97,
+   "prix": 46253.36,
    "devise": "EUR",
-   "jour_pct": -1.04,
-   "mois_pct": -16.26,
-   "volume": 52.18604196,
+   "jour_pct": -0.77,
+   "mois_pct": -16.03,
+   "volume": 52.25152297,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Can the US block China’s access to AI chips? - Al Jazeera",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzVjU1hWcVZhMkNSemdDaU1Ta1JJQndCVXhGcEczclExdXIwYjEybWJxRkczcXdFemprWjVpdWxSZ0tuaDZmQmYzeHdMS2FIN3I5M2lNTl8yOFJZNEFjZHYwVE1pWTRyNVFlN182cVcxUDgxekVaSUVVWnhaV3JIYWpDa2NlQ2VfYXZGaUZFMHBqUHlKenNkN1M2RkRTNlHSAaQBQVVfeXFMUGlxLWRzSTNoUHFHS296SzN5MUl0WE53WGxhQV85bmU2dVdrOXMyblp5RjBEU0VIS29rN0l5MUZDeDh6cEJDeHlBaGp2c3BodUNyMlN1cFVqTGRrMmxOVTJUR29EVy1IQmk3X1QyYnk2dDlZSUFGc0RjMDBvRzNiZDhPbFg3UDNwMEJxNmoxSU1yLVlmdlFUdDdjSnVFXzlDaWpMUGg?oc=5",
+   "date": "Sat, 26 Dec 2026 19:06:19 GMT",
+   "vu_le": "2026-12-26T19:20:49.420799+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Low Volatility Stocks For Higher Rates With Goldman Sachs In Focus - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHZaTXRjMEQ2djV0NjluM0JhanBJOHlyUW1TVGtFOGNUX3gzc0FKd1BBRG43RC1lemxmSG5EYVpCZmZWTW5JbElBX2tWSkkwRlpyaW8wNkdSWG5DWG5xcDZ6RkhUWVl5eGlzUnBzYnVoTlBXdWVmeXlMTHYzYXNRUEJFN3lyQkhTTU9IZHpMUGt4Sl9weVZDSGdMWEdNTkdZ?oc=5",
+   "date": "Sat, 26 Dec 2026 11:07:34 GMT",
+   "vu_le": "2026-12-26T19:20:49.420799+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s Santa rally reputation leans on two big years, 11-year review finds - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjUwUEw5bGNWVEJZRHYxaktGcERDbTA2cmJYM0U0Mzg5Y0t4SGtNVlVCRVpSd2tESm1WWGtsUWF0dXRFbkVmaGEwRU9zRjY1RURtUl9yblB3b1oyaGxlVVNmdHh1UU1mY0ZMTTU0M2tXakM2WWlGbTIwdDZkenZMWEpmdEFSR2F6SGNFUkpfUWI0UzNqVHVCbi1rYTNyd2ZwUElLQw?oc=5",
+   "date": "Sat, 26 Dec 2026 18:01:57 GMT",
+   "vu_le": "2026-12-26T19:20:49.420799+00:00"
+  },
+  {
    "sujet": "Crypto",
    "titre": "XRP price at Dec 26, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUmExSVJhNHdnMzkwaUVRcmFGN0RBTjRRVkx2R3ctcXVtdkNzN0lPeVN3dXVZd1RfbWozQ2FtT3daQklkT3ZWbTJnMU4zS1FoTHJWcmJUY0wtaFJqeTJJQnBlRm1uaS0tLVBPR0p0Z1NWMWM1NENLazByTl8tOWVWV3luR1dBT3R4SndHTVFid2k1aUhOdEJBRVlfRzdONE8zRGNKRng3QnZsakRVWmc?oc=5",
@@ -6403,27 +6424,6 @@
    "titre": "PEA ou compte-titres : ce qu'il faut savoir avant d'investir votre premier euro - MoneyVox",
    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdUhSMzFSY2N1TUtKMW5DcmlUMkFvUUg5OWVWYW9uczRHSk00aV91WUVpcm1la2g1T0dnRnl6T0FfVmVIUVZKZmVFRTQyWmpxd0sxM1FvM3locVU1R19mSTlvbGtpVmd1Z3pDWDc4bUdSc21UMjNHYnNpM1NFeExyZS03UWY1SHFkTUdLaUlGdXFrNTlXcWJYYXNtZDlQZy1uUmRoQ1l2TUZOUXFVWWhoRjI2bGZ2bjBkdWs2eFN5VTI?oc=5",
    "date": "Sat, 26 Dec 2026 05:00:59 GMT",
-   "vu_le": "2026-12-26T05:10:37.965828+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Grâce aux anticipations d'une hausse des taux d'intérêt de la Fed, le dollar américain s'est considérablement renforcé cette année. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcW5rRjZ4M2tWNlVNeDdYSUVob1V6SGNpQ2dZTURwM2lRdVM1LVFrUHFPQS1MMWRhbk94RlQ4QmR1VkRaQVRWdDhuQjZEMnRubkJsQ24xMEtnNS1tcV90aUUydGNxdlU2YWlhZy1ja2k1ZDZwZ1MyS3MwMWZqWWxxd1kxU2VRVHZNMVl5ZA?oc=5",
-   "date": "Sat, 26 Dec 2026 05:05:30 GMT",
-   "vu_le": "2026-12-26T05:10:37.965828+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les cours de l'or sur le marché mondial ont baissé pour la troisième semaine consécutive. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUWxkdTQwTG9BcmVtRkJrSC1YMzdBRWV3NzZCVTVLbTdfaW5kUGRfdGpxOEtCY1BDc3dsalFNdHV0UDJ4V2VYMDBqcDBVYkI5SFBNV0kwV3BWQVpHclNyUFplLXk5TE1GeGFramtOTjEtbE9hOVR6OVU2OVlRS2xlZmZ5WG1JUFl1dUVNTVFYZw?oc=5",
-   "date": "Sat, 26 Dec 2026 05:06:15 GMT",
-   "vu_le": "2026-12-26T05:10:37.965828+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Bitcoin Holiday Rally Pushes Price To $50K For First Time In Two Weeks - Mena FN",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkdub0dqaWt2Z1liS1d3dy1JYlRQbDdFR3VwUTBCbFBDaFg2cVBKR3NMT2V2akdib051cWV2ZTFUOTV3OWxjUzZFeVowR2NJNWk5ckRseDZWRnYzdURSTlBPbmlPUVRGYTkzRW5TVlpMMzJlS25RTnBwRjRyYlo3WHdWVENhZVdpZFJVVm5yQWM3UkpZMUhuSGdmbkVsSGRD?oc=5",
-   "date": "Fri, 25 Dec 2026 10:30:11 GMT",
    "vu_le": "2026-12-26T05:10:37.965828+00:00"
   }
  ],
