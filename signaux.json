@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T11:40:40.549011+00:00",
+ "mis_a_jour": "2026-12-26T11:50:40.217108+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46004.02,
+   "prix": 46050.29,
    "devise": "EUR",
-   "jour_pct": -1.3,
-   "mois_pct": -16.48,
-   "volume": 39.96367741,
+   "jour_pct": -1.2,
+   "mois_pct": -16.4,
+   "volume": 40.1567471,
    "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - AOL.com",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOU1Ec0pZaGZKWlBqZHZ6SHhnd1cwNG5LLVk2VzhhdFdZYVlySGNDcGYxcXhRNTVwZEdMOW40UTFDeTFJTmpOSUlBRW9VLXdteFhLSUNTbXlkYWdXWmxaTzRIR1ZfQjJHZVEtNm9udlBodXFYdnNnVzZzaEFYZWU1R05wd0tEUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 11:28:02 GMT",
+   "vu_le": "2026-12-26T11:50:40.217108+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Globe and Mail",
@@ -6417,13 +6424,6 @@
    "titre": "New report digs into the off-screen drama of Ellison’s $111 billion Warner deal - Digg",
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SZlBhdk1uYjhZVkJYaWh2dnlwdU5LYjh6MEh4ZjFERmVaSldPWmFxc2pjWEEzM2hlTHFrenF0VV9vb2NCbjdnQ1ZicTRHakwz?oc=5",
    "date": "Fri, 25 Dec 2026 18:24:43 GMT",
-   "vu_le": "2026-12-25T19:50:40.857309+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Safran: Acquisitions Interesting But Not Transformative, Overall Quality Priced In (SAFRF) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0tOS3JUT2FlN0sySDF4Q1owY0cxRXV1SFdMVUtSNENvOU5PbzBnMEhMZUV6Q2hnSThKdGNlaEFwUEVtM2thQmhHMU5rZU80UDBjWEdiYjl6akVrRm4xeDdtWVR4RWM0dDAzYnVOanA1cmZOWFY3cWNIS05DQVNramh5VHJPS2JOOEh0X0R0WUNCWlNpRWlOcG1qUWR3c1ZtQ0lReGk2YjZrMDQyNHozTHdjRHdRSE96?oc=5",
-   "date": "Fri, 25 Dec 2026 16:23:13 GMT",
    "vu_le": "2026-12-25T19:50:40.857309+00:00"
   }
  ],
