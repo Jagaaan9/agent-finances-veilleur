@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T02:00:39.340762+00:00",
+ "mis_a_jour": "2026-12-26T02:10:40.990605+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46733.96,
+   "prix": 46711.96,
    "devise": "EUR",
-   "jour_pct": 0.26,
-   "mois_pct": -15.16,
-   "volume": 2.8238597,
+   "jour_pct": 0.22,
+   "mois_pct": -15.2,
+   "volume": 2.86808086,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Surges 119% to $160, Becomes 6th Most Valuable Public Company - KuCoin",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbE8zSlFLS3pOcEhJeDU4aEJla1pqQ0V4am5DTUVqbHNDdlpMdGcyTEZwckNBVWstaG5Od205Z2ZYVmk5aHFYTXVyUWxrMUlFZEQxTTJMamlZeHlqN1ZBWjN6R1pNazZsZ2thU3VaOWxWX09Jc2s3bDRuVlh1VUtrVXJsb191STBVWE5fWWluQmd2akFlSXZDRDdEdDc0M2lZNWtmdmpJLU5PT2F4?oc=5",
+   "date": "Fri, 25 Dec 2026 02:34:48 GMT",
+   "vu_le": "2026-12-26T02:10:40.990605+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Dynamite Blockchain Completes C$7 Million Acquisition Of 10% Stake In SUBT3RRA AI Data Centers - Pulse 2.0",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGtHdGJ4c0FHY0hUdE9lU25kV0d6QVNCcU9sMElsbjdabUpXcGM3M1dBVmZTOTlwbGtTejFIb1FaUnZKYVUxV3MzTEVuWWRPWU9RVUd0azdDMm1aSEJnQU5aTHlEdGdRbHZhTnJuWnJ1UXMyX3F3ZTBqZ1hTQ3RGd1daWkJWTVFrVkRtY2FVbWVRak5HVl9WWDJXU0RMb3IwNHdONnVrN0poUzhGcUduVTJR?oc=5",
+   "date": "Fri, 25 Dec 2026 21:31:09 GMT",
+   "vu_le": "2026-12-26T02:10:40.990605+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 25, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjBncDRVSVBmS0djNHJXVlBjU2hjYjhGWlRiRUVsOXdIMkNvUWxySG5ETDNlYWlpNTg1U3pmSHhJZFlodUp5bGktVVN5NlZLb2JaLTlGVi1UTGhneWh4SHZUMjF2cUJqV0tfQUhjU3NPZlJaZmlCUkl1T2xoU2xHSi1IZUE0NHFtM28tNUc5N3ltaVRocEpQaXdlRHJYNzlkUmRsUk1WVHExM1QzczZB?oc=5",
+   "date": "Sat, 26 Dec 2026 02:09:49 GMT",
+   "vu_le": "2026-12-26T02:10:40.990605+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 25, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ1ptRFFGOTRsWEtXUVd0TWZxazJoc25DcGVwX2YweFRDRzE4LXRncjZzelRoWDJBWjZqMERFRTN3cWU1SFdxSDVLYUFfdGdnNGtEWEl0Z1BlaDVIRng2ZHZDRG9BVFdIMWR4a09zaXQ5SkwtVGpXWlcyXzNBR0gyYkxJcF80d2ZyMVdfcXh4Tk9LM3NiSjJUWVl0NWhFNWhyVjN3MDE0N1FRTDhZMFk0?oc=5",
+   "date": "Sat, 26 Dec 2026 02:03:49 GMT",
+   "vu_le": "2026-12-26T02:10:40.990605+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Asian markets mixed as US-China trade truce offsets chip tensions - Free Malaysia Today",
@@ -6396,34 +6424,6 @@
    "titre": "La famille Arnault veut racheter les actions Christian Dior à 426 euros - Mediaterranee",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV2pqRjZiTDZlMWM0QmNQSVEzWGk0ekZVZnpzX3dfMzcyMmVrdUZwdFRSMkJadDY0dTcxckpKWm5vSWIwcVQ4NWtTNXBsMVE2SVVsdmhXS2hpZms1akV5ZzNMMks0bU1hYkdNdmlGNXFNZW1rdWpMSmlGRVpfRTRNQW1BUlVZVUt6cHdBNDJ2dGhrdHlPVUkwdWpmbzJhRUtCR09iTDhCWDVqN3VsWkRfRG5B?oc=5",
    "date": "Fri, 25 Dec 2026 13:22:33 GMT",
-   "vu_le": "2026-12-25T13:30:42.268260+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "La Tunisie propose l'huile d'olive à 9,800 dinars le litre, sous condition - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzlVS2FORjNNMi0xVDlWcFpTek5MeHJjZmhJOENZdGhsUFlvN1FSaUhGWTBsbE43SHNoVzJEemxVbXIwYVNJcmpJN2pVeWhmVDIzUE1fSklVUEdJZGRLM2JOM2JhbE5OdklXNFYwWUFZQUFRZnduMHRNUGgwQ3BRUWlxOUtNTzdZTlVMWWNLUUxwZUp5ODlrQkNnajVKaC01WHlHYVItTjZ2QnBHUjVteg?oc=5",
-   "date": "Fri, 25 Dec 2026 08:29:00 GMT",
-   "vu_le": "2026-12-25T13:30:42.268260+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Cédric Doumbé met Jake Paul K.-O. à Dubaï à la sixième reprise - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdGtXR2M3cHNDSFFLeG14eUhLQlFrQWRodmFXZ0lFRTM4X2VpS1NUV2lZc01aWjVyUkhtMkZUX2E0TGNKRzBpLVJPOEtQdy1KaUQxckxPTklHR1BjOGY5NUZtZGtMLVVNYm1NWXFWelFXX0Q1SzFyTHpHMFcxa0hXeVNUdm14Qld4NDV2b2hzaUQ5dHNWNEZYVU52OWVwU2tj?oc=5",
-   "date": "Fri, 25 Dec 2026 10:00:42 GMT",
-   "vu_le": "2026-12-25T13:30:42.268260+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "« The Lowdown » revient sur Disney+ avec Tommy Lee Jones ce samedi - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVmZMQmFBSGo1Y0pWYTZOcndzMWRmN05oZGNhSl8tdWpwSnBtQ1BCQmRVWlRjbkFrRkJtMHlURTM4RFdXTlk4emJsYlhPQTFtaE9iT18tZWttUExaVjZGNkNibzA2MEkyUEo5bWNsc25qdHN6TjVVTHFrWmdlR0ZJU3ZSczN1emFMNC1DMTh3NXdVZ1p0STRmV1d3M0gwZjNsNVE?oc=5",
-   "date": "Fri, 25 Dec 2026 08:55:03 GMT",
-   "vu_le": "2026-12-25T13:30:42.268260+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Macroscope | Why the future of Asian economies and markets in 2027 is K-shaped - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNi1DYjBHaUt2RW9QcXBzRmhPWVBObnNHQmxTNU9Qd3loWmF1WEQxNUQ1b2ZyenNHVkhHZU91Yzg2VC1RMVBjWldVcU5VU3VpMWY5cU9KQlNDd3FuWjdNZi1BVXdaMjVsR09nbElzTENqeVdSZzY5Nkx3ZVFnc1JleVNWQmR3Z0NfUzhxR0JldXpXVGZFN1duSWtHVmhYdm1ocDNGeFBidzR1TnQ4NXpJ?oc=5",
-   "date": "Fri, 25 Dec 2026 08:30:08 GMT",
    "vu_le": "2026-12-25T13:30:42.268260+00:00"
   }
  ],
