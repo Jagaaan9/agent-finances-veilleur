@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T19:00:38.560290+00:00",
+ "mis_a_jour": "2026-12-26T19:01:43.845944+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46322.98,
+   "prix": 46312,
    "devise": "EUR",
-   "jour_pct": -0.62,
-   "mois_pct": -15.91,
-   "volume": 52.03777859,
+   "jour_pct": -0.64,
+   "mois_pct": -15.93,
+   "volume": 52.06467616,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Qu'est-ce que Claude AI ? Propriétaire et usages (2026) - Fello AI",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JaktWemN6cnRnSVgzZTdXT05zcHdRZ19mQjJPRnZYWTRFSlI0U05Ncmd5SmNaY3VqdG1kbXJSV3VLN3dEQnQ1aFYxbDVsQklOQWRoVG5RWUJzZw?oc=5",
+   "date": "Sat, 26 Dec 2026 17:41:58 GMT",
+   "vu_le": "2026-12-26T19:01:43.845944+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Business - Denver Gazette",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOExSd0FENDZaVFd5OTF5Mzh6RHc0Y1ZKTUFvNVlZOWVsa1owMHRLS0VjaUNpM0N4RmhERHl3X0FWMS0zTDJEZTJ1cGtPVjBORzFhenZXZXgxSGNiNGR0ekhEUzVCOWV3THZtWVFHVWFPQ1F1eXZnUmlBc3N3XzhDcjVvZ3BnejM1cEZuMklWbldaenlNajJIQzVNWDAwTXB5d2Z6MUVHSjdiTHF6empCVw?oc=5",
+   "date": "Sat, 26 Dec 2026 18:58:59 GMT",
+   "vu_le": "2026-12-26T19:01:43.845944+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 26, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNk1iRTdxcTNQX2JjbUJZQ2ptVjcxVkctUkVOZHRlMkg4bHhzZHE5Q0JOVW1FVUt4YWZCQ2NfdHJkY1pYOUJUN3ZITmVabXNCcEVmVmtqZnVtaFBWNFh6aGtkNktQOVUwX01wVFpxM2g2UkdXQTJsSlhfVjUzRERUYkVmYTRxa004al9yNURZZTRjTDdBMXl0TTc2Q2o4NGRiOGt5d3Z2dDViZGZyUFVR?oc=5",
+   "date": "Sat, 26 Dec 2026 14:05:45 GMT",
+   "vu_le": "2026-12-26T19:01:43.845944+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONk9NZkFVbmhzZzFwOTNyQ0txek5tc0VpRkFFUUt1RjBfVmUteFlSWWRQMC1kZmtTNF9UaERfVWF6NnJ6eDRkVGtmODZHMFZYZFhycFl1eXJpeHpVQkhwMnF0ckVRc1pZYzJBYUtNUXdhSXNsVm5abFY3Y3JCY05xaUJOT2JaZXNaV0NDSlJ0UnFQUmtFcE1GczN3?oc=5",
@@ -6404,28 +6425,10 @@
    "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GR19qSnZYbDNuUkxHUnBfaUdRbVZNQ3dzcVhtRW8wNWZPTWdEWm9hRUhYN0RONWdHcDJwbVprLXBnTmtLS053YW1nbWV5Qklad0xjLTdVOUt2UW1rR2FsWlczcFpfLWo4bmxKd2d0cGZCa090djM5UjJfQ04xdw?oc=5",
    "date": "Sat, 26 Dec 2026 05:04:40 GMT",
    "vu_le": "2026-12-26T05:10:37.965828+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Mexico’s drive to build a chip sector on back of AI boom - Financial Times",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFlndXk5aEVnbkVVaFRpWUdVbF83Z3ZRM25DTWNwdldlUk5vNW9tRFRkZU55eWFHZUVaeGlKZEk3Um5MVzkxWlk1akpoeWV5YTBFdUZRNW9SRmZuQVhFQ3h1MG1FcHlSLXBNYTlEUUFGNlRGZjhaQlFURWd6OENDZFI1TUs?oc=5",
-   "date": "Sat, 26 Dec 2026 05:00:10 GMT",
-   "vu_le": "2026-12-26T05:10:37.965828+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Nifty's December blues: Vatsal Bhuva on how much more markets could fall and 2 stocks to buy - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTFMzajVXVFp4M19rM3B4bjREaVlqUUlOZ1ZoOVZyX2xrSUpHTVlmOE8wZlNFWkNpRlVvSXB1UEJGNGM3Y25CV1RGajBUOWtLSDNnMzRWZWxISWpveGZQRnB5ZW9EYktPSDhwekFWdXhvNHIyMlBLMlBHMldBdEJnZW13elpnbGxtcmtheld1bHlrMEdfSHBKX1ZraHFpNE9OcUdWZllnM1UtaXRFd2gxUGROZUtKUTJEQW5QR0hhZUFZYThkTmRyTEpBVmpzWWFBVlNtSjdoeWZIZ0pJX0M2VDhSWV9fTEZBdnQ1bVg5ZFl0V0hWZnFz0gH8AUFVX3lxTFBSQmpxUjV3UFlPaW1xNWI1WkVXWkdqeWF4elNwMU1JT2I0MHJ1MldCU3k2QmtkOHBhQ0JJbWdTRUR4b09mVGNwWW92OUQ4UnRtN0JMel9KNU5TM21nZnZJT3I3NGx6eGZ2UWtHdGEwQW1hY0puRHZvaHozWHpxbWFvMERKaURuaVFZUDBKS1NCWWxZTkpwTGJIWUtnTnBSRlpIc1RPeHhCWGlhNnFveWUyYnEzcnNzVHZ2NDU5Z3ZXQ3pXNzhncFU1NVZVYjRRTzgwdzNSWDFRdkV5N25DYkg5WTIyNWNub1c0aDBlMlNqcFM5SEE1V0JwRFcwRQ?oc=5",
-   "date": "Sat, 26 Dec 2026 04:15:21 GMT",
-   "vu_le": "2026-12-26T05:10:37.965828+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 26, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY1l2S1lCaTRPTWwxY3poX2sxQTFTcFQ1LTMtbXZwVEk1TUZaWHF1amJvU1piRkxOLXZ3Ym9YWkZ4R3U4VHRuTWIzWUpDaGh0U3FTNmhXX2FocXJGMFR1VFdvY2NwN1N1Nm8wWVBLcG5teFlTbXZYU2NOQ3c2LWdKd21mMmRMWkFaR2hlX0gxUFJYQk1aRjNnRjJMR2JIOURmM1M4YkU2Yk1JbS1qc2c?oc=5",
-   "date": "Sat, 26 Dec 2026 05:04:12 GMT",
-   "vu_le": "2026-12-26T05:10:37.965828+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
+ ]
 }
