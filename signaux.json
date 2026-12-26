@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T09:30:40.137567+00:00",
+ "mis_a_jour": "2026-12-26T09:40:37.809095+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45878.84,
+   "prix": 45845.18,
    "devise": "EUR",
-   "jour_pct": -1.57,
-   "mois_pct": -16.71,
-   "volume": 31.23263536,
+   "jour_pct": -1.64,
+   "mois_pct": -16.77,
+   "volume": 31.44296633,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3628,6 +3628,69 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWE1vbXUxc1o4Y2l2bElRLUw0NFhtT2hDZzdLWGxiM083dHhMQXBvVFVsbDlSN21keDM0QWs1YjJNUzIxOHpUM08wYlVxSXNwM2RmSG9sSXhjRTQ3aktuMFF4cE0zaXVGNHl2SGVNczNPVk1jN0ZpbWxqNFRxemlQRXRIeUhVdVpIUzdaMVUxVS1fSnlYUEhRVGoyaGdZUHBnZ0h6S1hQZHF6blJRSUx0c2ZWa3Y0YXI3OUtXOTdGWlpNcmlPdGc?oc=5",
+   "date": "Sat, 26 Dec 2026 09:30:50 GMT",
+   "vu_le": "2026-12-26T09:40:37.809095+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock Market Today: Santa Rally Starts With a Trade Truce, but Trump Says He'll Sign the Chip Export Bill Anyway - ChartMill",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVC1pbnV1M0swbjViN0J1X1dJeFZCWVdwSENvVnRQZ2NzZjFaM3VlcndGQlZKODhDREpQVEUyUU1mTnJlaXJURllObVNlQ2diRzJkRlBzbVVwNHR6Q1lzMFVuX040b0tYVE1SaXBwT3VDek5zT09GbnVRSW1ZdXRpQkYwTjFJanRBMzZEbjNPM3phRWdwQnRHTVNvblJvdw?oc=5",
+   "date": "Sat, 26 Dec 2026 09:18:33 GMT",
+   "vu_le": "2026-12-26T09:40:37.809095+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000 - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOUlBcUhjZU9FRWJiMXlvWWVDaDh0MkN5S1R1SkVQNUcwQUJaa0tvZnVMODVfNVVfc1hkS1pjX3E2Z2E0ZFRIemF4TkxFOE5UVDU5cDAwMHNmVUpNTDk0bV9VNWkybWt5N0Vuck5BQkVOajRvS3JPZEEzdWVkY0pBOGdPeml4dVlXcDRIcWZROFJVb1pOdjRDdktfVU9fVUtzUjljaUhFMi1vcjNsdG1nUEVrbzVaWHozclozNmx1RC1oZUt3LXBMMWNtMDZkcHJ0YVkzY0RrZlBPVGlTSkt2Sm5uRWRDTThkMWU3Z2xGWVZXYVRw0gH6AUFVX3lxTE8zOFlmSEloV2Q2NTBsRWpiN01vT2ZzRFBkM0lKbGhxRU9TMjJ4WVRtZVJmY2k3MVZfVTU1ZVNPSjhvbllrRTRvdGJzMnZLMnE5c3B2NG85UE1yNnN0XzhYQUtZN2hLN2dESXpmeklvXzNNNjlTd1NuNkRGeXZuWlJER2t5TTQxQjFQRXY1VmhuSUk1WVkycTNwdHBDUDNvSEg3QkN0MGhYQnVDMW5jcldaaWV3Y3FFNzBTWTVfVWlGUzlRaTVzaHd0UFlWUWtrbWpwNUZvb2tMZlZ3M2hFN3NYaGwzOUpCRTRpM2RjTUNjNllPYWVnT1drb2c?oc=5",
+   "date": "Sat, 26 Dec 2026 03:48:09 GMT",
+   "vu_le": "2026-12-26T09:40:37.809095+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le « dollar de l’IA » fait plonger l’euro, vers la parité en 2027 ? - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdVFWYk1vLUx3ZFEyMGNjOWptbHZZcEw5Yk84OUE2MjRZQ2MxVkRfMkFsSkJWOVhDSEV0d2U4UkhGOGR6aFJ4Mzg1MkRjbTdXcXFfazd5Q3RPSFlKSVpEbDRfTGRnMmlQV3oxT3dhalZJSjZMNnNwZy1rWVhKOVlnZGpPd0tBdw?oc=5",
+   "date": "Fri, 25 Dec 2026 21:18:00 GMT",
+   "vu_le": "2026-12-26T09:40:37.809095+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5",
+   "date": "Sat, 26 Dec 2026 08:55:26 GMT",
+   "vu_le": "2026-12-26T09:40:37.809095+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Isomorphic Labs has $5 billion to prove AI can discover better drugs - Drug Discovery News",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUjVCQlV3ZTlPeGVNVkVBN3dvM0RURVVtcjJsLWdxcklNTzRXdk1ubk1QdmRTNUY4Zm9GOWJ1NERiMDZWLUM1TVZXNDI2c3U1STlSWHdaaTg2bjltRnctVTQ1MDhLTHJmME02dkgteWJPU0NGdnNRcmtzVzRCMDJMOGM2LW5waEozR0NaUXpCRjUtUVE2OXUydVNMYUk5d0RvQzVtSUxZS0lXNXM?oc=5",
+   "date": "Sat, 26 Dec 2026 08:04:33 GMT",
+   "vu_le": "2026-12-26T09:40:37.809095+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "A Historic Deal Between Apple and Amazon to Boost Satellite Services on the iPhone - آي-فون إسلام",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUzdzUUZnMVYzSEk1QzFncGt5ck1QQkR5aDFWanAzVk5DVWE1bUdrYUFGVFhiRlpWUUs4WXcwNkV1Vk5jZmVVZURES29YVzNGVFVsMll3T0FPUzdwV0xKYkJwNnlrd2lQd052d1hyUFROZGdNS2RoRTd4SThiOGpoOEw4VmlGZFU0dE5EcnR4RE0zdG14RjRQYWNncHpvcFp0blhjckVySDlPdWVRcElGYTMxbFBEc0hyNHZUZkt1MVE1WFM0YnpvVENiaVFqdw?oc=5",
+   "date": "Fri, 25 Dec 2026 17:02:07 GMT",
+   "vu_le": "2026-12-26T09:40:37.809095+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Rs 11,400 crore in 3 years! How India's IPO boom minted a billion dollar fortune for investment bankers - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZkpjU3hGd0hsQ01MT0FoQU9uZjd0eEU0by1fc1BENVdtZzkxOXdjWlRtNndQaGJnZ3gxbzdsdkpEaEhNVFBnT19BWVlCQy1qWjAwWG0xU2o2Z1VvdVJfRXJaZFhaUGlYd3JLRDFnaFUzR3ZzemFJS2xJOEFXNmc0TnVuR2prMzZrYml4eWN5azN4OVZLOTVvbkVPVDlGNkJPWWwwUmpzYVVRRk8yMWdGaU9lM2xQYy14NXlHU0hVVVNXVlNsTlF0eHBrNldFTlJYLU4tSEg0MXNDOV9UeTF4YUVMSl93M01OaXc2WDdacXZkYXNfUmE1QmNGRVVXOENXQnfSAYcCQVVfeXFMTlFkX3NtdXNOWjBFSVNDQV80Yl96RnRYcnNwQzI1dURWMmVKdXJYUmxXYzRUZGNkZFdLQ2ZRY2M3bHd3bHB5TS1uckhNaUFWZmpJZmgtd0V4WERTak0wYVB1M0UzTzBNelUwYlhqT1FicHo1a0lWYVRTejI1VFB6RF9LSm91bW5sVzNMVFFhSmwyOElnc01PaG91ODBQbWMyZHk0ODMxVkhqR1pQLWN0Q2ZMTU5RSXN1MTBFY1dhU2ZYbE81SGJzdFFJanM5MXYwNmZDakJxMWg0bzJRUGtCZ2dkRU9xNUdGWXJxQXB5YjFPT01YeG1PM1RWYlpjd0VqbG5YUnBQOE0?oc=5",
+   "date": "Sat, 26 Dec 2026 04:18:42 GMT",
+   "vu_le": "2026-12-26T09:40:37.809095+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto in Your Employer Retirement Plan? Ask These Questions First - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2VSd2RpdWZoUUhoMWpVNGtVdlVNR2NQT1M0S2E2eDhUUlg3ak1fSXNBSnFWZ0xnMngyOXNfbjNvWmZSdUdFWXhqdHMtWFBBVmhvNnBRMGVsUXItbUZyVkQzZzJVUFBJY1FUbEtvNnpmbllIYU9oeFR5SjJSX3lBakliZ1haZXF1d2c?oc=5",
+   "date": "Sat, 26 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-26T09:40:37.809095+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Where Will Anthropic Stock Be in 5 Years? - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONWtaUmZhVDRFY1hsb0w5RFJneG9yblVfeEc3dWNoUnRVY3YzRUticUJxb0pfSEdJelY1bTVCdlFDSEI2OXdNZVpfS2RBX21oYUdadmhpb01yT3FfbDNvcjZFTWhhV1l6TW5vMDdBLVJ4YXJGblY3UWFPZG9BVGJETnYySmlkXzZGQXRz?oc=5",
    "date": "Sat, 26 Dec 2026 09:19:01 GMT",
@@ -6362,70 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLW5jd2NMVl8tM250eEIzMjZvVnpzdlp2MERpTFVJMHlWQWJvb0pzY29OOHZNcndVbS1Za0xRVFllMVNlOFNjcTNkZWxQTHFvWlFVR2xCTGlUdHhnMUN0MzNGYVZNaTByRTZfeTNTVGprX0ZHbG9Fdl9lakw2M1EyTWdMX003RjN3a0d0R0Q3bnlFaHNPRDV6RmlsVHBRaXpyR21xSFI5SXItR1lqcUE2ZkJWSlVoV1YwNDg5cHF3aEM4REpWcFYyaWdEcDJwSG1kUU5CU2ZDUVVPZmlCMjAwOXJwWjU4Nzg2OUhfWVZKRlZwVTJ1TGs1OGJ1bkhpd9IBgwJBVV95cUxNdktZOU9QMzR3TmJuRjJoV3Y0S3ZoTjY3WU5oQWozTDhhb0pULUZZSjVoVnZ5eHFFSUltXzg0WXExTjZ1Vi1fYnBoQmlpRHFjQ3E3eUFyUlVQMlRyRFdheUFlUnlHMmMwX3hVRG10b2xjYUNiNUxMYWxvQ0w0eUVZbGJ0dm9NS01IT2pNSFVLVWkxemcxTFlBakpkdmJFVzE0dFM4NkhnQU5ZMVR3c1MtYlZhRnVvclR2VXhJeGJQUXUzbGhRd1JvMnFqYng0MURpMVFCdWpCS0t5TXp2NlZfSWFFdk9keTdnTTdadm9vWHllR2xOSE1IRnlyVGhKZ2d4WmdF?oc=5",
    "date": "Fri, 25 Dec 2026 04:55:09 GMT",
    "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Carlsberg India Shares End 18.54% Above IPO Price at Close - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGs4dGpZczZWa2ZBa2JLRm9EbDlya2NtUGk5VTc3RERBaFVwVGFpUVAyQWZHT3o2VGxZak1BUE5MY2dfZExETjlrcjA5MFBIN0xJOFc3RUpDMHR3Zk1mN0VPaTRGbVJkNWhWWHp3TUJIRlVSWVB6TzBETDJTQXdEM1lSUEdBR0VzU0o4UTgzSTNpZFU?oc=5",
-   "date": "Thu, 24 Dec 2026 21:57:44 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom? - IndiaIPO",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYW42X2diMTRCaVJqVjV1cklOQWF0aXZ2TWlyMHBXM0c5bGw2QUdDblFXeUpTbVFkd1B6emJ4LXRZVlhVRjVIZXpGNFRuMzh6UmpIMHF5V0FHd0lmZ3FjR21CV1VweDg2MlhYcDI3dHJwQlBhZ0tPVFZfaGNESGYzaFRocWdyVjFldzdXYzhrWXlfNVVVbjFRQlZCbHIyeTI4QjAwRlJkNTk0b2lPcHlxZy15UDdCSW52TV9pSGVzM3NScnVhQmlILVh0azNJQ0pYZ2ZJZFZhZ0dySUU2NGdBVXBR?oc=5",
-   "date": "Thu, 24 Dec 2026 22:32:17 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Carlsberg India Shares Soar Over 18% on Strong Market Debut - Rediff Money",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2NqaXpjTFFwSTFZak53TmRZdWowVzgwMDBFcFJrUkNEV0Vfa0RyY2JsN1NiVWdNVUgwbE9iMm9IVHRHRWlncmZ0QUFRQmNVbkxxVGVsZG16aTdJVk9TTmg5SW9wSUZKd2pSMEdQZGxjem5ON195cFo3UUZLSzZxVHpGMUtvSzBubXlQaV83STJjQzdVZmdjakx5dlrSAaIBQVVfeXFMT01vc0tuWmRPZ1RiZ2V3SXJzdmFWdExuZWhkd1lvMVZpTElGMC02bllBMU1Lak5sa3BRbkF3akh4WjEwQ1pfa2tWRlJnbW9PdE5HZVBJTi0wRThkVmE2WWtZamxlbm9zMmRlNnhHOENoRXBQMFNtajNJMjBJMGtvM1kxeFpYZGJhb1hBOGNEdFdHNm1kQ09pNnE0SUZOTkNNWTRB?oc=5",
-   "date": "Thu, 24 Dec 2026 21:58:35 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Quest Global IPO: OFS makes up 55% of Rs 10,766 cr issue—What investors should watch - The Financial Express",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb0VjVk5CTnZlWVluTFZZemNCME5uMEVDYld5Z3VBVUx4dTRWNV9zNEtpRnJjQnczb1FUY3VoYmU1SWx2LWJtTnBENGk0YmFYblFadVR5cXpxNDcwX29mZkJJWWFwMS1kWERsYjhEbGpOTlZTbmZPbm1RVWs1OXBITnlBcFF2LWNSYWN0c210b20wUFpXazFscGN2dzN2LVY0Q0RGYkMzbHU0WTliQXpBWGlhTFQtWm9NWDh5bnBpNXJvSi0xSkgwN0M1Rmo5S0podGN2VNIB2wFBVV95cUxQR05vb3pWemlsVE9tRE4wRWFYdThmNzFxVXNhUDlqZngtSEtNaHBBT3U3cUttb2N1bGR3NzhRbVVMZnNtZkJqRWJ6VUJtYkl0X0pzSEhMSEdYeWlrR0tLSVFjN2tIczIzWjg1Y3JJZ01rOThmZlhGN3VCV1NWV014dTl2Z3ZySnB3OHA4YnBMbUt0OXRwQ1RNYVFpblVCT2pyU01pM1Fod2FMN2NxR1dJN29ZdzBiU3RXV0hXQUh2ajhHNXJqMzFTRkRtNGNnbU5sOXFWWUFlRW5FN1U?oc=5",
-   "date": "Fri, 25 Dec 2026 05:54:15 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Carlsberg India holds 18.5% gain after volatile debut - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONTV5QngzUl8zVE1rdXEzYkpjOXZRMC1jMnJ3MXpvd285V19fN0gxamZNZE9vX3lIZkM1ZDZ4NUVCVzZNajJmaE9CWlRZTm1XZms4SmJiRC1tVUQxSWt6OHE4RXFvQ1BrNklSSlJyNnQwaUtrdHhqZDZMRDR2ZTh3V2UtUUR1N2RvZUJR?oc=5",
-   "date": "Fri, 25 Dec 2026 02:00:43 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Business News Live, Share Market News - Read Latest Finance News, IPO, Mutual Funds News - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbXJISkRkOHpsNzlzdXhzdU9CTDl0YlNuWEdkcC01S216amJweXVYY3RReVhWQkZZY3pyY2RjSFNuaXdVWTd2RHZ5T210ZFlRR2M5S1cwVzVkYmczNWlVZmtIMFdKZDBxNTVkRTItWlZVVy1FY2FvRWk4NnNTNjB1QUt6eTg3TzRWbXJxYXd3ZktkOFFVRHE4TjlZTEtXbExuNmRmOEV2dVZMVmozOElSTFlMUXFNOWdiTElQWkN4eUd5VkFHRTBYa3ViZm1xa1pMYmFEMDZXWE1FekFWU1F1Tnl4dFhnSkVOYUU5Y1B6ZVEyVmw1UEpB?oc=5",
-   "date": "Fri, 25 Dec 2026 11:03:41 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Sagar Defence IPO Allotment Date: How To Check Allotment Status Online, A Step-By-Step Guide - News18",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSmZxb0pFeVE0WXRBaUltNGVCMHIwS0tja3RPS2dWdlJDb3FLNHpzTVRwY2V1MEdZQkhnTzlvWlZGTXh6dTZfYnE0M3pROF9EbmVMWXdwdnEtc29BazkwWk54cnY0RUNYck13elI3eEw3Ynl5a3JXTmxiN0o3OXpRT2ZZRU56RWpRZGJ5T1FURHgzNVBEMDdVcHlYbjlhanlweVdONmdSUk9GXzA4VF82MTg4TUdkV3o3OUM4RG9PckpTY0hTbXQyZDU2Yzl6bzg0ZGFlemlYLTJUdnot0gHcAUFVX3lxTE9KZnFvSkV5UTRZdEFpSW00ZUIwcjBLS2NrdE9LZ1Z2UkNvcUs0enNNVHBjZXUwR1lCSGdPOW9aVkZNeHp1Nl9icTQzelE4X0RuZUxZd3B2cS1zb0FrOTBaTnhydjRFQ1hyTXd6Ujd4TDdieXlrcldObGI3Sjc5elFPZllFTnpFalFkYnlPUVREeDM1UEQwN1VweVhuOWFqeXB5V042Z1JST0ZfMDhUXzYxODhNR2RXejc5QzhEb09ySlNjSFNtdDJkNTZjOXpvODRkYWV6aVgtMlR2ei0?oc=5",
-   "date": "Fri, 25 Dec 2026 04:53:49 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas? - IndiaIPO",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLV9Ybm5FaHctSExqTHNpakRCQzVBS0lkaks4RW5HTXl6NlNvc2xQQ2ZIOXZkU2dIVGh1NTFpV1ExMzRyMGpVbUVGeUhGRVMxYy1QeEd3UnhkNGpxeDJibHR1Z1B3Y1FkdGpCalRnSGZlaVdaS090NUpJQVNOUmc3NTNiUXhnN2p4WXRBejEwWjhGM2RLU0xDeDJmNEp0YmZ3NktTbUdIVQ?oc=5",
-   "date": "Fri, 25 Dec 2026 02:32:30 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026 - Inc42",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlpkaHViZ3UteEpTRk12aTVkYnRSM0dPMU9rcmtBQk5DOHFpd3gtM3YyMkVQdmFCMC14NVJ5TDRuaEg0eEVYRWFOSTBOQ1Brc1haTXRDWDBlNjBRZHlTNE5DOTkxUWJtWHk5UkhRdGZuQjY3TlppUjVpd1NXT1d6SmpuOVR1RmYwd2NlaHQtWFlKZjFRWHlyLUZ1azExX2h0cl9FNlZQRUtnUXZrLWxkMzNSNmlpNHBzTW91aQ?oc=5",
-   "date": "Fri, 25 Dec 2026 13:23:53 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests"
+ ]
 }

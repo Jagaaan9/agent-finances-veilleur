@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45878.84 EUR, jour -1.57 %, mois -16.71 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45845.18 EUR, jour -1.64 %, mois -16.77 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,15 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com
+- [Marchés mondiaux] Stock Market Today: Santa Rally Starts With a Trade Truce, but Trump Says He'll Sign the Chip Export Bill Anyway - ChartMill
+- [Marchés mondiaux] Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000 - Livemint
+- [Banques centrales et taux] Le « dollar de l’IA » fait plonger l’euro, vers la parité en 2027 ? - Yahoo Finance France
+- [Chine et Asie] Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - Forex.com
+- [Intelligence artificielle] Isomorphic Labs has $5 billion to prove AI can discover better drugs - Drug Discovery News
+- [Rachats et fusions] A Historic Deal Between Apple and Amazon to Boost Satellite Services on the iPhone - آي-فون إسلام
+- [Pays émergents] Rs 11,400 crore in 3 years! How India's IPO boom minted a billion dollar fortune for investment bankers - The Economic Times
+- [Crypto] Crypto in Your Employer Retirement Plan? Ask These Questions First - Yahoo Finance
 - [Anthropic] Where Will Anthropic Stock Be in 5 Years? - The Motley Fool
 - [Anthropic (FR)] E.T. et King Kong occuperont les après-midi de vacances sur France 2 - Mediaterranee
 - [Petites valeurs en croissance] Fervo Energy (FRVO) Stock Looks Overvalued On Its 81% Monthly Run - Simply Wall St
@@ -449,12 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] FORVIA Cours Action FRVIA, Cotation Bourse Euronext Paris - Boursorama
 - [Intelligence artificielle] 2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail
 - [Résultats d'entreprises] Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow? - 24/7 Wall St.
-- [Pays émergents] Foreign Investors Pull Out ₹13,800 Crore from Indian Equities as Market Sentiment Weakens - Bold News
-- [Anthropic] 3 Winning AI Stocks to Double Up On for 2027 - WEEX
-- [Chine et Asie] Oil rises 41% as Thai stocks beat Wall Street and Bitcoin falls 43% - Nation Thailand
-- [Intelligence artificielle] 2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail
-- [Anthropic (FR)] Action Anthropic : pourquoi le titre monte avec les acheteurs d’IA - FinanceFeeds
-- [Banques centrales et taux] BCE 4 février 2027 : dernière décision de Lagarde, une surprise ? - Admirals
-- [Défense, énergie, matières premières] HANetf ICAV - Future of Defence UCITS ETF - Accumulating (NATP.L) stock price, news, quote and history - Yahoo Finance UK
-- [Chine et Asie] ONDS, KTOS, AVAV, UMAC, RCAT Stocks Rise Overnight: Pete Hegseth Says Pentagon Wants To Move From ‘Years’ To ‘Weeks’ In Drone Procurement - Stocktwits
-- [Chine et Asie] Huawei employee dies in fall; family alleges workplace bullying - China Labour Bulletin
+
+Sources indisponibles ce passage : 1 (exemple : actu Introductions en bourse: HTTP Error 429: Too Many Requests)
