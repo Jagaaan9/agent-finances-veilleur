@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T18:50:38.620764+00:00",
+ "mis_a_jour": "2026-12-26T19:00:38.560290+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46353.53,
+   "prix": 46322.98,
    "devise": "EUR",
-   "jour_pct": -0.55,
-   "mois_pct": -15.85,
-   "volume": 51.81023506,
+   "jour_pct": -0.62,
+   "mois_pct": -15.91,
+   "volume": 52.03777859,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONk9NZkFVbmhzZzFwOTNyQ0txek5tc0VpRkFFUUt1RjBfVmUteFlSWWRQMC1kZmtTNF9UaERfVWF6NnJ6eDRkVGtmODZHMFZYZFhycFl1eXJpeHpVQkhwMnF0ckVRc1pZYzJBYUtNUXdhSXNsVm5abFY3Y3JCY05xaUJOT2JaZXNaV0NDSlJ0UnFQUmtFcE1GczN3?oc=5",
+   "date": "Sat, 26 Dec 2026 15:23:31 GMT",
+   "vu_le": "2026-12-26T19:00:38.560290+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La rotation des 2027 votants de la Fed pourrait orienter la politique vers les dovish - Cryptopolitan",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11MzZGb0VVS1dRaDktNDlETDFsem9Tc0JibTFxem80RlJ5ZXVqTFZiTlRoMks5Sy10Q29QQi0yc3phOUdOWm50dFVyVlJuSnZOOFRoZGNuc3NtM3dqMEpLUUhxUjJfRlRHc2xzTUVCcFZKc3kxeWRB?oc=5",
+   "date": "Sat, 26 Dec 2026 16:57:56 GMT",
+   "vu_le": "2026-12-26T19:00:38.560290+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Stocks Rise as Investors Anticipate Year End Rally - BeritaJejaring.co.id",
    "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PRml5S1BHV0E3ZWRfN0JXbHluWjRnS2xyRmJ3dzNoWXQxeGsybXdEWmFMX1NTak9vNnBiVDE3Mm81Yy04WWQxLWpBQndXWmpqLTU0TVFROVdtaGo1b0NXMVBaOHV6eGxhX2hzZ2xra1NEN0k?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "SOL price on Dec 26, 2026 at 1am EST Crypto Prediction Market - Robinhood",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY1l2S1lCaTRPTWwxY3poX2sxQTFTcFQ1LTMtbXZwVEk1TUZaWHF1amJvU1piRkxOLXZ3Ym9YWkZ4R3U4VHRuTWIzWUpDaGh0U3FTNmhXX2FocXJGMFR1VFdvY2NwN1N1Nm8wWVBLcG5teFlTbXZYU2NOQ3c2LWdKd21mMmRMWkFaR2hlX0gxUFJYQk1aRjNnRjJMR2JIOURmM1M4YkU2Yk1JbS1qc2c?oc=5",
    "date": "Sat, 26 Dec 2026 05:04:12 GMT",
-   "vu_le": "2026-12-26T05:10:37.965828+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 25, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkM3UEJEOXo4MWxUdUVXaW1HdjdzSFcwekwycUFHYTZDaEdYR2pGN3UxdG5rZjVuaVdaYm5HeEVnak5DY1AwclZFUUVYSDZNRTlJZzFHVlQxVW1maUZfX2xTWXpBRHJGZExKNGpfai01akZ1OU92N2syOWs2NmdvdW93Z3dVcTB4d2lqMm1Mb3RidzV5ZjR6bXdBTGlmSldVZUZ6dDc4dm9COGpSb0E?oc=5",
-   "date": "Fri, 25 Dec 2026 19:02:41 GMT",
-   "vu_le": "2026-12-26T05:10:37.965828+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHE4U1NnY2c4YjZTY2hMVWZqWVY3M0VHbkRnVmpNVmZYZmdGNjRrckFxY0JvN2N0NzlkWE93U3luLVVTUjhveDR2YmltYjc4cjNQQWhXd1gwX2VJRnBaMFN1aHcxNmFfSklQS3h4Q3BjUmNqbDZfOFpjanNFYXVMeGJJVS0zV3dZWk1xeTJxdmRuOGkwOGJlbDVVbGsydlhrVUlhRFRzajB4ZjBob0FvNHZiajFvQ2pkb1ppZEtR?oc=5",
-   "date": "Sat, 26 Dec 2026 02:24:40 GMT",
    "vu_le": "2026-12-26T05:10:37.965828+00:00"
   }
  ],

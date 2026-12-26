@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46353.53 EUR, jour -0.55 %, mois -15.85 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46322.98 EUR, jour -0.62 %, mois -15.91 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] 19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - Yahoo Finance
+- [Banques centrales et taux] La rotation des 2027 votants de la Fed pourrait orienter la politique vers les dovish - Cryptopolitan
 - [Marchés mondiaux] Wall Street Stocks Rise as Investors Anticipate Year End Rally - BeritaJejaring.co.id
 - [Marchés mondiaux] Wall Street Analysts Raise 2027 Targets for AI Stocks - Limapagi
 - [Anthropic] Anthropic Stock Has Surged Since Its IPO, but Key Risks Loom in 2027 - Benzinga
@@ -456,5 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained - Livemint
 - [Chine et Asie] Xphor nearly triples in Shanghai debut as China's other chip stocks sink - Startup Fortune
 - [Intelligence artificielle] Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access - Forbes Middle East
-- [Rachats et fusions] Adtech Consolidation: AppLovin's $1.5 Billion Bid for Criteo - MarkHub24
-- [Pays émergents] India data centre growth hinges on compute demand, expansion beyond hubs and infrastructure resilience: CB - The Economic Times
