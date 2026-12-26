@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45984.71 EUR, jour -1.34 %, mois -16.52 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46002.18 EUR, jour -1.31 %, mois -16.49 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Asian shares are mixed after chip stocks sank on Wall Street - 朝日新聞
+- [Pays émergents] Vietnam's single-exchange shake-up leaves most Hanoi stocks in the second tier - IntelliNews Lambda - IntelliNews
+- [Pays émergents] Ukraine's business lending boom fades as 50% bank tax and war risks point to 2027 slowdown - IntelliNews
+- [Pays émergents] Bangladesh sends central bank observers into 15 lenders as bad-loan exit scheme falls flat - IntelliNews Lambda - IntelliNews
+- [Défense, énergie, matières premières] Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did. - The Globe and Mail
+- [Crypto] CC Defies Altcoin Correction While Bitcoin Slides to $49K: Weekend Watch - CryptoRank
 - [Résultats d'entreprises] HP Stock Is Up 7 Straight Days and 23% Above Analysts' Average Target. Time to Take Profits? - 24/7 Wall St.
 - [Petites valeurs en croissance] Occidental Petroleum Stock And 2 US Energy Plays Built For Higher Oil Prices - Simply Wall St
 - [Anthropic] Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail
@@ -452,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Toulouse reçoit Toulon au rugby dimanche à 21 h 05 sur Canal+ - Mediaterranee
 - [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
 - [Intelligence artificielle] China Threatens Retaliation Over U.S. AI Chip Export Bill - Radio Rebelde -
-- [Intelligence artificielle] 2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Motley Fool
-- [Bourse de Paris et Europe] SAFRAN Cours Action SAF, Cotation Bourse Euronext Paris - Boursorama
-- [Intelligence artificielle] China vows countermeasures as Trump prepares to sign AI chip bill - Nation Thailand
-- [Résultats d'entreprises] MU Stock Slides Even As Chipmaker Expands US Critical Minerals Push - Stocktwits
-- [Résultats d'entreprises] Starbucks Is About to Beat McDonald’s Stock for the First Time Since 2020 - 24/7 Wall St.
-- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
-
-Sources indisponibles ce passage : 5 (exemple : actu Marchés mondiaux: HTTP Error 429: Too Many Requests)

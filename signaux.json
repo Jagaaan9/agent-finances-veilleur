@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T12:30:54.414669+00:00",
+ "mis_a_jour": "2026-12-26T12:40:55.603403+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45984.71,
+   "prix": 46002.18,
    "devise": "EUR",
-   "jour_pct": -1.34,
-   "mois_pct": -16.52,
-   "volume": 41.54549985,
-   "volume_relatif": 0.22,
+   "jour_pct": -1.31,
+   "mois_pct": -16.49,
+   "volume": 41.75918126,
+   "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian shares are mixed after chip stocks sank on Wall Street - 朝日新聞",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DZDN4QllyNjRZVGJtVHFMUFpOeDJCc1NTVW9IZk1OTmVNTFlOeEgzYldFNWhmWHlKWTJXcVRSOElXSjdIOTgzRE5LMU0wN3lac0MwampUUmVMQzJkUFE?oc=5",
+   "date": "Sat, 26 Dec 2026 11:44:44 GMT",
+   "vu_le": "2026-12-26T12:40:55.603403+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Vietnam's single-exchange shake-up leaves most Hanoi stocks in the second tier - IntelliNews Lambda - IntelliNews",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZjUxbllDaFp5aU81LXdKWE4xZXB0SF9USmNQX0U2R2Jkam5iTG80WDUzOXZHcERUNGprSUdVUXZCX3JTOFVSMmVXNS03RTNYWDVZcC1kQnRSYnRJXzdGQ000QjZnRno2T1VaZ2ZkSUJNOTNnek5DNFg0UU1qMU80eFZjR3ViZ3IwcVM1bFZnOUhOUnR3OHk5R2VEcEp2OTdEdlhfTk9wRHdRbEFOSEtfX255dzVneG9hTTktSk45bzZ2S3c?oc=5",
+   "date": "Sat, 26 Dec 2026 12:28:54 GMT",
+   "vu_le": "2026-12-26T12:40:55.603403+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Ukraine's business lending boom fades as 50% bank tax and war risks point to 2027 slowdown - IntelliNews",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSkR6emZGcWtTT2F4RkZqdklnb2stR3g1NWFRbkJwUlAzV0pVT3NhNkZWZXhzWFlobDJlR0J0YWlDWEdfZV9fanJTekI2WEUwZEVQOFlmR3RJU0JlanVxTE1WODAtTUsyTTB3Nl9QWWpUaDF5SkprZjFpTlB2aHRaOGd2eVJ3OFFoZkVtMkR2MGRzOF9qM3lZbHJjSTZKTnpuM0ZOVUhmV0E2ekV0U0lwb0xTNmt0SEV0?oc=5",
+   "date": "Sat, 26 Dec 2026 12:30:53 GMT",
+   "vu_le": "2026-12-26T12:40:55.603403+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Bangladesh sends central bank observers into 15 lenders as bad-loan exit scheme falls flat - IntelliNews Lambda - IntelliNews",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa0YxS29hR0xabENlOGQzX29UOFAxZVM3TjVVWkhZWHREUzBmY0tHdzNHUF9MSjdWdUpvZUhsYnhxRDhrR1Nya0JRcnlhVFdGQXVkWXlPMzczUFllLWJNSHZJcVlaU19uU0ZNUXk2ZjEyMm1COGFudTExcmVQZERwMWJoVU5VYUE1VWs5aHJKQjFNZjNiLTJUTXJ3UVkwLWJmYmpNRzNjTk9hajhYUms2X0NiQmZITVBsQW4yUldiTVYyZmJCVE9YNkhuOW5ubk5NWHBXTA?oc=5",
+   "date": "Sat, 26 Dec 2026 12:30:26 GMT",
+   "vu_le": "2026-12-26T12:40:55.603403+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPbTR4dXdXSkFQMFlEenp4Ykk5ckVCYTJGMHN6T01veUw4MEltZmtzSjZlZG1rLTFjaUV2b0g1XzUtMGx1eFliWThGc1JLWDNaQWFjWkpPUDJMRkoyU0ZfZE9SVVY4dTM3Rk51bVJFRGtCSnJnOGdOajZYWk5vMTBIWFhTTVNUNjNNVURtNkx5XzBxc3NtcmRjeE5sejFpRXk2dmRiVFJCQlRlamtTS0tVZkllQnhVSUttYVE4QS1iVWdxN3BHejhuTnBiZzltdlpPZjJCcWlQZl9BQXJwVUVHZHYzdS1xSGFVRTZWUl9PS09hNE9BQ3ViZC02eEZvcWVU?oc=5",
+   "date": "Sat, 26 Dec 2026 12:30:29 GMT",
+   "vu_le": "2026-12-26T12:40:55.603403+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "CC Defies Altcoin Correction While Bitcoin Slides to $49K: Weekend Watch - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa0xaSVpjVTJTWGtMVEpNUUNRQVQxWk5MRXFjcUdtYzBFU2JfczRkcVQ1QWJUZ3dncl9jbklVSW5QZFNQRS13bmh3SlNQOEdqYnZRLVNkcHNGVG8ycktUWWczNGYybndnZk9NSnZvZ3hoWUVaek1welpMQWg1U3B1TkhWQXk0MU1Qbzlaa2NFZG1VdFpiSlFuWjRtS0k5b25kYjR5dmhZdDFtNzVT?oc=5",
+   "date": "Sat, 26 Dec 2026 11:44:35 GMT",
+   "vu_le": "2026-12-26T12:40:55.603403+00:00"
+  },
   {
    "sujet": "Résultats d'entreprises",
    "titre": "HP Stock Is Up 7 Straight Days and 23% Above Analysts' Average Target. Time to Take Profits? - 24/7 Wall St.",
@@ -6383,55 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON2ROUkJuZ0xiY3IyZ2l3ZEs3ZkpIajNtNkYzWVloTkRRMk9HNzFfT2VXdlk0R1BHUGs4bnV3QkVvRjF4RnFSdXFId29VQXYybXE5SGhJS2s0MzB3eDZqcUNlOXRzRWpTOEh3VkxmMHJRa0pqa0pmNDRBVmk3UVlfSG9sLXViaHVNMWZtSUxndUUxOWFOZElNY3pvUENHdEtISHp5ZWk2d0NwN0JXdElGZjFBRWo?oc=5",
    "date": "Fri, 25 Dec 2026 21:03:03 GMT",
    "vu_le": "2026-12-25T21:10:40.282028+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 25, 2026 at 10am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXhGTW5nZHk3RVprWDRsZElGQ3l6cmZPN1BWRkxyaE9LOXFNUjkydEpNcWpHd2FpVnc2Y1VUMGlUQ2xUVEQ4cmIxeTI4a3FPVkVwZmJsRkxsaGpMOG83a3VRVW1MUHRzaE1EeTVjVUlHdGdmQWFvNDlFZlhxY3hNZG5kUHZRWDZiRzMwQmRxMndVY0plRkc0YndkN3JLV1Rval9kV2JOcVZ4Y2htRzRhcXdTZDZ5dw?oc=5",
-   "date": "Fri, 25 Dec 2026 15:00:00 GMT",
-   "vu_le": "2026-12-25T21:10:40.282028+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Zhitong Analysis of Stock Connect Holdings in Hong Kong | December 25 - 富途牛牛",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUWNaLUlraHBZSU5SY3BGQUpzcFFQeldxS3RBcjhPUVN6X203SUZ2UlJOdFFGVFZZNnpNcWtFSjFBb1ZaMFRaUlFHZVd6Y0RfRjhrQWl4cldGZXdsWVNPOV91LTNwdDB1ajdndGlnOXdPM3BNUS05Y3ltSzBSYVFlYWdHT2hmU1R5NVk2Tl9Sa01pWjl5N2xKSkdsN29DTzF1SFZNeGREUFNlcDA?oc=5",
-   "date": "Fri, 25 Dec 2026 00:30:01 GMT",
-   "vu_le": "2026-12-25T21:00:45.096698+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "3 Winning AI Stocks to Double Up On for 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ0UwTDlmTUlsampZalozWmFiRkdldC02YVNzRzZDbnAzTUNYYlRPUjA5VW5kR2hIcnczLUczX1luaTZ4ckwxaDVZVFFrdFI2WW4zUlFZbmRDRjFqRDAzd3ZvX3cxS1p0bUlOSmtvV1FtOTFVYUdRM3V2SEtQdEpqem1uT3EzS05NVjluR2RyS1pBTEJoSzVmLXlCcGlpNGhkWkNTVFdyWFFsQnc1dXdjZHE3c3JXVURLb3lySF9ET2pPdjFQa3U0?oc=5",
-   "date": "Fri, 25 Dec 2026 09:43:30 GMT",
-   "vu_le": "2026-12-25T20:50:40.047775+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump says he will sign bill curbing China's access to US AI chips - Euronews.com",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQkdtNUUyYWh0bU1EZFVZSm1zZ05wTzMwU1M2bkNSNjd4UmVfajg5UzhPN2Q4MHJNS1Y0Mld2ZTRJRkpDTDVtdjRTTm5mN2RGT0RlX3pWRk51UnJxanhVYTVBSTloTFpVTUNMeUg5UzJqMk5JVTRBSXd0U2k1Q25aQVg0eHdzQjBwSjdGaWgteld3UTZMb2lwb3JOek1lUXlieVZZ?oc=5",
-   "date": "Fri, 25 Dec 2026 15:56:09 GMT",
-   "vu_le": "2026-12-25T20:50:40.047775+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5",
-   "date": "Fri, 25 Dec 2026 20:09:45 GMT",
-   "vu_le": "2026-12-25T20:50:40.047775+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Sensex sinks 861 points as hawkish Fed roils global markets - bfsi.economictimes.indiatimes.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzItWTdDXzBQTHpwZ01zTzVGZE9JcXh5NVU3MTIwMDNiaWhMRGdKTTZDTE5EVjh3T0ZDX2hNN1VuN2xtNl9lc2prQjUxekhSVng1YWRjcVN1MDRISzVpUzFJZ0lCVzM1V1J4QncxRy16d1dLYUkxY01TV2pBdUFwS3U1X0NRZ2RVZHhULVRDbVgtMkNacnNZSTdWUGNxT2ZrbW13OS0zZC0zMHlsQzBDYkdHYU53Z9IBuwFBVV95cUxOM2dkZ21FNl9rUTRfUlVfaENVY1QyR0UxT0pvQUhDeFZKVTRLV1BJYUpJaTZRMHltUWYydndCLXF1QVZCNE9SOTVvZ3dTcDU5dXV1MG1YaWNxbG9sekhVR1lxbmdRYkNyU3dUVGJkRDN5NFVkNVV1dkhoems0ajZHLVJ6TEpVM2tjcmVlNWs1M3o5YWhSSEQ4V29HZ0JYMVRRU0FXYW56MmFuYnVzaEl6UFNFeHdPbUgzeGI0?oc=5",
-   "date": "Fri, 25 Dec 2026 08:58:24 GMT",
-   "vu_le": "2026-12-25T20:50:40.047775+00:00"
   }
  ],
- "erreurs": [
-  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
