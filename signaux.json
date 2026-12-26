@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T08:00:40.594712+00:00",
+ "mis_a_jour": "2026-12-26T08:10:39.088291+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46011.73,
+   "prix": 46063.31,
    "devise": "EUR",
-   "jour_pct": -1.29,
-   "mois_pct": -16.47,
-   "volume": 28.81413639,
+   "jour_pct": -1.17,
+   "mois_pct": -16.38,
+   "volume": 29.21557176,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "La nouvelle formule de Nagui a réuni 1,8 million de téléspectateurs - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmdwcTV0bDJTTEZIdnFiWmt1aUJrTjdVMlE5RXY5YkFKTEJYNlF6UVZ2VlhBZXYwWGQwcFZYS3B6OGU3LW04dXZfM3VKZkRNbXh5SGt0Y0ZvRm8wNHhWMFVNemlKZl92VS0xMHNqVDRzWHR6Ym5NYVZ5OFdZUGxMSkREZllxaHl6di1ETFBmQkxLWW9OdFJPME5LbU9ybGY4ZE5VOEFrNkcwSW8?oc=5",
+   "date": "Sat, 26 Dec 2026 07:13:10 GMT",
+   "vu_le": "2026-12-26T08:10:39.088291+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Immobilier américain : les ventes s’effondrent face aux taux élevés - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSkYzY21Xcm81aUVnc3JMenBVV3hoeDREcF95RnNTcV9rbTE2azZxSE9pQmhMQVJDTjNTb19FUzAxZzhJejNMX1hRcXk3NFRHaUlJNzMzQVhfN3E5YTA0NTIyRklRb2p4WWxiTzhyR1N2Q0QwNkVUMzV4VkhZcTd6WExBTi0tc2lJNTlFNThrT0NHOURqNkxZVXNsZ3pXakRZMFBIWmFiRXRKVlVNcDF4bkg5dlByb2hGLU83YjIybE10Z2EyRllaUF9rNlhILXlVb0xNVjRIVzdlOTFlRmZObTd3?oc=5",
+   "date": "Sat, 26 Dec 2026 08:00:00 GMT",
+   "vu_le": "2026-12-26T08:10:39.088291+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNZ0NyMzQyOGZwNG0tUlBzMk91U1pKMmtsUHY5RGNDcEZsSUUybnM0OFRpY1VSb1JCMWhzZUxsNTlkQndBYW1HTG1DRHFRMEZual8yTm5raEZfc3dQTWdfT01UQ3U0dzdZMDZjeXNpSE1fdVoySDVvODh5VWtkOFZ3U2Nva192LTVCNTJMV1NhUm5OMXBjdVNzallWeDRDMmcyWFkxdkNldVZZbTFaRS1uY3FZSml0S1pGLWRlZzdhN3ljYVAwSTlmZTktRHJyN0hsa1NBaUpEWXZiMTQzTnJObGVsT0wtVDVvM1gzU1JQcFJLdDRUbGt4LS1vVDJhVlF0MzRrYTRLcEJVbV84NDJUbFJoQ1Y4YmRZX0libHdrMGx2c2E0Uk1Hb1hxd056ZEE2Q3c?oc=5",
+   "date": "Sat, 26 Dec 2026 07:30:28 GMT",
+   "vu_le": "2026-12-26T08:10:39.088291+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "North Korean Hackers Reportedly Used Four AI Platforms in Crypto Theft Campaign - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc3BvZ1Bnc1ZRcWFSbWNZSVdZWG9zMGdGRUMtN3I4TmkwUFZFNElrXzJMQ2ZETW9yZE56TlJjODlSMlFFeUc1YUc2eEtmNHZvRkdiV1Utem5fSEtLUkdfMGNDUm9LcExDcnAzX2VOb1IxTktWMlJ2djBfZzZ1clRycVVtU3FpSlE1MVBkeHNJaHdvcU5jcU8tNWFHZ3BUREJhZm1VSUlLTHU2Zw?oc=5",
+   "date": "Sat, 26 Dec 2026 08:01:46 GMT",
+   "vu_le": "2026-12-26T08:10:39.088291+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Luckin Coffee covers Mong Kok signs after funeral home jibes - China Labour Bulletin",
@@ -6396,34 +6424,6 @@
    "titre": "Cyberattaque : 2,7 millions de contraventions potentiellement piratées - Le Revenu",
    "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNEN2WldnbElMbDFNVTNQRmc4cUotSS1NeGREc0p6dFQxQnRGYXd3U2tTWG5TVmNzVmpRNVpfSHdJal9YUHY4LWxlcUxfaDFYR24yUDkydnpZZDNmcXJrR3NHXzFiUDZWVFlRM0pMRkJtVmd1blhFUW80ZUJNY2FXSkNoWklTM1Y2ZWRLaldFN1BvV3BYbFZKa0dMUFcyaUcxWTkzVFJHSnBObjVKSFk4bXpGS1puSEttakVLRzNsdXVteEFmS0pPbjUyMWtGQy1YX3dXLXVqTTRob3M?oc=5",
    "date": "Fri, 25 Dec 2026 13:58:00 GMT",
-   "vu_le": "2026-12-25T17:20:40.127389+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Meilleure année depuis 2022 en vue pour le dollar, porté par la Fed et l'IA - Tustex",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcnhzS1g0TUJNR1lLbkcwNHRiZnZfNG96ZHNQZ0pFZ1dNUUo4VURBOE9XNWp0YjNweVN1TXFuWHdsNFVIZHo4Q01sSE9FZU9ndkdVSERTOS1iWmctM29pZTRhZC1JSVVPTlZIUUNhTEhyQkJjU3pOWHpLbjFUVVhaWnFqeUNzM1NiUDRaaXFpSnQxd0ZETGh6Rl9DbTBrbTV2akJac04tbGJvd3AyNU5MYQ?oc=5",
-   "date": "Fri, 25 Dec 2026 09:54:00 GMT",
-   "vu_le": "2026-12-25T17:20:40.127389+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "International Business Digital Technology Limited Market Cap – HKEX:1782 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jbk9rU1pKWWlrUm01LUJndktsZWdVVk44b0FIdGt5Zk8zczdhUWFkZm9JNEI4eXJ3U1lJQUYwR3plX05ZR0c5REJXQWpSSXA2a1ZwMGVSbHoyNG1NaWIwc3M0NXp6dWpiTkY0TWhaY1JmY3B1Rzdn?oc=5",
-   "date": "Fri, 25 Dec 2026 16:04:48 GMT",
-   "vu_le": "2026-12-25T17:20:40.127389+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Independence Realty Trust Announces Anticipated Closing Date of Merger with Centerspace - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUFFQ25QVkFaQ2kzMy1BdEtod0V5V0s2WEV0U3Q2VVRXZFBmSFBIYXdtRUdMZUc3NmxlV1ZRUG53TnJ5WC1aZmVZc1hIZ25VRXJMLVYyc1I1Q0U5TjU5dGN4d2ZETGZNclFpX3ppakpZT0w4TUlfVGpiSzF4WUU2UDNvYmo3RDR3eEh4RXNJQjdiWVZ3WHhSTkxMMnlJa3JWS2VybmhadEVzWEJOa2RGVHFlTURHSTJHaXc?oc=5",
-   "date": "Thu, 24 Dec 2026 18:19:01 GMT",
-   "vu_le": "2026-12-25T17:20:40.127389+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Oracle Is Down 38% This Year While Michael Burry Issues a 'Could Fail' Warning. What Would It Take to Get ORCL Stock Back to $150? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWmoxcVp2Z0lMZmVCMzVyOTdsN2xjQUtpcUcycEstaGViQjRGTnVkZEhreFdXd2tVTmp2MDh3b1VUTzducGY4bFlBR2FseFRNa25ienl3WTNBLW5kSzVpbUl6cmpaZHBnOVZ2YW15Ym9uMGJNZnhZdlJudHlxZUJQOVlFOXlaYzRlOXV6NkNSdTlmX29mQnpyX0FtYl9nc2EzTGxlQzZMYm9CNzdwTi1ydjJuYnVuR1dzX2RIcnpiLUpLQkMyaXVaUnVNM09BeTR2OGNzR0Jsd1VJTGRUcUxiU28yVUtrWjQ3SkVJVjZzWHk0THZzQzJJdVhEVTI?oc=5",
-   "date": "Fri, 25 Dec 2026 17:09:00 GMT",
    "vu_le": "2026-12-25T17:20:40.127389+00:00"
   }
  ],

@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46011.73 EUR, jour -1.29 %, mois -16.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46063.31 EUR, jour -1.17 %, mois -16.38 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] La nouvelle formule de Nagui a réuni 1,8 million de téléspectateurs - Mediaterranee
+- [Banques centrales et taux] Immobilier américain : les ventes s’effondrent face aux taux élevés - Le Revenu
+- [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail
+- [Crypto] North Korean Hackers Reportedly Used Four AI Platforms in Crypto Theft Campaign - PrimeXBT
 - [Chine et Asie] Luckin Coffee covers Mong Kok signs after funeral home jibes - China Labour Bulletin
 - [Rachats et fusions] Imperial Brands board open to £30.2 billion takeover proposal from Altria and Japan Tobacco - CEO Magazyn
 - [Rachats et fusions] Marblegate Buys 27,467 Barrels of Kentucky Owl Whiskey in Bankruptcy Sale - Vinetur
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 25, 2026 at 10pm EST Crypto Prediction Market - Robinhood
 - [Crypto] SOL price on Dec 25, 2026 at 10pm EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Asian markets mixed as US-China trade truce offsets chip tensions - Free Malaysia Today
-- [Banques centrales et taux] Le dollar américain est en voie de réaliser sa plus forte hausse annuelle depuis 2022. - Vietnam.vn
-- [Chine et Asie] Semiconductor stocks lead losses in China as tighter US chip curbs loom - 联合早报
-- [Petites valeurs en croissance] 3 Exchange Stocks Worth Watching As Bond Volatility Lifts Trading Activity - Simply Wall St
-- [Petites valeurs en croissance] Filtronic (AIM:FTC) Stock Looks Above Fair Value After New Contract - Simply Wall St
