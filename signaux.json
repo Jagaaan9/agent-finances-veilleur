@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T06:10:40.028514+00:00",
+ "mis_a_jour": "2026-12-26T06:20:39.052584+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45752.93,
+   "prix": 45762.2,
    "devise": "EUR",
-   "jour_pct": -1.84,
-   "mois_pct": -16.94,
-   "volume": 27.38216503,
+   "jour_pct": -1.82,
+   "mois_pct": -16.92,
+   "volume": 27.46876676,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Asian stocks surge as Anthropic IPO lifts sentiment ahead of earnings, central banks - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdy1kS1hqU18xTUUxSkpKRmZmM2xDYzllOFJ2Z1JIc2FTY2NnOFl4OUtfTkpwY0tVSmFRWk5BeUtWMWJZd01FbVZJYUdma0NoVW0zVVMtWTNqd1JwSVppNVdfU0hvQlB2N0xQeDBzS3Q2Uk5RUXk3cmVHcDNjcEswTHA1c2xMQzN2NVJkSDFKQ2F5WlpyWmN0RzhFOGtZenZwTGR0dWwzZWVyRXRhSFE?oc=5",
+   "date": "Sat, 26 Dec 2026 04:11:16 GMT",
+   "vu_le": "2026-12-26T06:20:39.052584+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out? - Fello AI",
+   "lien": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDOTIyU1lXSE9mNHVFNWJ6QnJFMWwwV3lxa1VlcUxaUHdVTF80MnBRcl84YmlDMnM5WTZKaE1XU0FYTTA?oc=5",
+   "date": "Sat, 26 Dec 2026 05:31:54 GMT",
+   "vu_le": "2026-12-26T06:20:39.052584+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Livret A, LEP, compte à terme… Pourquoi la rémunération de ces trois placements va augmenter en 2027 - Ouest-France",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOaC1FQm1yakk1a2RmT3VkaWVfc2RvNllRRUhNaDA3Q1hfWGZRQ2J2T0ZVN3h2MF9rTmtsRk1lOU5KS3dhaDhSUmtrbXhkdmVaMHhxLUhkWjZvM2t3eDU3b1VvcHd1T0x4amRpRmdtemFiRkprc3BvRktVSTZISlVQUzRaMlBqQ1hyTmV1VzZ0eDdLOTdQUk9MOTZEYkdzUnM3VGlXd29hUjlfc1hfMUgtanAyRVlSalhYZmkwdDBuaVdlX0MxaG9pa1VCVDh6dmtfcjBjUUpKZUxSUHRETUloSUEzSlMxYURXWkQtSEI3Q29IUExaVkcxX1RHZ0FfSlBUVlotQjNEeXJ0NE0?oc=5",
+   "date": "Sat, 26 Dec 2026 06:15:20 GMT",
+   "vu_le": "2026-12-26T06:20:39.052584+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "AIRBUS Cours Action AIR, Cotation Bourse Euronext Paris - Boursorama",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVjVZNGhlWk5NbmQ4d1dhUnJqN19CeWs4S0dnaUZIeDlEZVpkLWZhZHFUUzNrTkw5aU5oYVN3ZzBCZ1dNbVpyVjNqd0o2aEhZQWU3a2YtelNQdWc4dkpFOWN5QzRPWElvLVByZlNzV3FXcnBRODFSZEg3LW9Tdm10ZUNfRXZDTlJDT0JMN3l0YUFpcTFZajltWFFrZFgweGN2NkhWTFVpMDNRbVlsOGNfVklvUDJLbHA3NGptY1FKXzJlZlVCSXo2X25GUGtfRkJOcF9YUHUtVUNEb1BIU3FvZ2xZZ1VJa2V4MEc5ZE8tYXVmQkNFMFFB?oc=5",
    "date": "Thu, 24 Dec 2026 16:01:33 GMT",
    "vu_le": "2026-12-25T16:00:33.442338+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Can A Santa Claus Rally Lift Wall Street’s 2026 Returns? - Forbes Middle East",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLXdXU0tYSEgzVEJEZEFYRFVKTGxsSnY5Ym1SMmlfa3FGazRncnBZMXRfRFEwQ0p1cm5yWnB4Y3R1MkFrLS1ZTjNjeV9aek5JN2ExaDhxSjV6bWVzMUlwSzh4aWNkX19fUlZOZHQ4TGh4c19sbUYySlFENDB1WXhfR0RYeG9TTGxadU8tMG9SZXBsa25aeUc5TjhPQllWNERvWkxLaUtENVgwdjlocHBPay0tQW9lVDRJQlUtZVhCZDhNRDljWXpCTVpwMW1waVU?oc=5",
-   "date": "Fri, 25 Dec 2026 15:31:27 GMT",
-   "vu_le": "2026-12-25T16:00:33.442338+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "NFLX,NVDA,META,GOOGL,AAPL,AVGO,SNDK,MU,ORCL,TSM,MSFT,SPCX,IBM,INTC,NOW,BRK-B,AMD,AMZN,PLTR,MRVL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRW10QjFqT3RBWFJ1M0dxaHZyZnVNRHBrNnlHaHh3QjBvOTlRb3ZrUXhUWUlUYlpTU3F6OWlQRlZmM1k3N3gydUk5eGMyT3Zra21wdmpOdEhQYUppRDFnRXN6VVlvYkUtSy1FclNNWnFrTk1fZklkRkJ5aDF6RFFHdGdvWndhXzQ2M2EycUpXZmxmWVZ2R0Q3elUteFk2b09GVGw5TFAwckFTTG5MR3VVUXE4U2Z0eWxBTDk0Y1ZwRktPcS1ZR1pIV05pZmI?oc=5",
-   "date": "Fri, 25 Dec 2026 08:48:06 GMT",
-   "vu_le": "2026-12-25T16:00:33.442338+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Own Amazon For Anthropic? Its Stock Has Paid Little - Trefis",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS0JuWV9paTJvU19WVU4ySEJOSWdNOW94ajhPeTh1TFdJbkgwbWVEdktPOUw0UDF5aFYwdVRGUVZySFVRNDVQeEJoQXR4dVU1a1BwX2dhQWU3MEtSSnFMUG9jZ3F3b0ZpWUxYTGloUVU0R3hXbm5rX25zV2ltVGpXQlRYSXZTcUJtLXNpaW9ST04zSnM5TVJ3TmhUWmNaRlE5cVcxN09KOTlrUXpMUmdKRA?oc=5",
-   "date": "Thu, 24 Dec 2026 17:34:28 GMT",
-   "vu_le": "2026-12-25T15:40:38.065139+00:00"
   }
  ],
  "erreurs": []

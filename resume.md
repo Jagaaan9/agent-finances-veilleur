@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45752.93 EUR, jour -1.84 %, mois -16.94 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45762.2 EUR, jour -1.82 %, mois -16.92 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Asian stocks surge as Anthropic IPO lifts sentiment ahead of earnings, central banks - DD News
+- [Anthropic] Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out? - Fello AI
+- [Banques centrales et taux] Livret A, LEP, compte à terme… Pourquoi la rémunération de ces trois placements va augmenter en 2027 - Ouest-France
 - [Bourse de Paris et Europe] AIRBUS Cours Action AIR, Cotation Bourse Euronext Paris - Boursorama
 - [Crypto] SOL price on Dec 26, 2026 at 2am EST Crypto Prediction Market - Robinhood
 - [Pays émergents] DRDO conducts successful deep-dive trials of underwater autopilot vehicle HEAUV in Arabian Sea - The Economic Times
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Japanese Stocks Fall As Tech, AI Stocks Weigh on Investor Sentiment Amid Reports Trump May Sign Legislation to Curb AI Chip Sales to China - www.marketscreener.com
 - [Chine et Asie] China Petroleum & Chemical Corporation (0386.HK) stock price, news, quote and history - Yahoo Finance Australia
 - [Chine et Asie] S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com
-- [Chine et Asie] Yangzhou's Largest A-Share IPO Is Approaching - 36Kr
-- [Chine et Asie] Meituan (3690.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Chine et Asie] CNOOC Limited (0883.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
