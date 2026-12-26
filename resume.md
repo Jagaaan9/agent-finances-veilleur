@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46174.69 EUR, jour -0.94 %, mois -16.18 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46151.59 EUR, jour -0.99 %, mois -16.22 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] 19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - 24/7 Wall St.
+- [Anthropic] Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak - Yahoo Finance
+- [Intelligence artificielle] What's in the AI chip bill Trump plans to sign: 5 key changes for China exports, Nvidia and your portfolio - moneywise.com
+- [Crypto] Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It? - 24/7 Wall St.
 - [Marchés mondiaux] FormFactor (FORM) Pulls Back Despite Undervalued Views, Is The Selloff Overdone? - Yahoo Finance
 - [Banques centrales et taux] Le cours de l'or continue de chuter aujourd'hui, 27 décembre 2026, dans l'attente d'un possible revirement de la Fed avant un retour au sommet des 5 000 $. Comment les investisseurs devraient-ils répartir leurs portefeuilles dans ce contexte ? - Vietnam.vn
 - [Pays émergents] BI Rate at 6.25%: The stability-growth trade-off - Independent Observer
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] ‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA - Yahoo Finance
 - [Intelligence artificielle] Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - AOL.com
 - [Petites valeurs en croissance] Leonardo (BIT:LDO) Adds Sixth Coastal Minehunter To Italian Navy Order - Simply Wall St
-- [Anthropic (FR)] SpaceX, Anthropic: 2026, l’année de toutes les démesures pour les IPO, en attendant OpenAI - L'Echo
-- [Marchés mondiaux] The 2026 Lifestyle Stock Market: Pilates extends rally, but strength training could be next breakout - The Straits Times
-- [Intelligence artificielle] U.S. Could Widen AI Gap With China by Over Two Months - 조선일보
-- [Pays émergents] Dalal Street Week Ahead: Can bulls regain control in final week of 2026? - The Economic Times

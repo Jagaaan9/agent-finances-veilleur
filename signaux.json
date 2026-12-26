@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T15:20:39.065481+00:00",
+ "mis_a_jour": "2026-12-26T15:30:48.329196+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46174.69,
+   "prix": 46151.59,
    "devise": "EUR",
-   "jour_pct": -0.94,
-   "mois_pct": -16.18,
-   "volume": 44.19552324,
+   "jour_pct": -0.99,
+   "mois_pct": -16.22,
+   "volume": 44.42028365,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVTFsZDlsUWMwZ1F1dno0R05rRDNISm16WkJVYWxDWldvdjd2TW1PeE1Vd2FxcVVRVU1tbTVpOWZrcy1icWhrNXhBUGF6S0tsSXVZMEk4c3lXOGl0YU5ZVnFyTFZZLWhub0NFbnFXa0MxcTJQMWxMdTl4MnJGSFFseXdVZGx5aURFNVBNWm8xWnFITkhiX2JGMXB3N0NCR0U?oc=5",
+   "date": "Sat, 26 Dec 2026 15:23:00 GMT",
+   "vu_le": "2026-12-26T15:30:48.329196+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGo5SS1VSl9RNk5EQ1MtdlBlZTdkc0E3dXpIb2liNy1UUjExSkx4NlZKZHF5aVRqWEJRQWtRcnM0bldlaVp3Q0dIZWRmSUlORV9mbVM3eUs4V2NMSEhlSzh5RUxCRW9vc25LYmFXMkRDTGlaYzFnQUVxOEltRERyNGVSakZuMzdUOU5nVXVtMTZTbGd2STVzVG9mNHFBdw?oc=5",
+   "date": "Sat, 26 Dec 2026 15:13:49 GMT",
+   "vu_le": "2026-12-26T15:30:48.329196+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "What's in the AI chip bill Trump plans to sign: 5 key changes for China exports, Nvidia and your portfolio - moneywise.com",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTFRVFNGVWxZVHI1QjVtOVJFdjNZNm5LRnJ1SlFUNVcyRnJuQW1WcWI0SWJjam1zVVNrLXh2S0h0UWxzZ2dhV2RBc1gwWjVxSXFaN2swM0FZbENsZTRfY1J6N3FldlBVV2txUV9ud0R2bUU0a1VqNjh3VjBWN0Z6ME1OZTI?oc=5",
+   "date": "Sat, 26 Dec 2026 15:20:31 GMT",
+   "vu_le": "2026-12-26T15:30:48.329196+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGFnQ3NvbjM3b25nOVFsYnpIUGlQVFY0M2Y5LUZmajJleDgwUFJVVk0wazFLTm5GalR4T3ZVSW5BX2REcE9wNTctS2E2LU9tajNJRGZsem1KZTRzYUJPM0pwX2lCVkVkdEY0SUJENFZrXzg0bjl0WDQ2WXNYVk1EeGlGekNaSVRGOS1rNnQ0RVJOelcwaFdCYk5XZjlYN2x4Y3o5OVJVbURCZHcxbjloeFJEX0FGeXNsRXFOUHJ0aER2OGtFREp6em8xNzA?oc=5",
+   "date": "Sat, 26 Dec 2026 15:20:00 GMT",
+   "vu_le": "2026-12-26T15:30:48.329196+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "FormFactor (FORM) Pulls Back Despite Undervalued Views, Is The Selloff Overdone? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3BhRmxwS0pCVHEzNFJLdlhFdU5kdW9oWE1UakhhalRQMkxPb0hpOFVGLW1hcmFDenU3YUs3Mk1BVFpfTDlzSWtYdXJvOVhaV0djMGdKUmRBS3I1c043M2kyeUFhTWVIN3dpVEh1Qm9NTzF3QzIyNlBKNGpxWGNGVm9PMWE4TEZrdXV4S3pDVTdLVU5GVUFWOU1DY3lmU3lD?oc=5",
@@ -6396,34 +6424,6 @@
    "titre": "Palantir falls 4.6% as Anthropic IPO and rate hike bets rattle tech - scanx.trade",
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWjMwSFRVdVZwTk5FV1RUZXdDRkk3M3hYaHpZLUx2aTloZ2IxYjljQTh0MmlfMzZkdVF6ZU5adXdwelBGNDVnbU1mUDZtdVFVN3pVSzNjdUJuLV9iMGRGYV8zQ0RIT05SYjQ3RTRnOUdhemk1THEwN0c4NHNYTGdCRUZTekFUZFVhRzlZWTNidGdaSWVCUDA3UFNfSWZSY0tHZ1RTQ3M5ZHl3dGZrdF9XeGxsVmJZQXduQkpN?oc=5",
    "date": "Fri, 25 Dec 2026 09:25:12 GMT",
-   "vu_le": "2026-12-26T00:20:47.544036+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNUVOd0lLVHJiemVEcG16Y0xJYUV2ajNwVG9TX0xQc3BBRElGMHVhNlExS1gybEtnd0tqSzVWeFBydkxwcEFtUUZraC1ZSGNUVW9seTdMenh1YkVyUFJQaTUydUtudTA2WkVFSnFvYnBmeFZvYUVPaGVHOU5CQWpLc0pGZ1ZIX2lZOEpYMFdXVUI3cnhNQVZHYQ?oc=5",
-   "date": "Fri, 25 Dec 2026 11:41:37 GMT",
-   "vu_le": "2026-12-26T00:20:47.544036+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRmtpaW5KZ0JtWkZJZDBWXzRTMjlmRUNOZmx5NGR0S2ZLYWlwYlNIdGpFMW5CaU5Oci1aYzF3d2dNLTlOaTh2NkNqejNQMXMzWHFFWVdSdDdxaEJaWndaTTZuaVBZOHpEdTk0Y2RvTWRCWXRMRGZldEpsWXdNay14SHQ3UTNRYXlsT1NlbHJzeHhyQXpCY2R3UXlnZ3liUFNEekpmY0hhX2NvMnozbHVPdWN6TzJFUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 10:29:59 GMT",
-   "vu_le": "2026-12-26T00:20:47.544036+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Grand revirement de la Fed ! En 2027, les taux pourraient-ils revenir à 5 % ? - WEEX",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMzV3NE93d25PRzVIdmk5Zmd6Q000LVVoX3U3YlA3MVkxWmNpdXBjNUloZTQwdUY5anB6VmlDRkFDSlh1WTc1VjJFTG4ycnJrWkhJbVlDRm11N2Y5THVENE82THg4R1l2N0QycjRHenJUdWJ6VmM5eXQ4bkdCN0R3OUVzQ3MtM2FoMFZMaG8xUHYwVS16Yjh3MVk0U1l2bElGR1JNOFZEaTBEeWQzV2tHTFdicjhEeENaSVEwTDZIakZfQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 02:16:47 GMT",
-   "vu_le": "2026-12-26T00:20:47.544036+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Trump s’en prend à nouveau à la Fed et juge ses hausses de taux « ridicules » - WEEX",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS1FQeWljRDE1WHQ1VzhZa0w3MjlPWmRYTnNybWxBMFdUZjhFeWtoQ3BTYnVvU016SGU1UGQwNkdkYzdCNFc2ekpiUUx3TmtwTmYxS1lhMm8yLWFWdUhGZWc3M1ZlZlhMWVp3QkhpWFJUMzdqYm8zeWZZcjBsRk84NktJQ1B1b1h5VDF2cUhPOTZGcDJPVk41N212U3hvRGZsbDhEQThvU3BBN3ZPS0J3QVZKNzN6cU9JWWlvMjZCZFVDSS12dWc?oc=5",
-   "date": "Fri, 25 Dec 2026 04:20:56 GMT",
    "vu_le": "2026-12-26T00:20:47.544036+00:00"
   }
  ],
