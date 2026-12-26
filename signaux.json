@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T06:40:40.655873+00:00",
+ "mis_a_jour": "2026-12-26T06:50:40.243735+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45743.77,
+   "prix": 45736.57,
    "devise": "EUR",
-   "jour_pct": -1.86,
-   "mois_pct": -16.96,
-   "volume": 27.63290716,
+   "jour_pct": -1.88,
+   "mois_pct": -16.97,
+   "volume": 27.73432246,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese eatery feeds overseas ambition - China Daily Global Edition",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcldYMGFkb2NnVk41cUd6QzVfelpya2wwUTJwYkIwQlRNS2twd0ZEWmJYQnQ2c2NhZ1VrSVhObjZfZHNGQl9FUlhwUEQyZDE4M3B4LTlQRlM4bFRZMURrMHQ4TVBjbUt5TTN2eGgtdXNiajgtX29wUm5tOEZranVDX0h3?oc=5",
+   "date": "Sat, 26 Dec 2026 00:26:14 GMT",
+   "vu_le": "2026-12-26T06:50:40.243735+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Activist launched a campaign after her friend was jailed in China. Then the online sexual harassment started - Yahoo News New Zealand",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNmF0QVhrNUZZOGlLTkx0T1g0eThLYTctVlJhTElETVFBTTRnZko1dWpfcEU3R01Vdzh6X3ltcUlJa1prVDMzVEN2SkN2TlVfRHAweDF5dWtBNkVxTXlSdXJFTmtEV2JjMkdLa18zVnR4ZlBtekJqM0pVVW9qblg1U2paUnA?oc=5",
+   "date": "Sat, 26 Dec 2026 03:41:00 GMT",
+   "vu_le": "2026-12-26T06:50:40.243735+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India’s premium over EM peers widens despite valuation dip | Business Standard - newspaper - Magzter",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMmVpRl9IY256WWFoMDdEcWp0amh1WFg1a3YtazNEVmRUMTdGbnNpOUJEMHJ0RHItM1lhNXJTZWJTQmVLT1VHVmRuaEs5YkhCaUlyUGI4Qjd6OV91WG5hSkhrcVlzRkNZUFdXTXJhakRUVWVIZjNFQjFTSVVqUHN0UGpRMFVIellxbFhsZDZ4alRvQi16dThCZGlRcUpZMGlnYTEwS25PMkJvRU5LcTRoSkp0UVNubDhaSHg2SnVwaVljUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 05:13:00 GMT",
+   "vu_le": "2026-12-26T06:50:40.243735+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "'Rishi putra bhi daru pi rahe': Baba Ramdev urges people to shun New Year celebrations - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOT1d5Qk9mYzFzZklQSmRNamhUbWZqZk5EUnFoYlc5MjRaRFF6TGVuOGNwalNqVWZvaWRDSExUdHJPdzBYVUFpajMxWjY3d3ZQSDFDeG1ocmZZekFMQjNUckRJdlpfaHhUcmliYlVHUkFUZ0pCVFE3VEZXZFpWWmE5NHJINzRSMVJSRDU1bmlka05VajU4Si1HT0MtV1hBZmlPR041clMwUHBReng5WmY0aWk5eU93RXNtRWg1WkU3NzNuWXpzNlBlU3lBYzU3Q3F5WVppWHNsUkpkdEJia2FfQ1lUNjFLaVotMTFTdEtHZVFQZ9IB9wFBVV95cUxQTmpKckpVUzBOVDNUY0pUSEtWSFVBVHJFWkctM3hDODBLUThmTHQzeHZVcThjd1JjeUlPTkhHeTdVbHhfQU1HTXJ0QnVERmhWWFpTc0E2VEdFWWV4YXpXYmloU0Rhc0V0UzN3RGdnQ2xYZDBpYm1CV3FkZkN1ZlJ3Wl9oT1cyaDh6VnU5OWxtU3JvMExrWUg0TDRDV21aWjVGVnVneFpCME9pUWNMOUs5c0JTazBFdERCRUdNNUMwQjU4Um1yNnlZU3JvOFpncGl1d2E3ckxaSE1aaUx5VS03N0VpUnl2S280NEFfRnJlWEZVV0RXWWhz?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSEJGUm1BSHZSM1A0bVJSYjI0WVUzV0RVMEh4bHlGUV84NDBnN3dHa2tNRlo4YkZpcXRTcTAtQVJZQ2hvdDhLRnZpSzZqUzdwZ0VVWGxGcUQwbmo2eWxYbE5QYjZkbEhrbV8zM3NSd2E1WHZrLWtGQ3dPdDVnOERuOENuZ0xVcHJDd2FFeVlTMWFWcE9DckJMYzNpSzNtSmpBYUZ1QnNwcmVkcGRuU004?oc=5",
    "date": "Fri, 25 Dec 2026 16:04:06 GMT",
    "vu_le": "2026-12-25T16:10:43.023641+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0FRLWg5SmZOdHFuTlV4SS1JZTFRUTgzdzU1cDh4TnIxbXlrTHZNemZYaWVmTXREblZtTTZFcjROWFJsQUp5SEFkeXAyWXhldE9HcnI2NEVydm5BUlRVSGZEcHVZQXhFNDJ6Um5CS1Z0QzhwWmxiMUU4TGxLNm5IbFE1dXZwRjVMOVhHaVBhTHE0a05lRUhZ?oc=5",
-   "date": "Fri, 25 Dec 2026 15:42:01 GMT",
-   "vu_le": "2026-12-25T16:00:33.442338+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdHJTNWxxWGYyaF9CSXpwRHdibk1BUlhSZmFoZHpLZEFMb3FlNHMzc3ZvXy02VUQ2aXUzTUtDV0JDaDkyMTgwRnJUU2NibXl6VG9Ld2EwLWFlY1phQjV1MUJ2M3pwRnlSTVNPUndkWHpCNGtfSy1UWlZpUDl1MktKQ2dqcFRlZ2FBTk9EMjB4RkFkWUZaamc?oc=5",
-   "date": "Fri, 25 Dec 2026 14:37:19 GMT",
-   "vu_le": "2026-12-25T16:00:33.442338+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Cette IA de Nvidia vous écoute et vous parle en même temps, en anglais - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1UxNGlSMnJjNUxkc2g4LXVvMUtwaDNjSVBLeUxNMlcxMS1WbXRfeWItSXZxUmUyMUlnX0RXYWd2bDJGZ0JMTGNCcTFpckUtNTVLdkdFTXdGSWV6clRSOXlONlRSSmJzanRlY1NYTFlELXR0cHhxV24yemJnSnJYWkxzSDl3bklwanhlRlUyVjhncGVxczBaY0JLRTRDT1V6WDhVOXptbVNacEZhY25hR3ln?oc=5",
-   "date": "Fri, 25 Dec 2026 15:39:14 GMT",
-   "vu_le": "2026-12-25T16:00:33.442338+00:00"
   }
  ],
  "erreurs": []

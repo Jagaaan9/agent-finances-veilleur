@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45743.77 EUR, jour -1.86 %, mois -16.96 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45736.57 EUR, jour -1.88 %, mois -16.97 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Chinese eatery feeds overseas ambition - China Daily Global Edition
+- [Chine et Asie] Activist launched a campaign after her friend was jailed in China. Then the online sexual harassment started - Yahoo News New Zealand
+- [Pays émergents] India’s premium over EM peers widens despite valuation dip | Business Standard - newspaper - Magzter
 - [Pays émergents] 'Rishi putra bhi daru pi rahe': Baba Ramdev urges people to shun New Year celebrations - The Economic Times
 - [Crypto] Bitcoin buying opportunity could be historic, says Strive CEO - Crypto News
 - [Chine et Asie] Futu Futures Daily Report | Trump questions the CHIPS Act, boosting sentiment in U.S. stock index futures; crude oil surges then retreats, with Brent crude falling below $90; watch for the release of the U.S. PCE tonight at 21:30. - 富途牛牛
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] KOSPI misses out on Santa rally as foreign investors sell - 동아일보
 - [Marchés mondiaux] X-Energy (XE) Catches the Santa Claus Rally Wave - Yahoo Finance
 - [Marchés mondiaux] Xerox Stock Jumps 42% as AI Cyberattacks Spark an Unexpected Paper Boom - BeInCrypto
-- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui (26 décembre) : Le dollar américain clôture la semaine de transactions sur une note positive. - Vietnam.vn
-- [Intelligence artificielle] How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth - Yahoo Finance
-- [Crypto] XRP price at Dec 25, 2026 at 8pm EST Crypto Prediction Market - Robinhood
