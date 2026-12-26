@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46182.16 EUR, jour -0.92 %, mois -16.16 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46129.32 EUR, jour -1.03 %, mois -16.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - Yahoo Finance
+- [Anthropic] Artificial Intelligence, Real Consequences - MillenniumPost
+- [Intelligence artificielle] Bayer's CEO on AI: Empowering people, accelerating discovery - Reuters
+- [Résultats d'entreprises] Is Deere (DE) A Bargain Following Weak Earnings And Cautious 2027 Guidance? - Yahoo Finance
+- [Crypto] Bitcoin Forecast: Is Fear Returning to the Market? - Forex.com
+- [Crypto] Linea Price Today | LINEA to USD Live Price & Chart - Bitcoin.com
+- [Crypto] Crypto of Thrones (cot.gg) price today, COT to USD live price, marketcap and chart - CoinMarketCap
+- [Crypto] Teller price today, DEBIT to USD live price, marketcap and chart - CoinMarketCap
 - [Anthropic] A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - Yahoo Finance
 - [Anthropic (FR)] L’économie de l’IA : levées, introductions en Bourse et risque de bulle - BlogNT
 - [Défense, énergie, matières premières] Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did. - Nasdaq
@@ -450,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Fed : Le marché parie à 85 % sur une nouvelle hausse des taux en janvier - TradingView
 - [Chine et Asie] China Targets Taiwan’s Semiconductor Industry Through Three-Pronged Strategy; Hsinchu Prosecutors Investigate Over 60 Cases in Seven Years Amid Fears of "Copy-Paste" Industrial Espionage - BigGo Finance
 - [Pays émergents] D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India - Livemint
-- [Défense, énergie, matières premières] The changing face of the FTSE 100 after a decade of deals - This is Money
-- [Crypto] Are Bitcoin & Ethereum Preparing For Another Crash? - TradingView
-- [Anthropic] Anthropic vs. SpaceX: Which Stock Is the Better Buy? - The Motley Fool
-- [Anthropic] 3 Winning AI Stocks to Double Up On for 2027 - The Globe and Mail
-- [Anthropic] Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com
-- [Marchés mondiaux] Stock Market Today: Santa Rally Starts With a Trade Truce, but Trump Says He'll Sign the Chip Export Bill Anyway - ChartMill
-- [Marchés mondiaux] Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000 - Livemint
-- [Banques centrales et taux] Le « dollar de l’IA » fait plonger l’euro, vers la parité en 2027 ? - Yahoo Finance France

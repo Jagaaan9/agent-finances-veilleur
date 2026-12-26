@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T14:40:45.525720+00:00",
+ "mis_a_jour": "2026-12-26T14:50:37.862689+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46182.16,
+   "prix": 46129.32,
    "devise": "EUR",
-   "jour_pct": -0.92,
-   "mois_pct": -16.16,
-   "volume": 43.66076847,
+   "jour_pct": -1.03,
+   "mois_pct": -16.26,
+   "volume": 43.73620726,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,62 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZkdlWjROWGhPMGZOS3hmT1pxZ0djc2tSbXFLaEUtZ09qc3QyXzM4VndCTks2Z0FkQW16aFFwd3NvTnhSSEVDT1g5Z3lST3ZIZVVtNjQtZldaRVRtdEdZNFhtTjlIWllnX2oxUTgwZFRaYXJUN2QteVZLS2xfUW14eG5ob2NHcTdmalFGbEVUMWNRVnZRc2phZUFQZHhaRGpZc1E?oc=5",
+   "date": "Sat, 26 Dec 2026 11:28:02 GMT",
+   "vu_le": "2026-12-26T14:50:37.862689+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Artificial Intelligence, Real Consequences - MillenniumPost",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaXNOVDU0LW9DLUZzRlppemhVYXRaS0tNWHVlOWhIS0NIampZX1FGVFR3dDU4TmtzYkhEN2JVSHp6eE01N3JPRzZWMlVqVE1PM3hjN25hSjdCbmE4a0tCOFoyNUYwc1BOaEc3NllEMGhZZVZvb0NLWnVLWTZlV2Itb0w0NkZhUFc5OFh0bWRtSWdid3FhaHpCcnQ2RDVlQdIBowFBVV95cUxQUGZzV0N5RDI4WUdUSlQybkwyZWdUcWlSeEh2LWdaREJKSnZzQ3lmMmJCVHZMaWg2WnV4REFNaTNnQ1BSWlN6YXJoYjkyaXlUZUFyZm5QVXQxRG94Zm0wNS1EeHRtbUZrWXNmWWFlc0s5Qk5reGs0V3JVb05qRnpualdiY0pNWG1TN2JuQTFSRXdWSVAzMVdqaHZFNzR1RUlROW1z?oc=5",
+   "date": "Sat, 26 Dec 2026 14:39:32 GMT",
+   "vu_le": "2026-12-26T14:50:37.862689+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Bayer's CEO on AI: Empowering people, accelerating discovery - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJMzVld21PclRyTVZMWFN3b3Q1MUdPTmtpMHpEalZwai1naXBKcHRfbGF4STdtMXNXcUl2VU9pMGdfSk43b09HV3k5TGxkUFFpZDUwV2pfQlRqNkZJcnZwcXd5bVc4eFE?oc=5",
+   "date": "Sat, 26 Dec 2026 14:42:14 GMT",
+   "vu_le": "2026-12-26T14:50:37.862689+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Is Deere (DE) A Bargain Following Weak Earnings And Cautious 2027 Guidance? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0FSa1MtM3JmcVdIZkg2SXFlR1BIUVp3Tlo1Q25WSXM2bHJSN0xSMEVDd3JkQUpLd3hEd3poMWJRcm9lZ1BJTmxHT3FOeVFYUVQ5X19NcnFqOEl6ZWs0anVjVWFHa2k0OTR1dng3emVVY3Z5QU1vQnd5a0pIbTNaNXRaZl9ST1VCYWtOblVQWlYxbE9zenNiWFM4bW1odHE4d0d5eQ?oc=5",
+   "date": "Sat, 26 Dec 2026 14:07:02 GMT",
+   "vu_le": "2026-12-26T14:50:37.862689+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Forecast: Is Fear Returning to the Market? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGVhbzhhbktqMVY3SUZXWjlhOHpaOHQ0YUhhOXFmZm9COEZfdURsSHBqR2tMTTRCaV9WY2pEMC13NVhseTAyWlFVUExTZEhkaW5fMXFOUm1QYUFkTEV2Q1p2X2NOX3paRU80UlFKdzF1cUs3UnlpNFhjcFJYd0Z5b3JVcUI4RndKWWdocGl4eXFKcjFJb3Q4?oc=5",
+   "date": "Sat, 26 Dec 2026 04:58:00 GMT",
+   "vu_le": "2026-12-26T14:50:37.862689+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Linea Price Today | LINEA to USD Live Price & Chart - Bitcoin.com",
+   "lien": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aM1dzN2JHTGhrRzUxMlBtZGl6dkMzeHBKM2x2N3RtZ2RVMW9VRm4wUjQ3WWZDUjY0bjd2bWZCNk9MdC1SRlZ4V2F1UXA?oc=5",
+   "date": "Sat, 26 Dec 2026 10:17:00 GMT",
+   "vu_le": "2026-12-26T14:50:37.862689+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto of Thrones (cot.gg) price today, COT to USD live price, marketcap and chart - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9md1RBRmt5cW9aSGQ2V3FGR3lDUEFXMzh4em1pVkpWX1h0Rk1vc0JCVHkzOE1RdmZVc21BN3YtUUNEMFNCblk4X2NuYlVPNE5ldGx2SDlRY0NWRHMxVHZvM0gzZUlaUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 08:43:59 GMT",
+   "vu_le": "2026-12-26T14:50:37.862689+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Teller price today, DEBIT to USD live price, marketcap and chart - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aTGxrUm5hR0RHMWxwcWJzMFJhLVJ5OU00aHZIdDU1bjFZbmc4YjFQVTBzRGxVdmJhOUNDMzV3TnV0WW84ZnVGblZ5OV9kZ0RfcjZmUkhTYw?oc=5",
+   "date": "Sat, 26 Dec 2026 09:23:13 GMT",
+   "vu_le": "2026-12-26T14:50:37.862689+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYkNjR2JzUF9sNWtqbXdZVVFxMl9za1dmTW84dDZTeG5iSVhudXBPMThtX0ZZZTdiblA0SUhlWTIxcmtxRnR3Z2xDSEZPX1NpTUFQQ1FmTkVLcExybmhJTVRwc2pHVjROcDFmWFZXaEZzZWVQRjdJWGdDVnBMenFSLTRBWGVueng2dXFaa1NxVUtfNjRhR0F0cXdET2U1Zw?oc=5",
    "date": "Sat, 26 Dec 2026 14:22:26 GMT",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU0Jxek5OaE41WGlidDFaSzFFNDR6MGV0cmFhZXVncU1SWmY4SkFHTWYtX19nTVZIeU9PRlN1V1RNUTV5WEhpLUxTcXRlb0NObEFwcXNXYlZ3LWVFaG5mZmpGcTNXVlVkbExvUEh5b3g1eVd3Snc0Z3VJSmloV3dMemt0M3RDdTVsS1Q1Q1Rjbkxrc0Nr?oc=5",
    "date": "Fri, 25 Dec 2026 23:59:56 GMT",
    "vu_le": "2026-12-26T00:00:39.861612+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Top ETF Losers: ETFs posting the largest losses today - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xUFFpNkltaHIxQ2VjNVlla3FzM3F0aXU4Q2J5YlBKc0ZxY1B5dXVlRW9fRDVrTHBvSDBjazFOejJQbnB0TloxRkF2alIzOW9lX25Na3NpM3RQdw?oc=5",
-   "date": "Fri, 25 Dec 2026 02:53:24 GMT",
-   "vu_le": "2026-12-26T00:00:39.861612+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’ - Forbes",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUk9hVjFocW9UbkNLTU1yVFBMVk5LQmdlNV81QWlfQTF1ZVBFejJxZkhkRzVjUUNDUGJWQjJXUVZUNlVmQi1ZZVhCLWN3RG1WbUEzMUNuenlvOWY5WEFkTGxud2d3eThKaDdRekxPem5yLTk1TUZacjZLdDR4WVRUNEdhYVdNTnFuMHdibThBMEFrMEJVMERVck9hRWhXM0IzT19ONnJ4eFhIUXluc0tFV0NhQzc3SXpZYXVSaHVHYTA5b2h6VXdIV1JzVnZnTmtOQ3E1Yi1tZTNEY2FV?oc=5",
-   "date": "Fri, 25 Dec 2026 20:07:43 GMT",
-   "vu_le": "2026-12-26T00:00:39.861612+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNE8xaVNURUx1WVFoY1N0Ti1CQXNpaWQyOFhFWUFzX3pVMWNyaEQySnVoSUl1YkZTU0ZuaEZldk0tblJaXzVxZmo4WlJocTBaRzROMWVqVGZFaklIT3VrZVdkUnRaOWQxOExyTHRQcVlGajBnV21hem14b1lCa2lOZHZRa1NmQWNSOXdBaGlDZHJ1OERQb2Npa090ekdBZTlqcXJ4Yk5RWmVEazA4UTZEQm50d1lpRmtoczJXOHFCMlIxOEJSWE0xNDBBVHVPa2lnaE9Wa0RnOTJvVUV0Qm5BTmRFaTNBcmpQZ3lj?oc=5",
-   "date": "Fri, 25 Dec 2026 21:02:22 GMT",
-   "vu_le": "2026-12-25T23:50:38.185020+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Japanese Stocks Fall As Tech, AI Stocks Weigh on Investor Sentiment Amid Reports Trump May Sign Legislation to Curb AI Chip Sales to China - www.marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQ0J2eTlrTDBfWVg0eWVjZERzMzJJLVUtb2JPSklmUmtRNnpTNXpTVXRwaW5xbFFDS1J6MXozc0tYNEFWengxWWxzc1hKZ2ZDcDJJbVFBem5ORlRfLVl2c2lGZGlySDRkbEpZU3VVbnc4WEZOckJ5aVVqeHBVQlVpY09mY2pFZ0JqZ3VmUm1oeGFoZHRlOVhQcWdvdjRJVU5WZHkzYlU3VXBId3BLR3kyT2l5SWJvTGVaSm5lYTF5bWRGVDlVYjZhLTNSNjBkU3pZaHljcEhXSkFjTVVXaWRNTWtzbnpYVVU?oc=5",
-   "date": "Fri, 25 Dec 2026 07:45:36 GMT",
-   "vu_le": "2026-12-25T23:50:38.185020+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Petroleum & Chemical Corporation (0386.HK) stock price, news, quote and history - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYYWN5djZzUFpwS3lBWVNIMGlRbHhiVkxOa3pUalJSN1B4RjhaZVZteTV6dEdZMFoySEhKeFY2WW9NQUo2V0JJZ2JsNVlpU05wMmdlQ2xn?oc=5",
-   "date": "Fri, 25 Dec 2026 09:28:09 GMT",
-   "vu_le": "2026-12-25T23:40:39.855319+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDV0RHBfMHpIU0ZOSE9BNG15MmtoRWE5UWduNEl4VFBuZ2g2VDBUTlF0MWFISTVLQ0lLbTJCblMtUmlscnlCR0EwZ3RNaU9wYXEtUlg3d2ZVX25YWEdCWllsTGFMSU92c0EyVzVLTV9iYmxXRkxwZzFDWDUyellRY3dtZkhxNC1rYTZ2NEpvMHpxU1A5R1I5UVNPdTBuQ3R5OXd4NWx5Z0VGQ1BFLWtjamJQM0pZUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 14:54:34 GMT",
-   "vu_le": "2026-12-25T23:40:39.855319+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Yangzhou's Largest A-Share IPO Is Approaching - 36Kr",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VUVE2WDRUVVZybDlnSnRxS0FER2lMdXpkdHgwdzAxRHdtbFc5aVM2cGVycU9oc2ZnNTZ6enJybURNLVZQdDVIZnJUdGFicmFYN0dZ?oc=5",
-   "date": "Fri, 25 Dec 2026 08:13:44 GMT",
-   "vu_le": "2026-12-25T23:40:39.855319+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Meituan (3690.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RdHpLOHVVMkFMSGtZOHRrOHB1NHRkSEF5Znk3cTFlblhfTmFPalM5YXhsSzhlc09OaVdQMExmd0toQl90OGxpRzdpOEE1WHdIeURKN1l3?oc=5",
-   "date": "Fri, 25 Dec 2026 10:21:36 GMT",
-   "vu_le": "2026-12-25T23:40:39.855319+00:00"
   }
  ],
  "erreurs": []
