@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T04:10:40.432654+00:00",
+ "mis_a_jour": "2026-12-26T04:20:38.543042+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45736.69,
+   "prix": 45664.27,
    "devise": "EUR",
-   "jour_pct": -1.88,
-   "mois_pct": -16.97,
-   "volume": 24.69998102,
+   "jour_pct": -2.03,
+   "mois_pct": -17.1,
+   "volume": 24.8928167,
    "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -2323,7 +2323,7 @@
     "prix": 575,
     "devise": "JPY",
     "jour_pct": 16.16,
-    "mois_pct": 18.07,
+    "mois_pct": 21.31,
     "volume": 226500,
     "volume_relatif": 2.11,
     "capitalisation": 11876591663,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Action Anthropic : pourquoi le titre monte avec les acheteurs d’IA - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc0lEMk95X3VNMS1wX1M5OEVaM19kQzU4WEpuYU1ubFdCY3F3aWRGWTJOVThqNlM1RE5qekxVcTZvbk9kcmU2SEJIcVd2TFQ3VXI3b01YOC0wVFRvVVVIUGRXSlNwbFlwSjZvbEw2V1A4ZXpFVXFmTTFHc2sxaXBYY1JNTQ?oc=5",
+   "date": "Fri, 25 Dec 2026 15:41:28 GMT",
+   "vu_le": "2026-12-26T04:20:38.543042+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "BCE 4 février 2027 : dernière décision de Lagarde, une surprise ? - Admirals",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbDFhcFZMdWpDRnNwRGYxbnMzNm1Wa19VejhMS3FSeE1oUWdQcmo2cVVaTVN2bmJaVnROZUc3ZUpneGhPdW9MaXlyZ2lNMkttNHZLYU1YNWVZWjlpcnpqSkdCSEt3c2JpZXBhcjNmakJWNzBxa05mYW1MMWQyeXVJcnRuQ0JWT2VDcVRtSA?oc=5",
+   "date": "Fri, 25 Dec 2026 19:43:46 GMT",
+   "vu_le": "2026-12-26T04:20:38.543042+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating (NATP.L) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9maWxIWnhwa3h5Q3BtdnNTb1dQenJOdkZrLUhvM3E2U3UzNmVqWkZZTHRhQWxBYUF0d2x1NnFtc0hrZGdXa05pMkgwSTdFenpyT1BhYQ?oc=5",
+   "date": "Fri, 25 Dec 2026 08:23:27 GMT",
+   "vu_le": "2026-12-26T04:20:38.543042+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "ONDS, KTOS, AVAV, UMAC, RCAT Stocks Rise Overnight: Pete Hegseth Says Pentagon Wants To Move From ‘Years’ To ‘Weeks’ In Drone Procurement - Stocktwits",
@@ -6403,27 +6424,6 @@
    "titre": "Débrief Transatlantique : les mots de 2026 et ce qui nous attend en 2027 - Mon Carnet – de l'actualité numérique",
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXNXNktBMXB6QktTYTJla2k0WEpIcmhfVjRUYk5NQjZNMWNHMUxFRXk4UExWdmVqVkpSbjRPdGZGeWVERDNtVG1oM3QxUW8zTHpFLTF6YkFkYTVZSVNiSzJKWF9waUJhcllXSDBnOVV3YUlVanh3MHk0NXYwcVF1d3NRRE52eWZkX2xpQWxncDFuWHZGbkxZUVAxT1dzbXpZeDhWYzBPbw?oc=5",
    "date": "Fri, 25 Dec 2026 14:21:02 GMT",
-   "vu_le": "2026-12-25T14:30:41.420688+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Xiaomi to Invest Nearly $100 Million in CALB as China’s EV Battery Race Intensifies - International Business Times",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00NlhSYml4SFVha0luYjJHSWpHb0U4SkVRd0JKZUxxdlFEZGhUN1N4aXpJYThfRl9GbUdja0JBV3YwSDlmMDI3RFBlRTk4a1djU0xaRGJuQ2xBX05pZmpLM2dLQ09xWkdGcGFPaHhjNVlTUUhjMW9B?oc=5",
-   "date": "Fri, 25 Dec 2026 06:13:24 GMT",
-   "vu_le": "2026-12-25T14:30:41.420688+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPQThkUlVVTVpnS2RBY2syZmpERVY4NlJadUtOa1lYc0NRdUtMS2RPM1RVa3Y3OWFJZnpITU5uSHQyVEZwRlBtQy1XV04wcG1NQmJkeTQ5R2x6NXBfNTh0VnBoUFNOSUZxVVg2NWdfek9MR0lBc2lDakt6MXpfMnBkNzdpX2pxZmdvUjJPLXp0cVZlWW9YVFQ2aGJtWWJfb2NWcVpnMGgxT2ptbG92R2I0ZU16RVBiRDJHalN2d1preWNodHUzdF94VWdFU19ZSEZQZzFCN1dGVktZQ0RxTmRjdEwyZDNVclBwX0xDQmd4Q0VCNFBub1lKaElEN1RzOXk2cDhzb1plWm45OU9EbzVaSjRRUXk1Y0tmaE1la2d2UnZXYWVBVFEyamloTUw2NkhJVXprMVA2Yw?oc=5",
-   "date": "Fri, 25 Dec 2026 14:22:36 GMT",
-   "vu_le": "2026-12-25T14:30:41.420688+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "How the 5 biggest IPOs of 2026 fared: NSE up 44%, SBI Funds down 13% since debut - IndiaIPO",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQVFHOC1ZU21aNS1PNVhKbTNRc2twdkszU2pEUHBYZklmc3phOGNCSjBYYjdzTDFJZW81RnF1aWJmdjY4YWdmRDVlUmh5SEZKckkyZmZaTk1YeldfMEEtcDFpaXNWc2VLQTRib3ZUMWNJS0VtT3FLQ2MxX2VVTmF3Y2RHcFcyMUZOWF9CZnJDSEM4dDZuZEFESk5mblhaMG4wU1hYYnViUVJBT2NpbGtEZ1Z3?oc=5",
-   "date": "Fri, 25 Dec 2026 10:33:10 GMT",
    "vu_le": "2026-12-25T14:30:41.420688+00:00"
   }
  ],

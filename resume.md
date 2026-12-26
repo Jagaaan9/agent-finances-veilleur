@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45736.69 EUR, jour -1.88 %, mois -16.97 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45664.27 EUR, jour -2.03 %, mois -17.1 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -196,7 +196,7 @@ POSITIONS ET INDICES :
 - Ubiquitous AI Corporation (TSE:3858, secteur Technology Services) jour 18.07 %, mois 196.07 %, prix 980 JPY, capi 8680873127, PER None, volume x2.59 la normale
 - Cybertrust Japan Co.Ltd. (TSE:4498, secteur Technology Services) jour 17.24 %, mois 124.13 %, prix 3400 JPY, capi 48734113693, PER 47.6, volume x2.45 la normale
 - Kobayashi Pharmaceutical Co., Ltd. (TSE:4967, secteur Consumer Non-Durables) jour 16.85 %, mois 0.92 %, prix 6934 JPY, capi 440083344498, PER 112.4, volume x0.87 la normale
-- Feedforce Group Inc. (TSE:7068, secteur Technology Services) jour 16.16 %, mois 18.07 %, prix 575 JPY, capi 11876591663, PER 10.3, volume x2.11 la normale
+- Feedforce Group Inc. (TSE:7068, secteur Technology Services) jour 16.16 %, mois 21.31 %, prix 575 JPY, capi 11876591663, PER 10.3, volume x2.11 la normale
 - Accrete, Inc. (TSE:4395, secteur Communications) jour 15.59 %, mois 102.18 %, prix 1112 JPY, capi 7590732626, PER 21.8, volume x0.32 la normale
 
 ÉCRAN Japon : plus fortes baisses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Action Anthropic : pourquoi le titre monte avec les acheteurs d’IA - FinanceFeeds
+- [Banques centrales et taux] BCE 4 février 2027 : dernière décision de Lagarde, une surprise ? - Admirals
+- [Défense, énergie, matières premières] HANetf ICAV - Future of Defence UCITS ETF - Accumulating (NATP.L) stock price, news, quote and history - Yahoo Finance UK
 - [Chine et Asie] ONDS, KTOS, AVAV, UMAC, RCAT Stocks Rise Overnight: Pete Hegseth Says Pentagon Wants To Move From ‘Years’ To ‘Weeks’ In Drone Procurement - Stocktwits
 - [Chine et Asie] Huawei employee dies in fall; family alleges workplace bullying - China Labour Bulletin
 - [Défense, énergie, matières premières] If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide - WEEX
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Evergrande’s downfall to HSBC expansion: our most read business stories in 2026 - South China Morning Post
 - [Défense, énergie, matières premières] Aegis Critical Energy Defence Corp. (QESSF) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Crypto] Dogecoin price on Dec 25, 2026 at 9am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Motley Fool
-- [Marchés mondiaux] Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027 - BeInCrypto
-- [Bourse de Paris et Europe] CAC 40 bloqué et trêve de fin d’année : Comment se positionner avant le rebond ? - Bourse Direct
