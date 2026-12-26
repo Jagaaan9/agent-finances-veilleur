@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T19:20:49.420799+00:00",
+ "mis_a_jour": "2026-12-26T19:30:38.358849+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46253.36,
+   "prix": 46197.2,
    "devise": "EUR",
-   "jour_pct": -0.77,
-   "mois_pct": -16.03,
-   "volume": 52.25152297,
+   "jour_pct": -0.89,
+   "mois_pct": -16.13,
+   "volume": 52.39611998,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Unity (U) Stock Looks About Right Following Fresh AI Ad Growth News - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOWY2bXl4QlRTUnpiNHRjZ21yVXJNUnZxRlJhY3prd2RpQWRfd0VTOVZEM0pWbmZKcWxPM0R0SHk4T1c4eUlvQzRucldISUNYSk5lVFVSMkY3cDBocDV0NVhLWTFrMHFMeHluQjREMEU5c2lzeENlQjdSSnpCWlBIQlRSZXAxdDJ6SXl3WTFQell1Snd5WFBjSzdB?oc=5",
+   "date": "Sat, 26 Dec 2026 19:05:34 GMT",
+   "vu_le": "2026-12-26T19:30:38.358849+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Is Gen Z Borrowing Too Much? The Truth About India's Credit Boom | Bhavesh Jain | FO605 Raj Shamani - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0dHkxUmZJVTExVXRDd3BDTURwT2lqWXVYQnp6anFET3NqTlFXYWxtenEwM0QzODRtNUl2QW9ERDZmQUtsV1hnSTg5MVM1QjVaS0Q4X0V0a00yRE1rOGVV?oc=5",
+   "date": "Sat, 26 Dec 2026 15:39:32 GMT",
+   "vu_le": "2026-12-26T19:30:38.358849+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Best Space Stocks To Follow Today - December 26th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc3JSWnplOHhnR0xxVUQ4clptbFF0VWtqc2lSYVo4WGwxblpyRUIxQUFMeDhFazNDT05TMlZfeXlaVUpDYjBwVUxVSFpIYXF2dWdxeXVVSkhIRWQtNkhZY1Nya2tVcW1QUjRJdWxiOUd0eFV6OHpZRTBSeUFiejFSYWZoWWlXWnVfSHEwYXhVcTRaNF9xWTFjcXlJSDRlSi1Ca1VPdExfRVk0UQ?oc=5",
+   "date": "Sat, 26 Dec 2026 19:29:22 GMT",
+   "vu_le": "2026-12-26T19:30:38.358849+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Can the US block China’s access to AI chips? - Al Jazeera",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzVjU1hWcVZhMkNSemdDaU1Ta1JJQndCVXhGcEczclExdXIwYjEybWJxRkczcXdFemprWjVpdWxSZ0tuaDZmQmYzeHdMS2FIN3I5M2lNTl8yOFJZNEFjZHYwVE1pWTRyNVFlN182cVcxUDgxekVaSUVVWnhaV3JIYWpDa2NlQ2VfYXZGaUZFMHBqUHlKenNkN1M2RkRTNlHSAaQBQVVfeXFMUGlxLWRzSTNoUHFHS296SzN5MUl0WE53WGxhQV85bmU2dVdrOXMyblp5RjBEU0VIS29rN0l5MUZDeDh6cEJDeHlBaGp2c3BodUNyMlN1cFVqTGRrMmxOVTJUR29EVy1IQmk3X1QyYnk2dDlZSUFGc0RjMDBvRzNiZDhPbFg3UDNwMEJxNmoxSU1yLVlmdlFUdDdjSnVFXzlDaWpMUGg?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUm14NzBtMDZIeVMzb0k2VzZVUnZMblJvcHF3c2JGTF9mSGoyTHBnbEdpQjEwQ2VRakFJN0tHQXVtRlY1QkszcFBLNFRCSmN5VFNMNG1xcXVKak5nV2dRXy1nTERuWXpyZUZTZG51dWhOcldCZzhuN21pdnBySHB3bUN6dFYyZS1lbTFjOEh6M095UERJYUFETlRfNVNPMFlUOUp6WW9MZVdxVU5LbTZBelJCRG5kdy1NN1luWUhEMnJydzZ4OE15S1VVYS1lUdIB0wFBVV95cUxQZktiX21CMDZmVkFGT2lHblV6VlBObE5Del9EcFVfTFpObjNUZmVBUWh1eS11QnB2ZG5vSGF5N0tkNW9pdmtDczA4eGp5NzAyZGZENnZyblhreF9HQy1sTGNFa0FWY2g2ZV9UNEtzTF9JQUNaWmJxX3Y4SWQzM3FrU3ZNQmN6cmZCX2hrcUpHbDc2Um9SZFFlVmtHT1lzZDlzR09vWHFoRjRoOEp6Q2pqN2hIeEtqaFZyQzNfbFNKTjVaSlNIcjFxOU9lZlYwT1JYdmY4?oc=5",
    "date": "Sat, 26 Dec 2026 05:11:46 GMT",
    "vu_le": "2026-12-26T05:20:40.425262+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 26, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOelNpdlUzQUZiS1NjdVB1Z2M4dHlCMk4xQjh3Z092SzdCdHQ5dXE0ZE8tSEVPcHBhaHI3dThGcEJKTE9pS2UxVThhb0plY2JkdDBLUk1seFdhNkZMeDN1eUxxNElfOGZTaTNDYWhMQWF0S21HcG82V0NVUW9hX3JMTDk4TEdYdnVPOFBTNTJzd2h6QTV2VjlpMU5WbGdTYmhoc1lPWmgwMDlySERmaXc?oc=5",
-   "date": "Sat, 26 Dec 2026 05:04:12 GMT",
-   "vu_le": "2026-12-26T05:20:40.425262+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "China Stocks Reverse Rally as Major Indexes Fall Friday - cwibc.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rQkpqNXBGdV9NektuMnFwTnBVbGtwVWdaanBsaHNNRzFmZ081Rk9UVHJTeEMxb3VjT19GTXZ3NmtxRnpIbkpLVWFfdmZYS1ZkX2g5M0xRRmRvdWJsRlloY2Jrcld3VUk?oc=5",
-   "date": "Fri, 25 Dec 2026 13:24:32 GMT",
-   "vu_le": "2026-12-26T05:10:37.965828+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "PEA ou compte-titres : ce qu'il faut savoir avant d'investir votre premier euro - MoneyVox",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdUhSMzFSY2N1TUtKMW5DcmlUMkFvUUg5OWVWYW9uczRHSk00aV91WUVpcm1la2g1T0dnRnl6T0FfVmVIUVZKZmVFRTQyWmpxd0sxM1FvM3locVU1R19mSTlvbGtpVmd1Z3pDWDc4bUdSc21UMjNHYnNpM1NFeExyZS03UWY1SHFkTUdLaUlGdXFrNTlXcWJYYXNtZDlQZy1uUmRoQ1l2TUZOUXFVWWhoRjI2bGZ2bjBkdWs2eFN5VTI?oc=5",
-   "date": "Sat, 26 Dec 2026 05:00:59 GMT",
-   "vu_le": "2026-12-26T05:10:37.965828+00:00"
   }
  ],
  "erreurs": []

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46253.36 EUR, jour -0.77 %, mois -16.03 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46197.2 EUR, jour -0.89 %, mois -16.13 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Petites valeurs en croissance] Unity (U) Stock Looks About Right Following Fresh AI Ad Growth News - Yahoo Finance
+- [Pays émergents] Is Gen Z Borrowing Too Much? The Truth About India's Credit Boom | Bhavesh Jain | FO605 Raj Shamani - BigGo Finance
+- [Défense, énergie, matières premières] Best Space Stocks To Follow Today - December 26th - MarketBeat
 - [Intelligence artificielle] Can the US block China’s access to AI chips? - Al Jazeera
 - [Défense, énergie, matières premières] Low Volatility Stocks For Higher Rates With Goldman Sachs In Focus - Yahoo Finance
 - [Crypto] Bitcoin’s Santa rally reputation leans on two big years, 11-year review finds - PrimeXBT
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More - Inc42
 - [Crypto] Crypto market has shed $1.2 trillion in 2026, Cointelegraph reports - Cryptonews.net
 - [Marchés mondiaux] Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies. - 24/7 Wall St.
-- [Marchés mondiaux] A year of market shocks leaves Wall Street split on 2027 trades - The Economic Times
-- [Crypto] HYPE price on Dec 26, 2026 at 10am EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin long-term holders booked $212 million in net losses as price rose toward $50,000 - PrimeXBT
