@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T14:10:39.680754+00:00",
+ "mis_a_jour": "2026-12-26T14:20:39.140115+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46189.32,
+   "prix": 46145.78,
    "devise": "EUR",
-   "jour_pct": -0.9,
-   "mois_pct": -16.15,
-   "volume": 43.62181029,
+   "jour_pct": -1.0,
+   "mois_pct": -16.23,
+   "volume": 43.63363248,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,41 @@
  "actualites": [
   {
    "sujet": "Marchés mondiaux",
+   "titre": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWVITjFtYUF1R1N2V2paNTRzNElaR1NSU1lEQVdBSmtIZkNXMERhRXozNHdQRzRvVWtYbFZiaWgtWTNGQ3ZFbjc0bGZrdFhFM3YwcXQwQksyX3hRVHJaQ3dqUldUTE5MVEo1NFFDMnZrWTVFVC1ZdVUtM0ZZb0lrQVBWVEY3UVlMcHZFUGdIOTFnNW53RDctNHM2NVlzRnU5aDRDbHdCSkkzZ1FnVW03eDJvemoyOTZmbHlwSndPdXJ5NUdwY0JRVWRKSDBLQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 20:32:00 GMT",
+   "vu_le": "2026-12-26T14:20:39.140115+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Fiserv (FISV), What Is Behind The Fresh Attention? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdzZyNmgtQ18wNVlOcnB6cHJocndIRzBIdjMtd2ZfaDg0cVFvV21OWmlUUm5LcFJmdUVVNC11c2dfOWR2eEozUU9wSndvUk1kVDBxa2ROcFRJbF9MYldXWUVjNmNMeEFLTjJCQUtvaDF4UlE5OVEyRk9jZVNFdzg4VDIyZzVxSUZLMno5bFhxSG1OcTlLVkVPbDdIR1NYcEhhSURQOF9jNEoxdVZzTUplRWI5NTlOQUM0QmhYbXE0NzE2b0nSAcgBQVVfeXFMT01hQTRJMWRhblNvbUJjbHR6SndORk5DR1piNDZDcjNQRHg1US1DNHVlZVpTLUNhOFR0NGN5aldQdnRjRVRmUzNjdHBza2tWdU0wTWt1YXBUR19XMHNnNURZaFltZTMzQlA4MllOUUhHdTFtalBGVC1kS1RQYjB6SDM5Q1NqWldrUW9Zbk85S2xMYnpuVVJPU0d0UTB3bk5VLW03dlhuSG1XY1ZRc012d013dkI1N1NwaEI3N2FPYkZ5dTZFRjRRbjc?oc=5",
+   "date": "Sat, 26 Dec 2026 14:07:48 GMT",
+   "vu_le": "2026-12-26T14:20:39.140115+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Cohort (AIM:CHRT) Stock Still Looks Undervalued As Its 141% Run Continues - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY182NDVnSTJTN1V2Ql9JQlR1SE5fN2hWWlJoMmFqMzJLWF9pdDBsSTVYaFJEcVhoa0hoTTdiU2dPNXdfNGNENlN1ZzM1MFdrRnFPLTR1c1JOX3l0WUg4NHMyQmN1U3RlX1dxZFFuQU01azJVU3JHZ25ORGd2NGtlM2xRS0NkeVk0aER0bk9tbnM3eWlYQjN1RjJtT19VUFNYZTl0cHpUbnRlVTQ3NzJ3UXJ3VTZTR3VZVTRvUXBNTWhPbU1BdXY0bGZuWl9oUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 14:07:43 GMT",
+   "vu_le": "2026-12-26T14:20:39.140115+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More - Inc42",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVU94dFhyMVNPZFBOeklEbER6NHMwNzZpZDdzamhwdXpTYWZjWkh1cVN6WFhGV2UxZWlyVEZrOUlRak5NSFQ5UWstcjFjMHNzWFNuTzZaRUFVWXVhM0YzU0F6clJYMWp1VlBSOTV2SEdTYlVFbTZkYTJQMzYyNzRZWllNaWhDWFduSmhKcmxicm51d1JuMGVjR3R3?oc=5",
+   "date": "Sat, 26 Dec 2026 12:36:59 GMT",
+   "vu_le": "2026-12-26T14:20:39.140115+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto market has shed $1.2 trillion in 2026, Cointelegraph reports - Cryptonews.net",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrT29jQnR0alItMVczZGRxT1p5N0dxajhEWDVoTDlDSUk5U1VwZjFYOGJQbW5WaUdoMFNrSWh1Y20tbW1fa2ViMTNUNnFUa1duNl9lakVUN0xkMkU?oc=5",
+   "date": "Sat, 26 Dec 2026 14:16:04 GMT",
+   "vu_le": "2026-12-26T14:20:39.140115+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
    "titre": "Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies. - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTldfczh4ckRSTEVTZzhFX21PTDY5Y25iQndjdnlfTVZGT2RMZ2w5MFBYbjVWaW96N2cyZVlSTkVkRVd5UEFzWklEVVBEUW5LeDB0NFp4MkxUMmdILXFxOTNLMV9GX3ZSOEpsVVpHWnJEclhXdFVKLUNWbk1UQkpsQWowdkFPR1ZJYWJlaWdWMUd1czcyTGZZUy0yTzdRM1IxTTZyNTRzc3lyM3VjNklRN1h5N3lFdG5UT3BCWXByVXNvVW5sSUE?oc=5",
    "date": "Sat, 26 Dec 2026 14:03:00 GMT",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd09keHNmVkctMGJxNkJoNEpfS2Z5OHVSdk9PczAwYnBFak5vSFh4ZWZxR0thTEpndE9sUER3QkVNcF9ScFR2SGdDOHByZUN1SW5FdHlhNEl4ODVuSWdFbzZnNGdmSFRvUVdwNk53RkhEaXpnYjJvTlczcU1yUjBnU0dveERvdkIzazRpeFNpNXdIRmM?oc=5",
    "date": "Fri, 25 Dec 2026 08:19:15 GMT",
    "vu_le": "2026-12-25T23:10:38.255331+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "How Pentagon Continuing Resolutions Affect Defense Contractors - Envanter Medya",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZHhlWGJ6U2xVV3pIaVZLN1lJbXJ1TmZva1J4endFcU9uMlVaWTZKNEdUbWlYWVY3aDA3T1dlRzdUUVlrWWJMZmhrY3ZFcWRPYWlOc2RJcHZtSmg0RkRqakJHYkNXejVkM3doM09uT0U5cXpSX1RxZ2lrci1lV3c3SGZSSnBQVnlIUmc?oc=5",
-   "date": "Fri, 25 Dec 2026 05:00:00 GMT",
-   "vu_le": "2026-12-25T23:10:38.255331+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Rep. Lucy McBath Disclosed More Than 3,000 Stock Trades - NOTUS",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON1hRZlFyUmJ3T0pwcE9GTjRqYUNJQnljVGs3YzVEMmdFZnU0bF9uRDlWMExWbUVmeDBMQ25Zc0xNMGdlb3dEMUt2eXVZa1BGMDRLd1ZPa0JXQ2FFalR3LXk2bktDZGdxb19ZdE40VExoY09ZUks2XzhwVGlXMTlnT2wwMDM?oc=5",
-   "date": "Thu, 24 Dec 2026 23:19:55 GMT",
-   "vu_le": "2026-12-25T23:10:38.255331+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 25, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOelJJeGxtR19FWDliLTJjTVUwTjNtWGNmanhnX1pjQVYwYW5RSWZWT3R2UjN1ZGx4WnVjWXdpZzhUOHFuYU1sZWVfWXplWFJ4elEtYmZOcGxTU1Y2S2VvV0RmTmwwUERDM2trWEVQSTRMZzY2TTMyaVl5QXRJanFFSWowTW8xU3VweGhSLTlHbzRDekZLdDI4V3htUGNwUkF0NG5EekJOY1ZNZy1lcXc?oc=5",
-   "date": "Fri, 25 Dec 2026 23:05:27 GMT",
-   "vu_le": "2026-12-25T23:10:38.255331+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic's 119% Stock Rebound: How QQQ, QQQM Investors Are Cashing in - Longbridge",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfdkV1ajJiUExueUN4QVQ1czRLYWdfRzlObC1uMlNVZEZRTDVRWHcwX0RPZ3k4WERFcVNiZDEydjBsb1dnYXN3Vk1ZbkJHRTlOVFE?oc=5",
-   "date": "Fri, 25 Dec 2026 02:10:00 GMT",
-   "vu_le": "2026-12-25T23:00:38.004386+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObHRyTFNaTGFOcnI0ZUpOOTFtZV9FM2ZPZmNpNkpBVWJ5ZjV3akVTb1VyVWlQbU9xYXFKY2M0akdJMTJEQ2NlOG9lM0hSOEZwWEJVNW9WSlFWZWFrdW1rd01YLW0tODVBN2g4b21zYUVxN0hJbzY1VlliT3NRa1pQR2w5bWJPNlVpMlR6bTZlLS1FYjdYZmo4?oc=5",
-   "date": "Fri, 25 Dec 2026 21:04:37 GMT",
-   "vu_le": "2026-12-25T23:00:38.004386+00:00"
   }
  ],
  "erreurs": []

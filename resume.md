@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46189.32 EUR, jour -0.9 %, mois -16.15 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46145.78 EUR, jour -1.0 %, mois -16.23 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990 - 24/7 Wall St.
+- [Petites valeurs en croissance] Fiserv (FISV), What Is Behind The Fresh Attention? - Simply Wall St
+- [Petites valeurs en croissance] Cohort (AIM:CHRT) Stock Still Looks Undervalued As Its 141% Run Continues - Simply Wall St
+- [Pays émergents] Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More - Inc42
+- [Crypto] Crypto market has shed $1.2 trillion in 2026, Cointelegraph reports - Cryptonews.net
 - [Marchés mondiaux] Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies. - 24/7 Wall St.
 - [Marchés mondiaux] A year of market shocks leaves Wall Street split on 2027 trades - The Economic Times
 - [Crypto] HYPE price on Dec 26, 2026 at 10am EST Crypto Prediction Market - Robinhood
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] E.T. et King Kong occuperont les après-midi de vacances sur France 2 - Mediaterranee
 - [Petites valeurs en croissance] Fervo Energy (FRVO) Stock Looks Overvalued On Its 81% Monthly Run - Simply Wall St
 - [Petites valeurs en croissance] Fabrinet (FN) Stock Still Looks Below Fair Value On Its 194% Run - Simply Wall St
-- [Défense, énergie, matières premières] Saab AB (publ) (SAAB-B.ST) stock price, news, quote and history - Yahoo Finance UK
-- [Anthropic] Open-Source Community Strikes Back: Chinese AI Firm StartLux Adopts MITNC License, Refuses to Grant Anthropic Rights - BigGo Finance
-- [Anthropic (FR)] La Bourse de Paris a gagné 2,79 % en quatre séances avant Noël - Mediaterranee
-- [Marchés mondiaux] Wall Street Analysts Predict a 25.9% Upside in Barnes & Noble Education (BNED): Here's What You Should Know - Yahoo Finance
-- [Banques centrales et taux] Taux de la Fed : Donald Trump fustige des hausses "ridicules", ce bras de fer qui menace d'ébranler les marchés financiers d'ici 2027 - Bourse Inside
