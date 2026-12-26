@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T18:10:41.093743+00:00",
+ "mis_a_jour": "2026-12-26T18:20:42.707572+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46341.12,
+   "prix": 46314.53,
    "devise": "EUR",
-   "jour_pct": -0.58,
-   "mois_pct": -15.87,
-   "volume": 51.11539054,
+   "jour_pct": -0.64,
+   "mois_pct": -15.92,
+   "volume": 51.14114182,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Should You Forget Micron and Buy This Other AI Memory Stock Instead? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnhDQ3lGVWpiTnpTM0JHaE9DeVFNY0JuSVI4bDl2bkFaVVFPd1I1Vkprb1VUNVZkMldCaVljQXBacTNyY0o0QWs2aW43NzlVLW1KOTVBRWJxN3B2RFhRXzFtLVBwRWdvREVxc1BLajNuTWdvSEF2NGZXQ0JmM1FIOXlJOEtSSE1sbGxJMDhTTjlOVFEtM2QwMm1n?oc=5",
+   "date": "Sat, 26 Dec 2026 17:35:00 GMT",
+   "vu_le": "2026-12-26T18:20:42.707572+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Isaiah Hartenstein News: Records four defensive stocks - RotoWire",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTVE5ajVOcmZvcGRwWnMzbF83UDZ6VEpsVmlJNlc3TjYwNDdadEZzTEg4TWxKUlNEdnEtYVdjc0pfMFQxLU5fRm5ySkJHUnFuR25LV08xc0JDRWQ1X0U4UzRmWkY4NTJLZGtteE40bFFJejU3NXlYYzZUYTB4Q1VZZE5xZloyZFhCaHVUTzZoLXNwTkNKeHJUbFJfWVh0ZDh3bFRqUWdnM1QtQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 18:07:19 GMT",
+   "vu_le": "2026-12-26T18:20:42.707572+00:00"
+  },
+  {
    "sujet": "Défense, énergie, matières premières",
    "titre": "AI Hacking Sparks Analog Revival as Printer Stocks Surge 138% - 조선일보",
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaU5GYXNidmZFY3A3cXdBZEZ1LWQ1eHNDU0tIU281bTdNQ2hGUVdhUHpDNEJMdmFTQWZGbmU0SE42dnhKQURKUmZXeUlZNGZveWc1a0xUTkVjTnd6WG9sQ1ZIVE5tbU1FbzhnM0lLc0RHd1JkemltY2wwUy1xTmJTLUctQlB5MEtZ?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZEZxLUppcjVqSVp6dGx1ZlJDNFJCWWl5QWNRTkRHSkhtSUF1cGp4c2Zjd1JINXhrdXpjX1RfSEU2SGxCaHRTVFZ6Vjc3SklMa09OSms0LUllVVVtVnpYamNOYnBZNkJsYUdyM0s5WEhPY2NpWXh3TDFhSEdkLWZQeVJja0k5U1JUSDNfd2FIeGtXX0tLeHNIWHlmc0pRMTNaRlFTY1dtbVpKZnM4LW0xTlVSNlRzVm0tMTh1SmdvZWt5UnVscG9hdVJqVGI4LWRjbmEtNXFMSHp6ajg2NU9sWmJRbWJraTdjWklGMA?oc=5",
    "date": "Sat, 26 Dec 2026 04:28:53 GMT",
-   "vu_le": "2026-12-26T04:50:39.680177+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is State Street (STT) Undervalued As New Mandates And ETF Launches Lift Growth Hopes? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZWFmbEhaVjVUeVhtbTczYkxzdS1zbnM2cElaQmpJUm9Dd1YxaVptT2FBV0ZWNUluMTdtSUlnTFJkd3F6YlFlV1ZJMjB2Z2dvQUJvM05yUlpsMWg0RUJCVlJFdk82dk1CRDFGOVJnQ1ZqQTRoNGQ3YzRmeWdrdXdJVGMxVFgzRENWWmhveTB0b0VERlo1M0pkSFcxMThhejYxaDF0Wg?oc=5",
-   "date": "Fri, 25 Dec 2026 05:12:00 GMT",
-   "vu_le": "2026-12-26T04:50:39.680177+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "AI talent in India to grow to over 12.50 lakh professionals by 2027, IT sector remains net hirer - cfo.economictimes.indiatimes.com",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNkMyRUZEaW8yeHc0Nm1jcVlSNmdFWVhOSWtFUGpJZVFSM3M5cWR5MU54b1pVTW44cFExbk9FYVBiRzFHb2tpekx5NVBGSXdaaWcyWDZ4cEhibXQ4N2VDRTZYWHdhMHI2NEI3TTFCQUVmVHVrWkFBMGxSdUFnb1NVM2RXay1Zci1ZV0hjUDVtcURtNWxTc3FMdzZDdGNtM0VfN2xDM0FLSk5oakZTbmJnZFFOeDd6LVdKZjNSbEJiU0hXUUtXeEZDc25WbzN5VUJUcU5xWXVBSDRzR1B2VnlfRzFWTE9hbndzdkVmNTItazBiRHBHMjFoQW85bWJrQ0J60gGGAkFVX3lxTE1rVHBaMk0yclB1NUthRENxTlQ2Qmc1QmdsaTY2Yjl3YmdHNnR4QXR0OUp6WW91REMyT1puSUgwLWlkdkdvTzRybzl2d3pCNmlZTGY3VTFlX1NhYlB1bEdxcFpXZURZNnpCR0RHdnY0VWV3Q000d0hySU9yZXhHSTdaZUl2MHFjUFp3Uk1BNVBUNE1yQ1pIR1UtQ1FKTHc4Z3JUYVh3clF1REYxWVFMZWNZZVIxdlRaLUtuY25uRlJOYzViR3lWbGR2Qk1XdUdvbVl4dTJJalR1NV8taXQzQVkyMTY4czRmWGNoQ1doWWxFdzRoc3Z2VExCWGtGMzFvQk9va1pqYWc?oc=5",
-   "date": "Sat, 26 Dec 2026 04:47:55 GMT",
    "vu_le": "2026-12-26T04:50:39.680177+00:00"
   }
  ],
