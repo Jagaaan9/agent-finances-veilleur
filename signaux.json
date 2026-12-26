@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T21:30:39.854495+00:00",
+ "mis_a_jour": "2026-12-26T21:40:39.521610+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45952.06,
+   "prix": 45912.2,
    "devise": "EUR",
-   "jour_pct": -1.41,
-   "mois_pct": -16.58,
-   "volume": 53.63687756,
+   "jour_pct": -1.5,
+   "mois_pct": -16.65,
+   "volume": 53.66446962,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why Energy Fuels Stock Rocketed 14.2% Higher This Week - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcXNIQmxjSjJJRmxWZUl0TlRvb3Q1ZkxXNE5SRm84TVpDSmhTX0hwSXBDaVRMVHBDLUNGaHNnQXdqR1ZRdTlmM1JPUGdYbVU3OHBPb2pkNHRjbGFVbVhHLTdpdjJJQ0tCRVhXeTRUQWlDcVNPYzVucnMxTFlIa0N6YjJ2ZkdNMUJKdDh5Ui1fU1daWXMyemFjMVhOUEs?oc=5",
+   "date": "Sat, 26 Dec 2026 21:05:24 GMT",
+   "vu_le": "2026-12-26T21:40:39.521610+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXlWUnRwMHhIeXhGbGpVT2JDZ3dueVJEcTZ2TEV6emlKejYweVlOdDMzd2xhanFMZ2w0SEJBYWxmWU5haE9ZWnJyWWo1MGJiUjdUWGpOX2lDaWU0RnVZUk5fbEtuS0MtdmVJa0k2ZE9GOXQxRU9iZDBYOW12MlpfODBjTzNBWl9UYnNCZ3cxOGxhanpUY3VfZ2pPZmZkUVlGRXZmRXlkTXVDamZXUmY5a3BsQ2hMVjRfQXJ3eFBDbzQ4Vkk?oc=5",
+   "date": "Sat, 26 Dec 2026 21:33:00 GMT",
+   "vu_le": "2026-12-26T21:40:39.521610+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LLTRHc3pIZWN6QzJNb19udzAwVjl3SC1LWUlSNVJMc2V0QktzN3lSMzc3aDRrRDdzZE8xdUgwZ1VmOEdxMDcxQ3hRRUVMaFVXYVB0dXVDWlZTa1NTUFBxeWJSZWx3V0FWRkotMlhXRk54S0tNcmxOb3dfWQ?oc=5",
+   "date": "Sat, 26 Dec 2026 19:02:09 GMT",
+   "vu_le": "2026-12-26T21:40:39.521610+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPY25QN0pSMlIzMDlkYzJ6Q0IzMXpvcmJpRjBuaGdjMk9mdEVabi14RXJMUm4wMkFmU2RnVFJ0NkNJaXBabDVxUEhJN1lsNGtUczltNUlrVVJPejJxMEtEdWRVRmFNczJiaG13TjdiSzE0VHI0Mkp5cHYxZU14dzVRc1ZVUUhZdS1zeThxd3RMUExvejRCNV92TlhFc2RJZDVPbkpNVHRaQzFkLXVpelBWRm9sLXdpWUZXdVBpUDB3SElBMFA1ZW1xZWZlOF9TdkI2RXc0ZkYtQTIycFA2VEhGQ0pCOEhHVkNpbVdHd2RqN0VLNENoVUx2dXRSTUpJNkk1YWt2RlcxQWVXOWVFTlVSRA?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR3NxcWVQWldjR0JqRE16Y2xiZXhBd3FKeTRMNVFZaTB2T3dqcmgwSElUUTdiWkRCV3BBY1VKR21lRml5UUlHNk9uWnBBc3lxM2RMTTREYXlhdjhMWm9ZclFua2NVWXB5T1BVX0dBR2ljamJHcDhDb29zOUJvQ3RPdktBMnc1b21DSWN4T0ZnVzdheVZyT0xiaGpJbnV2QWc?oc=5",
    "date": "Sat, 26 Dec 2026 05:28:25 GMT",
    "vu_le": "2026-12-26T07:20:38.279273+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Activist launched a campaign after her friend was jailed in China. Then the online sexual harassment started - Yahoo News Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNDN2VHB0UHVJSHlZVEZQSURxYVZvbzJWWEZQQnJpdjZWbnJON1Z1N21qaW04WURQb0duZ05RMnhjaVdqWF9TaS1LeURWRHJwUUQ1eHAyUGhNTU1NblRSb19jdWcxdWJIdXNqdkNpeWVtWHpwdFI4a01abDk1ZlJ0TEVxV3c?oc=5",
-   "date": "Sat, 26 Dec 2026 03:41:00 GMT",
-   "vu_le": "2026-12-26T07:20:38.279273+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Will Long Term Growth Guidance Change FTAI Aviation (FTAI) Stock Narrative - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUEJ3NWJiMVNkdjFTVDk0Q0Rha2hVQnJhZkN2UUdjdnUzc2tPVExLeWVXS1lOcHZaSHN6WGYxamQ3WjVqcEVsYUJoekNkVEFGMUxJNW1Fdk9EM1YtNWpJemRURkhvZ0cxMHF1WE96aTZyU0g4d095U1hhWmJhUFJyc21LS3hQWlIybE5vZFFUVVRHelM3SUdpVThpUXdVZmlYcnBua1l1clhRREJ2N0gzQXZxVUp2UjduTGpjS2pESXIzTldWV05BOWthcEhMY3I4UDlV0gHYAUFVX3lxTE40dmRKTlZqNHV0d2xSX3B5ekRYTnJPNnVaaG8ycmRRMTZSR1pjN2pkZi1Zbk1FNVdHYUlvZUlyLXQyWjl1bGRDSGhnT2JpRG4xMlpneEUzS2dwc0hvWTVUdGM3U3BXeFV1WG4wZjdrMUR5NHNKeW56ZzZMYW9TdUtLbGw2MHdRaGtfVmxGdlh3d3BmMEViNjBXTFBXaHVzeU1nNXQ4R3FVRVB2S2RDcVRWWEJHVl84UmpKaXM1dlVmazZWWEFPYUJzdjh1V2d0V0pUWUZpbG1ubQ?oc=5",
-   "date": "Sat, 26 Dec 2026 07:11:42 GMT",
-   "vu_le": "2026-12-26T07:20:38.279273+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Immobilier à Frouzins : prix, loyers et tendances en décembre 2026 - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVEREMHJRWWVUa2VQR0tzd3BDUW9BMmdUQXpKVlg2LXg3Wm5zcHVhOHVoRUR6V2kzRjF0MHhpWE5TdWpuN1NOQmdCQU1ULWVLUEpjSWs2ODVyNU9NT0VqejNPMDgyRWg2YXdTWHdpUnVkRER0aDd4d2l0R2Y5VzZKdS0xNXoxSkFRZlZLOXY1TXMyS19jUzduRDNlLUlNc3l4dldZZmNIQVNHeDY3eHJuVEhTWXNNd2VoUFVUQk5XcUg0M2R0enpzTG5ZdEI4SWFCN3RLaDU3amU4cHBNVUJaUg?oc=5",
-   "date": "Sat, 26 Dec 2026 07:00:00 GMT",
-   "vu_le": "2026-12-26T07:10:41.061507+00:00"
   }
  ],
  "erreurs": []
