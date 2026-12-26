@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T05:30:38.556857+00:00",
+ "mis_a_jour": "2026-12-26T05:40:40.408594+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45766.11,
+   "prix": 45769.77,
    "devise": "EUR",
-   "jour_pct": -1.81,
-   "mois_pct": -16.92,
-   "volume": 26.75009176,
-   "volume_relatif": 0.14,
+   "jour_pct": -1.8,
+   "mois_pct": -16.91,
+   "volume": 26.90200043,
+   "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjRpZXpQT3FnNF85a0szalFKV0l5OE1HZXZWSVMzby0yTzRURlFzTDMtMVNUaHFpcEpiTVN4anNqTDczODNfMVNOOGcwYTQ4Y0hMdmNaRGNjY1I5U3FHcDlLZzhGcUxJY3AzOEZ5Rnhra1FmWFZSLW9KRjFHVFkydTYwbVBqOGdRSzkybzdXMnBObmtWOXRUZGZ4REVnLTZaMFE?oc=5",
+   "date": "Fri, 25 Dec 2026 13:55:02 GMT",
+   "vu_le": "2026-12-26T05:40:40.408594+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
+   "date": "Sat, 26 Dec 2026 00:18:51 GMT",
+   "vu_le": "2026-12-26T05:40:40.408594+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Sensex, Nifty trade lower in early deals amid mixed global cues - DD India",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdWZmUjBxNzNwVjJHYXdGQXpzUTQ5Z1E4akxxLTRWTklBSmFQUzVGRE9mMFRZeGNtS1JYRHNjbFZ3MEZrcVM5SFQ5NXFORkpDVUJlWGJvTFdzMGhZOFB6RjdXb2RKNmszY241VjlqYjVtaWkzMk04R05pTVAtV1JIbmF3TF9Yemp1XzhkNExmZWhaVVFZQmVzZg?oc=5",
+   "date": "Fri, 25 Dec 2026 12:00:44 GMT",
+   "vu_le": "2026-12-26T05:40:40.408594+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "FII buying returns towards 2026-end: Will the trend continue for Indian stock markets in 2027? - ETV Bharat",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOHQ5VkRsbjdDWTNCMzc1RlRhY3ZLNUFVc1J2cXhrZUxRSTRuZTk5M19rZFg3aEM5akxyZ0JDNmd4ZTBmTGd4NXU5MkZjV1NXbmxyUWV3aXJsQkRLTDRzYmNNRWFoX0FoN3h3RDhnUTJ6aEQ0Z1VnTVpWZDFqa013dkpMU3ByUjlZZTRXU1k5WFNaTnBqUVczaHFQVVJ2M3dyOUpjNGRMV3NVUTdsQjV6YnpHbUtlYXdCcnpOLUEtbU8zMllRTG8yOGI3M2w2bzlKUmw1UERxOERfMmh3cWfSAeMBQVVfeXFMTWpVNjFKQUZPZk1iSDRGUGc0TVZpVXhTWkk5YzI1Ykk1OE5CanQzTGgzTld3ZEk2c01GWVRlU0VEMGJSUUEyWk92UFFQWllmeVdTZS1OdVVGeWNsdEFMZlBSM0k0c3JZS1FvVjYwMXVDTlE5RE1NQjg3OXZPV2hTeFFLWFlZTVcwLVVLSFhBUjVxUmN4WTNuWkdRakIydm5zSUZiWEhWaVVOazJGb2poNXpIc2lxdy0yMDJwcjlZQ2xvWG9BSTdEOEN3LW10cElzUzhKMkR0dnpic3g2YW44X3BpS2M?oc=5",
+   "date": "Sat, 26 Dec 2026 04:51:08 GMT",
+   "vu_le": "2026-12-26T05:40:40.408594+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "The hijacking of AI regulation - Washington Examiner",
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTBTOWhodnJVbTdYbnFLcUZkY3lRTUxOUll2ZVJDN3JQaGhYY09wdFQ0WDFQaDBGaHVqTzA0cHVnS0d4R1VPQnlJQ3RtMWMtSzNrcjJCOXRHZ0w0Q3Z6ak04bVJzTkZBZC1UZkRUOVB1ZGtHZTN6S19aWndJRUpVNHFFbG45WXRMdlVvLW1ET1l2WUltTTJFZEhlMm1QRHZRNXpYT2xQdVZ0ckg3Nk91UVRVdnEtV1VCcE0zTVBB?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSnMtZWpmVVN4d1Q3UDkzTVNjVVFCekVQVmd4UTBlWVA0ZVRqeFpmRTkzRy0xU2JmQi1GR2pnU1h5NU4tUldJalBUakE0TXVwTy1FSWNBcjVyN3ptcXhlMXcta3JJbVpaNjJmaUt6WDgxMks5YW9MX3VmNXNXazVpUW1yalpQS2NfZ2xNY2RDOHlpYk9WS3dHZktJMGZaaXRtUWpaZE52a0p3MDNacXdwRWZFMjBsYmlRSzM2X0R3ZVkxRDVYTC1jRWF6T0ZVb3ctTUE5WVoxUkw5Ym9aYzJCVlltbDRLc1A1M05CZVY5Rk4zZU16QmRaT3JJSE9zOEE?oc=5",
    "date": "Thu, 24 Dec 2026 15:40:46 GMT",
    "vu_le": "2026-12-25T15:40:38.065139+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Why Northrop Grumman Fans Could Look To ETFs After Moon Base News - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWk0WU5zc3hGd05XaXJFTDVaNXdsM21CajJkM1RxX2dNaEVDME8yWldFalVaYXlWblJIdURiR0YtVXZZTUdMaUEtMTFBbER0X2M0QVJXbHhqN2VwbHhxOEc1NU9xWnFpYm1sVV83ZXc0aDdsbTNOd2EzYVZoZ3FGMHFyTjVPNlFVYzB5d2NXRUxnY1VIMThmN0Vkc3I?oc=5",
-   "date": "Thu, 24 Dec 2026 17:08:26 GMT",
-   "vu_le": "2026-12-25T15:40:38.065139+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRl9UZ2dkLXdRcHp1ZVktcUVmWF8xMVJEc2ZvbGl4U3o5OE5sNUdxYU9lWTlDY0RSV20yWlY2YzVXTlN5RDBnOThmVVJkRW9hUm45cC1UVmtsa2lJZHNHd1J6czBEOGpfbDhic0Q2UTRZZFRnWW9EX1RZUmV5T2NmeW8td0FRclFwVmVLRmFpdWYzTFdjcWpIYXp1b25xVVBncWk1cw?oc=5",
-   "date": "Fri, 25 Dec 2026 15:13:47 GMT",
-   "vu_le": "2026-12-25T15:40:38.065139+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 bloqué et trêve de fin d’année : Comment se positionner avant le rebond ? - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNc2puRWVDay0ydmNTQy1YN1hEZWxiVFZ3QXJ4V2ZBZGVyamdiYWZlS3ZpaHVneWRSZEhFbk1wdVdiNk1jb3Y2azlnNVgwZndtT2cxZ25nOUtpLVlKckZRN2p1WkNnUDcwanE3N2lOeW9GOE04MjVoNU1nYW45My0tNllVRzhOUlZORUJiNVpUckw4azdiUHhrd3NXbmJ6QjJxNjVBbXVYZ3BxX1lMUlVackpRTzRFX3Z2Q1RQcFFRYXRxVEJrU0pFdlFLcVVQeDNxWE1FY2lKVnRGTkExWjFIQWZtR3RwUDNNQmlGelVqVWZLQ2hmOGlZMlBhTlUxazhyRnB2Q09vVjJKVXNmWUFha25WbXRmendrSGgtZg?oc=5",
-   "date": "Fri, 25 Dec 2026 13:41:00 GMT",
-   "vu_le": "2026-12-25T15:30:40.487315+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine en hausse avant de prendre congé pour Noël - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQN0NoM1FHdnpTMG9DUkNrX3NvSFJfX3RNM2xPd0xZNGV3RndmOTdGVFpzTWwwczRFOTNlOXpWSXBueWQyaElPanpqNVd5RnJXZU5kWU1nZEZ1dDBNelZJcUgxalJRY0VqTzRTNzEtZHF6UDYtR01tWTdWcTZ1alIwdWo2UVNIRk50aEVtY0w2VmcxUVhWVzZpY3o2UEtGOHRES2pweC1SeFlIekRlVHQ1M0ZpLVh6VlJQdXdvQnVCajJnLWFrNWNOTGM0V0k3TVpfUDI5REFlaXZMUGhoNUNOYkYxaFRhU0ZvT1ZMMnlHOVlrUzQ3ZjhuZHVwRE5yRVFUZVl5ckd3?oc=5",
-   "date": "Thu, 24 Dec 2026 23:38:00 GMT",
-   "vu_le": "2026-12-25T15:30:40.487315+00:00"
   }
  ],
  "erreurs": []

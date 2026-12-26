@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45766.11 EUR, jour -1.81 %, mois -16.92 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45769.77 EUR, jour -1.8 %, mois -16.91 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet - Yahoo Finance
+- [Bourse de Paris et Europe] ORANGE Cours Action ORA, Cotation Bourse Euronext Paris - Boursorama
+- [Pays émergents] Sensex, Nifty trade lower in early deals amid mixed global cues - DD India
+- [Pays émergents] FII buying returns towards 2026-end: Will the trend continue for Indian stock markets in 2027? - ETV Bharat
 - [Anthropic] The hijacking of AI regulation - Washington Examiner
 - [Chine et Asie] Chinese eatery feeds overseas ambition - China Daily
 - [Intelligence artificielle] Trump Plans to Sign Chip Bill, but China Warns of 'Countermeasures' - Gizmodo
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Trump says AI leaders signed a 'constitution' to police themselves - ABC News - Breaking News, Latest News and Videos
 - [Marchés mondiaux] US Stocks Rally as Tech Shares Rebound and Inflation Rises - cwibc.co.id
 - [Chine et Asie] Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - Forex.com
-- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
-- [Banques centrales et taux] Le prix de l'or mondial retrouve son vert, les investisseurs restent prudents - Laodong.vn
-- [Défense, énergie, matières premières] Stock splits calendar for: - Yahoo Finance Australia
-- [Défense, énergie, matières premières] How Pentagon Continuing Resolutions Affect Defense Contractors - Envanter Medya
