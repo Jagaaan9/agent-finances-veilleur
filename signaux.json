@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T02:30:40.020761+00:00",
+ "mis_a_jour": "2026-12-26T02:40:40.483656+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46785.62,
+   "prix": 46722.58,
    "devise": "EUR",
-   "jour_pct": 0.37,
-   "mois_pct": -15.07,
-   "volume": 3.69098878,
+   "jour_pct": 0.24,
+   "mois_pct": -15.18,
+   "volume": 3.75754162,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeGZDMWFoOFJaQmpRMnNGS2xaMHZDZTFlOGNnS2FNMmMta2U4UXJlM1Z4ajJGeVBzVEZ3NE9qWS15SE5yTVBYMTFadVQ1d1RpWWFDLUhpVEV1MVM2TjRpLVBndkdtMmlPUW1zdXhybU1kQTZxNEFiSzJBUktLT1FvckRncmVlZFR0MVNhd3lzeGw5YWF4bmpJWk5iMA?oc=5",
+   "date": "Fri, 25 Dec 2026 14:22:52 GMT",
+   "vu_le": "2026-12-26T02:40:40.483656+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Price Prediction: BTC Gains 11% in a Week as Bulls Target $55,000 - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk1vYzlZSVRnWXJab2JzV0xHWUNEVHMwdmxFOUdYMmtYWF9KN3MzUUNkckVqUnpUSWx5cVVEYjZFVGY0WlFIaG5qRWZCZEJHUFh1b19kbWVDYVhJYk0zOEpBa1V5QzFTdF9zYUEtS1hrRDlrZ0xlbzI0NjJKSkJyckRWamxXRXhKOHlhdFEycmN4XzA5Q0hnc1F5T2poeUlZQkhRR2JNSUc2RUlQ?oc=5",
+   "date": "Sat, 26 Dec 2026 00:57:43 GMT",
+   "vu_le": "2026-12-26T02:40:40.483656+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "The SEC asked for ‘super intelligence.’ Anthropic’s IPO filing obliged, TNW reports - Digg",
@@ -6410,20 +6424,6 @@
    "titre": "Wall Street ouvre en hausse avant Noël - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY3dPLVl2blk2cU11SmpKSFpnQzFNOWpqei12UnBTQllzdnM2QXU5QnV4Znlld1dFTXM3cjIza3ZvaUNnQk1TT3ZFNmVicWlvQUNSRWRiVkU2YnN3bnNiQ1Q0N3lzQ0hfQThpYjJ3eWFDN0Z2VGYzUkN3MGVRVDN6QnRPZTFOQW85bXBhSlNyV3AwYm94OWpWei1lM2dMMDJ6OGJycnloazNtNWFCZVd4dHhwNVFpT1lwdm5LNlpIY1dQRUh0WW5tX25lYVUwQUJIN1RV?oc=5",
    "date": "Fri, 25 Dec 2026 12:35:00 GMT",
-   "vu_le": "2026-12-25T13:50:38.615131+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar américain est en voie de réaliser sa plus forte hausse annuelle depuis 2022. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWZmNXd4dGo0RlRWSEpKaHJkNEZ2a080T1F3SUVTSDhKSXk3TzBNNVEtdnhPR3BtLUk0Z09NWFQzdnh1VTRTS0JGVmpJTkFwQWhiWlBmbDQySHdfZnZaZEdpbVhHMjZXY3JKdkU1d1NsRVdHNnpYTkJ0NXBrY0FWeE9GQ2s?oc=5",
-   "date": "Fri, 25 Dec 2026 07:23:21 GMT",
-   "vu_le": "2026-12-25T13:50:38.615131+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit - StreetInsider",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNEd6TWI4OUR2YVpFMVdwMXpoSkZEa19VaTMxOUZxS01MMU1heGltOE4tc2dFLVlrenpjazFZRkY3UkdpQzduN2FwVGVackJydlNPdllhSFFoTzZJblRmYXpGMWxLRWdfXzNNZ0ZnYW9IX0hQRnZQOXpMTm9VSzAtcHhIWlJ6Z3AtRW5DMm5URFZyT2ViUnVnaG5VYzhGbF9OeXoxLVZqcjVfY3ZleVRjRm81VFY4SENFcDdnRWs1TFhKZ3BRZkxR?oc=5",
-   "date": "Thu, 24 Dec 2026 16:55:24 GMT",
    "vu_le": "2026-12-25T13:50:38.615131+00:00"
   }
  ],
