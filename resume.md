@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45911.17 EUR, jour -1.5 %, mois -16.65 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45900.85 EUR, jour -1.52 %, mois -16.67 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Comment l’Europe a accueilli plus d’IPO que Wall Street en 2026... pour 16 fois moins d’argent - L'Echo
+- [Anthropic (FR)] Le concert du Nouvel An à Vienne ouvrira l'année sur France 2 - Mediaterranee
+- [Banques centrales et taux] Livret A, LEP, compte à terme… Pourquoi la rémunération de ces trois placements va augmenter en 2027 - maville.com
+- [Chine et Asie] Silver forecast: Is XAG/USD about to take out the $40 support? - Forex.com
+- [Pays émergents] Maruti Suzuki India Sell-Off Follows 35,000-Unit Risk - Multibagg AI
+- [Crypto] Bitcoin slips to $49,162 as rebound stalls, down 17.5% in December - PrimeXBT
+- [Crypto] SOL price on Dec 26, 2026 at 5am EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Anthropic, le champion autoproclamé de l'IA responsable, face à ses contradictions - Les Echos
 - [Pays émergents] The good climate news of 2026: Emissions dip, clean energy gains momentum - Business Standard
 - [Pays émergents] Softa Technologies Eyes European Expansion and Rs 1.5 Billion Data Centre Investment as Zktor Targets New Markets - Dalal Street Investment Journal
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Lloyds (LSE:LLOY) Stock May Be Reasonable As Excess Returns Stand Out - Simply Wall St
 - [Crypto] Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life - CoinDesk
 - [Pays émergents] US-China trade truce lifts emerging market stocks - The Economic Times
-- [Anthropic] Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com
-- [Crypto] XRP price at Dec 25, 2026 at 11pm EST Crypto Prediction Market - Robinhood
-- [Crypto] HYPE price on Dec 25, 2026 at 11pm EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Zacks Investment Research
-- [Résultats d'entreprises] Geraldine Weiss Beat the Market Buying Blue Chips Only When Their Dividend Yields Peaked. General Mills Is Flashing Her Buy Signal and Her Warning Sign for a 68-Year-Old With $100,000 - 24/7 Wall St.
-- [Résultats d'entreprises] Geraldine Weiss Beat the Market Buying Blue Chips Only When Their Dividend Yields Peaked. General Mills Is Flashing Her Buy Signal and Her Warning Sign for a 68-Year-Old With $100,000 - 24/7 Wall St.
-- [Anthropic] Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - Yahoo Finance

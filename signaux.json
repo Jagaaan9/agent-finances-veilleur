@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T09:00:40.638396+00:00",
+ "mis_a_jour": "2026-12-26T09:10:41.602029+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45911.17,
+   "prix": 45900.85,
    "devise": "EUR",
-   "jour_pct": -1.5,
-   "mois_pct": -16.65,
-   "volume": 30.56861771,
+   "jour_pct": -1.52,
+   "mois_pct": -16.67,
+   "volume": 30.81013701,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,55 @@
  "actualites": [
   {
    "sujet": "Anthropic (FR)",
+   "titre": "Comment l’Europe a accueilli plus d’IPO que Wall Street en 2026... pour 16 fois moins d’argent - L'Echo",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPenNEZlcybGFSWlB4N2d0ejRiQWFIdi0tb3VDeE5mbng2eU4yOUVrMVRWUldsTkFZNS05MVJVRDNMNWE5anhVRFdtYTM5NWlRbjdQV3VYUjB5SFltVEFlSExxZkZyWGpzN0lzUGZKZjVQQUFlLWNGZjRNcTBaNTBUVXhaLUVhMkl1bjBWU2tqUDIwSDItYW85amR6Q1U3a19wSGcwN2ViWVJmYXIweXA0bzZNcnJiVXZOeTN4aFNlMGFmcDE4bkVyY1gxdkRCaHlrWXcyMHFSaGl5dHVveU00?oc=5",
+   "date": "Sat, 26 Dec 2026 04:05:21 GMT",
+   "vu_le": "2026-12-26T09:10:41.602029+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Le concert du Nouvel An à Vienne ouvrira l'année sur France 2 - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVHJaaFNPUXVrYjZFbzF0VkF3bmFrWk9NUVlwYWlmR2tTeVVCLVBHR3R3S2dFOU0zS0xxUE1WZHF6akJJRXV5alFKcFpEMWpVRXFXTnZLalhQY1QwQXVzMkpGWjhVUjh4eHMtZnVaTFF3M1d2aGxJcHZ0T2RocWJ4WDY3LUNxVk45dlNGYzBQWFRVbTJfalRIWHJhQTJ4b2c?oc=5",
+   "date": "Sat, 26 Dec 2026 09:02:02 GMT",
+   "vu_le": "2026-12-26T09:10:41.602029+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Livret A, LEP, compte à terme… Pourquoi la rémunération de ces trois placements va augmenter en 2027 - maville.com",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeHdNRXdiOUxPRDBCaXFTanFUMVh1M0NQNWl1YWNoMU83T0htWjg3OGxhMXhsd285U0tMb0x2R2RvTFZxT3RIWVZwMUplUlhRajFYMXZtMzdneHAyR1dhaTFic0ZZYkltZHVWYVVMckVPNmFldklaRVJuQlAwd3FGSXpPUVRpYVE5ME42ZG5jTXlIT2Q3TTF2WmxHRjRnQ0ZzRDFPaW9lbm43clZneTEwcWNIdUV3c3NGN2JOc3pZNDRxMmNRMTBjS3JqUUc4a3FqZHFDVmdBNDI0cXlvVXJpMVNIYTQwSWVBOTNmb3dKcGhITTA?oc=5",
+   "date": "Sat, 26 Dec 2026 07:15:00 GMT",
+   "vu_le": "2026-12-26T09:10:41.602029+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Silver forecast: Is XAG/USD about to take out the $40 support? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObjJkb09hcURhRGhBQ3l3TUNQYUVoY1JWV0k3Y2QtWFFwS1VLUmlnWEZzUFhPZHlSYjN5a044Z3lYdklGbUNEclUxS0ZXS1NqS1ZBaXhNdDhReHZQWjJpMDlhSWw2Q0w2bDZ2RnBkY25FLUNaZ29qYXpZbEhKelNvUEljY2pNTWpFa3hjZWktSFJWekluclVVeHREbHJRc3dzS3hoZjYtX3pkdw?oc=5",
+   "date": "Sat, 26 Dec 2026 07:48:15 GMT",
+   "vu_le": "2026-12-26T09:10:41.602029+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Maruti Suzuki India Sell-Off Follows 35,000-Unit Risk - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSkNOeVBOZE1mc2pSSmpYSGZubkllbWhOeFlWQUZMdk93LWNnV2twNFlfLV81b24zUGJma1E4SEhDbmtEalA3ejJTUW1DS0w5bmNVTmZPQ0VSdnFvM3FkbElSZzcweFRIU01aWFRwbzJ2MnNaZmpIV0RZOXliMzRIeFQzcU1xQkFia3JnQg?oc=5",
+   "date": "Sat, 26 Dec 2026 05:00:39 GMT",
+   "vu_le": "2026-12-26T09:10:41.602029+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin slips to $49,162 as rebound stalls, down 17.5% in December - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2xFdk4xQjNtQjhJa2s2Q0ttaHg3cmFxNEZJUkh6Y0hkcVpqU1FQbm9yYmlXTWVJTGtNQ2lxR0lPTTJkazItQk9qb3BxVXQ1a043cWtpRHE1ejc1ZTQwTXV0THNidXFMcEFkNDRaUnNNdVE4YUgwU2hPWks0TEl3QU11emNhZEIyMUdwUUc3VThfZ1E?oc=5",
+   "date": "Sat, 26 Dec 2026 09:01:58 GMT",
+   "vu_le": "2026-12-26T09:10:41.602029+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 26, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa3lBS05UaEI1WWpvQ2pxNFpmZTUzUUZ0N1M1dURMRUNkMU9GdVBxVE9nOTBrQWE3RllHSEF4cldaZk9BM2pxWDBJbTJ2RlNmaFdlNTFJbXY1Q1JhQXo3amF3OUhFSVViOU9jRExZLWloV1dMVjVUR2pPa2xPRi1NRVl6U1RwTG5kenNUNnRNNERlZGdoM1A5N0tpak1CYUlsZGpoNHY2UUZqUC16QWc?oc=5",
+   "date": "Sat, 26 Dec 2026 09:05:04 GMT",
+   "vu_le": "2026-12-26T09:10:41.602029+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
    "titre": "Anthropic, le champion autoproclamé de l'IA responsable, face à ses contradictions - Les Echos",
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVEg1TVlOa2FzTWFzazJKM0NSMFVaMTdhUzF4RzVBa1Zyd2dkQUpTYkdfTl9uazk3Y2pyMFc5TXVIWXlJZzNJcDJUYjZRbFRoNzRoZl9aZGlFZElyZkF3VjE1aHNYOWtnSF91VkcyZldLQ2djeGZNSkFDLWljMzdfYmlUTmpPUGU5LUpoNkpsQ0toMk5ET29OclpIZDVZaW92eGhEOENKUUhUREd6RWJ6N0g0UWxWbmJVTGdiMXplZkRuc0dTNVM1a191UVNONEtXM0d4T2N6ckdIa1UwZVhYOU9POA?oc=5",
    "date": "Sat, 26 Dec 2026 08:45:08 GMT",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjhEek5KUHJwS2F4eV9vRHh0cTAzb2MyNDJqc1ZUTFVHMWROV3hlSXF0S1FNM0VmOW1pcm51M29jcXpLSG9yQ1NueDhhZXlzOEttYWpNQnZya0lqRlZOcC1aZkN2aDBqb1RUZkZHZDJuSm1jLWZycl95dWs5SU5nRlJEQmw?oc=5",
    "date": "Fri, 25 Dec 2026 16:55:19 GMT",
    "vu_le": "2026-12-25T18:00:39.804314+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xNjAzM2NFcGV5d0VBLU9LVHQ5ZGllU3dJMzVENGFDblZmeXRCeGJxN0VQc1BhSEtWR0t1N2JkaUF4NzQyYlBZRWVDRXV2TWNyQ3A0aWhuSTQ1ODZKRG1hT0Jic2s2U09QYlhZOUxVZTk0Q0lRVUE?oc=5",
-   "date": "Fri, 25 Dec 2026 17:35:00 GMT",
-   "vu_le": "2026-12-25T18:00:39.804314+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPalpLWDF5Ukg1SVF6S1lnVW1qbUJWV0hrSmhTY2Q2Mk5YcDhtd2ZqYmQ5Z2JFNFJ6R3pHaVVudXItcHp2SU9ydlZYRmh5ekd1dldwNENDMFhJcTZxUENNZEd5MEk4M1V2SFpGWXFyNS1NY1hNbUdwZlFBVmFOTUZoRXdfay1Bd2VNM1U1d0FROFY4cnN0aEdabkRWOXRoNGdWV0s5Z0RINHpaVHF4M054MC1ZaE0zTlVLT2VuLUVfNDg0dm5LeTRGdzNlOA?oc=5",
-   "date": "Fri, 25 Dec 2026 17:53:00 GMT",
-   "vu_le": "2026-12-25T18:00:39.804314+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0lmbnl0cDdzSjVuM1BLQjQ4NGlRZ2lxQ1p0LUkwRmNlLUVUMTZkaGJqTEFOckxSQ24zcFpsNS1McVhORTloSEFlTUNVVGwxU3FjZzJUMnZlZFR6QkFiSU5TQVRXbHNMU04xcHlUNm13MkR6RmlubW56YUhkdjlBZUY4MjNONjBjcG1hb2QwOXBhUmVHbjZBaTAxa2x5Ykha?oc=5",
-   "date": "Fri, 25 Dec 2026 16:02:37 GMT",
-   "vu_le": "2026-12-25T18:00:39.804314+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase confirms exploit - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcDFyU3FSMFVpZW9wV1ZxZXl4RVNCamJZSEx4UmV4TUVXcUpqWFZKT2gzcnlKS0o5MXJPZm1wOXNuWnJYQ2d5WFFySjBhUnczTW1BU1YxOUVRemRYY21vQVNDcWdjZnV6ZktWUDZhdEZSLUJnZGk4ZTliRDVONGpvc0dMNFh0RW9wTGdGQUpUajBXWmUx?oc=5",
-   "date": "Fri, 25 Dec 2026 17:38:39 GMT",
-   "vu_le": "2026-12-25T18:00:39.804314+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Bourses européenne­s montent malgré les restrictio­ns américaine­s sur les puces chinoises - PressReader",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdGp3UXFXZG0zdG5DSHNkeWNQM2NHX0xNZ0FFdl9md0lfTmdBM3AzdGFFYm4ydmlEaFN6YnBBWVp5RjRkX2ZhTHI5cFdDRl9nTHVWSG8tZ1N4OEZMd0cxakQtU3ZFaE12X2ZmZ205aE5vSkNDVWNOaFRYMTdSbUJheWhQWFBxRXhsTmtmMA?oc=5",
-   "date": "Fri, 25 Dec 2026 16:21:14 GMT",
-   "vu_le": "2026-12-25T17:50:43.621259+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Bangladesh signs fighter jet deal with China to acquire J-10CEs - Dawn",
-   "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8zUFJUand0ek5rdkxScjhuWGM0Mml4V0lOMk54RzBVV1RtSW4xa2lLT0pCa054TFhIVjcyWW5IQUxFWF9UREQ0Xw?oc=5",
-   "date": "Thu, 24 Dec 2026 18:48:53 GMT",
-   "vu_le": "2026-12-25T17:50:43.621259+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Jupiter Neurosciences Completes Vibes Acquisition and Signs $80 Million PIPE | JUNS 8-K - Minichart",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV3JYNEVLa2FyS05PZDQyUkZacHZaY3JVVEo1M2JwSmFLek5YNDlfcUFvVll2SjdJVmVscHVGNU4wWkd4S09EUGoxV182NU1nY0diRDlDQlF4R1VXbUVxQzQ0aFlZbnZraE4yeWtDVXJNTmJ1VDcyVzF2dS0tR0I3ZXhGZjEwOVVNblpJNHhpNU1lZE9lVkg0blBPSVBTY1VlNnJSbGI5WE9uUjBhSHZKQXNmY1hoNHY4TllJOWpvRTFaeW1mZm1xb0RDd2dDM0Rlb3g2ZmJpMmNjMW1jTkI4bjhpY3g0UzVlVndwdUVXUEx2dU9UVHo2RVZB?oc=5",
-   "date": "Thu, 24 Dec 2026 19:12:00 GMT",
-   "vu_le": "2026-12-25T17:50:43.621259+00:00"
   }
  ],
  "erreurs": []
