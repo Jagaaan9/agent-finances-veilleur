@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T13:50:37.873930+00:00",
+ "mis_a_jour": "2026-12-26T14:00:55.246424+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46127.59,
+   "prix": 46196.77,
    "devise": "EUR",
-   "jour_pct": -1.04,
-   "mois_pct": -16.26,
-   "volume": 42.91820693,
+   "jour_pct": -0.89,
+   "mois_pct": -16.14,
+   "volume": 43.0322463,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Closing Loopholes: How the US Congress Is Expanding Chip Export Controls - orfonline.org",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFpNX0d1V0N1V2hxRDhZcXJ1TkhZZ2RTTmdWVEVQamlpMGhuVWk3MXlNT0dockZPS1R0ZHJWd3hqa2ZHd2J3U3daRi10Q3gzdlBFUlV3NmpTdERObE9WNkJwUTlpY29RcnFrZEpvTjhyd0ZoX2hrZ1dGVFFIcVpmUmZnV2s1cG13WmoyNFloM1JQUUR4bnVFWjEyV25lRXhrLW0tTWxlY2JMUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 13:51:31 GMT",
+   "vu_le": "2026-12-26T14:00:55.246424+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXdhV0FROVdVQjBGTFo4VTdOTVpSalRVaFhXOGlKcm04MWc0OGtmekc4TnN4dUFmZEQ4VzhXeW55dktoS0ZaeU1EVGh1ZGgzQ2xITEZMZDcxNmo4cEdxdl9lNW9EZEdvLUctVzhRMTBPZHprQXROZTNhOVBvRlhKcTU2VzFaVVZtRU9ZM19McFFIY1ZwNUlyRDhFWVdPUjlpalh1Z2JLQ3Zfand0OElCNlhXdUFScTlsRExRUTVqY2dzZXhi?oc=5",
+   "date": "Sat, 26 Dec 2026 13:52:00 GMT",
+   "vu_le": "2026-12-26T14:00:55.246424+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s Recovery Toward $50,000 Lacks Spot Demand as Futures Positions Grow - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUNYYUJ4VTg2bkNRMlFiLXE4Tlh2LVU1OXRoaUVvbWQxMFctVTQyZzhPY0Q2UE5SeWtmZ1EtZlJVYTRpbzlhaS1DMFkwRTBDM1BaSUs0RWQ3MGxPN1BCd3YyNTU2cTJsSnFHYWt2NEphNFJnUXE4SnhtRUh0VV9wekd6b1dZNS0wSXBqMTRWRHF3NVRKLXpNVFFpMWVSelN5aE1Z?oc=5",
+   "date": "Sat, 26 Dec 2026 13:05:22 GMT",
+   "vu_le": "2026-12-26T14:00:55.246424+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained - Livemint",
    "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNTNrU1FkUE5OTVR4YWtBZmQtdEsyb1EzUzhPXzZQckZVWTM4NnBLUGtTT1hxVlhHdVNub0FTVU5oRE81dFJtNTVXLVFxZUQyX0ZNSkpCNnNzSjlvNUtISmkxZVlCMWQ3UVQ5VGhYNjZTRnQ1Mjk3YnhFWlV4akdQUHdmZDk4dC1ZMlkyUEhIRFJGbXdkVS1fN1A4OTIyNjROaVpnMmZta0ZROUdTc1hseXpkdlFWOGtzZmJ6XzdZZTdHVWpFV0JVNFlqUEh2SDB2VnFNYmYzMkJTUWpnaG1wSlFFdTNLcjlGX3NSM3Z1TElVZG9sQm1Xc0M0VE9SREduQTdrN2NTZDJic253WTNpVTVB?oc=5",
@@ -6404,28 +6425,10 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXy01SG94QTV6Rkw3cTBOVVpqQ1BHYU5zeVliZ3pLOEppNjhZT1VIemFXcm0ybTBIRTgxZVFoQ3RTUUNuSkFISFN4N04yd241d1QydnlDUE9NMWFXR1dUOUx5Z1owcHF6RHNhQW9CdS01U184c3kyWldkZkhIYzZZRV9HZ2o4aGx1NmlpR25sZVBfbHRidU1leVlJSEh4OEdYWWc?oc=5",
    "date": "Fri, 25 Dec 2026 10:29:02 GMT",
    "vu_le": "2026-12-25T22:50:38.487328+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "GoPro's Mission 1 Is RM2,699 at YL Camera Malaysia as a January Merger Vote Nears - ProductNation",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTZnFCWjdUcUp5QjliQ2cwX3lBWllCV2tUalU1clkycnkyU3NZNEt6R0RmZFpON0pfU3JkZzhoREhiS2ZMaHQ1a3EyWkFMLVlNdGJsWjFERmFTZFZRRHRKOUVxcTU3dmFQWW5FT0xJczRRbEF1cllhWUlhYUs?oc=5",
-   "date": "Fri, 25 Dec 2026 07:50:34 GMT",
-   "vu_le": "2026-12-25T22:50:38.487328+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSV96UUpUbXlGejhkVzNlbnR4STh0MFFuQ1NlWm9Land4akRTQVFYNXdqZ2g1ZTBIbG55bkhBc0IyNUladS1US2hBa1dfRUVTdjZSN3YwYThIMUduSkFDcEYtdk9GUUtybG9SQ1NEUXQzZThHVEtVV2NUXzNWdDVMSEVGbGl2OHFnWXZzX01VNDZjOFpSRmZUbA?oc=5",
-   "date": "Fri, 25 Dec 2026 22:07:49 GMT",
-   "vu_le": "2026-12-25T22:40:41.010582+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Imperial Brands Ready for £30 Billion Takeover - News Karnataka",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS2NKd3RlaER6Ujc2YzlCN2NJbndvRXBqZGc2MFMzTTdXd3dLTUlobzFDOHBvZkkwNk1FRThSNXV4SDcxQmNuMGZEWlFQR1RMRVhQeURicXZBUkRsN3RpZWxmRjFPRzJDVmhoRzdMVkwzM0RYRTZlTFJYMnRHeTBSMi1HOEs4VENHYXZMNDZfWEhSYnVq?oc=5",
-   "date": "Fri, 25 Dec 2026 05:34:42 GMT",
-   "vu_le": "2026-12-25T22:40:41.010582+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests"
+ ]
 }
