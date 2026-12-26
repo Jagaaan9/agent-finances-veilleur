@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46126.57 EUR, jour -1.04 %, mois -16.26 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46117.56 EUR, jour -1.06 %, mois -16.28 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,19 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Doubles After IPO as Insider Gains 89 Percent - cwibc.co.id
+- [Marchés mondiaux] Top 5 IPOs Globally In 2026 - Forbes Middle East
+- [Marchés mondiaux] S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus - Stocktwits
+- [Marchés mondiaux] Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15. - Yahoo Finance
+- [Bourse de Paris et Europe] TP ICAP Midcap à l'achat sur Stef malgré une consommation en berne - Bourse Direct
+- [Chine et Asie] Best Hong Kong Stock Brokers 2026: Webull, IBKR - Longbridge
+- [Chine et Asie] King Charles' Christmas speech calls for compassion in an age of rapid tech advances, World News - AsiaOne.com
+- [Intelligence artificielle] Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day - Yahoo Finance
+- [Rachats et fusions] DoorDash Needs $13 Billion in Cash for Instacart. It Has $6 Billion - 24/7 Wall St.
+- [Résultats d'entreprises] Learn Why The Bull Case For Dycom Industries (DY) Could Change Following Earnings Beat - Simply Wall St
+- [Petites valeurs en croissance] IES Holdings (IESC) Stock May Be Undervalued On Its 7x Five Year Run - Simply Wall St
+- [Pays émergents] New to The Street Show #786 Premieres Tonight on Bloomberg Television with SafeSpace Global, Roadzen, CleanGo Innovations and The Metals Company - FinancialContent
+- [Crypto] Six of crypto’s 10 biggest buyback tokens fell in 2026, though all beat Bitcoin - PrimeXBT
 - [Anthropic] Anthropic Enters Nasdaq 100 as CoreWeave Loses Index Spot - cwibc.co.id
 - [Intelligence artificielle] Amazon's Chip Business Is Becoming a Moat of Its Own - The Globe and Mail
 - [Intelligence artificielle] What's actually in the AI chip bill Trump is about to sign? Things it would change, from China sales to your stock - AOL.com
@@ -445,16 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Globe and Mail
 - [Crypto] Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com
 - [Crypto] United States dollar - USD Coin (USD - USDC) price chart - Business Insider
-- [Crypto] Crypto Analysis: Will Selling Pressure Persist Into Year-End? - www.stonex.com
-- [Banques centrales et taux] Résultats Bank of America : quel gain avec la Fed ? - Admirals
-- [Chine et Asie] China Aviation Market | Insights and Analysis - OAG data
-- [Chine et Asie] Chinese robot lab raises hope of faster cancer drug tests using patients’ cells - South China Morning Post
-- [Petites valeurs en croissance] First Hawaiian (FHB) Stock May Be 24% Undervalued On Mainland Expansion Deal - Simply Wall St
-- [Crypto] XRP Slides As Thin Trading Drags Broader Crypto Market Lower - MarketForces Africa
-- [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Motley Fool
-- [Crypto] SOL price on Dec 26, 2026 at 7am EST Crypto Prediction Market - Robinhood
-- [Crypto] Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash - Yahoo Finance
-- [Crypto] BlackRock’s IBIT took 87.8% of overnight Bitcoin ETF dollar volume through Dec. 23 - PrimeXBT
-- [Anthropic] Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - Yahoo Finance
-- [Chine et Asie] Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right - TIKR.com
-- [Pays émergents] The 1-Minute Market Report, December 26, 2026 - Seeking Alpha
