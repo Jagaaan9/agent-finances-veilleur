@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T08:30:40.055484+00:00",
+ "mis_a_jour": "2026-12-26T08:40:39.925159+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45912.11,
+   "prix": 45893.74,
    "devise": "EUR",
-   "jour_pct": -1.5,
-   "mois_pct": -16.65,
-   "volume": 29.63028718,
+   "jour_pct": -1.54,
+   "mois_pct": -16.69,
+   "volume": 30.32865816,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Stéphane Bern mènera le réveillon de France 2 jusqu'au feu d'artifice - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNzhvdzJ5M0FTRFdnR242YTkzM010aTkyLTFySXBfVVk4QWtSS3JseXRndlNhT3dTbThocy0tQzdHYkV4SGNGYjdaRjJKQm1YQUE4dGtrckV0ZkI3enpBM25ld3Rqd0hkSzZyUDQyQlRJbzhLZWhXT0ZKejdMRE50NzlCbDZXTzJOSDlwTC03b2lRWWlpSGZBbXd6RjZXS2xQV2VqMllCVExHTWdrMFJJ?oc=5",
+   "date": "Sat, 26 Dec 2026 08:32:41 GMT",
+   "vu_le": "2026-12-26T08:40:39.925159+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Marché : Après le violent coup d'arrêt de l'année 2026 (avec une chute de 16%), l'or peut-il remonter la pente en 2027? Les analystes voient en tout cas l'once se rapprocher à nouveau des 5.000 dollars - BFM Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWENBUWNJRFZ2enhrcVJoV0tTaWRfQk1OV1h3SzJ3MUM5WV94WXY5R2RMT2J3QW9KMW95N2ZyUmNVcHM3YW92MzdPUXJxRTZXSnhvM0VRRGV2bGZhYVZ3SFhJNTBuVW0tV0NzZUp6d3FaOXgyS29hQ2Q1RDUtdzVxQkRfdUdDdW9iRGxvZ2Q5QjZQYmYycjlGZ0RDQ1gtaGNnS0tKcHFzRTlGSWRlSjJiOHo2bTRPZUQxSHNmX0RscDZOQ0pubnBZYWh2dXY0LS1QQ21Jc25ZS2dKR2dLR1FPd3hMMkVVa3BXX2c?oc=5",
+   "date": "Sat, 26 Dec 2026 06:00:00 GMT",
+   "vu_le": "2026-12-26T08:40:39.925159+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Realty 2027: Luxury housing, hybrid spaces, flexible workspaces set agenda - The Federal",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWx4TzhSdHdVR2VBWWh5Wnk3N0JkbzdtSHpQWkc2ZE02dHNJUl9BeE5sVlpGNUpnY2duYk81M2pzWE1hV2x6OTNya0hGOUEtbUt3V2hWdmFKcVU1SlBCN09Fc0J6UU81SEpORDZLUnYyeTgxWS1SQ2JHc2tjT1kxU0RaTGVBOVlSOUZ2QVFWOEQzak1oc3ZsSV8zVlZPTm9Sa2hwN1NWUENULUR5?oc=5",
+   "date": "Sat, 26 Dec 2026 01:00:00 GMT",
+   "vu_le": "2026-12-26T08:40:39.925159+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP Flows on Binance: 29.5M In, 29.1M Out - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZlV4S0dQLWdUYzQyM1UwUEprcGR0Skwta0xWNDBwWldYMTRpdnZQalNaTlU0dkxMQ0pLejFKeWpkcmRjbWNXbVZYYTZIbVFDM3ZUSk5BaHdCYWRXbE93c3EtM0pUTVVRYXFsMTZRWTNuTm9OQ0VVazhrR2M1ZjEtVWtWUFVERWoyU0cwQ2lJRQ?oc=5",
+   "date": "Sat, 26 Dec 2026 05:47:06 GMT",
+   "vu_le": "2026-12-26T08:40:39.925159+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris - Boursorama",
@@ -6396,34 +6424,6 @@
    "titre": "How to Play Nvidia Stock as Jensen Huang Unveils a Major New Business Model for Its AI Chips - Barchart.com",
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWUtvTnR3V0ItdnQ4TDBDUlJ1SWRlNUFmS01sSnNxNUpMb01zTlZORjRERWhBQ3Jqem5JakRFRjhGMUVXcVExMV9jOWR0aEQ1bF9IU2E5d0JVN3FpUVN1WkRfaVdJNWtiNlZlVHI5N2pScHRvQW5wRngwQm8weGNjMTNjRFRvOUF2S0xkMjNQd0E4RkNaMG0zTUU2RWtJWGpqanRvQlZmNzZ3YWdwWFVpR284RVhwNTJraUZNaXJFSktvY1lNY3JYQnFZR1paekwtZmc?oc=5",
    "date": "Fri, 25 Dec 2026 16:30:03 GMT",
-   "vu_le": "2026-12-25T17:40:39.336936+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Healthcare IT M&A Shifted from Software Ownership to Operating Capabilities in 2026, Black Book Finds - Digital Journal",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0hJS0lnNXFoRmxuNlU3ZGVKYjRPOGNoeWNVUFdYUVpScXlsQV9Qa2c3OHZITWE2a0tXMDROSEt4RmI4bmxqSVk2bGxsSERZWjdrQk9fWlVkWS1SXzQ5ZHNPY1FxU21wTnFzYktReW9LSmNma0dsQThqWldMSENCSVN0eVk5NFdibzh6WjNFa25qalRCUFNwQWhrZHhxektKdUN1VjBsOVRiMV9OUDBWc0pR?oc=5",
-   "date": "Fri, 25 Dec 2026 11:53:03 GMT",
-   "vu_le": "2026-12-25T17:40:39.336936+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "MTA let no-bid bus camera deal balloon from $20M to $302M: watchdog - New York Post",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZ3Q5U0Q3ODBlWW11YXIwVG0tMVRUNF9rRVRxai1DUGlrUlU0QWdaQUJGNmtzUkxjc3hiZjBmVVQ3REcwSUllOE1IOXAwSkRvT0d6QjEzdUNycV9NM09WS0xnUDU5TkVNSHRVTUZwM2FNSWNuek1uODQtZFdBLWUwNE1ySkJWMUNnRjI2MzM2SEI3NGdzUjVDTUVvLUFYbS1IRmdpRW9lREJWWVUyTkpZZy03Y3N3NzRfSDZoZXNZMnNjM2VLR1dIWjVMUllZRlRtZXREZWtFVVRkazQ?oc=5",
-   "date": "Thu, 24 Dec 2026 22:22:00 GMT",
-   "vu_le": "2026-12-25T17:40:39.336936+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "AIMCo, CCMP sell BGIS to NYC-based Veritas - RENX",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZOTNHejhfOFEtRUp4OWlMYXJtT3Yyem4xMWlxcVpmdV85OE9rOVM0WDVaeU9OQ2VCMWlQeGNYUTFSb1E1dm5za0hfTFgtaV8zSkxObm1Ra2taU1VHUV96NGtMbWRrNGZvckFEUmUyTE1Vdw?oc=5",
-   "date": "Fri, 25 Dec 2026 08:04:30 GMT",
-   "vu_le": "2026-12-25T17:40:39.336936+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Beyond Obesity: How Eli Lilly’s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbU8waEQybGh0YTNNMnd4d0dQeVU5NFgzSFVZc21KOE85NnJYcFBzSndnWUdYOFFkS1d2N1I3ZVN1MnFqREVlSUpuTGg0QV9XeGg0UE04NjFPQ3ZXNzlNcVU1dTBpSzBfck42WG9YZDFPa1FoZVdtbkhGXzFYb3JUVGpkNEJpdm5JQVF4V1IySU9IM2FYblEyeHNScDRtY0hzXzB6SXY0MlNUdTNNaUI4Mk12VzktenNzZXA2T1VuZlBMd2lINHNLdVFkN1hxRFNIX0xOS0lISkk0a055b3E5WEl2WQ?oc=5",
-   "date": "Thu, 24 Dec 2026 18:03:19 GMT",
    "vu_le": "2026-12-25T17:40:39.336936+00:00"
   }
  ],
