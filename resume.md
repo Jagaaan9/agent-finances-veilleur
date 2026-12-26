@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45726.92 EUR, jour -1.9 %, mois -16.99 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45743.77 EUR, jour -1.86 %, mois -16.96 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] 'Rishi putra bhi daru pi rahe': Baba Ramdev urges people to shun New Year celebrations - The Economic Times
+- [Crypto] Bitcoin buying opportunity could be historic, says Strive CEO - Crypto News
 - [Chine et Asie] Futu Futures Daily Report | Trump questions the CHIPS Act, boosting sentiment in U.S. stock index futures; crude oil surges then retreats, with Brent crude falling below $90; watch for the release of the U.S. PCE tonight at 21:30. - 富途牛牛
 - [Chine et Asie] ‘Demon Chef’ Alvin Leung of Bo Innovation’s post-Christmas leftover turkey congee dish - South China Morning Post
 - [Intelligence artificielle] 3 Chinese Tech Stocks Riding Beijing Support for AI Infrastructure - Yahoo Finance
@@ -456,5 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Taux de change du dollar américain aujourd'hui (26 décembre) : Le dollar américain clôture la semaine de transactions sur une note positive. - Vietnam.vn
 - [Intelligence artificielle] How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth - Yahoo Finance
 - [Crypto] XRP price at Dec 25, 2026 at 8pm EST Crypto Prediction Market - Robinhood
-- [Crypto] HYPE price on Dec 25, 2026 at 8pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - AOL.co.uk

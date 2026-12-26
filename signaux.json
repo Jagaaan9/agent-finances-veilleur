@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T06:30:40.776672+00:00",
+ "mis_a_jour": "2026-12-26T06:40:40.655873+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45726.92,
+   "prix": 45743.77,
    "devise": "EUR",
-   "jour_pct": -1.9,
-   "mois_pct": -16.99,
-   "volume": 27.474392,
+   "jour_pct": -1.86,
+   "mois_pct": -16.96,
+   "volume": 27.63290716,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "'Rishi putra bhi daru pi rahe': Baba Ramdev urges people to shun New Year celebrations - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOT1d5Qk9mYzFzZklQSmRNamhUbWZqZk5EUnFoYlc5MjRaRFF6TGVuOGNwalNqVWZvaWRDSExUdHJPdzBYVUFpajMxWjY3d3ZQSDFDeG1ocmZZekFMQjNUckRJdlpfaHhUcmliYlVHUkFUZ0pCVFE3VEZXZFpWWmE5NHJINzRSMVJSRDU1bmlka05VajU4Si1HT0MtV1hBZmlPR041clMwUHBReng5WmY0aWk5eU93RXNtRWg1WkU3NzNuWXpzNlBlU3lBYzU3Q3F5WVppWHNsUkpkdEJia2FfQ1lUNjFLaVotMTFTdEtHZVFQZ9IB9wFBVV95cUxQTmpKckpVUzBOVDNUY0pUSEtWSFVBVHJFWkctM3hDODBLUThmTHQzeHZVcThjd1JjeUlPTkhHeTdVbHhfQU1HTXJ0QnVERmhWWFpTc0E2VEdFWWV4YXpXYmloU0Rhc0V0UzN3RGdnQ2xYZDBpYm1CV3FkZkN1ZlJ3Wl9oT1cyaDh6VnU5OWxtU3JvMExrWUg0TDRDV21aWjVGVnVneFpCME9pUWNMOUs5c0JTazBFdERCRUdNNUMwQjU4Um1yNnlZU3JvOFpncGl1d2E3ckxaSE1aaUx5VS03N0VpUnl2S280NEFfRnJlWEZVV0RXWWhz?oc=5",
+   "date": "Sat, 26 Dec 2026 06:22:30 GMT",
+   "vu_le": "2026-12-26T06:40:40.655873+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin buying opportunity could be historic, says Strive CEO - Crypto News",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91OVFocHpWR3oyVzhiT1ZSdzdDSnZiM0dEVXl0OTZIYWJGNC1pNThTeVZwOVF6M1VqdThQbjBWXzA5NXVOVVotNlY2dmc4MlNCTnBfWG50cFNEMHUwb0R6anBHRTV3cXpUalE?oc=5",
+   "date": "Sat, 26 Dec 2026 06:35:00 GMT",
+   "vu_le": "2026-12-26T06:40:40.655873+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Futu Futures Daily Report | Trump questions the CHIPS Act, boosting sentiment in U.S. stock index futures; crude oil surges then retreats, with Brent crude falling below $90; watch for the release of the U.S. PCE tonight at 21:30. - 富途牛牛",
@@ -6410,20 +6424,6 @@
    "titre": "Cette IA de Nvidia vous écoute et vous parle en même temps, en anglais - Mediaterranee",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1UxNGlSMnJjNUxkc2g4LXVvMUtwaDNjSVBLeUxNMlcxMS1WbXRfeWItSXZxUmUyMUlnX0RXYWd2bDJGZ0JMTGNCcTFpckUtNTVLdkdFTXdGSWV6clRSOXlONlRSSmJzanRlY1NYTFlELXR0cHhxV24yemJnSnJYWkxzSDl3bklwanhlRlUyVjhncGVxczBaY0JLRTRDT1V6WDhVOXptbVNacEZhY25hR3ln?oc=5",
    "date": "Fri, 25 Dec 2026 15:39:14 GMT",
-   "vu_le": "2026-12-25T16:00:33.442338+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les actions n'ont pesé que 8 % du volume affiché jeudi à la Bourse de Tunis - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTVRiWW9rU2M1UFJiT2lfWGF2V0F4dTlsYzZ6ajAtUHdlN201NDE2N0szZ1prdzBieTZ2T0pMd19TYmgzay05MU81T3BEakxtOUltZmE3b2ZzUDgtM0VJQjFSUUYyUnFoQ0RlenlzNk95enpaVE5kN0Z4emRwZXhDRFBBMjk5UmMzQ19MTzUzWTJfbXp5YmFnZ2I4bHkzdFpkMW04ejlBS3Z4NUx3U09CbzlKbw?oc=5",
-   "date": "Fri, 25 Dec 2026 08:24:38 GMT",
-   "vu_le": "2026-12-25T16:00:33.442338+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux américains: le risque d’une erreur de la Fed - LesEco.ma",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYm1wa1dVUTFYRHFReUZSSm1DUWhRdEZkMVdObVNiSGE0OTl3Wi1KTVgwYzA4QXJ2dDc4Vkp1U0c0bFFGcXZRbEp0WXlHc1BRN1hydUdvLVNOSXozenI5Z0FjLUZ5Qmc3VXljZUZvVVBzdGc3QUc3QlZURWJ2SUR0YWZYZ2doTlp5OEVRRg?oc=5",
-   "date": "Fri, 25 Dec 2026 15:45:25 GMT",
    "vu_le": "2026-12-25T16:00:33.442338+00:00"
   }
  ],
