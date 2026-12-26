@@ -1,4 +1,4 @@
-PASSAGE DU MATIN (avant l'ouverture de Trade Republic à 7h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45736.57 EUR, jour -1.88 %, mois -16.97 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45718.29 EUR, jour -1.92 %, mois -17.0 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Dans 500 études, des chiffres « mesurés » sortiraient d'un ordinateur - Mediaterranee
+- [Petites valeurs en croissance] X Energy (XE) Stock May Look Overvalued Following Fresh SMR Project News - Simply Wall St
+- [Pays émergents] The Iran War Is Reshaping the Global Sulphur Market - Yahoo Finance
+- [Pays émergents] PGIM Quant Solutions International Equity Fund Q3 2026 Commentary - Seeking Alpha
+- [Pays émergents] IBN Stock Price and Chart — NYSE:IBN - TradingView
+- [Défense, énergie, matières premières] 100% Coal Tariff Puts Peabody Energy Stock And U.S. Coal Producers In Focus - Yahoo Finance
 - [Chine et Asie] Chinese eatery feeds overseas ambition - China Daily Global Edition
 - [Chine et Asie] Activist launched a campaign after her friend was jailed in China. Then the online sexual harassment started - Yahoo News New Zealand
 - [Pays émergents] India’s premium over EM peers widens despite valuation dip | Business Standard - newspaper - Magzter
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Palantir falls 4.6% as Anthropic IPO and rate hike bets rattle tech - scanx.trade
 - [Marchés mondiaux] Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring - Yahoo Finance
 - [Marchés mondiaux] S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com
-- [Banques centrales et taux] Grand revirement de la Fed ! En 2027, les taux pourraient-ils revenir à 5 % ? - WEEX
-- [Banques centrales et taux] Trump s’en prend à nouveau à la Fed et juge ses hausses de taux « ridicules » - WEEX
-- [Chine et Asie] China's FDI drops 4.6% in first 11 months, high-tech sector surges - China Labour Bulletin
-- [Marchés mondiaux] KOSPI misses out on Santa rally as foreign investors sell - 동아일보
-- [Marchés mondiaux] X-Energy (XE) Catches the Santa Claus Rally Wave - Yahoo Finance
-- [Marchés mondiaux] Xerox Stock Jumps 42% as AI Cyberattacks Spark an Unexpected Paper Boom - BeInCrypto

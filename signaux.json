@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T06:50:40.243735+00:00",
+ "mis_a_jour": "2026-12-26T07:00:39.423805+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45736.57,
+   "prix": 45718.29,
    "devise": "EUR",
-   "jour_pct": -1.88,
-   "mois_pct": -16.97,
-   "volume": 27.73432246,
+   "jour_pct": -1.92,
+   "mois_pct": -17.0,
+   "volume": 27.9344705,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -3626,6 +3626,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Dans 500 études, des chiffres « mesurés » sortiraient d'un ordinateur - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdEFrd1prTWhwX2hncjBIODdMTlgwREJtbGtyS1JGcjNsLTNJWUgyTTJZNklvcVZ1am1wZVlKQUxFR2k4RDJzN0VZQXFHNm1iMFJsVzU0bVNEcm1pcUxWQ1dBODlkMzRsbUEtVzlOaTctR25lWlFTM3dvUXo0M2U5aWZYX2QtUUdhcEZkUVoyU0ozQWwwaEZDdDItRUIyY0N6UFZlYk8yXzZaQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 06:53:37 GMT",
+   "vu_le": "2026-12-26T07:00:39.423805+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "X Energy (XE) Stock May Look Overvalued Following Fresh SMR Project News - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUUJEbm1xOFZQbDVmSzhQNzhoQXFjQkpPUHVrR3RYTnRLODNPbzNibGtLcW5GbjBuLXNmOTd3MjNIMThfd3lSTGdVRUl2LWNZVGhvcVVISUFyeC05ZnY0a1luSmJOcUNvOW44TDlWenpwRVFJMGc4ejhtaVIweWR6a1lGRjhRQjlEblZnbzUxNlNqb09TN09ySFRlam1HWU5WcS1yeVdFSGE2QTFIR2hxRDRVMC1kdU1zTTZ3TnNtZmMyNDJFYXpId3Vn0gHPAUFVX3lxTE9EYTRmZEV4ZmljQ3Z0eGVzSm9sZlh2LXlWT25qc2gwZjUxVzF1X0pRN0t2S1RMVklWQ0tmdXBpLVlhdjlFWWt4aG9RZmNIOEZOOEh1Um9nYVBGZ3FVcVhSQ2lTVTZsbEtPMXpDMG1KMG1yd2EzaGZ0S24wbS1LbmxDLWNxMXFVcWhITXFxdG10d09BVmh3TkJETGxqMUhqaTd0QkZvMEVBdnUzUkZmRk5SeU5Pc0NPTUItb2hRdEJ3QnFBTERzdkRHS2Z0Q0JBQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 23:11:37 GMT",
+   "vu_le": "2026-12-26T07:00:39.423805+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "The Iran War Is Reshaping the Global Sulphur Market - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHNGNERsYmFRaktTSFVHVHpEODVzbERGcHU1anBXR3kwWmhLYnE5QVpIMUxDbnRkZDZrVS1HRnY3WkJFWVNtbDBhYzQxN3ZxOFZoTjc4blF5T0Jvek1ncDZiTGNHQ0s3dG1taVo4ak1xb3d0N1plMkdtQVc2d3REYUZfSlVQMnZTekNVN0FNZzRwNllnbjBldXRXUDQySm4wQkxBc1FR?oc=5",
+   "date": "Fri, 25 Dec 2026 16:00:00 GMT",
+   "vu_le": "2026-12-26T07:00:39.423805+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "PGIM Quant Solutions International Equity Fund Q3 2026 Commentary - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRzdYd0hWY2ZfQ3hoeU16c3MyMXZCWDUzWlZiYVF4WDVndzNYWlk3cXc0MUJHZzN1QzA5WU5zNWluWG1CNHBqWmlLd01VY0FrSzBwMG9xaXp2eXBNa3hHbXVOdHdQR2Z3MG12YXhrM1VQN3JKek5aVXFlN2JDSU1RT09YVDRIWUV6REcyeUVvRGRGbXpsVUFkdld1WktYUG9oS2FaWnRiTk9SUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 03:00:00 GMT",
+   "vu_le": "2026-12-26T07:00:39.423805+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "IBN Stock Price and Chart — NYSE:IBN - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10RHNwOGJpVHlPZ1ZsUHdyUjFKcy0zRW5QSW1JeUVuOW1IZ1VYQS1mWm5UZ25LZEhpUGNZN01pR0wzVDdrOWhMYTJzREcxeC00aVdpMXJBbVA?oc=5",
+   "date": "Fri, 25 Dec 2026 10:08:01 GMT",
+   "vu_le": "2026-12-26T07:00:39.423805+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "100% Coal Tariff Puts Peabody Energy Stock And U.S. Coal Producers In Focus - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTlEbVI0Ul83WFhqTW15aF9PYWo0M1FTcEFjN2wzaGhQV2dZMGgxeWdBcTFRTHNMTFdYb3hldmc3NlFyRDNRVDRTTXBMN1hoZVI2MElkOEsyMTNaZlFhVFROUGNjX0tvcVVWMElsbHhUWVc2RWllbmdXQmVId0xublo4T2RtdVhXQ1JtdHlR?oc=5",
+   "date": "Sat, 26 Dec 2026 06:07:00 GMT",
+   "vu_le": "2026-12-26T07:00:39.423805+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Chinese eatery feeds overseas ambition - China Daily Global Edition",
@@ -6382,48 +6424,6 @@
    "titre": "Delek US Holdings (NYSE:DK) Lands A Rare Defense Production Act Grant For Fuel - Kalkine Media",
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMGswUFFOdFFLa25QQlE2Y29WSnBPTWo5cy0zWHd0czZoX1VHdFg1MUJaYTRNcnNZWTF3WGZGdklsTFFubVpaT1l5dmJGZEVTRFJXVlFqUFFjR3AxeXN3TlBXbl85SXRwZkNVcmdGRDllZDZoVnMzVDJZRWgxdURQWU9JbW1iYThobUx6ZXNCVGxYVElIM3RZdHJaTWs5a0dkTjlCcm5iYUV5R1oySmEwaEF1TG42MUw1?oc=5",
    "date": "Thu, 24 Dec 2026 18:16:00 GMT",
-   "vu_le": "2026-12-25T16:10:43.023641+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "The Biggest AI Opportunity Since 2023 May Be in Healthcare: 3 Stocks to Watch Now - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHBxWFJpcGhaMFNrUW9XOTdtbVJvSG1fSmNyeGYxaGxvTHg4WXc4MkNoenpvbmZUQ2htRXlLSl9wTkFMOWFYaGM5bVc2Z0puRUU0bXJuU3F6Z2J0RDNieE5kNmROcmVSOE9XREloR2Q0TU9JQU85aEZTblFUa2xXaVB1a0IwVXhFaW9QYlhTNjhtNHUzWWw4TDBMczI4d2JSSTk3N2tXNTdGS1d4cUk1VnhLeU1JY0pH?oc=5",
-   "date": "Fri, 25 Dec 2026 12:50:13 GMT",
-   "vu_le": "2026-12-25T16:10:43.023641+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Large-Cap Segment Sees Mixed Trends Amid Defensive and Cyclical Divergence - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTThnRlREa1pDOFJrcTVBTTN0b3EtTWpJS1lRM0s0N21RWlhxbWJFSmxtb0wtR1hlOENwQ28xVkRHV3BOUlBtd2hYVmMwX3k3a1VwS3hna091VmVVWTcwYUxfdTJoaHotNE9iY1puWjB0VkF4amFIOVVqdWNnVFd3MktleldTSF94dGxReExfVml6RElvVDhweUI3YUJkUmNYQ2tMVEM0cHlGTUY3bHA3YXBfczlmNUstQVNMam8tcU0xelhIWmZ5SGFKWUlMQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 07:30:07 GMT",
-   "vu_le": "2026-12-25T16:10:43.023641+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Large-Cap Segment Sees Mixed Performance Amid Defensive and Cyclical Shifts - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM19qbFJBZDd2Mk91VEd2SVdSWWhRb2RvQ3JEeWxmM2tJbWJJR0N6UlhqUUdVdmtTamVCN0xQV1JsY1ZOS2N0dHQ2TjFsTy1MYUlwRkQ3WXVaLVNKU2t4NW56ZjdGOTVFelQyVUZtZ0t5RU5tOEVqNTk2aFJBWFBKVDNjaVhEVG8wVU5ySjVURFl6VGNKZnZaTUY3eGdyaWpwUEtRdDFQVW13WTF2Y2lQYk85eklmQ1lFREswUTlqNVlQNVd1TVBGUzBlTzY4NFE?oc=5",
-   "date": "Fri, 25 Dec 2026 08:30:05 GMT",
-   "vu_le": "2026-12-25T16:10:43.023641+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 25, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaEt0YktlbVpRb3R0ZHVzU3FwelUyV3VKLTJjNmFPV1VtdHlCWkFHbDZrYkpvVlRKZVdWNmp3OEQwNTl0LUE1SVZzVElvZG44end6QlF5cnREU25kWG1yYVJwWDNJWElXd2V6U2xBSmpPOFhTWWl2b3lHMWdsMFJLV0Z1VFd6eG1XN3NmZDVqRmR4ZWtHMmREcDJINHF2TDMxX1h0TmE3TEZYT0Ruemtz?oc=5",
-   "date": "Fri, 25 Dec 2026 16:04:06 GMT",
-   "vu_le": "2026-12-25T16:10:43.023641+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 25, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2xIR1lvYzFpUEhFSXNPSDR3WU9ObW5BRUw5WFdNaEJBSERmQjZ0T1pfNWprbzViZDRscUtvbVU3Um1oYno5ZEdXSURacEtYZjNJUWk2OFVnZHFwb3FfRmNWVHFOdEpVU200Zlg4eTRHLUdvdThXSzc1Wi1kbFA0ZGowTjNDZDN3M0JGNG5rNTRhSkRISkh2aVZWbXVJWVpKUGxUeXhoTGczN2ZHZzE5RUU5VnJEdw?oc=5",
-   "date": "Fri, 25 Dec 2026 16:06:08 GMT",
-   "vu_le": "2026-12-25T16:10:43.023641+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 25, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSEJGUm1BSHZSM1A0bVJSYjI0WVUzV0RVMEh4bHlGUV84NDBnN3dHa2tNRlo4YkZpcXRTcTAtQVJZQ2hvdDhLRnZpSzZqUzdwZ0VVWGxGcUQwbmo2eWxYbE5QYjZkbEhrbV8zM3NSd2E1WHZrLWtGQ3dPdDVnOERuOENuZ0xVcHJDd2FFeVlTMWFWcE9DckJMYzNpSzNtSmpBYUZ1QnNwcmVkcGRuU004?oc=5",
-   "date": "Fri, 25 Dec 2026 16:04:06 GMT",
    "vu_le": "2026-12-25T16:10:43.023641+00:00"
   }
  ],
