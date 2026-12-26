@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T05:50:40.995218+00:00",
+ "mis_a_jour": "2026-12-26T06:00:40.741885+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45843.33,
+   "prix": 45775.8,
    "devise": "EUR",
-   "jour_pct": -1.65,
-   "mois_pct": -16.78,
-   "volume": 26.92277872,
+   "jour_pct": -1.79,
+   "mois_pct": -16.9,
+   "volume": 27.19947208,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "DRDO conducts successful deep-dive trials of underwater autopilot vehicle HEAUV in Arabian Sea - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNR2ozN21BRnNMSWpacXFLV2ZpOVd0dXF4ZWFnV3RGTktkRXN3WG5oSk9jZTFSb05GY1BEaWtyWUFjOHl4aG51XzhyU1F2Z3ZoUjVDSkp3R2tWUFZqUzJYQ2F5ZG5oSkhBZzlaUXFwUGUtajR1aFdTOWxBZTdJdmhqeE5nNzR2NkkteVhHdkxOYnlUSlVpNThUQi1JQWQ0Q0d2U1FzUU0zTHU2NXRiQ0czZEFsT0pEeTJDOEtQUk1NVnQ0YktydmF3MzlDU2Z4T2tBQnNoV3JiNjExUUpmZEhyZmNYMEZmYXYwVVZqR3V6Y0LSAfYBQVVfeXFMUENyWGw1UWozblgyOFFVUnBiV1ZOQXFGMlVMTkJxdGZRdjE1cklwdTlLVGlGX212cXZ6WkZBTHNnVG5pZFk5VmdxVENkWEV3c19JRGZqbmNwUk9lSk9ILXZ1QWtQRk15MV9INUVESml0WWJmTVYwQWhKZDZneUUyeFRKZ25JS2hRME1UclNmRnoxdHM0djlFbUlMeUFKQWtLcEE2alZQOFNjYmlTdkZtcFR4UTI2NVJUaW05QTVZUXFQWlMtM1FkWk5rUndHRzJ3NmtRU2VDN3lxWW05VjNWRTgtVEpWM0RLZl91TXNrYjNER2p0TVN3?oc=5",
+   "date": "Sat, 26 Dec 2026 05:03:45 GMT",
+   "vu_le": "2026-12-26T06:00:40.741885+00:00"
+  },
+  {
    "sujet": "Crypto",
    "titre": "Coinbase (COIN.US) suffers $80 million theft; BTC retreats to $49,000 - Moomoo",
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWM4ZFlPbmplMjNEam9wa09uV3VuUXpKRzhRaHN3NFhlLTlFekdXb3NmYk5kb21TNmNrRUlOdC02aGRWdXFxY1BYQmtuc1d1akJIM3p6RkdYVEgtc1RwbHZwYkQ3OWh4eHdwMFoyaFBnSTk2dEZua05lWVVzS211UHNia0o0aGFGcGhKN2xRSmU0aTkxLUxaWXo0OEZXVnJha1U4SXYyN0ZVQQ?oc=5",
@@ -6418,16 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVlEtVEFqYmtqNmI5elRJWFZ1OS1lVkZzWF9rdHNpa3lvbzl1UlBkbXBYaVFPNkR5UmN2VTRadVFvcm12U2JUb0VvQjFaOUhkcmlIQ2VDQ2dvZ2xrVDFCMlBEd3hXeFppZ0NNNEFLNjRMY0NtR0U4M29aVUxkbV9Ca3pzMERvTmR2VXpQMnY0SVcyT1NXTWNrNm5OX2xPWnVfbUtob0g4M1JvMDBPU0R5T2JiT1BTZmx1eTRubFJFc3R4NFVHbVc0cGJoOFNnUTlvVklz?oc=5",
    "date": "Fri, 25 Dec 2026 15:15:00 GMT",
    "vu_le": "2026-12-25T15:40:38.065139+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "SK Hynix : 10 milliards de dollars pour prendre une nouvelle longueur d’avance dans l’IA - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMUJ2QzlRYTNlbk1iV1JxaDhLQkx3MmZiRlRXQ09udW5la19FaVJMLVJ5c0RJNVVwTkgxQ1FnR042VWdkR3JmR0NVQkVtV3N2MS01QWcxTWxubEpHR1lwaUpkNkdRV05LcUdZdUE4VWpuOHBxQWFsMnltWERrUG9oRW9GRXVnaW10bzQ2WVNfd29WV2U1UmllV1NvY0t2blU5bkJQWGtpNmpXQlJ6ekFMZmMybjlESDBYV01paktIQUxlU3RXOXp4Uk16RTd3ZTlyZFppY3Nmb2FWVm9pYnc?oc=5",
-   "date": "Fri, 25 Dec 2026 09:08:00 GMT",
-   "vu_le": "2026-12-25T15:40:38.065139+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

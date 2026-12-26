@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DU MATIN (avant l'ouverture de Trade Republic à 7h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45843.33 EUR, jour -1.65 %, mois -16.78 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45775.8 EUR, jour -1.79 %, mois -16.9 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] DRDO conducts successful deep-dive trials of underwater autopilot vehicle HEAUV in Arabian Sea - The Economic Times
 - [Crypto] Coinbase (COIN.US) suffers $80 million theft; BTC retreats to $49,000 - Moomoo
 - [Crypto] Market capitalization falls below holding value; DAT companies turn to staking for survival - Moomoo
 - [Marchés mondiaux] Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet - Yahoo Finance
@@ -457,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] CNOOC Limited (0883.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Défense, énergie, matières premières] Space Exploration Technologies Corp. (SPCX) stock price, news, quote and history - Yahoo Finance UK
 - [Rachats et fusions] Japan's Kajima to Take Fudo Tetra Private in ¥62.6 Billion Tender Offer; Bid Price Roughly Double Previous Close - BigGo Finance
-- [Anthropic] Trump says AI leaders signed a 'constitution' to police themselves - ABC News - Breaking News, Latest News and Videos
-
-Sources indisponibles ce passage : 1 (exemple : actu Anthropic: HTTP Error 429: Too Many Requests)
