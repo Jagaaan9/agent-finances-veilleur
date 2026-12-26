@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46003.42 EUR, jour -1.3 %, mois -16.49 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46044.71 EUR, jour -1.21 %, mois -16.41 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Unusual Whales reports Anthropic stock up 10.2%; TheZvi isn’t buying a tidy explanation - Digg
+- [Intelligence artificielle] SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker. - Yahoo Finance
+- [Introductions en bourse] Top 5 IPOs Globally In 2026 - Forbes Middle East
+- [Introductions en bourse] Dec 26 IPO Market 2026: Biggest Listing Gains, Losses And Most Awaited Public Issues - NDTV Profit
+- [Introductions en bourse] Anthropic Prices $83 IPO Above Range for Nasdaq Debut - findarticles.com
+- [Pays émergents] Foreign Investors Withdraw Rs 13,800 Crore From Indian Equities Amid Market Uncertainty - Bold News
+- [Crypto] SOL price on Dec 26, 2026 at 9am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Why Hong Kong-based expats are looking to build up overseas property portfolios - South China Morning Post
 - [Intelligence artificielle] Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access - Forbes Middle East
 - [Crypto] Cowan: Window for Bitcoin’s Historical Low Closes on January 14 - Moomoo
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch - Yahoo Finance
 - [Anthropic (FR)] La nouvelle formule de Nagui a réuni 1,8 million de téléspectateurs - Mediaterranee
 - [Banques centrales et taux] Immobilier américain : les ventes s’effondrent face aux taux élevés - Le Revenu
-- [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail
-- [Crypto] North Korean Hackers Reportedly Used Four AI Platforms in Crypto Theft Campaign - PrimeXBT
-- [Chine et Asie] Luckin Coffee covers Mong Kok signs after funeral home jibes - China Labour Bulletin
-- [Rachats et fusions] Imperial Brands board open to £30.2 billion takeover proposal from Altria and Japan Tobacco - CEO Magazyn
-- [Rachats et fusions] Marblegate Buys 27,467 Barrels of Kentucky Owl Whiskey in Bankruptcy Sale - Vinetur
-- [Rachats et fusions] China's Huayou is ready to pay $322 million for rare earth assets of Andrada Mining - AKM.RU
-- [Rachats et fusions] Deal for J-10CE Fighter Aircrafts: Wings of Sovereignty - Daily Sun

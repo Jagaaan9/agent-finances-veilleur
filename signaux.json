@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T13:00:39.808412+00:00",
+ "mis_a_jour": "2026-12-26T13:10:39.167161+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46003.42,
+   "prix": 46044.71,
    "devise": "EUR",
-   "jour_pct": -1.3,
-   "mois_pct": -16.49,
-   "volume": 42.04375999,
+   "jour_pct": -1.21,
+   "mois_pct": -16.41,
+   "volume": 42.25845373,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Unusual Whales reports Anthropic stock up 10.2%; TheZvi isn’t buying a tidy explanation - Digg",
+   "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9KVWswYTZTN3pON1Vmd0c3WkJnZHVMRURPX2ZVT3ZJUWZtdGcxSWFjUmJ0cFpGUDROSm9SdFVWMjJvUQ?oc=5",
+   "date": "Fri, 25 Dec 2026 20:44:24 GMT",
+   "vu_le": "2026-12-26T13:10:39.167161+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSnhVZ3pKdW8wWXF6a1Vkd1FQanhKWUk0S1ZQRFlVdmxEZVZvT3o0bjIwNEwzTDJ6ZjR2dWVJZFFfOTNPUU9yUk85OC1rYVp5QmFsbW5QM0k1cGRFd1I4bHpJcFlFc01jeE8yckZZNHZqazBSM2IxcHRsUmJKTjB5RF8tU0ZIZElxN3llZHlleVYxa2t5MGVfdEx0NA?oc=5",
+   "date": "Sat, 26 Dec 2026 12:05:01 GMT",
+   "vu_le": "2026-12-26T13:10:39.167161+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Top 5 IPOs Globally In 2026 - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80Zk9KU2xfQVltU21xVHlqN0cyNkZRdG9Benhab1N5XzhRRFlfcXg0U3I2Yl9kUVFTWDc2bkVIRElqVXdDOHRnekFwLUVxVGlXQm94cU1sWTBvN2FxbjBmSmF0dmd5Y0k5TW5TbGtFQi1rLUFramZEVjRR?oc=5",
+   "date": "Sat, 26 Dec 2026 08:56:32 GMT",
+   "vu_le": "2026-12-26T13:10:39.167161+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Dec 26 IPO Market 2026: Biggest Listing Gains, Losses And Most Awaited Public Issues - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZE9VeEFsb0o5cENnN0xscGxvOTExOUx0VGppOHpWOEhrdEtoenZUd3lHcmdQeWJFdUs0UTZZWWYtRVhkZ3R5NnludDRMbHB1bTJ2N0pmd0twZlJPWklUbWFfRmU2TWM1dC1lMHZxdGlSbzdEMWVnZGxaMzdQZzZPV2RtOXBhMWlvVGxVcGd1Y3JNMm1HaFV2dFh1enRoVS1jVXFpeDlIeDIyT1RGSHQ2Z2l1N2thNTRManhaNnZTZmEwdmpx0gHMAUFVX3lxTE1QOEgyVnZBYmFxODFjMDdseUJoOTFBSllBTkgzMzZ1RkVQV0gwSHlUcFctMU00Y0hBV3VYR3lodEV3N0w2bmFkZ0xPdHI0V3Y0RHQtdUthQlZqa1pjQklKUThiYVpHYTZ6Q0FWQWxCQ1AxTEVZMm55OW9VZEJZN0x3TUNmd3hhREd4YjF5ZUgtZnhQZnFkSXphY0x5d1JweFFUTnEwcURPNm01UjV0REpPTmhTUXBjdUlSbXRXMjFNZzdfME90TjN1OUNraQ?oc=5",
+   "date": "Sat, 26 Dec 2026 12:53:49 GMT",
+   "vu_le": "2026-12-26T13:10:39.167161+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Anthropic Prices $83 IPO Above Range for Nasdaq Debut - findarticles.com",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOazJpV3FQY1Mzdk9jOUVVYVZsWGdZMndqbTF6Yk5oRlJYUUZxa0J6c25XOG1JcGVIMGVFUkxVaHhlZHRTb29pWk9DTTJwODd1MFI3dTBLblR6RjNtczFMSkhCUDhJVEtGSEZNRzhtTDlQWWhrWEpvbXFOc0lSUXdOanl5cU8?oc=5",
+   "date": "Sat, 26 Dec 2026 12:28:43 GMT",
+   "vu_le": "2026-12-26T13:10:39.167161+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Foreign Investors Withdraw Rs 13,800 Crore From Indian Equities Amid Market Uncertainty - Bold News",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWk5XdDV0aHV4Y3ZCV2FvMzNvVjB2ZjNOQ18yMElxb2pabzB4bnMycEZoUGtsQjJSLXlITjFtdEM0WExpUXZicHRJbklOclZMbVhJS1BtRWpEaF83bG5DZkxNRUktWHFCNXBIWXhEWGctOThJeDJrc1F3X1dlbWpJX2dfS3VjNzhaTmNzUjc3bE1XWEE0NmdyLUhmaWM4ekZqRS0xSzNHT1gzQllsNWRZWld6ak4?oc=5",
+   "date": "Sat, 26 Dec 2026 05:30:25 GMT",
+   "vu_le": "2026-12-26T13:10:39.167161+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 26, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZl9XWU1RNkRNRUxuQzk4NTNxTE90UXprMDFYMlRaS21Dc3VqV2VFalpmSElIdHVsZEl5UXBJem9CZ1ROZ1U1cGNXbjBjN1ZuU08yXzRKRlBBMWlOa1pMa0ppZzlxNEEzZW1ZVEZDWWIyU1p4SGNSdWZtMi1jZ1RwUW1Dd3J1eHBIcUlmc3FOYlRocGNHbmU1ZExmbE1DU2UtS0dsWFBxcmt6VkpMOUE?oc=5",
+   "date": "Sat, 26 Dec 2026 13:07:39 GMT",
+   "vu_le": "2026-12-26T13:10:39.167161+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Why Hong Kong-based expats are looking to build up overseas property portfolios - South China Morning Post",
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmZnZFZfTm5sbC1JUVd0WDliZTE3cFEtaDNJNkRlOWl1cVViS0NEQVdHdExyTGxqSkk1d0hzTjFHbHMyTVFJbm5uTWRjT1JadTVZSEhLa0FtSUxNUTB2Vmt2S0p1RU9RcFBYTW9BdEN3Z0J5bDFJWHdZeWRqekdPYktGekV1UXhHZ2NkOW03cllyRlpPNERRZjJhb2dlNFVWLUJBbGNLOEVJU1RaeWgwNU1PZmZUakhVQnJj0gG7AUFVX3lxTE9VREdXRktKcGZ4YVFUUVlwcXhVY2QxNHJqTnc2cWdXWm1rS3NsT3gwMENzVU90SzdTVHJ5c0FIMlF4V1AyLXRFejFlUDhLbkwteHhSdURlRi1sNE9TSHA4QTBKaE51TXRmV3pPN2F2OVBzVDVXbldqeUgtaDRQQ3RjRFBxWTNZUmRFY1hQMVVNaURCdjdZR0I0NklHUzdEcmo2dFgzSWhfeEpHZzhicVBmLVh6emt1VzJDZG8?oc=5",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYlBsVWp2ek5CZlZNaEZ5V2ZHTG1MWHM5anFCbHhzc2hBWnpsSm42elpwTVVaTWZOS1RRTUZPYzRmM1NzTXFySEE2N1NtUFpDYzMyc0lOYW1Nc1J2aUtwOVJXLTFGOU9DWHpLTE5SX1RzYzcwRUc4azVuUXZqZG96UE1uakVsVkVTMUNITktncWtmMVdP?oc=5",
    "date": "Fri, 25 Dec 2026 21:32:50 GMT",
    "vu_le": "2026-12-25T21:40:39.988859+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQem5QRWJKekdPbGpiVV9ZM0VtNzAxN3RXdWpBeC0wSlNFX1l2ZkE0VmRXRnpxVzNLVTVHX1JfYnNFYnZfREdpRjd6WXNWS3RvdENIMXhtN2ZPeDFoNm40SnRleVB3eFBzei0xTUdGZmJiLXpCLU5WUEZULUx1U0dwUko5R3hGLW5CZ2c2c1V3MHgwdno3anA4RGlIUFdiTU84WEQ4NXdLV2FtVk9SYmdzbnpUaE5uS3dIWUk4YTdBdE1aNGY3M0JNUFdIQmF1VWtNMUJESVBKbXQ4WUlBTFowbkdIdnNVeGxkZmtkNkJkbXJlMXh5UEk2MXVjTG9UazNZTlpFZXllUE9CUC04RVpz?oc=5",
-   "date": "Fri, 25 Dec 2026 20:33:37 GMT",
-   "vu_le": "2026-12-25T21:40:39.988859+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Judge appears skeptical of Pentagon arguments in legal fight over Anthropic 'supply chain risk' designation - ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeFFmS0tuRHY2cGZRaFRneEUwZUJzY2lmU0RiUm9YWjdGcjBqbHczcl82ZGdYS3hrNmxPLVM4WUZkeEViUThqZnBmXzFmb0std1ktckZyT3pXckZOVXJqTGZkMlZTS2s2UUlsRHVZQTNpdHlhQ0hBdHo0dWNGTGJHQ2xscGZrY3VUOVB3QU5POGtVRUVEc01EV0NsSFZVako5OVlia19PSGNMTmhsNndaaGl30gG3AUFVX3lxTE1rdlpUT192RDFETTA4cThDWVljVHl0QUpfNEN2OFpOSk9nTXVfWkQ0N2JtT2RialZOU3B2ZWxNUkt1NVl4SWY0VHRMeHRPaWI1SU9Zc1RtWkphSXVfT0ZNa28zSTE4clFRVEI1ZlJadGJwcW1ZOTVNa1hXSG91REpZaElCbW5fdTkzbTdOSFFDa2k4X1dDUVEybTN3dWhYMXJZTHV4d2ZmaV8xUWlJVHN0TGxUMmJncw?oc=5",
-   "date": "Fri, 25 Dec 2026 10:29:59 GMT",
-   "vu_le": "2026-12-25T21:20:40.322566+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The 3 Best Stocks to Buy Before the New Year - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNODRQNU1HM2xQTGg4NHZDeWtzTXVhRlIweEx0MGRvc0JNVElEQlZ0UVdpbzBLSnZBNmM2WGlVVFZrRFpNam8yLVl5LWF1TTBURUlzQkpQdFlrd0EzRFphQlRhWnUyX3VVbWg4cDZRRkxicy1maVN1eXljWXFiX1JaVjNwNjJoNF9xamFaa0k5R0pfSUlYMXBwbHZWTWo2dHE5U3hqOC1pWmo5dDhhbFVaZy0zc0FjSGd1RkRkS3BSVnRmMXZscG9tYXdKMA?oc=5",
-   "date": "Fri, 25 Dec 2026 18:54:21 GMT",
-   "vu_le": "2026-12-25T21:20:40.322566+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Evergrande’s downfall to HSBC expansion: our most read business stories in 2026 - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWWd2Rm1USjdYQlBxX2lzbnFOQVpkT2Z4WmUtYUY2WjJnZ0h2MS1xU3ZwVHc1Vzl0cHZ4LXhnYTVBRTVIRDRNRlFJdy1xT0JmaWpUT01ldzhvZkpWbGwxb21QQ3hmclRYM0czX2ZqbnZFYlAxbWpuNmFrcGZXV2llaFV2WTRhUHNsV0JRcXEzWURuWDdQUHE4N0dxR1Z2T2ZJa0lTbUZFT2xqR25VTlpteUFrc0xZRDV6alBXbnpuNFh4ZnhVOE0zTlFpZldOd9IBzgFBVV95cUxOTnhZRWdBU19zX1FMM05VTHBEVWx1Yk5CV1BfWU9raUJVTmZ6cFRrU1pCcVBDNEJ4OG4tLTRjYkZ2NEVhYXdseFdpR1BsZXFydWJFUXQ4b3JkX2lzajJMaVdIOF9GR1Q5dmxiSUN3SDlfWm0tRXFLYWRTWGxiTjduOS1XXzduclZMb1daQ29zNVR6MjVTRG5hQVRaLWlNd0pWdWtSa3Z4X2Nhc3dNbGlzaFNaaXh4Qm9DMVhMUU5oaWpMcktOakdZSWpFN0lIdw?oc=5",
-   "date": "Thu, 24 Dec 2026 23:00:10 GMT",
-   "vu_le": "2026-12-25T21:17:07.518311+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Aegis Critical Energy Defence Corp. (QESSF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92ajBRQWZDSlNSYTBFa2RkalRVdHRPcDRrRDJLVGlFQ1dPR2VhNDZZbWFoZXJhVWQ2bG1TV3lIU1JqMnZWX0MtMFBnNTBrZ1N3RFpn?oc=5",
-   "date": "Fri, 25 Dec 2026 10:32:55 GMT",
-   "vu_le": "2026-12-25T21:17:07.518311+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 25, 2026 at 9am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWZ2N2ZYQTUtNi1aYk1GN1dfOHRqZmRmTlJhakdLNnNmWHRTb3FhY1p6ckNyR0ZzNnRjdTBSaEkyUHBUTmlhMWJfMnFTVXFiMWJpWmJUcUVjcVdFanFNY0QwX1pSeEVrNTJjbjI2VEF4S2VrRll6bmlFT2xBcDhsQmhiU19FTm9zSWphOHM4clAxNl9uNXcyTTh6OEljaTI3MlJKYlpBMmhfNG5IZmw1TUN2MWY?oc=5",
-   "date": "Fri, 25 Dec 2026 14:00:00 GMT",
-   "vu_le": "2026-12-25T21:17:07.518311+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYVJ0ZU0xMlMwUl9mSWtiWkpGcndiUDFhektaYkVOUGI4UVZmZEtheDdWUkxCQUdmYmhjaVFNVDVfb29LWjZFSE1XRlVnM3dzNFJwczIwalZzWDJ3UXVRdWx3UDlPX3lSOF9Eai1VVjJ2ZmpvVlhrZHNFeG5TRWlSdzlLdC02NUk1X28zS2c4dUdmYXBtNHJWNjFsMkIwczdrZ3lYTWkxM1Izb0xDZUh6TkI1TzhmeGdxSVU3d0NoRF9rWG1Tc1MzdFlWOGQxTW5vaWtlaEZGaw?oc=5",
-   "date": "Fri, 25 Dec 2026 20:39:02 GMT",
-   "vu_le": "2026-12-25T21:10:40.282028+00:00"
   }
  ],
  "erreurs": []
