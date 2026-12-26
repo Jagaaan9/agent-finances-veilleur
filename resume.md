@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46117.56 EUR, jour -1.06 %, mois -16.28 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46070.29 EUR, jour -1.16 %, mois -16.36 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] 2026 In Review: It Really Was The Year Of Agents!｜Big Technology Podcast - finance.biggo.com
+- [Anthropic (FR)] Économie et marché de l'IA - ActuIA
+- [Chine et Asie] Huawei employee in China, 22, found dead after alleged workplace bullying - Mothership
+- [Intelligence artificielle] The Calculator Company Is Beating Every Magnificent Seven Stock in 2026 - 24/7 Wall St.
+- [Rachats et fusions] Last-mile delivery company UniUni placed into receivership after stranding packages over holidays - BetaKit
+- [Crypto] Mid-sized Bitcoin whales are about 2% from breaking even after BTC misses $50,000 close - PrimeXBT
 - [Anthropic] Anthropic Stock Doubles After IPO as Insider Gains 89 Percent - cwibc.co.id
 - [Marchés mondiaux] Top 5 IPOs Globally In 2026 - Forbes Middle East
 - [Marchés mondiaux] S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus - Stocktwits
@@ -452,9 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] What Moved Markets This Week - Seeking Alpha
 - [Chine et Asie] IPO in HK fuels global push by fast-food chain - chinadailyhk
 - [Chine et Asie] 3 ETFs That Hold Xiaomi Very Differently After Its Q3 Update - Yahoo Finance
-- [Pays émergents] Who Really Moves India’s Stock Market? Meet the 2% Behind 92% of Trading - Open Magazine
-- [Défense, énergie, matières premières] Politics And The Markets 12/26/26 - Seeking Alpha
-- [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - AOL.com
-- [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Globe and Mail
-- [Crypto] Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com
-- [Crypto] United States dollar - USD Coin (USD - USDC) price chart - Business Insider
+
+Sources indisponibles ce passage : 2 (exemple : actu Marchés mondiaux: HTTP Error 429: Too Many Requests)

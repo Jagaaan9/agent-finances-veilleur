@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T16:20:40.064245+00:00",
+ "mis_a_jour": "2026-12-26T16:30:41.924537+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46117.56,
+   "prix": 46070.29,
    "devise": "EUR",
-   "jour_pct": -1.06,
-   "mois_pct": -16.28,
-   "volume": 46.50193524,
+   "jour_pct": -1.16,
+   "mois_pct": -16.36,
+   "volume": 46.51980437,
    "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,48 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "2026 In Review: It Really Was The Year Of Agents!｜Big Technology Podcast - finance.biggo.com",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Rdy1WdWI3ZUlLenl6VGVRR2EyRmdic013QnhfNU5xZGozOHhKeFlUbHcxeHpLejFQVTJ5ZWxvNGM4el9YZmxkNGxkdVFHS3B2ZmxXWHFiTkJJckFIRWcw?oc=5",
+   "date": "Fri, 25 Dec 2026 17:30:09 GMT",
+   "vu_le": "2026-12-26T16:30:41.924537+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Économie et marché de l'IA - ActuIA",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5",
+   "date": "Sat, 26 Dec 2026 05:22:39 GMT",
+   "vu_le": "2026-12-26T16:30:41.924537+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Huawei employee in China, 22, found dead after alleged workplace bullying - Mothership",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PelJEd2ZiTURHLWxzOV84S3VLdHBjQlplVUxhS1ZWak1KMjVNb01XZVNPdE9pczdSRVRrSDIyVVROVVBpRHZPWjdWV0l2aVAtYzY3aGNWRDdRWUFlU2RUMjViWHh3U3VXdXdQaEE4MUhfd055R2p3SXhn?oc=5",
+   "date": "Sat, 26 Dec 2026 02:56:56 GMT",
+   "vu_le": "2026-12-26T16:30:41.924537+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU2c4dE8zS0VzNlhySUQtSFBHSVluTkhBT0Eza19kb3JEZlpiX2YyV194NTVscldLendGTS15ZWRBd1RQVjVNbmUyWC1abTZPY2wyeVFDV3B6ZEV2ZVNmZDJFbWFqSmtWUUh3bW5WdHRHX00xYS1ZT2ZiWDNTTGR5Y1VndGkyTVV6ZE1GR29Kb3c4RWJwN2V5VGxfQTMwZnBtbGNiWXBZRC14ZkcwZElDbEZKcDlYUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 16:27:00 GMT",
+   "vu_le": "2026-12-26T16:30:41.924537+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Last-mile delivery company UniUni placed into receivership after stranding packages over holidays - BetaKit",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWkJzcHJVcGZIVGxuNVhob1pCMjB2T1dHSUhwd09BV0l6SGlESjE0MWo3WkI3Qy1QelB2dDlUWk81VDM4d1JocUxCR2ZIbC1YOVZpOXp4aXAtQWc0ZDU2QzVzbWk5SFlqVEJWdXVsd1pyOTVvWW13blZhYTVRekxFblRXTzRhOWVFeVJfWFVOaEF3MFZaNFUtUmxQbTJpUElMVE9EU2FRelVzR1EtakotNm1UQWhHUW0tNGc?oc=5",
+   "date": "Sat, 26 Dec 2026 16:21:55 GMT",
+   "vu_le": "2026-12-26T16:30:41.924537+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Mid-sized Bitcoin whales are about 2% from breaking even after BTC misses $50,000 close - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUThpd1ZxYzNFMU1PR3NZMlIyc095M3M2UzVJa0tNeTRsdE40SkhkQjdfSEFySTVmZkxlbWhRZmZhQU50Y0YxWDNLR2pRNTBsU2d1MEZyWEFGQjlGRmVuQlJvbDRVeTFwbGpxWHpBZFJJc29JQnFGVUx6OExpSXhOZzFWSnFSLXJxYUx2QUtQSWVrcXNEZ2tGdy1NV2c0UF9sUXVVV2FnSTctSWc?oc=5",
+   "date": "Sat, 26 Dec 2026 16:02:05 GMT",
+   "vu_le": "2026-12-26T16:30:41.924537+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic Stock Doubles After IPO as Insider Gains 89 Percent - cwibc.co.id",
    "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uLTc4M29vV3FTNTZxc1dpYmx6ZTlzb0hnZ0dvSmJjUV9aTExjR004T292bTY3YTJsMU0yd1Fyd2hKaURjMTdvRTFKODd6OXNLeXhQY09NNEdWUE12ejlRSDRpeF80cjg?oc=5",
    "date": "Sat, 26 Dec 2026 14:52:09 GMT",
@@ -6383,49 +6425,10 @@
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNjdGNzA3ak1rcTRNVWM2SnRYN3Vqa19qMEtlR2x0bUtXbDFtMHhBRVFLUGQwaTM0a2c4TzhmeEQ3ZzkzYXQwRnpsTUVhdVJzNHl3ZXY2YjR1aHZ5Z18zcXR6RGF1VEYyWG9UNW1mNFlTLUhMV3RNcmEtN0NRT3JGRjJyYk9ZTFlPUDhUS2pDYmROQlFpaXAwUzZJcllNWW43MXlhSnN6MjNWdmVWem9tNWJfaTZvNFNGb1Jv0gHAAUFVX3lxTE1FX1FTNEd1T2wzRHpsWmtPS2lRdXc1V25iNXJsVWRkUVE4SHhPY0twM3o5NmVhZ1NDYV94Sm54VXZpQ0pQVkhsbDFDQl9kOFViS2h4dExhdm1HOGh5bEtMR1UxenZfM0ZSVXRWWVpMMzc1Q0ZfcDktRnVBNWl2MTRvREVzcnVlamFrcTlBT0QtaE1GVl85X2xDVFVLVkZSTXAxUzlPMEF2NVdzX2pPYXZsbGV3VHdpdFpSdlowdFBTUQ?oc=5",
    "date": "Sat, 26 Dec 2026 02:09:59 GMT",
    "vu_le": "2026-12-26T02:20:38.803063+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Abrdn Asia-Pacific Income Fund Q3 2026 Commentary (FAX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbjdBS3NBUHpsdkZaSHpVQzJTcWZGc3RNSjVYNFZtbEhwZ0owdjRkNmZ5dHZoRlVtVXkxZTk0LU9uSFZEa3pCUnZ0LTg0MkVNT1RIdmJoYUJWVzMtNl9kYUYwR1Vub1VfSHExTjJnLS02R0JBeGxMU2NSaVFRN2twV1BmTTZOcXBTZ3dkaFdvNHF4ZXJ3?oc=5",
-   "date": "Sat, 26 Dec 2026 02:10:00 GMT",
-   "vu_le": "2026-12-26T02:20:38.803063+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Surges 119% to $160, Becomes 6th Most Valuable Public Company - KuCoin",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbE8zSlFLS3pOcEhJeDU4aEJla1pqQ0V4am5DTUVqbHNDdlpMdGcyTEZwckNBVWstaG5Od205Z2ZYVmk5aHFYTXVyUWxrMUlFZEQxTTJMamlZeHlqN1ZBWjN6R1pNazZsZ2thU3VaOWxWX09Jc2s3bDRuVlh1VUtrVXJsb191STBVWE5fWWluQmd2akFlSXZDRDdEdDc0M2lZNWtmdmpJLU5PT2F4?oc=5",
-   "date": "Fri, 25 Dec 2026 02:34:48 GMT",
-   "vu_le": "2026-12-26T02:10:40.990605+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Dynamite Blockchain Completes C$7 Million Acquisition Of 10% Stake In SUBT3RRA AI Data Centers - Pulse 2.0",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGtHdGJ4c0FHY0hUdE9lU25kV0d6QVNCcU9sMElsbjdabUpXcGM3M1dBVmZTOTlwbGtTejFIb1FaUnZKYVUxV3MzTEVuWWRPWU9RVUd0azdDMm1aSEJnQU5aTHlEdGdRbHZhTnJuWnJ1UXMyX3F3ZTBqZ1hTQ3RGd1daWkJWTVFrVkRtY2FVbWVRak5HVl9WWDJXU0RMb3IwNHdONnVrN0poUzhGcUduVTJR?oc=5",
-   "date": "Fri, 25 Dec 2026 21:31:09 GMT",
-   "vu_le": "2026-12-26T02:10:40.990605+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 25, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcjBncDRVSVBmS0djNHJXVlBjU2hjYjhGWlRiRUVsOXdIMkNvUWxySG5ETDNlYWlpNTg1U3pmSHhJZFlodUp5bGktVVN5NlZLb2JaLTlGVi1UTGhneWh4SHZUMjF2cUJqV0tfQUhjU3NPZlJaZmlCUkl1T2xoU2xHSi1IZUE0NHFtM28tNUc5N3ltaVRocEpQaXdlRHJYNzlkUmRsUk1WVHExM1QzczZB?oc=5",
-   "date": "Sat, 26 Dec 2026 02:09:49 GMT",
-   "vu_le": "2026-12-26T02:10:40.990605+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 25, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ1ptRFFGOTRsWEtXUVd0TWZxazJoc25DcGVwX2YweFRDRzE4LXRncjZzelRoWDJBWjZqMERFRTN3cWU1SFdxSDVLYUFfdGdnNGtEWEl0Z1BlaDVIRng2ZHZDRG9BVFdIMWR4a09zaXQ5SkwtVGpXWlcyXzNBR0gyYkxJcF80d2ZyMVdfcXh4Tk9LM3NiSjJUWVl0NWhFNWhyVjN3MDE0N1FRTDhZMFk0?oc=5",
-   "date": "Sat, 26 Dec 2026 02:03:49 GMT",
-   "vu_le": "2026-12-26T02:10:40.990605+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian markets mixed as US-China trade truce offsets chip tensions - Free Malaysia Today",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNmxHVXp3STMzRjN4WGhsM3ZwWV9ISHdFNTQ3UnBlT2F5bnZCd0pwT3BXUUZwQWdadVREd1p5UnlTeEIyTk0tdnBpN1phS2dyS2ZqOWZwZEUtRElBU0t5WFNTTEdHU0JfNHFTT1JtZU9xZmZVUjhQRWNvWDByVnR2X2xkZkFVbVVzTUFYNDdXaWxvWEIzRUhGbnVsNHVPT1BjVnJQYzA4ZGdFZmVpbDFRWHQ3WFM0NjJVVjh3cE9wdlRtckxYWDRv?oc=5",
-   "date": "Fri, 25 Dec 2026 11:26:04 GMT",
-   "vu_le": "2026-12-26T02:00:39.340762+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
+ ]
 }
