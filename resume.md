@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46652.89 EUR, jour 0.09 %, mois -15.31 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46567.14 EUR, jour -0.09 %, mois -15.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views - Livemint
+- [Rachats et fusions] Huayou Cobalt Eyes $322M Andrada Mining Takeover - TechnoSports Media Group
+- [Pays émergents] Think Emerging Markets Is Just Asia? Think Again - Seeking Alpha
+- [Défense, énergie, matières premières] "Up 20%": The sector that received Santa's visit... Semiconductor stocks cried [Kim Geun-hee's Market Wrap-up] - 머니투데이
+- [Crypto] XRP price at Dec 25, 2026 at 9pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 25, 2026 at 9pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 25, 2026 at 9pm EST Crypto Prediction Market - Robinhood
 - [Bourse de Paris et Europe] VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris - Boursorama
 - [Pays émergents] Invesco Global Real Estate Income Fund Q3 2026 Commentary (ASRAX) - Seeking Alpha
 - [Défense, énergie, matières premières] Colorado's Toby Anene Earns Extra Opportunity to Boost Stock Before 2027 NFL Draft - Sports Illustrated
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Forget Anthropic: Broadcom Has More Riding on the METR Audit. Here’s Stephanie Link’s $60 Billion Number - TIKR.com
 - [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
 - [Banques centrales et taux] Prévision EUR/USD janvier 2027 : Fed, puis BCE 8 jours après - Admirals
-- [Chine et Asie] Repair and insurance obstacles challenge Chinese EV makers overseas - South China Morning Post
-- [Intelligence artificielle] The 3 Best Stocks to Buy Before the New Year - The Globe and Mail
-- [Défense, énergie, matières premières] Midcap defense stocks: valuations and outlook for 2027 By Investing.com - Investing.com Nigeria
-- [Défense, énergie, matières premières] Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem - TIKR.com
-- [Crypto] SOL price on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack - The Block
-- [Crypto] SOL price on Dec 25, 2026 at 3pm EST Crypto Prediction Market - Robinhood

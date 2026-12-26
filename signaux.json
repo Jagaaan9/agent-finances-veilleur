@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T01:00:46.988405+00:00",
+ "mis_a_jour": "2026-12-26T01:10:40.185418+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46652.89,
+   "prix": 46567.14,
    "devise": "EUR",
-   "jour_pct": 0.09,
-   "mois_pct": -15.31,
-   "volume": 1.05285417,
+   "jour_pct": -0.09,
+   "mois_pct": -15.46,
+   "volume": 2.0021858,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQc1FvNFltNkRDTGZOSEVVYjMybHdGZzJxT1dkU05ZTWxCYzFKcmFIUWROTHRNN1Z3RG5pYWNtUWtzRHNYQ3hRekF1Y291SHExZUJIVzMwclZPWDZucHAzSGFTYWNkUjk0WVMzZldCMklLcUU4WkdiaUlCUDFXeWg0c3ljTDU2ZVFBZzA3SV9wUldGTjd5WERmNl9KTWRYQVlYcmtwVUFUa1ZMQ3VVT1ZNVG1pVzZWTE1aSEZIRHgwYWpsOW8yTjNhSFFpYzlUZUNmQmplWjhnUXJ0d0Y3b1B6U3RMZ2Jpc0Q1aTR4Y0d2TTlfTHJKOWowaWVDRXhleV9VM2I1UEhEOW84ajJWT1c5TtIBlgJBVV95cUxNc1MzaXVLaDhrUWdjUXVpQkZ6WTJPTi00d1laRUZ1OTV6Ymp2Y21tZ1lpeUdjRTdhdHhyOHUzazljSWY0Sm1yTUpzaDlaM01mRFYwcnhNSlF4Q2syclpnLWlWNFZhaUs4VjhWTGlmZ0RjOFNQbHpWbWhBLURzVVZQZjQ0cnE1bzdXbVdmMjh6akh2OFBKWTl2Tl9nRmJNc0Z4RFlOaFJueENHMUZKZ1hTWmYxbFRGN0ZZTVBGT05nY0NQcTYtTW1YdENHSzd0MmlaSjNjMUpaczJKY1JpQU9qeUlEWFQ0Uzh0ZERXRUZwVEM1ZTVlVDZ5MUNCZjc0SDJrMXROYlgxN2NkUXctcmtHUU1CdVdFdw?oc=5",
+   "date": "Sat, 26 Dec 2026 01:00:19 GMT",
+   "vu_le": "2026-12-26T01:10:40.185418+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Huayou Cobalt Eyes $322M Andrada Mining Takeover - TechnoSports Media Group",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTzh6WUNtRkVnenJyWktOYzgzQkhMdldkX0JrQ1k4LXVVUXpwUjdnS0RycmFMODhqMUphNWdQY1JjMzBZd2J2NUFSTTc2QzZlZGdDMG1QaUYzSUNQNWdZNXAxdEFrYV9TTlBCQnNGTEZ4bC1DRXR1VlFUYnVOX0liX1E4S0lraHpyTzRhaGt3?oc=5",
+   "date": "Fri, 25 Dec 2026 15:14:11 GMT",
+   "vu_le": "2026-12-26T01:10:40.185418+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Think Emerging Markets Is Just Asia? Think Again - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY212QTRUY0RIYXhidkp1bV94Nno4OTJOeGFDWlZTYnU5aG02ZEwtNWc1a1VKU2dKOWNDajZFUGRUS0thSk9UTW00QzVjU2hRby11S2NkSnh3X05BZ2FEOFBOZ2Z4LVljc05kZnpGRlNLRjRERThvTFlBcURZdkRUSDM3bFQ5SEk3NGdVLVpkUnlLRkhrSnZ3Q1doS2lQQ3hneVl0RTNsb25iUmUtM0xfcQ?oc=5",
+   "date": "Fri, 25 Dec 2026 15:20:00 GMT",
+   "vu_le": "2026-12-26T01:10:40.185418+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "\"Up 20%\": The sector that received Santa's visit... Semiconductor stocks cried [Kim Geun-hee's Market Wrap-up] - 머니투데이",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52MDVGYkFTa25vSTBUeUxFczZOU3MwT2NSVjItdjdRV1NweE4yRzg3WXFTcVBFNEM4enhpdG5TUTk1VUd4VDNpTkwtODRLcTJOS2h5ajZYWGJhb251aWRiQkd0RDI4S1pzUTZkbw?oc=5",
+   "date": "Sat, 26 Dec 2026 00:30:00 GMT",
+   "vu_le": "2026-12-26T01:10:40.185418+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 25, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0FIb1BIcUl2a09XVmVNdHlPNEVmSlBOOWYyM3FNWDVpRUlFRnBsWU1UUjR1cmJGNE1Td2JKbDdweDN5ZU1WYmxhOTRMNXgwZTBSUUhGdVBjN09kM1l1UXNaTk1hM1cxWkNGVEE5OGRoT3NVSlJ2bTVkR1Q2UG5sSFpSdFliWmNwbndkOWN4X0hHdEhaSXlsRFF3MGNEZ2JxNGpzTWVYODIyS29aSnc?oc=5",
+   "date": "Sat, 26 Dec 2026 01:03:42 GMT",
+   "vu_le": "2026-12-26T01:10:40.185418+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 25, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcElMXzZqbFhLQmFuUDl5MEFLMWZ4NF9rRGxJdlE2VU9zdWVHS2Y1d3Y0cXZKMUprWkdqVF9JS3liQU9uMTNSOEpOcnBQME1EYkVpMk0zdEtsc1hqbVVUa09FRDNzajVzZ0N2T25vekpndXNQVUU0VFFselBlc04xSXdfcFNBS2N0SFRGd0VQSUQ5RjgtM09sWnpJcnM3cDVSUVB4OGJrNUVFMXdNcHc?oc=5",
+   "date": "Sat, 26 Dec 2026 01:03:41 GMT",
+   "vu_le": "2026-12-26T01:10:40.185418+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 25, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGtxM2t0TnhzVDRGOGRyaVVIa19yM19jZGEyS1VHMnhWbEh3ZzJOZDlpMFVtTEMwcktkOHBJdHRUOWNRSllVTlRpaTRJWUZCNFphd0JhNTNLeTJEVGpDUk03a2x1YndHQVVNeGNoclMyTmNkckJNRG1CUHpOZFFTcnFFTkUzbEVOU2FlRVNTNjlTNllzYVZ2Sk80NVY5cHZTMjhCWXFuTXFRYkQ0Y3IxYnI4c3Q?oc=5",
+   "date": "Sat, 26 Dec 2026 01:03:42 GMT",
+   "vu_le": "2026-12-26T01:10:40.185418+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris - Boursorama",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSDU4bGN5OV9tcXJrTHRYNmtJVmpTNEJhMkRGS0JRTUlKSl9haWpwNWJKbGdFYV9WNVI2TXQ2cjJUSERkRll2NmlWMVYxd2hnbHNaS1c0bmpINnN2NUlsT3Fua084bGo2dTRTNWYtaUR3VmNEeEZEeV8tZVZOYTh6UTBDNFd0MHM1S0VKUmJaY2V5N2Mybm5McTdiN2RQQ3ljdk5NX205QmhldmNjQS1hOVU1YVFsMjlmZ2xkU1lhUzl0dkZjVUJtMjNBWUhpREVlYzJXYVlyVmZmaXQwcS0yQ09yNA?oc=5",
    "date": "Fri, 25 Dec 2026 13:00:00 GMT",
    "vu_le": "2026-12-25T13:10:40.179876+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Billionaire Chase Coleman Bought 602,700 Shares of a Luxury Car Company Already Taking Orders Into 2028 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMVBENkRIMlFneURVcmR0ZTRZMUNPRjlhUnpGZERNYV9VWkpmdGZ6OHlLZ3NmLTZpVTNGTXFHdGVFb1lyN0tRUGxZbmdJeWp5RUgycWVFUFF3QUVKandOYUx0eXNGUVplaXNHR3BPLTJYWGZEM1NMRkVmbmlhYWV4bmFmcWNoWkJZM2t6d0pvNjQwNWdtRXVQc0RhYm1sTzQtdmltc29yaW4wczJadVZINC1lWjJYV2ZuT3B5TUpBTWh2MXpkT194dExiZTZ5ZEJfaW5zTTB3a1I1TGxDeTRLNWJ4cG9LNU9ySWRjNFNUemZUZFZfUDV5cGo4S2dtbXE3WC04WnRoTGlOUVE0Qjl0NXZrSTZLQQ?oc=5",
-   "date": "Thu, 24 Dec 2026 21:04:09 GMT",
-   "vu_le": "2026-12-25T13:10:40.179876+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 25, 2026 at 9am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYlp4Vm1nc1F4OW0zVGk2czFDU1BndXpYeW9hS3ZqSjRjUU83MXJPelZJc3A4cXlkM3NiM1F4d2VzZTR0QUh3ODgtellkTl92MHdaUkZxQVdtQVN3eHdsTFFaNFlNYnM0OHhMSVZjXzM2dFhKRUNDX1pMVUlzaTJHZngwZGlTanZJcUNXM0dFVVRzSXR3R05qQ3Y2Y3QyaVg3TEVSYU5pN0dTazBMdHc?oc=5",
-   "date": "Fri, 25 Dec 2026 13:03:19 GMT",
-   "vu_le": "2026-12-25T13:10:40.179876+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Tokenization Weekly: The SEC is breaking down the barriers between Wall Street and crypto - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTVOV0R6VWR6dE5BUW4waU9IZTFEWUtXUWFfdXh3VnhfTTVqSFJVc24wSTVPUHRSVU1GRTlvZ082RDN6SlAxdk1jSVpMWlNmZHJ6WXFNcWJVNDRJZ0RSUmFBblZfQ2tvaUE0MFYyWk9Vc3ZrdDVDLUQtS2JSZTAwVEFKNVpFRlNTM0xrNXZ5eFRLQ0VjdExyRkw0OFBOSGFOTG1uaF9uVDB2bmVwc0thcTRrWnk0X3RB?oc=5",
-   "date": "Fri, 25 Dec 2026 13:00:00 GMT",
-   "vu_le": "2026-12-25T13:10:40.179876+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Santa Claus Rally: Will Wall Street break its three-year losing streak? - WION",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3dZWVdrdWVTTHpDak1kNVRmYXRXOTlrMFBvOGtJZHhtZXRZaU5GVEx5amZpNURYMi0wamZpR2pIQXVDTGt3bTdoYVJkcWg0TTNOR0k4dG1UeXhEaVlSUXFDRVRRSWFHd1JzMW5ZcWhJVGoybGhJUzFkdXhZaGM3dUY3T2dKelJxeHI0dVZ1Q0RDZ9IBlwFBVV95cUxOZDRTaUp0SzFQendYekFuNXRTOENFQkpzdWl1RU5sUVZFQkNRdW1RSFBFWGdVa3VZWnNJV0ZuVFB2bHNMUkIySjQ0NU5iQjB5VVg0NHV5aVF2Qy1hbXI3bk5Ba3VqN2ZvOTg5WVFaWGMzQVhsWm5ncWFjZ1hMNEp3NjZYdXpSbUxGdU9ReUhnOXE3akYyZHNj?oc=5",
-   "date": "Fri, 25 Dec 2026 09:15:00 GMT",
-   "vu_le": "2026-12-25T13:00:40.234278+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Evergrande’s downfall to HSBC expansion: our most read business stories in 2026 - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTnhZRWdBU19zX1FMM05VTHBEVWx1Yk5CV1BfWU9raUJVTmZ6cFRrU1pCcVBDNEJ4OG4tLTRjYkZ2NEVhYXdseFdpR1BsZXFydWJFUXQ4b3JkX2lzajJMaVdIOF9GR1Q5dmxiSUN3SDlfWm0tRXFLYWRTWGxiTjduOS1XXzduclZMb1daQ29zNVR6MjVTRG5hQVRaLWlNd0pWdWtSa3Z4X2Nhc3dNbGlzaFNaaXh4Qm9DMVhMUU5oaWpMcktOakdZSWpFN0lId9IBzgFBVV95cUxOTnhZRWdBU19zX1FMM05VTHBEVWx1Yk5CV1BfWU9raUJVTmZ6cFRrU1pCcVBDNEJ4OG4tLTRjYkZ2NEVhYXdseFdpR1BsZXFydWJFUXQ4b3JkX2lzajJMaVdIOF9GR1Q5dmxiSUN3SDlfWm0tRXFLYWRTWGxiTjduOS1XXzduclZMb1daQ29zNVR6MjVTRG5hQVRaLWlNd0pWdWtSa3Z4X2Nhc3dNbGlzaFNaaXh4Qm9DMVhMUU5oaWpMcktOakdZSWpFN0lIdw?oc=5",
-   "date": "Thu, 24 Dec 2026 23:00:10 GMT",
-   "vu_le": "2026-12-25T13:00:40.234278+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "U.S. Stocks May See Early Strength On Extension Of U.S.-China Trade Truce - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcFR6QXktZjRibkdCaUhPSGktOTNlZ1FUYi1CZVBtVXVYUVJvbHQ2UkxIbGtLdUwyQnk3bThtU1V2REdIVDFhdmN4ZTJGMGNIQm1PNzFQTXo2UXphR3pnQ2xEWmJyTk1FUEpndGhCdnlrcUJ6OVJyMllkZWRaTGthTU93cE1KY0lFVDJrLTVXazd0ZEtvT0JROTROTQ?oc=5",
-   "date": "Thu, 24 Dec 2026 13:57:00 GMT",
-   "vu_le": "2026-12-25T13:00:40.234278+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’ - Tom's Hardware",
-   "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbTRlaURtdlJKQTR1bkVHWWphT1pyYlhGckctb2lVVG1wWGdPZkN6MHRhSFlNU0VUdnRTSWp2cDBiN1VOVVhVMzNOSGp6dWlHM1gzdTc4bGZJRlJQYU5QT1d1NG5TekJIV0dyZjlQTE5CZW9TbzR5am5GbHhtb3VsQ0ltaW9yd3laTDNlNmgwcUxqWXgtcFRlaUVmQUdXLTRXVWc5Q3JSRVlqUmFrUk1pOVo5dm5kQnRtSTNjblRHbUFvOGNUM0JlWUtqdnZJaVl0SlNDb3E5dEV5QU9kLWhES29uWVFtcWEtcG92bFdQNC1aN1JfOGh6Ql9tZkpfamRJemtJUGJieVRYVnlGOTUwQy1leE9vdFNIWU1RQw?oc=5",
-   "date": "Fri, 25 Dec 2026 12:37:27 GMT",
-   "vu_le": "2026-12-25T13:00:40.234278+00:00"
   }
  ],
  "erreurs": []
