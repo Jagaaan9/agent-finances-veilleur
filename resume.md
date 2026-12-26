@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45893.74 EUR, jour -1.54 %, mois -16.69 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45906.01 EUR, jour -1.51 %, mois -16.66 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] Are Bitcoin & Ethereum Preparing For Another Crash? - Coinpedia
 - [Anthropic (FR)] Stéphane Bern mènera le réveillon de France 2 jusqu'au feu d'artifice - Mediaterranee
 - [Banques centrales et taux] Marché : Après le violent coup d'arrêt de l'année 2026 (avec une chute de 16%), l'or peut-il remonter la pente en 2027? Les analystes voient en tout cas l'once se rapprocher à nouveau des 5.000 dollars - BFM Bourse
 - [Pays émergents] Realty 2027: Luxury housing, hybrid spaces, flexible workspaces set agenda - The Federal
@@ -457,4 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] The SEC asked for ‘super intelligence.’ Anthropic’s IPO filing obliged, TNW reports - Digg
 - [Anthropic (FR)] Événements technologiques clés en 2026 - Vietnam.vn
 - [Marchés mondiaux] US Markets: Michael Burry dumps Nvidia for Broadcom in 2027; Why JPMorgan, Bernstein and Jefferies see upside - Livemint
-- [Petites valeurs en croissance] Rio Tinto Group (LSE:RIO) Re Enters 2027 Deal Talk As M&A Speculation Returns - Simply Wall St
