@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T22:30:37.477563+00:00",
+ "mis_a_jour": "2026-12-26T22:40:39.455572+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45887.74,
+   "prix": 45897.03,
    "devise": "EUR",
-   "jour_pct": -1.55,
-   "mois_pct": -16.7,
-   "volume": 56.2710868,
+   "jour_pct": -1.53,
+   "mois_pct": -16.68,
+   "volume": 56.32591922,
    "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeEl1TlR0WEVWSFMzWThGOEJrbl9OUE1ZcEsta252bzJLeUxiOFdCckJOMFRLaGxwMktRTmFsQVZpdkI3ZHliUl9oQ0w1TUZ3anhtd0tlN0VFb2tHRG9mbC14eFVjMHZhcmFiTl9JSVN4RVZ4WUpOdmZ1N2JaeDM1M29mSzNxWmd1aldST2FvdnhBY2VuSkZGVnFoT1ZPWUVZbzFWTGt0VUNvMjNuMnp1V2xnb29zSER4cU5ZY3dwNGtRazV4dVFBNlNkWDY1LVQ4cEFuVVY0ZWFYcWtoSUJ5QlU4NDZ5Zw?oc=5",
+   "date": "Sat, 26 Dec 2026 21:53:26 GMT",
+   "vu_le": "2026-12-26T22:40:39.455572+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 26, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMUc2UGFReUFoUUdvTGdVZHdkcmI1REtsVFRFTEFSdGdGamVaVm5lVWdBTHg4OFVhMk1ubmNTcVJ1NE5iNnJPZV80Q1hodm1lTjh5S1Y3d2pkalktTUhyMDNnVXQtLWZiQ08wZjdyV2c1dUZnVF96bzF0S2FPT3FXSGZ6VEFYUFlyeGJZVU5MbXdZZm5tZWZvMmM5WDFXSnd2bVFoZkZVTWJyeTJIZ2RCMw?oc=5",
+   "date": "Sat, 26 Dec 2026 16:02:24 GMT",
+   "vu_le": "2026-12-26T22:40:39.455572+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Market Cap Tops $2 Trillion After IPO: What Lessons for OpenAI? - NewsBreak: Local News & Alerts",
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHRlYjc2YzhBQ3R3YVpRX0FxaFBNVXpndEJSMC1HS3pIamM0SkVKTGxTTXVoekJSLWtFU0RibE82TjIxemVEVlVFb281U1lKUlFuajZzRGtiNzNIQ2pYRHJFYlNrT0VBNUdJVXBTdEd3XzdRalZiZGNRVjRKSDFTUmZlNElDTXk2R2paUnpRTHczUW0wdS1SYktjeEZrTFBmUXRQWHhXaUxkVDJoTG56YmZqZXRubzhKQjh3MkpER3N4ZU1yX2VXdjZNZw?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "Did Earnings Beat Just Shift Autodesk (ADSK) Investment Narrative? - Simply Wall St",
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUlpKcnhva2JOV0JHWFMtZ05lWkEwRS1qdjNuWDA1V0FJcUV4TWtpTnBrNTRSTG1neHNlZV8xVExoN1RxbEltWmZFRmpIeUNoRmtfUWtxUnhhZHpjaDNPMUx1cXY3Nl9SS3UwczZzUVNEcWlYWHlTR0d4cjJHZkp3aUM5MVVQMXBMaDR4QU12WV9wZ3N2T1lxWHlVMVA2clBCNWxQQ25KX1gzWEJQUkJHNEhHNXJaalNlaVRtYmE3YmFsU3A0OUHSAcsBQVVfeXFMTU84dkstTndneTRvelV6bmNVTkhnVkdMQ0h0ZHltRFBOam82RGRvc3pxQTBFUnloV3hIT2Y5VllpTGxQU0ZONUhhTGoxOVdYZ01qUy1taUhFQVJNeUdOc1RuSVJWS3ptdTM1VWg5cWVGSHY4SVRnRmkxWGxKaTk3WEs2MFl6dVdudjctV3p1bUVtc09TWnI2aUUxcWFBaUlLZllyeVpKNXAyQm1aOWthMjVQZXpLOVhobWpuamFEYzhTOHlSNFlZc0JsNUE?oc=5",
    "date": "Sat, 26 Dec 2026 08:11:44 GMT",
-   "vu_le": "2026-12-26T08:30:40.055484+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Learn Why The Bull Case For Century Aluminum Stock Could Change Following Tariff Policy Debate - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSV9LNDJBd28wUkIydXNmMmJoWUNOdE9OU3hwQ0VCcUxDSkxSNjI4T2Z2dnhjZEN1NWY0bnJnVHh5bzhVWlpJcTZLNTBRSHdiSVloX3J4bjNJcFJReTJfMVo0NU1ER3N0OU82Y3Ffd2ZFaDZzdG9VYnp0YzRYTHl1QmFnenV1RGVHLVc1Y0JsY1ZWcTNYeUY3M2l3cndxUk5YTU5NeGQ0WnZjUkVHQnozLWk2N2dlT0hOTVVFYVpoWjhkY1ZzZjI5X09CbnVzTGdLMWfSAdcBQVVfeXFMT2JwRTBXRkIwaXdoWmNRMnhRUWJnd240SWtPQTdUZEV2U09Qa1BCY3oybHhQNk1kN0ZEdlUwYlJ1eUttRGR6UmhsUnlEZVJnNXNXZ3RuUGJ3TUxrdWQwRkVnT3ZfYzAxTnN4MHRyMkFib3VNU3ZfbDZrQWtLMF9lVXI1cFV5VjYxaEEyR195eXgtRkxJMERFNFplTmJLRzdzUDNublhaWnJfcDRxdWp5OWVsbnVxaFN2aGtFaWJpWlplX2YtaklLMVR1MGFLYjRyR1ZXVXRQVWs?oc=5",
-   "date": "Sat, 26 Dec 2026 02:10:54 GMT",
-   "vu_le": "2026-12-26T08:30:40.055484+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Can A Santa Claus Rally Lift Wall Street’s 2026 Returns? - Forbes Middle East",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQjVhQnpKMW5KdGtwMkRZbTZQVTVoQ2JIVHFDLU16cl9GaWhNVFhOTXo0bkRobm1ybndsZHNhVXBBMURNdU84TWxIQm92YWZBVVo1OGhlNmZVeWNzVUFEZVhqYVlBTG1PRnk1dFFXcU1NalNYMVZMa29qY01CTlE5YUNxSU9qclB0aUhHcnFkcmgyWUtDakF6cTB1cE9ObUxQMlIyZ3ZfWFRCc0ctREc4U0ZqblkzMUQtNHFKMzQxZnFfMlg0QVlGVndoblI2alFVVmd5Qg?oc=5",
-   "date": "Fri, 25 Dec 2026 15:31:27 GMT",
    "vu_le": "2026-12-26T08:30:40.055484+00:00"
   }
  ],

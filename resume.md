@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45887.74 EUR, jour -1.55 %, mois -16.7 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45897.03 EUR, jour -1.53 %, mois -16.68 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - The Globe and Mail
+- [Crypto] HYPE price on Dec 26, 2026 at 12pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Market Cap Tops $2 Trillion After IPO: What Lessons for OpenAI? - NewsBreak: Local News & Alerts
 - [Marchés mondiaux] Santa Claus Rally As 2026 Comes To A Close - Seeking Alpha
 - [Petites valeurs en croissance] Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds - Yahoo Finance
@@ -456,5 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] 2026 In Review: It Really Was The Year Of Agents!｜Big Technology Podcast - finance.biggo.com
 - [Anthropic (FR)] Économie et marché de l'IA - ActuIA
 - [Chine et Asie] Huawei employee in China, 22, found dead after alleged workplace bullying - Mothership
-- [Intelligence artificielle] The Calculator Company Is Beating Every Magnificent Seven Stock in 2026 - 24/7 Wall St.
-- [Rachats et fusions] Last-mile delivery company UniUni placed into receivership after stranding packages over holidays - BetaKit
