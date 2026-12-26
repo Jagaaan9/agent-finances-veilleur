@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46098.73 EUR, jour -1.1 %, mois -16.31 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46051.86 EUR, jour -1.2 %, mois -16.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Singapore to Charge Megaspeed in Nvidia Chip Smuggling Scandal - Law Commentary
 - [Chine et Asie] TCW Transform Systems ETF Q3 2026 Commentary (PWRD) - Seeking Alpha
 - [Crypto] Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Nasdaq
 - [Crypto] XRP price at Dec 26, 2026 at 7pm EST Crypto Prediction Market - Robinhood
@@ -457,4 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] FITZ: High-Quality Strategy Worth Shortlisting, A Hold (NYSEARCA:FITZ) - Seeking Alpha
 - [Anthropic] Anthropic jumps 10% intraday, nearing $2 trillion valuation, MarketWatch reports - Digg
 - [Marchés mondiaux] Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More - 24/7 Wall St.
-- [Défense, énergie, matières premières] Trump's government portfolio set to end 2026 with stakes in 41 companies after 30 additions this year - Yahoo Finance

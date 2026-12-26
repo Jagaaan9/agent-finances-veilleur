@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T23:10:41.535117+00:00",
+ "mis_a_jour": "2026-12-26T23:20:39.902616+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46098.73,
+   "prix": 46051.86,
    "devise": "EUR",
-   "jour_pct": -1.1,
-   "mois_pct": -16.31,
-   "volume": 56.5843868,
+   "jour_pct": -1.2,
+   "mois_pct": -16.4,
+   "volume": 56.59176103,
    "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Singapore to Charge Megaspeed in Nvidia Chip Smuggling Scandal - Law Commentary",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOWNCblp4SEk2NFVNUC01aENCb3hKb3c1VGNFTHFQYWp1T3dpTW9MTFlZdXBxYkNhRW5KSGpGN19DTk1rZW84VWRCNWNGR3otQjA5ak5jOUpEcGFSNV91N3liRGVuZ0t3SFZBX0ZIODRKSjNxeEVmdWRjX2taMXhEVTV2YnJ4bW9qWkpzT2xvWi1BWi1KQkY5NFJfTlFkUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 23:13:00 GMT",
+   "vu_le": "2026-12-26T23:20:39.902616+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "TCW Transform Systems ETF Q3 2026 Commentary (PWRD) - Seeking Alpha",
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQVF1dXo3V0FBczJtbDZVY2VVZzN1eDd4R1MyZWRtenRFQ1dmMVFUblBFNExRaEF2YW5ZZHUxbUFYcHhJQXVTeFRLNm9keTRrelE5V3dQQUdMRzh3QkNCYzhra05qZkVNS3dlR3RyQ1h6Q0hSV0hHMFRSOWEzeDl5VEZYdjUwN1ExQ0VCMjdFLVNFYzg2YVQwMXZTSWZDdTZxNzVyS042T3ZYc1Q5OXVjWXlKWGcxcmg1MUhPWkc3R2V0RmcxTXc?oc=5",
@@ -6418,13 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc05lTjliWXpYWWlaTG5PdndIQ3pHTXROZ3hpdDJsNHdXRjNKS3dxNFhHbkc5RERVeDBYaHlUUjlOOTJnVnhBRzc2N0x0aFU1TUU0NklsVzFSakRna0FJT0VRaFBxaFdwQTEtMDUyZldSajVlT1NpZzhEM2dFakJfblpYWGxma3kxY0t1ajM0OEpKTGFfcXYxdzAxRG5fRWxoQTNkUmN2dnZ4LVEzbTRWdmkxUTJNYVN6d2lmYVNZcURUZzg3LXpQTXRWUXJlazJfVjlCeVZlVVdKUXdieUE?oc=5",
    "date": "Sat, 26 Dec 2026 08:56:17 GMT",
    "vu_le": "2026-12-26T09:00:40.638396+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Are Bitcoin & Ethereum Preparing For Another Crash? - Coinpedia",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcEd6SU9pdWdlaWoxRzBrckhYb0RPQm9zRGNlSW5hUUdtUWxBVEwxcGhYQThCSkRxTVpnTVM2bDZxV1ZZRXhtLUg2VzJyMlpVZ0V0LVE2OXBiZHdCT1F5TWMtT1FlRmctckRKLXhNRTdmMy10czdmd0pjY003WjRJUG1vcFJyVzRGbjdGS2RtVEU5OFlqaG1wcVN6clgwQdIBowFBVV95cUxQaVBPUkhzSE1DaVBiTUg1aXA3clZqRFVWbEV6V1hNaWNXaFRBb0Q0ejllNWRfNGVrYm91MFB4LW1ZanZIMWJCd050bUp5cTV0d3RQUFl5V1Z5eU1Idm04VkRIY014c0JqbEdtV0VQMGYtWmpGWDk3a2I2N3FrbXRlV3lleEFPd2ZjVy1neDNxZEJGUVpjZmJXN3Jod3J0TjJNYlpF?oc=5",
-   "date": "Sat, 26 Dec 2026 07:31:30 GMT",
-   "vu_le": "2026-12-26T08:50:38.198668+00:00"
   }
  ],
  "erreurs": []
