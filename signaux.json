@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T00:20:47.544036+00:00",
+ "mis_a_jour": "2026-12-26T00:30:39.801803+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46563.56,
+   "prix": 46557.8,
    "devise": "EUR",
-   "jour_pct": -0.09,
-   "mois_pct": -15.46,
-   "volume": 0.09963595,
+   "jour_pct": -0.11,
+   "mois_pct": -15.48,
+   "volume": 0.20713055,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "EXCLUSIVE: ‘Semis Flush, Then More Than Double’: Top Analyst Sees 110% Rally Ahead for Chip Stocks, Picks - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTllTdGlDWGNLRVgwVWhPaDlMemNIaHNoRHhPUG5RYTVfb1hhaWVMdWVwb0J6WGc1LVRxWUJwVFplWVV3amtoNUdlUVJqWE53YThsMDIwdDNVRU44YjJraUZXUkFxSmdvaFZFNkxaZTVoX3EtSUZscVBpSnRRU3Z1Y0EwM1paakktZzdPdUYzOHh1bWw5aVB6R1AzUHNnQW80NWxzaVM3VjQ1emlJMW9yY1A4Q1JxNklpTmhfNkF0OUw4eWxjeld5UUNKMjhmRnN0c2pxNUgxOWVqbEN2NU5STmZOSVM2QTJJU0psTjdpLXd2TEk2dFJMeGplQ3lLTXdYNXhzN0JiWGl2UFU?oc=5",
+   "date": "Fri, 25 Dec 2026 16:00:05 GMT",
+   "vu_le": "2026-12-26T00:30:39.801803+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNblh4N2VZWWpGbmFrV1FScHMyRDFoazVPRGpnODJha1Q1bkZBcU9tbHFMLUJZVmlReEZMTkdVcVFDNWhHcmhWV2JaZ0lHcWtvNTRBc0ZCc3lIbF9BUHhYMjZkN0JUeXFQYWJqX0FLcnhLNDNzN0k0cVRwNV9qd3M3N1EydnJSeDVtNXlRQTJrcVZ5d2QxQ1hGbXlOcDNadzNYUXgxQWRGR3pfdHlYV0Z6c0VPaEtEUQ?oc=5",
+   "date": "Fri, 25 Dec 2026 13:42:42 GMT",
+   "vu_le": "2026-12-26T00:30:39.801803+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Did Rivian Automotive (RIVN)'s Fall Catch You Out? What Investors Missed - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMDVLelVna1RtQUktY0U5UEgySEJfUGNfM0lBYkJUdUdWR055emxFa3ozVEFPNzRRVW5RQlg3SzhBTm9jMEFSSHVqTGFlbGRuQ1RkM2QySjNrSzBybmV2bklZVGxfRFc4c1JfRWdtcEI3enNOSEduLXFNcTlrMW1fVjdvcXZOUm93UTBhNjBfMVhmd2VKTmIzZ3h2X1pqZWxsNHRrOExFSW1VVE5UbDlGeXhiRnA5cG9VNXdkcUppQ3luTGhINVpTbnpaTmFWSm95dXN3aDJR0gHbAUFVX3lxTE9uNHBJRkxaMEszYnY1YmhOMDdhOVZsQ2YzdVVqb2VON19yc2gyTk5iUkx1bE16Z3RCVFVoVTctalZEU3I1RHdvTjhLMkdaajdGby1zcGhucGVIckhkcDJWSkdrNndwWU1XMEZHZ29vNFlnLTBSZU13bk04MUU3ZEJONHhfREp0NHNsbjB3ellMakNRS2V6c1hWdDF4YmlCbVhDaDZpQzdXMndMVTA5RVVBclZVZC1wWE5lWG84R3dJZ3NIUzl0OVZNT3JQTWxRWHpuQTJlR3FsWDF5SQ?oc=5",
+   "date": "Sat, 26 Dec 2026 00:14:12 GMT",
+   "vu_le": "2026-12-26T00:30:39.801803+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjBtSzZrcm43ZzY2SzFGMm90TlZOSUw2TjVjZWdxckZYVmhaQW1EejhyZGs0Z0NwWERKb0paNzRUdUJwekpkTEo1eFJOU1JYWkRScE1lbE45bmhtOXgzVHp1WGNTVEc0WWNhTkNGMmFmQm93YV9BenJsLXZCMW9ESEpOZ0tsSm5YaGxLMGZsUFpkSW5KeDIw?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORlVWeGsxM05ObHo2cm1hZF9ybzdkZnJhRTFISFBzalNCdjNGcWgxSERxRzZFdzljckNiWGM2T05FYTRNSENfa0p6VG05OFNKSW1wbkRVemZMaHZCNWhtS0RYU1NOWjRzb0ZwVExhQXR3Mk9VZldDUEJpSG8yV0NpdGZBcTF4MVZGYkFSTVFHMmdlY0U5eUVuSV95WHR0d3J6YzhPeU1B?oc=5",
    "date": "Fri, 25 Dec 2026 12:20:02 GMT",
    "vu_le": "2026-12-25T12:40:40.655855+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUEVNWHdZWWQxNDc2NV81Z2hlYVRja2Q0Q1RDQ0hiSWFFTUZVTndjZG90Z1h0b2ZvWnZXRXQ1M082RVlYcGZJMWNlUUI3MFhXeXdyeDJyVTlUUkc4TmdteWVqanpJMDFjTnhFVEYtWkNvalZJbmJVSHN0clF1NUE0c2VCNDNlNzBITjB3YUtPV094YjBFQU5pQ0pPU0pJWXBrX3UwUlhhWXNmZkJZR3hCQWNob2tWN00tRlpBRnVHOEFfdXN2NXhWUXl4VG0tMXlsNTZqRFZkaVlOa1NSWGhBUnhNSTZTbmhPVXNHMlF30gHzAUFVX3lxTE5MaG1pZmI3WTBiRnIwZFpZMGN3dVFfZnY3bjZuV2dTTzNINl9ldmNoVkhrMXVKcnRwMDFSVzYtRTk1bjktS0JWVHlBaGNqT2k1eHpZek84azZyOHFOV25xUHpmeXBZT1lFTXU5Wm5HWmNzWjJiemtXaGJRV3JVMExxYzJOak51dE9keXRHTzVGZG1mVVRmTEF2N2UzaFZpcFZOajhDQXdtTFhnWFJLN042RzlOMkdnY2UyU2wzMWdQMEI4dHVUOGhYQXJXMGY5OWo4X2lNa042ZjRNWnprSUEyQnVMV1FHSW94WTBOd2JtU2FQNA?oc=5",
-   "date": "Thu, 24 Dec 2026 12:35:40 GMT",
-   "vu_le": "2026-12-25T12:20:40.826518+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Banque centrale européenne va-t-elle faire une pause dans ses hausses de taux ? Stournaras évoque un \"atterrissage en douceur\" - 재경일보",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zVUFjeGZaeHRnTy1ZdWN3bV9fUzVOSjlzWXVQTlV2VjZ6UmNPWE1mRnhGLTNVYTdvZlJxMjJITWtod0xNRFo4T3gydTRRTzl5c1BxTU9kc2Zua0t5ZG01SQ?oc=5",
-   "date": "Fri, 25 Dec 2026 01:00:18 GMT",
-   "vu_le": "2026-12-25T12:20:40.826518+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les cours mondiaux de l'or s'orientent vers une troisième semaine consécutive de baisse. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcnJwcDZRajV3dFRLNGRHRk9qNnJQMHczWTZRZ3VNbFVsa0s5Y05hN1VseDZtU0RPVzhmTV9rYTB6by1xaTlsMVROUGx4aks4T1hzT1lPZFYxaDh5QjFSems0aWljaXFORE1Ud1ZWb1Y5RlZxNFM5UUg0Q0dUZHBtRFZJR21nRE0?oc=5",
-   "date": "Fri, 25 Dec 2026 01:58:29 GMT",
-   "vu_le": "2026-12-25T12:20:40.826518+00:00"
   }
  ],
  "erreurs": []

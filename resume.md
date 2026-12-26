@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46563.56 EUR, jour -0.09 %, mois -15.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46557.8 EUR, jour -0.11 %, mois -15.48 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] EXCLUSIVE: ‘Semis Flush, Then More Than Double’: Top Analyst Sees 110% Rally Ahead for Chip Stocks, Picks - Benzinga
+- [Marchés mondiaux] S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com
+- [Petites valeurs en croissance] Did Rivian Automotive (RIVN)'s Fall Catch You Out? What Investors Missed - Simply Wall St
 - [Anthropic] Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Yahoo Finance
 - [Anthropic] Palantir falls 4.6% as Anthropic IPO and rate hike bets rattle tech - scanx.trade
 - [Marchés mondiaux] Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring - Yahoo Finance
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Imperial Brands board is ready to back Altria and Japan Tobacco's £40 offer - Startup Fortune
 - [Rachats et fusions] JTAI - Reverse Merger And Spin Offs Will Refocus Business On AI Infrastructure Potential - Simply Wall St
 - [Défense, énergie, matières premières] Why Saab Stock And European Defence Shares Are Back In Focus - Yahoo Finance
-- [Défense, énergie, matières premières] KOSPI Market Cap Leaders Reorganized Around Semiconductor Stocks Over the Past Year - 재경일보
-- [Marchés mondiaux] What is the Santa Claus Rally and Has it Arrived? - Investing News Network
-- [Rachats et fusions] Rainbow Polikarbonat buys Penta Ambalaj in $484K related-party deal - Dealroom
