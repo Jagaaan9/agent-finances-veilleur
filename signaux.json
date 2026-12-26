@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T03:00:40.006270+00:00",
+ "mis_a_jour": "2026-12-26T03:10:48.222880+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46292.34,
+   "prix": 46149.02,
    "devise": "EUR",
-   "jour_pct": -0.68,
-   "mois_pct": -15.96,
-   "volume": 4.78868787,
+   "jour_pct": -0.99,
+   "mois_pct": -16.22,
+   "volume": 4.83202879,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNamNzNktmcGlQNWFkc2NLR1doSjVqS2FUWUc1SS05bllNTGQtZVU0eHB6T3UzeXk2aG0xbV9aTGVTSWZiVGpvbmxubVIwSDVOZ25uQlp5MzBkQzNfZkxKRmd1Q25ianpmaTdTcHBobVhGMEpWWTF5TFNPZWR1Z0FpaWdaUUtsY1A5NHcwWUFWQkRWblpaQnF5TmVIS1Q1TWkxT1ZLSUdZZ0tGMnNtQjRoTVVGSGhGdXMyVE1YT3dpdm1ONmtZcE1IUm1XVnZSVnhxNkNfMGl4SWFPdw?oc=5",
+   "date": "Fri, 25 Dec 2026 15:32:30 GMT",
+   "vu_le": "2026-12-26T03:10:48.222880+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 25, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXBWaG90THAyS0Nxak1mZUhHZU54R3V4b0tCblFiTG9PLUFMV3gzQUFWUHhzckwwUGlmSzNxQU5rd3ZPNzluSGU5ellEUThidHFEUmpfSkFRdVp0YVA0WG1GSEUwZHlUbHVET2ZDT1VKYVlFelpiZmZ5cGp1QlVKelZmMzFrTVV3RmhvVUhnb1dIMnJ2bmNGNTIzczAyRkhlVUNmUnZsWlpoRXY5YktN?oc=5",
+   "date": "Sat, 26 Dec 2026 03:03:57 GMT",
+   "vu_le": "2026-12-26T03:10:48.222880+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 25, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOGxXWWxDZ2Q4UXFWQ3loLTk5OXBsa0JELUtPMjMxbUlTeTB5ZUZnbDBEUXhJeUExM2F5MEExZE52bnFrazhTQ2ZEYkZSbGJUOFR6QlJRb0p0Szk5RVdOa1hyUlN6am1sS2FLWW9adTFBSE8yZlZ0TEJXOWpNQkljbndiY0hXRUVfOTR1TFEyRlR2cTFOTDVTUi1abFdSQktjMy00UWpqZEQyM0d4ZE9XUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 03:03:56 GMT",
+   "vu_le": "2026-12-26T03:10:48.222880+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Zacks Investment Research",
@@ -6404,28 +6425,11 @@
    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOGxVNldraGJZUlluVFJEcDJ1T01PblNpaDk4Z1VVMngtLVZXYmc2bWF4QTMxRVloZ2VsdEhfWEU1QjhVSjBRYW0xVElQWkJyZ0VieEs1WVhqU1JGQ1dRQlB6cVVIdHhXVWV5WDZMR1RjSklDcnZReWJDY0xIYVJYXzBzM05pZw?oc=5",
    "date": "Fri, 25 Dec 2026 13:07:16 GMT",
    "vu_le": "2026-12-25T14:10:45.394130+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China and U.S. Extend Trade Truce as Technology Hegemony Competition Intensifies - 조선일보",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUTM5NzNyV3p4MU94a0Z0TFQ1Zl9GU3AyektzeFF6NklLSTBrR3h2VF9Ndl83eDZTYm1SUXZjdFlQN3NtTVo1SVU2ZFZhZjdSeUpUWXdjM2tvUHNObG1OVUNuTTQzRUFGOUVtek0wUUlrMHVZM1NRTDJUS2RRVzBFNzJWdXA?oc=5",
-   "date": "Fri, 25 Dec 2026 00:33:25 GMT",
-   "vu_le": "2026-12-25T14:00:41.546134+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs - Tom's Hardware",
-   "lien": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNSlM4ODdORWhrWjN0X3lBcFNLVkJNQl9DNHpySDM2UEFRS1NKRHZsSGpDOWt4Q1dWUzNfTnViMmJ6VnlyclFDcXdWYVV5UGhJX1RTdWJzVVdhdUo4ODJkMmtkUUJJQ2M2bjdwblNsa1JVYTJyakNMa3FzclhENUtWeGNCODFWdGFtcnE2RDBzQ0l1NF8xQnVwRjBjeENidlpfaUpiNTJ5RmhHRXpwNGRiamkxcTF0UkZ6d0R4VzR6RktxR2ZqYjFrdUZ3bDBfbmRGUkZWR19uWDVxQnMwTC1rcjBnWEMxdDZid2t2RE42T3llZEk4U1lkSnJ5bGFReXB1cUdRVG9SMFV1OGhaTVA1bW10ampIajVORGZvTk1rUzB3UUZHRHNGYUluSHdTekptUVJrSkNmUUJNb3hkbDhmWUxnOEU5UUdyUGg4YlpoWVdaMUVfVnJlelFoaVVWdy1KaXhrMEFfRERmVWtzLTBDN0lDXy1WbDZ3eHdYSVUyMkhqQ1Y0ZHVhd2cyQUktWVlDcEE1eFMyQWdZWGs3d3haODVxSVNEYlB5NGlPNVR2c1Yyb3ppUzZqQlR2QQ?oc=5",
-   "date": "Fri, 25 Dec 2026 12:30:00 GMT",
-   "vu_le": "2026-12-25T14:00:41.546134+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Should Russell Index Removal Require Action From Porch Group (PRCH) Investors? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZzFaeUU1c0RIUlZKTjB3a0dxcDZrM0t4MVJHWGM2c0FLb1FuTC12ZWdBVmp0am1kV3BFb0ZoTGxGUE14SjZnVjNsSG5SN0RmSThaV1VlbHBkSC1LVmE5TEFlQUlXOUhlRFBNd3JpYzZMd0xLRkpnblZ3Z2QwYTlHQktfU3N1OTF4eG1DcUx4ZjlRYmhxSFBfUnNxZjNwTE9MMHRv?oc=5",
-   "date": "Fri, 25 Dec 2026 07:08:00 GMT",
-   "vu_le": "2026-12-25T14:00:41.546134+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests",
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
