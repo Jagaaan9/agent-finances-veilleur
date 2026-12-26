@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46106.46 EUR, jour -1.08 %, mois -16.3 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45950.52 EUR, jour -1.42 %, mois -16.58 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Rolls Royce Stock Gains for Sixth Session, Up 15.88% in a Month - JournalArta
+- [Marchés mondiaux] Wall Street Faces Rising Risks From Debt and Inflation in 2027 - BeritaJejaring.co.id
+- [Marchés mondiaux] M&G Extends Rally to Six Sessions, but Thin Volume Limits Conviction - JournalArta
+- [Banques centrales et taux] Livret A, LEP, compte à terme : hausse attendue des taux en 2027 - Dosya Haber
+- [Petites valeurs en croissance] Figure Technology Solutions (FIGR) Stock Looks Fully Valued on Current Earnings - Simply Wall St
+- [Crypto] Bitmax Plans to Sell Its Entire Bitcoin Treasury at a Loss of Just Over 50% - PrimeXBT
 - [Intelligence artificielle] China threatens retaliation over US AI chip export bill | NewsNation Live - Yahoo
 - [Petites valeurs en croissance] How Kassel Site Deal Will Impact Rheinmetall Stock Investors - Simply Wall St
 - [Pays émergents] INDO-MIM (NSEI:INDOMIM) - Stock Analysis - Simply Wall St
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15. - Yahoo Finance
 - [Bourse de Paris et Europe] TP ICAP Midcap à l'achat sur Stef malgré une consommation en berne - Bourse Direct
 - [Chine et Asie] Best Hong Kong Stock Brokers 2026: Webull, IBKR - Longbridge
-- [Chine et Asie] King Charles' Christmas speech calls for compassion in an age of rapid tech advances, World News - AsiaOne.com
-- [Intelligence artificielle] Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day - Yahoo Finance
-- [Rachats et fusions] DoorDash Needs $13 Billion in Cash for Instacart. It Has $6 Billion - 24/7 Wall St.
-- [Résultats d'entreprises] Learn Why The Bull Case For Dycom Industries (DY) Could Change Following Earnings Beat - Simply Wall St
-- [Petites valeurs en croissance] IES Holdings (IESC) Stock May Be Undervalued On Its 7x Five Year Run - Simply Wall St
-- [Pays émergents] New to The Street Show #786 Premieres Tonight on Bloomberg Television with SafeSpace Global, Roadzen, CleanGo Innovations and The Metals Company - FinancialContent

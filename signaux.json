@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T22:10:37.919842+00:00",
+ "mis_a_jour": "2026-12-26T22:20:40.038780+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46106.46,
+   "prix": 45950.52,
    "devise": "EUR",
-   "jour_pct": -1.08,
-   "mois_pct": -16.3,
-   "volume": 55.70085976,
+   "jour_pct": -1.42,
+   "mois_pct": -16.58,
+   "volume": 55.87242439,
    "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Rolls Royce Stock Gains for Sixth Session, Up 15.88% in a Month - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVFR6cHRfWGIycEZEVmtrNEFBSjJJR3ZySHRrdnl6ZTUwZTJSUERsZmhZWkZZSmJDNGlOdEE2OEFfV2QwSUROY0RYYWdpT21nQlp3T3VvVmdlUjVBVnlxLXpzRTNTeExQNlFReExUcC11TWp4ZmZ2NWh3Z0lxaFp4X19DWnNVQnhNUmdlVU40NjNrdGRpQzVjTjJTNzZkWlB2QnRtMVc5OE9vMks0Nk0xdnRaQUM?oc=5",
+   "date": "Sat, 26 Dec 2026 19:11:09 GMT",
+   "vu_le": "2026-12-26T22:20:40.038780+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Faces Rising Risks From Debt and Inflation in 2027 - BeritaJejaring.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WeW55MUpudDRpOU1CY3J1LVdaZ3lkS0xFcmd4bW01ck1FUVRFU1prcTFPX0g4MmtOc2NTNGllX3YyUkZvZlhQSzMwRklXVVBqbDAzVVVSV0F6SVVZc082NlA5aHNWU2kxMXU2ano4OW9SUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 20:47:00 GMT",
+   "vu_le": "2026-12-26T22:20:40.038780+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "M&G Extends Rally to Six Sessions, but Thin Volume Limits Conviction - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVVk4MkZWUHpGeGFVd08yRGZMNkd1cGJUc1FnR2hwVW1aY1NlME83ZnItRnBvUmc0MEMyQS1IUnp1RkFvT0M2OVN5bmtaaTNvb2ZKUjRTbmpCdGhvZ2NuZWk3TGFkdzFyNExxVGpZVk96U3pLYVcyTEdIRnZZRnBnaUtOT0NIcVU3REFXbkM3ZG5BWkdLQlJpMlhQVl9fSkNLZVZLUTk2ZXg?oc=5",
+   "date": "Sat, 26 Dec 2026 20:06:42 GMT",
+   "vu_le": "2026-12-26T22:20:40.038780+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Livret A, LEP, compte à terme : hausse attendue des taux en 2027 - Dosya Haber",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3BqbThpZUpQN0t3Z29DWXljdXRzU3lBMFdrWDljal85RWRDMC0zYU1qVjV2OFItTUJILVlKTEpMWjFfTlFKVkJNeUFfZ1AxQ3p5UGt1RmhiTkM3b2NtSC1RQVVraFM2aXEtTi1oVFBaZDBtU3FXeDJLT1JZR0dkQmhQZ2tUczJ6MEtwMzZ0b3BnbWZpR2VKMGNNZmVacGxMN2t2a053?oc=5",
+   "date": "Sat, 26 Dec 2026 19:16:00 GMT",
+   "vu_le": "2026-12-26T22:20:40.038780+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Figure Technology Solutions (FIGR) Stock Looks Fully Valued on Current Earnings - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWTNIeGxzVW00UVhqVXg4VHdpcEhXRnA4cm5uNkxtMEo4MFduVExrOE9FRGVNWms0bmxfVUswVm1HdW9jczhfN0pCRk5JbHJFSnRXR1AxYTVpTUNOakFZTy1YelVsazVyTjhTNzZyMFAzQmtVUHRjREMzdmFkZUxuTVhJX2JSdGpnaC1ZT2ktQmdfRm1pTlJMdi0xTC1CU3lGSU9ldGRpUkFOQUE5bXJWdHU0MjB0eGZQMndKX25Kb2ZsODBEWFY1UEZwM1BJRVl2YUp1SWZjR3VCbjI5WXJqVHN0WVppdTNDM1dCZEx1V0VrZw?oc=5",
+   "date": "Sat, 26 Dec 2026 22:09:09 GMT",
+   "vu_le": "2026-12-26T22:20:40.038780+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitmax Plans to Sell Its Entire Bitcoin Treasury at a Loss of Just Over 50% - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPczZkQWFPLUI1X2dyUjgtOEZpTzE4UE1QYTJkd0lXVU0td011aS1VVWw1WEl5clhrSzluOURGSDl0THJsSFpXejh2UTJHOGxNZ3dQN19JZDZ5WW00WWt1YUFVRDNESXV0OVp0VTRLUEV0X1BqOUFFUThZeTdkczlKazB6N21Zb0Z2YVBqLVJ2WDVqcGc1Uk9PMkNrN3F1QWxvbi00?oc=5",
+   "date": "Sat, 26 Dec 2026 21:01:43 GMT",
+   "vu_le": "2026-12-26T22:20:40.038780+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "China threatens retaliation over US AI chip export bill | NewsNation Live - Yahoo",
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQzg4bGowZnI1bGtnczM1enU1RWw0ekhGdlRHOGp5MkFJUnRlQnNSaUhCbTgzOEdPZzBBVDR2Q0laOW5PSFZ1TlZCSzRRa0xVQ25BcEJheHFSdVJOVlpQUlpvTFE5Q3hVa0NYaXRxclBWMVBTSVhKS3c0T19abHQtYzgyOW9UZVNvQk83bw?oc=5",
@@ -6382,48 +6424,6 @@
    "titre": "Imperial Brands board open to £30.2 billion takeover proposal from Altria and Japan Tobacco - CEO Magazyn",
    "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51dWM2OUU2SGFaeFJvYmRwVlBrRzBYa0VSWWVBWlIzM1ZhN0x1Rnp0RXo2TGlrQThsOHNrTjFWWHNKT1k3WlRaeUVuZVFzQ2RmU29SdDgzZG9vTXdCV0xIWlhIZFFNYjl2eE1XMzRTaWRVTXBnSXBtaWJOd2Mydw?oc=5",
    "date": "Fri, 25 Dec 2026 22:32:45 GMT",
-   "vu_le": "2026-12-26T08:00:40.594712+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Marblegate Buys 27,467 Barrels of Kentucky Owl Whiskey in Bankruptcy Sale - Vinetur",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVM1OXdJa3NseGFLYVV3UFNwYUhLRDh6aUc0NXhqbDVFLVA3cE05bVNVaFcwVEZjQ1FOTUxUVGU4ekhKV0hyem1qbGxRN0pTMlZxOElDa0RjTV93Y1B0RzFIZGFiYUpoWDFvd243Q1dCS2s5QVlQbnFMa0RoTnJ2RlJ4Ym43Rmp3Z2JVOTJ5dVkxN3JUM3JGNkhMajA5ZktYX3hGRkVIZVVFT3dHUmVtcnRDWkZTTEx0ZlBF0gHAAUFVX3lxTE01cjk1RUhnaXNTeU81VTJnWDQyNnE0ZFpyTXg1TVFtLTVCc1oybGs3SE9mMUpmYU1IU1JfeFM3a1NudFAxTmFVY2NmSndieHZ5X1ZYMzRUZ0JWSHRJWWpFa0tUeUszX21vSklSUllqck9zaW5ZTDVRZTVlNjBGYzBzTHRvSUVSaEE0Z0tKTU1IZEpGUk5BakN1cXdDb1lHZE02SjQybzUyTFBYUUd2Tl9OQzVEYWNVekducmRpZk5Vdw?oc=5",
-   "date": "Fri, 25 Dec 2026 14:44:31 GMT",
-   "vu_le": "2026-12-26T08:00:40.594712+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "China's Huayou is ready to pay $322 million for rare earth assets of Andrada Mining - AKM.RU",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFZNNDRYd180SHJVNkFVemc5WVM4WFpjdk5PZ2pWZk5zZU1sU0hhUFhuWUtZWERKM3Q1ZU5LcmxVR0JqUDBhTVJEYjYxdDFqRWJpQk9QekRVVkdTM1otOV9FeE80dzB6ZUs4azlQX2ZiYngxX0NVNjM0MHFiRWpmVXFYbU5LUXhnOXVZc2RHcVY5N3dXN2pBRkhTT0dvajlFeE9xYTZJSkhJUXFHNmE0aw?oc=5",
-   "date": "Fri, 25 Dec 2026 13:21:01 GMT",
-   "vu_le": "2026-12-26T08:00:40.594712+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Deal for J-10CE Fighter Aircrafts: Wings of Sovereignty - Daily Sun",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13VklDX3ZrRUtYYXplQzJaRVhBd3R4VXMzcWhDckdXbWxEaHR1NkdwRmhic2lkQ2pJcElYZkg4bl9jOG8zYkFyWDQ1T1N4eHl2RHc?oc=5",
-   "date": "Fri, 25 Dec 2026 18:00:00 GMT",
-   "vu_le": "2026-12-26T08:00:40.594712+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Glencore keeps Rio Tinto M&A open in aluminium, critical minerals market - AL Circle",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNay0tdmJTakEzSjJudDV5dzYzY0ZFbWVhMjNaZTJWYzRjVE96bk9ZOVRqVGFmUTAyQUYxMGJqNE0tUENnQnltXzRyVGFzOHA4Tm5aRW80cmpqWnhWTmhZUHI3Z1U5b3h3T21SZ05ObWdkV245bmJLM1NQTllxWGpuaG9CUUVYV2lsaG5EWEViUjVKT2I0OTNKSWJiNzZOcG1qMUxkSnl5ZVh3VVdJ?oc=5",
-   "date": "Fri, 25 Dec 2026 09:45:00 GMT",
-   "vu_le": "2026-12-26T08:00:40.594712+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Imperial Brands proposal gains conditional board support as deadline moves - London Daily News",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGpkc0pUV3laalowSkFBWUh1UmZ5dnh6NFdzM1E5ZXZiU0xmNUV1N3hyakluNWVuMC1MWV9PX2N4ZGFadjZTR09kUThqRTdfYk00NTYxekIzNGxKRVNSYkpBQ2hEa1l6OVNOYjVMTExGUlVJdGloNGNQV1dsSUF4U0NsdVBReFVRa1RaWFEwQ0lWYkFtTHpJU1J1R2xydEd1VWxXdVdvVQ?oc=5",
-   "date": "Fri, 25 Dec 2026 09:19:38 GMT",
-   "vu_le": "2026-12-26T08:00:40.594712+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Credo Technology Group Holding (CRDO) Dropped, So What Is Driving Attention Now? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVjdRU3o5U2hxSWFVWVFmT3FISXFuS1ZWSU1yOUdJRl9mZmFYMjJIUTdWNFJOR1JqRzZ5YklpX01kamhWcWY1N18taWc4dFpJOTdod3NfQVJXLWV3SmxHTlFMX2E5UU0yODFIZnhxV2xET2VKQ1RUUXlHakVEX2F0MlFLTnlWSFNpbnE2cF9PTDMyeHJsTW9ad1FNMDlXaDdBZENwbmxuOVpMdkFiV1M4a3MtMjJOdUtGVFlrNmhzWW8xajd3dGNsUTdJTXV6VnpRczhOLUN4NDJRa2ZkTVEyYlhwRzhQTlMyY1R30gHwAUFVX3lxTFBrU3NfNHVJV0ZKRWsxTkJ3SlBPaXhvZkwyNXEwOWZGa0kzeTJhMVhJMWFqTUo4aDhiYTNpSkdsNzNQajNaNVJ5Z1V4ZHlqNlFJSUZhZTBNNllyVXoyQmFUQkZSb18taUtHc3A0MkZDLXhHVFFpUG51LU9KaVFEMjI4a0UyTDRNZ2REU0gzcDZzZ2NFNDVJR0tRdDRFNXNtb1RDcHdpNWRROTRWM0Qtalc0Rm1GNWZIQVNCTXVuZWZKT1dGSUl4VElFWUxfM0pOYVJFTkZic09KdThSZWVNZlgtN3ZKQkNKcHJHdWR6YU5vQg?oc=5",
-   "date": "Sat, 26 Dec 2026 01:08:03 GMT",
    "vu_le": "2026-12-26T08:00:40.594712+00:00"
   }
  ],
