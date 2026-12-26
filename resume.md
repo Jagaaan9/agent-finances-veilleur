@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46116.23 EUR, jour -1.06 %, mois -16.28 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46147.35 EUR, jour -0.99 %, mois -16.22 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -458,3 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - Yahoo Finance
 - [Anthropic] Artificial Intelligence, Real Consequences - MillenniumPost
 - [Intelligence artificielle] Bayer's CEO on AI: Empowering people, accelerating discovery - Reuters
+
+Sources indisponibles ce passage : 14 (exemple : actu Anthropic: HTTP Error 503: Service Unavailable)

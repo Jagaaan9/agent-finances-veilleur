@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T20:20:39.706044+00:00",
+ "mis_a_jour": "2026-12-26T20:30:51.546146+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46116.23,
+   "prix": 46147.35,
    "devise": "EUR",
-   "jour_pct": -1.06,
-   "mois_pct": -16.28,
-   "volume": 53.02524874,
+   "jour_pct": -0.99,
+   "mois_pct": -16.22,
+   "volume": 53.06246071,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -6427,5 +6427,20 @@
    "vu_le": "2026-12-26T06:30:40.776672+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 503: Service Unavailable",
+  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
+  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
+  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
+  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
+  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
+  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
+  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
+  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
+  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
+  "actu Pays émergents: HTTP Error 503: Service Unavailable",
+  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
+  "actu Crypto: HTTP Error 503: Service Unavailable"
+ ]
 }
