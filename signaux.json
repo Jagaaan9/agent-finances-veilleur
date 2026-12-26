@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T08:20:44.091291+00:00",
+ "mis_a_jour": "2026-12-26T08:30:40.055484+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45997.03,
+   "prix": 45912.11,
    "devise": "EUR",
-   "jour_pct": -1.32,
-   "mois_pct": -16.5,
-   "volume": 29.26348539,
+   "jour_pct": -1.5,
+   "mois_pct": -16.65,
+   "volume": 29.63028718,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -3626,6 +3626,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
+   "date": "Sat, 26 Dec 2026 07:04:47 GMT",
+   "vu_le": "2026-12-26T08:30:40.055484+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Guangdong Ties New Degrees to Shortage Fields - CASRAI",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa285VHZuTDZBdWt2eHdfQXVSV0hDYVlURkZYRHd5c2J2VHZWT20yUUxRTUV0UWNhLWwzekFFYmdTdDBOM3RsRTR5a0RRT3NpSTA0NlV2eUtmZko4UW8xZEVZTUhlMC02bUJqVTR3UWtVQWlPR0FlR3ptbWpKVGhlRkdDQ21hbWRZZVBfVTFR?oc=5",
+   "date": "Sat, 26 Dec 2026 03:07:16 GMT",
+   "vu_le": "2026-12-26T08:30:40.055484+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Harbor Emerging Markets Select ETF Q3 2026 Commentary (EMES) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQemp1d1hKanA4QUVsZWd2dzRTd016UUtiUjFrNWRjNF8zN3RMYjJJYXBqVU5tLXp0VU16SW42QVpmNVp0QzdEY0RQd1NVMlB1MmlYc0FNbzd3VkljNjR5YkhDbmpTUjJPVlQzUS1yU0xHY25uMWMxZW1QYllZZnY4VU9IUzNSZWg5NExfazdySjBNclFFZWtxdlJxTUxRR2xqUFdBU3V1TU4yMmJBcEpad1BJdUNJSnJvbUFWSl9TbHc?oc=5",
+   "date": "Fri, 25 Dec 2026 15:50:00 GMT",
+   "vu_le": "2026-12-26T08:30:40.055484+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Did Earnings Beat Just Shift Autodesk (ADSK) Investment Narrative? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUlpKcnhva2JOV0JHWFMtZ05lWkEwRS1qdjNuWDA1V0FJcUV4TWtpTnBrNTRSTG1neHNlZV8xVExoN1RxbEltWmZFRmpIeUNoRmtfUWtxUnhhZHpjaDNPMUx1cXY3Nl9SS3UwczZzUVNEcWlYWHlTR0d4cjJHZkp3aUM5MVVQMXBMaDR4QU12WV9wZ3N2T1lxWHlVMVA2clBCNWxQQ25KX1gzWEJQUkJHNEhHNXJaalNlaVRtYmE3YmFsU3A0OUHSAcsBQVVfeXFMTU84dkstTndneTRvelV6bmNVTkhnVkdMQ0h0ZHltRFBOam82RGRvc3pxQTBFUnloV3hIT2Y5VllpTGxQU0ZONUhhTGoxOVdYZ01qUy1taUhFQVJNeUdOc1RuSVJWS3ptdTM1VWg5cWVGSHY4SVRnRmkxWGxKaTk3WEs2MFl6dVdudjctV3p1bUVtc09TWnI2aUUxcWFBaUlLZllyeVpKNXAyQm1aOWthMjVQZXpLOVhobWpuamFEYzhTOHlSNFlZc0JsNUE?oc=5",
+   "date": "Sat, 26 Dec 2026 08:11:44 GMT",
+   "vu_le": "2026-12-26T08:30:40.055484+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Learn Why The Bull Case For Century Aluminum Stock Could Change Following Tariff Policy Debate - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSV9LNDJBd28wUkIydXNmMmJoWUNOdE9OU3hwQ0VCcUxDSkxSNjI4T2Z2dnhjZEN1NWY0bnJnVHh5bzhVWlpJcTZLNTBRSHdiSVloX3J4bjNJcFJReTJfMVo0NU1ER3N0OU82Y3Ffd2ZFaDZzdG9VYnp0YzRYTHl1QmFnenV1RGVHLVc1Y0JsY1ZWcTNYeUY3M2l3cndxUk5YTU5NeGQ0WnZjUkVHQnozLWk2N2dlT0hOTVVFYVpoWjhkY1ZzZjI5X09CbnVzTGdLMWfSAdcBQVVfeXFMT2JwRTBXRkIwaXdoWmNRMnhRUWJnd240SWtPQTdUZEV2U09Qa1BCY3oybHhQNk1kN0ZEdlUwYlJ1eUttRGR6UmhsUnlEZVJnNXNXZ3RuUGJ3TUxrdWQwRkVnT3ZfYzAxTnN4MHRyMkFib3VNU3ZfbDZrQWtLMF9lVXI1cFV5VjYxaEEyR195eXgtRkxJMERFNFplTmJLRzdzUDNublhaWnJfcDRxdWp5OWVsbnVxaFN2aGtFaWJpWlplX2YtaklLMVR1MGFLYjRyR1ZXVXRQVWs?oc=5",
+   "date": "Sat, 26 Dec 2026 02:10:54 GMT",
+   "vu_le": "2026-12-26T08:30:40.055484+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Can A Santa Claus Rally Lift Wall Street’s 2026 Returns? - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQjVhQnpKMW5KdGtwMkRZbTZQVTVoQ2JIVHFDLU16cl9GaWhNVFhOTXo0bkRobm1ybndsZHNhVXBBMURNdU84TWxIQm92YWZBVVo1OGhlNmZVeWNzVUFEZVhqYVlBTG1PRnk1dFFXcU1NalNYMVZMa29qY01CTlE5YUNxSU9qclB0aUhHcnFkcmgyWUtDakF6cTB1cE9ObUxQMlIyZ3ZfWFRCc0ctREc4U0ZqblkzMUQtNHFKMzQxZnFfMlg0QVlGVndoblI2alFVVmd5Qg?oc=5",
+   "date": "Fri, 25 Dec 2026 15:31:27 GMT",
+   "vu_le": "2026-12-26T08:30:40.055484+00:00"
+  },
   {
    "sujet": "Défense, énergie, matières premières",
    "titre": "Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch - Yahoo Finance",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbU8waEQybGh0YTNNMnd4d0dQeVU5NFgzSFVZc21KOE85NnJYcFBzSndnWUdYOFFkS1d2N1I3ZVN1MnFqREVlSUpuTGg0QV9XeGg0UE04NjFPQ3ZXNzlNcVU1dTBpSzBfck42WG9YZDFPa1FoZVdtbkhGXzFYb3JUVGpkNEJpdm5JQVF4V1IySU9IM2FYblEyeHNScDRtY0hzXzB6SXY0MlNUdTNNaUI4Mk12VzktenNzZXA2T1VuZlBMd2lINHNLdVFkN1hxRFNIX0xOS0lISkk0a055b3E5WEl2WQ?oc=5",
    "date": "Thu, 24 Dec 2026 18:03:19 GMT",
    "vu_le": "2026-12-25T17:40:39.336936+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "With 72 deals, EY becomes India’s busiest M&A advisor - The Financial Express",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWHBwTWpaNmh1TVVLbnltU1I5UVF6SEJDeTQ1T1M5dlJCWW5jM0g2S1ZZYzQyZXg3bkRUd1Z6aWVRUk5nLXhsMVByQWw0bEY2MUc3S3p6WDJFY29yUnZMV0NMMEhPU214bEY5eFJyV0tBcVZOWlpsNHRUWmNsZHJmckY1TjFGeTE2am56Y0V3QmRacXlQM1B4M3hSQm96aDRZT0lsVUR6ONIBrgFBVV95cUxQUGtzRko3X3ZCNlZvSi1SeXlFdk9memZSQWdSemJ3SHhfckRZMUhSZlZIS0tBRlM3cjJhbkp6OVFBMl9yaU5iNkltX0FYWnROUFRoemU3N0tnS3RrWUN5QnlMRjRNa3FuMmV1LUM4b3hiVFNxRjNMWmE0UjhaLTljNldEek1PSmdUeFhteDdDZ2tjbmU3SDVOdkdZejlTTHQ3WVNKaWFTZlFJNkFpYlE?oc=5",
-   "date": "Fri, 25 Dec 2026 01:32:20 GMT",
-   "vu_le": "2026-12-25T17:40:39.336936+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin Price Prediction: How High Could DOGE Go in 2027? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNajhwdFM2eTlROGd5NXV2b2JJTk5fNVhPVzBDUWpPVjBsTGVoTkt3OUZNTDd0R2V2TFFkVkhfVTEtVG5wMHdZamktN3JMX3A4emdyRERNQ3NsMEt5Qy1yNXZtelM3RDF6Ml9uc0k0alJOZmpfeFMwUFdwQTg0MmQ1RDR5Z0VMNUpzWFVHclRMZENoejMwU1IxdXhOU0ROay1EZzRHVldQYzdCQTVwbk1zU0tidVk4Tkd3U1E0Nk1nMFk3cy1XX0YyTXk5STJ6bE01alZCeURHXzVna1kwQ1h5WnY4RC0?oc=5",
-   "date": "Fri, 25 Dec 2026 16:37:00 GMT",
-   "vu_le": "2026-12-25T17:40:39.336936+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Top Defense Stocks To Consider - December 25th - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNXzQzTzZCZm1id0JwdkRLRmtfSkJzckJBUEc5Q2E2b0ZhV3RBa2ZUMlJZWm1VYVZURF9GTDlSMFJ1cWNodTZiYVY4RkhCT3pMU2o2dGRrVThoaFRmQi1oWEItd3lRb0RfNG9vRm8xc0J2NVZ5QlpkSmhNNDFISnQ2M1EwVlNyNHFzdmZyM0t3Q09vQjQ2Nm9GaEU3ODNqM0Jla0JFMXBR?oc=5",
-   "date": "Fri, 25 Dec 2026 17:24:49 GMT",
-   "vu_le": "2026-12-25T17:30:41.295767+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Does GH Research (GHRS) Have the Potential to Rally 123.11% as Wall Street Analysts Expect? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU0tIMnVsWVc4UXE0THB5anhjV0FqU1gxajU4eFZsV1R2VzMzbXRzeDJQVnhmQzBGZDNKajVfWjAwX3JkdkQ1Ny1JUk5tNmhFbzluZnhqVjhlaXMwOUFyN0JleFR6UGh5dXVCTlVOTFFtLW9pYXJBQko5VjNsR3Q0OXFDeHAtQ19OYW51d0RnYnNuX1Zkc2FpTXdOSWM?oc=5",
-   "date": "Fri, 25 Dec 2026 13:55:02 GMT",
-   "vu_le": "2026-12-25T17:20:40.127389+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Trump : une loi américaine menace les appellations européennes protégées - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMEtER1A0OGdjTlRfWDdCX0dqSFVzQ3F6QWZiUWFvOVl1T21GLWlJUVdqU3UzVDlyUnlraFJPZWNyT3hXTkd2WXBLVEZ4dUthSlpXbmNyNGxGZVFTZVJ3eENmalZ4cWV1Q21rTkdWRHVDRS1kLXk2azVDcHFKdkxvSGhOemV1cEw1LV9qQUdWcFlSTlk5RDJpa0Fmd1RNX3BwVnRSX1pCYXpOcHA3QmVDMnlGM0VsQTdSQTU0c01wTnVheEd1Z1U3Y3dlX3VLY2M0OWtPcVlsNklpU1phNmc?oc=5",
-   "date": "Fri, 25 Dec 2026 05:30:00 GMT",
-   "vu_le": "2026-12-25T17:20:40.127389+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Tickets restaurant : supermarchés, nouveaux plafonds et changements en 2027 - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeDhjU2k4SldQdXBrYVd3cmZXVThFUnU1eHFUaW1jdko2eWM5MFYzZ1l3bVphc1N1enl0WTFrelZhN0l3Q09SVDlSbTVHY1pTbkxtSkpMMHE1cldBRmxNUkVTZk0yVjRfTEY3OEFCekwxeTBkSUhDS3MyVkw1UFJTLWdHdVZ6R1JQNEM2NkNMTktpRGJXSThTR0ZQRUlSU1UzeGpvY3N5RU1pam5lNWItcHQ5WVU3dkwyRm1ESngwc0VPcFBBWk5KaTNpLWNMSkNFRnQ5dDZFbElNLVFKaHE0aXpNcXVnLWdUZVZtNmdoRQ?oc=5",
-   "date": "Fri, 25 Dec 2026 05:00:00 GMT",
-   "vu_le": "2026-12-25T17:20:40.127389+00:00"
   }
  ],
  "erreurs": []
