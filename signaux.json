@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T00:50:38.333199+00:00",
+ "mis_a_jour": "2026-12-26T01:00:46.988405+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46742.16,
+   "prix": 46652.89,
    "devise": "EUR",
-   "jour_pct": 0.28,
-   "mois_pct": -15.14,
-   "volume": 0.81746885,
-   "volume_relatif": 0.0,
+   "jour_pct": 0.09,
+   "mois_pct": -15.31,
+   "volume": 1.05285417,
+   "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
+   "date": "Fri, 25 Dec 2026 23:21:53 GMT",
+   "vu_le": "2026-12-26T01:00:46.988405+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Invesco Global Real Estate Income Fund Q3 2026 Commentary (ASRAX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXVoQU9RWnNBWWtwTGNFaHZISmdHYW0yUnRXYTFTUEtwQXU2eGdmOEtxQjA3MWV2OF9LNUF1WUxXMXdyVzdPUFR0WnUwS1hCQ0U3RXdGZGtnTEpVd3lxMnNaMy1JbEczQmJpMFNjZ3ZjbU0xOFVBN3RfanlsUlZITERJRi0tLVhkMTJQYUhtNVFIeENTb1hOUk9PaFZuZlh0X3ZTamNWVDhibVFNTVQtRzNkeFY5VzZj?oc=5",
+   "date": "Fri, 25 Dec 2026 03:45:00 GMT",
+   "vu_le": "2026-12-26T01:00:46.988405+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Colorado's Toby Anene Earns Extra Opportunity to Boost Stock Before 2027 NFL Draft - Sports Illustrated",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb2VDQ3FjNXV1QzhSaHdqd1NWWGNlcEFkN0xmZHVvX1hsZEFUenl2S3oyb01ENVV1bFdWU1RxSmJ0elpESUVmOE10eDJzXzgxQUROSGVya1pMWjV2aWFnRm5NWWNuVFRDOFd3UWdNS0txOTRXbFFpV1BsMHpJVVNEZjJNc203ckdKNUVseGpXWmw0RjUxc3FpaHBtcHI2WWxqWVVhdWxRMkRCNTdwbHR5dFNWTDFVMVRoZVQwQXdsRFF4NFJWam5rSmJ4SUc?oc=5",
+   "date": "Fri, 25 Dec 2026 18:30:00 GMT",
+   "vu_le": "2026-12-26T01:00:46.988405+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Ondas (ONDS) Stock Rockets Higher in a Christmas Rally - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ2R5dWQzNExuNnYyTXFUdzlnMG95aXJfbzNOVklQSDlQQ1Z0aENKd3V2aGw0bFBQenVwSjQyVFVuUWhfVFhwYk5xS2tVZzY0M0lxU2E3THZpYjVuaUNlOWo5VzNZcGZGeW43MXk2LV9aZ2d6MUd1aHdxVlJibWp5LXpsTnNYVS1TV0xvZjdIVTZyaVBIdXplY0pGN0g?oc=5",
+   "date": "Fri, 25 Dec 2026 11:47:08 GMT",
+   "vu_le": "2026-12-26T01:00:46.988405+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "MDA Space Ltd. (MDA) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SbzhfdnEza01qbV9OTGYwZzhjaHZZTTJuVDdzU09mcEZCbnF3bHRDcS05M2FYNFlvNVp0ZXp4cjJHYVRDc1JNOGhhY1BFSDJx?oc=5",
+   "date": "Fri, 25 Dec 2026 09:56:34 GMT",
+   "vu_le": "2026-12-26T01:00:46.988405+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Why Is Anthropic Stock Up 14% in Two Days? What Claude Opus 5.6 Costs to Run - MEXC",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbTRlaURtdlJKQTR1bkVHWWphT1pyYlhGckctb2lVVG1wWGdPZkN6MHRhSFlNU0VUdnRTSWp2cDBiN1VOVVhVMzNOSGp6dWlHM1gzdTc4bGZJRlJQYU5QT1d1NG5TekJIV0dyZjlQTE5CZW9TbzR5am5GbHhtb3VsQ0ltaW9yd3laTDNlNmgwcUxqWXgtcFRlaUVmQUdXLTRXVWc5Q3JSRVlqUmFrUk1pOVo5dm5kQnRtSTNjblRHbUFvOGNUM0JlWUtqdnZJaVl0SlNDb3E5dEV5QU9kLWhES29uWVFtcWEtcG92bFdQNC1aN1JfOGh6Ql9tZkpfamRJemtJUGJieVRYVnlGOTUwQy1leE9vdFNIWU1RQw?oc=5",
    "date": "Fri, 25 Dec 2026 12:37:27 GMT",
    "vu_le": "2026-12-25T13:00:40.234278+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Huayou Cobalt in $322 Million Talks to Acquire Andrada Mining, Bolstering African Critical Minerals Position - NAI500",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdGlUVTdZcElHZGdpcUduelpSRFdqaTNDQVpCa1VmUWM4VzNYOF9NYzV2ai1Fb2ZSdVV0cFlLZ0o2bVlVRno0MklBMVkwX3FtUk1vMngydnlWc0xITk52R2Q5ajhBNjJvM2lyajF1Mm5SMXdTSnVVWDFQMEIweGpqQmdVRnJPV2Z4bVpLLWVwdTJ4Wm5RWmVGNEFqY1FhRDUxdEJjUm1zR2VGb2ZQMkgwb0NQeW10MWdoZjhNWUVJVVlJUlhWaWlTMjM4V3RDRDJna3RLSk13?oc=5",
-   "date": "Fri, 25 Dec 2026 00:06:46 GMT",
-   "vu_le": "2026-12-25T13:00:40.234278+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "STI Index (^STI) charts, data and news - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2RVVLTWwwbXljUFZNNGZEZlhya3NDbXp1YmFyaUNrNW42VDV5WjEzcE0weWVGdDZ2NkVfTGFLVTQxR3lERlRmeG9ENnNLU0JRUUowdg?oc=5",
-   "date": "Fri, 25 Dec 2026 10:03:31 GMT",
-   "vu_le": "2026-12-25T12:50:53.388443+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Stocks Rise After U.S., China Extend Trade Truce - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
-   "date": "Thu, 24 Dec 2026 20:16:44 GMT",
-   "vu_le": "2026-12-25T12:50:53.388443+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZmg5S3dFMHl0ZDhqdnVCUGs4LXk2M1l3c0lkZzJqREdNa0RxbzhPc19FbFVISTRZQnEwRDlNRlUwTjN2NHoyeVFORjl6dWlNSVIwVWZOSkp6VnhfdVhoUnZiQ290ZUNQcGxtRHA3VXpOY2ZTQmI5SFN6Sm00U2YzUDF2M2NQcG1LbVNWWGVMUlJONFQ1bmg2ZWxEYkpHeGtxUjlYdmJtc2syZWRBRUV2OWo5ZjRENGp5?oc=5",
-   "date": "Fri, 25 Dec 2026 12:44:01 GMT",
-   "vu_le": "2026-12-25T12:50:53.388443+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa2pqOVlkSFJ2cjMxaG84VDFITGhUcTFXaHUxeUlKYUZEbmFMZG5WaXJJV1g2ZUVScFQ1WVRtVWR3YkZRazlKckRKQ01IMmVTQmhBcm9UOW1kRVc1Q2RoeWJfSEdDbDdJaldGbk82SU5pamd2WTFSc2RXZWtJTmkwd3lrX0pITmRBRjByT3owR18?oc=5",
-   "date": "Fri, 25 Dec 2026 12:07:16 GMT",
-   "vu_le": "2026-12-25T12:50:53.388443+00:00"
   }
  ],
  "erreurs": []

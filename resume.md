@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46742.16 EUR, jour 0.28 %, mois -15.14 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46652.89 EUR, jour 0.09 %, mois -15.31 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris - Boursorama
+- [Pays émergents] Invesco Global Real Estate Income Fund Q3 2026 Commentary (ASRAX) - Seeking Alpha
+- [Défense, énergie, matières premières] Colorado's Toby Anene Earns Extra Opportunity to Boost Stock Before 2027 NFL Draft - Sports Illustrated
+- [Défense, énergie, matières premières] Ondas (ONDS) Stock Rockets Higher in a Christmas Rally - Yahoo Finance
+- [Défense, énergie, matières premières] MDA Space Ltd. (MDA) stock price, news, quote and history - Yahoo Finance UK
 - [Anthropic] Why Is Anthropic Stock Up 14% in Two Days? What Claude Opus 5.6 Costs to Run - MEXC
 - [Anthropic] Music Publishers' Related Anthropic Suits Charge Ahead Into 2027 - Digital Music News
 - [Banques centrales et taux] Les prix de l'or et de l'argent reçoivent des prévisions inattendues en 2027 - Laodong.vn
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack - The Block
 - [Crypto] SOL price on Dec 25, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Rachats et fusions] Ares agrees $11-a-unit XPLR acquisition and wider recapitalisation - London Daily News
-- [Pays émergents] Climate in 2026: Falling emissions, clean energy growth and legal victories offer hope - Moneycontrol.com
-- [Pays émergents] Think Emerging Markets Is Just Asia? Think Again - Seeking Alpha
-- [Crypto] Two Market Experts Look Beyond AI Winners for 2027 Stock Picks - BeInCrypto
-- [Marchés mondiaux] Asian stocks mostly decline as AI shares fall following a retreat on Wall Street - 朝日新聞
