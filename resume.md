@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45837.41 EUR, jour -1.66 %, mois -16.79 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45861.31 EUR, jour -1.61 %, mois -16.74 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus - Stocktwits
+- [Crypto] Bitcoin market value surpasses $1 trillion amid holiday rally - Qazinform
+- [Crypto] HYPE price on Dec 26, 2026 at 5am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Wall Street analysts split on Anthropic stock after nearly 80% post-IPO run - Crypto Briefing
 - [Anthropic] Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - The Motley Fool
 - [Intelligence artificielle] Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Yahoo Finance
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - Nasdaq
 - [Petites valeurs en croissance] Freeport McMoRan (FCX) Stock Looks Reasonable Following Its 31% Five Year Run - Simply Wall St
 - [Crypto] XRP price at Dec 26, 2026 at 1am EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] China Stocks Reverse Rally as Major Indexes Fall Friday - cwibc.co.id
-- [Bourse de Paris et Europe] PEA ou compte-titres : ce qu'il faut savoir avant d'investir votre premier euro - MoneyVox
-- [Banques centrales et taux] Grâce aux anticipations d'une hausse des taux d'intérêt de la Fed, le dollar américain s'est considérablement renforcé cette année. - Vietnam.vn

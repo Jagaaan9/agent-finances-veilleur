@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T10:40:39.975055+00:00",
+ "mis_a_jour": "2026-12-26T10:50:39.932771+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45837.41,
+   "prix": 45861.31,
    "devise": "EUR",
-   "jour_pct": -1.66,
-   "mois_pct": -16.79,
-   "volume": 34.2448958,
-   "volume_relatif": 0.18,
+   "jour_pct": -1.61,
+   "mois_pct": -16.74,
+   "volume": 35.08581824,
+   "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQelkzbmFCR29XUThDdkJTdGlCS2s4dzdod0xGcXhfRFI0TUxUcllPdkRnNmg5cnp1RmdsTW8xeVAzT2tSS3FQbU5IQkstNmVWdzZnT3N3akRObE03UzdHdTNnWjdjVXRyMlB4el9teE54NVNHNzJpNTdNOW5fMHVCLUlQZUZmSGJmNHBHeWhWWTlzRlRqcTdBekdJZVRIdDE1OWRhc2FTS2M1aDM4bW16Qmp2QUZmUlVqRGR4QXlPMUNtdHhIeTgzNWJjVW1nUm5oSkVuSkFkT2NRZWp1eVNhRkFlZ19pejdKVDd2clR6bGY3UnFXVW52VE9SckRDSnBMbDluVDJhMmJFcWswLWZ3UlljTk5zZnJ6?oc=5",
+   "date": "Fri, 25 Dec 2026 14:13:03 GMT",
+   "vu_le": "2026-12-26T10:50:39.932771+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin market value surpasses $1 trillion amid holiday rally - Qazinform",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ1FNM21lOHFWM2psSno3eXgzWHBMOGlyTDVidlljbDJNeGJWS1p1Y3pZY2cyc0NDUlBFYnEtQ0haNGpMVlJFejl5NldwTzdSTFNhYkE1RnBfdldsRlhVdjAyd0lsX24yMVFYcHp5MTREMjc5V3VRcmp5TWZfTXdrbHBTV1V4bGhpa1ljTENYbHNDal9GVi16aVZB0gGaAUFVX3lxTE5xZFVPRzlXc1R4V2JaQnVycGVlbGpYRXZQM01oblR5dFF3WFIyX3pVMUVXVEJza01KSWczSUF1QUpnYmlGMWlpclhKWlhXcUFwUUpmemx0MEpWMGc3aGJJYU9NT1UxWkQ2NHdRQk5wdkkxUFp3QWdZcF8zZ3FOaUxBVE9helVYU09VQTN3XzlWRjM4M3NNSlZKcEE?oc=5",
+   "date": "Sat, 26 Dec 2026 10:44:33 GMT",
+   "vu_le": "2026-12-26T10:50:39.932771+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 26, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZG1jeno0SlJCNXdnWURmZm1XbkNuSTh0c1FSU2VyTExjSWdfLXlVQjVuR0JzVlllTE9rbWdGU1dyMWZWOVBHZ3pjSjJicl9IVndpNVZBQzNnRzRIVGJ2X3FqbTFWQWFwUWNtcFFVb2g0NkNNNU5qM0NoY0tKd1hVTjZMY093VnQyN2xGN1I5LXFmQzdwNnpZWW5TYTQtOFI1RUNFSGVNWF84X3drZFRr?oc=5",
+   "date": "Sat, 26 Dec 2026 09:17:09 GMT",
+   "vu_le": "2026-12-26T10:50:39.932771+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Wall Street analysts split on Anthropic stock after nearly 80% post-IPO run - Crypto Briefing",
@@ -6403,27 +6424,6 @@
    "titre": "Asian stocks mostly decline as AI shares fall following a retreat on Wall Street - 朝日新聞",
    "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zRUd0M2ltVTJUdS1mNFRLR3NBUzNDRzZqbzBpZ21UeTNoTVI0VVFmeUpMV2R5dmZYUE9EMEV6eVBhcFU4Wk5RX3dyN1g4c3YyNkNCTUNUeW9zNURzaXc?oc=5",
    "date": "Fri, 25 Dec 2026 08:16:23 GMT",
-   "vu_le": "2026-12-25T18:50:42.672474+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US markets today: USA Rare Earth to MP Materials—why rare earth stocks are rising amid Santa rally? Explained - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMW5jYWQ4VjdOOExBT1VpZTA5VXhqanVfZEMyN1lUaEhOanVVRWRFVjNRYUNLTEIyQXlWd1FVQWgxR3JRNi1TYk5uYzBZdDdWNFl5Yllqazk2eDlkMXpQaExTNDNBVXRRVFVJLUIzUUZfOWNLZEROc1gtZ2J0TkN0MjNNM3doYkM4RVpiekxoZDVPYmRQa3I2b0l0TTVRUjNBeXJpMmRSY3dsby1LRG9pOW50b1JHR1F1eWZ0SlhfUE9PYXJ6b3VWMDlfYjNWUEx2UHp4cWlLWWxKVDB3V2NRMW5pR1duLUdhb2t4cTFYanQxVXFhQUVLeHBFUVhoZ1Z3VUN5cXpRZ1HSAY4CQVVfeXFMTlNJRWlpREVTZ0pTYkc5RGFWd0hrcWFFZG1qandjRUprR2ZMc1k0eUd0azBEU3BJX0dJVnVtcGFJLWZYVUY3cnlyOU1tdkwyZXM1OGs5N0VEMEhjQ0tNQ3ZQWlhYS2YwaVBEQXJTVXp3eDRhV09LR29aai1tT05hNi1nbHR2d1NQam5oQUNKQ2tRWmhJaW9rY3RHQklRQWJtc05jbDlXVWdJQVhQb09pUkVNSUVIb1I0R3RVM2l5QlhvXzNndWhUV3E1T1VfZHI0TWk3a3U5cm0yVE1na1gyWWMycFk4Z1dEbUdlWU5WWVNIZE1NYUpZTXRWUk1Zd3ZQNEwzNGdtcm96MWcwbGlR?oc=5",
-   "date": "Fri, 25 Dec 2026 02:51:53 GMT",
-   "vu_le": "2026-12-25T18:50:42.672474+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street rises on Santa rally hopes; Anthropic closes at record high - 헤럴드경제",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SNlpZUFN4Ri1hVjhWZ2xsMW1zUG1MQUp4SGlIYjdrQklEbl9nMy1iWGU5UmhCZlJNNlhfc3Fid2M4RXNVaFJsdGhaQXBWSGxPbG5aQ3QzZw?oc=5",
-   "date": "Thu, 24 Dec 2026 23:17:51 GMT",
-   "vu_le": "2026-12-25T18:50:42.672474+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street rises ahead of Christmas, tech stocks support index rally - IDNFinancials",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU3dIVkJYdWNobzlMMTRhbktEcmxDdWRsWWJfRElIZnUzODNYOURWYUFudkFVX2xGQlk5OWtoeVBlaVdScUNKYW5kcWswQXhydDhIRkZmc0RkZWZNRmlZWm5qeFBscS1MR01TQk5JUzZKcGZzdVNMTU9uR0dBd3lsRm93M2NXMURVMXlPa3ZXN1F0a09lNllxVFBfVjRWX1h5M09oWHZjekp3NWhBbHc?oc=5",
-   "date": "Fri, 25 Dec 2026 03:40:00 GMT",
    "vu_le": "2026-12-25T18:50:42.672474+00:00"
   }
  ],
