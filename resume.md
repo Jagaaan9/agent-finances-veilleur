@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46102.72 EUR, jour -1.09 %, mois -16.31 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46116.02 EUR, jour -1.06 %, mois -16.28 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,18 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Where Will Anthropic Stock Be in 5 Years? - Yahoo Finance
+- [Chine et Asie] Asia stocks edge higher as Trump casts doubts on sweeping chip curbs - DD News
+- [Rachats et fusions] Zscaler Stock Trades $5 Below CrowdStrike’s Offer. Free Money or a Trap? - Yahoo Finance
+- [Rachats et fusions] Zscaler Stock Trades $5 Below CrowdStrike’s Offer. Free Money or a Trap? - 24/7 Wall St.
+- [Rachats et fusions] Navigating AI M&A Transactions In Today’s Rapidly Evolving M&A Landscape - Legal 500
+- [Rachats et fusions] Kenrik Industries Limited open offer receives no tenders - Multibagg AI
+- [Rachats et fusions] Technojet Consultants Limited backs Rs 48 per-share offer - Multibagg AI
+- [Rachats et fusions] Oseaspre Consultants Limited Open Offer Found Fair at Rs 48 - Multibagg AI
+- [Rachats et fusions] Oseaspre Consultants Limited independent directors back Rs 48 offer - Multibagg AI
+- [Rachats et fusions] Altria Group stock: Altria sets GBP 40 final Imperial offer - AD HOC NEWS
+- [Pays émergents] Indonesia’s Danantara puts 0.5% toll on coal, palm oil and ferroalloy exports - IntelliNews
+- [Crypto] XRP Price Prediction for January 2027 - 24/7 Wall St.
 - [Crypto] Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It? - Yahoo Finance
 - [Chine et Asie] Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right - TIKR.com
 - [Anthropic] 19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - 24/7 Wall St.
@@ -446,15 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Voya MidCap Opportunities Fund Q3 2026 Commentary (NMCIX) - Seeking Alpha
 - [Petites valeurs en croissance] POET Technologies Stock Could Still Surge in 2026, but the Bar for a Breakout Is Higher Now - TradingKey
 - [Petites valeurs en croissance] 3 Fidelity ETFs We Love for 2027 - The Globe and Mail
-- [Petites valeurs en croissance] META_TITLE_QUOTE - Yahoo Finance
-- [Crypto] Crypto Market Cap Falls To $1.78trn As BTC, ETH, XRP Pull Back - MarketForces Africa
-- [Marchés mondiaux] Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus - Stocktwits
-- [Crypto] Bitcoin market value surpasses $1 trillion amid holiday rally - Qazinform
-- [Crypto] HYPE price on Dec 26, 2026 at 5am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Wall Street analysts split on Anthropic stock after nearly 80% post-IPO run - Crypto Briefing
-- [Anthropic] Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - The Motley Fool
-- [Intelligence artificielle] Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Yahoo Finance
-- [Crypto] Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming? - Yahoo Finance
-- [Anthropic] Anthropic, PBC (ANT) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Chine et Asie] Options Monk Morning Brief｜China reiterates liquidity support; chip-export tensions persist; Christmas market closure - Moomoo
-- [Intelligence artificielle] ‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA - Yahoo Finance

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T15:50:39.672997+00:00",
+ "mis_a_jour": "2026-12-26T16:00:40.697836+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46102.72,
+   "prix": 46116.02,
    "devise": "EUR",
-   "jour_pct": -1.09,
-   "mois_pct": -16.31,
-   "volume": 44.82107229,
+   "jour_pct": -1.06,
+   "mois_pct": -16.28,
+   "volume": 44.84216905,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,90 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Where Will Anthropic Stock Be in 5 Years? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1Zybi1oaVR1ZUR1ZFhCMVhCUWVwSHBURkZFdF9UQUFvNnNwX2VTb0xieUFteGh5TUZJSnpaSlpGckRwcXFXNG5xZXlCSEZSNy0yYVJCQlVxSDYwZUNmMWpsTzExVFB2OW0xdHRNUWtCTzdXRm1KRUpHNERhYWw3Uy1tSW05WEpWTHhuYmUzeTluekU2a3E5cjZ3?oc=5",
+   "date": "Sat, 26 Dec 2026 09:39:01 GMT",
+   "vu_le": "2026-12-26T16:00:40.697836+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asia stocks edge higher as Trump casts doubts on sweeping chip curbs - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTVYdW9YNmpMUDE3RDJfdWZBTEt0Um5fSE1ScUw2OUExVFItdkl4ckplTVU0MmxHTnk0dlBleGM3UmI5R0RjNUFhN3Izc09odm9MN0JCUW9MSWFfVF9kZEdJdGptNzBPVDJvS1F3akpRZXB5TzJLZEZ4QWJWOXQ2cmpTYXBTRXJiMVpvS3VBU0s2Y2lGeXR6Z0xn?oc=5",
+   "date": "Sat, 26 Dec 2026 14:53:44 GMT",
+   "vu_le": "2026-12-26T16:00:40.697836+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Zscaler Stock Trades $5 Below CrowdStrike’s Offer. Free Money or a Trap? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMFpQU2x1bDVHLTYwVERvOWp5alhaM0ZWNHZtV3huczRydHZqLS1KSk5xb3JSUkFIb1ZlOUJob0tRRW1UOGFpNER4U044TWFlbDZtOVd1SmVVLWs2ZWxCVkliRmhHSWZWZ2ZXQnFWVEdqQWNINDNTRDlWMEFxOFZfUEd0R01pY256U0YteVNQSmdMVmtyckRraQ?oc=5",
+   "date": "Sat, 26 Dec 2026 14:07:44 GMT",
+   "vu_le": "2026-12-26T16:00:40.697836+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Zscaler Stock Trades $5 Below CrowdStrike’s Offer. Free Money or a Trap? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOczg3cWhiSXpXYzhfeVhwU08wZV8yeVRFQXVjeU1nS3ZlVVZWTXpKUEVIOWtkR2lQM3llQWNhUHg4MVZUUnUyT3NzVnZRbDYwd1RLZmg1N1pCaG1PWWVhcC1HR1Bvb3VjbHhHbDNmRG82Z3E0ZGtiNnY5aWVaNjJMeUczQUtScFFCQnhzdVFJTWtzUGtNVklDbzRPc05HaVRrd0VVWUFWUEVCX1pKVmh4VzhB?oc=5",
+   "date": "Sat, 26 Dec 2026 14:07:00 GMT",
+   "vu_le": "2026-12-26T16:00:40.697836+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Navigating AI M&A Transactions In Today’s Rapidly Evolving M&A Landscape - Legal 500",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZEUyR25yM3U2ZmdybnJuaElwNVZZOVZ2SUtHWkoxMFpEdEJTdllJUGlyam1qbUQyZU8yQXQ4cEg1OXBPSmxPNXNHSHlfMXNvM19aWUkwR1VIR2ppcWEwallDZDc3QU83MHpzXzZpeXVzalNpS1JMZk1iY1BGcC00UG5pbklaWHp3ajZLMzFzUjZsM3p3TEM0QjVGdkpkbzlqMVM2Y2FQdEk2SmZ2SmVXQ0Z1SkU5NGxZYVhKb0FfTE9EeEJSZzI0Mm42VDRCMHdubU1MQXcxMjdLNGJCZC1SMFVZWQ?oc=5",
+   "date": "Sat, 26 Dec 2026 08:30:37 GMT",
+   "vu_le": "2026-12-26T16:00:40.697836+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Kenrik Industries Limited open offer receives no tenders - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWWxaR3p1ZmpIY0ZEdndLNUs2WTZMNkRpNU1kOU9HUkNpUXZCaXFkd0pJSW5FY3gzU0VDZlpLYU4wNm5xYzFtR1FvZVhDSnRtZFZvbGdNTnhvRm84WmlMUVlmdlg2X2pJTDVUXzhGLUVZQlVQMXotWEZqdDl3RVc0UlRlSXpDMEpPbmthLWFmNEJpd0lWVlV1WGY1UlM?oc=5",
+   "date": "Sat, 26 Dec 2026 06:39:00 GMT",
+   "vu_le": "2026-12-26T16:00:40.697836+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Technojet Consultants Limited backs Rs 48 per-share offer - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1RtZTAwdTk3SjRrUmk0RjlCcnVIN2JoaHFPMEk2bDh4N1hmQkt5Nkt4ZmN2UFhPZzQtcVVUOUhScnpjcDZoZF82N1psOGx5cFJaOXBtZXRIZlliV01fLUpkaWlZOXdzdzF6SmFJUkRoQk5adnB0d3kwY1Z2bjRMT1RVejhRVHZDenJGQ1BDa3RraUtiOTR5b01sVFVmRk0?oc=5",
+   "date": "Sat, 26 Dec 2026 05:58:41 GMT",
+   "vu_le": "2026-12-26T16:00:40.697836+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Oseaspre Consultants Limited Open Offer Found Fair at Rs 48 - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0c1OE45Y015NTRDSW04X0lqcEhtejFjOWRMVkMtN2pfYXAxaDlHSkYzTzh1eVBTbE1EbFZUWjVMWHdJcnF1aHF4eHFxalVQUG0wXzUxR1ZRRTg2X2pfbXBVRElnU04wWGpRSkxCU2l2MTJuZUt0Qno2c1JheWtyQw?oc=5",
+   "date": "Sat, 26 Dec 2026 05:19:37 GMT",
+   "vu_le": "2026-12-26T16:00:40.697836+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Oseaspre Consultants Limited independent directors back Rs 48 offer - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWtpc0FFczlSZG96Nmpad1hmdzd5Y2tTYkhsYy1GdElVNm51LWJsNVZ1WDllRXpSTXJOU1ppWDluajZONVpxdkVuSUNmbEFtTmpOcDc4a0ZDc0MyMTJLMWZyZEtEdno3a1dDWkNqUkRQMEUzUUE1VGxUQXppaXUyN2hva09YVmlEN1dULVl1am9HXzhKc1BHMjYzUkdrMklI?oc=5",
+   "date": "Sat, 26 Dec 2026 06:01:44 GMT",
+   "vu_le": "2026-12-26T16:00:40.697836+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Altria Group stock: Altria sets GBP 40 final Imperial offer - AD HOC NEWS",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZEgyNG40OXVYc0JXVENKUXRISEdjcngtZi1XZkpRWjNCalJ2NmEtSjlrYjJZRExRR1dfU2ZJdzVpSVNrQkxGN0J6MGpGWGxMdDNGREIzT3pNM2JxcWFwTnFhTFZ4Mjh3aHVaZmVvRzROckFSTUxpOUtiTWttNUhST29YaVNhb3FmQUxEVWVtQ1FfVUpNRVBUSGRVb2tBY2dMVVA2cnk1X2lnV2V5cmRZLUtXWTluRzlhNkREb1JR?oc=5",
+   "date": "Sat, 26 Dec 2026 10:06:29 GMT",
+   "vu_le": "2026-12-26T16:00:40.697836+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indonesia’s Danantara puts 0.5% toll on coal, palm oil and ferroalloy exports - IntelliNews",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUUZNVHA1V0U1NWtGRTBoSDVrUVVvX2E1UTFlOFlpVVlrUFZlVkNUUDF6bU8xVHRSNEo2VEtvV3hqS1VYaXNzc3VGdW5lMzItem1rTks3bWdVTi1rZW8wMEFNN2dtTmEzc0RzV2FLY0J0UEoyNlBsMm11dnB2UnBONFpyLTdQdGF6VHR4TUZJSmwzWk1GVDMyMVR1Rm5IS3FQcDJaWWZB?oc=5",
+   "date": "Sat, 26 Dec 2026 06:21:45 GMT",
+   "vu_le": "2026-12-26T16:00:40.697836+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP Price Prediction for January 2027 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2ZKVjAzRk9rX2xUQXNDVHpZcmJSVW9PN3kxMzRqZW5kQUN6Z1QzTzBDUXlyLXZDblJ2VnlwWkZCbkZsRWZsVjBTLWpabHNXRV8zTlJUczlnQVNuYmNzbnc3R3ZYWW5CLVNkLWhmeUVGVkNfRHpzd3JKdkU3LUF1Y3lHVTJNUE1TUlVzaUVEZnR5WmRPOUpqRmtiamM?oc=5",
+   "date": "Sat, 26 Dec 2026 15:39:00 GMT",
+   "vu_le": "2026-12-26T16:00:40.697836+00:00"
+  },
+  {
    "sujet": "Crypto",
    "titre": "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdURrZl9nWXl2V3d2a1d4dkhsZjU4dzZLX1NFaDRkT0o3eFZaRXZreTBVMWtiSmExd216ejBiVG5LczZnT2JBMWhQaVZjSERRU3pLX2wwa1NlS3pOSU1RYzlBNDhyQ3UtcHpGNjMxZVRNUWdRZ0w1Rmw1VHJTVzZoaXk5eGtXSGlfQmxvbkVjVmNneGl6RU9V?oc=5",
@@ -6341,90 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb2VDQ3FjNXV1QzhSaHdqd1NWWGNlcEFkN0xmZHVvX1hsZEFUenl2S3oyb01ENVV1bFdWU1RxSmJ0elpESUVmOE10eDJzXzgxQUROSGVya1pMWjV2aWFnRm5NWWNuVFRDOFd3UWdNS0txOTRXbFFpV1BsMHpJVVNEZjJNc203ckdKNUVseGpXWmw0RjUxc3FpaHBtcHI2WWxqWVVhdWxRMkRCNTdwbHR5dFNWTDFVMVRoZVQwQXdsRFF4NFJWam5rSmJ4SUc?oc=5",
    "date": "Fri, 25 Dec 2026 18:30:00 GMT",
    "vu_le": "2026-12-26T01:00:46.988405+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Ondas (ONDS) Stock Rockets Higher in a Christmas Rally - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ2R5dWQzNExuNnYyTXFUdzlnMG95aXJfbzNOVklQSDlQQ1Z0aENKd3V2aGw0bFBQenVwSjQyVFVuUWhfVFhwYk5xS2tVZzY0M0lxU2E3THZpYjVuaUNlOWo5VzNZcGZGeW43MXk2LV9aZ2d6MUd1aHdxVlJibWp5LXpsTnNYVS1TV0xvZjdIVTZyaVBIdXplY0pGN0g?oc=5",
-   "date": "Fri, 25 Dec 2026 11:47:08 GMT",
-   "vu_le": "2026-12-26T01:00:46.988405+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "MDA Space Ltd. (MDA) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SbzhfdnEza01qbV9OTGYwZzhjaHZZTTJuVDdzU09mcEZCbnF3bHRDcS05M2FYNFlvNVp0ZXp4cjJHYVRDc1JNOGhhY1BFSDJx?oc=5",
-   "date": "Fri, 25 Dec 2026 09:56:34 GMT",
-   "vu_le": "2026-12-26T01:00:46.988405+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why Is Anthropic Stock Up 14% in Two Days? What Claude Opus 5.6 Costs to Run - MEXC",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR1gzWkRHUFFFdkVfN3gyTWFNZjdhSFc3eTdzblZiVEtxcUhnVndIQnNNcjgtd1J2NmVXejhfaDJJUGVkUlE0bXB3X2d1N2QyQ3BSOTR2dDdOZHpjQUtLNUdTdlZNTlU0dzZvXzJmSktmRnFCSVoza1VFR3NYSk42NVNkbS11QXF5STVDODE0LXpMUzlTNzN6MF93SkYxN0RnYkZnak1veW9QM0RsdS1uVnhPR3NvYjFXbEwtQXZDMTM?oc=5",
-   "date": "Fri, 25 Dec 2026 09:41:34 GMT",
-   "vu_le": "2026-12-26T00:50:38.333199+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Music Publishers' Related Anthropic Suits Charge Ahead Into 2027 - Digital Music News",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQelpCa2tvZnJ5X1lBcXI2UG42MVZqcTVMSDh3TkNSY0NfTTNaM3pqZ2c4c2I0dFBabTlWVTM5cnFIckJmTUVjQVJ6RF9GcUNmNGdIYVdvaGdXZGx5U1FUUUUtek9LWk1aVTlJTjJWODhScWdpRTdQdHh5MG45NDU1OHgzaTE3b2c?oc=5",
-   "date": "Fri, 25 Dec 2026 02:59:51 GMT",
-   "vu_le": "2026-12-26T00:50:38.333199+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les prix de l'or et de l'argent reçoivent des prévisions inattendues en 2027 - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUFjdXdRZnN4ZG5PNXNHV1BHODVzaGdUblhLdkJwLTZjcUFHMHlwX19VdTJFZEoyY18xVFdGMk1mcmhtRERtdjFtNDNCcmRMcE5vOHJubUVkeFRadmRzZzVJZWpuamFmRGE0Zmg0bDR0S3gwOFI5VHRrYm1qRkZFNlc2ckhvT25HRVBmV3dmRjlxQnU4YW43SmJ4a24?oc=5",
-   "date": "Sat, 26 Dec 2026 00:00:00 GMT",
-   "vu_le": "2026-12-26T00:50:38.333199+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Taiwan rejects China's \"one country, two systems\" model, warns against Beijing's control - ANI News",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORE52QzY4RTk5Q1FvY0pubTNTVkYzN0cwTXZrQWRvbHoyMGtGNWdWV2FUNDZSR2JvN2lORE13b29ZVTlpY3ktRDlZWFJ1TXlEV3FQU1c2YlE0RjRBTDBKZDdndU15eVFpMzNpOXZadElIM1BHYmJtWWhORW5NN2txUlZmVHpET2hYYmpwZjh1WDd0MmF1VVZRMThOeGJFV3ItU0JMeWRKN0Y5Z09YMWRwbmJ0LVpzaGRYdGlKT0ZKWGNxZGRFVDdMNjNJWDVuLUVhaEE?oc=5",
-   "date": "Fri, 25 Dec 2026 10:23:00 GMT",
-   "vu_le": "2026-12-26T00:50:38.333199+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Intel Is Up 55% This Year but Has Slipped 4% Over the Past Month as Chip Export Fights Heat Up. Can INTC Stock Hit $70 in 2027? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMkNzUkVESTV2RlZHaHA4YjIxWGJ6VV9LMGdFOTBPQzNVT05DWHpjbkNXVjdYUnFNXzRyNFh6U3pjNjhFU0hZbkJLbVVrZDVDMHVUcmZZOFdhek1fTTdqb1JxcUJiUFhWVkR5aWFWWGNJTUx4Q0JFekRCczhaX1EzSFotTHlMSmNJX2NWZ2dubTR4NF9FVTdELWZCSDg3MnpLU0lLb3dobVdwZGlkWnBhLW9iZml6Q0tPMGZhTGMwX0VXTURXS2x1eE13dEhPdWlLUnlCODhNY0E1NUFvUzAzS0tTNkotNmVTSElCNk1ON0JQdGZtVWNqV2VB?oc=5",
-   "date": "Fri, 25 Dec 2026 15:05:00 GMT",
-   "vu_le": "2026-12-26T00:40:47.949093+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux de change, taux de change USD/VND aujourd'hui, 25 décembre : Le dollar américain se déprécie par rapport au yuan chinois après avoir atteint un point d'inflexion. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOWtwblJkWFFxTHdISGpILXMxWnBaTFEzVWY5ZmhlZzdVNXowWHd2YjNBLXNMaHRRNjdreTBDRnZvWk9TZVM5cE9uSExfck1KZldyNGNqZUtjT0luVDVkeGNucTAzTnVTMl9YaU5MRkdEcnQwWFZsVWxJOGVwMVVqVjJQZDBYOTI4RGZxbXZiSFlrWUJ1d1Q1S3Fnb2VZbDl3eC0ySkNRazBNS18xbkl3WG9xQl9vZ3Fnd3NwQzNaa3EwakpTN2lCWFhpSQ?oc=5",
-   "date": "Fri, 25 Dec 2026 01:29:23 GMT",
-   "vu_le": "2026-12-26T00:40:47.949093+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Semiconductor stocks lead losses in China as tighter US chip curbs loom - 联合早报",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnRhdjBySnpxV1N2RGlBMmh0NklYNUFvWThVdjZhRFhNQTNRWndaOTN3ckJVbjNlVy01Wk9QSjRJLTlqZDM4YjV2blVyUUhqU2FYR2xTbTR4S1k2dENaeWRaVjhkX3I4YUs1SzVLZDgxNUVEWXQ2cHhuZkd0YnFxSC1uTGVjUnRqeXh2NFhpaWotRnRrYmVDV1NXUEpGVTZYemFZdDJ5enc?oc=5",
-   "date": "Sat, 26 Dec 2026 00:34:35 GMT",
-   "vu_le": "2026-12-26T00:40:47.949093+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "EXCLUSIVE: ‘Semis Flush, Then More Than Double’: Top Analyst Sees 110% Rally Ahead for Chip Stocks, Picks - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTllTdGlDWGNLRVgwVWhPaDlMemNIaHNoRHhPUG5RYTVfb1hhaWVMdWVwb0J6WGc1LVRxWUJwVFplWVV3amtoNUdlUVJqWE53YThsMDIwdDNVRU44YjJraUZXUkFxSmdvaFZFNkxaZTVoX3EtSUZscVBpSnRRU3Z1Y0EwM1paakktZzdPdUYzOHh1bWw5aVB6R1AzUHNnQW80NWxzaVM3VjQ1emlJMW9yY1A4Q1JxNklpTmhfNkF0OUw4eWxjeld5UUNKMjhmRnN0c2pxNUgxOWVqbEN2NU5STmZOSVM2QTJJU0psTjdpLXd2TEk2dFJMeGplQ3lLTXdYNXhzN0JiWGl2UFU?oc=5",
-   "date": "Fri, 25 Dec 2026 16:00:05 GMT",
-   "vu_le": "2026-12-26T00:30:39.801803+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNblh4N2VZWWpGbmFrV1FScHMyRDFoazVPRGpnODJha1Q1bkZBcU9tbHFMLUJZVmlReEZMTkdVcVFDNWhHcmhWV2JaZ0lHcWtvNTRBc0ZCc3lIbF9BUHhYMjZkN0JUeXFQYWJqX0FLcnhLNDNzN0k0cVRwNV9qd3M3N1EydnJSeDVtNXlRQTJrcVZ5d2QxQ1hGbXlOcDNadzNYUXgxQWRGR3pfdHlYV0Z6c0VPaEtEUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 13:42:42 GMT",
-   "vu_le": "2026-12-26T00:30:39.801803+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Did Rivian Automotive (RIVN)'s Fall Catch You Out? What Investors Missed - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMDVLelVna1RtQUktY0U5UEgySEJfUGNfM0lBYkJUdUdWR055emxFa3ozVEFPNzRRVW5RQlg3SzhBTm9jMEFSSHVqTGFlbGRuQ1RkM2QySjNrSzBybmV2bklZVGxfRFc4c1JfRWdtcEI3enNOSEduLXFNcTlrMW1fVjdvcXZOUm93UTBhNjBfMVhmd2VKTmIzZ3h2X1pqZWxsNHRrOExFSW1VVE5UbDlGeXhiRnA5cG9VNXdkcUppQ3luTGhINVpTbnpaTmFWSm95dXN3aDJR0gHbAUFVX3lxTE9uNHBJRkxaMEszYnY1YmhOMDdhOVZsQ2YzdVVqb2VON19yc2gyTk5iUkx1bE16Z3RCVFVoVTctalZEU3I1RHdvTjhLMkdaajdGby1zcGhucGVIckhkcDJWSkdrNndwWU1XMEZHZ29vNFlnLTBSZU13bk04MUU3ZEJONHhfREp0NHNsbjB3ellMakNRS2V6c1hWdDF4YmlCbVhDaDZpQzdXMndMVTA5RVVBclZVZC1wWE5lWG84R3dJZ3NIUzl0OVZNT3JQTWxRWHpuQTJlR3FsWDF5SQ?oc=5",
-   "date": "Sat, 26 Dec 2026 00:14:12 GMT",
-   "vu_le": "2026-12-26T00:30:39.801803+00:00"
   }
  ],
  "erreurs": []
