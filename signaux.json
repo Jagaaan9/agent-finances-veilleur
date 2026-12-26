@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T03:10:48.222880+00:00",
+ "mis_a_jour": "2026-12-26T03:20:40.500920+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46149.02,
+   "prix": 46220.71,
    "devise": "EUR",
-   "jour_pct": -0.99,
-   "mois_pct": -16.22,
-   "volume": 4.83202879,
+   "jour_pct": -0.84,
+   "mois_pct": -16.09,
+   "volume": 5.86273529,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "US-China trade truce lifts emerging market stocks - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTXFJVzREWUtsYmNmcXZIdW1zQTU4a19TTUtsaGd0RVU2YU9EcmFDdDB1NXdUY3ZZemZPTTVzYWJvOG43SWIySzFEbVdRVlBGWW9VVWlyakQzQk5jWTlFVWhtNmhXWHZQbGswZWVMT0F3WXE2Tm9hNHl0aHV3djNpTDlQYjhFTDRlc21fN1hyTGl1VlpHcG9sLWxnQTJkUDVzbHhUU3pjSm1xN05HeG9zbktUY0FfTk5vb25DbVdMZEtUTWNH0gHKAUFVX3lxTFBXMlgxRG9JVklZUUEwdXB5cFRFblhsLXJxOWJLNHhoRE5mSnNRWEhLWjRGMW51b0R4SjhYODdWRU8wZWRRRUxnX3JIcm9BRHJ4NVBBWVYyVC1aa05fb2Zyd2lZN0l4Y3R6ZkZjMlJUNzRQNU11VDJhSjBqN1lLU1VLTEdaMGxjSUlWbXBSUkx4R096S3ZNdHFLdHFxWDUxUGthMUdsZ0p0bW0xVnRuTlZHRlo5bnA1SC03bV9IVHdBZVg2S19UUVBBTEE?oc=5",
+   "date": "Sat, 26 Dec 2026 03:08:11 GMT",
+   "vu_le": "2026-12-26T03:20:40.500920+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNamNzNktmcGlQNWFkc2NLR1doSjVqS2FUWUc1SS05bllNTGQtZVU0eHB6T3UzeXk2aG0xbV9aTGVTSWZiVGpvbmxubVIwSDVOZ25uQlp5MzBkQzNfZkxKRmd1Q25ianpmaTdTcHBobVhGMEpWWTF5TFNPZWR1Z0FpaWdaUUtsY1A5NHcwWUFWQkRWblpaQnF5TmVIS1Q1TWkxT1ZLSUdZZ0tGMnNtQjRoTVVGSGhGdXMyVE1YT3dpdm1ONmtZcE1IUm1XVnZSVnhxNkNfMGl4SWFPdw?oc=5",
@@ -6418,18 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPalI4eE41UDJJQTFBTVUwQ1llRWZxSnUzOTIwRl95NGppd2FzTElCakZjWXc0UVBhTkgzMExMWlZoeklMYThUTG45cVI2aGtLOEw5THkyRWZLUW16WWxsZWJkYnE1R19vZF82WUVOMFo4Q1J1SEZybHV5TVVUNkNfcFQzZ1dxamdWZVNjdWE3V2NSUHYxVTFDb1lQZExmeWdPTHVfSmM4YzNPNXg2V0w4XzNiOHdXRmhkcXBpbC16ZVZZR2tCUVQ5bWhIa1pjbGVyNjB6RVkxVnJhQ3JGQ0N5TlJrYzFEeWZoRVZja3ZZN2lITkNJNUhWdzZn0gH6AUFVX3lxTE9qUjh4TjVQMklBMUFNVTBDWWVFZnFKdTM5MjBGX3k0aml3YXNMSUJqRmNZdzRRUGFOSDMwTExaVmh6SUxhOFRMbjlxUjZoa0s4TDlMeTJFZktRbXpZbGxlYmRicTVHX29kXzZZRU4wWjhDUnVIRnJsdXlNVVQ2Q19wVDNnV3FqZ1ZlU2N1YTdXY1JQdjFVMUNvWVBkTGZ5Z09MdV9KYzhjM081eDZXTDhfM2I4d1dGaGRxcGlsLXplVllHa0JRVDltaEhrWmNsZXI2MHpFWTFWcmFDckZDQ3lOUmtjMUR5ZmhFVmNrdlk3aUhOQ0k1SFZ3Nmc?oc=5",
    "date": "Fri, 25 Dec 2026 00:26:16 GMT",
    "vu_le": "2026-12-25T14:10:45.394130+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto’s Christmas Wishlist: What the Industry Needs to Make a Comeback in 2027 - CCN.com",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOGxVNldraGJZUlluVFJEcDJ1T01PblNpaDk4Z1VVMngtLVZXYmc2bWF4QTMxRVloZ2VsdEhfWEU1QjhVSjBRYW0xVElQWkJyZ0VieEs1WVhqU1JGQ1dRQlB6cVVIdHhXVWV5WDZMR1RjSklDcnZReWJDY0xIYVJYXzBzM05pZw?oc=5",
-   "date": "Fri, 25 Dec 2026 13:07:16 GMT",
-   "vu_le": "2026-12-25T14:10:45.394130+00:00"
   }
  ],
  "erreurs": [
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests",
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+  "actu Crypto: HTTP Error 429: Too Many Requests"
  ]
 }
