@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T11:00:40.682264+00:00",
+ "mis_a_jour": "2026-12-26T11:10:39.671317+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46120.8,
+   "prix": 46160.71,
    "devise": "EUR",
-   "jour_pct": -1.05,
-   "mois_pct": -16.27,
-   "volume": 38.95515699,
+   "jour_pct": -0.97,
+   "mois_pct": -16.2,
+   "volume": 39.5734596,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcDczNWNMak1KNFYzQWFlbzkzM1NCdnp0djFyZGhVZ2VXb2dhUjNNMDdTZVJ4TEhpZkgxSlZseUlkamFqeW5DejZxR3BoQmxNNVZCUVJSTFNXYWpOWWRCcVJjUjA1MjI5TkVndmpQYU1YOG5UWFhGNmZwUVFPazUzR29CVWI2WGNCSU1XWXpoYlhSLS1jb0hJOQ?oc=5",
+   "date": "Sat, 26 Dec 2026 10:48:01 GMT",
+   "vu_le": "2026-12-26T11:10:39.671317+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOG9lNkZUWmp2T3E4bHlEeG5pR1pSeFl4NVp1TzBZbmdBQjdnamxnckpaaVg3SUdUdnF3ZmhzcjVtY1NkcWlkQkpoRzgyem9KS1ZKX05rUnhkVk1TdGpSZFExa3ZXYVJmVWE4enBnMXZXbkNwdmlqRVdvWmg3dEFlTTVSckdQOUFpWWVuR2t5REJYU2J0OE1lQnZNcDZwdEtoV0JsVHZaZWNRU29ScEhyOEhNUWkzWmJHVzRnbVlIamRfWWZpRU9qTkt6YjlCNnUxZDNkZUJGTHVrYkR4YlNqYkNXYXVZUmpGc19OSTlHZGtkS28?oc=5",
+   "date": "Sat, 26 Dec 2026 11:09:42 GMT",
+   "vu_le": "2026-12-26T11:10:39.671317+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "The 1-Minute Market Report, December 26, 2026 - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2FVMm5sTGk0QlpfVGhZTG5PN3BMcTA0OUlyR0UwX1B5ZXVuT1ZXX2w0NHZUajZwa2hfQWc5MVZpQmgyY2xnaEozRTVqdFdabWl2Q1VRblVQb2pnZlA5WGJ3YmVWeGYtUF8wNWI2TE0xVEZVWEFjLVJQR0FuQzlyWkVFZVhMdWs?oc=5",
+   "date": "Sat, 26 Dec 2026 10:49:50 GMT",
+   "vu_le": "2026-12-26T11:10:39.671317+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Identifies Four AI Stocks for 2027 - cwibc.co.id",
@@ -6403,27 +6424,6 @@
    "titre": "Forget Anthropic: Broadcom Has More Riding on the METR Audit. Here’s Stephanie Link’s $60 Billion Number - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZi1RVUlzdDFpNEVyOHdhMUNFeGdxQTIzcnFsOHdaZzl5MEtRS0o5Wm40dFc3dWhCXy1MSGRMRjNpV1ppVWZYUkxMcy1HemVyRW9Jb192em56OW04bW5xTjhXM0hzMk5nR1EwSklZNm51YlVMV0xiMk44WEtGYy1GUmxCeFY0TFhvQ256Z0p6anFwaWJESkVsdm1NZjNoOUo3OEhzbm1Oa0liMEp4VUUtNm83RjlmbWpXN0hkUDdJbUJXamNqZW5j?oc=5",
    "date": "Thu, 24 Dec 2026 22:45:32 GMT",
-   "vu_le": "2026-12-25T19:10:40.437549+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYzRmdnQwTS1ySS1VSnk4aTI0SlVPM2hwdFBIR0k1YVNjZ2VSMy1EaWx5SVE4UWFfZXA1bkxGSWc5ZUE4T2NCTVpPdExNbUNteHJZUkdEOGp1YkEzTjFHazdzb0pvYjRvLUl3eHd5cVVYR1ZUQjlWcEpaOHk2VV9Wb3lCXzVHTWNOMEVaN20wQ09nOVNtX2ZWSmNITEM4QVpJREcxUER1TDlWV1dMSnU5d016dERRZl9qanN3MlFNNEc1aG5PWF9qNXNmWm51d1JLMVZpbmliMllDem9qVl9mWHpUeEFFWXpHMXdv?oc=5",
-   "date": "Fri, 25 Dec 2026 09:59:46 GMT",
-   "vu_le": "2026-12-25T19:10:40.437549+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Prévision EUR/USD janvier 2027 : Fed, puis BCE 8 jours après - Admirals",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGFjUkNwNHYtMXJhWWVqaVdDR21JNXhuc200Tklwa2dvRENlSVQ1MVQyQjhvWmNkXzBxZ2F5VXNrLXRDZGx3ZGFlRmN0aEJRcXBPNGtNbTIyY1RxdWoyc1YxTGRmcG5ZWGNJendndTdBbngyU0pRSFJIYmMySnhCVk9rTmtkVXVQVXlUN1FQXzhzQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 18:08:25 GMT",
-   "vu_le": "2026-12-25T19:10:40.437549+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Repair and insurance obstacles challenge Chinese EV makers overseas - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTm10RVBpcC1HUTNfbEZObDhMdEtUWG5FdE81LU5nMWNmM3JVVzFvVW9XSUR0aHRiRjZZMUVlcVlFU1B3TWpZX1B4U0NIdGJxdGtOQlpKMzQ2VEdJQk9rdzhzZXRVMlJ5SUpjc05rWU9ZVDFxMzN5Q2ZqdlpYTHNidG16Z1BIenRONzRLcWFRVDZ0N0FyY3MzVzR3MjJFcWtucWpVenEweXNIWGM2cnQ1MjZ0TXVBOUFPcGxGLVhCTXVNV1pGLUdB0gHHAUFVX3lxTE5ObXRFUGlwLUdRM19sRk5sOEx0S1RYbkV0TzUtTmcxY2YzclVXMW9Vb1dJRHRodGJGNlkxRWVxWUVTUHdNallfUHhTQ0h0YnF0a05CWkozNDZUR0lCT2t3OHNldFUyUnlJSmNzTmtZT1lUMXEzM3lDZmp2WlhMc2J0bXpnUEh6dE43NEtxYVFUNnQ3QXJjczNXNHcyMkVxa25xalV6cTB5c0hYYzZydDUyNnRNdUE5QU9wbEYtWEJNdU1XWkYtR0E?oc=5",
-   "date": "Fri, 25 Dec 2026 08:00:11 GMT",
    "vu_le": "2026-12-25T19:10:40.437549+00:00"
   }
  ],

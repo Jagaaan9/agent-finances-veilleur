@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46120.8 EUR, jour -1.05 %, mois -16.27 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46160.71 EUR, jour -0.97 %, mois -16.2 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - Yahoo Finance
+- [Chine et Asie] Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right - TIKR.com
+- [Pays émergents] The 1-Minute Market Report, December 26, 2026 - Seeking Alpha
 - [Marchés mondiaux] Wall Street Identifies Four AI Stocks for 2027 - cwibc.co.id
 - [Petites valeurs en croissance] Fidelity Stock Selector Small Cap Fund Q3 2026 Commentary (FDSCX) - Seeking Alpha
 - [Petites valeurs en croissance] 3 ETFs I'm Buying in 2027 and Holding for the Next 20 Years - The Globe and Mail
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out? - Fello AI
 - [Banques centrales et taux] Livret A, LEP, compte à terme… Pourquoi la rémunération de ces trois placements va augmenter en 2027 - Ouest-France
 - [Bourse de Paris et Europe] AIRBUS Cours Action AIR, Cotation Bourse Euronext Paris - Boursorama
-- [Crypto] SOL price on Dec 26, 2026 at 2am EST Crypto Prediction Market - Robinhood
-- [Pays émergents] DRDO conducts successful deep-dive trials of underwater autopilot vehicle HEAUV in Arabian Sea - The Economic Times
-- [Crypto] Coinbase (COIN.US) suffers $80 million theft; BTC retreats to $49,000 - Moomoo
