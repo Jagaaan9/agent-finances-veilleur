@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T22:45:18.023270+00:00",
+ "mis_a_jour": "2026-12-26T22:50:39.193096+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45913.12,
+   "prix": 45977.58,
    "devise": "EUR",
-   "jour_pct": -1.5,
-   "mois_pct": -16.65,
-   "volume": 56.33877801,
+   "jour_pct": -1.36,
+   "mois_pct": -16.53,
+   "volume": 56.36518844,
    "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "First it was EVs and solar panels. Now China is coming for diamonds — and your ring's value could take a hit - Investor Junkie",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa1plbXZqSTZzc0laVnN1WGtTOVo3NnZET3dMcW1ReVRjMUIyY1dWZ1pzdE92VDRDY0FSTF93NVJPRnNvRXJEVk4zbHJ3YzJlUGNOUVUzYjRSb2NKZTloTGNMWnZPOE5iRHBXWk1uRkFTQXFxbUtPQXdHRmljV19GN2VnbTFQclZ6NUx5aVlYSQ?oc=5",
+   "date": "Sat, 26 Dec 2026 17:22:00 GMT",
+   "vu_le": "2026-12-26T22:50:39.193096+00:00"
+  },
+  {
    "sujet": "Crypto",
    "titre": "Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTTJGUzZVSV9yMWo2YXBwa2U4QWlYeWlJam81VzdEN0V5YTV2cEpCNEVwSXQ3XzhYV2hGSmRDWDBLanV6bGRpaTBZSEJwdmJHcWFqVTdOelQxMlpkaWRqQVJHN2tqRU5NMFk1eHdqT1gwcmNGTWxOdEt6OVpObVRiWk50bnh3NE1MSVIxQzYyamUyZDFLVnNRaUJYSXNfWkxiZ3Z3WjF2ZGxDMnpUdDRscXhFV096LVlab293NFU5LVZ3UGJnOGJLM3N2ZmtOY2lBa0hFX19iTHZzV0IxUUY5X2pqN0VtQUhDTWVhY1NiYjBmZw?oc=5",
@@ -6417,13 +6424,6 @@
    "titre": "Guangdong Ties New Degrees to Shortage Fields - CASRAI",
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa285VHZuTDZBdWt2eHdfQXVSV0hDYVlURkZYRHd5c2J2VHZWT20yUUxRTUV0UWNhLWwzekFFYmdTdDBOM3RsRTR5a0RRT3NpSTA0NlV2eUtmZko4UW8xZEVZTUhlMC02bUJqVTR3UWtVQWlPR0FlR3ptbWpKVGhlRkdDQ21hbWRZZVBfVTFR?oc=5",
    "date": "Sat, 26 Dec 2026 03:07:16 GMT",
-   "vu_le": "2026-12-26T08:30:40.055484+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Harbor Emerging Markets Select ETF Q3 2026 Commentary (EMES) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQemp1d1hKanA4QUVsZWd2dzRTd016UUtiUjFrNWRjNF8zN3RMYjJJYXBqVU5tLXp0VU16SW42QVpmNVp0QzdEY0RQd1NVMlB1MmlYc0FNbzd3VkljNjR5YkhDbmpTUjJPVlQzUS1yU0xHY25uMWMxZW1QYllZZnY4VU9IUzNSZWg5NExfazdySjBNclFFZWtxdlJxTUxRR2xqUFdBU3V1TU4yMmJBcEpad1BJdUNJSnJvbUFWSl9TbHc?oc=5",
-   "date": "Fri, 25 Dec 2026 15:50:00 GMT",
    "vu_le": "2026-12-26T08:30:40.055484+00:00"
   }
  ],
