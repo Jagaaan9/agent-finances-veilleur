@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T08:10:39.088291+00:00",
+ "mis_a_jour": "2026-12-26T08:20:44.091291+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46063.31,
+   "prix": 45997.03,
    "devise": "EUR",
-   "jour_pct": -1.17,
-   "mois_pct": -16.38,
-   "volume": 29.21557176,
+   "jour_pct": -1.32,
+   "mois_pct": -16.5,
+   "volume": 29.26348539,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -3626,6 +3626,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNanE1RGZMYzZZV1JfT0trazRwZWpTLTlOQmdtTlhWVjl4aUJPTnNEanpyQ0ZYZUxIc2R5Q1NqeUotYWRuN1F0azMtWlBQOUFCTm5hWVJ1dVRadVFqd01MaXRGakQwcU1TZzFvTjdNTVNNU3JwMFp1elNDcmxTYXJuX3dmanBzenVUNWNYbTFTMFVuX09ZZkNGQTFDY0VsRDA?oc=5",
+   "date": "Sat, 26 Dec 2026 08:06:30 GMT",
+   "vu_le": "2026-12-26T08:20:44.091291+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "La nouvelle formule de Nagui a réuni 1,8 million de téléspectateurs - Mediaterranee",
@@ -6417,13 +6424,6 @@
    "titre": "Tickets restaurant : supermarchés, nouveaux plafonds et changements en 2027 - Le Revenu",
    "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeDhjU2k4SldQdXBrYVd3cmZXVThFUnU1eHFUaW1jdko2eWM5MFYzZ1l3bVphc1N1enl0WTFrelZhN0l3Q09SVDlSbTVHY1pTbkxtSkpMMHE1cldBRmxNUkVTZk0yVjRfTEY3OEFCekwxeTBkSUhDS3MyVkw1UFJTLWdHdVZ6R1JQNEM2NkNMTktpRGJXSThTR0ZQRUlSU1UzeGpvY3N5RU1pam5lNWItcHQ5WVU3dkwyRm1ESngwc0VPcFBBWk5KaTNpLWNMSkNFRnQ5dDZFbElNLVFKaHE0aXpNcXVnLWdUZVZtNmdoRQ?oc=5",
    "date": "Fri, 25 Dec 2026 05:00:00 GMT",
-   "vu_le": "2026-12-25T17:20:40.127389+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Cyberattaque : 2,7 millions de contraventions potentiellement piratées - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNEN2WldnbElMbDFNVTNQRmc4cUotSS1NeGREc0p6dFQxQnRGYXd3U2tTWG5TVmNzVmpRNVpfSHdJal9YUHY4LWxlcUxfaDFYR24yUDkydnpZZDNmcXJrR3NHXzFiUDZWVFlRM0pMRkJtVmd1blhFUW80ZUJNY2FXSkNoWklTM1Y2ZWRLaldFN1BvV3BYbFZKa0dMUFcyaUcxWTkzVFJHSnBObjVKSFk4bXpGS1puSEttakVLRzNsdXVteEFmS0pPbjUyMWtGQy1YX3dXLXVqTTRob3M?oc=5",
-   "date": "Fri, 25 Dec 2026 13:58:00 GMT",
    "vu_le": "2026-12-25T17:20:40.127389+00:00"
   }
  ],

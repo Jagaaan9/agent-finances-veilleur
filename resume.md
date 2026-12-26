@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46063.31 EUR, jour -1.17 %, mois -16.38 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45997.03 EUR, jour -1.32 %, mois -16.5 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Défense, énergie, matières premières] Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch - Yahoo Finance
 - [Anthropic (FR)] La nouvelle formule de Nagui a réuni 1,8 million de téléspectateurs - Mediaterranee
 - [Banques centrales et taux] Immobilier américain : les ventes s’effondrent face aux taux élevés - Le Revenu
 - [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail
@@ -457,4 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Dynamite Blockchain Completes C$7 Million Acquisition Of 10% Stake In SUBT3RRA AI Data Centers - Pulse 2.0
 - [Crypto] XRP price at Dec 25, 2026 at 10pm EST Crypto Prediction Market - Robinhood
 - [Crypto] SOL price on Dec 25, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Asian markets mixed as US-China trade truce offsets chip tensions - Free Malaysia Today
