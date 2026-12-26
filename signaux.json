@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T07:10:41.061507+00:00",
+ "mis_a_jour": "2026-12-26T07:20:38.279273+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45720.88,
+   "prix": 45752.53,
    "devise": "EUR",
-   "jour_pct": -1.91,
-   "mois_pct": -17.0,
-   "volume": 27.98196442,
+   "jour_pct": -1.84,
+   "mois_pct": -16.94,
+   "volume": 28.38744868,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "SPY, QQQ Rebound As AI Selloff Hits South Korea Despite Government Support: What Investors Are Watching - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWtaT3ZLaEhaemhGVjJ3U1ZpVVdFVTM2RU1kUVVyWURmTVBtUWNWQ21fcU5LRzMtT1RtVktzdlhMOVIwTC1RYTFiTDlCM3RaaDRlWm1CVXJhemg3djBucjVEWEZyRUJnMGdRX1BXNWJ2dXJ3LWhqd1hOU0hUOUc5SkV4bU1UOEg2alkyUGZpQVB4NWF3bkloWkx5SDFieUV0MnJPQ3Mtb2sxN3pQQzI2ZmQyVGtqWjA?oc=5",
+   "date": "Fri, 25 Dec 2026 17:08:53 GMT",
+   "vu_le": "2026-12-26T07:20:38.279273+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbjBpMXNjWmcyTjQ5U2xMUDc0b1MxTVBfcDM2Zkx6QWxpcElTd3VCTmJIc1NqcEpOMVRUdzR1dzREVjZCM3pna3FNd2kyYXBEb3R3NHBpRnJBOVg5V211WlJhV0xicXJsSE5YVkZNTDVxdXBHV1NEV3V6cWZVRWdObmVfbExINGhRUndvcnFWYmNTeF9udzB0a29pYjN2WFRGWi1aMmdTc3Q5S3JqWnJqN1Y4Qm5zWEh6QkV1c0FyY3Q4cEIyZDNtQXhJcUJzUEJBZ0J6SlNuWFhZYi1SQm9YN1pXWkZGT29IaGkw?oc=5",
+   "date": "Sat, 26 Dec 2026 03:47:28 GMT",
+   "vu_le": "2026-12-26T07:20:38.279273+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Fed : Le marché parie à 85 % sur une nouvelle hausse des taux en janvier - Cointribune",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDVadUZiY0MydDlDTkJXc0FyUnhzd1cwdEpvQzc0OHZSSHhwbzRiMnowaTBzRXdQRzRLSURCSHF4d2txOWFMYW1sVXdaMUtNYU00Y1ZBeVE2SnZHRVVtdC1NUmJZR0RvRUwzbEFTcXdtY2hkSTBEbGNUQkNzalVXWlZnUmYtbUVuNXNabnlKbG4wOUsyUy1HM0k2aFA3QQ?oc=5",
+   "date": "Sat, 26 Dec 2026 07:00:00 GMT",
+   "vu_le": "2026-12-26T07:20:38.279273+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian stocks rise as calm returns after CoreWeave shock; Indonesia faces market downgrade - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0IxekoxZWtvQ0tXQ3I5a203dDNfVl96al82bnFlLWhIcFBxelVPMW5SMmZfMVh6Z3hjcktHT2ktaFNlUThBM3A2TW8zWUZZZXUwU0RRTzB2NXd2RHY1NTNuUGQzOXU5LS1ycXA1SjFhcmVRajY4Nk5zNTRCanJ0VXQtTHV0LUlEa3p0cUJqWDZqVnNpYjRkcFFlcFZGazRFZ2dZY0RlT1lyS2Fzc3JsX2ZKaW8?oc=5",
+   "date": "Sat, 26 Dec 2026 03:31:23 GMT",
+   "vu_le": "2026-12-26T07:20:38.279273+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China ships 50K humanoid robots, but nearly 30 makers have closed - Dealroom",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR3NxcWVQWldjR0JqRE16Y2xiZXhBd3FKeTRMNVFZaTB2T3dqcmgwSElUUTdiWkRCV3BBY1VKR21lRml5UUlHNk9uWnBBc3lxM2RMTTREYXlhdjhMWm9ZclFua2NVWXB5T1BVX0dBR2ljamJHcDhDb29zOUJvQ3RPdktBMnc1b21DSWN4T0ZnVzdheVZyT0xiaGpJbnV2QWc?oc=5",
+   "date": "Sat, 26 Dec 2026 05:28:25 GMT",
+   "vu_le": "2026-12-26T07:20:38.279273+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Activist launched a campaign after her friend was jailed in China. Then the online sexual harassment started - Yahoo News Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNDN2VHB0UHVJSHlZVEZQSURxYVZvbzJWWEZQQnJpdjZWbnJON1Z1N21qaW04WURQb0duZ05RMnhjaVdqWF9TaS1LeURWRHJwUUQ1eHAyUGhNTU1NblRSb19jdWcxdWJIdXNqdkNpeWVtWHpwdFI4a01abDk1ZlJ0TEVxV3c?oc=5",
+   "date": "Sat, 26 Dec 2026 03:41:00 GMT",
+   "vu_le": "2026-12-26T07:20:38.279273+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Will Long Term Growth Guidance Change FTAI Aviation (FTAI) Stock Narrative - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUEJ3NWJiMVNkdjFTVDk0Q0Rha2hVQnJhZkN2UUdjdnUzc2tPVExLeWVXS1lOcHZaSHN6WGYxamQ3WjVqcEVsYUJoekNkVEFGMUxJNW1Fdk9EM1YtNWpJemRURkhvZ0cxMHF1WE96aTZyU0g4d095U1hhWmJhUFJyc21LS3hQWlIybE5vZFFUVVRHelM3SUdpVThpUXdVZmlYcnBua1l1clhRREJ2N0gzQXZxVUp2UjduTGpjS2pESXIzTldWV05BOWthcEhMY3I4UDlV0gHYAUFVX3lxTE40dmRKTlZqNHV0d2xSX3B5ekRYTnJPNnVaaG8ycmRRMTZSR1pjN2pkZi1Zbk1FNVdHYUlvZUlyLXQyWjl1bGRDSGhnT2JpRG4xMlpneEUzS2dwc0hvWTVUdGM3U3BXeFV1WG4wZjdrMUR5NHNKeW56ZzZMYW9TdUtLbGw2MHdRaGtfVmxGdlh3d3BmMEViNjBXTFBXaHVzeU1nNXQ4R3FVRVB2S2RDcVRWWEJHVl84UmpKaXM1dlVmazZWWEFPYUJzdjh1V2d0V0pUWUZpbG1ubQ?oc=5",
+   "date": "Sat, 26 Dec 2026 07:11:42 GMT",
+   "vu_le": "2026-12-26T07:20:38.279273+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Immobilier à Frouzins : prix, loyers et tendances en décembre 2026 - Le Revenu",
@@ -6376,58 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcDhlZEg5eDQ4ZDFtcks4N085M0JfZ0UtU1lRaUppY0cwR0QwbEZQNVozam5XT0pseFJiNl81NHhHSXFZNWpBNUJIQXM3c2VSY1hJbU1kV09nVk53ZkFTREZGQzhkeUpjMDJUM2o3RGh6SXJTSTdSRWt0VjVRRVB1T3hEaFduNlE1ZTlIVDlLSUdTSWlIeTNHTE1JT0JPQ1psX3lOc3ozUUxMaGhjRUZHc0dycUI0NUEyTjM3QWp4RjRRc2c?oc=5",
    "date": "Fri, 25 Dec 2026 16:15:04 GMT",
    "vu_le": "2026-12-25T16:30:41.161545+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "I'm Buying This 1 AI Stock in 2027 - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91UVN5aVYwM3AyOGxTN3ZsLWFYckdkMXR4R21ENWxsZjR5V242b29uZ1o3VVRaazhEUHhYNVJWdjV0YmlDb09wUU05NE91NU1WR0JnTUw1MlU1U0M2VmY0ajhnZEtBMDZ0?oc=5",
-   "date": "Fri, 25 Dec 2026 15:33:00 GMT",
-   "vu_le": "2026-12-25T16:30:41.161545+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "I'm Buying This 1 AI Stock in 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMG9VUTFteUNrb0wyYkE5WEw1Yjl6VzhTZHhYTFhHdUZwcFp2emc0d0dBcGw0cHdmSm84dEpDdjJfUktmQVM2czVnSVc3aUR6bExzSkxEWDNNZTdVSk44bk5za1hZMnpBeTAzRGViUm5ScV9nTkNacmJtTG1idDc2MkJkOWRYTHJoUHd4WUVjVlBadEt5cTd6WTJsRkJNNVhyVV9nUFV6MTZhcVNzdFVsS3NISllkYXhscWxFaHRn?oc=5",
-   "date": "Fri, 25 Dec 2026 15:36:59 GMT",
-   "vu_le": "2026-12-25T16:30:41.161545+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Large-Cap Segment Faces Pressure Amid Mixed Technical Upgrades and Defensive-Cyclical Shifts - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSlI0aUxMUzFwX3ZNRGV0b01sZ1l6R1BlSnJraVI0SXRCUk85blREZmRYSVFoTVFLdWV1NE5ITlFyS3ZHVm1UNFlyZzlsWlJHWTRROWl4TEVURHZlVmNXVldLZkY2Z2lKXzBiTFBBVEU4RkRlS3FlSFFrbFpuMkJqQUw0WEFGZlZhbXlqQVFDRzRrSExFWlNycXh5TTVQVVFLOXRuM3hGS0VpeHdhWUd4T1hDZEVRdllFcDVwMURyLTBoVDNaU1ZXb1Jlc2I4eThxY3d4dTY0SFRqdEc2RklzMENsZVpMdw?oc=5",
-   "date": "Fri, 25 Dec 2026 05:30:06 GMT",
-   "vu_le": "2026-12-25T16:30:41.161545+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMm4ySnpMeEZnVGtWRGJjeFhibXN0SjI0b183b0U5a0JhaDFzTk44c2RyRVRTWENQTndYWGlVMXoycWIwdEZUWENDR3REbVVmZF9lc2syd3RsWHBVREVIU0FPY2dwcXAwTUJDcGdMdVU3dk1ianZsRk5fS0xydmVwTzRkZUJWemhnaVNHUnNRbnVDbHl0Q29fd2pHQnJsbXA0UWc?oc=5",
-   "date": "Fri, 25 Dec 2026 13:04:01 GMT",
-   "vu_le": "2026-12-25T16:20:38.556728+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Cathie Wood: AI Faces “Chip Shortages That Could Persist,” Not the Telecom Bubble’s Glut. Micron’s Bears Should Listen - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON2JqMjhmMFJBVWY4SUdoamdPelVGV1poa3c0WF93S201WGR0ZjRPRVRqSVEzRURkQXVXUkRhQXZIRV9nX3RfdTh6OXJlczRmM2Q3NVpHQ3gwQTdFMUtWUk5TSTNYM25sWWNla2d6bjhqeXZLbHdZUVhNaDN2SGlaZmVibFZ2SllJOE1GcjBzdDl1am8?oc=5",
-   "date": "Fri, 25 Dec 2026 14:37:09 GMT",
-   "vu_le": "2026-12-25T16:20:38.556728+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian Stock Market Ends Lower as Nifty Falls 0.96% Dec 24 - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOE1TMTEyREhTcXRmLVl3WnZ0RWRvaEpJbVBZWXFwSDU5cjE0LUwzSWJiaGlzSXpNSkpOXzRzYmY0azhpRkI0Q09EZlpzV2V6ZGJtRmU4ZkNZWnAzTzVVWFpfY19UT25SUXdwOGRMNm5VLWh1U2w5RTZkM2tyMW8tSFhHemRBZHM?oc=5",
-   "date": "Fri, 25 Dec 2026 11:01:10 GMT",
-   "vu_le": "2026-12-25T16:20:38.556728+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNZ2hQVXFtVEFjbTFKWE9OT0NzYnJjWmZBQy00azVnNk1mX2Zwb2VqRDF0c2xzTlBWXzJZQUtoTzdmNXVtdmpRZWFrc2pIVjYycWl0ZlZlVmRVYk5zNzFINEZMTFNJLUxxOXJ0NW10bUxTYWlXS0dXR1U5ZHkzT2JtUGVSWENzSndMMDN1U04yeFhmSTdzLVVPXy0zVU10eFBsWXYyVzBXbzJVRV9VTnllQTJSNV82a21KWVViR2YwbGZUSEQzYm1Gb0lfdFVPckpibk9wTFlzQzdHMm1Nc1NnYlJhd01FZWZWTnZ4MDZyb1JqVjRPc280YUZjdDUtS2wtclBYNVBQUWZFX245eDBtXw?oc=5",
-   "date": "Fri, 25 Dec 2026 00:37:00 GMT",
-   "vu_le": "2026-12-25T16:10:43.023641+00:00"
   }
  ],
- "erreurs": [
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45720.88 EUR, jour -1.91 %, mois -17.0 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45752.53 EUR, jour -1.84 %, mois -16.94 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] SPY, QQQ Rebound As AI Selloff Hits South Korea Despite Government Support: What Investors Are Watching - Stocktwits
+- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
+- [Banques centrales et taux] Fed : Le marché parie à 85 % sur une nouvelle hausse des taux en janvier - Cointribune
+- [Chine et Asie] Asian stocks rise as calm returns after CoreWeave shock; Indonesia faces market downgrade - DD News
+- [Chine et Asie] China ships 50K humanoid robots, but nearly 30 makers have closed - Dealroom
+- [Chine et Asie] Activist launched a campaign after her friend was jailed in China. Then the online sexual harassment started - Yahoo News Singapore
+- [Petites valeurs en croissance] Will Long Term Growth Guidance Change FTAI Aviation (FTAI) Stock Narrative - Simply Wall St
 - [Banques centrales et taux] Immobilier à Frouzins : prix, loyers et tendances en décembre 2026 - Le Revenu
 - [Banques centrales et taux] Cyberattaque au Japon : 11 000 comptes bancaires potentiellement exposés - Le Revenu
 - [Pays émergents] Calamos Global Dynamic Income Fund Q3 2026 Commentary (CHW) - Seeking Alpha
@@ -451,12 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Invesco Global Real Estate Income Fund Q3 2026 Commentary (ASRAX) - Seeking Alpha
 - [Défense, énergie, matières premières] Colorado's Toby Anene Earns Extra Opportunity to Boost Stock Before 2027 NFL Draft - Sports Illustrated
 - [Défense, énergie, matières premières] Ondas (ONDS) Stock Rockets Higher in a Christmas Rally - Yahoo Finance
-- [Défense, énergie, matières premières] MDA Space Ltd. (MDA) stock price, news, quote and history - Yahoo Finance UK
-- [Anthropic] Why Is Anthropic Stock Up 14% in Two Days? What Claude Opus 5.6 Costs to Run - MEXC
-- [Anthropic] Music Publishers' Related Anthropic Suits Charge Ahead Into 2027 - Digital Music News
-- [Banques centrales et taux] Les prix de l'or et de l'argent reçoivent des prévisions inattendues en 2027 - Laodong.vn
-- [Chine et Asie] Taiwan rejects China's "one country, two systems" model, warns against Beijing's control - ANI News
-- [Marchés mondiaux] Intel Is Up 55% This Year but Has Slipped 4% Over the Past Month as Chip Export Fights Heat Up. Can INTC Stock Hit $70 in 2027? - 24/7 Wall St.
-- [Banques centrales et taux] Taux de change, taux de change USD/VND aujourd'hui, 25 décembre : Le dollar américain se déprécie par rapport au yuan chinois après avoir atteint un point d'inflexion. - Vietnam.vn
-
-Sources indisponibles ce passage : 1 (exemple : actu Chine et Asie: HTTP Error 429: Too Many Requests)
