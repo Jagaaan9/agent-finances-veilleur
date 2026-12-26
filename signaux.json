@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T15:40:39.961124+00:00",
+ "mis_a_jour": "2026-12-26T15:50:39.672997+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46120.92,
+   "prix": 46102.72,
    "devise": "EUR",
-   "jour_pct": -1.05,
-   "mois_pct": -16.27,
-   "volume": 44.68629266,
+   "jour_pct": -1.09,
+   "mois_pct": -16.31,
+   "volume": 44.82107229,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdURrZl9nWXl2V3d2a1d4dkhsZjU4dzZLX1NFaDRkT0o3eFZaRXZreTBVMWtiSmExd216ejBiVG5LczZnT2JBMWhQaVZjSERRU3pLX2wwa1NlS3pOSU1RYzlBNDhyQ3UtcHpGNjMxZVRNUWdRZ0w1Rmw1VHJTVzZoaXk5eGtXSGlfQmxvbkVjVmNneGl6RU9V?oc=5",
+   "date": "Sat, 26 Dec 2026 15:20:02 GMT",
+   "vu_le": "2026-12-26T15:50:39.672997+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbFhRUFFPaEwyQzNQX1FXbmt1Z0R6d1JlN1ZfY0tFWF9laUtpQ2stVF9yLWFWc0VSbXNhU1duSzBwWldnMlBiY3ZFUGJ2MEdNbVk1X2lKRnJjVE1MaGtMMGRGdWd3N01ycVZuYmMtUWNWWS1yWHA1eTNSUjBkS3dMNUhENV90cnk5VjZaMmhzcE1tWXlXR2RuTTRBbzJjMXVqYVhCUmhiZlI5eGdoemkybGJKUzRxc1JWbXNDMW0xZmlPNEZEcG0yaXBpWnYxQQ?oc=5",
@@ -6418,13 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMDVLelVna1RtQUktY0U5UEgySEJfUGNfM0lBYkJUdUdWR055emxFa3ozVEFPNzRRVW5RQlg3SzhBTm9jMEFSSHVqTGFlbGRuQ1RkM2QySjNrSzBybmV2bklZVGxfRFc4c1JfRWdtcEI3enNOSEduLXFNcTlrMW1fVjdvcXZOUm93UTBhNjBfMVhmd2VKTmIzZ3h2X1pqZWxsNHRrOExFSW1VVE5UbDlGeXhiRnA5cG9VNXdkcUppQ3luTGhINVpTbnpaTmFWSm95dXN3aDJR0gHbAUFVX3lxTE9uNHBJRkxaMEszYnY1YmhOMDdhOVZsQ2YzdVVqb2VON19yc2gyTk5iUkx1bE16Z3RCVFVoVTctalZEU3I1RHdvTjhLMkdaajdGby1zcGhucGVIckhkcDJWSkdrNndwWU1XMEZHZ29vNFlnLTBSZU13bk04MUU3ZEJONHhfREp0NHNsbjB3ellMakNRS2V6c1hWdDF4YmlCbVhDaDZpQzdXMndMVTA5RVVBclZVZC1wWE5lWG84R3dJZ3NIUzl0OVZNT3JQTWxRWHpuQTJlR3FsWDF5SQ?oc=5",
    "date": "Sat, 26 Dec 2026 00:14:12 GMT",
    "vu_le": "2026-12-26T00:30:39.801803+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjBtSzZrcm43ZzY2SzFGMm90TlZOSUw2TjVjZWdxckZYVmhaQW1EejhyZGs0Z0NwWERKb0paNzRUdUJwekpkTEo1eFJOU1JYWkRScE1lbE45bmhtOXgzVHp1WGNTVEc0WWNhTkNGMmFmQm93YV9BenJsLXZCMW9ESEpOZ0tsSm5YaGxLMGZsUFpkSW5KeDIw?oc=5",
-   "date": "Fri, 25 Dec 2026 18:00:04 GMT",
-   "vu_le": "2026-12-26T00:20:47.544036+00:00"
   }
  ],
  "erreurs": []
