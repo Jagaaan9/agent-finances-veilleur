@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46044.71 EUR, jour -1.21 %, mois -16.41 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46145.31 EUR, jour -1.0 %, mois -16.23 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Immobilier : Villeneuve-Tolosane affiche des prix inférieurs de 23,2 % à la moyenne départementale - Le Revenu
+- [Chine et Asie] U.S., China Extend Trade Truce for 6 Months. What It Means for Stocks. - Barron's
+- [Petites valeurs en croissance] Is Lumentum Holdings (LITE) Cheap After Its All Stock Deal? - Simply Wall St
+- [Pays émergents] Russia’s retail investors put 11 times more into bonds than shares as yields near 18% - IntelliNews
+- [Défense, énergie, matières premières] The Melancholy of Semiconductor Equipment Stocks｜池田伸太郎 - note
 - [Anthropic] Unusual Whales reports Anthropic stock up 10.2%; TheZvi isn’t buying a tidy explanation - Digg
 - [Intelligence artificielle] SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker. - Yahoo Finance
 - [Introductions en bourse] Top 5 IPOs Globally In 2026 - Forbes Middle East
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Guangdong Ties New Degrees to Shortage Fields - CASRAI
 - [Chine et Asie] Harbor Emerging Markets Select ETF Q3 2026 Commentary (EMES) - Seeking Alpha
 - [Résultats d'entreprises] Did Earnings Beat Just Shift Autodesk (ADSK) Investment Narrative? - Simply Wall St
-- [Petites valeurs en croissance] Learn Why The Bull Case For Century Aluminum Stock Could Change Following Tariff Policy Debate - Simply Wall St
-- [Défense, énergie, matières premières] Can A Santa Claus Rally Lift Wall Street’s 2026 Returns? - Forbes Middle East
-- [Défense, énergie, matières premières] Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch - Yahoo Finance
-- [Anthropic (FR)] La nouvelle formule de Nagui a réuni 1,8 million de téléspectateurs - Mediaterranee
-- [Banques centrales et taux] Immobilier américain : les ventes s’effondrent face aux taux élevés - Le Revenu

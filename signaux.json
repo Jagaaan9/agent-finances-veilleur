@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T13:10:39.167161+00:00",
+ "mis_a_jour": "2026-12-26T13:20:37.849704+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46044.71,
+   "prix": 46145.31,
    "devise": "EUR",
-   "jour_pct": -1.21,
-   "mois_pct": -16.41,
-   "volume": 42.25845373,
+   "jour_pct": -1.0,
+   "mois_pct": -16.23,
+   "volume": 42.65658612,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Immobilier : Villeneuve-Tolosane affiche des prix inférieurs de 23,2 % à la moyenne départementale - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdWRvQkVLUGlxWFhOM3pQMm1GT3lGcmQ3bnJaNThKSGJ1VlR5ZzZYSjE1bHlqQU5kY1VrR0FfZllWUkpGbDgyNGFuakttb3lUdUZXekVwdDN6SG5RQ2d1cnpVY0hyN2R6S3A5enJwVzBfNnlyTXBibTNEYVctd1ZBRWNnVGJpS2Jtc3hDRnRWQmNXLTF5N1QyVU9PNjNHVF9WYWJrek9NYUVrOFBCajlaZXJ6N0lnNXU2RjBqLTcwYmlScERXOU1lM0RmR2NvQ2w3SlF0MlY5ZDVKVVNsVkVEOC1ESVBkTUlaVm9vRFI4VQ?oc=5",
+   "date": "Sat, 26 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-26T13:20:37.849704+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "U.S., China Extend Trade Truce for 6 Months. What It Means for Stocks. - Barron's",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR2JhaXZmT3pTZExRWkxvUV9ieU9memtNSUtSMGwtbE9wazdKdHFoVW5UYTV3X2VHRXlVMGRZTnRqSVNXanpvMzN3VVdVX1dGNnNmdTFrWDhTckJSTnBfdU9kNGQtWFlTUGxWVHNzbXpKQU9KNk1MLVlGbjY1VlMzcWtjSQ?oc=5",
+   "date": "Sat, 26 Dec 2026 06:53:40 GMT",
+   "vu_le": "2026-12-26T13:20:37.849704+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is Lumentum Holdings (LITE) Cheap After Its All Stock Deal? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSk5oeldrVzVoM1JhWnBYX3lST0dWcUlUYjFCN2oyRWZQWmtsZE5OWldzeEZFcEU2ZXdndVFRTzQ2RUhRdUxuM2pIV29RSWJ1d2lvVzF2d2ZNZG9oNjBHRGp2NFUxcndzX0tHUTZGam1SY1lnVkZ6d2pqNnZoMGEzc0Jfell6RUVUQThqbk1xOWJ6amlyVENVU0cyWERCNFVGZERPV28tNkRMMVU5dU4tQ2hzUm00aTd6cW5GSDRLRlVrSS01WWZz0gHMAUFVX3lxTE5NQ1BjNDROcXBwMkNpaTBYLXM0a3NGRHlrek90ZFpqdURLWWJhTmdOdDlaWHhjUXBEa3ExZ2ZWekdramVLZ1Nnbm85ZGt2WDcwZWhsWlJVb3YxbHB3N3NSUlRreE5xd1FwczRKdzU2QUZXdmY4YWNqRXpuVDA1c1NnWmlxdTJTT2tQZFpKS2ItX0RBLWx0THV6MmVzNGhuNURpMHJUU1ktMlRLYURSN1RqQjU3REpRZVRHaWZpaThZSFQwY2RzR2NUNmhfZA?oc=5",
+   "date": "Sat, 26 Dec 2026 13:10:15 GMT",
+   "vu_le": "2026-12-26T13:20:37.849704+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Russia’s retail investors put 11 times more into bonds than shares as yields near 18% - IntelliNews",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzR2LVNKWDVVaWJZSm5TOVFtbWFWemlCSG54ZkRGTk1rbFF4Z3lKaEg0a0EtZFhXbElVUFV2Z2NMUXlnMm03YVBSSVk4MWtORkk3X1hZUmprcGZ5R1BHeUxXeURtTjB6Y2hWMC1wZWh3Z0FGdExaVTIwQzkzSFM3WTFDeW51RWx1MElnNE0zbXNzdFFHbTVnN2M1eVU0bjhUbVZiT0VaZ19JNjBKbGNwWkhn?oc=5",
+   "date": "Sat, 26 Dec 2026 13:07:10 GMT",
+   "vu_le": "2026-12-26T13:20:37.849704+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "The Melancholy of Semiconductor Equipment Stocks｜池田伸太郎 - note",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kWF9FZkJNQ0diZ2FOQTlVdTJqNFpRdWczZnFOanVyWl82MXZ1aFB1cXBHM3N6NFQyLTl2LTZqc09wRTBfN3BMaWJYZlNwRDJGT0gxZG1vcHRiQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 12:09:16 GMT",
+   "vu_le": "2026-12-26T13:20:37.849704+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Unusual Whales reports Anthropic stock up 10.2%; TheZvi isn’t buying a tidy explanation - Digg",
    "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9KVWswYTZTN3pON1Vmd0c3WkJnZHVMRURPX2ZVT3ZJUWZtdGcxSWFjUmJ0cFpGUDROSm9SdFVWMjJvUQ?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZndtVDhPckVYcV9RVXhsblZkNHZQTXRVaEx2MEdwb09Nb2NhS2lfTE1WcGotX3dabndLMTZOMVhxM2UyUS11S0UxZ3dZTHFBMzgxLTBLUGxrS0U1QmxmTl91UWd4OXdLUU44QWhWcTFhb2FNaE9FVk9pN0FQbkdfb2RiMHBIeVR2eHNkejdkM1JLMTc3?oc=5",
    "date": "Thu, 24 Dec 2026 22:08:42 GMT",
    "vu_le": "2026-12-25T21:50:39.702856+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "US stocks tick higher in their final, abbreviated day of trading for the week - ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaEtvT3lBS0NfLVpyUnViQUppb0lnc1hWVkE5SnNQUTN6eVdOZi1IVklrRXd2aE9BYnRtb1ZHeE51b21DckhPY3QtNVFNZGhiOEk3bXZob3ZFazd6eWJQbEhtZkdsSWRMQVRIelc3dHRMdlozUkRXQVd5cnFlLUU0aF9vSEd3ZzUzcWNvNXNmU1c3WkJ2WFo5S0pQNFFUcENDY3fSAacBQVVfeXFMTXlBaG9DczJnTnlDcmN0Rk1qX1dfaG5fV2p0NVoxTDFOSjNKeGl0TzVlQW9iQXVHSFVwOUtwOGoxcFJfc21BbldUUHVRMmxNUU5YVjRzUHBpb2xac0RwNTVraDRFcDZPT3ZjZEJUR0hTQ2lSMm5CWWJYRFVJX2t6X2lpcDBLazlJMDRpNExoRWlaSHplc09PSnB6XzFhS0pIX3N6NnRFZjg?oc=5",
-   "date": "Fri, 25 Dec 2026 10:23:00 GMT",
-   "vu_le": "2026-12-25T21:50:39.702856+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWUxjc05mOVlNSndZMlo3Umt3MXdteEdFbU5WM19SVERxNzlteGVLdXdVamVEdlpxUGV4V2VZQUdGbGhqdjRoVlVORkQ5TkxkcG1ydlFQTkd5UTc1Q0dUckwycnJ0X0tqc0ZhdVRUd3d0emZ5S3Z6ZW1GUDVDcFc3czN1NlRPVUV5S004NW9NakxIeHYzMTQwSkhiMVZXQXJFb3dScDlzUlAzT251d1ltOXo2MzRTTnBzXzEyZjBGbW1PdmJaTG04MjVibTYyVDY5OWZpSVdpMGxYUUkxNGVIcjdjaVJfUFNfS1ZpUXFtTG1sczREeDNlelVzSXBqaUFoU0N6Zm9IVDdmU3ZB?oc=5",
-   "date": "Fri, 25 Dec 2026 20:44:42 GMT",
-   "vu_le": "2026-12-25T21:50:39.702856+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "[This Week in the Stock Market?] South Korea Stocks Retreat From 5,300 as Santa Rally Fades - 파이낸셜뉴스",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uYzl1S0JxX2N4LW1XN2FuUEdvNzktcUhRLTE5cFU4MnNvTS0xejBpU1daTjEyVzgzQjRmN01RUFg0NEJIR2g4T2cyTDBXb3pETkZKNUl4SlE?oc=5",
-   "date": "Fri, 25 Dec 2026 21:00:00 GMT",
-   "vu_le": "2026-12-25T21:50:39.702856+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Action Anthropic : record à 157 $, +89 % depuis l'IPO - EduBourse",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hSkxvR3loSWdHUWxhOGQyNUx1VHhRWDhWRXBhb3lwZmh0clVsbHRSRlRLTXZTanExdVMxVnoyaExOTDhtQWZBZDN1MGhsSjhkYlhVclVJOWpMVl9zZEU0T2VRMUtnN1U?oc=5",
-   "date": "Fri, 25 Dec 2026 13:09:58 GMT",
-   "vu_le": "2026-12-25T21:40:39.988859+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "BYD teases a city-driving update for its cheap God's Eye C cars - Startup Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYlBsVWp2ek5CZlZNaEZ5V2ZHTG1MWHM5anFCbHhzc2hBWnpsSm42elpwTVVaTWZOS1RRTUZPYzRmM1NzTXFySEE2N1NtUFpDYzMyc0lOYW1Nc1J2aUtwOVJXLTFGOU9DWHpLTE5SX1RzYzcwRUc4azVuUXZqZG96UE1uakVsVkVTMUNITktncWtmMVdP?oc=5",
-   "date": "Fri, 25 Dec 2026 21:32:50 GMT",
-   "vu_le": "2026-12-25T21:40:39.988859+00:00"
   }
  ],
  "erreurs": []
