@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T23:30:38.899631+00:00",
+ "mis_a_jour": "2026-12-26T23:40:38.977822+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46015.39,
+   "prix": 46051.2,
    "devise": "EUR",
-   "jour_pct": -1.28,
-   "mois_pct": -16.46,
-   "volume": 56.59896121,
+   "jour_pct": -1.2,
+   "mois_pct": -16.4,
+   "volume": 56.6416248,
    "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "Sensex jumps over 400 points, Nifty crosses 22,500 as markets snap 8-day losing streak - cfo.economictimes.indiatimes.com",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZVU1d3BNOFQwQlNTd05sSjFsbzFtY2dHOHRnNXo0Q1A4ZHp0R2FYZzZkRkFoZDZGZlliQTF1bjhSV19VcExwOEY0SXlPZVAyTDFwdEVtQUppUEMtZU9IWnE2MFNjZ0lwOTlNSEFVTEJGbGIzdDgxU3praVotem4ydVpQUmZ3VGEtYW5BT19BOEdqdXBfMDlxVDQxSXRTYzJSYkk0bl9QX2VMUnF6V1o5UnRGUjctRHFtel9BQkRPWXVJLW9fSkhkdUE0WERYaGRoQ2s5U2hlNjlsa2pLNVhqZNIB3AFBVV95cUxNQmR6dEhHaUNEdEpTYnZhRXJ2NDczUjFaOG1WWVZuTk82Nm1DcURCVG9oc0E2Z3RqX25uYzZMZUlieHpscHViYm93em1PX0dHelB0LWV3T2Z4cGZ5eVY4V3RrNnBHUDVTaFY3anZzWGhfc0Fya0pPOW1RcnRKVHZ2MTZJY2kxbzJ4T3FmZXpQQ1NKa29tZkQyWlBqd0ljT2dpOERhN19nSm9lVU9iSm9SRjVUX3RVV0FsSWoyT1ZZYXRJdUo3YVc5ZXZYTTRoYnVIUk1BOWE1dFJIV3RL?oc=5",
+   "date": "Sat, 26 Dec 2026 09:09:16 GMT",
+   "vu_le": "2026-12-26T23:40:38.977822+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Jeff Bezos' ex-wife MacKenzie Scott once worried about paying rent with waitress tips. Now she's given $1 - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOQWJQeDhTdDcxNGhVZFRfbXFKYi0wRnZRY0xqVHl3Tkh1c0pyMXlwM1ZteVJtaFllbmdNcW51Si1RYmFTLV9pRHRfWEN0ZXZJR2xnRUxOcWhYMlNCaGlIRzdraC1QTldGT2RqdXgxN3F3bEtOSGpnbFhwUmhxX1pLQzk2NFNkSEVCNEJudlJva2o2TzlXanNvdmtjbGpieXRtOVpid3BzTjdZS0hrcDJmRUtncGhBSTJNOVlyVVZnYWZHa1l5UndCTDRWSENkWHZJYU1kUXRZU1ZJM3c1bDhXWFJvODB6UlpGWWEzOUI5dGNyQ1hhblBmY01nd2lGQzN6dHFRNFlNcHFycGtqUXBoWTYydVd0VDJTOWtwRWdxNUpsRUxrUjAw0gGsAkFVX3lxTE5QU3BIQjhDV0tsUUo1Y1FlcllpTTFoRUd6S3o1X0lQVy1oTnJocEhZZ2JwZHprbWw5VGNLSHJvSXdrVndoNWd3VzVvZWZXTEVfTWgyTUJUUlJSaTk2eFRVSUtrUndOUnJxLXNhTElXamdzQTBMeTFVUEJ6eV93RWlkeW9lb1FVU1g4M0pNZXZtczFvNnNLa0VQN3hOUzJMZGRQY1Z3NlBLTmpCQnhqVDBlanhkM0RYdTRyWk92cTN6YUhPQVJPVVNNeU8yb2VOYWFyOFBVZXpmTFM5QWlSdWh1M3ZJVWpEMmpvS3lPYzVVTG0yc0ZESHE0VUJxbmRjTDIzaHhhamhkd1FhYVRkbXhxNVdVeGdESS1NTDNOLVN1TmFsdUZPaXV2N3pFbw?oc=5",
@@ -6417,13 +6424,6 @@
    "titre": "Anthropic, le champion autoproclamé de l'IA responsable, face à ses contradictions - Les Echos",
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVEg1TVlOa2FzTWFzazJKM0NSMFVaMTdhUzF4RzVBa1Zyd2dkQUpTYkdfTl9uazk3Y2pyMFc5TXVIWXlJZzNJcDJUYjZRbFRoNzRoZl9aZGlFZElyZkF3VjE1aHNYOWtnSF91VkcyZldLQ2djeGZNSkFDLWljMzdfYmlUTmpPUGU5LUpoNkpsQ0toMk5ET29OclpIZDVZaW92eGhEOENKUUhUREd6RWJ6N0g0UWxWbmJVTGdiMXplZkRuc0dTNVM1a191UVNONEtXM0d4T2N6ckdIa1UwZVhYOU9POA?oc=5",
    "date": "Sat, 26 Dec 2026 08:45:08 GMT",
-   "vu_le": "2026-12-26T09:00:40.638396+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "The good climate news of 2026: Emissions dip, clean energy gains momentum - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGxwOGkwdS10THpTeUNpbEVmUHY1NmEyXzdMcTBLUXlQdnExZHpIb281bGdaQ0N4RVZYN0xyUmRlWGYzN0RxRDVxeXJIc01GYkpoR191VVhKUmF4MWxWYXBXby01WjNrMzREaUFoRW1OSTQ3b1dkWXV4MEJZME8zVTR4UjdyR3Z4dGZpRWczNHhqN2xBWUU2V1ptcmQyYndQUUdjdHR0ajdWTC1JWkE0NmdEcjN5WGRKV2pPNjY1eEJ1QktLLUdUT093UDhuVmd2ZEHSAdcBQVVfeXFMTkFQSU15NzBocHNUUFpkdGdoeFJTczlYQ2ZmSUNyMWN6czZ5M2pOc1RIVWx4WUR5cFVjLWgzVFpQZ3VjUTRNcE13RVB2eWFiWEhwNjRySFVvNEtoMkdvaVpZenR5cWRTSkpFY2tjajR4QTFjR1BWb3RzRUJxSnhOTGduQXpmMk9fcnFhNy1pNWtvMXVRVmVoYzBtS0t6VlNtVVFHYXNHWUcxQzZ5d1NoMEdlWDNZenVKNFQ4QXRWb0JYWDNCSFlYMGRiOGhRRl9wd2NFNV9tbDg?oc=5",
-   "date": "Sat, 26 Dec 2026 02:57:57 GMT",
    "vu_le": "2026-12-26T09:00:40.638396+00:00"
   }
  ],
