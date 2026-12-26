@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45766 EUR, jour -1.81 %, mois -16.92 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45766.11 EUR, jour -1.81 %, mois -16.92 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] The hijacking of AI regulation - Washington Examiner
+- [Chine et Asie] Chinese eatery feeds overseas ambition - China Daily
+- [Intelligence artificielle] Trump Plans to Sign Chip Bill, but China Warns of 'Countermeasures' - Gizmodo
+- [Intelligence artificielle] Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - Nasdaq
 - [Petites valeurs en croissance] Freeport McMoRan (FCX) Stock Looks Reasonable Following Its 31% Five Year Run - Simply Wall St
 - [Crypto] XRP price at Dec 26, 2026 at 1am EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] China Stocks Reverse Rally as Major Indexes Fall Friday - cwibc.co.id
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Le prix de l'or mondial retrouve son vert, les investisseurs restent prudents - Laodong.vn
 - [Défense, énergie, matières premières] Stock splits calendar for: - Yahoo Finance Australia
 - [Défense, énergie, matières premières] How Pentagon Continuing Resolutions Affect Defense Contractors - Envanter Medya
-- [Défense, énergie, matières premières] Rep. Lucy McBath Disclosed More Than 3,000 Stock Trades - NOTUS
-- [Crypto] SOL price on Dec 25, 2026 at 7pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic's 119% Stock Rebound: How QQQ, QQQM Investors Are Cashing in - Longbridge
-- [Marchés mondiaux] Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027 - Yahoo Finance

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T05:20:40.425262+00:00",
+ "mis_a_jour": "2026-12-26T05:30:38.556857+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45766,
+   "prix": 45766.11,
    "devise": "EUR",
    "jour_pct": -1.81,
    "mois_pct": -16.92,
-   "volume": 26.30590175,
+   "volume": 26.75009176,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "The hijacking of AI regulation - Washington Examiner",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTBTOWhodnJVbTdYbnFLcUZkY3lRTUxOUll2ZVJDN3JQaGhYY09wdFQ0WDFQaDBGaHVqTzA0cHVnS0d4R1VPQnlJQ3RtMWMtSzNrcjJCOXRHZ0w0Q3Z6ak04bVJzTkZBZC1UZkRUOVB1ZGtHZTN6S19aWndJRUpVNHFFbG45WXRMdlVvLW1ET1l2WUltTTJFZEhlMm1QRHZRNXpYT2xQdVZ0ckg3Nk91UVRVdnEtV1VCcE0zTVBB?oc=5",
+   "date": "Fri, 25 Dec 2026 16:00:00 GMT",
+   "vu_le": "2026-12-26T05:30:38.556857+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese eatery feeds overseas ambition - China Daily",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ZS3J1QTdyYjNhQXdnR2hXTWQ4Y3dxVkYtX0NMLUVIQkFVX2YzVEZocDFIbGVNRUhUbkx2Qk1INGJjeU5sb3Q4VXdvc1pFVzZveUdMcFdxU0tNb3pBZ0NoeGxrbzM2VUtqUUwtcE0tV3lablMyLVB6WGJXV0djQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 00:26:14 GMT",
+   "vu_le": "2026-12-26T05:30:38.556857+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump Plans to Sign Chip Bill, but China Warns of 'Countermeasures' - Gizmodo",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmp0Z1hOLVhVRkVpU3lGbkZNQTVvdUtWUXh3V0FUYmJNRUVJVVV4cGxJSC0zdzFmaXVxdk5fQ2Q0a1MySFBLRUVDeWFmOHNHQUczbHNsSmpyNjVkblBkUWFLSmlKSlIteHRtNWtkWHpOaXh6bEVEQ2JZVzlmbkdrNXJ6NDR1V0p1UFkxakl2RTFqOF9HNFdoQmdFYmpxa0RV?oc=5",
+   "date": "Sat, 26 Dec 2026 02:01:43 GMT",
+   "vu_le": "2026-12-26T05:30:38.556857+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkJFS0tVZnVFY0dHVzZFb1NERThiellCM2xKS2JRcTJqTE5LWm1MWGp3T2g4ZFMyZmJMVXlsc1hsV2l0cVBxUzAtSy0waG0wZm0yWXdNamRRdEo3MVJEX3ZoSWFKTXU3c25NUkVPYjM3aHl1aEN1RjVzaTlmOEtRYmNYNklQRHdDM2NaYlJySGxaaTktUWxNLXpoYVdlS2NnMUM0eVFhbzRhSzdLSFJQUjU4YlIwU0g2QzhB?oc=5",
+   "date": "Fri, 25 Dec 2026 20:28:00 GMT",
+   "vu_le": "2026-12-26T05:30:38.556857+00:00"
+  },
   {
    "sujet": "Petites valeurs en croissance",
    "titre": "Freeport McMoRan (FCX) Stock Looks Reasonable Following Its 31% Five Year Run - Simply Wall St",
@@ -6396,34 +6424,6 @@
    "titre": "La Bourse de Paris termine en hausse avant de prendre congé pour Noël - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQN0NoM1FHdnpTMG9DUkNrX3NvSFJfX3RNM2xPd0xZNGV3RndmOTdGVFpzTWwwczRFOTNlOXpWSXBueWQyaElPanpqNVd5RnJXZU5kWU1nZEZ1dDBNelZJcUgxalJRY0VqTzRTNzEtZHF6UDYtR01tWTdWcTZ1alIwdWo2UVNIRk50aEVtY0w2VmcxUVhWVzZpY3o2UEtGOHRES2pweC1SeFlIekRlVHQ1M0ZpLVh6VlJQdXdvQnVCajJnLWFrNWNOTGM0V0k3TVpfUDI5REFlaXZMUGhoNUNOYkYxaFRhU0ZvT1ZMMnlHOVlrUzQ3ZjhuZHVwRE5yRVFUZVl5ckd3?oc=5",
    "date": "Thu, 24 Dec 2026 23:38:00 GMT",
-   "vu_le": "2026-12-25T15:30:40.487315+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le prix de l'or mondial se redresse, les perspectives pour 2027 restent fortement sous pression - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZl9VVjRIWlRtMWlZNWFJcFc4Rzh2T1F6MDdMeVZXQ2d3SXNKTGl4WjZCRDREcGVKX3FqZDBQNWlmejM0OUtBdUUwbTMyMGRNcWk5NndHVTFlTEFFNUlrcmhlbDdCUVN1ZE52VkNvM0huWmhiUURobUZFMzJNWGxMWUtPUVFLdFBaTjE4c2xFbFU0ek9hc3FreW1BcnpMSnd5UlVWYm5NMnZ0UUNsZlFSUWF3?oc=5",
-   "date": "Fri, 25 Dec 2026 03:46:43 GMT",
-   "vu_le": "2026-12-25T15:30:40.487315+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "I'm Buying This 1 AI Stock in 2027 - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNEoxV1F4M2RrUFdpaXZoTkE4Wkgwd25Ic1NJVkl3VktrRW9hSC1IdnRNQy1LWDN4NUZEX0VjUXFaMExIOENLVUNETlM4ejFiRTBHeGRhVnlpdW9TMDEyYW9CdmhpQ0JNOXNGZ3lBVV9hVHplS0RjeXRIX21qQTY5S3VkRQ?oc=5",
-   "date": "Fri, 25 Dec 2026 15:13:02 GMT",
-   "vu_le": "2026-12-25T15:30:40.487315+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Global South should adapt, not blindly copy India's digital governance model: Drexel University professor - www.indiagazette.com",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPemIxOU5kblJaTUdLX1NiTm9Ib1BENmxtUmpOZ0tsZVZEVm16elBmcnhPamZSeVJSY1Jtd0QtZFkwSnlMYmpBWlllQXR3V1BySjMxWmlwcy0yV2dvdGdHRDRUeHZUWGhBenZiU1FGV0NwVWZkQzBDdjZuOU9UbkVMWGx2RlotYXhoMS10OGRKREpzblJBNjRsRWZDMnVaVkpuamF2NTRmcGFRWlAzSXhZekcteEV6UHktZ2N4bHNfdUUwNzN0LXRPVUE3Rm4yQUg2NldhVVAyVzdjdlNqQ3c?oc=5",
-   "date": "Fri, 25 Dec 2026 10:38:00 GMT",
-   "vu_le": "2026-12-25T15:30:40.487315+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "31% ROCE, 31% off its high. This smallcap wants to make what India’s steel mills import - The Financial Express",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcDM3djFkOHZySE1Sbzduemc4SlRRMXRlWU85a2ZfX2NoellLUW9rSTBmeFp1aXhSaTJ0VXYyaGFUOGVTeW5ycU1Sd3NJZ1luQWtKZjBnLXRZOTlVSmZwdEpjLUlfM2hoM2RUMGJiM1FheDlKUHhwZ2ZVM1A0ZXllckZkbUcybEVBcmpoc3ZuWklSYkYzVnVrQkZZS2NuV051WTZNZzZMNWxFR19LeGRVbUFTZUY0SUFwbnF5ckhOTS1rV2RHNmd6WDQ4RWgxWGx2eTYxdE1fd25VWE84RXZR0gHmAUFVX3lxTE42ekdrdXVTM213bmJFVVJ3T21OakFtSm9YWWpRZE5DVnB5UV9IdEhGdnhpZnV0Qzk1NmFQU1NhYWNIRUFDdzVLWXhicGhYcVBpNndFamp3MS1MQkFtQV9tYU9rdjJXeU5Vc1dibXV3NlBtdVp3QXpGdnBKcHlOX0Z0V2FaYkRkTHlIczJzQ3FPb09LcXg1Y19jUVdOdWtuWE5ETVZnWHFMRlZfZGJ1QXpqeWpuOXpZcmVUcHFhelFvcUk3eU0yOHZ3c3RJNk52RHF4NEZDZ1NRNm9YQmRzLUo4ZDNULXJR?oc=5",
-   "date": "Thu, 24 Dec 2026 23:40:00 GMT",
    "vu_le": "2026-12-25T15:30:40.487315+00:00"
   }
  ],
