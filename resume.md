@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46196.77 EUR, jour -0.89 %, mois -16.14 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46189.32 EUR, jour -0.9 %, mois -16.15 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies. - 24/7 Wall St.
+- [Marchés mondiaux] A year of market shocks leaves Wall Street split on 2027 trades - The Economic Times
+- [Crypto] HYPE price on Dec 26, 2026 at 10am EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin long-term holders booked $212 million in net losses as price rose toward $50,000 - PrimeXBT
+- [Crypto] Bitcoin ETFs erase weekly outflows as IBIT short interest sits at a record - PrimeXBT
 - [Intelligence artificielle] Closing Loopholes: How the US Congress Is Expanding Chip Export Controls - orfonline.org
 - [Résultats d'entreprises] “Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - 24/7 Wall St.
 - [Crypto] Bitcoin’s Recovery Toward $50,000 Lacks Spot Demand as Futures Positions Grow - PrimeXBT
@@ -453,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] La Bourse de Paris a gagné 2,79 % en quatre séances avant Noël - Mediaterranee
 - [Marchés mondiaux] Wall Street Analysts Predict a 25.9% Upside in Barnes & Noble Education (BNED): Here's What You Should Know - Yahoo Finance
 - [Banques centrales et taux] Taux de la Fed : Donald Trump fustige des hausses "ridicules", ce bras de fer qui menace d'ébranler les marchés financiers d'ici 2027 - Bourse Inside
-- [Intelligence artificielle] Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia? - Yahoo Finance
-- [Petites valeurs en croissance] Crude Price Swings Could Be A Game Changer For Canadian Natural Resources Stock - Simply Wall St
-- [Défense, énergie, matières premières] Turkey Moves to Offload Russian S-400 Defense Systems to Indonesia as Trump's F-35 Deal With Erdogan Gain - Benzinga
-- [Défense, énergie, matières premières] D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026 - The Economic Times
-- [Crypto] Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite ETF outflows - The Economic Times
-
-Sources indisponibles ce passage : 2 (exemple : actu Marchés mondiaux: HTTP Error 429: Too Many Requests)

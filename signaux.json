@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T14:00:55.246424+00:00",
+ "mis_a_jour": "2026-12-26T14:10:39.680754+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46196.77,
+   "prix": 46189.32,
    "devise": "EUR",
-   "jour_pct": -0.89,
-   "mois_pct": -16.14,
-   "volume": 43.0322463,
-   "volume_relatif": 0.23,
+   "jour_pct": -0.9,
+   "mois_pct": -16.15,
+   "volume": 43.62181029,
+   "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies. - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTldfczh4ckRSTEVTZzhFX21PTDY5Y25iQndjdnlfTVZGT2RMZ2w5MFBYbjVWaW96N2cyZVlSTkVkRVd5UEFzWklEVVBEUW5LeDB0NFp4MkxUMmdILXFxOTNLMV9GX3ZSOEpsVVpHWnJEclhXdFVKLUNWbk1UQkpsQWowdkFPR1ZJYWJlaWdWMUd1czcyTGZZUy0yTzdRM1IxTTZyNTRzc3lyM3VjNklRN1h5N3lFdG5UT3BCWXByVXNvVW5sSUE?oc=5",
+   "date": "Sat, 26 Dec 2026 14:03:00 GMT",
+   "vu_le": "2026-12-26T14:10:39.680754+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "A year of market shocks leaves Wall Street split on 2027 trades - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjYxM2ItNlE3dHlGeHVqYUNRS1dmTmJEZkVrN1p6cGJHQ2NGV1ZhNUpLUVZCVTRObU5LdERZaHpERzlqZFVlYXh5V1NTYUZJSjMzaFBTYnBWVS1tNnlzTWNCR04wQ29kUlpob3J4NTV6UC1mcXZuMHhaa2VJVEwyakJpRnZzc2EtMGI5OGdRX0x4cHl4RFRRNmVLMHVXV3U0SzJ1TGQ2dmFtRmxRRVBZbkdxS1ZwMTg5WF9wazgzb0VPa3RkNFlaZU84cFhWSG5QU051M2VQc9IB3AFBVV95cUxOVmdZY1ZnczlHX3pjNF9jRGthRmY2djhJZjdzU0owZzFZZzBxMXZCTjR5RjFmaFJNQnFDWjUwWlBpWDlJSUstdTlqeV9TUXI1dTdEXzdkRUh1a2hvVjRtUUhxc3FKSmFMbWQ5T0RqM3dBSndWLVpVXzB1Y3VzSXRyeXpuVWJieldiZE5EemY1Q3lBcmpYeDlhVXRnREljdEd2ZTRiR2NOTFc0TUZzaVE1U3I0dElJcy1CenVFSzQtenprRHhBZlYwbFpjY1dlbHdrc0RiMXI1SGRlOVpP?oc=5",
+   "date": "Sat, 26 Dec 2026 02:59:32 GMT",
+   "vu_le": "2026-12-26T14:10:39.680754+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 26, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVFRxQ0tiSTdOcmR5QjR3SE9PdTdIdlN4VF93RVAtRENwT1dPZWcteDJISDdGNVVQX01BXzVrczg1ME9WMU5pYmY0RXdmOEp5RFlZTzJBV2k4VW5hUWtrTWJpUmk0S2VuRGs2anJGYUQyd0tHUVYzby1vNTBKelRwdFdyN2ctTHpUR3pfVVdWWWlBWHdfNUxKdjFFV3YtRVBWaFZwUlRlajFFbmdtd3BaZA?oc=5",
+   "date": "Sat, 26 Dec 2026 14:05:47 GMT",
+   "vu_le": "2026-12-26T14:10:39.680754+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin long-term holders booked $212 million in net losses as price rose toward $50,000 - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVFBQXZ1ZXJaS3F4VzZhSmYtOGMxQ0JxNGNya3hZQk9UZERoZmY5cXFjU0ZwUjN4dzQwaDF6eDNRbEVlNzlFSkxUVjNlNlJsaG9TRG1LR2FsVHVUTGJsNGExYUU4ZTgxQ2VIQk9MQ3IwQ0FKMUJSUEZ0VUNuMElaWWxaY0loY01veUVjMWhJM1JqZlhrRlc0a3NuUlZlTkhSWkRzelBJSVlDdw?oc=5",
+   "date": "Sat, 26 Dec 2026 14:01:59 GMT",
+   "vu_le": "2026-12-26T14:10:39.680754+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin ETFs erase weekly outflows as IBIT short interest sits at a record - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMFhRcUFPdkF1MkxSUDlHcGQtdzFhR3otX2JGb2ZtcGx6dWNfNjRxNWxUTjJER0Q4M2V1TDh4SGEtZUFVMlJTaEt0TWxlRUhDX0o2ZzFsTVRtRmhCU0xrQ2NuUDYxbVUzaWh2LWpoUE9CMHh4c1BFeU40M2NvbDlaSDJGNlNyc2MyaUhadTh2RzlFTDFhYWwwQ2h3cDlDeXVlVk5J?oc=5",
+   "date": "Sat, 26 Dec 2026 13:05:21 GMT",
+   "vu_le": "2026-12-26T14:10:39.680754+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Closing Loopholes: How the US Congress Is Expanding Chip Export Controls - orfonline.org",
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFpNX0d1V0N1V2hxRDhZcXJ1TkhZZ2RTTmdWVEVQamlpMGhuVWk3MXlNT0dockZPS1R0ZHJWd3hqa2ZHd2J3U3daRi10Q3gzdlBFUlV3NmpTdERObE9WNkJwUTlpY29RcnFrZEpvTjhyd0ZoX2hrZ1dGVFFIcVpmUmZnV2s1cG13WmoyNFloM1JQUUR4bnVFWjEyV25lRXhrLW0tTWxlY2JMUQ?oc=5",
@@ -6390,45 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObHRyTFNaTGFOcnI0ZUpOOTFtZV9FM2ZPZmNpNkpBVWJ5ZjV3akVTb1VyVWlQbU9xYXFKY2M0akdJMTJEQ2NlOG9lM0hSOEZwWEJVNW9WSlFWZWFrdW1rd01YLW0tODVBN2g4b21zYUVxN0hJbzY1VlliT3NRa1pQR2w5bWJPNlVpMlR6bTZlLS1FYjdYZmo4?oc=5",
    "date": "Fri, 25 Dec 2026 21:04:37 GMT",
    "vu_le": "2026-12-25T23:00:38.004386+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "TSX rises as precious metals rally and trade truce extension lifts holiday mood - Investing.com Nigeria",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN2M4MEJqd1lkNTB3azRONGNMQVBVeGZCNE1qTVpHc3M0Q1pxLXY5VVZtc1hyRjVaV0RKWHh3TEoyYk5hOHdNQnBFQXdVYkF3bkw1Y2FXVlZLUzNudDUzRzNzZ09Vb3dDemp2N1RvOWhpRjNNVWo2TFpaWjY5WktSRUpMT3NXM0hkX1kxNTVxZHBVeWJBbDZDaDN5dkM4eWRieUpPVXdzWXVzck5uTXAyN2tkaGtvQnByWk53X3lrMEZMdlNsMzE4b1kzY3RYNEE?oc=5",
-   "date": "Fri, 25 Dec 2026 00:45:00 GMT",
-   "vu_le": "2026-12-25T23:00:38.004386+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "5 Stocks That Historically Rally After Christmas - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MMEtwWEN1djgzUHFGRkpRUllwWkdVb0g2MXZLQm1Wb1J2WEFmaXE5aVFLSWM5NzZ3VUg5UXZlSF9qUnpZTDl6VTduRFlFOVlGRUNqVGZpLTZsN2Q2b3VoZ1kweG02SHQ0Ym16MU5GdGlkeWtX?oc=5",
-   "date": "Fri, 25 Dec 2026 21:04:37 GMT",
-   "vu_le": "2026-12-25T22:50:38.487328+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeHlMQVN3M09yd1pkeEphWFA3RTlocndQcDZvU1NYb1dkeVpyYklVb242bE43YmVIQjlTNmdQU2w2RkZpbnp0aUxGWGwtNzY5ejB3SjN1dTV6WWJHZmlkeE9PZ3dNZEVvdzEwcEpXSlpvaXZpMVZCRjhhQ1VvSzZ2UFlTdnV4OE1NbEhKNk55SHdzRHl2NVdKdXpzZzFPY0U0c1NETTdoMXZabHpsYTNFLUJ1TGRLR3F2YkhtNnJNMDRJTTJOYmtCbEc4NDRiSVdlalJZeXdfb0lpRE1IeUlQTzVDVFBYMGJUaG5N?oc=5",
-   "date": "Fri, 25 Dec 2026 11:29:53 GMT",
-   "vu_le": "2026-12-25T22:50:38.487328+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Five new challenges for the AI industry in 2027 | Takeaways from the WAIC Hong Kong Global AI Conference - China Daily",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GTzVLYnY4bzNqZnhsU1djS2xQdFdkTmh3amlTaXpTNEo2b0swdWQ1Tm14djIxQ0lQVGJaQzI0SXZwUzdmWVFFdHB1QURIX0ZmM2pzZEE1cDQ4ekNWU0NKaVdWOENpNWpxWHdRZHAzTTd3MEw0V280ZGpMMnUzZw?oc=5",
-   "date": "Fri, 25 Dec 2026 09:05:36 GMT",
-   "vu_le": "2026-12-25T22:50:38.487328+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPXy01SG94QTV6Rkw3cTBOVVpqQ1BHYU5zeVliZ3pLOEppNjhZT1VIemFXcm0ybTBIRTgxZVFoQ3RTUUNuSkFISFN4N04yd241d1QydnlDUE9NMWFXR1dUOUx5Z1owcHF6RHNhQW9CdS01U184c3kyWldkZkhIYzZZRV9HZ2o4aGx1NmlpR25sZVBfbHRidU1leVlJSEh4OEdYWWc?oc=5",
-   "date": "Fri, 25 Dec 2026 10:29:02 GMT",
-   "vu_le": "2026-12-25T22:50:38.487328+00:00"
   }
  ],
- "erreurs": [
-  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
