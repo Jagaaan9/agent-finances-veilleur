@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46050.29 EUR, jour -1.2 %, mois -16.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46033.71 EUR, jour -1.24 %, mois -16.43 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail
+- [Chine et Asie] What Moved Markets This Week - Seeking Alpha
+- [Chine et Asie] IPO in HK fuels global push by fast-food chain - chinadailyhk
+- [Chine et Asie] 3 ETFs That Hold Xiaomi Very Differently After Its Q3 Update - Yahoo Finance
+- [Pays émergents] Who Really Moves India’s Stock Market? Meet the 2% Behind 92% of Trading - Open Magazine
+- [Défense, énergie, matières premières] Politics And The Markets 12/26/26 - Seeking Alpha
 - [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - AOL.com
 - [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Globe and Mail
 - [Crypto] Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Circle’s $100 million Variational deal leads week of about $118 million in crypto funding - PrimeXBT
 - [Anthropic (FR)] Dans 500 études, des chiffres « mesurés » sortiraient d'un ordinateur - Mediaterranee
 - [Petites valeurs en croissance] X Energy (XE) Stock May Look Overvalued Following Fresh SMR Project News - Simply Wall St
-- [Pays émergents] The Iran War Is Reshaping the Global Sulphur Market - Yahoo Finance
-- [Pays émergents] PGIM Quant Solutions International Equity Fund Q3 2026 Commentary - Seeking Alpha
-- [Pays émergents] IBN Stock Price and Chart — NYSE:IBN - TradingView
-- [Défense, énergie, matières premières] 100% Coal Tariff Puts Peabody Energy Stock And U.S. Coal Producers In Focus - Yahoo Finance
-- [Chine et Asie] Chinese eatery feeds overseas ambition - China Daily Global Edition
-- [Chine et Asie] Activist launched a campaign after her friend was jailed in China. Then the online sexual harassment started - Yahoo News New Zealand

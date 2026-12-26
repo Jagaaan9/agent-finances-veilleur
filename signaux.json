@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T11:50:40.217108+00:00",
+ "mis_a_jour": "2026-12-26T12:00:39.524638+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46050.29,
+   "prix": 46033.71,
    "devise": "EUR",
-   "jour_pct": -1.2,
-   "mois_pct": -16.4,
-   "volume": 40.1567471,
+   "jour_pct": -1.24,
+   "mois_pct": -16.43,
+   "volume": 41.34536338,
    "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV21nMXVXVTdVWHZFRGVFZXA5S0V3NVA1bFRUZ054Ny1KaWNqUzZlNWJIMzVWbTQ2ZDNwbnhoX2I0YVBuZW41bHAtUngzRlU1aWhhSF80YWM5VlRTUks0T3lCN2NkM0ZjUEhOb0loWGdOWl8yRGMwRFo2T0J2ZUNtZFhjb21ZTGd4Z0dwX3RVZFBPNlF6SVBNRWtKVVctVmc3TXpVYnlXaU5rMXlxTW1JMmFnc0REOFJNdHBpajlhZFBuWjA?oc=5",
+   "date": "Sat, 26 Dec 2026 09:43:29 GMT",
+   "vu_le": "2026-12-26T12:00:39.524638+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "What Moved Markets This Week - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02OTkwVFlETkhLTWRocEVaN1VIN0puMjMtZWxqOTNtTjc2SnBXOEN4LXptNGZYNmItTHhvN0ExbHBGUlRlckpBb1Z0a0tnalNFTms1MVlwQmd0MElQTFp0b2F3WVJIZ3RlTnhjTnB6M0hPOEFHUVNGSA?oc=5",
+   "date": "Sat, 26 Dec 2026 11:44:10 GMT",
+   "vu_le": "2026-12-26T12:00:39.524638+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "IPO in HK fuels global push by fast-food chain - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jVDNEcHFqNjBDZGl5cEFnQ2F5cUJxeGgzX0hjTVcwMzQ2bjBhWTJQWFJGTld0RzV0bXp6a1RlMlRiMHY1QWxndGtfZ0YtWEp4UHJDNDdDRjk?oc=5",
+   "date": "Sat, 26 Dec 2026 02:04:52 GMT",
+   "vu_le": "2026-12-26T12:00:39.524638+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "3 ETFs That Hold Xiaomi Very Differently After Its Q3 Update - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOF9fbXE2ZWlGVllERmlWa0FCQW0yczVkNTVHV0ZQQW1uMTVFeEE5RFdscGw0SlEyb1gyWWl1aVB2S3J3d3U3cHB3LXdGU25DOFJXU2cyby1uaDZCU1VDQy1kaU5YRzFHeFN0VnNrTVNqM2ZJc3E5SUhUSjEydG9aSUNlNWVBQVI2NHhXZnhsRHBsdw?oc=5",
+   "date": "Fri, 25 Dec 2026 17:06:40 GMT",
+   "vu_le": "2026-12-26T12:00:39.524638+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Who Really Moves India’s Stock Market? Meet the 2% Behind 92% of Trading - Open Magazine",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOG0wSE9naHdvMDhqXzFUN2xKRkN6ZmtSOE1DazZ5NzJGZTBfRkNRMlRiMDI5N2p5ZERjM3RXSk0zTUU5akI0UFRWNGFuVnJQbXNneUFhcjBWTkpkMFJqVVZGQTdkWW82dVRBRlJicGQwckl3d1RuRHRlMHpHX3lfdnp6dk4tN2NCY0ZaV2p4dHdzNkFaZl9kVGdyYWw5VnF3bU5EbWxScks?oc=5",
+   "date": "Sat, 26 Dec 2026 11:51:45 GMT",
+   "vu_le": "2026-12-26T12:00:39.524638+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Politics And The Markets 12/26/26 - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oY2JUMktWSE1rU2pEb0JNUG9zWlVIa3dCaFMzU2hnaFFENFRRbklfY19zdno1OG9BY0I5QXJTQnZBZmliY2Y3al90NFdFMTVORXp6ekFic0U1eWVVckJWb1N4SW9VQ1d6MTZ0aUpWSm9BdTQyWkJFUHo1SmY?oc=5",
+   "date": "Sat, 26 Dec 2026 05:00:00 GMT",
+   "vu_le": "2026-12-26T12:00:39.524638+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - AOL.com",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR3VrellsNTEwQXkyY0w3Y292UVNrY21rZXdCNmNubXRER1hqVjlWcHBPNDJ2eENCMm1GTkFBQ09ZeUxGRXVDYnRoXzRlY0JTMzNKei1neXVyLW5TVXFSWWNqNFZSb2JPckkwNjJMQjZHb3dpNWVJTDdDWWdDdWdSRldoNjloRWFqR053ME5wMV9ZaVZuZG1iSU5LeVFBRGI2LVhDMnF1WWtic3I4clA2YXlVSDdZZ1JsWnRPSzMyWmpnTmVTaXc?oc=5",
    "date": "Fri, 25 Dec 2026 19:52:30 GMT",
    "vu_le": "2026-12-25T20:00:48.424264+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYk5Pc25qSGpCb1NnVHprbE9MX2Jjb0RwV1dfRWUxRnczMFdYdnhxcXNPaDFpVUM1ZHlkQlBpZndlVmFPV0xBOXBvaHUtVG9OOE1WT2R6b3E2eEVXeGRxUnFaSU5sNG1qUDYxSkpDYUh3OXU3ZTh0d2pNbWw2NHRYRVI5djFMQzRiV2lEektFaFJrbU9aLWVhbVBZSlhpSmtmRlBMTXZjbDlLcU10UV9YczQ2Zmt4SzhXbWhjTGxkTkdDekhRY3NlVF95YVJrUkpxZjZxcFRPVVVUNlk1SDRqdnpiWXpPLTFRTlJJ?oc=5",
-   "date": "Fri, 25 Dec 2026 04:42:04 GMT",
-   "vu_le": "2026-12-25T20:00:48.424264+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Ferrari N.V. (RACE) Stock Price and Data - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rOTIyb3BQeHBCMnJNdWxMbEZvLU5SaE1CdU9WTHBFanJmYXhMMTB4dDlaWVI5cFNfZzZGMXBaWHRWYkpDRnJZcDdhSUhTRUFfR1ptbDhtY19HQTNZdUptSUVkRWhpR0Y2?oc=5",
-   "date": "Thu, 24 Dec 2026 21:45:05 GMT",
-   "vu_le": "2026-12-25T20:00:48.424264+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Midcap defense stocks: valuations and outlook for 2027 By Investing.com - Investing.com Australia",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3FyTll4dE9tOU5QZ1FpTG5wS1VQa3BWRlBhU182MnZwaHBjcFFqN3RCYVZMaXEtdG90czctYXBxQ2E0VHcyazZFMmIwdGw5UExRcXJhZm96R2MwdlRqREdKSEk0S3d6WW9jN09BR0VLZUF4MGUwVDNGWjJKRXU4X3FRMlRXdG9uQmlBcTVQQ2VaMUVRN19NTzRuZWYwRGR1VE8wMjNJZ0ZuaTk2cXhSSmdFSHU?oc=5",
-   "date": "Thu, 24 Dec 2026 20:22:36 GMT",
-   "vu_le": "2026-12-25T20:00:48.424264+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNjdYSnB1b3ExSlN5blowNU94TGJvdDROaHloaHJXUWlQUGtrTzBwZGJDVTZWUl9RMEJnZnVLcGZ3Z3l4RDFXU3NRaW9UeW5LUEpnVHI1bi1pemtxeUViMVZMMzVSYVFuRmVPT2x5S05OT2Y1SEpsZ2ZqQUotMG93NEp4WEFyTm53QlRiM2xoRWV4cG94cUJKem1WS1Bac21KOFhJbjRVQ19kVzRfczYyeUZTRzVjaXpSVUk1djFkMWpDa24yWktmRU1lbVZiUmlJcHB6QllhOUFqYXRoUDdwc3B4c2tKcTRPbWY4?oc=5",
-   "date": "Fri, 25 Dec 2026 09:35:54 GMT",
-   "vu_le": "2026-12-25T19:50:40.857309+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The 3 Best Stocks to Buy Before the New Year - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ05KeE5rejc0ODRfSWJQMFZncFAtbmZDR2FZeTVOdzR6dEg0bHZhX0RrdE4xQUFLZ054YkhHeThiUlgzTU8zbEVqOWtJRDI0d256UnEwWGx6SGdyMVVKS05ZZk80elBKSVV6bDIwNFpCc0h2MVNzMl96U2ZwVE9WOTk2YkVwN0NRMF82UlNrb1FZS2ZTN2NrT01rNXdZLVVoOUtMaFEwTUNnX2xxcnlmYWgtYlNVVjZyT01Cem1RZ1dpbEFQS2pXbA?oc=5",
-   "date": "Fri, 25 Dec 2026 18:53:32 GMT",
-   "vu_le": "2026-12-25T19:50:40.857309+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "New report digs into the off-screen drama of Ellison’s $111 billion Warner deal - Digg",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5SZlBhdk1uYjhZVkJYaWh2dnlwdU5LYjh6MEh4ZjFERmVaSldPWmFxc2pjWEEzM2hlTHFrenF0VV9vb2NCbjdnQ1ZicTRHakwz?oc=5",
-   "date": "Fri, 25 Dec 2026 18:24:43 GMT",
-   "vu_le": "2026-12-25T19:50:40.857309+00:00"
   }
  ],
  "erreurs": []
