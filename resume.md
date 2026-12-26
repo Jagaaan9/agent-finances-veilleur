@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45769.77 EUR, jour -1.8 %, mois -16.91 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45843.33 EUR, jour -1.65 %, mois -16.78 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] Coinbase (COIN.US) suffers $80 million theft; BTC retreats to $49,000 - Moomoo
+- [Crypto] Market capitalization falls below holding value; DAT companies turn to staking for survival - Moomoo
 - [Marchés mondiaux] Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet - Yahoo Finance
 - [Bourse de Paris et Europe] ORANGE Cours Action ORA, Cotation Bourse Euronext Paris - Boursorama
 - [Pays émergents] Sensex, Nifty trade lower in early deals amid mixed global cues - DD India
@@ -456,5 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Space Exploration Technologies Corp. (SPCX) stock price, news, quote and history - Yahoo Finance UK
 - [Rachats et fusions] Japan's Kajima to Take Fudo Tetra Private in ¥62.6 Billion Tender Offer; Bid Price Roughly Double Previous Close - BigGo Finance
 - [Anthropic] Trump says AI leaders signed a 'constitution' to police themselves - ABC News - Breaking News, Latest News and Videos
-- [Marchés mondiaux] US Stocks Rally as Tech Shares Rebound and Inflation Rises - cwibc.co.id
-- [Chine et Asie] Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - Forex.com
+
+Sources indisponibles ce passage : 1 (exemple : actu Anthropic: HTTP Error 429: Too Many Requests)

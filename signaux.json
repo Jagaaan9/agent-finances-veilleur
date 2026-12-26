@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T05:40:40.408594+00:00",
+ "mis_a_jour": "2026-12-26T05:50:40.995218+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45769.77,
+   "prix": 45843.33,
    "devise": "EUR",
-   "jour_pct": -1.8,
-   "mois_pct": -16.91,
-   "volume": 26.90200043,
+   "jour_pct": -1.65,
+   "mois_pct": -16.78,
+   "volume": 26.92277872,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "Coinbase (COIN.US) suffers $80 million theft; BTC retreats to $49,000 - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWM4ZFlPbmplMjNEam9wa09uV3VuUXpKRzhRaHN3NFhlLTlFekdXb3NmYk5kb21TNmNrRUlOdC02aGRWdXFxY1BYQmtuc1d1akJIM3p6RkdYVEgtc1RwbHZwYkQ3OWh4eHdwMFoyaFBnSTk2dEZua05lWVVzS211UHNia0o0aGFGcGhKN2xRSmU0aTkxLUxaWXo0OEZXVnJha1U4SXYyN0ZVQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 03:11:05 GMT",
+   "vu_le": "2026-12-26T05:50:40.995218+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Market capitalization falls below holding value; DAT companies turn to staking for survival - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ3kwZVFFU2s3eWtqMkJxRkZ4a1RabW1zOUpfWGVuRFRxZTcxT1dkWjQtbjRvSVNMVkppQlNESjVsQXgxd3M3dEp6UTkyUVhMa3lVM3Jwc0ZpR2xueUlHX0kzZUJ3Mng3TFVYQWl6QmtkQ01zVUo5Y0YyamNXOFZKLU5aM3RoR2lLRlFXWUYzVjV4YTRhSE52RWJmUlR0dWJwT0FNOU5JVGRFeDRHNVc4RW1Tdw?oc=5",
+   "date": "Sat, 26 Dec 2026 02:35:12 GMT",
+   "vu_le": "2026-12-26T05:50:40.995218+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjRpZXpQT3FnNF85a0szalFKV0l5OE1HZXZWSVMzby0yTzRURlFzTDMtMVNUaHFpcEpiTVN4anNqTDczODNfMVNOOGcwYTQ4Y0hMdmNaRGNjY1I5U3FHcDlLZzhGcUxJY3AzOEZ5Rnhra1FmWFZSLW9KRjFHVFkydTYwbVBqOGdRSzkybzdXMnBObmtWOXRUZGZ4REVnLTZaMFE?oc=5",
@@ -6411,21 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMUJ2QzlRYTNlbk1iV1JxaDhLQkx3MmZiRlRXQ09udW5la19FaVJMLVJ5c0RJNVVwTkgxQ1FnR042VWdkR3JmR0NVQkVtV3N2MS01QWcxTWxubEpHR1lwaUpkNkdRV05LcUdZdUE4VWpuOHBxQWFsMnltWERrUG9oRW9GRXVnaW10bzQ2WVNfd29WV2U1UmllV1NvY0t2blU5bkJQWGtpNmpXQlJ6ekFMZmMybjlESDBYV01paktIQUxlU3RXOXp4Uk16RTd3ZTlyZFppY3Nmb2FWVm9pYnc?oc=5",
    "date": "Fri, 25 Dec 2026 09:08:00 GMT",
    "vu_le": "2026-12-25T15:40:38.065139+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnZZRFNTQkx2THVhTFBiLWprbGNOVGRhbzljVzZEYmZ6Q1NHMjBtemF2d1hsaWt2emY5MUNyNlNXTF8zMXVxQkMxQ0taaUhScW5XNkptb0lQaUlyU0lfcXZzUDJBWEVUQVdMdEkxOHdmUTBadEg5ZFdpX1praEhfUGJvWE1vZC1VM0pPN29BM01LZGZrMEE3UVdpMHBrV1ZIVGc?oc=5",
-   "date": "Fri, 25 Dec 2026 14:20:02 GMT",
-   "vu_le": "2026-12-25T15:40:38.065139+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Prediction: Defense Stocks Like Lockheed Martin, RTX, and Boeing Are Set to Soar in 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSnMtZWpmVVN4d1Q3UDkzTVNjVVFCekVQVmd4UTBlWVA0ZVRqeFpmRTkzRy0xU2JmQi1GR2pnU1h5NU4tUldJalBUakE0TXVwTy1FSWNBcjVyN3ptcXhlMXcta3JJbVpaNjJmaUt6WDgxMks5YW9MX3VmNXNXazVpUW1yalpQS2NfZ2xNY2RDOHlpYk9WS3dHZktJMGZaaXRtUWpaZE52a0p3MDNacXdwRWZFMjBsYmlRSzM2X0R3ZVkxRDVYTC1jRWF6T0ZVb3ctTUE5WVoxUkw5Ym9aYzJCVlltbDRLc1A1M05CZVY5Rk4zZU16QmRaT3JJSE9zOEE?oc=5",
-   "date": "Thu, 24 Dec 2026 15:40:46 GMT",
-   "vu_le": "2026-12-25T15:40:38.065139+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests"
+ ]
 }
