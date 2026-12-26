@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T10:10:38.037498+00:00",
+ "mis_a_jour": "2026-12-26T10:20:49.421511+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45590.6,
+   "prix": 45704.56,
    "devise": "EUR",
-   "jour_pct": -2.19,
-   "mois_pct": -17.24,
-   "volume": 33.73910382,
+   "jour_pct": -1.94,
+   "mois_pct": -17.03,
+   "volume": 33.78983829,
    "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3628,6 +3628,41 @@
  "actualites": [
   {
    "sujet": "Anthropic (FR)",
+   "titre": "SpaceX, Anthropic: 2026, l’année de toutes les démesures pour les IPO, en attendant OpenAI - L'Echo",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUy1nOFdHYkRNYko3LWY0QzN5U2hyYml4X0s0WnM2b2pmMndDOXYta3hPdzczU2ZHNFJmRWQ1Q01vNFlxamx5WEtyb3hKdFhhb1FDMnJWTHpPNW5BeHdhNlktLXozUkxSY0dVNU91M3dCRzJQU1RvRVpyX2ZfTGpnX3hDNjBQMDFud1hDT01kOUJybm40NXdlTmR2Qld0QTNPMjcxN1VyazB3cFM1UWdiNWViNXN1bnFqZzFHWHMzTHlHNmhuNUtuZUN3UVpLZ0tPaFBDVXdSUlE?oc=5",
+   "date": "Sat, 26 Dec 2026 04:06:56 GMT",
+   "vu_le": "2026-12-26T10:20:49.421511+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "The 2026 Lifestyle Stock Market: Pilates extends rally, but strength training could be next breakout - The Straits Times",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeFhVaHdxaTF3bjJfVjh3RXMwUlVJak11NnBKdDVhdTVjU1VFblVteTdGV1VHZVR0b3BYZEY4YUVSYXV6Z1loaHNRVmdSX3FuQTBLZGtWd2VfOGJLNGRjdXlpUzhrRzNzZGNYUXVuTFZnemlTZlJHb0M4TnUzYW9WV3hwNzl5eUwxT3M4X1BjR2hsdk11YzVIV1JzaTFlN1d4UGUyVXRyTG1MSlpr?oc=5",
+   "date": "Sat, 26 Dec 2026 00:05:00 GMT",
+   "vu_le": "2026-12-26T10:20:49.421511+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "U.S. Could Widen AI Gap With China by Over Two Months - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcV9FYzVJdzNNT2ZWSWlCYVdlcDJPYW1WV0FxV2I4cUU5S1M5NXFHNC1jUWFEcmg3LVRmNEJFM212TlNLYld1XzdLX29vZXJPR1B4SWNJUGVkR3BpcmtfSENIbDB3eThGb2ZDY3Z3VlBpbWhZSXB2aDBxb1V4OGFDT1hSWWdKbDlq?oc=5",
+   "date": "Sat, 26 Dec 2026 08:41:24 GMT",
+   "vu_le": "2026-12-26T10:20:49.421511+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026? - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdFZHUl9BbUh6aDBUR1FXbTNqLXZGZjFOaXYxWFVSYkRfU1ZIN0lvdFZKcGR3eWpsN3BlZUlRQ1NfSXVNSVBmbEdCMUZBdFgyVVZaV181bmp2U0FDM2dQX25fTXhMdUpidDFxZXJNZWhiMFRvTGJVSGpad2dSRS10WFMtRE5NcUZRQS03SWxVNjV3R0ZWTTBqTzRrT3hTQkI1ZERFUFZkdVo1TFJjdFJsejQtR1NaVUJ0eFhiR0dwQjhYdEI2Wjc0V0pFWkt0d1VwdV9Hc000MXJGS2NM0gHiAUFVX3lxTE1FbzJQbDNGSnJrRWo3QXZMZFJsLWJkZ0ZJNjVwaVVKanJlRGh0aGJaMGVTcy1uWUZEZnNhY1N6RGNfWFZFTkxyNDA0VTVLNHNLWTZCVlZrS2UtX1k0ZTgzTjdGbUJOQUJIbDkxYllnYlR5elZlSi1QZ3Jscm9qYnh4M1JPcFRRNDFFMHRiUmhfb3VVUDlESklfcm55QzBoeU9NUDA2ME04VFJXamJmS3JpUU1DNlpOcUcwTU1ObEhjeW80VWk1Q2JWZE5fUE5lcWVHd05nOEtyU0lqak8xNTI2N3c?oc=5",
+   "date": "Sat, 26 Dec 2026 09:37:44 GMT",
+   "vu_le": "2026-12-26T10:20:49.421511+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 26, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbW0za0poV3RnT3JqeDduVUVUYUpreWlETFRRdkNjdXVjZzFXVkxKalpYdTBqUlNCZnRqSy1GVGFZVDdFNVVpYWgxWXRPdW1hMUV0ZkdkYWJxbWU3c0hRbnNPMHllRXg0Vk83QVhDc3VaRW9iSWtZSFMtbkRNSVpkUVl2OURSNTQ2THhWVndzWHRua2NhU0lfUDVPV1JVNUQzQ0p3X01LdGllaTRnMUE?oc=5",
+   "date": "Sat, 26 Dec 2026 10:15:19 GMT",
+   "vu_le": "2026-12-26T10:20:49.421511+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
    "titre": "Presque sans voix en répétition, Félix joue sa place ce soir sur TF1 - Mediaterranee",
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdHFpaWY4dzZFdGZTekEyUWdqbmlQVkFwMEcwNlF2Mmw4Z0xDT05yQUd0NTNKUVMxYmpsdi1DZFhzeFQ4MFBwS3V5alE4TVRRMHM0LXBKOHBOY0ViQ3lHWmdaOGJkUTI1Ujl0aFJwVUFpTGtYYUdjQ0JObjZBd2NUVGhUUVNMODZJaEhrTHlEd0V6c29kQnU1ZjBpd3ZuaVA3YklmVGxZQTNUVVpJaGpJ?oc=5",
    "date": "Sat, 26 Dec 2026 10:04:47 GMT",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON29LMWVvZmV6QnNqVWtFRXFZaFAtR1ZXRFRaM3UwSzVveGxDYjEwczc2ZWY3WGZUOHZqRVVfdElBQ0xqZUJnVGRfTmg2SjIxd3JIYy12dm5jWEdFbXNycHBkMlNZRlY4UFpQSHVhV2RPYTRIdHZDcWxad3FFOHRCU3lQaGdvY3BlZjJRZGJwUkhJS0REZkhIeHE4UU5VWGYxYU5IVXQ1b0pGaktYSUNQRzRxQWR5T0NKQ25MR1RsbFJKX0FGWHg4LXJtWjdHME9SMjN6a1dQanpvOHRxLWdrZDFVVVpndw?oc=5",
    "date": "Thu, 24 Dec 2026 20:25:00 GMT",
    "vu_le": "2026-12-25T18:40:40.158963+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "The 10 Most-Hyped Crypto Projects of 2026 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdS1rLWFRa0JYeW5uWXBNUmlEb3ltX1BpV0ZvTzBVREc0N1pGcGFuOEM1SFY4MHZpUGpucldqc2haLVpXVzlLR2xvZjBIam1SbzViUXRKUFMyNkxzWTA2c1B3Mi1ZRm0tdmpHTlFYeV9jVlhacXJ3QndGLWFOUktfbnVqdnhSenhjWnlPZnlFUVREeThHSlN0NVB3?oc=5",
-   "date": "Fri, 25 Dec 2026 18:01:02 GMT",
-   "vu_le": "2026-12-25T18:40:40.158963+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Comment une IA plus puissante pourrait remodeler le marché du travail en 2027 - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYmpKa2xKdUYwRVFqRHVKcU81d3MyRjRZc0dTbk56b0Z1V2g4U01BVUlSelo0NkpuYjd1TWcyRVZ4M1NwVVh0N3pjR0FtNTJRcXNPcUpfa3VjX2dISE5fdlpkMWlkSHJNcG44Z2JLZHZBZWZVVHRDOVV1enl1TWRDVjl3dUpCSnpiWktIQmlIcFVuZmVTUDhGUVJWSzBNeV9rR3QtZ0h6bTRQdWtVWlQxa2JLZ0FwamlIMUdPZDhnRQ?oc=5",
-   "date": "Fri, 25 Dec 2026 05:20:00 GMT",
-   "vu_le": "2026-12-25T18:30:40.173661+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "France 3 enchaîne « Meurtres à Chartres » et « Meurtres à Colmar » samedi - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEpNSWhEREt5bWFjdmZCWXItRjJoVEFwYUZkWVV4a2YxcldoOTZfNVA3SV9jS2dMQ1VOc2pqT3pNa1NTRHZlaWIyQVRNOEtzTWdiUmNseURaTUtUNDBRNTZxeEJtbWhIWWFFNkVlYkFUcmZpeFNXWTZpeTNGNTVnX053ZnVIUFBRTzZSM0lud0JmQnVzeWtyLWZoclFWa2FTMUprQ1Ftaw?oc=5",
-   "date": "Fri, 25 Dec 2026 08:55:02 GMT",
-   "vu_le": "2026-12-25T18:30:40.173661+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWVoNWhJaWZrbUlma3pxSDZhUUtGdlhmc21Qb0o0T3dJMW91M0ZEVUhXYmFhekxyRUZYWHFMLVk1dUR6UmtVSmUzNG5QSENXWU82SmRrQ0lVcjF5ZVl1alFUdkxjQzljU2t5Z0plNWJydjhEWnEzdlZEbVZ1amEwS29POVptcG5QTmd1YU12eEFidEU?oc=5",
-   "date": "Thu, 24 Dec 2026 18:32:00 GMT",
-   "vu_le": "2026-12-25T18:30:40.173661+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Luckin Coffee (LKNCY) Stock May Be 38% Undervalued On Stake Filing - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa3R1ZldVZ0JuWXBJUFBKQUxUb3RoZTl5ZVpaV1JQa0dqQmNXNHVfNU9wYzhvdV9mVWE2MGJuYTVqUFNLdzJPaEliUnlDUkN6R29UUXpFNmRSdWoxQnRkV3JGUlllUk03eGczX3NicE4zbzZqU3FsYVdycTRCYU1XN0VqTUlzQUZnR1ZabXNfVy1BU3FzQUVDZWtpRmQyWmdtaExPUEl5cnVucWtBMzZ0NXlsaHdRdjFDMlc3WUNWNDlIZGQxblBqVU9CMUh6cW1HWGhCd1gyb9IB3AFBVV95cUxNZW94VmNUZERMSWpIb0N2aHhQSEtNWUZyamtpV2ZDQjBaemtRZFJ4dkI3U2xyd0tlcHVMOVVkcWhWNW1nTVlaZXd3SXR3Um9xdFctUVZZRXlDZFJ2NDJIMG9hM19vZVloaXlCb3VZaGRkU3Y2R1lPcDM4VWhVak1ob3QzQUhUcHp1M1VwaG1OdVh5WDBaUFRmZWFRc09SamxGZmdySHEtQkQwcFhwMG52Q2VId21vTklXM01GRXJiUlpWQ05RQk53a2Z1VmZ5TUduM1U0MjhrQzFvNzJh?oc=5",
-   "date": "Fri, 25 Dec 2026 18:09:21 GMT",
-   "vu_le": "2026-12-25T18:30:40.173661+00:00"
   }
  ],
  "erreurs": []

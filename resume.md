@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45590.6 EUR, jour -2.19 %, mois -17.24 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45704.56 EUR, jour -1.94 %, mois -17.03 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] SpaceX, Anthropic: 2026, l’année de toutes les démesures pour les IPO, en attendant OpenAI - L'Echo
+- [Marchés mondiaux] The 2026 Lifestyle Stock Market: Pilates extends rally, but strength training could be next breakout - The Straits Times
+- [Intelligence artificielle] U.S. Could Widen AI Gap With China by Over Two Months - 조선일보
+- [Pays émergents] Dalal Street Week Ahead: Can bulls regain control in final week of 2026? - The Economic Times
+- [Crypto] SOL price on Dec 26, 2026 at 6am EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Presque sans voix en répétition, Félix joue sa place ce soir sur TF1 - Mediaterranee
 - [Pays émergents] D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India - Livemint
 - [Défense, énergie, matières premières] The changing face of the FTSE 100: How a decade of deals saw big names lost from the UK stock market - This is Money
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 25, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target - CoinDesk
 - [Anthropic] ZEC Surges 15% to Lead Crypto as Santa Rally Sparks Short Squeeze; Anthropic Tops $160 to Hit Record High - TradingKey
-- [Anthropic] Ant Group's DreamTamer Lifts Action-Conditioned World Model Recall From 72.7% to 90.6% on RoboArena - AI Weekly
-- [Intelligence artificielle] Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail
-- [Pays émergents] FRDM: A Better Way To Invest In Emerging Markets (BATS:FRDM) - Seeking Alpha
-- [Marchés mondiaux] CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead? - Yahoo Finance
-- [Banques centrales et taux] Semaine à venir 25-29 janv. 2027 : Fed, PIB US, ASML en 48 h - Admirals
