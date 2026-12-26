@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T10:20:49.421511+00:00",
+ "mis_a_jour": "2026-12-26T10:30:48.464238+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45704.56,
+   "prix": 45734.71,
    "devise": "EUR",
-   "jour_pct": -1.94,
-   "mois_pct": -17.03,
-   "volume": 33.78983829,
+   "jour_pct": -1.88,
+   "mois_pct": -16.97,
+   "volume": 34.08205495,
    "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic, PBC (ANT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012?oc=5",
+   "date": "Sat, 26 Dec 2026 09:42:49 GMT",
+   "vu_le": "2026-12-26T10:30:48.464238+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Options Monk Morning Brief｜China reiterates liquidity support; chip-export tensions persist; Christmas market closure - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNRHVNZUtRQV9adURGOXU5b0dlT3VUZnUwVW5wRnl1TWlBeVFBMDF1dFpEMUlMaUp2TXRDb3NlcGY5aFkxZGZCQTVrempCekFwMzRJSDdCOGFBRXY1Z2E2MUZOS0JvY1RiSFp1cXhFU3hTYzlvUnRvQjlXanl5QnNsdkxDVWkzcHBid3BmZmVoZDU1LVdiUnN1QkZtNTZzX3pYUm02ajFPWDVLMXF1OVFrVkdteHk1QURpVkNabERYWkJxN192UjRMWURGdzMxLWtFdDhHMmUzVzR2YlhqYnpKSkVRSTJTTnRUcW1aUUlEOTdyQWpkTkt4WnBLeXhPNk4wSHA0WVlPVTZuc1hlcjRhU2FtVmZzcmtXMmdPUTY2TEM1VjVKUnBNTUlJdU15eEZkeFlyRFZsU3pFMXd4LThrU2tIY1V0Z0Z0MlFubTVMMk1RdTFWbGF3RWl5UzZzM1FEMlppTXR3dXRxeDNjemFYUEt5M1FkeFhHZGJScU1ha1g3SjhuS1hSQ0NSZDJNNjhfNjhrQ1dOOA?oc=5",
+   "date": "Fri, 25 Dec 2026 13:02:23 GMT",
+   "vu_le": "2026-12-26T10:30:48.464238+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbG1CQTlxTHJGc3FNcVVyclI4aVNxYkpmWWFBZjl2OVUzREhFc1ZPTzV3RGh6M1duR3RsX0k4VXRCMGxQemIxMy1NUVB6WTlmQVRtYkdJUU1UWTZya2dmQTcwbDduOFVMUm5mV2dMVFRkZ1NEUHBIejJvVVNPSElCMGljRllJTnItN2RXdDVMSG1kNW8tdGVwdUxHRzN0eWdyaFpCWE5B?oc=5",
+   "date": "Fri, 25 Dec 2026 16:05:12 GMT",
+   "vu_le": "2026-12-26T10:30:48.464238+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - AOL.com",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoSEEyTXp5MHo1MVhWNGJFaWU2ZXdxRmdOMkpKVzdQMXBFTldkS1ZFNEhSUHdjclpZZHpWczlyd0JXY2h6bVBDUTRhczlHZkU1czhET3ZsV2ttMVY3TENzc0hMQ1J2d09fZUxMSExWZk9pMGs5aDR3Mm5R?oc=5",
+   "date": "Sat, 26 Dec 2026 10:22:01 GMT",
+   "vu_le": "2026-12-26T10:30:48.464238+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Leonardo (BIT:LDO) Adds Sixth Coastal Minehunter To Italian Navy Order - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUm9XTmtScFJia0JvcEg3M0pFT2c4TnRlQ2l0VWtyR294Y05xLTc4cnRHVTA0azJramVFY3hkTzloanVMN0RseEVXSHFfbXFfVFY0bWdWcDZFX2hpOVJldzZyb3kwXy13SEJQLWo5LVhmQ1BDWFYxRHN5cmlKQmM0NGFPOFJ1WmdtZDhSbkQwMnAtTFBHaUZMWFhVU3NVMW0wQkV3LXJMYUNYLS1tUlRVcllqVDZXZFBsNEUwUnQydkZpcWVMT3FyaUE1QWpRbG1i0gHWAUFVX3lxTE5zYlF1TDB2b1RzLUQ0T0swSW5ZdHpZdEM0dmEtTHRGdlFiMUFEaVpabjU1Tnd0WWtJY2czaXdsLXEtYS1fNzUzLVk0cTh1NTRpOUYzdTdVWkxRekFieHVOeWh5UEFJOWYwVENUb2Q1MEc0OHNzbkRZcXdxUVJwaGxlWEdaMl9kbWxGazNGbFRvTU55elJ2WVllczBXeUtFbUVsRU9ULUVvRHJyVXZuWktpTXNrYUJpMlFWLVMzU1l5MDhTd3VPbzFUby1VQU5WYVhUWTRHVEE?oc=5",
+   "date": "Sat, 26 Dec 2026 10:09:09 GMT",
+   "vu_le": "2026-12-26T10:30:48.464238+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "SpaceX, Anthropic: 2026, l’année de toutes les démesures pour les IPO, en attendant OpenAI - L'Echo",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZTg0WWlMQ21VLUlKLUhyMWNlaDdnMVVQejAtQUlUYnU5dGpqM1BwYWNiTnp3WURCU2RybHFDQldmQjhLVTZaRVVKWlJJY29oaVhFZTNEM1U2em9pTXU5eVlnbjFZT280M2FHWWZJOWoxRlJucVNYTzdvUFIxUC1TOU1Od1Vzd1QtZjBiSkRSOEY1S21TVzhUQWZwa3g?oc=5",
    "date": "Fri, 25 Dec 2026 18:07:07 GMT",
    "vu_le": "2026-12-25T18:50:42.672474+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "KOSPI Market Cap Leaders Reorganized Around Semiconductor Stocks Over the Past Year - 재경일보",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IY1I4OEZRNS1EQU80a3oyV29UVi12SFRlWE5zZ1lrdlVnWktPZkxLZFAwX05pU1R3SUlYM1FsQjZyN1l1NEluc2FnUlgyS3lyWHBhODFKRG5sOE8ySkRqVW1B?oc=5",
-   "date": "Fri, 25 Dec 2026 18:40:00 GMT",
-   "vu_le": "2026-12-25T18:50:42.672474+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "What is the Santa Claus Rally and Has it Arrived? - Investing News Network",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGNnByT0x6cEd4elBYOVByeV9jTmMwejVWQVVvMDBtNlEyeFZCdTNOd3NaWHhYMjk5MXg0WlBzWi1zbFBydEYydTZpNHBHSUdCOGRpaW91WQ?oc=5",
-   "date": "Thu, 24 Dec 2026 18:55:00 GMT",
-   "vu_le": "2026-12-25T18:40:40.158963+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Rainbow Polikarbonat buys Penta Ambalaj in $484K related-party deal - Dealroom",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVEVtb0tOS3dKY0xhS0lPcVBzeUZKbmQ3NjVDZ2ZjWDVLNWdZR2VITDlBUnc3bF9JYVQtTlgwTVJ5bzAyc0xsQVZEcFUxMnpjN3E5VW81RWU5aUJrOGRSaWt2NFNYb19MaEdWcXFyelVqNjVuSzRndEIzc29rb0FmbHRLRE05dmI3TTRwX0NsQ0dGTVVITVVlTE4yRUQtY3hSUHc?oc=5",
-   "date": "Fri, 25 Dec 2026 16:50:54 GMT",
-   "vu_le": "2026-12-25T18:40:40.158963+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "FPIs in 2026: Heavy Selling on Exchanges, Steady Buying in New Share Issues - Kalkine India",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaG5VckY2MXVzUXI2QjMyLUJnX09IbFZJR2FDRTRXdUFiS2pTQm1teWRuTlhQMFhmZjdtbklyQ2VYOUVmQldRaWZ2Y2FxbUo4ekMwODNNNWhqLXN6M0M3NWJIVVhyREk1Rm9FaWhKNVdhcjBIWE80R0MzY0M5ZUtySkNGano5TUt5VlFZVWgwblVtbTRrVEJUNkFFQ2w5dFlKeUlMVVNTRlhQalF2a3l5MVlhUG9ZTDQ?oc=5",
-   "date": "Fri, 25 Dec 2026 17:23:00 GMT",
-   "vu_le": "2026-12-25T18:40:40.158963+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "COPT Defense Properties (NYSE:CDP) Lifts 2026 FFO Outlook to USD 2.80 as a USD 0.32 Dividend Goes Ex December 31 - Kalkine",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON29LMWVvZmV6QnNqVWtFRXFZaFAtR1ZXRFRaM3UwSzVveGxDYjEwczc2ZWY3WGZUOHZqRVVfdElBQ0xqZUJnVGRfTmg2SjIxd3JIYy12dm5jWEdFbXNycHBkMlNZRlY4UFpQSHVhV2RPYTRIdHZDcWxad3FFOHRCU3lQaGdvY3BlZjJRZGJwUkhJS0REZkhIeHE4UU5VWGYxYU5IVXQ1b0pGaktYSUNQRzRxQWR5T0NKQ25MR1RsbFJKX0FGWHg4LXJtWjdHME9SMjN6a1dQanpvOHRxLWdrZDFVVVpndw?oc=5",
-   "date": "Thu, 24 Dec 2026 20:25:00 GMT",
-   "vu_le": "2026-12-25T18:40:40.158963+00:00"
   }
  ],
  "erreurs": []
