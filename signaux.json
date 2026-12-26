@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T19:01:43.845944+00:00",
+ "mis_a_jour": "2026-12-26T19:10:38.425091+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46312,
+   "prix": 46127.97,
    "devise": "EUR",
-   "jour_pct": -0.64,
-   "mois_pct": -15.93,
-   "volume": 52.06467616,
+   "jour_pct": -1.04,
+   "mois_pct": -16.26,
+   "volume": 52.18604196,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 26, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUmExSVJhNHdnMzkwaUVRcmFGN0RBTjRRVkx2R3ctcXVtdkNzN0lPeVN3dXVZd1RfbWozQ2FtT3daQklkT3ZWbTJnMU4zS1FoTHJWcmJUY0wtaFJqeTJJQnBlRm1uaS0tLVBPR0p0Z1NWMWM1NENLazByTl8tOWVWV3luR1dBT3R4SndHTVFid2k1aUhOdEJBRVlfRzdONE8zRGNKRng3QnZsakRVWmc?oc=5",
+   "date": "Sat, 26 Dec 2026 19:04:52 GMT",
+   "vu_le": "2026-12-26T19:10:38.425091+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Qu'est-ce que Claude AI ? Propriétaire et usages (2026) - Fello AI",
    "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JaktWemN6cnRnSVgzZTdXT05zcHdRZ19mQjJPRnZYWTRFSlI0U05Ncmd5SmNaY3VqdG1kbXJSV3VLN3dEQnQ1aFYxbDVsQklOQWRoVG5RWUJzZw?oc=5",
@@ -6418,17 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkdub0dqaWt2Z1liS1d3dy1JYlRQbDdFR3VwUTBCbFBDaFg2cVBKR3NMT2V2akdib051cWV2ZTFUOTV3OWxjUzZFeVowR2NJNWk5ckRseDZWRnYzdURSTlBPbmlPUVRGYTkzRW5TVlpMMzJlS25RTnBwRjRyYlo3WHdWVENhZVdpZFJVVm5yQWM3UkpZMUhuSGdmbkVsSGRD?oc=5",
    "date": "Fri, 25 Dec 2026 10:30:11 GMT",
    "vu_le": "2026-12-26T05:10:37.965828+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI: A Chip Bill Yes, Nvidia’s Nice List, Agents Wed & More. AI-RTZ #1312 - AI: Reset to Zero",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GR19qSnZYbDNuUkxHUnBfaUdRbVZNQ3dzcVhtRW8wNWZPTWdEWm9hRUhYN0RONWdHcDJwbVprLXBnTmtLS053YW1nbWV5Qklad0xjLTdVOUt2UW1rR2FsWlczcFpfLWo4bmxKd2d0cGZCa090djM5UjJfQ04xdw?oc=5",
-   "date": "Sat, 26 Dec 2026 05:04:40 GMT",
-   "vu_le": "2026-12-26T05:10:37.965828+00:00"
   }
  ],
- "erreurs": [
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
