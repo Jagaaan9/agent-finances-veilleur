@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45897.03 EUR, jour -1.53 %, mois -16.68 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45913.12 EUR, jour -1.5 %, mois -16.65 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - 24/7 Wall St.
 - [Crypto] Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - The Globe and Mail
 - [Crypto] HYPE price on Dec 26, 2026 at 12pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Market Cap Tops $2 Trillion After IPO: What Lessons for OpenAI? - NewsBreak: Local News & Alerts
@@ -457,4 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Le rendement du Trésor à 10 ans franchit les 5%, en passe d'afficher sa plus forte hausse annuelle depuis 2022 - CEO Economy
 - [Anthropic] 2026 In Review: It Really Was The Year Of Agents!｜Big Technology Podcast - finance.biggo.com
 - [Anthropic (FR)] Économie et marché de l'IA - ActuIA
-- [Chine et Asie] Huawei employee in China, 22, found dead after alleged workplace bullying - Mothership

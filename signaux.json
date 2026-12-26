@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T22:40:39.455572+00:00",
+ "mis_a_jour": "2026-12-26T22:45:18.023270+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45897.03,
+   "prix": 45913.12,
    "devise": "EUR",
-   "jour_pct": -1.53,
-   "mois_pct": -16.68,
-   "volume": 56.32591922,
+   "jour_pct": -1.5,
+   "mois_pct": -16.65,
+   "volume": 56.33877801,
    "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,13 @@
  "actualites": [
   {
    "sujet": "Crypto",
+   "titre": "Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTTJGUzZVSV9yMWo2YXBwa2U4QWlYeWlJam81VzdEN0V5YTV2cEpCNEVwSXQ3XzhYV2hGSmRDWDBLanV6bGRpaTBZSEJwdmJHcWFqVTdOelQxMlpkaWRqQVJHN2tqRU5NMFk1eHdqT1gwcmNGTWxOdEt6OVpObVRiWk50bnh3NE1MSVIxQzYyamUyZDFLVnNRaUJYSXNfWkxiZ3Z3WjF2ZGxDMnpUdDRscXhFV096LVlab293NFU5LVZ3UGJnOGJLM3N2ZmtOY2lBa0hFX19iTHZzV0IxUUY5X2pqN0VtQUhDTWVhY1NiYjBmZw?oc=5",
+   "date": "Sat, 26 Dec 2026 21:33:00 GMT",
+   "vu_le": "2026-12-26T22:45:18.023270+00:00"
+  },
+  {
+   "sujet": "Crypto",
    "titre": "Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeEl1TlR0WEVWSFMzWThGOEJrbl9OUE1ZcEsta252bzJLeUxiOFdCckJOMFRLaGxwMktRTmFsQVZpdkI3ZHliUl9oQ0w1TUZ3anhtd0tlN0VFb2tHRG9mbC14eFVjMHZhcmFiTl9JSVN4RVZ4WUpOdmZ1N2JaeDM1M29mSzNxWmd1aldST2FvdnhBY2VuSkZGVnFoT1ZPWUVZbzFWTGt0VUNvMjNuMnp1V2xnb29zSER4cU5ZY3dwNGtRazV4dVFBNlNkWDY1LVQ4cEFuVVY0ZWFYcWtoSUJ5QlU4NDZ5Zw?oc=5",
    "date": "Sat, 26 Dec 2026 21:53:26 GMT",
@@ -6417,13 +6424,6 @@
    "titre": "Harbor Emerging Markets Select ETF Q3 2026 Commentary (EMES) - Seeking Alpha",
    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQemp1d1hKanA4QUVsZWd2dzRTd016UUtiUjFrNWRjNF8zN3RMYjJJYXBqVU5tLXp0VU16SW42QVpmNVp0QzdEY0RQd1NVMlB1MmlYc0FNbzd3VkljNjR5YkhDbmpTUjJPVlQzUS1yU0xHY25uMWMxZW1QYllZZnY4VU9IUzNSZWg5NExfazdySjBNclFFZWtxdlJxTUxRR2xqUFdBU3V1TU4yMmJBcEpad1BJdUNJSnJvbUFWSl9TbHc?oc=5",
    "date": "Fri, 25 Dec 2026 15:50:00 GMT",
-   "vu_le": "2026-12-26T08:30:40.055484+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Did Earnings Beat Just Shift Autodesk (ADSK) Investment Narrative? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUlpKcnhva2JOV0JHWFMtZ05lWkEwRS1qdjNuWDA1V0FJcUV4TWtpTnBrNTRSTG1neHNlZV8xVExoN1RxbEltWmZFRmpIeUNoRmtfUWtxUnhhZHpjaDNPMUx1cXY3Nl9SS3UwczZzUVNEcWlYWHlTR0d4cjJHZkp3aUM5MVVQMXBMaDR4QU12WV9wZ3N2T1lxWHlVMVA2clBCNWxQQ25KX1gzWEJQUkJHNEhHNXJaalNlaVRtYmE3YmFsU3A0OUHSAcsBQVVfeXFMTU84dkstTndneTRvelV6bmNVTkhnVkdMQ0h0ZHltRFBOam82RGRvc3pxQTBFUnloV3hIT2Y5VllpTGxQU0ZONUhhTGoxOVdYZ01qUy1taUhFQVJNeUdOc1RuSVJWS3ptdTM1VWg5cWVGSHY4SVRnRmkxWGxKaTk3WEs2MFl6dVdudjctV3p1bUVtc09TWnI2aUUxcWFBaUlLZllyeVpKNXAyQm1aOWthMjVQZXpLOVhobWpuamFEYzhTOHlSNFlZc0JsNUE?oc=5",
-   "date": "Sat, 26 Dec 2026 08:11:44 GMT",
    "vu_le": "2026-12-26T08:30:40.055484+00:00"
   }
  ],
