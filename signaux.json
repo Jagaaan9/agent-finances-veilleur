@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T05:10:37.965828+00:00",
+ "mis_a_jour": "2026-12-26T05:20:40.425262+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45760.58,
+   "prix": 45766,
    "devise": "EUR",
-   "jour_pct": -1.82,
-   "mois_pct": -16.93,
-   "volume": 26.1547869,
+   "jour_pct": -1.81,
+   "mois_pct": -16.92,
+   "volume": 26.30590175,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Freeport McMoRan (FCX) Stock Looks Reasonable Following Its 31% Five Year Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUm14NzBtMDZIeVMzb0k2VzZVUnZMblJvcHF3c2JGTF9mSGoyTHBnbEdpQjEwQ2VRakFJN0tHQXVtRlY1QkszcFBLNFRCSmN5VFNMNG1xcXVKak5nV2dRXy1nTERuWXpyZUZTZG51dWhOcldCZzhuN21pdnBySHB3bUN6dFYyZS1lbTFjOEh6M095UERJYUFETlRfNVNPMFlUOUp6WW9MZVdxVU5LbTZBelJCRG5kdy1NN1luWUhEMnJydzZ4OE15S1VVYS1lUdIB0wFBVV95cUxQZktiX21CMDZmVkFGT2lHblV6VlBObE5Del9EcFVfTFpObjNUZmVBUWh1eS11QnB2ZG5vSGF5N0tkNW9pdmtDczA4eGp5NzAyZGZENnZyblhreF9HQy1sTGNFa0FWY2g2ZV9UNEtzTF9JQUNaWmJxX3Y4SWQzM3FrU3ZNQmN6cmZCX2hrcUpHbDc2Um9SZFFlVmtHT1lzZDlzR09vWHFoRjRoOEp6Q2pqN2hIeEtqaFZyQzNfbFNKTjVaSlNIcjFxOU9lZlYwT1JYdmY4?oc=5",
+   "date": "Sat, 26 Dec 2026 05:11:46 GMT",
+   "vu_le": "2026-12-26T05:20:40.425262+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 26, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOelNpdlUzQUZiS1NjdVB1Z2M4dHlCMk4xQjh3Z092SzdCdHQ5dXE0ZE8tSEVPcHBhaHI3dThGcEJKTE9pS2UxVThhb0plY2JkdDBLUk1seFdhNkZMeDN1eUxxNElfOGZTaTNDYWhMQWF0S21HcG82V0NVUW9hX3JMTDk4TEdYdnVPOFBTNTJzd2h6QTV2VjlpMU5WbGdTYmhoc1lPWmgwMDlySERmaXc?oc=5",
+   "date": "Sat, 26 Dec 2026 05:04:12 GMT",
+   "vu_le": "2026-12-26T05:20:40.425262+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "China Stocks Reverse Rally as Major Indexes Fall Friday - cwibc.co.id",
    "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rQkpqNXBGdV9NektuMnFwTnBVbGtwVWdaanBsaHNNRzFmZ081Rk9UVHJTeEMxb3VjT19GTXZ3NmtxRnpIbkpLVWFfdmZYS1ZkX2g5M0xRRmRvdWJsRlloY2Jrcld3VUk?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "31% ROCE, 31% off its high. This smallcap wants to make what India’s steel mills import - The Financial Express",
    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcDM3djFkOHZySE1Sbzduemc4SlRRMXRlWU85a2ZfX2NoellLUW9rSTBmeFp1aXhSaTJ0VXYyaGFUOGVTeW5ycU1Sd3NJZ1luQWtKZjBnLXRZOTlVSmZwdEpjLUlfM2hoM2RUMGJiM1FheDlKUHhwZ2ZVM1A0ZXllckZkbUcybEVBcmpoc3ZuWklSYkYzVnVrQkZZS2NuV051WTZNZzZMNWxFR19LeGRVbUFTZUY0SUFwbnF5ckhOTS1rV2RHNmd6WDQ4RWgxWGx2eTYxdE1fd25VWE84RXZR0gHmAUFVX3lxTE42ekdrdXVTM213bmJFVVJ3T21OakFtSm9YWWpRZE5DVnB5UV9IdEhGdnhpZnV0Qzk1NmFQU1NhYWNIRUFDdzVLWXhicGhYcVBpNndFamp3MS1MQkFtQV9tYU9rdjJXeU5Vc1dibXV3NlBtdVp3QXpGdnBKcHlOX0Z0V2FaYkRkTHlIczJzQ3FPb09LcXg1Y19jUVdOdWtuWE5ETVZnWHFMRlZfZGJ1QXpqeWpuOXpZcmVUcHFhelFvcUk3eU0yOHZ3c3RJNk52RHF4NEZDZ1NRNm9YQmRzLUo4ZDNULXJR?oc=5",
    "date": "Thu, 24 Dec 2026 23:40:00 GMT",
-   "vu_le": "2026-12-25T15:30:40.487315+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "PM Modi shares Piyush Goyal’s article on India-EU FTA, highlights export growth and job creation - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTFFwN2R3U2NfNU5zTndlWkcwdXJOdXAzb3lWLWZrNmxTNzUtZkVxbUZMOGZrd3ZWVWk3a2tOWGktemlHaHhoR18wX3h4NHBPSmUzeUhIZFU1dW8talE4SVdSd244M0h0TDlLa1RINDVVVThyaGpfNEVYSG1pWE8wOFV6RkxRbXJkZmdFTjY5VjN2MFNUTWNDOVZkUzdIRDRVWDctdU9MQk16WUhuU0U3c1Fud2NhbE9WTnJlTw?oc=5",
-   "date": "Fri, 25 Dec 2026 04:59:00 GMT",
-   "vu_le": "2026-12-25T15:30:40.487315+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 25, 2026 at 10am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUp5bkZwemptSVN3eE9YU2I1a0gtd1dSZUE1TEpiakIwZk53bGdSQ05WYVdjOUFZUHloeS1JNVFwSXZuWHNuTzY3dkpHRm1kOUpaTlVrQldjbTJxZWY0aGdVLVFLRkhrc3JHTFpqY0dyRlhrTFpoRW5BaFE3b2NIUFZiMzV4LXNfbWtYQ3o4THNWaEVkQnRLUVV2LUVCMzFEZzlWak55U2xMUlBGX19PYQ?oc=5",
-   "date": "Fri, 25 Dec 2026 14:03:37 GMT",
    "vu_le": "2026-12-25T15:30:40.487315+00:00"
   }
  ],
