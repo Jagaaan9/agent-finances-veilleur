@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46197.2 EUR, jour -0.89 %, mois -16.13 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46185.04 EUR, jour -0.91 %, mois -16.16 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha
+- [Intelligence artificielle] Why AWS CEO Matt Garman Saves Room for Startups as A.I. Labs Snap Up Chips - Observer
+- [Pays émergents] Iran suspends Jam Petrochemical shares over missing audited accounts - IntelliNews
+- [Pays émergents] Stellantis: Contrarian Value, Large Upside, Not For The Risk-Averse - Seeking Alpha
+- [Crypto] How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price? - The Globe and Mail
+- [Crypto] XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - BeInCrypto
 - [Petites valeurs en croissance] Unity (U) Stock Looks About Right Following Fresh AI Ad Growth News - Yahoo Finance
 - [Pays émergents] Is Gen Z Borrowing Too Much? The Truth About India's Credit Boom | Bhavesh Jain | FO605 Raj Shamani - BigGo Finance
 - [Défense, énergie, matières premières] Best Space Stocks To Follow Today - December 26th - MarketBeat
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy - Yahoo Finance
 - [Anthropic] Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - The Globe and Mail
 - [Crypto] Saturn price today, STRN to USD live price, marketcap and chart - CoinMarketCap
-- [Marchés mondiaux] The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990 - 24/7 Wall St.
-- [Petites valeurs en croissance] Fiserv (FISV), What Is Behind The Fresh Attention? - Simply Wall St
-- [Petites valeurs en croissance] Cohort (AIM:CHRT) Stock Still Looks Undervalued As Its 141% Run Continues - Simply Wall St
-- [Pays émergents] Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More - Inc42
-- [Crypto] Crypto market has shed $1.2 trillion in 2026, Cointelegraph reports - Cryptonews.net
-- [Marchés mondiaux] Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies. - 24/7 Wall St.
