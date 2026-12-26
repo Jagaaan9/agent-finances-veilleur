@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T11:10:39.671317+00:00",
+ "mis_a_jour": "2026-12-26T11:20:57.272056+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46160.71,
+   "prix": 46057.61,
    "devise": "EUR",
-   "jour_pct": -0.97,
-   "mois_pct": -16.2,
-   "volume": 39.5734596,
+   "jour_pct": -1.19,
+   "mois_pct": -16.39,
+   "volume": 39.63599804,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUZ3TVptaW93eThwSmhWTEZXQV9fLW5sdjYxRTV1aXJqRHdJLVpyVjk0MDA3UlNlU2RGYWJubEtNLXBfOWg0YnB5eWRZdExWbnR6V2Y4clUtSXFYNHpuaUhreFNDdTRYNnZ4R2gtY3Rtd0xZbVFSTjhtZHNHZVhvUTN0VWxyTmd5OEw1RldNejhCV2ZUUE8wbndHLXI4Qnd4Q1dnd1lJTWxvVnhUUDN3bnd5VFA2dw?oc=5",
+   "date": "Sat, 26 Dec 2026 11:08:02 GMT",
+   "vu_le": "2026-12-26T11:20:57.272056+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 26, 2026 at 7am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0JHQ3ctU1Zja1BhRVlSUkk3dzNQWmZTbk9sUldMYjBfTjBOcGcxQ0F0MENsLS05TFVIRUxfWHJqTnhRUTdZb3MwMGpMNUE4MUd1U1huR2NMU0pWS2lNbG9nNkhLTERCX0NOTTlpQktsdUgwTG1SY0Nhd0NlN0FfbXlFS0xpOWNQcktmX3dtUURLWFdmOG1HbGZhWjQ0cTNCX1N4b2xQVmpSTTRDMmc?oc=5",
+   "date": "Sat, 26 Dec 2026 11:11:23 GMT",
+   "vu_le": "2026-12-26T11:20:57.272056+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRHhHeXJJc1ZRYnNIakVCZjRSRjFEV0hhOEF1b3dpYlZhQjB2cU9ZS1hZTWpnOFBvbWVtVUpXU3VSNS1WZTE0UFJLZTZQYUZvUzBUVklUMWpYdGhnamF2ejlJbTVxWU0zNlB4Qm5CMFpSd0hENm9yZmxJTWxwai1TaWRoOUZ5TFBraXV6MmtmSU1CWXUtLVBWZ3Q1bnU5dHdYOEE?oc=5",
+   "date": "Sat, 26 Dec 2026 09:23:01 GMT",
+   "vu_le": "2026-12-26T11:20:57.272056+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "BlackRock’s IBIT took 87.8% of overnight Bitcoin ETF dollar volume through Dec. 23 - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHk1aWxzRFNTUzM4UzZDbUdibi01cUEyMEdLTkpsSFplQkhrZDVITXp3ajBob1U5TVVndkZ2T1FfT05RaUh2WFdmUUxqQ2E4U25mN2xMdnZqbWgxeUwtbnZKN05JQ0VSRkJsNENXV2tCN2lSajZFeXoyeUJ5NjFDWHY0ZzNXR1RZem5JYWRSendEN1pDQlBLUjVQNXJjMUh2QnNKTzZ2QVVtUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 11:02:09 GMT",
+   "vu_le": "2026-12-26T11:20:57.272056+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - Yahoo Finance",
@@ -6397,35 +6425,12 @@
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUnFPYVhPNjhPcEM0SWFXd2dQa2Z4WFJITHd6MjV0WVFTbFdnQlQyVFN6SE1TRGg5WEFoMEdxNHZPUlRpMTBIeVFtLUppRnQ4eVdtYnpPcHNmZmJucFBGdTlHYVRLaU9DV2pwQkc2aTNrSEZ4bE92bUJNeGJYbzBmVkp2Z0ZwZWhrUUNPQ0NDcGRQTGpOTlBYOHExWlRWUlhJS2tiT2cxRFZNY0hvdjRzT3BQalZ3TDc2d0xQVlFzcF9uTVdVOTZ6MlFjMmRSUQ?oc=5",
    "date": "Fri, 25 Dec 2026 04:25:58 GMT",
    "vu_le": "2026-12-25T19:20:41.241458+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese stocks face worst weekly decline in two months as Trump threatens tighter AI chip restrictions - Tekedia",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTWpIMWViRGtQTzh4Ylpkd2JxQ0tBZG5KcUR5NEVjT0d1bDBNSmZBekxKWkQwN1dETTA2bGJQc1BDb2NmajZjeXBCcG00U0NxXzNLY0F4aEluNUNZS3pzanNVd2VtbDgxTTZFRklYd3dRYmpMVXdVX3Y5WkdvcElqR21QSWE2S0ptbHRYSTVFT1B2N3A0bUhSYW5VZ3RvVHF1V3dPZUtnVXJvSmpDVTNUcWx4QmdaRXJlWTkweEkwRTlhSW5uQkE?oc=5",
-   "date": "Fri, 25 Dec 2026 14:16:35 GMT",
-   "vu_le": "2026-12-25T19:20:41.241458+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The 3 Best Stocks to Buy Before the New Year - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTENYMnVvQ29ydmdaS0xOSDZyQ0h1UEhpRV9xMS1xTTMxXzNtV3dJSUVueDhkYVZ1X1NER1FwU0QwTlNJaWIyZTQ0MWJDdzhpVlNvMnhURURJWjZkbFpneFU5a0RIeE96blFQTmUycm5nUS10NWRSYVA2aFZNWTFyaTVTZjJCYWVBVzhxMzc1X3pySXczbko1V1Fib2pta1dJWGRYM2NEODFGRGVuQUFRcG16eE8yd1hXeXY1a0JuWHBYVk5aWVE?oc=5",
-   "date": "Fri, 25 Dec 2026 18:54:33 GMT",
-   "vu_le": "2026-12-25T19:20:41.241458+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Sensex surges 1,109 points, Nifty closes above 22,700 as IT stocks lead market recovery - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQU5lZUF0cDJFdWtHTGRiN1JDak1IMnNiMnJXVmdlaHJ0ODRSSDVWcDk2SlMydTNFTDhvWmJLOFFMZnM3Mkd2R1RvSnBxeFJzV2tjZEJfYnhHbDhwRk0yNWNMajZBcjZValVMZ2NydlRMQ3pvTDg4bXByV3RfNGhlM19Gd19NWEtsOFJaUlhZZ2FObS1qNG1uTGJwYmp4a0pROExJaF83NThLUURnTHRj?oc=5",
-   "date": "Fri, 25 Dec 2026 04:32:40 GMT",
-   "vu_le": "2026-12-25T19:20:41.241458+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Forget Anthropic: Broadcom Has More Riding on the METR Audit. Here’s Stephanie Link’s $60 Billion Number - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZi1RVUlzdDFpNEVyOHdhMUNFeGdxQTIzcnFsOHdaZzl5MEtRS0o5Wm40dFc3dWhCXy1MSGRMRjNpV1ppVWZYUkxMcy1HemVyRW9Jb192em56OW04bW5xTjhXM0hzMk5nR1EwSklZNm51YlVMV0xiMk44WEtGYy1GUmxCeFY0TFhvQ256Z0p6anFwaWJESkVsdm1NZjNoOUo3OEhzbm1Oa0liMEp4VUUtNm83RjlmbWpXN0hkUDdJbUJXamNqZW5j?oc=5",
-   "date": "Thu, 24 Dec 2026 22:45:32 GMT",
-   "vu_le": "2026-12-25T19:10:40.437549+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
+  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
+ ]
 }
