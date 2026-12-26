@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46161.47 EUR, jour -0.96 %, mois -16.2 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46124.15 EUR, jour -1.04 %, mois -16.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail
+- [Marchés mondiaux] Is This the Most Undervalued Stock Heading Into 2027? - 24/7 Wall St.
+- [Intelligence artificielle] Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Nasdaq
+- [Crypto] How Much of XRP’s $51 Billion Market Value Could Holders Actually Cash Out? - 24/7 Wall St.
 - [Anthropic] AI Safety Measures Workarounds Reported - App Developer Magazine
 - [Anthropic] Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail
 - [Intelligence artificielle] Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - Yahoo Finance
@@ -454,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right - TIKR.com
 - [Anthropic] 19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - 24/7 Wall St.
 - [Anthropic] Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak - Yahoo Finance
-- [Intelligence artificielle] What's in the AI chip bill Trump plans to sign: 5 key changes for China exports, Nvidia and your portfolio - moneywise.com
-- [Crypto] Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It? - 24/7 Wall St.
-- [Marchés mondiaux] FormFactor (FORM) Pulls Back Despite Undervalued Views, Is The Selloff Overdone? - Yahoo Finance
-- [Banques centrales et taux] Le cours de l'or continue de chuter aujourd'hui, 27 décembre 2026, dans l'attente d'un possible revirement de la Fed avant un retour au sommet des 5 000 $. Comment les investisseurs devraient-ils répartir leurs portefeuilles dans ce contexte ? - Vietnam.vn
-
-Sources indisponibles ce passage : 3 (exemple : actu Chine et Asie: HTTP Error 429: Too Many Requests)

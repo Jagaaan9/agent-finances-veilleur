@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T21:00:54.637567+00:00",
+ "mis_a_jour": "2026-12-26T21:10:40.338753+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46161.47,
+   "prix": 46124.15,
    "devise": "EUR",
-   "jour_pct": -0.96,
-   "mois_pct": -16.2,
-   "volume": 53.44237943,
+   "jour_pct": -1.04,
+   "mois_pct": -16.27,
+   "volume": 53.47798483,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,34 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOaklaWTBOZHNvN01ON1ZyRDMzUXZWQVFwZUJqamt0ajRScW5RWTBVX196bnFOeF9CRzVPZ0l3RWg4TkluSVh3ZlFwOGRuV1JsLVcycllNMl9xWFZhQnpQcVNRbHh6OUU3d0ZLZVhyYlhyTVhlbEVsU0xmdjExb0UyQS1MVU1tUXFYclJuV3dySmRuNnpQX2xubHhFbEhYd0E1cWxTTmVqcEhoX3huWUo4MDVZVHlzbnNtYUc5dk4zNnFjaHB1a2pBWXVoaW00Ni14a3lCZzZHSnJfOWZNd1phSG0zN1RYS0xsMGl2eDgwZ2hVNDc1b21oZXVkSjVER2dDSlJwblRsbw?oc=5",
+   "date": "Fri, 25 Dec 2026 21:28:34 GMT",
+   "vu_le": "2026-12-26T21:10:40.338753+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Is This the Most Undervalued Stock Heading Into 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY19obnpfQ3JEWnVybVJCM0xXWTY5UkhRbGRpR09HU3hleV8tNjR6OFBVX3BqZnBRNWQxTjJFSm5jcHpNdDBjc2pfY3Bad3BHeUNTOGlXMlNHVlRQcFhSdlY4VEJKakJlNUxxMmNlaDhpS1Q3VEZ3WUktNWlEYUUzR2lYekVXMzRGRlFZNVNuMGxBWWQySHQ4dmxVbG8?oc=5",
+   "date": "Sat, 26 Dec 2026 16:04:00 GMT",
+   "vu_le": "2026-12-26T21:10:40.338753+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVBwWUZ6aWUzZ1F0OWRwWVhKOXZCVG8yenJkbk5DdXdoOFJHMF8wQXI3VXJhYWx6M09zSEVFLW9TRUdETkhoZE5RUURnOEFpTF9VaXV2YVRkbTJPOFMwU1MwRHZYeDh3NkF3MVp2ZXM2eWdwSzJTQURHdFEtSGxVRWlTU0dKUFpKNG1ZZzNoVlFYSGVqbTFBUVRNLUZISEk4ZU0w?oc=5",
+   "date": "Sat, 26 Dec 2026 10:22:00 GMT",
+   "vu_le": "2026-12-26T21:10:40.338753+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "How Much of XRP’s $51 Billion Market Value Could Holders Actually Cash Out? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYnJJeFhqbGtPVEM2cU13Rl9qRm9wb3pIVWQxQUNXTi1RUkVzcm5Kb1NER0xDUlFLRVlSQXBpZGNGbXJHellNcUUtSldiQ3UzV3pPVEJhaHVNckxwV3dyNUpsaWlZU2tpNUJ0c3NabUp3OXhiVUJ3aGpBZjhQQnpoTUxxUUJUUkFIbWZEc21xY1pjT2lhMzdZcXIyMnNrSmI5NVZ5dFFUdnNSYl85TWtpTlgzT3ppczgxVF90VGF4aGJIdk9NTm9PbnBBWQ?oc=5",
+   "date": "Sat, 26 Dec 2026 21:01:00 GMT",
+   "vu_le": "2026-12-26T21:10:40.338753+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "AI Safety Measures Workarounds Reported - App Developer Magazine",
    "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HRVVRR0dVMWFxUXNlVzBYalk2S3VmM3FrenNsUHJXWXVCeEtGV1hHN01yeFRQNDh6dGJJZWtuTENTV0ttUU00Yll5YmNjX2JBT0RQLVR0b1UyVjdoSzU5V3p1WTJRUWp4WThjNjY2NU5ITkdpdk55cHRnYWFYZw?oc=5",
    "date": "Sat, 26 Dec 2026 19:30:30 GMT",
@@ -6397,39 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRlFNZTJhSGtxY0diZVpzQXVNZTg5N0lta2htRlN4anlMZHdIT1hUOURmUmJMWVgzRHdnOVZjcWVrTzY5RFdwQlBFVHNTSVItZXc1d3h6SDJscU1CTS1lalhQOUYwQjVXd2tsS3I2ZDNIenNaM1IzRUlpX3lhSnJYSWtwcHBmSVR0OGpDR2ZiMmJRNkxGTnpWX1JSWm1DYXFfcl81eTJhV2RoR0U?oc=5",
    "date": "Sat, 26 Dec 2026 07:02:17 GMT",
    "vu_le": "2026-12-26T07:10:41.061507+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Dans 500 études, des chiffres « mesurés » sortiraient d'un ordinateur - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdEFrd1prTWhwX2hncjBIODdMTlgwREJtbGtyS1JGcjNsLTNJWUgyTTJZNklvcVZ1am1wZVlKQUxFR2k4RDJzN0VZQXFHNm1iMFJsVzU0bVNEcm1pcUxWQ1dBODlkMzRsbUEtVzlOaTctR25lWlFTM3dvUXo0M2U5aWZYX2QtUUdhcEZkUVoyU0ozQWwwaEZDdDItRUIyY0N6UFZlYk8yXzZaQQ?oc=5",
-   "date": "Sat, 26 Dec 2026 06:53:37 GMT",
-   "vu_le": "2026-12-26T07:00:39.423805+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "X Energy (XE) Stock May Look Overvalued Following Fresh SMR Project News - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUUJEbm1xOFZQbDVmSzhQNzhoQXFjQkpPUHVrR3RYTnRLODNPbzNibGtLcW5GbjBuLXNmOTd3MjNIMThfd3lSTGdVRUl2LWNZVGhvcVVISUFyeC05ZnY0a1luSmJOcUNvOW44TDlWenpwRVFJMGc4ejhtaVIweWR6a1lGRjhRQjlEblZnbzUxNlNqb09TN09ySFRlam1HWU5WcS1yeVdFSGE2QTFIR2hxRDRVMC1kdU1zTTZ3TnNtZmMyNDJFYXpId3Vn0gHPAUFVX3lxTE9EYTRmZEV4ZmljQ3Z0eGVzSm9sZlh2LXlWT25qc2gwZjUxVzF1X0pRN0t2S1RMVklWQ0tmdXBpLVlhdjlFWWt4aG9RZmNIOEZOOEh1Um9nYVBGZ3FVcVhSQ2lTVTZsbEtPMXpDMG1KMG1yd2EzaGZ0S24wbS1LbmxDLWNxMXFVcWhITXFxdG10d09BVmh3TkJETGxqMUhqaTd0QkZvMEVBdnUzUkZmRk5SeU5Pc0NPTUItb2hRdEJ3QnFBTERzdkRHS2Z0Q0JBQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 23:11:37 GMT",
-   "vu_le": "2026-12-26T07:00:39.423805+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "The Iran War Is Reshaping the Global Sulphur Market - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHNGNERsYmFRaktTSFVHVHpEODVzbERGcHU1anBXR3kwWmhLYnE5QVpIMUxDbnRkZDZrVS1HRnY3WkJFWVNtbDBhYzQxN3ZxOFZoTjc4blF5T0Jvek1ncDZiTGNHQ0s3dG1taVo4ak1xb3d0N1plMkdtQVc2d3REYUZfSlVQMnZTekNVN0FNZzRwNllnbjBldXRXUDQySm4wQkxBc1FR?oc=5",
-   "date": "Fri, 25 Dec 2026 16:00:00 GMT",
-   "vu_le": "2026-12-26T07:00:39.423805+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "PGIM Quant Solutions International Equity Fund Q3 2026 Commentary - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRzdYd0hWY2ZfQ3hoeU16c3MyMXZCWDUzWlZiYVF4WDVndzNYWlk3cXc0MUJHZzN1QzA5WU5zNWluWG1CNHBqWmlLd01VY0FrSzBwMG9xaXp2eXBNa3hHbXVOdHdQR2Z3MG12YXhrM1VQN3JKek5aVXFlN2JDSU1RT09YVDRIWUV6REcyeUVvRGRGbXpsVUFkdld1WktYUG9oS2FaWnRiTk9SUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 03:00:00 GMT",
-   "vu_le": "2026-12-26T07:00:39.423805+00:00"
   }
  ],
- "erreurs": [
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
