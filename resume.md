@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45977.58 EUR, jour -1.36 %, mois -16.53 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46017.2 EUR, jour -1.27 %, mois -16.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Market Cap Tops $2 Trillion After IPO: What Lessons for OpenAI? - TradingKey
+- [Résultats d'entreprises] Intellicheck earns $471,000 as Q3 revenue falls 5% - JournalArta
+- [Crypto] HYPE price on Dec 26, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] First it was EVs and solar panels. Now China is coming for diamonds — and your ring's value could take a hit - Investor Junkie
 - [Crypto] Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - 24/7 Wall St.
 - [Crypto] Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - The Globe and Mail
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Analysts See 69% Upside for Coinbase Stock by 2027 - Yahoo Finance
 - [Crypto] Analysts See 69% Upside for Coinbase Stock by 2027 - 24/7 Wall St.
 - [Anthropic (FR)] Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com
-- [Marchés mondiaux] S&P 500 posts best four-day rally since April 2025 - The Edge Malaysia
-- [Banques centrales et taux] Le rendement du Trésor à 10 ans franchit les 5%, en passe d'afficher sa plus forte hausse annuelle depuis 2022 - CEO Economy
-- [Anthropic] 2026 In Review: It Really Was The Year Of Agents!｜Big Technology Podcast - finance.biggo.com

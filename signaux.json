@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T22:50:39.193096+00:00",
+ "mis_a_jour": "2026-12-26T23:00:41.666601+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45977.58,
+   "prix": 46017.2,
    "devise": "EUR",
-   "jour_pct": -1.36,
-   "mois_pct": -16.53,
-   "volume": 56.36518844,
-   "volume_relatif": 0.3,
+   "jour_pct": -1.27,
+   "mois_pct": -16.46,
+   "volume": 56.50850864,
+   "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Market Cap Tops $2 Trillion After IPO: What Lessons for OpenAI? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzg0ckpIMHZaS0Zpc0NWR1VNRkljUTdocEZCczFzQWhBRFFJcGJzSEVPZXZZTl82UjBtcV8yUjdIbW1lOWhTLWhvYjhMNnVtY19NUWw1cmRYQndueGVTdllNY3JKdEphNjVHanlFQUZ6enRpNkc2Sk1acjNXNEpQZldlVlZfWWVaNHN4TG1UNkRtMEV3ZWk0X1BYNXlHeVR2RnRtRkxNT2U2QWwwTng4bzQtRHFkaTlSTXc?oc=5",
+   "date": "Sat, 26 Dec 2026 22:05:44 GMT",
+   "vu_le": "2026-12-26T23:00:41.666601+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Intellicheck earns $471,000 as Q3 revenue falls 5% - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbnNKZ3Y2N3Z1RDBwcW5UQl9IVzNUV3FlbHczQkpxdFZMYjBSZFV6QVh2V0w4Z2VrU1ZuZEl0Rk9CeUpXOEVQMXAtRkgyMlIyTE5paC1wUjQyWThxVFh5RW1kR2FvdzRQa1hILVBtdFZoU3Z1SEZoTU5oeGFhcEZFQmtXU2ZTemoyY09mTUI0TnVJazBCWjRCdFFZY1QxTGlWR0E?oc=5",
+   "date": "Sat, 26 Dec 2026 10:09:56 GMT",
+   "vu_le": "2026-12-26T23:00:41.666601+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 26, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRjlYSW5RSjNIRzNza2IteEFaVkJUeXRlY3JoOTRjODZYZVBOLVNwZDh4cGRwbnNsTjBMU21RUGpHRk01MGlYcVFHYnp5UndxRlBkUnJvcTItem1YeVFLeXRuV2J4UzhWVE9ZTjF1WlNGTjBrd3dMSjBVcEh0Qlo0Y0kwQ3kyRkpZemgwZEw3YXk5akJiU3RQdHptcXpEQjgycGtoVU00clR4QTJ4ZE04?oc=5",
+   "date": "Sat, 26 Dec 2026 18:06:46 GMT",
+   "vu_le": "2026-12-26T23:00:41.666601+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "First it was EVs and solar panels. Now China is coming for diamonds — and your ring's value could take a hit - Investor Junkie",
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa1plbXZqSTZzc0laVnN1WGtTOVo3NnZET3dMcW1ReVRjMUIyY1dWZ1pzdE92VDRDY0FSTF93NVJPRnNvRXJEVk4zbHJ3YzJlUGNOUVUzYjRSb2NKZTloTGNMWnZPOE5iRHBXWk1uRkFTQXFxbUtPQXdHRmljV19GN2VnbTFQclZ6NUx5aVlYSQ?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWx4TzhSdHdVR2VBWWh5Wnk3N0JkbzdtSHpQWkc2ZE02dHNJUl9BeE5sVlpGNUpnY2duYk81M2pzWE1hV2x6OTNya0hGOUEtbUt3V2hWdmFKcVU1SlBCN09Fc0J6UU81SEpORDZLUnYyeTgxWS1SQ2JHc2tjT1kxU0RaTGVBOVlSOUZ2QVFWOEQzak1oc3ZsSV8zVlZPTm9Sa2hwN1NWUENULUR5?oc=5",
    "date": "Sat, 26 Dec 2026 01:00:00 GMT",
    "vu_le": "2026-12-26T08:40:39.925159+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP Flows on Binance: 29.5M In, 29.1M Out - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZlV4S0dQLWdUYzQyM1UwUEprcGR0Skwta0xWNDBwWldYMTRpdnZQalNaTlU0dkxMQ0pLejFKeWpkcmRjbWNXbVZYYTZIbVFDM3ZUSk5BaHdCYWRXbE93c3EtM0pUTVVRYXFsMTZRWTNuTm9OQ0VVazhrR2M1ZjEtVWtWUFVERWoyU0cwQ2lJRQ?oc=5",
-   "date": "Sat, 26 Dec 2026 05:47:06 GMT",
-   "vu_le": "2026-12-26T08:40:39.925159+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
-   "date": "Sat, 26 Dec 2026 07:04:47 GMT",
-   "vu_le": "2026-12-26T08:30:40.055484+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Guangdong Ties New Degrees to Shortage Fields - CASRAI",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa285VHZuTDZBdWt2eHdfQXVSV0hDYVlURkZYRHd5c2J2VHZWT20yUUxRTUV0UWNhLWwzekFFYmdTdDBOM3RsRTR5a0RRT3NpSTA0NlV2eUtmZko4UW8xZEVZTUhlMC02bUJqVTR3UWtVQWlPR0FlR3ptbWpKVGhlRkdDQ21hbWRZZVBfVTFR?oc=5",
-   "date": "Sat, 26 Dec 2026 03:07:16 GMT",
-   "vu_le": "2026-12-26T08:30:40.055484+00:00"
   }
  ],
  "erreurs": []
