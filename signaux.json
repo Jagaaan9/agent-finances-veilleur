@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T12:20:40.176410+00:00",
+ "mis_a_jour": "2026-12-26T12:30:54.414669+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45970.49,
+   "prix": 45984.71,
    "devise": "EUR",
-   "jour_pct": -1.37,
-   "mois_pct": -16.55,
-   "volume": 41.45237008,
+   "jour_pct": -1.34,
+   "mois_pct": -16.52,
+   "volume": 41.54549985,
    "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "HP Stock Is Up 7 Straight Days and 23% Above Analysts' Average Target. Time to Take Profits? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWmF6czVLREp1QW9FQTVWM3FBU1Y2N3UybmxDcjIwcmZLYVFhZ0hYRnFVUUxTVkZ5RU1US3d4enBTMHU5Z0RmVG5BWjUwM3VlOFdNVmFrTmtMX3dNZ2I2NXREdFFBSHhfRVRHS3BqaE12bjlhdGJHU1RZeFhLSXNaWnNKSngwZXhDY3Npa2M2bFVoWkZtajQ1X0JycFU0MTgxX2pmMEpieDFXZ0dtZHZIa1N5VTc0U0JmYm9MY0pfOXlSZHFTdS1QYm50YzRiVXBSdXdoZWJEWjdMTk8wcXpqbE9RNFBJbWJvQTQ4aHNiWHI3SkpEZDUtQ2VhNA?oc=5",
+   "date": "Fri, 25 Dec 2026 14:37:00 GMT",
+   "vu_le": "2026-12-26T12:30:54.414669+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Occidental Petroleum Stock And 2 US Energy Plays Built For Higher Oil Prices - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVDJ3WTZEVjNwT25yNEtnWXZVdzZEUW9zOEdKWXZJVS00ZVJ3bTg1RVItbTF5R3c0RkIwb0FETTFlQ1h2STBEWWJNMXM4bllhWTcxWDNPc3pCX1A4ZGM2b3VOYmwtTFJiZERIZTV3VWdEckVQblVZcEdLOUVWekt2RHlzM0xaNG9Jc0czX3llX2hPR0xBNVcyaUhxM29jRThhNmlVV3A4UHJ6djlwb0NHOUZKMG9jY3Y0OF9MNWxJaExNaFpnc2FRT29WRXl6YkXSAdQBQVVfeXFMUHNZSV9XZjZmRHNvZWd5MzYwdldiQ0M1VThjVnFVMFdBV3A4M0hIZXBEVG9ud2dQNGdyQlNXTk9FZkFsbno0al9ZbVljLXZNNnNYTVREVTdQVER0QkExOTB0cW9FdlBtZERNeU5lN09FUkdQRno4c2F0cGhNYVZrUXhlODZCSElmbWp2RmY0eGVuUUFRTXIxZkp2NE12bHdtZXgyd3oyNU5hSXppbnRzdXpGLV9yRUVsOVpIR05CSHdLNEpGUDJFbnlfN2RTdEdvc0FrdGg?oc=5",
+   "date": "Sat, 26 Dec 2026 12:09:49 GMT",
+   "vu_le": "2026-12-26T12:30:54.414669+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail",
@@ -6411,21 +6425,13 @@
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzItWTdDXzBQTHpwZ01zTzVGZE9JcXh5NVU3MTIwMDNiaWhMRGdKTTZDTE5EVjh3T0ZDX2hNN1VuN2xtNl9lc2prQjUxekhSVng1YWRjcVN1MDRISzVpUzFJZ0lCVzM1V1J4QncxRy16d1dLYUkxY01TV2pBdUFwS3U1X0NRZ2RVZHhULVRDbVgtMkNacnNZSTdWUGNxT2ZrbW13OS0zZC0zMHlsQzBDYkdHYU53Z9IBuwFBVV95cUxOM2dkZ21FNl9rUTRfUlVfaENVY1QyR0UxT0pvQUhDeFZKVTRLV1BJYUpJaTZRMHltUWYydndCLXF1QVZCNE9SOTVvZ3dTcDU5dXV1MG1YaWNxbG9sekhVR1lxbmdRYkNyU3dUVGJkRDN5NFVkNVV1dkhoems0ajZHLVJ6TEpVM2tjcmVlNWs1M3o5YWhSSEQ4V29HZ0JYMVRRU0FXYW56MmFuYnVzaEl6UFNFeHdPbUgzeGI0?oc=5",
    "date": "Fri, 25 Dec 2026 08:58:24 GMT",
    "vu_le": "2026-12-25T20:50:40.047775+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 25, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa3VTQkNQNkVRX2VlOFBteG9NR3V4RkpIXzZHV0dqMERBcTFya1QxazNlcU1DM2RwaWxVSGhrdlZZNnNwTGpvOUtrS2gtLTlYdU1jX3I1OUNSV3NfV1lfSjNVamJzcXFjNkNXQjhSNUQzT19tenpUY01oeFNYZmx2NzBCY1F1cEVhaG9JZE50eFZnR0hzeGFyY3o2OUF1Wi1yM1Mzd05xT2tlNk1aaldZRVFLVVc?oc=5",
-   "date": "Fri, 25 Dec 2026 19:02:41 GMT",
-   "vu_le": "2026-12-25T20:50:40.047775+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points - Investor's Business Daily",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
-   "date": "Fri, 25 Dec 2026 19:49:00 GMT",
-   "vu_le": "2026-12-25T20:30:40.048282+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
+ ]
 }
