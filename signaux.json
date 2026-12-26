@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T11:30:40.152719+00:00",
+ "mis_a_jour": "2026-12-26T11:40:40.549011+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46029.74,
+   "prix": 46004.02,
    "devise": "EUR",
-   "jour_pct": -1.25,
-   "mois_pct": -16.44,
-   "volume": 39.90779669,
+   "jour_pct": -1.3,
+   "mois_pct": -16.48,
+   "volume": 39.96367741,
    "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNazJqOS02RjRPR3FtMzFKMzVxaGotQ1lZX2FiMFdZOHVXNzBpTVdiajhJV045YU45TmltbDFBQlN2MVNacVd1UDY4VHQyX2ZBZWdzdFJIX3A0bF9ULTloV0xzM0VYcUNkMjBjcEE4U2ZzMGVtd1Q2N3YwX1RXRzB6LUkyeXhyV01iOUljdkV5R2hwRzRvWGJpY2lKRWltSmFQTlhHZ1hKVHpESlFqOXNtaHhKREE2RDhMbzU0OElZNC14NHhoTDhVX3hFdUJuaVNvbnBuczNUZnFBRTU4VEJCbFRmSnp6Q3hlSWJjdkdsaE1iUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 11:31:14 GMT",
+   "vu_le": "2026-12-26T11:40:40.549011+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzdHc3l4WElYY01fZTgzenlPV2puTnlmX2lESWtkRTJrSWszVUZDQjBDcUh3RzgzYTJGdzVBYW84LXNWOE9PUzBWUm1RUzN0aVJnc1A2enVlV1dLY2Zqb0tBWHN5UDg0NnNJWFgteEpvbDJSdHlRaUdNN18xMjJxNkNjYmd0Ty1LWWZ2ZVhWYVgzZUktcWRuYjU0REMtVGd2Q0tlNUIzQ3BQLS1ENW9HOU15aTU?oc=5",
+   "date": "Sat, 26 Dec 2026 10:46:36 GMT",
+   "vu_le": "2026-12-26T11:40:40.549011+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "United States dollar - USD Coin (USD - USDC) price chart - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yZXB4bllRdHVRM0Z6TjhUM203XzZ2VDZoaDk0MS1NYWszb3g1dXVYVzEydjRLeWw1R29ReEVaMzdTSXVScWRvZVJQOW1COWIyZmlLbVVvU0lGSjhqelI5eWhRLUZPZw?oc=5",
+   "date": "Sat, 26 Dec 2026 08:44:11 GMT",
+   "vu_le": "2026-12-26T11:40:40.549011+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? - www.stonex.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN21Gb1pldFhHcDFQdi1nZTlraml5dEZBSzlpQzl5RlNPOThfV0pZWllycDVRalpiLTIzTkJlcjhmRVNDTFpfbmdVU3JtMnh4V0VZQ25rM3lDclF2Z0w5dUJ6Y2puRENiMU9uZHl0dU9vVTZZRC00dVlpVlM4eXE0Q1d4S3N5M01YMVRpM3F1X0d2MUh5SHZlTGJ3SWJwdl9JZ2YycTNQUG1mZFE?oc=5",
+   "date": "Sat, 26 Dec 2026 04:40:25 GMT",
+   "vu_le": "2026-12-26T11:40:40.549011+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Résultats Bank of America : quel gain avec la Fed ? - Admirals",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0tOS3JUT2FlN0sySDF4Q1owY0cxRXV1SFdMVUtSNENvOU5PbzBnMEhMZUV6Q2hnSThKdGNlaEFwUEVtM2thQmhHMU5rZU80UDBjWEdiYjl6akVrRm4xeDdtWVR4RWM0dDAzYnVOanA1cmZOWFY3cWNIS05DQVNramh5VHJPS2JOOEh0X0R0WUNCWlNpRWlOcG1qUWR3c1ZtQ0lReGk2YjZrMDQyNHozTHdjRHdRSE96?oc=5",
    "date": "Fri, 25 Dec 2026 16:23:13 GMT",
    "vu_le": "2026-12-25T19:50:40.857309+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "NFLX,NVDA,META,GOOGL,AAPL,AVGO,SNDK,MU,ORCL,TSM,MSFT,SPCX,IBM,INTC,NOW,AMD,BRK-B,AMZN,MRVL,PLTR | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNU9mR2JFN19HSjNRa3N4cjg3QWNyLXFIX0hscGtKbG5iVHAtMUliS0tXNUNaYnpnUWxMMzRjRlpGWFBFSmhUT2NxeTZDczZfTHlxYzlPSVZVVWY0M2lfQUxCdi14UHluUHpNMV91RFlYTE9lWXhWOFRDMVFLZXg0cFNLQVZ4ZmdoNWNjLTNUVEhtX3ZEbFFOYjlnRUFmdjBLd2tyX3dmN2J6QmFIQVlRdFhQUmxHcXFXU29MN014a2NmX3VYaVJNSEtsRDE?oc=5",
-   "date": "Fri, 25 Dec 2026 07:05:39 GMT",
-   "vu_le": "2026-12-25T19:50:40.857309+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "NVIDIA Corporation (1NVDA.MI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83RG1YbmR0WFVpY1g5Z3lNMUQyNWQ2MU8zQlgwMmozc1FaVGU0REQ5RC1WVmNYclNDWWYxT05oanBnMkRZWVFOYkNjX3dhaXBmX2E4Yl9HYw?oc=5",
-   "date": "Fri, 25 Dec 2026 18:18:47 GMT",
-   "vu_le": "2026-12-25T19:50:40.857309+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Sun Pharma stock completes Organon deal, expands global reach - AD HOC NEWS",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMHA5cmZRZll5MHhQSUloTkFUTkNVWjB6X2dfYlhrcm1td1hmVkV6U2w5eHlLOTZ2c0M1ZXk4VURydWNVeDA2VkRVOGdOMWF6NkRlRkRva3BvMnZKeTNWNEQ1eXM0ZVZzQTYzeDhraEVMbEk5YTN1SVhxZ25oRG1XaHhUWnpJb0FGeHRSM1JwRXZzZVJSTGNZUTFmbGRMTjVMbVpKRmZkVkFDMUNTWk94dEIxcDhMZlJaMUtF?oc=5",
-   "date": "Fri, 25 Dec 2026 01:03:55 GMT",
-   "vu_le": "2026-12-25T19:40:40.090800+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Noventra’s Engro Polymer public offer moves to February 10–16 - UrduPoint",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOTE3RUtfQVJ6d2FNMEY1cFY4RF9VZHFwTTBpQzhNNEp4SU1QMjRNdGdjeElkdWpSOG96NTVFdnREZ0pCWFZYU2hPa1Y0V1JydkNMRkdINkRmYzF0LWF2X185a243eTllZ0hNeEVsNUxzNWsxTlhreGJfNWN6d1BCbHlzNTJfN0xrbUhnbDBsTkdKWHRzdm8tLWZaUFluSk9NazN1ams0TGJXdw?oc=5",
-   "date": "Fri, 25 Dec 2026 09:34:05 GMT",
-   "vu_le": "2026-12-25T19:40:40.090800+00:00"
   }
  ],
  "erreurs": []
