@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T18:30:38.463034+00:00",
+ "mis_a_jour": "2026-12-26T18:40:41.656019+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46367.32,
+   "prix": 46419.82,
    "devise": "EUR",
-   "jour_pct": -0.52,
-   "mois_pct": -15.83,
-   "volume": 51.39134949,
+   "jour_pct": -0.41,
+   "mois_pct": -15.73,
+   "volume": 51.74697793,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Has Surged Since Its IPO, but Key Risks Loom in 2027 - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUlVLTTdCVEFWQUJKYkVieFd2LUVwaGg1TEJWMG8waXl0Q0lPSkx2bEJ5QVllR1EyWTA3OGRvZ1JaT0Y4QjJOYk8xdEJfTnJPekkwYlRXX2s4cGhDaTZfY2ppbVY4RmJPeXB2RWJrQXRjQ0pFSTJ6NVRscDF4VWVJc3daa1NXbnVDRmJGN2laakRDMGVMTXJiZWVFSFZLMUU2YUZ5dmlSUkdxOHU0UnlrbzVTUU5KVkt2MU83YWZRQzY3dw?oc=5",
+   "date": "Sat, 26 Dec 2026 18:30:06 GMT",
+   "vu_le": "2026-12-26T18:40:41.656019+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "CORPWATCH: VTB may buy BCS, Russia's largest broker by revenue, as owners seek buyer - IntelliNews",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWDFYVDJHVFRrbmJTeUc1MTA5V01XdkVvVlZoV2tPbXBPY0pINk4zSEEyanI3ZGUtUDhsaEk4U1hvdnF4Z1dMVFlvTW9fRzlXOVFPZGlMWHZmRHgxejZEQlhyMzVFSHZCeTl6d1pJWWRLNnY4OGJESGxtOVlSUWZLbG9Rc2JrUEtuc05vbmZPMXNSLUU3YjJGV3VQTmk5LWhLbEdCU215UjNaLU40WlE?oc=5",
+   "date": "Sat, 26 Dec 2026 12:58:26 GMT",
+   "vu_le": "2026-12-26T18:40:41.656019+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Is COPT Defense Properties (CDP) Reasonably Priced On Cash Flow? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR0RUdWNOVmJPVHBHOFUtVnhFRUpDSVBxcGhSQWV4Y0lUTWJxSmxvWlJMeTVBb2ZTeEJoaHZiaXhya0lDbXJKcDBhMWxIMzE3QWF3dUJuZUowRTc1VEdZRVJsRU52X1dJclBySGdtSHJFZDJVWDRDemhQZHl1UGxzUDJDaXB4Q0lhTVhSNUVvN2szdUgtMFRfUlVlblktWEtjWjFXbGRR?oc=5",
+   "date": "Sat, 26 Dec 2026 18:05:36 GMT",
+   "vu_le": "2026-12-26T18:40:41.656019+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Thunder's Isaiah Hartenstein: Records four defensive stocks - CBS Sports",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVzVlNnRRQ0p0Z3R5REFTT0ZOLUZ6UDZGRW5lazFTaDRGdVRUdi11YUJSc043bExranVYTGZVV3ExM0RaUUVpeWFSelhrWW5HTHVpNDBWYl9oR080NWJhcjA5YmVmanJQaWpXV25uZTZ2d0M2bmJIQVRCWFUyN0UtLVF5T2Q4ZF9GZktKUlRGc1NianpXZ1dHakdnQU9YVFU4Z1BacEtyaW4tSlNx?oc=5",
+   "date": "Sat, 26 Dec 2026 18:07:19 GMT",
+   "vu_le": "2026-12-26T18:40:41.656019+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction: What Would Dogecoin Be Worth if It Became as Valuable as XRP? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU3NyekxUUjAwSTItWGJNb2RjeVhmMXZrZkQxNHJnUzM1NHItZ3dxLUVDdkxlX3VfV1hSWlBjMXQ2UF90cGpINkd5YWtKRHhmTlY3dXZkUEZWcDNESEJHSVFhOFp1azZpRFBucE9TaG8xWVFuMmVaRTNCSENiQ3ZFY2NMRHdRc1FVTnBrN1RqeWZqSUtGTTh6QWQyS3h4MXg5U0hBV2htNUtROHBsMHFJd1BkYkZDRU9YVFFETDlyeEd6M1lDNUlGSll3?oc=5",
+   "date": "Sat, 26 Dec 2026 18:31:00 GMT",
+   "vu_le": "2026-12-26T18:40:41.656019+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "China plans another drastic Bitcoin move after 5 years - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZl9MX0o3c1JTSGM0bXdVVnA0ZVExX21tdVMtUjkyM0VhU3pPZEY4U1VrbjZ0dHpXVFpkQURhLVh3cVlvcENFNWVTZ2FhQUt3NU0tcnUzc19oSzBaYWhIWGVFNDJNd2pKQUxxTzJHel9TZGNMbHRrWDJFbEtSX2xyNW9LX2k0Tl9majVJN0x0MDZtNGhnX0UxRTg4cWJfYjhBa2c?oc=5",
+   "date": "Sat, 26 Dec 2026 18:15:00 GMT",
+   "vu_le": "2026-12-26T18:40:41.656019+00:00"
+  },
+  {
    "sujet": "Crypto",
    "titre": "Bitcoin's 'Santa Rally' Reputation Is Mostly a Myth, an 11-year Review Finds - Moomoo",
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdUFBM0pRZU9ad1pOeFdtWWxTeG14Z1BKVzVqWXBoSEVMczZVNjVDbmhzNGNZdUhXMHJxVkRhYldVQk84YXhQcXMzZExmaHZUYm9xRzZlMHlMT2g4a1dHaUFXaDgxcFNDUzJOMXc1dHozYzV2QUFjNnp6NXp1M0pfY3lLNE1kTEI2MldpZkVEbHBIVjVhYXpDQ1g3WXY?oc=5",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTjUxNWVlNG56NDE0aWdIbG40cy1FYzFSazRtRm80cnliWS0xV3JmVVNuTndQZ0c0WE1KV1I3MlFpVHVYOGxEZU5kSWVNbVZVOUItbjBYZ1RpR05HaWlRTWpqNzluZ2JOSzFib3pJZGVuUTFKZWVhTno2cUJidmdxZlpIN3BKSU9IemZRbWNJTDJqRng3NjFOZ3A4MGZUY2R3enIyYjcwNA?oc=5",
    "date": "Fri, 25 Dec 2026 06:29:03 GMT",
    "vu_le": "2026-12-26T05:00:39.657582+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWmhpdmZrUlB2dWdmUEZBSWRfOGlSV0pabC1KdmR0cG5udGUtbUxmUzVlN0RtN3RoWTVJZDJXTWo3a2NyVVBxOWpndm1pVW1aaXUxZTdWRGpXYjhPek5aYkJndUJEajdiakVYanZyc0s5SmUyRjZDcE1Cd1dBd3BIXzVGaVhjb01tZmp1bjd4RGlkckdzaGwyMkJIYmpNNzRNRHFOdDA1SUFBMktleDhNM2JoTVI3bXZfbkVKVzljelFwRUFzVVdDdzdoZllPUkJ4bFFGSVI0YjVtM0NoREtlQkcyWmpKRFY0aUwtUmI0VzFubVVRd09lZm1HQjBHNktmZTNvYklGYUMtandZ?oc=5",
-   "date": "Sat, 26 Dec 2026 03:56:15 GMT",
-   "vu_le": "2026-12-26T05:00:39.657582+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "FRDM: A Better Way To Invest In Emerging Markets (BATS:FRDM) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeXN3SjlRcmVPTExqRGdmbTZOQkE4c05LTUl6ZFlMaUFSRTQxTDFhTlJfQWROeE1SNDlCalpQdkVGNEFPaElxS3VrSkM5Z1lRZVJCVmF4QTI5QnZXV2UwTTI4dGE2ejVVV25mLWpqdk1QWEhFRTVBanhOQVRJUFpOU0szV0lTeU1TOXB6TENyNEZJdw?oc=5",
-   "date": "Sat, 26 Dec 2026 04:44:58 GMT",
-   "vu_le": "2026-12-26T05:00:39.657582+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdUpBV1VjSHdRY1hrR1QzanMtNTdBN1JiWHJoaXkwVGg4c0lPYUM4TU11Z083Vk15V1dGcmh3VVFOS1pzbUVvRnM5MWtzSWJTSjRQMlBtTkxOd3BYQTBESGM5dnBEZHJzR0lMdThoUWU0SUtfSFNxVmV4WU1jNTl0Zk9VZ3ZMa3g4RHdmNVJtV3gycW41LWU2SXp0NVVLV2c?oc=5",
-   "date": "Fri, 25 Dec 2026 11:28:26 GMT",
-   "vu_le": "2026-12-26T04:50:39.680177+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Semaine à venir 25-29 janv. 2027 : Fed, PIB US, ASML en 48 h - Admirals",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTJfaDdUeDVmdnpndnYzV3BSUUJyUkhNSlNCcVI2cmhHbTBMOGF4ckVMREZVNWdfbldYZDZtNTZGcU0tZFp0WG1HWmE1VjBDVE9OOWdBUHJNZGJOOEhOYmRFRmZhTmNYSmpyNDhZZGJRQ1ZZbHJSVFFfWWR1VWVwVWNkWWw1YVlZaW5GTldtaGExTUw0QlE?oc=5",
-   "date": "Fri, 25 Dec 2026 18:06:59 GMT",
-   "vu_le": "2026-12-26T04:50:39.680177+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "‘Demon Chef’ Alvin Leung of Bo Innovation’s post-Christmas leftover turkey congee dish - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc3N6V2VPRjVKcC0yb3hfSVhxWXl3SWtvUE45ZUtpNXJId0dlbFExdTBFNU5mcU1OUmRnTTdSd1RuSkE3MnJlMkR2d0tIek5URkJmU0QwaFF5MHQ4cFVJZU1qMVlfNW5mS0pueVB1Y0hwUHUyZTBJSFV3WnRjSDduMkxvZlVuazFha0duU0pEN1gzQ3hkd2VBUl9WYlhaUFNaOXlsaGt5U1JKQ0hDT0Y5bGdZSnlJRUkxa0Fjd1c1d1V2N2tK?oc=5",
-   "date": "Sat, 26 Dec 2026 04:40:10 GMT",
-   "vu_le": "2026-12-26T04:50:39.680177+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWjZFQURTb19IYVhHdFE4OWE2a3ZWeG9JcDI4a1JPM1R6WkpuSVJpNHRGVUdXRjAzRFpvaElLOUt3ZVVUMHBZa2JLUXdoM3JYOUI0ZEQ3ZHhHdGQ0SFhJbElFdnBxTWpJSFA4RkJDYW5JSmFKckpsbnhudWc2VHpMYWpWUjRNMjdQNVFQaWhGZXNWbFZBYjdzblZmVmtmaUpid29CdU9GcmcwRHVNbmFGYVN5ZjVQSlV4cjJXd1FHcE4yLTROR25rMjRXc3RJOHJUNVhRakMzVEY5RmM1a3dUN01ia3VXM2VuY2toNUtOeGx4YVdv?oc=5",
-   "date": "Fri, 25 Dec 2026 13:07:22 GMT",
-   "vu_le": "2026-12-26T04:50:39.680177+00:00"
   }
  ],
  "erreurs": []

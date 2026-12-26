@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46367.32 EUR, jour -0.52 %, mois -15.83 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46419.82 EUR, jour -0.41 %, mois -15.73 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Has Surged Since Its IPO, but Key Risks Loom in 2027 - Benzinga
+- [Pays émergents] CORPWATCH: VTB may buy BCS, Russia's largest broker by revenue, as owners seek buyer - IntelliNews
+- [Défense, énergie, matières premières] Is COPT Defense Properties (CDP) Reasonably Priced On Cash Flow? - Yahoo Finance
+- [Défense, énergie, matières premières] Thunder's Isaiah Hartenstein: Records four defensive stocks - CBS Sports
+- [Crypto] Prediction: What Would Dogecoin Be Worth if It Became as Valuable as XRP? - 24/7 Wall St.
+- [Crypto] China plans another drastic Bitcoin move after 5 years - Yahoo Finance
 - [Crypto] Bitcoin's 'Santa Rally' Reputation Is Mostly a Myth, an 11-year Review Finds - Moomoo
 - [Intelligence artificielle] Should You Forget Micron and Buy This Other AI Memory Stock Instead? - Nasdaq
 - [Défense, énergie, matières premières] Isaiah Hartenstein News: Records four defensive stocks - RotoWire
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] India data centre growth hinges on compute demand, expansion beyond hubs and infrastructure resilience: CB - The Economic Times
 - [Défense, énergie, matières premières] Forget the Charts: These 3 Drone Stocks Are Quietly Growing by Double Digits - MarketBeat
 - [Défense, énergie, matières premières] Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha
-- [Marchés mondiaux] US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained - Livemint
-- [Marchés mondiaux] Santa Came Early to Wall Street. Did Investors Already Miss the Rally? - BeInCrypto
-- [Chine et Asie] A $1.5 Billion Hedge Fund’s Stock Portfolio Is 51% in 3 Stocks. Alibaba Is Down 21% Since Sept. 30 - TIKR.com
-- [Pays émergents] Indian stock markets shed over 1% amid FII selling, weak global cues - DD News
-- [Anthropic] Anthropic Stock $157: Record Close Before 303M Share Unlock - FinanceFeeds
-- [Marchés mondiaux] El-Erian Says Stock Market Is ‘Overdoing It’ On AI Fears: SNDK, MU, AMD, NBIS Hit Multi-Month Lows - Stocktwits
