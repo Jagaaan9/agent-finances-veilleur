@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T15:00:39.975225+00:00",
+ "mis_a_jour": "2026-12-26T15:10:38.970386+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46076.93,
+   "prix": 46078.4,
    "devise": "EUR",
-   "jour_pct": -1.15,
+   "jour_pct": -1.14,
    "mois_pct": -16.35,
-   "volume": 43.87364221,
+   "volume": 43.91502685,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.” - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWRHSmstS045TDR1SU5jSHNDX0NMVE1kLWpia0lmV19yZ0QyMDBTU3pqOURCazBKT3kxZ1VOX19OVHdoZkwzUmdjZzlHNnE4dmJMX2hieGx2UlRuNnlCLXAyeEhpelQ0UVQwamhMYTc0VnlXTXRoZEp5NERWNExtd25jdEwwZmQ0Qk9sNnJDcGFVeTdyZF96ZEROSjJMQld0Z3ZsemJGUEJXZEhXTzJOTVItOGJOd1hfUFh2SHZn?oc=5",
+   "date": "Sat, 26 Dec 2026 15:06:00 GMT",
+   "vu_le": "2026-12-26T15:10:38.970386+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Amazon's Chip Business Is Becoming a Moat of Its Own - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdnZIUXpsMnpoSUpZOU9xU3F6ajBCMzNkSjRYRGhVRXdfY0I4VmU5MXQwOW96cG9Rc2tUVmZPXzRtQjh1eU5xSFpubzIxZmdtNTJYVFp1cXV5RThlNmNsZG9XenBWZ21CQ1JVVFZ0cGpnS2daY1c3dHdGTjc4SkNRSk1BVkxHdkhvVHBuVjRXZHNTUDVtcUZkTURQTQ?oc=5",
+   "date": "Sat, 26 Dec 2026 15:00:02 GMT",
+   "vu_le": "2026-12-26T15:10:38.970386+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 26, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVmJaZlR3bk0xS2t3dXBhaGFDMVR3T2wtYk1YWTFEa1lqTnZyeUlxLW84dTRlZi1QZ1VjZWt3QThOdFFvX29WVGdqUksxOXd1ZWo3NGFna2ROYkZ6blVTN2dJX1ZOSHNrbjlmMkNwTkswX01rQ0FUV0NJVzg2SERnSHpVTURsRldOTkY2OEphWWVvaXRkZGIweFpRRjVHUlByc1NlUS1aM3pYWjdIR1Y4?oc=5",
+   "date": "Sat, 26 Dec 2026 15:05:59 GMT",
+   "vu_le": "2026-12-26T15:10:38.970386+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Action Anthropic 157 $ : Clôture record avant le déblocage de 303 M d’actions - FinanceFeeds",
    "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43WWNILUZiVEFZZW1kanVDOHltSXVzMU9CMkJWckZIbWJvWkRSMER0bkpENjZ6VTNUQkxUQVlMVXVEQm9faU1XalBIUWZZajdLQi12Zm5HTWp6cmdGdWt1eVFlUzRVN19vbGxsZVBWU3lOTXJUUV90Zy1tckwtMEk?oc=5",
@@ -6403,27 +6424,6 @@
    "titre": "Taux de change du dollar américain aujourd'hui (26 décembre) : Le dollar américain clôture la semaine de transactions sur une note positive. - Vietnam.vn",
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMFhUZ21NbVpJZ1JjRFd0NGdWaUJFTEhJMXVhT1ZPcHdONUpObGZFcGgzTWZZU2NfSGNQMHpoVjNhY0g5R0VleG1ldXRDTHljbmt1eEtkZE9OcWk5NkJyd1VRMWtOaEJzeEhPQjNsbEhEcDJvOHliVzBxV2lScFVlMl9BWHVEYzFwX29BLXIwa0JJMkIwSVA4cTNWM3ZRRE9VOEJSTlAtd0JOYzQ?oc=5",
    "date": "Sat, 26 Dec 2026 00:07:07 GMT",
-   "vu_le": "2026-12-26T00:10:40.778088+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3lRQ0U4SFlrRWUzOU5KaGlDUG8tUHRiYkRuakRWNlhmLXd6eXhWNHh3emtUVl95QlhyT214ZFlybG5Jd2dPdXB1Z1JvQkx0Wm8zZDhYenlWZWhWQlJQdGR3T2Z0RzZ4UVVjcEhsWjhyNk9aV1pEMXVBSUp3WldZeUlreFd1Vm4zOU5zYlJ2S0dadjBqUy1iNmpQeGJYMWpo?oc=5",
-   "date": "Fri, 25 Dec 2026 23:09:04 GMT",
-   "vu_le": "2026-12-26T00:10:40.778088+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 25, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQWkyQ1RXYlFnbGJBaVZuLWc2eHNNaXI5OC1RSS1EcmhZaEVPSEVGeHlFc2wzOWp1YmZpQmtUZ1M4ZFhCRXVSNERaYjhOZnREYXFseGVmeWliNjlZRmp3TTdDc0NvN0pTTDJySE80Z3BGOGtOd0d6WmVOWThMLWx3a0RWZHNxR1JuME96OXhubV9Uemdzdk9uZjJjbDZDTkJYR3VMVVVsbjBoQjRmY2c?oc=5",
-   "date": "Sat, 26 Dec 2026 00:03:36 GMT",
-   "vu_le": "2026-12-26T00:10:40.778088+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 25, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNlhMYW5lekNHckNiVTRmZHQ2NWNnXzQ0UlZBQXN4dnhJaU50RG93Q01LUDRIVFdhY2xRNGEtUVBhRzhlcUM1NXoxSDJ2VVpQczdiblZpUEVsaExXVG14TTNfYVJ5Rlk0SjlUU0U2X1dpWDBURkc2WlhZNWlVWHNxRUZBZW15LXU4TldtM3VtX2YxZTc1aS1BU1lkRzVtUHNxRzNLTnhiNDRRM3ZfSFZj?oc=5",
-   "date": "Sat, 26 Dec 2026 00:03:36 GMT",
    "vu_le": "2026-12-26T00:10:40.778088+00:00"
   }
  ],
