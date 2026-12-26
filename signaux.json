@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T21:50:40.014508+00:00",
+ "mis_a_jour": "2026-12-26T22:00:40.713180+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45973.95,
+   "prix": 45964.31,
    "devise": "EUR",
-   "jour_pct": -1.37,
-   "mois_pct": -16.54,
-   "volume": 55.13344555,
+   "jour_pct": -1.39,
+   "mois_pct": -16.56,
+   "volume": 55.2039198,
    "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2lOeUdTeWxQc3BRd0YyTXhKUnozUlUzN3AtUG84M2VvV3FVVkpzckR0S3hWREFzYldvSjZBSjBGcWNaYmJhZGVtMVlBQTczNFAyYmhxelQtSmNpWmRPYlcxaEFMU0lHLU43N3BrUEFxdVlPMmIxRXRUc2dXRDhsTlEzelZBdkk1RGs0RkpLN2I3Vzc4aXdzUzB6QW5ydw?oc=5",
+   "date": "Sat, 26 Dec 2026 10:22:01 GMT",
+   "vu_le": "2026-12-26T22:00:40.713180+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "China threatens retaliation over US AI chip export bill - NewsNation",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
+   "date": "Sat, 26 Dec 2026 21:47:43 GMT",
+   "vu_le": "2026-12-26T22:00:40.713180+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indonesia’s Stock Market Warning: What Emerging Economies Must Learn -By Kresna Kusumawijaya and Rif’an Hanum - Opinion Nigeria",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaGtyRnRSZ1RyOWdhZmlTdGQzNmNyZHhoNDQ0cVh0Z1pUUUdmcW0wOG4yb00tMWNRWjFzVVVUS0NwZzRDTlUyTUxrQlhUUE1fZzR5eUZXdjBIbzgwQWxJd3ZLbk1ab1lxME5TczlQbXQxQXpIRUZYdUpDcmQ1NlJpa2RTZWszV3lqZWpWR2Z1U2FSV2RqS1lLZkk3TXRXVGE3Z2JLNkRVYWdUbFpjcUxFdDVKU2lxQUlSNFdMa1VCNlhlZi1KYzNoTWVWNWlLQ1FTbXRj?oc=5",
+   "date": "Sat, 26 Dec 2026 21:50:21 GMT",
+   "vu_le": "2026-12-26T22:00:40.713180+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Stock up, stock down for Northwestern’s Pinstripe Bowl victory - Inside NU",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0dxak1vWXZxWDd0THRNaWxvUThXbF8wTk94cXFEVUNKYURkTU12TXY4U1hwZmRObkY3TzVBelU0c0F2QS1Nczk5eFBSY0lhS2t4c3pZbFdIQnkyVHV1djFNdjFqdVFicmpGa0hDakVfVFc2TC1ucURjVEZwQ3Q2cVZlNVBBTlpBYXlYb3dmLS1lOVZ1cEFjenZxNFVXNkg4QkRsMmZfal9PZXZKOXdiQWFMMA?oc=5",
+   "date": "Sat, 26 Dec 2026 20:59:14 GMT",
+   "vu_le": "2026-12-26T22:00:40.713180+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Xerox jumped 42% as cyberattack fears push firms back to paper - TechRadar",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNTJJTnF1RWZWdTdKblFoYWIzY1dXTmtlZnJiSGVQVGYtNTZ4Wjg4NjB2Zkh4NzF3TE41WjhZZU1lYXpTWVNtbDVuRlRUQUFta0l6R1JRMzJJWDFKTmM4TEd1dGY3ZElnbGIzZWJSQVZYZ3B1dl9ydHoxR0pWbG9CQ2VwMmNCYUZoTy11djc4MHdQeFhsVklhWHQ3dEY3aGtsT1JBVmVMLUxGTTFzakxBRDRhbm81UWlNbF9jdXlFU1p2ZXhwcWZrRXBmcEwtaGswUHkzamxhSnByd1p5S2p6NWdGZVlUNTluVXgw?oc=5",
+   "date": "Sat, 26 Dec 2026 19:05:00 GMT",
+   "vu_le": "2026-12-26T22:00:40.713180+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Honeywell Aerospace (Nasdaq:HONA) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeno4UUVYNmt3b1QtLVQxN1prY0VXclBGM3RDY0U0em00a3p2TDB1WlFUQl9PNFZjY0FSQXk5Z0Z0WUlrTkh5c0ZSN0Jqc1VlQWJRQ2tmWGtFU0l4Mmo1YjU3THA5Z25rWGY3dmVpSjA4eDNNMGJ6ZDJqWHlfclRYY1Rucw?oc=5",
+   "date": "Sat, 26 Dec 2026 19:52:10 GMT",
+   "vu_le": "2026-12-26T22:00:40.713180+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRkdmQTNyN09SOXZ1TG9hT1FOM3E2S2VvMEhFZy15Z3c5bFdHR3VlZ1gyT3JRSVdhYzRHQlJoei01dTZFbm5lb1pBdnNiLU5RRU9weHZEa2lEQS13T2Z4clFqQ3BYUDBuWGp5dEMwQ2JvcEt0a3pfOWRCWVNoQVptQldZbWdLdHhFN3QyMjIwcXJ6bFVtbWVvR1FsUklRaFNtc09lRzYyLXlqbTBsUkpmRXRFOXRDUl9iS0syR25FS01FNjRfZEdjZEhGZ3hiQQ?oc=5",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOHBCR3BUMTFiQ0RKV1pZT3poR0oydGtSSjVIT0lpUWVMVmZ1aGFlSTBRU3gzWmNRN0RsZ1hzNW5JNUVJc3YtX1BuaXRwMmdnRnlXa1duWVhXdlh1bXMzRm1FR2tJbTdEX3ZpQ0ZvZFJfdUk1ZzR0Yktkak9pRjhMamJXSEZyWkN2ajFmYnRKWlR6ZTBOc0pGUm1VT0syakJXOFVqbjBncllwRHRORVFhVGN3cm5hTDl0R3dxUnZRS0RkVzctQjJyZG9GQXFRUQ?oc=5",
    "date": "Fri, 25 Dec 2026 14:43:43 GMT",
    "vu_le": "2026-12-26T07:39:06.913748+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Starbucks Is About to Beat McDonald’s Stock for the First Time Since 2020 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN1Y1bHFNM2J3M0RLTDVhUERnbF95enBXZkR2N01udTkzOWdtenZWYmpEMkNvdElQUGRSS2o3TThSdVBwNS0ta001NkVSVV9BbDVqbzBqazFQdU84WEJFMVd6dVRGM1VLd0tkQzB3dVVLN2lRWWM3LWdtZ1FMN1pPaDRNYm85R29YUVRqMVFTSVBfT1VYWUsyZllHX0dTcjJBd2NqZlRFVW9SNk1GYUEwSjdRc0w1YUk?oc=5",
-   "date": "Fri, 25 Dec 2026 19:32:00 GMT",
-   "vu_le": "2026-12-26T07:39:06.913748+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLUN1MFg4TU45MnljZ0tYSjFHY0ZpX1VzTHdFZjRVbU1VLXFSSWZZOGNCQ0V2Q29Wd3QtOWNYSHBZZk1tTEdUOHloeC1qVDZlRWRSOGRqQWJWOUVndXBubkphWnVMaldMTW1kZ09JM0xfTUlzcVhFejRXOEZOaWZjdGJNRlEtajRoQm5yUklIdDJpaVdHczdGdlAyOGtZdWV6ZzRJa2oxbFFibVpPbTN2Wk9XaDdTQnNNQkJXaVZWUzdCTkVRajdlTk43ZTg5d2JxZWdYdUxUcjRxdTFJdDF2TkNldWpqbnhyRFlj?oc=5",
-   "date": "Fri, 25 Dec 2026 12:31:13 GMT",
-   "vu_le": "2026-12-26T07:30:40.131503+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3BrNEY4TXAzUndsZXZwejFhZkNyVlU4VG43cml6MDExeTdxVVZ0NmRCT1A2YVM0b3NpQk5FWVVENWRlczZ6emU4TmNBNVBvYXh6SmRfMUtPanRIbWYzbWFIbmcwNGJiWXliUThmajJLd09DbTNRNlM4RU9YczB0Mg?oc=5",
-   "date": "Fri, 25 Dec 2026 17:20:00 GMT",
-   "vu_le": "2026-12-26T07:30:40.131503+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "World Liberty Financial: $366M Traced to Trump Wallets - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanZQSElFVU8yREF1UmY1VzBqbVBGeU5Sd2NmejE1RmN1ZzEyblhic0JGUFAwd05BQkpiNHpVbHVZcHI4ZkVHOUlvcjAtR2NsUnQ4di0xSmFCZ2czQjExV29YbEFKVFZBOXhDRHdyRzB3cHUwdmhLMnJZNVVscmhreTk0T1RpUjdzQ2xUOUgwYUpJUUIxVFE?oc=5",
-   "date": "Sat, 26 Dec 2026 04:25:04 GMT",
-   "vu_le": "2026-12-26T07:30:40.131503+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "SPY, QQQ Rebound As AI Selloff Hits South Korea Despite Government Support: What Investors Are Watching - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWtaT3ZLaEhaemhGVjJ3U1ZpVVdFVTM2RU1kUVVyWURmTVBtUWNWQ21fcU5LRzMtT1RtVktzdlhMOVIwTC1RYTFiTDlCM3RaaDRlWm1CVXJhemg3djBucjVEWEZyRUJnMGdRX1BXNWJ2dXJ3LWhqd1hOU0hUOUc5SkV4bU1UOEg2alkyUGZpQVB4NWF3bkloWkx5SDFieUV0MnJPQ3Mtb2sxN3pQQzI2ZmQyVGtqWjA?oc=5",
-   "date": "Fri, 25 Dec 2026 17:08:53 GMT",
-   "vu_le": "2026-12-26T07:20:38.279273+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbjBpMXNjWmcyTjQ5U2xMUDc0b1MxTVBfcDM2Zkx6QWxpcElTd3VCTmJIc1NqcEpOMVRUdzR1dzREVjZCM3pna3FNd2kyYXBEb3R3NHBpRnJBOVg5V211WlJhV0xicXJsSE5YVkZNTDVxdXBHV1NEV3V6cWZVRWdObmVfbExINGhRUndvcnFWYmNTeF9udzB0a29pYjN2WFRGWi1aMmdTc3Q5S3JqWnJqN1Y4Qm5zWEh6QkV1c0FyY3Q4cEIyZDNtQXhJcUJzUEJBZ0J6SlNuWFhZYi1SQm9YN1pXWkZGT29IaGkw?oc=5",
-   "date": "Sat, 26 Dec 2026 03:47:28 GMT",
-   "vu_le": "2026-12-26T07:20:38.279273+00:00"
   }
  ],
  "erreurs": []
