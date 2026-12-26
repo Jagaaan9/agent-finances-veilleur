@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46452.88 EUR, jour -0.34 %, mois -15.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46292.34 EUR, jour -0.68 %, mois -15.96 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Zacks Investment Research
+- [Résultats d'entreprises] Geraldine Weiss Beat the Market Buying Blue Chips Only When Their Dividend Yields Peaked. General Mills Is Flashing Her Buy Signal and Her Warning Sign for a 68-Year-Old With $100,000 - 24/7 Wall St.
 - [Résultats d'entreprises] Geraldine Weiss Beat the Market Buying Blue Chips Only When Their Dividend Yields Peaked. General Mills Is Flashing Her Buy Signal and Her Warning Sign for a 68-Year-Old With $100,000 - 24/7 Wall St.
 - [Anthropic] Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - Yahoo Finance
 - [Crypto] Bitcoin Price Prediction: BTC Gains 11% in a Week as Bulls Target $55,000 - CryptoRank
@@ -456,5 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] What’s Going On With L3Harris Technologies (LHX)? - Simply Wall St
 - [Crypto] HYPE price on Dec 25, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Rachats et fusions] NYK Names Takuji Banno CEO as Knutsen NYK Pursues KNOP Buyout - bsinews.id
-- [Crypto] Two-Thirds of US Crypto ETFs Earn Too Little to Break Even - Yahoo Finance
-- [Crypto] Polymarket's Bitcoin $52,500 Odds Jumped 9 Points in a Day: What Actually Moved the Market - shattered.io

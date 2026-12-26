@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T02:50:39.744383+00:00",
+ "mis_a_jour": "2026-12-26T03:00:40.006270+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46452.88,
+   "prix": 46292.34,
    "devise": "EUR",
-   "jour_pct": -0.34,
-   "mois_pct": -15.67,
-   "volume": 4.17092515,
-   "volume_relatif": 0.02,
+   "jour_pct": -0.68,
+   "mois_pct": -15.96,
+   "volume": 4.78868787,
+   "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Zacks Investment Research",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNnpqYjFVcW1sd2NILWVSOTNFa0plVWU3UGhub2JsZFVjZHJEX3BnbXBMNm12NS1McUhiT05nNVV3WEJJSHM1eGgwTDU2RVcxYVlDdUUxZXgyMUdlcVU5Y3ZhX2oxUFJySWd5NUpXdmhPSl9uT2hNRGttX1Jvc2tKemZvZVRiOWRONWhmanZEVmE4TUpDQTJ1aVpPNXh1SFNoVUdIeVhkYmx6eW1wX09TMHBEZkh6T3F3cVNGTjdR?oc=5",
+   "date": "Fri, 25 Dec 2026 16:56:01 GMT",
+   "vu_le": "2026-12-26T03:00:40.006270+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Geraldine Weiss Beat the Market Buying Blue Chips Only When Their Dividend Yields Peaked. General Mills Is Flashing Her Buy Signal and Her Warning Sign for a 68-Year-Old With $100,000 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNajRCeU95RVJITHlQdHpEMHBIY2RjaW5qZXVvSE1YVm1JYWRvWk9RaDRFZ2ZuNmFITkdnU1JHQWJGRlhkT19EUHNLYVE4UXVpeEF6SFJ6OGJUYW4zYmJnLWFFZ045ZlY3WVlWR0JkQnV1Y0tjaVpJVjEzMHVlSDYwTzBaTWptZ3B0bmxhU0x4UVRNTVN1a1BJaVQ3V2ZudHNmbmJHbzgtNGhUMExXQ0pYUWZ1SEhsNC1TNHAyRDk5VENlVDRXTlliOHlnV0I0R2kyUmJxMlFDNDdTelRaSWVmUl9uYm96MVNSS0xJM0RYcGlRSmIyQ0Q1aU5DNXZkMXBqX2lxSjBGcU1qN01XdW0xRVBSTm9vSHphT1VWR2NrRlNaOGZRQ1VRcUhSTmk0YUp6UnZ3d3lQZy1UMmU4ZFlhbWYxUzlCZ0E?oc=5",
+   "date": "Sat, 26 Dec 2026 02:47:00 GMT",
+   "vu_le": "2026-12-26T03:00:40.006270+00:00"
+  },
   {
    "sujet": "Résultats d'entreprises",
    "titre": "Geraldine Weiss Beat the Market Buying Blue Chips Only When Their Dividend Yields Peaked. General Mills Is Flashing Her Buy Signal and Her Warning Sign for a 68-Year-Old With $100,000 - 24/7 Wall St.",
@@ -6411,20 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZzFaeUU1c0RIUlZKTjB3a0dxcDZrM0t4MVJHWGM2c0FLb1FuTC12ZWdBVmp0am1kV3BFb0ZoTGxGUE14SjZnVjNsSG5SN0RmSThaV1VlbHBkSC1LVmE5TEFlQUlXOUhlRFBNd3JpYzZMd0xLRkpnblZ3Z2QwYTlHQktfU3N1OTF4eG1DcUx4ZjlRYmhxSFBfUnNxZjNwTE9MMHRv?oc=5",
    "date": "Fri, 25 Dec 2026 07:08:00 GMT",
    "vu_le": "2026-12-25T14:00:41.546134+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto’s Worst Year Ever: Hacks, Scandals, and Bitcoin’s Crash - Gizmodo",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTFRNGtvNGM1UGdPeUp4N09JZXlGY1htS3hlV1J0WVBkaFRsTmpnZE9uend2SXA4aXpiTjBXc1J2enRESjBmV003bi1PTG9YRkRDR19LQ042cjFsLVBGWjVXajh4RUJCV2RMMEF4MnpFei04elFCbERSX1ZGcnhmRE81Smh2QkdoZF9wMEFTNA?oc=5",
-   "date": "Fri, 25 Dec 2026 13:00:43 GMT",
-   "vu_le": "2026-12-25T14:00:41.546134+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic : des agents IA capables de contourner la surveillance humaine - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal9OZ2ZPWnhWTF9razZtNTJKSVNKa012NTFTU1VxWEVrTzd3c3pGNkNJSllseTE3NjVJY1V3YkVNR1dXSzZlUUlrMGc4QVF6ZERLZ1UyUUVsUXhfUXVaNmVqS3lmeGROakVoWlZtU09DTjg2M0tLRlhMcnYtR3FBenQxa2FPSi1FZTRvTElUQzNWRDJ4d3VIM0xnUTlFZWJJMmhsaGJEMzdNeDR4MmE0UHBVMmEtZnJLS0tBbW9BaTc1QTBOQVEzaVZSajlDZnU0bE10eWNuMGp2R3AwMGtILWxYSXB1WU9L?oc=5",
-   "date": "Fri, 25 Dec 2026 13:39:00 GMT",
-   "vu_le": "2026-12-25T13:50:38.615131+00:00"
   }
  ],
  "erreurs": []
