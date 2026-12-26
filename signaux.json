@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T23:40:38.977822+00:00",
+ "mis_a_jour": "2026-12-26T23:50:40.630958+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46051.2,
+   "prix": 46025.79,
    "devise": "EUR",
-   "jour_pct": -1.2,
-   "mois_pct": -16.4,
-   "volume": 56.6416248,
+   "jour_pct": -1.26,
+   "mois_pct": -16.45,
+   "volume": 56.675686,
    "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic IPO - How to Invest in Anthropic - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb3lMYUFsZFMxUUladnVmb3U3dnJvUWljU0wzNEp3eTI3cUo5QzhqVnJKeENtOTB3WVQtMGE1UDhsWXk1SzIwZHBUN1FXV0laS1l1QnpHbmtSUTJadnpLUmZ0TXRPaXFKa1M0amp3V2lBMGhzNlJ5R19YNmYyb0lQbFhwam1qalJSM1dBRg?oc=5",
+   "date": "Sat, 26 Dec 2026 22:40:11 GMT",
+   "vu_le": "2026-12-26T23:50:40.630958+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Meta Platforms (META) Stock Price, Quote, News & History - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52VTFoRG1jc3BZdk8zZ3RncUtFdm43cEthQndMRUpxQ25haUJuWlR1TE1PbkhCWUZYSG5IbkJXUjRabDZYeUFMM190SQ?oc=5",
+   "date": "Sat, 26 Dec 2026 17:28:03 GMT",
+   "vu_le": "2026-12-26T23:50:40.630958+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "Sensex jumps over 400 points, Nifty crosses 22,500 as markets snap 8-day losing streak - cfo.economictimes.indiatimes.com",
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZVU1d3BNOFQwQlNTd05sSjFsbzFtY2dHOHRnNXo0Q1A4ZHp0R2FYZzZkRkFoZDZGZlliQTF1bjhSV19VcExwOEY0SXlPZVAyTDFwdEVtQUppUEMtZU9IWnE2MFNjZ0lwOTlNSEFVTEJGbGIzdDgxU3praVotem4ydVpQUmZ3VGEtYW5BT19BOEdqdXBfMDlxVDQxSXRTYzJSYkk0bl9QX2VMUnF6V1o5UnRGUjctRHFtel9BQkRPWXVJLW9fSkhkdUE0WERYaGRoQ2s5U2hlNjlsa2pLNVhqZNIB3AFBVV95cUxNQmR6dEhHaUNEdEpTYnZhRXJ2NDczUjFaOG1WWVZuTk82Nm1DcURCVG9oc0E2Z3RqX25uYzZMZUlieHpscHViYm93em1PX0dHelB0LWV3T2Z4cGZ5eVY4V3RrNnBHUDVTaFY3anZzWGhfc0Fya0pPOW1RcnRKVHZ2MTZJY2kxbzJ4T3FmZXpQQ1NKa29tZkQyWlBqd0ljT2dpOERhN19nSm9lVU9iSm9SRjVUX3RVV0FsSWoyT1ZZYXRJdUo3YVc5ZXZYTTRoYnVIUk1BOWE1dFJIV3RL?oc=5",
@@ -6411,20 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2xFdk4xQjNtQjhJa2s2Q0ttaHg3cmFxNEZJUkh6Y0hkcVpqU1FQbm9yYmlXTWVJTGtNQ2lxR0lPTTJkazItQk9qb3BxVXQ1a043cWtpRHE1ejc1ZTQwTXV0THNidXFMcEFkNDRaUnNNdVE4YUgwU2hPWks0TEl3QU11emNhZEIyMUdwUUc3VThfZ1E?oc=5",
    "date": "Sat, 26 Dec 2026 09:01:58 GMT",
    "vu_le": "2026-12-26T09:10:41.602029+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 26, 2026 at 5am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa3lBS05UaEI1WWpvQ2pxNFpmZTUzUUZ0N1M1dURMRUNkMU9GdVBxVE9nOTBrQWE3RllHSEF4cldaZk9BM2pxWDBJbTJ2RlNmaFdlNTFJbXY1Q1JhQXo3amF3OUhFSVViOU9jRExZLWloV1dMVjVUR2pPa2xPRi1NRVl6U1RwTG5kenNUNnRNNERlZGdoM1A5N0tpak1CYUlsZGpoNHY2UUZqUC16QWc?oc=5",
-   "date": "Sat, 26 Dec 2026 09:05:04 GMT",
-   "vu_le": "2026-12-26T09:10:41.602029+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic, le champion autoproclamé de l'IA responsable, face à ses contradictions - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVEg1TVlOa2FzTWFzazJKM0NSMFVaMTdhUzF4RzVBa1Zyd2dkQUpTYkdfTl9uazk3Y2pyMFc5TXVIWXlJZzNJcDJUYjZRbFRoNzRoZl9aZGlFZElyZkF3VjE1aHNYOWtnSF91VkcyZldLQ2djeGZNSkFDLWljMzdfYmlUTmpPUGU5LUpoNkpsQ0toMk5ET29OclpIZDVZaW92eGhEOENKUUhUREd6RWJ6N0g0UWxWbmJVTGdiMXplZkRuc0dTNVM1a191UVNONEtXM0d4T2N6ckdIa1UwZVhYOU9POA?oc=5",
-   "date": "Sat, 26 Dec 2026 08:45:08 GMT",
-   "vu_le": "2026-12-26T09:00:40.638396+00:00"
   }
  ],
  "erreurs": []
