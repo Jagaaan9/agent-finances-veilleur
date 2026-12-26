@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46557.8 EUR, jour -0.11 %, mois -15.48 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46648.04 EUR, jour 0.08 %, mois -15.32 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Intel Is Up 55% This Year but Has Slipped 4% Over the Past Month as Chip Export Fights Heat Up. Can INTC Stock Hit $70 in 2027? - 24/7 Wall St.
+- [Banques centrales et taux] Taux de change, taux de change USD/VND aujourd'hui, 25 décembre : Le dollar américain se déprécie par rapport au yuan chinois après avoir atteint un point d'inflexion. - Vietnam.vn
+- [Chine et Asie] Semiconductor stocks lead losses in China as tighter US chip curbs loom - 联合早报
 - [Marchés mondiaux] EXCLUSIVE: ‘Semis Flush, Then More Than Double’: Top Analyst Sees 110% Rally Ahead for Chip Stocks, Picks - Benzinga
 - [Marchés mondiaux] S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com
 - [Petites valeurs en croissance] Did Rivian Automotive (RIVN)'s Fall Catch You Out? What Investors Missed - Simply Wall St
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Wall Street rises on Santa rally hopes; Anthropic closes at record high - 헤럴드경제
 - [Marchés mondiaux] Wall Street rises ahead of Christmas, tech stocks support index rally - IDNFinancials
 - [Rachats et fusions] Court ordered Galaxy Digital to pay BitGo $100 million for failed deal - CoinSpot.io
-- [Rachats et fusions] Imperial Brands board is ready to back Altria and Japan Tobacco's £40 offer - Startup Fortune
-- [Rachats et fusions] JTAI - Reverse Merger And Spin Offs Will Refocus Business On AI Infrastructure Potential - Simply Wall St
-- [Défense, énergie, matières premières] Why Saab Stock And European Defence Shares Are Back In Focus - Yahoo Finance

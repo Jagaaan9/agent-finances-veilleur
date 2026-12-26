@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T00:30:39.801803+00:00",
+ "mis_a_jour": "2026-12-26T00:40:47.949093+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46557.8,
+   "prix": 46648.04,
    "devise": "EUR",
-   "jour_pct": -0.11,
-   "mois_pct": -15.48,
-   "volume": 0.20713055,
+   "jour_pct": 0.08,
+   "mois_pct": -15.32,
+   "volume": 0.69893038,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Intel Is Up 55% This Year but Has Slipped 4% Over the Past Month as Chip Export Fights Heat Up. Can INTC Stock Hit $70 in 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOMkNzUkVESTV2RlZHaHA4YjIxWGJ6VV9LMGdFOTBPQzNVT05DWHpjbkNXVjdYUnFNXzRyNFh6U3pjNjhFU0hZbkJLbVVrZDVDMHVUcmZZOFdhek1fTTdqb1JxcUJiUFhWVkR5aWFWWGNJTUx4Q0JFekRCczhaX1EzSFotTHlMSmNJX2NWZ2dubTR4NF9FVTdELWZCSDg3MnpLU0lLb3dobVdwZGlkWnBhLW9iZml6Q0tPMGZhTGMwX0VXTURXS2x1eE13dEhPdWlLUnlCODhNY0E1NUFvUzAzS0tTNkotNmVTSElCNk1ON0JQdGZtVWNqV2VB?oc=5",
+   "date": "Fri, 25 Dec 2026 15:05:00 GMT",
+   "vu_le": "2026-12-26T00:40:47.949093+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change, taux de change USD/VND aujourd'hui, 25 décembre : Le dollar américain se déprécie par rapport au yuan chinois après avoir atteint un point d'inflexion. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOWtwblJkWFFxTHdISGpILXMxWnBaTFEzVWY5ZmhlZzdVNXowWHd2YjNBLXNMaHRRNjdreTBDRnZvWk9TZVM5cE9uSExfck1KZldyNGNqZUtjT0luVDVkeGNucTAzTnVTMl9YaU5MRkdEcnQwWFZsVWxJOGVwMVVqVjJQZDBYOTI4RGZxbXZiSFlrWUJ1d1Q1S3Fnb2VZbDl3eC0ySkNRazBNS18xbkl3WG9xQl9vZ3Fnd3NwQzNaa3EwakpTN2lCWFhpSQ?oc=5",
+   "date": "Fri, 25 Dec 2026 01:29:23 GMT",
+   "vu_le": "2026-12-26T00:40:47.949093+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Semiconductor stocks lead losses in China as tighter US chip curbs loom - 联合早报",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYnRhdjBySnpxV1N2RGlBMmh0NklYNUFvWThVdjZhRFhNQTNRWndaOTN3ckJVbjNlVy01Wk9QSjRJLTlqZDM4YjV2blVyUUhqU2FYR2xTbTR4S1k2dENaeWRaVjhkX3I4YUs1SzVLZDgxNUVEWXQ2cHhuZkd0YnFxSC1uTGVjUnRqeXh2NFhpaWotRnRrYmVDV1NXUEpGVTZYemFZdDJ5enc?oc=5",
+   "date": "Sat, 26 Dec 2026 00:34:35 GMT",
+   "vu_le": "2026-12-26T00:40:47.949093+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "EXCLUSIVE: ‘Semis Flush, Then More Than Double’: Top Analyst Sees 110% Rally Ahead for Chip Stocks, Picks - Benzinga",
@@ -6403,27 +6424,6 @@
    "titre": "Large-Cap Segment Sees Mixed Trends Amid Defensive and Cyclical Divergence - MarketsMojo",
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQmRTLWUzRkF3TlVJT0plUkNLdF9kN24tdzR5cXM4VlNlN09TVElMMWxsMUswbXd6UjFCOEpuV2RoUVU5djk4djZYbXpXM3kwemttTnA4N3czdmhJYmJ5cHA3LUJRbnZSVUN1Rk5Ja0dfcGRscTl4M3Zlb2R5NkFMUnVLRXJjaVAxX0NJdmZzdlN2TzVMaE1XS1dnSmo3UFZ3UmFINXIzbDZybFQ2aGM2NGlyQ2F2b0JFYm10MndVdjFDQld1OEdsS2paSUVWUQ?oc=5",
    "date": "Fri, 25 Dec 2026 06:30:08 GMT",
-   "vu_le": "2026-12-25T12:40:40.655855+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves. - The New York Times",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWFVvVmhDS1hhNmJpckVuaVk4NzFPUURacDdZSXJwcGNyN3lCdzNUaGZHMTNPVzh1VmlZQ3M0ZG9lQU5HdjBtRENPbV9qTFc3clBjSkpZbzZfQzE3eTFnNzR4NG9KSXlPdDZZTzhYS1VvaEJvUW5laGRaV1VvQnIxZFBxMEZnNFJJYU10a1laejg?oc=5",
-   "date": "Fri, 25 Dec 2026 10:00:54 GMT",
-   "vu_le": "2026-12-25T12:40:40.655855+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Russia’s largest bank opens bitcoin and ether trading to all clients - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa1RENE9rVktaX1IxZHV4ZVk1VnRoSnI0Y2s1aF9KRGd5RTE5OUNyOU9rVU54dlpNdENhb2hUNjREbEV4TkQ1eHNfQUQtbmxkbTRiLWl2NXlGY2o2Z3JzQjlqZ2Q5OUhoZ25pSWxtengyWk0zMFBfaDNYQm9TNFhidU5xdzB5bmxDS3hmb3J4OUFNVm01dGRBNnotVW5PcGNDaTNNTlRnUGZTR1oyUm1VV0Y0OXFYMFR4ZEs0Rkpwb0tPSVNk?oc=5",
-   "date": "Fri, 25 Dec 2026 12:30:00 GMT",
-   "vu_le": "2026-12-25T12:40:40.655855+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORlVWeGsxM05ObHo2cm1hZF9ybzdkZnJhRTFISFBzalNCdjNGcWgxSERxRzZFdzljckNiWGM2T05FYTRNSENfa0p6VG05OFNKSW1wbkRVemZMaHZCNWhtS0RYU1NOWjRzb0ZwVExhQXR3Mk9VZldDUEJpSG8yV0NpdGZBcTF4MVZGYkFSTVFHMmdlY0U5eUVuSV95WHR0d3J6YzhPeU1B?oc=5",
-   "date": "Fri, 25 Dec 2026 12:20:02 GMT",
    "vu_le": "2026-12-25T12:40:40.655855+00:00"
   }
  ],
