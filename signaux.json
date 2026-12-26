@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T09:40:37.809095+00:00",
+ "mis_a_jour": "2026-12-26T09:50:39.740622+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -10,7 +10,7 @@
    "mois_pct": 88.31,
    "volume": 104023499,
    "volume_relatif": 0.53,
-   "capitalisation": 2099231250000,
+   "capitalisation": 2099231211478.9998,
    "per": null,
    "bourse": "NASDAQ",
    "secteur": "Technology Services"
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45845.18,
+   "prix": 45658.84,
    "devise": "EUR",
-   "jour_pct": -1.64,
-   "mois_pct": -16.77,
-   "volume": 31.44296633,
-   "volume_relatif": 0.17,
+   "jour_pct": -2.05,
+   "mois_pct": -17.11,
+   "volume": 32.68918237,
+   "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -253,7 +253,7 @@
     "mois_pct": 138.68,
     "volume": 605317,
     "volume_relatif": 2.0,
-    "capitalisation": 262615616,
+    "capitalisation": 262615613,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Retail Trade"
@@ -281,7 +281,7 @@
     "mois_pct": 206.35,
     "volume": 12980477,
     "volume_relatif": 1.76,
-    "capitalisation": 4323725098,
+    "capitalisation": 4323725302,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -309,7 +309,7 @@
     "mois_pct": 153.92,
     "volume": 246478,
     "volume_relatif": 1.9,
-    "capitalisation": 10745955109,
+    "capitalisation": 10745954871,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -323,7 +323,7 @@
     "mois_pct": 23.65,
     "volume": 1652680,
     "volume_relatif": 0.94,
-    "capitalisation": 225870239,
+    "capitalisation": 225870234,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -351,7 +351,7 @@
     "mois_pct": 25.79,
     "volume": 7204371,
     "volume_relatif": 1.05,
-    "capitalisation": 295345856,
+    "capitalisation": 294966837,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -465,7 +465,7 @@
     "mois_pct": 26.64,
     "volume": 279127,
     "volume_relatif": 0.56,
-    "capitalisation": 698149658,
+    "capitalisation": 698149665,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -537,7 +537,7 @@
     "mois_pct": 1.03,
     "volume": 2147008,
     "volume_relatif": 121.0,
-    "capitalisation": 722492312.7096,
+    "capitalisation": 722492328.0348,
     "per": 34.6,
     "bourse": "OTC",
     "secteur": "Energy Minerals"
@@ -1020,7 +1020,7 @@
     "mois_pct": 72.78,
     "volume": 281891,
     "volume_relatif": 1.36,
-    "capitalisation": 1961880029158.6062,
+    "capitalisation": 1961879993158.0078,
     "per": null,
     "bourse": "GETTEX",
     "secteur": "Technology Services"
@@ -1092,7 +1092,7 @@
     "mois_pct": 9.42,
     "volume": 211387,
     "volume_relatif": 1.04,
-    "capitalisation": 1451152608.8541229,
+    "capitalisation": 1451152556.5181634,
     "per": null,
     "bourse": "XETR",
     "secteur": "Electronic Technology"
@@ -1106,7 +1106,7 @@
     "mois_pct": 35.27,
     "volume": 109282,
     "volume_relatif": 1.04,
-    "capitalisation": 3260696946.7575073,
+    "capitalisation": 3260697036.476295,
     "per": null,
     "bourse": "GETTEX",
     "secteur": "Electronic Technology"
@@ -1262,7 +1262,7 @@
     "mois_pct": -12.89,
     "volume": 136530,
     "volume_relatif": 10.64,
-    "capitalisation": 661704066.3171372,
+    "capitalisation": 661704129.8679452,
     "per": null,
     "bourse": "GETTEX",
     "secteur": "Non-Energy Minerals"
@@ -1830,7 +1830,7 @@
     "mois_pct": 15.31,
     "volume": 30661551,
     "volume_relatif": 6.16,
-    "capitalisation": 5740270885,
+    "capitalisation": 6451317011,
     "per": 32.5,
     "bourse": "SZSE",
     "secteur": "Producer Manufacturing"
@@ -1844,7 +1844,7 @@
     "mois_pct": 31.53,
     "volume": 7235112,
     "volume_relatif": 1.83,
-    "capitalisation": 6501799919,
+    "capitalisation": 7201280220,
     "per": 80.0,
     "bourse": "SZSE",
     "secteur": "Producer Manufacturing"
@@ -1930,7 +1930,7 @@
     "mois_pct": -91.52,
     "volume": 178063912,
     "volume_relatif": 1.12,
-    "capitalisation": 383750441,
+    "capitalisation": 303802436,
     "per": null,
     "bourse": "SZSE",
     "secteur": "Technology Services"
@@ -1950,20 +1950,6 @@
     "secteur": "Producer Manufacturing"
    },
    {
-    "symbole": "SSE:688066",
-    "nom": "Piesat Information Technology Co., Ltd. Class A",
-    "prix": 0.56,
-    "devise": "CNY",
-    "jour_pct": -20.0,
-    "mois_pct": -83.03,
-    "volume": 30533824,
-    "volume_relatif": 0.96,
-    "capitalisation": 214797479,
-    "per": null,
-    "bourse": "SSE",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "SZSE:300056",
     "nom": "Xiamen Zhongchuang Environmental Technology Co., Ltd. Class A",
     "prix": 7.51,
@@ -1972,7 +1958,7 @@
     "mois_pct": -6.24,
     "volume": 112845427,
     "volume_relatif": 2.47,
-    "capitalisation": 3615900446,
+    "capitalisation": 2895033353,
     "per": null,
     "bourse": "SZSE",
     "secteur": "Non-Energy Minerals"
@@ -2000,7 +1986,7 @@
     "mois_pct": -33.5,
     "volume": 23310226,
     "volume_relatif": 6.85,
-    "capitalisation": 40020000120.060005,
+    "capitalisation": 33250000099.750004,
     "per": null,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
@@ -2060,6 +2046,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Producer Manufacturing"
+   },
+   {
+    "symbole": "SSE:688787",
+    "nom": "Beijing Haitian Ruisheng Science Technology Co. Ltd. Class A",
+    "prix": 96.8,
+    "devise": "CNY",
+    "jour_pct": -13.18,
+    "mois_pct": -5.05,
+    "volume": 6281717,
+    "volume_relatif": 0.83,
+    "capitalisation": 6725654195,
+    "per": 284.0,
+    "bourse": "SSE",
+    "secteur": "Commercial Services"
    }
   ],
   "Chine continentale : volumes anormaux": [
@@ -2072,7 +2072,7 @@
     "mois_pct": 26.89,
     "volume": 42814501,
     "volume_relatif": 9.99,
-    "capitalisation": 1884520655,
+    "capitalisation": 2261975775,
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
@@ -2086,7 +2086,7 @@
     "mois_pct": 31.92,
     "volume": 107385858,
     "volume_relatif": 8.56,
-    "capitalisation": 4222534745,
+    "capitalisation": 4856955138,
     "per": 606.5,
     "bourse": "SZSE",
     "secteur": "Producer Manufacturing"
@@ -2128,7 +2128,7 @@
     "mois_pct": -33.5,
     "volume": 23310226,
     "volume_relatif": 6.85,
-    "capitalisation": 40020000120.060005,
+    "capitalisation": 33250000099.750004,
     "per": null,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
@@ -2256,7 +2256,7 @@
     "mois_pct": 57.78,
     "volume": 10560200,
     "volume_relatif": 3.85,
-    "capitalisation": 4569262054,
+    "capitalisation": 5593406998,
     "per": null,
     "bourse": "TSE",
     "secteur": "Process Industries"
@@ -2284,7 +2284,7 @@
     "mois_pct": 196.07,
     "volume": 15131100,
     "volume_relatif": 2.59,
-    "capitalisation": 8680873127,
+    "capitalisation": 10249705620,
     "per": null,
     "bourse": "TSE",
     "secteur": "Technology Services"
@@ -2298,7 +2298,7 @@
     "mois_pct": 124.13,
     "volume": 11563800,
     "volume_relatif": 2.45,
-    "capitalisation": 48734113693,
+    "capitalisation": 57136547089,
     "per": 47.6,
     "bourse": "TSE",
     "secteur": "Technology Services"
@@ -2340,7 +2340,7 @@
     "mois_pct": 102.18,
     "volume": 380100,
     "volume_relatif": 0.32,
-    "capitalisation": 7590732626,
+    "capitalisation": 8774318794,
     "per": 21.8,
     "bourse": "TSE",
     "secteur": "Communications"
@@ -2468,7 +2468,7 @@
     "mois_pct": 4.72,
     "volume": 122600,
     "volume_relatif": 2.57,
-    "capitalisation": 88594037147,
+    "capitalisation": 80540033770,
     "per": 66.6,
     "bourse": "TSE",
     "secteur": "Consumer Services"
@@ -2482,7 +2482,7 @@
     "mois_pct": 0.4,
     "volume": 579400,
     "volume_relatif": 0.62,
-    "capitalisation": 11679926205,
+    "capitalisation": 10677265873,
     "per": null,
     "bourse": "TSE",
     "secteur": "Industrial Services"
@@ -2526,7 +2526,7 @@
     "mois_pct": 7.78,
     "volume": 1559000,
     "volume_relatif": 51.32,
-    "capitalisation": 2301182899,
+    "capitalisation": 2480163792,
     "per": 28.2,
     "bourse": "TSE",
     "secteur": "Technology Services"
@@ -3122,7 +3122,7 @@
     "mois_pct": 129.57,
     "volume": 2322897,
     "volume_relatif": 0.49,
-    "capitalisation": 411402893,
+    "capitalisation": 411402944,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Industrial Services"
@@ -3136,7 +3136,7 @@
     "mois_pct": 119.09,
     "volume": 1018518,
     "volume_relatif": 0.2,
-    "capitalisation": 18082662109,
+    "capitalisation": 18082662629,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Health Technology"
@@ -3208,7 +3208,7 @@
     "mois_pct": 86.38,
     "volume": 588205,
     "volume_relatif": 0.7,
-    "capitalisation": 1641949409118.75,
+    "capitalisation": 1641949378988.8948,
     "per": null,
     "bourse": "LSE",
     "secteur": "Technology Services"
@@ -3236,7 +3236,7 @@
     "mois_pct": 39.2,
     "volume": 113968,
     "volume_relatif": 12.84,
-    "capitalisation": 792295833.4750689,
+    "capitalisation": 792295821.742564,
     "per": null,
     "bourse": "LSE",
     "secteur": "Technology Services"
@@ -3378,7 +3378,7 @@
     "mois_pct": 19.45,
     "volume": 620241,
     "volume_relatif": 0.28,
-    "capitalisation": 1883668703125,
+    "capitalisation": 1883668507704,
     "per": 2.0,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic vs. SpaceX: Which Stock Is the Better Buy? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFFvU1U0WEk3Snh3bkc4cDNITXdVTGtjbzhVejNRMWRqalNtcnY1MDFUazBmc3JqTDNSN0xYbTRFQjRtQUdnRkhIRS1zdkRwZFFHTlVBWk1HT28wbVBJVXRWRjRmeEFLTVVHUXJRdEpIRzVQSEo2NjNYNExONzY1elphVWR4WWg0RzhMNWVReUw5OEUxeWI4?oc=5",
+   "date": "Fri, 25 Dec 2026 10:43:01 GMT",
+   "vu_le": "2026-12-26T09:50:39.740622+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "3 Winning AI Stocks to Double Up On for 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMm8zWTRxSndad0lkNGx0YTQtbExwMmdYeHIzS1djU1N1UFJZVGR6cEs4OTBTNGlZVHUwQnZ4ZFdYaVJjNTFkamloM3pIaDYyaHVQYzVRNklHa3M3amFTZFRjVmwyX1JOOG11bVFjeVR4enZ3eHQ0WFI3TEhWQXFOa091YWQ2V1hldlJ6Q3dlclNaRzhrSFBYVVpEYWJvTTJhV1pFUTNhUkpHLUlRRlo2dkRQN2VGUkM3MTI4dlE4YzN3dzN0eUQ2WWlB?oc=5",
+   "date": "Fri, 25 Dec 2026 09:59:18 GMT",
+   "vu_le": "2026-12-26T09:50:39.740622+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com",
@@ -6411,23 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX01FNVBpNmVucGIwakJvQ05mOUcxRERwYjFRam1GMTJTcGVhdnhMdUdnTVpqeDVnR0RwZ2pXMmdNU3FfVkhqVXhKSFJkRDgwa2VZTmdfSTNOM2kxZ25wcFpnY1NGSGpjNTdTdzA0LVI1YzctbkpPYUdxZXlvOE1HaGxOODFDRGY3S1AzMzdHbWY3c1Z2MlYtTzVodVLSAaIBQVVfeXFMTjQ4bVlvSHd0a09tNDVtaGJBMFJCVmZudVk3UUhhS0tMVE1Fa1l3UDRLTXF3SjdFZzVFM1c4b2RTeGQ5VjlXMGZIb2RrUUIyN1RidWxQUW94QmVGazMxOWd0SWtGeEJZZ0FwZUtUMkhmM3ZXUG5wanloMUF0MmZMVnNybnJhTlN6R3Z5bDRScWc2V2d0QVBPN3ZybGJ3OFV0bWNR?oc=5",
    "date": "Fri, 25 Dec 2026 09:22:30 GMT",
    "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "How the 5 biggest IPOs of 2026 fared: NSE up 44%, SBI Funds down 13% since debut - The Financial Express",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeC15ZXZ6RVlPRUhpLTM1aW1kVHUxaWU0bVpVOXFUNUZyTXczbzI4dkRUX2dSWldwUl96eDdyV295Qml2SUU2ZEh3d3J4R29WUm9kUkhOaW9Uc0NjNGNHamE1ZDg3OFJQSDVyczdBNWZmTVRnamZwcXhkQ0dPSUNqYWstQlJiVk1GbllKa3BCUDlOTkhwNXRCcnhRWXhLbmczS0J1aHpYbEhJTXJrZ0NaVWhxUTJrS3ppVXBjcjh2ZldEQVh1SGxvOWkzX1pDOGfSAdYBQVVfeXFMTVB2MnlBU1E3Wkpra1VadVUxb2VJdHdLVE94WE0zbEFxVHpISTlfVUtoUjkxZi1WLTcwMEg0bWlIU1BxMjFsaDYxTUZTNHJvMTNkWDhNZzYySk9TVUdYQ1pnY1JuaUdFNE9uUGNZMGtlOE0zaFdnOGg5SDJ0d0hCbzZaYTdpUkVKdElUXzFYQVcyN3drZWhOWFUwaDVCcFBmZHhyLTRNaVhLZTdENE10YlNiZTNFM21XR0hxWDRzY3VfaG5oZWNON0xKUUl3dFN4NkstS2pzQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 09:11:04 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Transline Technologies IPO: Samsung entities among 12 anchor investors as firm raises Rs 129 crore - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLW5jd2NMVl8tM250eEIzMjZvVnpzdlp2MERpTFVJMHlWQWJvb0pzY29OOHZNcndVbS1Za0xRVFllMVNlOFNjcTNkZWxQTHFvWlFVR2xCTGlUdHhnMUN0MzNGYVZNaTByRTZfeTNTVGprX0ZHbG9Fdl9lakw2M1EyTWdMX003RjN3a0d0R0Q3bnlFaHNPRDV6RmlsVHBRaXpyR21xSFI5SXItR1lqcUE2ZkJWSlVoV1YwNDg5cHF3aEM4REpWcFYyaWdEcDJwSG1kUU5CU2ZDUVVPZmlCMjAwOXJwWjU4Nzg2OUhfWVZKRlZwVTJ1TGs1OGJ1bkhpd9IBgwJBVV95cUxNdktZOU9QMzR3TmJuRjJoV3Y0S3ZoTjY3WU5oQWozTDhhb0pULUZZSjVoVnZ5eHFFSUltXzg0WXExTjZ1Vi1fYnBoQmlpRHFjQ3E3eUFyUlVQMlRyRFdheUFlUnlHMmMwX3hVRG10b2xjYUNiNUxMYWxvQ0w0eUVZbGJ0dm9NS01IT2pNSFVLVWkxemcxTFlBakpkdmJFVzE0dFM4NkhnQU5ZMVR3c1MtYlZhRnVvclR2VXhJeGJQUXUzbGhRd1JvMnFqYng0MURpMVFCdWpCS0t5TXp2NlZfSWFFdk9keTdnTTdadm9vWHllR2xOSE1IRnlyVGhKZ2d4WmdF?oc=5",
-   "date": "Fri, 25 Dec 2026 04:55:09 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
   }
  ],
- "erreurs": [
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
