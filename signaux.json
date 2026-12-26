@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T23:20:39.902616+00:00",
+ "mis_a_jour": "2026-12-26T23:30:38.899631+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46051.86,
+   "prix": 46015.39,
    "devise": "EUR",
-   "jour_pct": -1.2,
-   "mois_pct": -16.4,
-   "volume": 56.59176103,
+   "jour_pct": -1.28,
+   "mois_pct": -16.46,
+   "volume": 56.59896121,
    "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Jeff Bezos' ex-wife MacKenzie Scott once worried about paying rent with waitress tips. Now she's given $1 - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOQWJQeDhTdDcxNGhVZFRfbXFKYi0wRnZRY0xqVHl3Tkh1c0pyMXlwM1ZteVJtaFllbmdNcW51Si1RYmFTLV9pRHRfWEN0ZXZJR2xnRUxOcWhYMlNCaGlIRzdraC1QTldGT2RqdXgxN3F3bEtOSGpnbFhwUmhxX1pLQzk2NFNkSEVCNEJudlJva2o2TzlXanNvdmtjbGpieXRtOVpid3BzTjdZS0hrcDJmRUtncGhBSTJNOVlyVVZnYWZHa1l5UndCTDRWSENkWHZJYU1kUXRZU1ZJM3c1bDhXWFJvODB6UlpGWWEzOUI5dGNyQ1hhblBmY01nd2lGQzN6dHFRNFlNcHFycGtqUXBoWTYydVd0VDJTOWtwRWdxNUpsRUxrUjAw0gGsAkFVX3lxTE5QU3BIQjhDV0tsUUo1Y1FlcllpTTFoRUd6S3o1X0lQVy1oTnJocEhZZ2JwZHprbWw5VGNLSHJvSXdrVndoNWd3VzVvZWZXTEVfTWgyTUJUUlJSaTk2eFRVSUtrUndOUnJxLXNhTElXamdzQTBMeTFVUEJ6eV93RWlkeW9lb1FVU1g4M0pNZXZtczFvNnNLa0VQN3hOUzJMZGRQY1Z3NlBLTmpCQnhqVDBlanhkM0RYdTRyWk92cTN6YUhPQVJPVVNNeU8yb2VOYWFyOFBVZXpmTFM5QWlSdWh1M3ZJVWpEMmpvS3lPYzVVTG0yc0ZESHE0VUJxbmRjTDIzaHhhamhkd1FhYVRkbXhxNVdVeGdESS1NTDNOLVN1TmFsdUZPaXV2N3pFbw?oc=5",
+   "date": "Sat, 26 Dec 2026 17:33:51 GMT",
+   "vu_le": "2026-12-26T23:30:38.899631+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Large Cap Dividend Stocks For Higher For Longer Rates - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYkw5bzJwdlN0Y3RrTTBRV2pFOThrSXJodFhXTjFfZXMzdDZ5aThwQ0hLZ1hQXzFwcWdtd2ZsV1NNRVFYOWFLZ050ZHhUSkpKM3VmaGZ4R0IxVWpxVUY0Z3Y1ZEtCTTRPRFVUb3VpZk9tWlppWUZjUjJSOVdXTmFBVW5WU3NSclo4WTZuZFlJYWNYLXljdHlR?oc=5",
+   "date": "Sat, 26 Dec 2026 23:08:28 GMT",
+   "vu_le": "2026-12-26T23:30:38.899631+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Singapore to Charge Megaspeed in Nvidia Chip Smuggling Scandal - Law Commentary",
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOWNCblp4SEk2NFVNUC01aENCb3hKb3c1VGNFTHFQYWp1T3dpTW9MTFlZdXBxYkNhRW5KSGpGN19DTk1rZW84VWRCNWNGR3otQjA5ak5jOUpEcGFSNV91N3liRGVuZ0t3SFZBX0ZIODRKSjNxeEVmdWRjX2taMXhEVTV2YnJ4bW9qWkpzT2xvWi1BWi1KQkY5NFJfTlFkUQ?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "The good climate news of 2026: Emissions dip, clean energy gains momentum - Business Standard",
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGxwOGkwdS10THpTeUNpbEVmUHY1NmEyXzdMcTBLUXlQdnExZHpIb281bGdaQ0N4RVZYN0xyUmRlWGYzN0RxRDVxeXJIc01GYkpoR191VVhKUmF4MWxWYXBXby01WjNrMzREaUFoRW1OSTQ3b1dkWXV4MEJZME8zVTR4UjdyR3Z4dGZpRWczNHhqN2xBWUU2V1ptcmQyYndQUUdjdHR0ajdWTC1JWkE0NmdEcjN5WGRKV2pPNjY1eEJ1QktLLUdUT093UDhuVmd2ZEHSAdcBQVVfeXFMTkFQSU15NzBocHNUUFpkdGdoeFJTczlYQ2ZmSUNyMWN6czZ5M2pOc1RIVWx4WUR5cFVjLWgzVFpQZ3VjUTRNcE13RVB2eWFiWEhwNjRySFVvNEtoMkdvaVpZenR5cWRTSkpFY2tjajR4QTFjR1BWb3RzRUJxSnhOTGduQXpmMk9fcnFhNy1pNWtvMXVRVmVoYzBtS0t6VlNtVVFHYXNHWUcxQzZ5d1NoMEdlWDNZenVKNFQ4QXRWb0JYWDNCSFlYMGRiOGhRRl9wd2NFNV9tbDg?oc=5",
    "date": "Sat, 26 Dec 2026 02:57:57 GMT",
-   "vu_le": "2026-12-26T09:00:40.638396+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Softa Technologies Eyes European Expansion and Rs 1.5 Billion Data Centre Investment as Zktor Targets New Markets - Dalal Street Investment Journal",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOEp3ZWNWOFgzVTVmNWlnbGN0dTRyMkI0dXJ3b2VnQW5SaFpQb3lJZUZMWS1GRTZGZ2Z1S0VxSGRDbUJJakQ0ZUY3YVVHQ2ZfNy0yRk96bUVRNzRpQWIzZDE3RE1obkJDQ2tiVzVlbnExcWNuSEQ5aXRhdGE4YmpCM1hHY2ZRc0FuUm84R29OTjRlbDdnenhkdDVBTGVuMm5RaGFTWTY5M2VKcFlHVFo3YXJyZjJ6bkZUVmhpN3RNLXJKM3BuZ2JHNFRjVUdDY3FMQ3NRQWpseGY1alYwYkdCbE1FamFiRTlnRDZHdFRRajRUQjQ?oc=5",
-   "date": "Sat, 26 Dec 2026 04:32:23 GMT",
-   "vu_le": "2026-12-26T09:00:40.638396+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026 - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc05lTjliWXpYWWlaTG5PdndIQ3pHTXROZ3hpdDJsNHdXRjNKS3dxNFhHbkc5RERVeDBYaHlUUjlOOTJnVnhBRzc2N0x0aFU1TUU0NklsVzFSakRna0FJT0VRaFBxaFdwQTEtMDUyZldSajVlT1NpZzhEM2dFakJfblpYWGxma3kxY0t1ajM0OEpKTGFfcXYxdzAxRG5fRWxoQTNkUmN2dnZ4LVEzbTRWdmkxUTJNYVN6d2lmYVNZcURUZzg3LXpQTXRWUXJlazJfVjlCeVZlVVdKUXdieUE?oc=5",
-   "date": "Sat, 26 Dec 2026 08:56:17 GMT",
    "vu_le": "2026-12-26T09:00:40.638396+00:00"
   }
  ],

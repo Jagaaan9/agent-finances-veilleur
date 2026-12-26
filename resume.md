@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46051.86 EUR, jour -1.2 %, mois -16.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46015.39 EUR, jour -1.28 %, mois -16.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Jeff Bezos' ex-wife MacKenzie Scott once worried about paying rent with waitress tips. Now she's given $1 - The Economic Times
+- [Défense, énergie, matières premières] 3 Large Cap Dividend Stocks For Higher For Longer Rates - Yahoo Finance
 - [Intelligence artificielle] Singapore to Charge Megaspeed in Nvidia Chip Smuggling Scandal - Law Commentary
 - [Chine et Asie] TCW Transform Systems ETF Q3 2026 Commentary (PWRD) - Seeking Alpha
 - [Crypto] Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Nasdaq
@@ -456,5 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Where Will Anthropic Stock Be in 5 Years? - Nasdaq
 - [Marchés mondiaux] Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027? - 24/7 Wall St.
 - [Défense, énergie, matières premières] FITZ: High-Quality Strategy Worth Shortlisting, A Hold (NYSEARCA:FITZ) - Seeking Alpha
-- [Anthropic] Anthropic jumps 10% intraday, nearing $2 trillion valuation, MarketWatch reports - Digg
-- [Marchés mondiaux] Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More - 24/7 Wall St.
