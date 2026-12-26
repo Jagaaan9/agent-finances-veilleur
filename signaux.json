@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T00:00:39.861612+00:00",
+ "mis_a_jour": "2026-12-26T00:10:40.778088+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46610.95,
+   "prix": 46565.89,
    "devise": "EUR",
-   "jour_pct": 1.29,
-   "mois_pct": -15.38,
-   "volume": 148.11572162,
-   "volume_relatif": 0.7,
+   "jour_pct": -0.1,
+   "mois_pct": -15.46,
+   "volume": 0.03163585,
+   "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "KOSPI misses out on Santa rally as foreign investors sell - 동아일보",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aNWJQZFdwdUNrZTlNeEdCeVAzTjNZQktHZWcwV1pjWFduUlRkRU5JNnd4SURjcHlIekdsTGRrM2lhMm1wRU9JTDVzY2lab3RHWUE4SFFuZlc5UldoUGhKcFlPLXpHUQ?oc=5",
+   "date": "Fri, 25 Dec 2026 23:08:08 GMT",
+   "vu_le": "2026-12-26T00:10:40.778088+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "X-Energy (XE) Catches the Santa Claus Rally Wave - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd1pSWC1SUHBPN0hkbFd4SUlqcGk2R1VFc3RLbExkMU9nZ0JXSGpHM1F3NjVRZFdPY1FsZzVGMFVOU1ZjU28yOVJ1Y01aOXEzLTBBTGFfTXdHbFR6RV9waXZvS29CYlZLZFlPWUVGdXJjbFB0RHVRZ2ZkN1hBMnhvSlktR1pjc2N3MUpaTmdoTEhwLTdl?oc=5",
+   "date": "Fri, 25 Dec 2026 11:39:02 GMT",
+   "vu_le": "2026-12-26T00:10:40.778088+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Xerox Stock Jumps 42% as AI Cyberattacks Spark an Unexpected Paper Boom - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaREVpRnJkVjlFXzlKWW50d2JDVkcyWVNCZXhMMHlKRi1IWm9SQjRqMF9oR2NYZDk5SWlXdkY5Sko2dXFBQWNGNUFmQTZnUUFlUGl3MzVuQm5JWVhqSGI5NkNRbXFZZ0I0M1ozanZkZw?oc=5",
+   "date": "Fri, 25 Dec 2026 08:00:00 GMT",
+   "vu_le": "2026-12-26T00:10:40.778088+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain aujourd'hui (26 décembre) : Le dollar américain clôture la semaine de transactions sur une note positive. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMFhUZ21NbVpJZ1JjRFd0NGdWaUJFTEhJMXVhT1ZPcHdONUpObGZFcGgzTWZZU2NfSGNQMHpoVjNhY0g5R0VleG1ldXRDTHljbmt1eEtkZE9OcWk5NkJyd1VRMWtOaEJzeEhPQjNsbEhEcDJvOHliVzBxV2lScFVlMl9BWHVEYzFwX29BLXIwa0JJMkIwSVA4cTNWM3ZRRE9VOEJSTlAtd0JOYzQ?oc=5",
+   "date": "Sat, 26 Dec 2026 00:07:07 GMT",
+   "vu_le": "2026-12-26T00:10:40.778088+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3lRQ0U4SFlrRWUzOU5KaGlDUG8tUHRiYkRuakRWNlhmLXd6eXhWNHh3emtUVl95QlhyT214ZFlybG5Jd2dPdXB1Z1JvQkx0Wm8zZDhYenlWZWhWQlJQdGR3T2Z0RzZ4UVVjcEhsWjhyNk9aV1pEMXVBSUp3WldZeUlreFd1Vm4zOU5zYlJ2S0dadjBqUy1iNmpQeGJYMWpo?oc=5",
+   "date": "Fri, 25 Dec 2026 23:09:04 GMT",
+   "vu_le": "2026-12-26T00:10:40.778088+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 25, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQWkyQ1RXYlFnbGJBaVZuLWc2eHNNaXI5OC1RSS1EcmhZaEVPSEVGeHlFc2wzOWp1YmZpQmtUZ1M4ZFhCRXVSNERaYjhOZnREYXFseGVmeWliNjlZRmp3TTdDc0NvN0pTTDJySE80Z3BGOGtOd0d6WmVOWThMLWx3a0RWZHNxR1JuME96OXhubV9Uemdzdk9uZjJjbDZDTkJYR3VMVVVsbjBoQjRmY2c?oc=5",
+   "date": "Sat, 26 Dec 2026 00:03:36 GMT",
+   "vu_le": "2026-12-26T00:10:40.778088+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 25, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNlhMYW5lekNHckNiVTRmZHQ2NWNnXzQ0UlZBQXN4dnhJaU50RG93Q01LUDRIVFdhY2xRNGEtUVBhRzhlcUM1NXoxSDJ2VVpQczdiblZpUEVsaExXVG14TTNfYVJ5Rlk0SjlUU0U2X1dpWDBURkc2WlhZNWlVWHNxRUZBZW15LXU4TldtM3VtX2YxZTc1aS1BU1lkRzVtUHNxRzNLTnhiNDRRM3ZfSFZj?oc=5",
+   "date": "Sat, 26 Dec 2026 00:03:36 GMT",
+   "vu_le": "2026-12-26T00:10:40.778088+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - AOL.co.uk",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaXF6MFRPRTJyV2hzaVdkUUxndF9CdThPSXZyR2F3SkJEbnJKWG13aXpqdHducGtwdGc0WkJUSWxRQ2piSW5udDBaaW5IY2RQVE5BY3JmcUl6NU5heExkWXpNc3pFVDBTc0k5ZklEcnUwbGpKZmpfNzR3Yl9FbEpocTNZa3pQdGxoQms5Z0I4RXpUR3dZaTZBTWhac1g0UXlGSklFbU5YYXJ1c0U3SXpIS0Ixem5qMDNHblo4?oc=5",
    "date": "Fri, 25 Dec 2026 10:29:00 GMT",
    "vu_le": "2026-12-25T12:10:39.178012+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump says he will sign the chip export bill and rules out a veto - The Next Web",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaDdoX3l4NUNSNGxWano1bzdMYjdXN0RRSDhOX2NHNFFMR3JJTzJPRW9BVnNSWVp1a0dzMThJY2UyOTI1elJON2FGSHk2VVBsMl9jZm1CRlFtTmd0NWp4LXdPX1I1MG43ZWZPWE83RmE4ME80WVBtU21zWWx3WDIxWnpFMA?oc=5",
-   "date": "Fri, 25 Dec 2026 12:03:19 GMT",
-   "vu_le": "2026-12-25T12:10:39.178012+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Aerospace-Defense Stocks Capitalizing on Growing Defense Spending - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPendMTzVhVnJabE1aOXlaandSS2JIZzFKU1dqNHpaX1A1OElWVUEtSkg3NFdUdVBGNThKMUNycVN5MjFodkhTME1OaHRQY2ZhWW5MSHBBTU9YOTRQYWVoQ0NRM19yMnFGSFZteUVlVGNYVlcySDVnWHNGVjBUM0lZYzRzR191ZlBkWUZvWXdQQ04yZUpwUS1sNVc2QWpPeFdPSGhybkNVbDFRVlYtZlRJRE1qQVd1TUt5MlByTnA3Z0EyZUF1VmtiUzRpUVp0b1NFLThpQkJVdGFjc00wTHlicmtOeHg?oc=5",
-   "date": "Thu, 24 Dec 2026 14:15:03 GMT",
-   "vu_le": "2026-12-25T12:10:39.178012+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "8 Best Drone Stocks To Buy In India For December 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GWkNrYml5YmhUSVJ2Y2pDNkFZYmg5dTJwOGxoYjczRGptT2dFeTFzQmczeFNXeXBLNm5OeWkxYjBaaHp6SERLVlg3cXhXS0dkYnJNTkV2M0cyNkxybVBrc283WlBMMlFUSmJlVWhvX2F0UVFu?oc=5",
-   "date": "Fri, 25 Dec 2026 06:51:08 GMT",
-   "vu_le": "2026-12-25T12:10:39.178012+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Is About to Do Something It Has Never Done. Can 2027 Fix It? - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yaFZodHBOaUVyZHNvLTEzNEtXTktPYWNBRy04ekQ2U3UxSVBlb1lmTFlPOE9XeVpRUDBFMU5HdEdhR0JBMURUdE9aX2RTYkxyNlF1MFpkS0I2aFZvRmR3Q2tkdV9ueU0yTTNzQjl3?oc=5",
-   "date": "Fri, 25 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-25T12:10:39.178012+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb2pKZUhPZ2dsNXVEUXF6c2FFbmJOYjFGREVLR0VJZWgxZ2V1X3NSaGFONWVYQlJ5Wl9MdHM3QlNUVlFic1NfS0tHVFlYZ2xfQXlPZ1p5QW5lSkNYSVlIbW1fZTVxM0VNUUJWVWZlV1IzNHJZLVE1OEk1RmZNcE55YkUwRGJnWFJGTmZkdGhxQTdZZENubDFDLW1CMHB6aHBqejJmQlIwM0lBZw?oc=5",
-   "date": "Fri, 25 Dec 2026 12:00:02 GMT",
-   "vu_le": "2026-12-25T12:10:39.178012+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUtfU083NDA4SFYtUGZwVGQwNk81MmxVSWhCeGZpQmJvbGlKd0ljOW42MExZN0d5WHNIckRkSFdBdGExWk1sX183T3l5Q1AzUERmOXBscEVLNU9nYnhaTklYSzNSeDBHODd6akcyTmFZaDFMaUc0NjNDWml6M0tsR1B2VHhWbzlLLVlPbWRJQk9PYzQ3SXowTktJSWdXbTl1aTVkazNzYw?oc=5",
-   "date": "Fri, 25 Dec 2026 10:29:00 GMT",
-   "vu_le": "2026-12-25T12:00:40.053115+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWlfMVhvSFN4WVRTVUhhYlNFLTU3R1RPXzdXRFNLVFpzTGRUTnRBcVJ4Y3pmS3Z4SGhOc0dVbHBRZDk1MElRT0l2V0RraEw0RUxNaGI3aWJDQWRDOV9qRm1oR3dPVVY1MUlhSF9TWDZMbmNDOGxja3YyME9Xd2RwcExSazJkSF9GRldqT1ZvdE9ETVdjN3Zv?oc=5",
-   "date": "Fri, 25 Dec 2026 11:37:15 GMT",
-   "vu_le": "2026-12-25T12:00:40.053115+00:00"
   }
  ],
  "erreurs": []

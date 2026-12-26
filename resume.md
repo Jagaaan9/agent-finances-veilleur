@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46610.95 EUR, jour 1.29 %, mois -15.38 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46565.89 EUR, jour -0.1 %, mois -15.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] KOSPI misses out on Santa rally as foreign investors sell - 동아일보
+- [Marchés mondiaux] X-Energy (XE) Catches the Santa Claus Rally Wave - Yahoo Finance
+- [Marchés mondiaux] Xerox Stock Jumps 42% as AI Cyberattacks Spark an Unexpected Paper Boom - BeInCrypto
+- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui (26 décembre) : Le dollar américain clôture la semaine de transactions sur une note positive. - Vietnam.vn
+- [Intelligence artificielle] How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth - Yahoo Finance
+- [Crypto] XRP price at Dec 25, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 25, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - AOL.co.uk
 - [Rachats et fusions] AI video startup Lumina to go public in $500M SPAC merger - Dealroom
 - [Pays émergents] Top ETF Losers: ETFs posting the largest losses today - Yahoo Finance
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] France 3 enchaîne « Meurtres à Chartres » et « Meurtres à Colmar » samedi - Mediaterranee
 - [Marchés mondiaux] MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks? - Yahoo Finance
 - [Petites valeurs en croissance] Luckin Coffee (LKNCY) Stock May Be 38% Undervalued On Stake Filing - Simply Wall St
-- [Marchés mondiaux] Dow Rises 0.86% on Santa Rally Day as Trump Signals Semiconductor Export Control Bill - 조선일보
-- [Banques centrales et taux] Taux d'intérêt légal 2027 : 3,33 % et pénalités à 9,99 % - www.comptanoo.com
-- [Intelligence artificielle] Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - 24/7 Wall St.
-- [Pays émergents] Top 20 Shares For Long-Term Investment In India For December 2026 - Samco
-- [Pays émergents] Top 5 AI Stocks To Buy In India December 2026 - Samco
-- [Anthropic] Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Barchart.com
-- [Bourse de Paris et Europe] GTA 6 : la vérité sur les 5 nouveaux chapitres - Le Revenu
