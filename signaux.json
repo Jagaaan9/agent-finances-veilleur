@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T11:20:57.272056+00:00",
+ "mis_a_jour": "2026-12-26T11:30:40.152719+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46057.61,
+   "prix": 46029.74,
    "devise": "EUR",
-   "jour_pct": -1.19,
-   "mois_pct": -16.39,
-   "volume": 39.63599804,
-   "volume_relatif": 0.21,
+   "jour_pct": -1.25,
+   "mois_pct": -16.44,
+   "volume": 39.90779669,
+   "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Résultats Bank of America : quel gain avec la Fed ? - Admirals",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdHowWFpLNnBWNWJfbVMyWHp0WjdacTBBVUlEU3ZhRmp2c2ZRLTZHWm94eGNvQmJvMlNMRXdNTjNnaG5wSTFJU1V5STlGcktvUWtMeGJVWHVURExZYlRHV0VBcWtMLS0xejBpTV9yV1BscHFNU3BYNmVvaVdKUzNpVjhVRV9kQVE0c3czbWxVUk1KT2lJbnI4SVY4SQ?oc=5",
+   "date": "Fri, 25 Dec 2026 13:43:00 GMT",
+   "vu_le": "2026-12-26T11:30:40.152719+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Aviation Market | Insights and Analysis - OAG data",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Xa2g3VnJoNUFCdUxYTUVsTUdCQ20zaDA1V2lqTTRsWEFzVXh2UDFucXAzb0xqMG85SkZKTWdUQmhxOHFFUlFLUFR0LVQ4NENwSW5uUmhCdTJ5WHZmMHJGa2lVYw?oc=5",
+   "date": "Sat, 26 Dec 2026 08:37:20 GMT",
+   "vu_le": "2026-12-26T11:30:40.152719+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese robot lab raises hope of faster cancer drug tests using patients’ cells - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZzNFdklJX1Y0dUNFRDZ1WTVzOW1YcUozLXFZdF8tQ3A4TF9UbGk2YmJsUlBGYlVlTnplYVRCMTFYcV9XX2pWUjJMdDhVNFhNbmRZWFhqb3dGbHJIREJsNXIwRndQbVBQWVNRNTM5SDlKSjVHbUtsZ0pLMHRxR3NjUVF1Vl92UnBfY2JMempmakhUSFhqYktaTEdlRF96OXF4NUlzUm9vY09iWlJkd1BPYTlEdzVuRWRnTnZLVlNPRThZTDdQN0QwdXZXWXdtWmZtT0d3Q1BKeVJHQdIB2gFBVV95cUxOZzNFdklJX1Y0dUNFRDZ1WTVzOW1YcUozLXFZdF8tQ3A4TF9UbGk2YmJsUlBGYlVlTnplYVRCMTFYcV9XX2pWUjJMdDhVNFhNbmRZWFhqb3dGbHJIREJsNXIwRndQbVBQWVNRNTM5SDlKSjVHbUtsZ0pLMHRxR3NjUVF1Vl92UnBfY2JMempmakhUSFhqYktaTEdlRF96OXF4NUlzUm9vY09iWlJkd1BPYTlEdzVuRWRnTnZLVlNPRThZTDdQN0QwdXZXWXdtWmZtT0d3Q1BKeVJHQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 10:00:08 GMT",
+   "vu_le": "2026-12-26T11:30:40.152719+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "First Hawaiian (FHB) Stock May Be 24% Undervalued On Mainland Expansion Deal - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVTJDNXN3WHVvVXQ2eGRTMHJqOG45QTZ1WVM4Zi13enoyRFB2UFhOWlE0QW9zTER6ckFPUjhHZWJnUmZTbFhFbm44YU1FYzBNSVpIY0ZJM2hEVjhJRGtpWGljU09uVWtkYllFU1ctN3Fac3ItNnlRRjV1b3FvczhwV0NxN3VsT2FuV3QydGx2S2JJaW81Wms5bk42cDF5cVVfRUpPV28tcGlPMmtCaEJ5Y1M0MW1vcXlRbkE3dEMybENQenlnR09rRdIBzgFBVV95cUxQN3JtM09QUGJjU3lDU2d6NXVGYjd5MEVsUXVNSlg5MkZnU0xEZ3NkWm81NmVWRWRFbkhuUXJGRDFINGt3b3QwXzY5MTlodGlHRHlVY3ZNcm9JX1BEMGtmT2pXOWI0WWNST28zYzRSTzJ4cnNJV1ZuUER6NE12eWJFVHEzNmhNQTVxVzVCdUhYMDdHM3pBOVRfN1VUNU80ZnZlMnk4RWdSaEZKZDBpZlhLTkRNV0xaNXpCTGFaZU90NUR3bkU2TzhNSEVUWm8tQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 11:09:51 GMT",
+   "vu_le": "2026-12-26T11:30:40.152719+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP Slides As Thin Trading Drags Broader Crypto Market Lower - MarketForces Africa",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVUFaVlREaV8wOUJwU1J0LXV6M3pJSTdlSnFZeWZzVzhHR0JBNVU0UkpuZ3RyZUJ6TjZmTk9rWlB0MjlScnd4VnpZcUwtSnpvUGVQNER6MlhOclZiTWxjanJ5RERhcjlGZFRjcG4xcUZFdU8wb2JSMkVfX0Nha3N4SmkxeU1IaXBPbWhkYmdlQzU?oc=5",
+   "date": "Sat, 26 Dec 2026 11:23:33 GMT",
+   "vu_le": "2026-12-26T11:30:40.152719+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Motley Fool",
@@ -6390,47 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOTE3RUtfQVJ6d2FNMEY1cFY4RF9VZHFwTTBpQzhNNEp4SU1QMjRNdGdjeElkdWpSOG96NTVFdnREZ0pCWFZYU2hPa1Y0V1JydkNMRkdINkRmYzF0LWF2X185a243eTllZ0hNeEVsNUxzNWsxTlhreGJfNWN6d1BCbHlzNTJfN0xrbUhnbDBsTkdKWHRzdm8tLWZaUFluSk9NazN1ams0TGJXdw?oc=5",
    "date": "Fri, 25 Dec 2026 09:34:05 GMT",
    "vu_le": "2026-12-25T19:40:40.090800+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Fairfax Financial Holdings (TSX:FFH) Stock May Be Undervalued Following Its $5.6B India Bank Deal - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTmd5a3hBYlBNT3B6a3BvcVpsSlVVb0Jvb3JqNG9FOU8yMkZBZDZjTFg5Q0c0QnBIQnlndWpoR3VlVjU3LS1TczFnVjZtVlgyTGwyM2N3a1ZEMzk1c0dWcGZ3dUJiamxNY0tGX2lITlVjbENOQnlYWkMyTElLSnZQM2VYVGNSVmxJR3dJSVRqWWc0RFZtdGlERENHeGpGbkNSdktNY2djd2hVTmRiRWJKTWhiSmJrekQ4Z281V0VJaHhhNEVOX2l2ZWQtRk45OXBCNHJ0M2l6SC0zc0tRU0h5MWxxc9IB6AFBVV95cUxNZDBndy1fWFI5dWs5ajJQUkthMDEzVnZlU0lJcFBjSF81NXNKZGhTZnNqam42RG52YmlWRnpCNV9CQW1Gd3kzVHd6SGVSY1ZjTVpMYklwdlctRHk3SWxIaXhieGhpa0dtdXl3R0VPQXJEVFU2c3cxSXVqTVd0blNOQkswS1NWMXZkRzJSN1NJZFJRcmktREhNV1FrTG15Sk1ndXp6ZURXZjlYdEozTExqS1NUTTFMU3VtV3I3X3BEejNsU05IU1BUejNZSHhPN1BhQTFnczFKNm45ck5JYlRoNlE0aGpabHRZ?oc=5",
-   "date": "Fri, 25 Dec 2026 19:11:03 GMT",
-   "vu_le": "2026-12-25T19:40:40.090800+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Sensex drops in early trade, Nifty below 25,400 amid negative cues - DD India",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZlZVMFpxWWpSWi1VNHlzUUpHZURtYUdoWlRlbF9UTXY1azJRSGptZ0ZFZnJ2VE5Sa21XVjBxZndlRUhUem9lWjF0NXJtb3RIWm5lUDloTlZUb08zcUkxbWpETlNTMV9TYmhOWVNKcWt5aUtfNjBjOTcyY0tXX0ZqbDFQWDEtUm56akQ3bGxycXFET1lScnlsLTJvTQ?oc=5",
-   "date": "Fri, 25 Dec 2026 17:02:09 GMT",
-   "vu_le": "2026-12-25T19:40:40.090800+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Prévisions EUR/USD du 28 au 31 décembre 2026 : l'euro faible face à l'ultime test de la Fed - Admirals",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZElaMXYtaU54REktRk9LLUk0bXl4X0FXV0FQNzJLOG9nRG9nQ2hOckRxQ2hKTzNvQ2hCNTg5WmhNcGctTmR0ZnFXaXFMbWJldEp4VFpMTFFhNEY5YTFfM0ZuWlRmeWk2bHdxbHY3TlhlVGc5TlBnV2MxdVBfUk53VF9NS2d4LUlsREgzam9mZWJaaWhmanZEQjB1UQ?oc=5",
-   "date": "Fri, 25 Dec 2026 09:27:46 GMT",
-   "vu_le": "2026-12-25T19:30:39.848886+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Trump Backs AI Chip Export Curbs as China Stocks Slide - cwibc.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oaUxBTEtUcGZHNXZUYkwtSEduSm1RWGZMMG50Ny1DcUtEMTl3UGI3UFVaMzN0NUo3VTNGYlNZUmdzVDFMa3IxZ1k0TjBjMC1uM0pqRlFXSVp6ZkJUOUE?oc=5",
-   "date": "Fri, 25 Dec 2026 19:18:00 GMT",
-   "vu_le": "2026-12-25T19:30:39.848886+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock soars past $2 trillion as its AI agents put each other to work - Investing.com India",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUnFPYVhPNjhPcEM0SWFXd2dQa2Z4WFJITHd6MjV0WVFTbFdnQlQyVFN6SE1TRGg5WEFoMEdxNHZPUlRpMTBIeVFtLUppRnQ4eVdtYnpPcHNmZmJucFBGdTlHYVRLaU9DV2pwQkc2aTNrSEZ4bE92bUJNeGJYbzBmVkp2Z0ZwZWhrUUNPQ0NDcGRQTGpOTlBYOHExWlRWUlhJS2tiT2cxRFZNY0hvdjRzT3BQalZ3TDc2d0xQVlFzcF9uTVdVOTZ6MlFjMmRSUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 04:25:58 GMT",
-   "vu_le": "2026-12-25T19:20:41.241458+00:00"
   }
  ],
- "erreurs": [
-  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
-  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

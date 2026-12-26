@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46057.61 EUR, jour -1.19 %, mois -16.39 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46029.74 EUR, jour -1.25 %, mois -16.44 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Résultats Bank of America : quel gain avec la Fed ? - Admirals
+- [Chine et Asie] China Aviation Market | Insights and Analysis - OAG data
+- [Chine et Asie] Chinese robot lab raises hope of faster cancer drug tests using patients’ cells - South China Morning Post
+- [Petites valeurs en croissance] First Hawaiian (FHB) Stock May Be 24% Undervalued On Mainland Expansion Deal - Simply Wall St
+- [Crypto] XRP Slides As Thin Trading Drags Broader Crypto Market Lower - MarketForces Africa
 - [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Motley Fool
 - [Crypto] SOL price on Dec 26, 2026 at 7am EST Crypto Prediction Market - Robinhood
 - [Crypto] Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash - Yahoo Finance
@@ -453,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin buying opportunity could be historic, says Strive CEO - Crypto News
 - [Chine et Asie] Futu Futures Daily Report | Trump questions the CHIPS Act, boosting sentiment in U.S. stock index futures; crude oil surges then retreats, with Brent crude falling below $90; watch for the release of the U.S. PCE tonight at 21:30. - 富途牛牛
 - [Chine et Asie] ‘Demon Chef’ Alvin Leung of Bo Innovation’s post-Christmas leftover turkey congee dish - South China Morning Post
-- [Intelligence artificielle] 3 Chinese Tech Stocks Riding Beijing Support for AI Infrastructure - Yahoo Finance
-- [Pays émergents] India data centre growth hinges on compute demand, expansion beyond hubs and infrastructure resilience: CBRE - The Economic Times
-- [Défense, énergie, matières premières] Fermi: Data Center Deals May Still Be Possible (NASDAQ:FRMI) - Seeking Alpha
-- [Défense, énergie, matières premières] Learn Why The Bull Case For L3Harris Technologies (LHX) Could Change Following $6 Billion Radio Contract Extension - Yahoo Finance
-- [Défense, énergie, matières premières] Eastman Chemical: Profit Is Up, But Not From Selling More Chemicals - Hold - Seeking Alpha
-
-Sources indisponibles ce passage : 4 (exemple : actu Marchés mondiaux: HTTP Error 429: Too Many Requests)
