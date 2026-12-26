@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T17:30:46.881706+00:00",
+ "mis_a_jour": "2026-12-26T17:40:52.956555+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46170.15,
+   "prix": 46143.37,
    "devise": "EUR",
-   "jour_pct": -0.96,
-   "mois_pct": -16.19,
-   "volume": 46.93213951,
+   "jour_pct": -1.0,
+   "mois_pct": -16.23,
+   "volume": 47.06923805,
    "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,62 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU29SVllsUXhPYlVoMmY2MnZuMXF3SXBlXzdfb08wcVUxMWF1cVRlX2pkUHkzempuOWplUEZfaFpXM3pDaXR1QXRSVkJBT2lnWG1FQTQtc05zY3dCVFdZc1hyY0pyazY5OW1qV3V0ckFFSVR0cVlxQ1BuSUVlQUYyQXIwSWZ3WVRWWTl6a2ZDZ2ZKRU91THFxRFdQWXp2N2V2ZURmTVAxcHBhMGpMQlpzcHhneVVRdU5h?oc=5",
+   "date": "Sat, 26 Dec 2026 17:30:00 GMT",
+   "vu_le": "2026-12-26T17:40:52.956555+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue? - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYUVBd3FFMW5FZHlzVjFWZWNiY3ZYUWNXbGNoZEdSMW1qY2xPZk9EWVVNaER6blhpOVFUS1JoS2IxQWFsNFlLUFduWk1iYVAwMHIwQWVqV1E1MnZlVmVMRzhPRWg4VUhmRWdtZDNDZmNfWmpvT18zY0dXMnNmMkRxTDUyX1hoUk15SktXb1B4LUdEZFlUa0Z1QnJrbjR2aWRPWGstVnJNMEZCOGxGRW1RWWYzUkdZdEptODY5U1c3OE1sc2dWUS1zZHZXdGt4Q2p6VEd3?oc=5",
+   "date": "Sat, 26 Dec 2026 17:30:05 GMT",
+   "vu_le": "2026-12-26T17:40:52.956555+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "\"The Bulk Power Overhang Is Over\": Why Generac Stock Keeps Surging - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVkwUVY2SW1jQmFIOXM3eEx4ZnlHSVREV1kxSXpDOS1qTVVDWG1MMkJVNzYyWkd0b1UybnlNVFkyVkJLQnpNekx6VWw1UjY4NWdMUXRHOXNfQUIxenlOZEk3aEcwVlhDNVU4aDloaVNIQ2pla29LcVlTdHJXMjRJbVppSWVsTWdLYkFhdkdabWJsbkFIcXlLbkp1bzc1SjkzMFpCUEM3eUxEVUU?oc=5",
+   "date": "Fri, 25 Dec 2026 18:02:00 GMT",
+   "vu_le": "2026-12-26T17:40:52.956555+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "S&P 500 rises 1.8% as chip stocks fall 4.4% despite US–China truce - Antigua News",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeVhMZVJYUTRDLU5TM2RfOVZjNGtUS0E2bl9BS2xudFZrbjVwOVJiNDNYcmc3WE9Id3k4M21QLUZnZklzZ1llU1RlYlpLMFBrbTZMX3NZSUhYTDJOSzJFRmZ5QjFNdDBwWlRUSThRVEZKLWx1a0xrZ3FPbkZwbXh4bHlaaXR1VXdUQzY5SjFn?oc=5",
+   "date": "Sat, 26 Dec 2026 14:20:40 GMT",
+   "vu_le": "2026-12-26T17:40:52.956555+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSC10THp2cWJhMkxQcDB1ZXRYWEpxcm0zQnQzVmFTMGtUQ3RmMjgtVHg0a1hBTl9pSC0wUktLUm9aeGFzaHQ3dlFiUGh2WHc3RmUyek5TeERRc2RpV2I4NnNhZmtXbmZ0R3hyXzRvUUQ4ckZxMkZFcXhLckhiVEFXOW9VQkxGc2h2aWwyb1dHajJ2emtQa3p6M0UwQmxNX3pySG1kNVo0STRwaXdOUWY1aTVUak05ekprdVE?oc=5",
+   "date": "Sat, 26 Dec 2026 10:02:01 GMT",
+   "vu_le": "2026-12-26T17:40:52.956555+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Top Defense Stocks To Research - December 26th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWdPdzdvV3ZiM2Z6MzE4S29JNGd5SUh0TFBrUlB0SGpZMEw0cTA0SmNqV3RKQy1JMFRHTTVDR05jOE1QS0hLTFI3ZlByandaNVpUaWdZMWV4Q1J2YlNNZkpqdnlEbDFjMGpUeFlkd3NnRjVIN2dEaDhUelpUMTE0S3RWcUJBWWYtLWdTSUlhZUhKbzlqbUk2Mm5ZQUNiZzdnNkxJOXl3?oc=5",
+   "date": "Sat, 26 Dec 2026 17:31:14 GMT",
+   "vu_le": "2026-12-26T17:40:52.956555+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Columbia Small Cap Growth Fund Q3 2026 Commentary (CSGYX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWTJwUktLVXQ4ZHhBRUNuX1RKNTVGNkJFb2Z1ZElaZXBXTTBNMVZHVF9sNUxiNnBUSk5ob0RnRUdaTG5CRmN4UlcyemRORnByRzM3WW91NG5uSWt5di1mSk9oOTJFWlRtdVpfX1B5RzAyNGl6YUk2RVQtekpTTTRmcUlvWG1TZm5IVHhSelpnR3ZUbFZy?oc=5",
+   "date": "Sat, 26 Dec 2026 17:00:00 GMT",
+   "vu_le": "2026-12-26T17:40:52.956555+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 26, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG5QWjBnOHFmTEtGQ0FHc2tveEtvdXhGdmQwdkpSOUFtX25YYlJIVFliSkllOHdNa091OHNOMXRwS3ZmLW5zS2R5TWJ1cEZnM0ZQcF9pbmxiMjQwNWZBaHJscFFPeVVTVlpKdTBTQ3NVZERVNW9YS3VMR0pLWjVrSENiVGE3ekZjNzB4NzBNS3ZXRlBrZkpOVjdlYWdkTFp1OTNzMU5uSllaeTk0UHFJ?oc=5",
+   "date": "Sat, 26 Dec 2026 16:02:23 GMT",
+   "vu_le": "2026-12-26T17:40:52.956555+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic (ANT) Surpasses Meta (NASDAQ: META) In Market Value Despite Earning A Fraction Of Its Revenue - www.foreignpolicyjournal.com",
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMVRuajZRWmJBRXJVYTFObGdnSF9EemR4bnlYVXZzb2xqeFNTV2J3Smx4dnY2NXgwTzNieW1CQ1ZYVmVheUVVR3ZRSHJBLWVPenVsT1c3TXowMzRqNEpYbnF4TmxjN0hVT0s5RE1zb0JDWFhQWDhMTndTb1dhTzBFeXhDU2YwU2YzYVkxWU9DcGZrdlBmc09RTHN3RzJHbFR0aFFQZ2FEZlN6ZmhMUEZKSDNFdC0yUzFNWUlCbkNSNS1jRkl5eEtiMzFqYnlLdGp0bVkwMVBxWTRQZ2VDdFFvcQ?oc=5",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGwtc09PMDNoWWd5WDVoWmlTZExrZmFPbWI3NjFLYlc3NE9pakVSREdJckZreGV4Wk03YVFjeUloNHJvNWgtamJQU1pGSnc2b1FjNmhuZHp6Y09nMDNzMkVieTM1aGlna2NJUHhpUWRzblR1MG1GamFqZmYtc0VNeWRkNEVMM2xvZC1vbzZNNDVxcXNnbTlwaDRfZHdkR3pQRTlROWl2VXIyTXFMcWtJcnNRS2NGZw?oc=5",
    "date": "Fri, 25 Dec 2026 15:03:00 GMT",
    "vu_le": "2026-12-26T04:40:40.198697+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Foreign Investors Pull Out ₹13,800 Crore from Indian Equities as Market Sentiment Weakens - Bold News",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTU5pSXlfTjA2WF9UUWJpTjR3RkEyNVVaT2NNb3JFUnRULVM4YkF5RkNLZjBLV1puRWQ4THpSa1ctOVU0TGItbEVjckNfY0lJU3lKYWlvdlpzY3BQM05zcnpkdkt6aUQ3VTBOMFNPNzRtSGdaTlVXSFRxMnFTSjJlQjN3cklHQVpUV0NSSmJ3UEs0Tm8zX3lNb0cxb0ljWXpibExpT3ZYV0pxREJOVEtMbWg3QVhKcC1WQThTWEdDOWRTUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 06:31:38 GMT",
-   "vu_le": "2026-12-26T04:40:40.198697+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "3 Winning AI Stocks to Double Up On for 2027 - WEEX",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOFhOTXBmaExMRlhRejFxUG1PU0hIcEI2enhGZElnZlR5RE1tZTZPQ3dHX1hUWklNMjdSU0JNaElPUmFNbG5XY2FoNUJWTHlUdE5oYVRwaXplNml5bXhWVU10cFRvNlRlY2xYN1Q5SmZmUWFLY1BKUVBMTU9CVjdCeHVWVkl2dVAwX2RBVzdKVVpNRHUzbUxPMGZOa1hYNzJiUlZUNg?oc=5",
-   "date": "Fri, 25 Dec 2026 10:50:38 GMT",
-   "vu_le": "2026-12-26T04:30:39.779146+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Oil rises 41% as Thai stocks beat Wall Street and Bitcoin falls 43% - Nation Thailand",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3RXc5ODd5SWpGWFJNN214VG5EdlNhUUx4Vk1IdWdfWW1WdW4xTXlkeUFjemxoQjVnSGRZdmVOdnkzRUZNazF4c0xBU1FGVWpKT2JDOUs3Y0NKN1BXeGdydkNqZEVzWEVhSzlEaG9Ya2tPQQ?oc=5",
-   "date": "Sat, 26 Dec 2026 03:12:00 GMT",
-   "vu_le": "2026-12-26T04:30:39.779146+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQmJEdmFRYWk5Vzl6QXl3RTFSLTlmRWJ5cTV2QjZQcFJnWUc5NElkclJmaUtFMUI5eUVSTVhQZTBoaERGVm1Mb2xrR294V05CbkRGVG9MRkdjeElGR0xTVFJjLVNjVWFVb3k0aDFnZ0wyc2M5Q0xVaDdYUWxEYldaZnlJbGp3bHBqRHpFMTdQZklVcHZFUkM2NjR6UmptdWk2dXNEZUZNUFpWeUh1UjM2VFQ4SFR4ZDlJOVRfLXkxTXhwb0wzU3IyOEdqWGR3eFhZcE5ab0hpVlRsZ1RtQXRXcXdVZWFkY0JPcUp1Wg?oc=5",
-   "date": "Sat, 26 Dec 2026 04:22:29 GMT",
-   "vu_le": "2026-12-26T04:30:39.779146+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Action Anthropic : pourquoi le titre monte avec les acheteurs d’IA - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc0lEMk95X3VNMS1wX1M5OEVaM19kQzU4WEpuYU1ubFdCY3F3aWRGWTJOVThqNlM1RE5qekxVcTZvbk9kcmU2SEJIcVd2TFQ3VXI3b01YOC0wVFRvVVVIUGRXSlNwbFlwSjZvbEw2V1A4ZXpFVXFmTTFHc2sxaXBYY1JNTQ?oc=5",
-   "date": "Fri, 25 Dec 2026 15:41:28 GMT",
-   "vu_le": "2026-12-26T04:20:38.543042+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "BCE 4 février 2027 : dernière décision de Lagarde, une surprise ? - Admirals",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbDFhcFZMdWpDRnNwRGYxbnMzNm1Wa19VejhMS3FSeE1oUWdQcmo2cVVaTVN2bmJaVnROZUc3ZUpneGhPdW9MaXlyZ2lNMkttNHZLYU1YNWVZWjlpcnpqSkdCSEt3c2JpZXBhcjNmakJWNzBxa05mYW1MMWQyeXVJcnRuQ0JWT2VDcVRtSA?oc=5",
-   "date": "Fri, 25 Dec 2026 19:43:46 GMT",
-   "vu_le": "2026-12-26T04:20:38.543042+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating (NATP.L) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9maWxIWnhwa3h5Q3BtdnNTb1dQenJOdkZrLUhvM3E2U3UzNmVqWkZZTHRhQWxBYUF0d2x1NnFtc0hrZGdXa05pMkgwSTdFenpyT1BhYQ?oc=5",
-   "date": "Fri, 25 Dec 2026 08:23:27 GMT",
-   "vu_le": "2026-12-26T04:20:38.543042+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "ONDS, KTOS, AVAV, UMAC, RCAT Stocks Rise Overnight: Pete Hegseth Says Pentagon Wants To Move From ‘Years’ To ‘Weeks’ In Drone Procurement - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY3RKVUFiQzZtOVZFbUdYWlU5TEZ6eG44T0UtNGRlODI2aEpyZk1aWjk1Unp2QUpWWFB2ZVEwWm1TWGtmcFFxMm9jS2djTVVldWRQWFY2WUF5QjRxZDkwMnNQcDNiXzBzV2loMnpDY2hwSG1qNFppVTZ4WWRxUHd6NTl4R2Zoa2xaczRIeTVCV0tGcmI5Sno1Szc1N0xyazhCUjhBdmVndVBMOGtZVHZzX0Zmc05BU3hRSFpWZFVDYWdBUHRRQXZraE5OR2tHS3B3TU9YTGtFa3VPR3JrVmVLUzBNVXhmX2lRdnVpcFRpbDhYdWluYWpUUw?oc=5",
-   "date": "Fri, 25 Dec 2026 14:20:32 GMT",
-   "vu_le": "2026-12-26T04:10:40.432654+00:00"
   }
  ],
  "erreurs": []

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46170.15 EUR, jour -0.96 %, mois -16.19 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46143.37 EUR, jour -1.0 %, mois -16.23 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds - CoinDesk
+- [Marchés mondiaux] Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue? - Benzinga
+- [Marchés mondiaux] "The Bulk Power Overhang Is Over": Why Generac Stock Keeps Surging - 24/7 Wall St.
+- [Chine et Asie] S&P 500 rises 1.8% as chip stocks fall 4.4% despite US–China truce - Antigua News
+- [Intelligence artificielle] Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - The Motley Fool
+- [Défense, énergie, matières premières] Top Defense Stocks To Research - December 26th - MarketBeat
+- [Défense, énergie, matières premières] Columbia Small Cap Growth Fund Q3 2026 Commentary (CSGYX) - Seeking Alpha
+- [Crypto] XRP price at Dec 26, 2026 at 12pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic (ANT) Surpasses Meta (NASDAQ: META) In Market Value Despite Earning A Fraction Of Its Revenue - www.foreignpolicyjournal.com
 - [Marchés mondiaux] Is This the Most Undervalued Stock Heading Into 2027? - 24/7 Wall St.
 - [Résultats d'entreprises] Does First GAAP Profit Change The Bull Case For Unity Software (U)? - Yahoo Finance
@@ -450,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] The Melancholy of Semiconductor Equipment Stocks｜池田伸太郎 - note
 - [Anthropic] Unusual Whales reports Anthropic stock up 10.2%; TheZvi isn’t buying a tidy explanation - Digg
 - [Intelligence artificielle] SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker. - Yahoo Finance
-- [Introductions en bourse] Top 5 IPOs Globally In 2026 - Forbes Middle East
-- [Introductions en bourse] Dec 26 IPO Market 2026: Biggest Listing Gains, Losses And Most Awaited Public Issues - NDTV Profit
-- [Introductions en bourse] Anthropic Prices $83 IPO Above Range for Nasdaq Debut - findarticles.com
-- [Pays émergents] Foreign Investors Withdraw Rs 13,800 Crore From Indian Equities Amid Market Uncertainty - Bold News
-- [Crypto] SOL price on Dec 26, 2026 at 9am EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Why Hong Kong-based expats are looking to build up overseas property portfolios - South China Morning Post
-- [Intelligence artificielle] Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access - Forbes Middle East
-- [Crypto] Cowan: Window for Bitcoin’s Historical Low Closes on January 14 - Moomoo
