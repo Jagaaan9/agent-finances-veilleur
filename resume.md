@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46565.89 EUR, jour -0.1 %, mois -15.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46563.56 EUR, jour -0.09 %, mois -15.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Yahoo Finance
+- [Anthropic] Palantir falls 4.6% as Anthropic IPO and rate hike bets rattle tech - scanx.trade
+- [Marchés mondiaux] Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring - Yahoo Finance
+- [Marchés mondiaux] S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com
+- [Banques centrales et taux] Grand revirement de la Fed ! En 2027, les taux pourraient-ils revenir à 5 % ? - WEEX
+- [Banques centrales et taux] Trump s’en prend à nouveau à la Fed et juge ses hausses de taux « ridicules » - WEEX
+- [Chine et Asie] China's FDI drops 4.6% in first 11 months, high-tech sector surges - China Labour Bulletin
 - [Marchés mondiaux] KOSPI misses out on Santa rally as foreign investors sell - 동아일보
 - [Marchés mondiaux] X-Energy (XE) Catches the Santa Claus Rally Wave - Yahoo Finance
 - [Marchés mondiaux] Xerox Stock Jumps 42% as AI Cyberattacks Spark an Unexpected Paper Boom - BeInCrypto
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] KOSPI Market Cap Leaders Reorganized Around Semiconductor Stocks Over the Past Year - 재경일보
 - [Marchés mondiaux] What is the Santa Claus Rally and Has it Arrived? - Investing News Network
 - [Rachats et fusions] Rainbow Polikarbonat buys Penta Ambalaj in $484K related-party deal - Dealroom
-- [Pays émergents] FPIs in 2026: Heavy Selling on Exchanges, Steady Buying in New Share Issues - Kalkine India
-- [Défense, énergie, matières premières] COPT Defense Properties (NYSE:CDP) Lifts 2026 FFO Outlook to USD 2.80 as a USD 0.32 Dividend Goes Ex December 31 - Kalkine
-- [Crypto] The 10 Most-Hyped Crypto Projects of 2026 - Yahoo Finance
-- [Anthropic (FR)] Comment une IA plus puissante pourrait remodeler le marché du travail en 2027 - Invezz
-- [Anthropic (FR)] France 3 enchaîne « Meurtres à Chartres » et « Meurtres à Colmar » samedi - Mediaterranee
-- [Marchés mondiaux] MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks? - Yahoo Finance
-- [Petites valeurs en croissance] Luckin Coffee (LKNCY) Stock May Be 38% Undervalued On Stake Filing - Simply Wall St
