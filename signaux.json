@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T09:10:41.602029+00:00",
+ "mis_a_jour": "2026-12-26T09:20:39.929802+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45900.85,
+   "prix": 45904.69,
    "devise": "EUR",
    "jour_pct": -1.52,
    "mois_pct": -16.67,
-   "volume": 30.81013701,
+   "volume": 31.01185901,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3627,6 +3627,69 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Open-Source Community Strikes Back: Chinese AI Firm StartLux Adopts MITNC License, Refuses to Grant Anthropic Rights - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sVFgxYjZjQ29uZnhGYjdVSXFsVjJma0p3V2YzRW10aGhKQlA5Z1lEdkpYMUl3QmVVbmU0RGduWGVLUGYxbFNJNjJXd1JqTHB5bmE4UHJZR3NOczJ6R0E3VzFGZHB5UFlDZTItSGh0b0dsaWI2dlE?oc=5",
+   "date": "Fri, 25 Dec 2026 18:25:00 GMT",
+   "vu_le": "2026-12-26T09:20:39.929802+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "La Bourse de Paris a gagné 2,79 % en quatre séances avant Noël - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFJkb3RtV3k4UDFxV2wySFBmS2sxSjBzTU1lbUU3ZmlUbFVWbkhDa0lLd2ZmOUZfazU0aDJ5MGFPMDlIX0cydGQzaEdGYVE2Y3JCNzN3Y2Uydk9qek9KSm55aTJ5cXpVMzZRaHBNdTctX2hyRnNKUmdxeFhXV08yc3hCRGdteHRIbDdaSFY1T0ZheEJvZFRzaUhWZjlfNjI1T0E?oc=5",
+   "date": "Sat, 26 Dec 2026 09:00:36 GMT",
+   "vu_le": "2026-12-26T09:20:39.929802+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Analysts Predict a 25.9% Upside in Barnes & Noble Education (BNED): Here's What You Should Know - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVWNpLUUxZkktZ3p3N3QtaFMzdlpGcnhUU2RuOXp1WUJ3cGh1bl9mNGRCcndOaUFWejAySDRIMnpqZWJCVkZuQnIyM2k1SmRYV3U0bmowMFpiZHdOeXU0VUE5SWFsUktsYmY3U25WSV8xeDdhSDdmYjBIanp5UjRPMnZvZDZxWUNacFBVc0dRMkFfbUVxX2lPenh1c1BKeF9vMDZDLWNWemZiZw?oc=5",
+   "date": "Fri, 25 Dec 2026 13:55:02 GMT",
+   "vu_le": "2026-12-26T09:20:39.929802+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de la Fed : Donald Trump fustige des hausses \"ridicules\", ce bras de fer qui menace d'ébranler les marchés financiers d'ici 2027 - Bourse Inside",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ3h5LUlwcTFITkFDOHgtZnpnVkFKdXlFTjhJcnF2RDI0YnNWS01WMlpuX0tIOUxUQk04d0FGMi1Uc1g5SHgwRllXdEFKQ1JFRXMtbDA2bVlHQjNKSnlWVDVMZ0Q0SzB2SmVFY01aN20zQnRrZm1lNDc0bWcxWEIzdEM3Wk9hVk43MUdUd0Z4S3JOakxuN09XUTJpeTctUy0wTTBGX05pbnVlQkxtalJSNVMxdGR6eWprcXhzak9rSmhPSWx1cXVPYWJ2ZFlXNktlMmdnZGY2d1pHXzhVVVhfZm1FYzI0Rnh3cHU0ejZGcw?oc=5",
+   "date": "Fri, 25 Dec 2026 22:09:29 GMT",
+   "vu_le": "2026-12-26T09:20:39.929802+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc25wTUFSd21JOTNaUENmcG1iTThqckVORzlnaUdsUDd2Zm04bkdXUkptc0RHSXd0dmpob1hLaGs0RnVSVmlXZ2IydDFLdGJEX2FjaE5fZEdudnRFZFc4SkJZaEluYXFLbk9rbUZ0ZktfQ2dyWjR5YWRwZGhXQU9yTVkwZ1ZCOHdZT1dSMlZpUGljTFlWYUpiQW9RZmZsdw?oc=5",
+   "date": "Sat, 26 Dec 2026 06:00:00 GMT",
+   "vu_le": "2026-12-26T09:20:39.929802+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Crude Price Swings Could Be A Game Changer For Canadian Natural Resources Stock - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUU1yY0VKNXhMcmFoX1k0eDllV1RKUEhnMnBZT1JaU1BxVDRHN1l5VGZtS0o4bVpNcnJib0VwQ2VKc0pyTVNtZ3lZeVlvZjhKOU5MRDFiXzNlczlsZHpBWDYwNVpoVHplNXFxNFF3S3VkYmFfUDQ0TUstNWhScElHMXNVdG42eW1mYWFWSU5pQXI1ekZDLTd4YUdwZVhWaVJDcVVtZ3pYWE81d3l1ZUUxR19aVzNFUUFONWtqdzlkeVFNUnFUZ0tvLTkwRDZHdFJFbVY1VmEwSjJCNzI0djZ30gHkAUFVX3lxTE81TkJkTV9ldkhCM19XX0o0SUVoLWRGaTZuamEyb0tJYW9DLXRhNndHMWhmVmlLYUJtaEtpeDZGSUR4Sk5lWTl1QjU3ZjZTZ3JrbzVzOVJvR0RLVTVmVmd3aUxjd3dMbHdYTWd6bVBDb1gyR1pDQmlwbkI0SEs4VHBHcTZJZWpPa1ZsU0VkdTFuRVd4MHhoTDhTMy01ZjYwNnZ0QTlpdkhldG0wb1dzVkZYQXJnbmlBSmRsT1l5blRfNnY4eXR3Zm5SRVRSdXNMVVFnMGVrdGJxdUFUWkxYSnhaVm14cw?oc=5",
+   "date": "Sat, 26 Dec 2026 08:10:20 GMT",
+   "vu_le": "2026-12-26T09:20:39.929802+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Turkey Moves to Offload Russian S-400 Defense Systems to Indonesia as Trump's F-35 Deal With Erdogan Gain - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPajA3b1JNdVRWMHU4cmVHUzZReVlEcWVzWVBVS0xJZ0huN0VjNThBYXZPSjI2b0NzaEJQYjNJbHhXYUhWaGZyVmRIZHh0X1lORFdTbktPd0pBV2U1YlFBSlZuVEd6ZEJxZFNxa0dLU2R1Vi1ZbWNvQTZQeGR5Qm83VDgwQ3hjMUxSTEU4WmszYw?oc=5",
+   "date": "Sat, 26 Dec 2026 04:12:07 GMT",
+   "vu_le": "2026-12-26T09:20:39.929802+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026 - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSzFRM0MxcWE5UUo2RnpzNUlkWnNGcXlXV2xUR2ZZa1M3cVZhMEE3ZkxBVExlMlVnd3hhUldRemNtMWRGanBDd1owcS1QYzRsSWdyUnU5RlRYUmFnR1R1Y3JjRHBnM2ZOWnhtbXBSekJlVjRLTWFMQ2YxaEFZWFBvYkxlRUY2VFpOU1Q3dFdlSkJLcTV5aHRTeWNURGRETlUzUnhXM2tBdUFRZ1hhRDNKc05OMTRZS0toNWhhT0ZIeFVQZlNMSm9aWksyZDlObThOdmdMMm95a1BrTVB6TGd0dHBXYmlKSzZjLTJDM2c5Yw?oc=5",
+   "date": "Sat, 26 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-26T09:20:39.929802+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite ETF outflows - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVVNhMXRVaWVuWDhSNDNtbmhIempBeC03MHlSOFdpeHZsZVQteG1SN0dxSVIyLWZ1UDNRRllMVklQRlZNYkdNUDJjV01zbFhyRk1sejVLUDRQMnJyY09CWWpNbHdiNHVKYWVCczBSeWp0clBqN0x0QmZWUmFnLThKMjl5dzFMQ0hINTkzdW04OE41X2JSR3FxOGptMXZMeVlmQUhvT0QtR29MRTBWcWk2akFrdzVpZ0xwOFNXeGxCQVdkUF9QWXI2d3NLMmY2bmM5V2toQS1hRDI2QjVrRGJTbDYyZFMwT3VsNFZHRE90Ny01XzJ6WWdsX3NubjByQVhrejF6U1FNUjUzVDjSAZACQVVfeXFMTVNVZE5HR2JaUWREVVJ3aFo0NzN6S1hmckg5TkFoQk9Hby02U3hjSWoyLXFhMGNYOHdOVUg2OWM3SW52Z2tWM2QtYUxha0ZBZ3hhMTB1Q25ZeklNaU5GVkY3bGNWUklyb2dRSHdYR3FQdU9nMEtuOXhPM0J5UVg0SVNENXRSOVFwRk05YnN1R1lXcjZPME95R0xqam9qeVNxN3gzQjNXUnJOVUZLZUZjcXYxM2hsVVpiYl9TQUhpQWVMbUszNE0wNzl5ZEw0aFV2OHJNUWJKVUN6MGdRc0dYalV4OWRKSzlOR0lGYkc0S2dlZEl2UzdiSWk4aFBJOWxpbEtBRzdFWm4zTzhtWDlRdG4?oc=5",
+   "date": "Sat, 26 Dec 2026 09:06:45 GMT",
+   "vu_le": "2026-12-26T09:20:39.929802+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Comment l’Europe a accueilli plus d’IPO que Wall Street en 2026... pour 16 fois moins d’argent - L'Echo",
    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPenNEZlcybGFSWlB4N2d0ejRiQWFIdi0tb3VDeE5mbng2eU4yOUVrMVRWUldsTkFZNS05MVJVRDNMNWE5anhVRFdtYTM5NWlRbjdQV3VYUjB5SFltVEFlSExxZkZyWGpzN0lzUGZKZjVQQUFlLWNGZjRNcTBaNTBUVXhaLUVhMkl1bjBWU2tqUDIwSDItYW85amR6Q1U3a19wSGcwN2ViWVJmYXIweXA0bzZNcnJiVXZOeTN4aFNlMGFmcDE4bkVyY1gxdkRCaHlrWXcyMHFSaGl5dHVveU00?oc=5",
@@ -6362,70 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Rdk9TU0pjbE9PcHN6QWd3Z3VmQjZ5THkyT21nSzgtdmZETDM0d21yMElwcW1GQlRzNUk2ZGRJNkZvZk43VHVXeTIxZVVVbV9VRzg4Nk50bHJ1eUthdDQ1VDd0ajZieGdNMGh4TkVuWFI5RE9tYkE?oc=5",
    "date": "Fri, 25 Dec 2026 06:51:07 GMT",
    "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Palantir secures $300M Poland defense deal as Thiel buys shares - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWdKVUd2ZThlczRERUtLRUFIaGFOWG90a2FCaWZiRHd4OTZVVGhYcFR3dFVVWk96cVJCT3Zxelh6LWxLdlFkT1BfUzYtcUgzNXM0SmxGZUxIbnFQUzk1M1d0SUR5VEtTZFRzYUp1ZXJnenpKRkFrYmNNV0UwcmRBZXM2NFJKQ08tWkItdG1RNW0xc0lGbDN5b3l0VTNNUGQ2TUl4T0Y1eUtwemJMUDU3WnRn?oc=5",
-   "date": "Thu, 24 Dec 2026 23:45:36 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcmdFR1JTMHQyNzZ5c0pTLVNJeVlCZGM2VUJpeUx0Ulg1RlkwajRjbnRlRWJEZmpTaWFFTDVDZkZRcUExQU1pWjkzMWlQMTdHY1BCZTIxeDUtamRVUV9CUkJfUU4zUUFadWdnRGRPX0M1YUwxREdJRTJ5bW1HdmpueDl1VVlCcmlJOXpDNnZvU05uR1pNYWpmSm9kYktTc0VUejhyN3hYd2I2QTZLdHc?oc=5",
-   "date": "Fri, 25 Dec 2026 18:04:29 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXA1cnhyVXgxTGhIeGt3b3ZwcXYxYTRfY0hHMWNFd0x5R2F3T0NWSkVUWjExZ0wzQmZmRkxnRzJJVkpRS2lPRnV4Z3VXTFk3enIweU5CNDhpMEg5OXp1S1M0WG1XWFdpcDYzUHpTczlGYnZfSTFjeXB4Uktnb0dGa0pBT0tHQm85OWEyQTJaUU4yYlJyWXgxY0Zwdw?oc=5",
-   "date": "Fri, 25 Dec 2026 17:53:52 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0xYSEQySDZ2TzZVWmUzY3c1NlFMZkx4Y1NuUlRPSkp3SHBOQnVkV0Z4NG45LVhJUEZHc2REcU1DYnFHUTk0RGNnTUgzV2JDNlZzaXB3RnVVdzBJY1hFeDc3SkJZdjZuMTBhWWdrUEU3eDV2elRmOGZPU2R4NU0zV0RsaTlaeExjNllIbHA0S1F2MWZnbG9oZHJOZmdCOGhKRTlva2pzcmRGMGtjZ0ZZ?oc=5",
-   "date": "Fri, 25 Dec 2026 18:02:30 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWllMdzJfN3BoREExbUdZZlp3cjZKTjRrcjVXQkh5MFdXTU5ubkRhamNQNm0yWU9Ma2ZWbW4wSGJGNHN6dVowVDRlTnRudEptdjlQV0tBSmh0Y1lZUW95bGNibTRUZ3lfc3RhU0RtMlNWcFFWOUZnSTRCLTZjaHljQkRCdWQzSkd6eDItRXNPQnF3UTFrNmhUUzRKaXBwbWIyNkhFRUppVmFrOEhKd3ZnMmd4R0g?oc=5",
-   "date": "Fri, 25 Dec 2026 18:02:29 GMT",
-   "vu_le": "2026-12-25T18:10:40.170258+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUt0OWFCWXZaTU8wQ1NfM25PWklWVVgtYWNyQXRZRTRBVXhlbFVlU2RKd0JDN3ZzMlNaRG52WURCN1ZOU2NvdHd6Qm9QbVJXaElyRW1rckRhb3cxZlNFelFSVlZWV1dlakdWbmxDMEVtbTBQLWxYQm9jT0NheDFJWnJpYnVhYnFfU05tNlhqdmhUNF9CWDFiRw?oc=5",
-   "date": "Thu, 24 Dec 2026 22:10:06 GMT",
-   "vu_le": "2026-12-25T18:00:39.804314+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why is Anthropic stock climbing to a 52-week high today? - Investing.com Australia",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdUxWNHZpTjV5ZGJyeWxlSnE4ZERMcXUyYUljT0hRTlI5R2tWQTZZUDBxaHZkTkhFblQtUURBYkRlSmVncTh1a2pFVGlXMkotWXExY2EwNVRib2VEM1BydkxKVXc1WHVCSWlIdTFTbmQ0TVVodjlVRE9odUg2dlhzZzhHc0UzbzZyMWZ3XzlMQUVKaHR2eEdUZU5HOW5aaE1MV21tOW53YTFST2hlYzJWOUJ1WmpOQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 02:59:34 GMT",
-   "vu_le": "2026-12-25T18:00:39.804314+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "France 5 visite l'Élysée et les ateliers qui le meublent le 30 décembre - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYk5DVVptTkNwT0xIM3k2VkJKOG1pRVVNck1ZY3RaWnBpNm14SnBrRWhGc0xqWmFXMUE3MkhUY1l4enhWZlp3ZVNRNFFXaEt4VWZNYkxkRkJsM0xKVW5ZX2ZySUtkR3JwNU5PVTd3OGR3R2xGU2ZvWmpmVGNPeU1keXFqOFNpdzJ4Qk9JU191YzhiNGJkQlZmbUVuMmI4ZVk4WVdxU1R5QklxNkJCWjFtY2ZEOA?oc=5",
-   "date": "Fri, 25 Dec 2026 08:55:05 GMT",
-   "vu_le": "2026-12-25T18:00:39.804314+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Japan chip plan 'secured the predictability' firms need, PM says - The Next Web",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjhEek5KUHJwS2F4eV9vRHh0cTAzb2MyNDJqc1ZUTFVHMWROV3hlSXF0S1FNM0VmOW1pcm51M29jcXpLSG9yQ1NueDhhZXlzOEttYWpNQnZya0lqRlZOcC1aZkN2aDBqb1RUZkZHZDJuSm1jLWZycl95dWs5SU5nRlJEQmw?oc=5",
-   "date": "Fri, 25 Dec 2026 16:55:19 GMT",
-   "vu_le": "2026-12-25T18:00:39.804314+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
+ ]
 }

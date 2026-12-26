@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45900.85 EUR, jour -1.52 %, mois -16.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45904.69 EUR, jour -1.52 %, mois -16.67 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,15 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Open-Source Community Strikes Back: Chinese AI Firm StartLux Adopts MITNC License, Refuses to Grant Anthropic Rights - BigGo Finance
+- [Anthropic (FR)] La Bourse de Paris a gagné 2,79 % en quatre séances avant Noël - Mediaterranee
+- [Marchés mondiaux] Wall Street Analysts Predict a 25.9% Upside in Barnes & Noble Education (BNED): Here's What You Should Know - Yahoo Finance
+- [Banques centrales et taux] Taux de la Fed : Donald Trump fustige des hausses "ridicules", ce bras de fer qui menace d'ébranler les marchés financiers d'ici 2027 - Bourse Inside
+- [Intelligence artificielle] Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia? - Yahoo Finance
+- [Petites valeurs en croissance] Crude Price Swings Could Be A Game Changer For Canadian Natural Resources Stock - Simply Wall St
+- [Défense, énergie, matières premières] Turkey Moves to Offload Russian S-400 Defense Systems to Indonesia as Trump's F-35 Deal With Erdogan Gain - Benzinga
+- [Défense, énergie, matières premières] D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026 - The Economic Times
+- [Crypto] Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite ETF outflows - The Economic Times
 - [Anthropic (FR)] Comment l’Europe a accueilli plus d’IPO que Wall Street en 2026... pour 16 fois moins d’argent - L'Echo
 - [Anthropic (FR)] Le concert du Nouvel An à Vienne ouvrira l'année sur France 2 - Mediaterranee
 - [Banques centrales et taux] Livret A, LEP, compte à terme… Pourquoi la rémunération de ces trois placements va augmenter en 2027 - maville.com
@@ -449,12 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 26, 2026 at 12am EST Crypto Prediction Market - Robinhood
 - [Bourse de Paris et Europe] CAC 40 : Paris recule face aux tensions avec l'Iran - Bourse Direct
 - [Pays émergents] US-China trade truce lifts emerging market stocks - The Economic Times
-- [Pays émergents] MeitY AI paper silent on liability & weak on enforcement: Experts - The Economic Times
-- [Anthropic (FR)] Le cours de l'action Anthropic atteint un nouveau sommet ; les investisseurs coréens achètent pour 345,9 milliards de wons net - 재경일보
-- [Crypto] Dogecoin price on Dec 25, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com
-- [Banques centrales et taux] Les cours de l'or ont baissé pour la troisième semaine consécutive. - Vietnam.vn
-- [Banques centrales et taux] Les cours de l'or SJC restent inchangés, toujours supérieurs d'environ 21 millions de VND/once aux cours mondiaux. - Vietnam.vn
-- [Petites valeurs en croissance] Lloyds (LSE:LLOY) Stock May Be Reasonable As Excess Returns Stand Out - Simply Wall St
-- [Crypto] Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life - CoinDesk
-- [Pays émergents] US-China trade truce lifts emerging market stocks - The Economic Times
+
+Sources indisponibles ce passage : 1 (exemple : actu Chine et Asie: HTTP Error 429: Too Many Requests)
