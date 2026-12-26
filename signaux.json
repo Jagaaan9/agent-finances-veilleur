@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T16:00:40.697836+00:00",
+ "mis_a_jour": "2026-12-26T16:10:40.449533+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46116.02,
+   "prix": 46126.57,
    "devise": "EUR",
-   "jour_pct": -1.06,
-   "mois_pct": -16.28,
-   "volume": 44.84216905,
-   "volume_relatif": 0.24,
+   "jour_pct": -1.04,
+   "mois_pct": -16.26,
+   "volume": 46.40065297,
+   "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3628,6 +3628,69 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic Enters Nasdaq 100 as CoreWeave Loses Index Spot - cwibc.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sdnR3ZVdlLWpiU01yMWVPSzlsaTRYckFlNGNHUE1GRWF5a2loUGNfQVAzeVMzUnk5aVk4XzhZdXplLUM4NGhkTVJySDZrVjRWNFY4UkdiZmlhNnM5Y0ZheDVwc1VDUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 14:57:01 GMT",
+   "vu_le": "2026-12-26T16:10:40.449533+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Amazon's Chip Business Is Becoming a Moat of Its Own - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWU1hbkhCMlZra0JjVnY0UUVDY2UxNmFHczlQLUE3b3RqaTVfTW5wdlBaQzhOemtNVVg3cFU2RmFINE8tTXdUSGFiX3hhNkg0cWU0WllnSFJmMWd5cEVTeDREYWRULXBFMDJnbU1aN1pfR1BMRkZ1RjNQbzNnUnFlbERlQ2NLczY1WGJTREdqMWNTT0pKSUd6MkVXMDRpWDBZLXRqUjQ2SFU1RmNidTB5bHViaUZWUGNOcE1Dc0RBNXhOSmJtTHl4bmIwUVhqVlNkLWp6WEt3?oc=5",
+   "date": "Sat, 26 Dec 2026 15:23:37 GMT",
+   "vu_le": "2026-12-26T16:10:40.449533+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "What's actually in the AI chip bill Trump is about to sign? Things it would change, from China sales to your stock - AOL.com",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rendPc1pHM2VSdWtONXVfN0o5MTY2aHVuZE1LUUMzWklDOW9nLUhaOEVwalZwS3o3WEV1Q1BpVXNWWjFmdGoyWHkza0poclhyMWZ3d3UtVUxKRFdMaG0wcUFnOTNlenU2ZC1ZeFhUTGZDQWx0NmlBUGlFNA?oc=5",
+   "date": "Sat, 26 Dec 2026 15:55:00 GMT",
+   "vu_le": "2026-12-26T16:10:40.449533+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Microsoft-Backed Chip CEO Challenges Space AI Cooling Naysayers - SpaceX (NASDAQ:SPCX) - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSjlXNHdhN0VKdkVNWUcwZDM5Q1EwTEV4YzVBQ3ptNUlBaC1IX1l0WUtmcWVsWHRoclBrYnFBTXMzNnQ4ODNaOEV6ZFE1bEpTVXMzcjlnbWZwZDhpc1UybmNTN0l6dXV4UWhVNi1uOVRLbXZmV3RkOE9GNkctSlhIMmdKZ3FDNXc3T19UV25HYzNmcG9GRnh0VjRHYUhEQms?oc=5",
+   "date": "Sat, 26 Dec 2026 16:00:08 GMT",
+   "vu_le": "2026-12-26T16:10:40.449533+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "InvestingPro’s Fair Value model spots 60% gain in U. Y. Fincorp By Investing.com - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb3dsZVBrSzRBZ09mZ3kybmM5eUV2UTI2bE1YSmt1X29jdVc2UFlSNWxzM0Q3aWllTXhjWVBQU09OOVF3YnJnbElPYk4yLWtKOTVnN3d1akNSNzZOazEtbFQwbU40cG9KRUdYa1p6QkdFakczcFlINkFkZnNzQnUyYUR4S3FxNE1OOWE2SlZfVFVfdXBuZUJibnR5bDIzcmQ5dU16SkI2ajJTY19PaGxpOGVpUkdlWHR2eFBZ?oc=5",
+   "date": "Sat, 26 Dec 2026 15:14:57 GMT",
+   "vu_le": "2026-12-26T16:10:40.449533+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Sangdong Goes 24/7: Almonty Strong Buy Reaffirmed After 40% Drop (NASDAQ:ALM) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDJNX3p0NG5KZVVVV2pXVzdILXpUZThRNUg5aXowbnI4T3NTM19wMmZSQUVCTDZnRzBZODc4ZS1laVBTaEs5R253dDZ5XzB5dlY1dXNlU2JISml1dHd3bnhycUd1UTRWM24ybWhGblM3Y08zckZ1QmVIaG5vWHJwRUxUN0xNdFJfT04xLTd5dElxNTNtUElkVVB0dl8yZVFpRVRxZ1B6Y3BNVHQzaEg1bA?oc=5",
+   "date": "Sat, 26 Dec 2026 14:26:42 GMT",
+   "vu_le": "2026-12-26T16:10:40.449533+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 26, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjZnTEJhWEd5d0RYQ1dkOU1Ba0EwSmlrbG9zVnlVQjVYTkZIMTlOTXNGZG1kZ1VjVWlvVWk0dkZfb2wtX3VUekQwcll1VkdlRFVlQ0N5a3o4ZndJdGtFODVRNy1McnFTT2pLMk9iTHRiTHB0eE1lcGhoWjNWRFBqRzc2eHdXZmZUdGtVRnlPVzcxVjF0Q1ZqdVNjZzA2VDA0T1RaOWkyOXpreUVPS0Nn?oc=5",
+   "date": "Sat, 26 Dec 2026 16:06:21 GMT",
+   "vu_le": "2026-12-26T16:10:40.449533+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeGhVa0xxaV81b0RrelBIWDVhNjhHbmt3TVI3aFE2eVh0MlZuYVd1c3NieTZHQnhqVDFBek9RUUFtVHViRTFwaEZrNlFwbnEwVnhmVnd6bU50d2R2a2ZhQ29qM2laaVNncnRKWWJlcE5Ed0lnbURYTkxIaXllRGc4RTcwcVM2N3JRMGloZWpma3hZWmp0VmNHdk1KVF9fWVhzajM2MndZaVVmWlJnUFdwODJQRFdKeUxkRUJwakxfNzM2YkE?oc=5",
+   "date": "Sat, 26 Dec 2026 16:03:00 GMT",
+   "vu_le": "2026-12-26T16:10:40.449533+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yblNNdW1MSURHQmV1ajlUS2lZRjJFZGtpOFRURWNVdllpVE85ZXU1em9QSHMyR2FOY2RfWkhmT0dpeUtRdWVtczdkaEFmTVpCQTZaa2o3cmFEMlNyN1BUaWM3TWgtNGUzeGc?oc=5",
+   "date": "Sat, 26 Dec 2026 13:19:41 GMT",
+   "vu_le": "2026-12-26T16:10:40.449533+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Where Will Anthropic Stock Be in 5 Years? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1Zybi1oaVR1ZUR1ZFhCMVhCUWVwSHBURkZFdF9UQUFvNnNwX2VTb0xieUFteGh5TUZJSnpaSlpGckRwcXFXNG5xZXlCSEZSNy0yYVJCQlVxSDYwZUNmMWpsTzExVFB2OW0xdHRNUWtCTzdXRm1KRUpHNERhYWw3Uy1tSW05WEpWTHhuYmUzeTluekU2a3E5cjZ3?oc=5",
    "date": "Sat, 26 Dec 2026 09:39:01 GMT",
@@ -6362,69 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQc1FvNFltNkRDTGZOSEVVYjMybHdGZzJxT1dkU05ZTWxCYzFKcmFIUWROTHRNN1Z3RG5pYWNtUWtzRHNYQ3hRekF1Y291SHExZUJIVzMwclZPWDZucHAzSGFTYWNkUjk0WVMzZldCMklLcUU4WkdiaUlCUDFXeWg0c3ljTDU2ZVFBZzA3SV9wUldGTjd5WERmNl9KTWRYQVlYcmtwVUFUa1ZMQ3VVT1ZNVG1pVzZWTE1aSEZIRHgwYWpsOW8yTjNhSFFpYzlUZUNmQmplWjhnUXJ0d0Y3b1B6U3RMZ2Jpc0Q1aTR4Y0d2TTlfTHJKOWowaWVDRXhleV9VM2I1UEhEOW84ajJWT1c5TtIBlgJBVV95cUxNc1MzaXVLaDhrUWdjUXVpQkZ6WTJPTi00d1laRUZ1OTV6Ymp2Y21tZ1lpeUdjRTdhdHhyOHUzazljSWY0Sm1yTUpzaDlaM01mRFYwcnhNSlF4Q2syclpnLWlWNFZhaUs4VjhWTGlmZ0RjOFNQbHpWbWhBLURzVVZQZjQ0cnE1bzdXbVdmMjh6akh2OFBKWTl2Tl9nRmJNc0Z4RFlOaFJueENHMUZKZ1hTWmYxbFRGN0ZZTVBGT05nY0NQcTYtTW1YdENHSzd0MmlaSjNjMUpaczJKY1JpQU9qeUlEWFQ0Uzh0ZERXRUZwVEM1ZTVlVDZ5MUNCZjc0SDJrMXROYlgxN2NkUXctcmtHUU1CdVdFdw?oc=5",
    "date": "Sat, 26 Dec 2026 01:00:19 GMT",
    "vu_le": "2026-12-26T01:10:40.185418+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Huayou Cobalt Eyes $322M Andrada Mining Takeover - TechnoSports Media Group",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTzh6WUNtRkVnenJyWktOYzgzQkhMdldkX0JrQ1k4LXVVUXpwUjdnS0RycmFMODhqMUphNWdQY1JjMzBZd2J2NUFSTTc2QzZlZGdDMG1QaUYzSUNQNWdZNXAxdEFrYV9TTlBCQnNGTEZ4bC1DRXR1VlFUYnVOX0liX1E4S0lraHpyTzRhaGt3?oc=5",
-   "date": "Fri, 25 Dec 2026 15:14:11 GMT",
-   "vu_le": "2026-12-26T01:10:40.185418+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Think Emerging Markets Is Just Asia? Think Again - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY212QTRUY0RIYXhidkp1bV94Nno4OTJOeGFDWlZTYnU5aG02ZEwtNWc1a1VKU2dKOWNDajZFUGRUS0thSk9UTW00QzVjU2hRby11S2NkSnh3X05BZ2FEOFBOZ2Z4LVljc05kZnpGRlNLRjRERThvTFlBcURZdkRUSDM3bFQ5SEk3NGdVLVpkUnlLRkhrSnZ3Q1doS2lQQ3hneVl0RTNsb25iUmUtM0xfcQ?oc=5",
-   "date": "Fri, 25 Dec 2026 15:20:00 GMT",
-   "vu_le": "2026-12-26T01:10:40.185418+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "\"Up 20%\": The sector that received Santa's visit... Semiconductor stocks cried [Kim Geun-hee's Market Wrap-up] - 머니투데이",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52MDVGYkFTa25vSTBUeUxFczZOU3MwT2NSVjItdjdRV1NweE4yRzg3WXFTcVBFNEM4enhpdG5TUTk1VUd4VDNpTkwtODRLcTJOS2h5ajZYWGJhb251aWRiQkd0RDI4S1pzUTZkbw?oc=5",
-   "date": "Sat, 26 Dec 2026 00:30:00 GMT",
-   "vu_le": "2026-12-26T01:10:40.185418+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 25, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0FIb1BIcUl2a09XVmVNdHlPNEVmSlBOOWYyM3FNWDVpRUlFRnBsWU1UUjR1cmJGNE1Td2JKbDdweDN5ZU1WYmxhOTRMNXgwZTBSUUhGdVBjN09kM1l1UXNaTk1hM1cxWkNGVEE5OGRoT3NVSlJ2bTVkR1Q2UG5sSFpSdFliWmNwbndkOWN4X0hHdEhaSXlsRFF3MGNEZ2JxNGpzTWVYODIyS29aSnc?oc=5",
-   "date": "Sat, 26 Dec 2026 01:03:42 GMT",
-   "vu_le": "2026-12-26T01:10:40.185418+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 25, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcElMXzZqbFhLQmFuUDl5MEFLMWZ4NF9rRGxJdlE2VU9zdWVHS2Y1d3Y0cXZKMUprWkdqVF9JS3liQU9uMTNSOEpOcnBQME1EYkVpMk0zdEtsc1hqbVVUa09FRDNzajVzZ0N2T25vekpndXNQVUU0VFFselBlc04xSXdfcFNBS2N0SFRGd0VQSUQ5RjgtM09sWnpJcnM3cDVSUVB4OGJrNUVFMXdNcHc?oc=5",
-   "date": "Sat, 26 Dec 2026 01:03:41 GMT",
-   "vu_le": "2026-12-26T01:10:40.185418+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 25, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGtxM2t0TnhzVDRGOGRyaVVIa19yM19jZGEyS1VHMnhWbEh3ZzJOZDlpMFVtTEMwcktkOHBJdHRUOWNRSllVTlRpaTRJWUZCNFphd0JhNTNLeTJEVGpDUk03a2x1YndHQVVNeGNoclMyTmNkckJNRG1CUHpOZFFTcnFFTkUzbEVOU2FlRVNTNjlTNllzYVZ2Sk80NVY5cHZTMjhCWXFuTXFRYkQ0Y3IxYnI4c3Q?oc=5",
-   "date": "Sat, 26 Dec 2026 01:03:42 GMT",
-   "vu_le": "2026-12-26T01:10:40.185418+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
-   "date": "Fri, 25 Dec 2026 23:21:53 GMT",
-   "vu_le": "2026-12-26T01:00:46.988405+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Invesco Global Real Estate Income Fund Q3 2026 Commentary (ASRAX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYXVoQU9RWnNBWWtwTGNFaHZISmdHYW0yUnRXYTFTUEtwQXU2eGdmOEtxQjA3MWV2OF9LNUF1WUxXMXdyVzdPUFR0WnUwS1hCQ0U3RXdGZGtnTEpVd3lxMnNaMy1JbEczQmJpMFNjZ3ZjbU0xOFVBN3RfanlsUlZITERJRi0tLVhkMTJQYUhtNVFIeENTb1hOUk9PaFZuZlh0X3ZTamNWVDhibVFNTVQtRzNkeFY5VzZj?oc=5",
-   "date": "Fri, 25 Dec 2026 03:45:00 GMT",
-   "vu_le": "2026-12-26T01:00:46.988405+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Colorado's Toby Anene Earns Extra Opportunity to Boost Stock Before 2027 NFL Draft - Sports Illustrated",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb2VDQ3FjNXV1QzhSaHdqd1NWWGNlcEFkN0xmZHVvX1hsZEFUenl2S3oyb01ENVV1bFdWU1RxSmJ0elpESUVmOE10eDJzXzgxQUROSGVya1pMWjV2aWFnRm5NWWNuVFRDOFd3UWdNS0txOTRXbFFpV1BsMHpJVVNEZjJNc203ckdKNUVseGpXWmw0RjUxc3FpaHBtcHI2WWxqWVVhdWxRMkRCNTdwbHR5dFNWTDFVMVRoZVQwQXdsRFF4NFJWam5rSmJ4SUc?oc=5",
-   "date": "Fri, 25 Dec 2026 18:30:00 GMT",
-   "vu_le": "2026-12-26T01:00:46.988405+00:00"
   }
  ],
  "erreurs": []
