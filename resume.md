@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46419.82 EUR, jour -0.41 %, mois -15.73 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46353.53 EUR, jour -0.55 %, mois -15.85 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street Stocks Rise as Investors Anticipate Year End Rally - BeritaJejaring.co.id
+- [Marchés mondiaux] Wall Street Analysts Raise 2027 Targets for AI Stocks - Limapagi
 - [Anthropic] Anthropic Stock Has Surged Since Its IPO, but Key Risks Loom in 2027 - Benzinga
 - [Pays émergents] CORPWATCH: VTB may buy BCS, Russia's largest broker by revenue, as owners seek buyer - IntelliNews
 - [Défense, énergie, matières premières] Is COPT Defense Properties (CDP) Reasonably Priced On Cash Flow? - Yahoo Finance
@@ -456,5 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access - Forbes Middle East
 - [Rachats et fusions] Adtech Consolidation: AppLovin's $1.5 Billion Bid for Criteo - MarkHub24
 - [Pays émergents] India data centre growth hinges on compute demand, expansion beyond hubs and infrastructure resilience: CB - The Economic Times
-- [Défense, énergie, matières premières] Forget the Charts: These 3 Drone Stocks Are Quietly Growing by Double Digits - MarketBeat
-- [Défense, énergie, matières premières] Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha

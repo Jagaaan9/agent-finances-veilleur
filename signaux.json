@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T18:40:41.656019+00:00",
+ "mis_a_jour": "2026-12-26T18:50:38.620764+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46419.82,
+   "prix": 46353.53,
    "devise": "EUR",
-   "jour_pct": -0.41,
-   "mois_pct": -15.73,
-   "volume": 51.74697793,
+   "jour_pct": -0.55,
+   "mois_pct": -15.85,
+   "volume": 51.81023506,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Stocks Rise as Investors Anticipate Year End Rally - BeritaJejaring.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PRml5S1BHV0E3ZWRfN0JXbHluWjRnS2xyRmJ3dzNoWXQxeGsybXdEWmFMX1NTak9vNnBiVDE3Mm81Yy04WWQxLWpBQndXWmpqLTU0TVFROVdtaGo1b0NXMVBaOHV6eGxhX2hzZ2xra1NEN0k?oc=5",
+   "date": "Fri, 25 Dec 2026 22:25:00 GMT",
+   "vu_le": "2026-12-26T18:50:38.620764+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Analysts Raise 2027 Targets for AI Stocks - Limapagi",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80U2NHSWlWdXl2NUZ5WWhxR2R6SUo3M1VvYlJLSGdIaTB2bzNKelBiT2tXUFQ5V2w2ZXdrMzhuOUhMSWlOQmpYSHRyZm9BeUFGelZTYzFkbU5sZEFwb1I1d19qb3FVOGNyTnNPbQ?oc=5",
+   "date": "Sat, 26 Dec 2026 09:18:46 GMT",
+   "vu_le": "2026-12-26T18:50:38.620764+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Has Surged Since Its IPO, but Key Risks Loom in 2027 - Benzinga",
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUlVLTTdCVEFWQUJKYkVieFd2LUVwaGg1TEJWMG8waXl0Q0lPSkx2bEJ5QVllR1EyWTA3OGRvZ1JaT0Y4QjJOYk8xdEJfTnJPekkwYlRXX2s4cGhDaTZfY2ppbVY4RmJPeXB2RWJrQXRjQ0pFSTJ6NVRscDF4VWVJc3daa1NXbnVDRmJGN2laakRDMGVMTXJiZWVFSFZLMUU2YUZ5dmlSUkdxOHU0UnlrbzVTUU5KVkt2MU83YWZRQzY3dw?oc=5",
@@ -6411,20 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHE4U1NnY2c4YjZTY2hMVWZqWVY3M0VHbkRnVmpNVmZYZmdGNjRrckFxY0JvN2N0NzlkWE93U3luLVVTUjhveDR2YmltYjc4cjNQQWhXd1gwX2VJRnBaMFN1aHcxNmFfSklQS3h4Q3BjUmNqbDZfOFpjanNFYXVMeGJJVS0zV3dZWk1xeTJxdmRuOGkwOGJlbDVVbGsydlhrVUlhRFRzajB4ZjBob0FvNHZiajFvQ2pkb1ppZEtR?oc=5",
    "date": "Sat, 26 Dec 2026 02:24:40 GMT",
    "vu_le": "2026-12-26T05:10:37.965828+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "ZEC Surges 15% to Lead Crypto as Santa Rally Sparks Short Squeeze; Anthropic Tops $160 to Hit Record High - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVWFHbWZoM2ZnU3RNYnpqTzhheFNiYUFBa19kMUowZm5ZRGt1ZHlBcFVWamktWkVscFk3YzdCb04zS3hVVHVjMEZUUU84cnZ6VmFTRnFrMGVHaUFCNFdUb3lzN1ZDNkxWMlRXZDh2U3pqa0xMVGpHWkpZNnVHdFZ1U0hlYlcwdml3OEhXT2c4UHZpLXlVWjBsUzBtR1hKZk5FY0J0NkZJcndZZ3cwSE54dTdIdDhYNzZOR21nQUJDYndQVl9wNnQtaGpn?oc=5",
-   "date": "Fri, 25 Dec 2026 08:31:11 GMT",
-   "vu_le": "2026-12-26T05:00:39.657582+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Ant Group's DreamTamer Lifts Action-Conditioned World Model Recall From 72.7% to 90.6% on RoboArena - AI Weekly",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTjUxNWVlNG56NDE0aWdIbG40cy1FYzFSazRtRm80cnliWS0xV3JmVVNuTndQZ0c0WE1KV1I3MlFpVHVYOGxEZU5kSWVNbVZVOUItbjBYZ1RpR05HaWlRTWpqNzluZ2JOSzFib3pJZGVuUTFKZWVhTno2cUJidmdxZlpIN3BKSU9IemZRbWNJTDJqRng3NjFOZ3A4MGZUY2R3enIyYjcwNA?oc=5",
-   "date": "Fri, 25 Dec 2026 06:29:03 GMT",
-   "vu_le": "2026-12-26T05:00:39.657582+00:00"
   }
  ],
  "erreurs": []
