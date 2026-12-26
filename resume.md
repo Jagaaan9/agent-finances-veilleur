@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46126.56 EUR, jour -1.04 %, mois -16.26 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46341.12 EUR, jour -0.58 %, mois -15.87 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Défense, énergie, matières premières] AI Hacking Sparks Analog Revival as Printer Stocks Surge 138% - 조선일보
+- [Crypto] Beyond Bitcoin: Why Wall Street Is Warming to Hyperliquid's HYPE in the Crypto Winter - Benzinga
+- [Crypto] Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk? - 24/7 Wall St.
 - [Banques centrales et taux] Donald Trump estime que les taux d'intérêt élevés de la Réserve fédérale constituent un problème plus grave pour l'économie américaine que la concurrence chinoise - Business AM
 - [Crypto] Bitcoin Above $45,000? Manifold Traders Say 92% as Quantum Scare Fades - shattered.io
 - [Intelligence artificielle] Should You Forget Micron and Buy This Other AI Memory Stock Instead? - Yahoo Finance
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Catalyst Watch: Santa Claus rally hopes, Tesla deliveries, and M&A votes (SPY) - Seeking Alpha
 - [Marchés mondiaux] Nasdaq, S&P 500 Futures Pause After Record AI-Driven Rally: AMD, META, BABA, GME, HOOD, GRAB, VKTX Stocks In Focus - Stocktwits
 - [Chine et Asie] Myanmar's military-backed leader to visit China ahead of peace conference - Reuters
-- [Chine et Asie] A $1.5 Billion Hedge Fund’s Stock Portfolio Is 51% in 3 Stocks. Alibaba Is Down 21% Since Sept. 30 - TIKR.com
-- [Banques centrales et taux] Immobilier : Villeneuve-Tolosane affiche des prix inférieurs de 23,2 % à la moyenne départementale - Le Revenu
-- [Chine et Asie] U.S., China Extend Trade Truce for 6 Months. What It Means for Stocks. - Barron's

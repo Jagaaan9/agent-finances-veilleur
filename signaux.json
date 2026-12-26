@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T18:00:40.748897+00:00",
+ "mis_a_jour": "2026-12-26T18:10:41.093743+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46126.56,
+   "prix": 46341.12,
    "devise": "EUR",
-   "jour_pct": -1.04,
-   "mois_pct": -16.26,
-   "volume": 47.69655362,
-   "volume_relatif": 0.26,
+   "jour_pct": -0.58,
+   "mois_pct": -15.87,
+   "volume": 51.11539054,
+   "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "AI Hacking Sparks Analog Revival as Printer Stocks Surge 138% - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaU5GYXNidmZFY3A3cXdBZEZ1LWQ1eHNDU0tIU281bTdNQ2hGUVdhUHpDNEJMdmFTQWZGbmU0SE42dnhKQURKUmZXeUlZNGZveWc1a0xUTkVjTnd6WG9sQ1ZIVE5tbU1FbzhnM0lLc0RHd1JkemltY2wwUy1xTmJTLUctQlB5MEtZ?oc=5",
+   "date": "Fri, 25 Dec 2026 22:20:12 GMT",
+   "vu_le": "2026-12-26T18:10:41.093743+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Beyond Bitcoin: Why Wall Street Is Warming to Hyperliquid's HYPE in the Crypto Winter - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeVctVTQtWG9MeWNfM1FlR2hOVF91NkpWa213dmtZR3lXYkxXVlA4QldkUGRHWHRUeWoySHJIYUxCbFdncVdrSndrYW9tTWdrR2dCdUQzdF9CQ3NDdmMzZUdXYjRVdkgwSUhkWGtfbXZHdTdmdEEwRGZJYW9zcDlKMDA1V0hneUk1ajU0ODlKMEFiSTRNd1pfSzlaTnNmS0FxQzZpRGR5eXFoc2dEalFMeGNKSkdIamNvazhncGNzX2N1NTkyRGc1UjVn?oc=5",
+   "date": "Sat, 26 Dec 2026 16:31:52 GMT",
+   "vu_le": "2026-12-26T18:10:41.093743+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWdfLWZBdHg5Ymc1N2RzYVhFQ0hneHB3UEtSUEptSlh3eXZOeC14OERScE1SRW5EOUd0V0lBRDFDMUgxYUpCNXVuOXMtQmJrTGdmNDhwRWQzaUVRckdpYUdkQWxNMUJKUE9wM2sxMTlZNWstbThTdmw1a25mUjF5NjZ3cGNNZFg3TVZ5ZlZfSjdWR1NzREoyRTVLWldXVDFib2FkQ0N2MXYzX1lULXdLdUVFakZfYXE5NTVEWHc4YThDdw?oc=5",
+   "date": "Sat, 26 Dec 2026 18:07:00 GMT",
+   "vu_le": "2026-12-26T18:10:41.093743+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Donald Trump estime que les taux d'intérêt élevés de la Réserve fédérale constituent un problème plus grave pour l'économie américaine que la concurrence chinoise - Business AM",
    "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPX3hDU3VlTDdfYUZvSjVpOU8wRlNDX3Jvd1FGLXd4OGo3YjRSankxTnMxY3dGRHpFak9qUS1QVDBjUXVNN2FCQXVpOFFCT2hma3U2YTk0LWR4MVVOSlozcmt4ZkoxMFROdWR1ZGhPdU92dlhJNmxPR3FDcXBVRUNDTDA1Y183SVdfbHJsYmRNanE5NzlqLVNad21nOHM0UFpNblVYWm42eTk0bk92S0xaczFPd2RNSmRHNnNCcVE0QnNseUVPbGtjZGRUN3J0ZWFybVFrS29hWFlQYkJQMjJSOUhCY3M0V3FpanpycVhleHB6TzJtdGN6eFNaTlF4eUgxUXJCaW1ZMjdyT0pDeVliZFplQ1U?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNkMyRUZEaW8yeHc0Nm1jcVlSNmdFWVhOSWtFUGpJZVFSM3M5cWR5MU54b1pVTW44cFExbk9FYVBiRzFHb2tpekx5NVBGSXdaaWcyWDZ4cEhibXQ4N2VDRTZYWHdhMHI2NEI3TTFCQUVmVHVrWkFBMGxSdUFnb1NVM2RXay1Zci1ZV0hjUDVtcURtNWxTc3FMdzZDdGNtM0VfN2xDM0FLSk5oakZTbmJnZFFOeDd6LVdKZjNSbEJiU0hXUUtXeEZDc25WbzN5VUJUcU5xWXVBSDRzR1B2VnlfRzFWTE9hbndzdkVmNTItazBiRHBHMjFoQW85bWJrQ0J60gGGAkFVX3lxTE1rVHBaMk0yclB1NUthRENxTlQ2Qmc1QmdsaTY2Yjl3YmdHNnR4QXR0OUp6WW91REMyT1puSUgwLWlkdkdvTzRybzl2d3pCNmlZTGY3VTFlX1NhYlB1bEdxcFpXZURZNnpCR0RHdnY0VWV3Q000d0hySU9yZXhHSTdaZUl2MHFjUFp3Uk1BNVBUNE1yQ1pIR1UtQ1FKTHc4Z3JUYVh3clF1REYxWVFMZWNZZVIxdlRaLUtuY25uRlJOYzViR3lWbGR2Qk1XdUdvbVl4dTJJalR1NV8taXQzQVkyMTY4czRmWGNoQ1doWWxFdzRoc3Z2VExCWGtGMzFvQk9va1pqYWc?oc=5",
    "date": "Sat, 26 Dec 2026 04:47:55 GMT",
    "vu_le": "2026-12-26T04:50:39.680177+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 25, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZHVsaS1hRmJ2VG92NmlwSmo1bG5ydGgxTDFJRURJV193eVBEWGR4X1ZPWFVEajd6VUotMzVkR0NnNmk2c3ZseXgxT0RyOWZmWlppb1NlUU9EYm1mLV9ZNGh4VlZkMm5neDE0dnNUcEZBNEM1eG1CRFlBZ2ZCRl9oako3a3ltc3lUcDY1R2VONUtsR0dLdmNieFVhTTBMa05VMmx5M2tWb2hvWkRLZm13?oc=5",
-   "date": "Sat, 26 Dec 2026 03:03:56 GMT",
-   "vu_le": "2026-12-26T04:50:39.680177+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HdVd0R0t0V0RGYTlyckZNMUo5OEpPUm5odVAyOGNUTHZGN1hsSW8tdWMwMUtoYU9DUTlDWlg1NnlRNDUzWDJUajlsanA0SktnNWxfMlN0a19fVF94UzBTUmI3SGludDY0Y0ZfUEFhczZPcTJXcTN0UWFkajk?oc=5",
-   "date": "Fri, 25 Dec 2026 15:42:01 GMT",
-   "vu_le": "2026-12-26T04:40:40.198697+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeXNwYXdMSDg1SjNUY1Z0b3dQRkc2RnQzamtEYjRHYWFNNXBydkM5RjRMVUFRY0t4SWZmeXBQVzU4RGE3YWNqR1ZDRUFUX0QtMHFBOU13dG95VDNma3hlXzNjX0t6bUh0TjlybEdFTURDekpuRmNnM0NpMUtKSEJIcUh6b3JjNnp6cGFVZWp4bERiTEwyLUtfYktYcTA2NzJfYXZRTHJUam5UV1hoa2s4RUNfQVlGUy1JVDZ4R01jbXNuSDZ6aGt5NWNRWW1uWlgyRi1Z?oc=5",
-   "date": "Fri, 25 Dec 2026 14:30:19 GMT",
-   "vu_le": "2026-12-26T04:40:40.198697+00:00"
   }
  ],
  "erreurs": []
