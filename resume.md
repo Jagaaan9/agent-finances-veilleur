@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46689.1 EUR, jour 1.46 %, mois -14.3 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46610.95 EUR, jour 1.29 %, mois -15.38 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - AOL.co.uk
+- [Rachats et fusions] AI video startup Lumina to go public in $500M SPAC merger - Dealroom
+- [Pays émergents] Top ETF Losers: ETFs posting the largest losses today - Yahoo Finance
+- [Crypto] Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’ - Forbes
 - [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
 - [Chine et Asie] Japanese Stocks Fall As Tech, AI Stocks Weigh on Investor Sentiment Amid Reports Trump May Sign Legislation to Curb AI Chip Sales to China - www.marketscreener.com
 - [Chine et Asie] China Petroleum & Chemical Corporation (0386.HK) stock price, news, quote and history - Yahoo Finance Australia
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Top 5 AI Stocks To Buy In India December 2026 - Samco
 - [Anthropic] Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Barchart.com
 - [Bourse de Paris et Europe] GTA 6 : la vérité sur les 5 nouveaux chapitres - Le Revenu
-- [Bourse de Paris et Europe] Cyberattaque : le ministère de l’Intérieur visé par deux piratages informatiques - Le Revenu
-- [Chine et Asie] NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Singapore
-- [Introductions en bourse] CY2026: Performance of Healthcare IPOs in India - The Financial World
-- [Introductions en bourse] Ujin Pharma Shares Soar 9% on Stock Market Debut - Rediff Money

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T23:50:38.185020+00:00",
+ "mis_a_jour": "2026-12-26T00:00:39.861612+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46689.1,
+   "prix": 46610.95,
    "devise": "EUR",
-   "jour_pct": 1.46,
-   "mois_pct": -14.3,
-   "volume": 148.11030933,
+   "jour_pct": 1.29,
+   "mois_pct": -15.38,
+   "volume": 148.11572162,
    "volume_relatif": 0.7,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027? - AOL.co.uk",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1faXgwa3h5QVl0cS1fc3NIeFRuWlJvV1VpVzVkNTFwSnp1R3Q4LWN4UlVkTW9KTGtLcEpYVWJjTVlOYWtJY3lnYkR2REdHSURLTE40MUJXT1RZRDlNOHNVcXNRTUJLbk1TLXVaUXBJaWFHTmpyMlBvNk85eUtQd28?oc=5",
+   "date": "Fri, 25 Dec 2026 15:42:01 GMT",
+   "vu_le": "2026-12-26T00:00:39.861612+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "AI video startup Lumina to go public in $500M SPAC merger - Dealroom",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU0Jxek5OaE41WGlidDFaSzFFNDR6MGV0cmFhZXVncU1SWmY4SkFHTWYtX19nTVZIeU9PRlN1V1RNUTV5WEhpLUxTcXRlb0NObEFwcXNXYlZ3LWVFaG5mZmpGcTNXVlVkbExvUEh5b3g1eVd3Snc0Z3VJSmloV3dMemt0M3RDdTVsS1Q1Q1Rjbkxrc0Nr?oc=5",
+   "date": "Fri, 25 Dec 2026 23:59:56 GMT",
+   "vu_le": "2026-12-26T00:00:39.861612+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top ETF Losers: ETFs posting the largest losses today - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xUFFpNkltaHIxQ2VjNVlla3FzM3F0aXU4Q2J5YlBKc0ZxY1B5dXVlRW9fRDVrTHBvSDBjazFOejJQbnB0TloxRkF2alIzOW9lX25Na3NpM3RQdw?oc=5",
+   "date": "Fri, 25 Dec 2026 02:53:24 GMT",
+   "vu_le": "2026-12-26T00:00:39.861612+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’ - Forbes",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUk9hVjFocW9UbkNLTU1yVFBMVk5LQmdlNV81QWlfQTF1ZVBFejJxZkhkRzVjUUNDUGJWQjJXUVZUNlVmQi1ZZVhCLWN3RG1WbUEzMUNuenlvOWY5WEFkTGxud2d3eThKaDdRekxPem5yLTk1TUZacjZLdDR4WVRUNEdhYVdNTnFuMHdibThBMEFrMEJVMERVck9hRWhXM0IzT19ONnJ4eFhIUXluc0tFV0NhQzc3SXpZYXVSaHVHYTA5b2h6VXdIV1JzVnZnTmtOQ3E1Yi1tZTNEY2FV?oc=5",
+   "date": "Fri, 25 Dec 2026 20:07:43 GMT",
+   "vu_le": "2026-12-26T00:00:39.861612+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWlfMVhvSFN4WVRTVUhhYlNFLTU3R1RPXzdXRFNLVFpzTGRUTnRBcVJ4Y3pmS3Z4SGhOc0dVbHBRZDk1MElRT0l2V0RraEw0RUxNaGI3aWJDQWRDOV9qRm1oR3dPVVY1MUlhSF9TWDZMbmNDOGxja3YyME9Xd2RwcExSazJkSF9GRldqT1ZvdE9ETVdjN3Zv?oc=5",
    "date": "Fri, 25 Dec 2026 11:37:15 GMT",
    "vu_le": "2026-12-25T12:00:40.053115+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Rocket Lab stock slides 5.3% after $1.94B ATM offering dilutes shares - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUUlGRjFUVHJDV0lSdldwc1BBYUlnVVpFRzJXSlByZ192RjFkWjZoLS1aOWZkNE9HS3VkWWVfNkpXZkt4T0RoNkVHRm1tcmtLVEh1VzFUYk15TkRlVkl2a1A2TjRnc1p2b2R4Mm92X3lBT2E0ZUtSSXBRU0psNTZHZ1ZEdEdYMHlEWXloM3hfcWIxSWpFSEFBaXpEMXVUUDhMUFRuMEJzbGNOVUhPbjc0UHJRMDVPQVcybkpwcnR3?oc=5",
-   "date": "Fri, 25 Dec 2026 00:55:26 GMT",
-   "vu_le": "2026-12-25T12:00:40.053115+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Chinese shares end day lower with defensive high-dividend stocks leading gains - 巴士的報",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNanFfTmptTU5wbWRmb2ctaTh0bzNVUzBGM3lQRXlNQjJ5cGlpTU5HQVRZSTlTYXF0UjhUXy1XQVpZYVl0MDFnYzc1VWthdWR1RGE3VFM3Z251b0hLU1VsTG8xajJpdER1U2FpQWluaERSeHFKQkF1cFhCQkVXbEFXTW0zSkU1ak5vU1lKbkZrbmttY201cXJCeUVrb0x5WGlmU2xxYWhLYl9KWHBNYmxsOHRzMFlxOGxSU1BqalBBUTAxYVNEdk84bEVn?oc=5",
-   "date": "Fri, 25 Dec 2026 11:28:00 GMT",
-   "vu_le": "2026-12-25T12:00:40.053115+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Shares advance on US-China trade truce extension and oil prices fall - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObHRGTno1SFFPc2JGbGYzYU4wYzVDZEhlQ2RRZWU0OTI3QkpJdDZ5TEtJOHJkVDVJTmZzOFc0VGVULWQwVWtZampWdmI3dkdjLThtc3o3UUNGRmtXdmhHZ1NheF9RTHVVRHBRUUlTWHc0U2x2N0piRXE1ZnFSRlJYNVAtRF90eko4LW5JZUprNXAyS2hQaXl1bE9UdTZ5T1Q3NXRmMVNILUtBa1lWQ0NLSEE4T051Y0lWUi1nU2xYMlRIWGtoZnhQVElpUkotQjJCNjBHRTRfWmN3al9lSFlqR3pUZmxvbjlUR2c?oc=5",
-   "date": "Thu, 24 Dec 2026 12:10:39 GMT",
-   "vu_le": "2026-12-25T11:50:40.434652+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "StarGlory Holdings Co., Ltd. Market Cap – HKEX:8213 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14ekRQbFc1SERmUGtuaFNtTXlGQnhDbENKWDJIbl81a0V5NzV5SDF2X0Nyd2QyaHVxN20yV2tDa0xWcHRGYlRkVTJ1ek9wa0NsM1k4NTZvYXRZRC1fR3VaaU9MMzdVbW9SZzV6Z0M2aTRJX0NyNEVN?oc=5",
-   "date": "Thu, 24 Dec 2026 15:42:02 GMT",
-   "vu_le": "2026-12-25T11:50:40.434652+00:00"
   }
  ],
  "erreurs": []
