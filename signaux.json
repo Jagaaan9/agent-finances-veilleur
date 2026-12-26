@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T06:00:40.741885+00:00",
+ "mis_a_jour": "2026-12-26T06:10:40.028514+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45775.8,
+   "prix": 45752.93,
    "devise": "EUR",
-   "jour_pct": -1.79,
-   "mois_pct": -16.9,
-   "volume": 27.19947208,
+   "jour_pct": -1.84,
+   "mois_pct": -16.94,
+   "volume": 27.38216503,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -3626,6 +3626,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "AIRBUS Cours Action AIR, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84SlphRllEQkxmMkZGLUlPN01neURBczhoN29RNzBuTDhjVHNzT2N0bTlVUlRsdjJmT213R0RnTks4X3Z0dlNEcVh1VXNxZ0hiWnc?oc=5",
+   "date": "Sat, 26 Dec 2026 00:00:51 GMT",
+   "vu_le": "2026-12-26T06:10:40.028514+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 26, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2RhY1V3cmNsUHUyWkpiRWJMM3ZqMjhXNDhuMzJGS1FMbU5TdjlXRzRvenpMRlZSUE9YR1ZvMHphN2RfUU5QYlMzUmdqTi05RDZrWjdEeUpSZnJ5eDVGeFRSWlNmbUc0bGdqM0gySnIwQW5fUm1ZRGJkUHVFN3BCY1g4NkFfcWlUTUpnQjBDZWdwZjd0N1pnTFlCMTR4VEhLQ0lzMEtnZ2RLdGNhaVE?oc=5",
+   "date": "Sat, 26 Dec 2026 06:06:22 GMT",
+   "vu_le": "2026-12-26T06:10:40.028514+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "DRDO conducts successful deep-dive trials of underwater autopilot vehicle HEAUV in Arabian Sea - The Economic Times",
@@ -6410,20 +6424,6 @@
    "titre": "Own Amazon For Anthropic? Its Stock Has Paid Little - Trefis",
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS0JuWV9paTJvU19WVU4ySEJOSWdNOW94ajhPeTh1TFdJbkgwbWVEdktPOUw0UDF5aFYwdVRGUVZySFVRNDVQeEJoQXR4dVU1a1BwX2dhQWU3MEtSSnFMUG9jZ3F3b0ZpWUxYTGloUVU0R3hXbm5rX25zV2ltVGpXQlRYSXZTcUJtLXNpaW9ST04zSnM5TVJ3TmhUWmNaRlE5cVcxN09KOTlrUXpMUmdKRA?oc=5",
    "date": "Thu, 24 Dec 2026 17:34:28 GMT",
-   "vu_le": "2026-12-25T15:40:38.065139+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris en hausse, pour une séance écourtée - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdG5jQXM0a1BZSU5uY1c5Vm8tSnJkMUJ5RVFsTFRLRFJTblhtWnJiVE41QVdRLTUzaDZWSGR0YUZEYWhfMFVsRDRadm1jdmZyY09LRGxqbWxEa2UxX3dNdUdQazhWRDBNenRrZnAzUmYzMEFLem81RlJrUjBHcEhNNlVidlZURGlDZWVHSDMzeXRnMkRmZ2FXRUVablJ6VE9ETGpmUjA2SWJNeXJ4QjlGWnQ1WmFSNGwzcW9vTS1NVWFib0xEbTlib0ZvSFVpNTNDLUNsYVZzRmViZXlRLUlZYzM4bjRtdU1QSVZfckQyVlI?oc=5",
-   "date": "Thu, 24 Dec 2026 22:35:00 GMT",
-   "vu_le": "2026-12-25T15:40:38.065139+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Puces IA : Trump promet de signer le texte durcissant les restrictions contre la Chine - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVlEtVEFqYmtqNmI5elRJWFZ1OS1lVkZzWF9rdHNpa3lvbzl1UlBkbXBYaVFPNkR5UmN2VTRadVFvcm12U2JUb0VvQjFaOUhkcmlIQ2VDQ2dvZ2xrVDFCMlBEd3hXeFppZ0NNNEFLNjRMY0NtR0U4M29aVUxkbV9Ca3pzMERvTmR2VXpQMnY0SVcyT1NXTWNrNm5OX2xPWnVfbUtob0g4M1JvMDBPU0R5T2JiT1BTZmx1eTRubFJFc3R4NFVHbVc0cGJoOFNnUTlvVklz?oc=5",
-   "date": "Fri, 25 Dec 2026 15:15:00 GMT",
    "vu_le": "2026-12-25T15:40:38.065139+00:00"
   }
  ],
