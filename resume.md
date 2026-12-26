@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46049.04 EUR, jour -1.21 %, mois -16.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45970.49 EUR, jour -1.37 %, mois -16.55 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,16 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail
+- [Anthropic] Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - AOL.co.uk
+- [Chine et Asie] Skyrocketing bride prices in China deepen marriage woes for men - The Economic Times
+- [Chine et Asie] China's cheap lab diamonds and fading demand squeeze the global diamond industry - AsiaOne.com
+- [Chine et Asie] Chinese astronaut breaks his country's record for one space trip, with months to go - 3News
+- [Chine et Asie] Haidilao rewards nearly 10,000 employees with almost S$19 million in gold - 联合早报
+- [Intelligence artificielle] Congress Clears AI Chip Curbs Barring Top Processors From Chinese Military Firms - The Defense Post
+- [Défense, énergie, matières premières] Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did. - The Motley Fool
+- [Crypto] SOL price on Dec 26, 2026 at 8am EST Crypto Prediction Market - Robinhood
+- [Crypto] Are Bitcoin & Ethereum Preparing For Another Crash? - CryptoRank
 - [Bourse de Paris et Europe] Bourse : le bilan de la semaine de Noël, CAC 40 +2,79 % et record pour Anthropic - EduBourse
 - [Chine et Asie] Skyrocketing bride prices in China deepen marriage woes for men - The Economic Times
 - [Intelligence artificielle] Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027. - The Motley Fool
@@ -448,13 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
 - [Marchés mondiaux] Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15. - Nasdaq
 - [Crypto] World Liberty Financial: $366M Traced to Trump Wallets - shattered.io
-- [Marchés mondiaux] SPY, QQQ Rebound As AI Selloff Hits South Korea Despite Government Support: What Investors Are Watching - Stocktwits
-- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
-- [Banques centrales et taux] Fed : Le marché parie à 85 % sur une nouvelle hausse des taux en janvier - Cointribune
-- [Chine et Asie] Asian stocks rise as calm returns after CoreWeave shock; Indonesia faces market downgrade - DD News
-- [Chine et Asie] China ships 50K humanoid robots, but nearly 30 makers have closed - Dealroom
-- [Chine et Asie] Activist launched a campaign after her friend was jailed in China. Then the online sexual harassment started - Yahoo News Singapore
-- [Petites valeurs en croissance] Will Long Term Growth Guidance Change FTAI Aviation (FTAI) Stock Narrative - Simply Wall St
-- [Banques centrales et taux] Immobilier à Frouzins : prix, loyers et tendances en décembre 2026 - Le Revenu
-- [Banques centrales et taux] Cyberattaque au Japon : 11 000 comptes bancaires potentiellement exposés - Le Revenu
-- [Pays émergents] Calamos Global Dynamic Income Fund Q3 2026 Commentary (CHW) - Seeking Alpha
