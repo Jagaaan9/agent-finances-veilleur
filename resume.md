@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46151.59 EUR, jour -0.99 %, mois -16.22 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46120.92 EUR, jour -1.05 %, mois -16.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right - TIKR.com
 - [Anthropic] 19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - 24/7 Wall St.
 - [Anthropic] Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak - Yahoo Finance
 - [Intelligence artificielle] What's in the AI chip bill Trump plans to sign: 5 key changes for China exports, Nvidia and your portfolio - moneywise.com
@@ -457,4 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Options Monk Morning Brief｜China reiterates liquidity support; chip-export tensions persist; Christmas market closure - Moomoo
 - [Intelligence artificielle] ‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA - Yahoo Finance
 - [Intelligence artificielle] Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - AOL.com
-- [Petites valeurs en croissance] Leonardo (BIT:LDO) Adds Sixth Coastal Minehunter To Italian Navy Order - Simply Wall St

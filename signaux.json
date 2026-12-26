@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T15:30:48.329196+00:00",
+ "mis_a_jour": "2026-12-26T15:40:39.961124+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46151.59,
+   "prix": 46120.92,
    "devise": "EUR",
-   "jour_pct": -0.99,
-   "mois_pct": -16.22,
-   "volume": 44.42028365,
+   "jour_pct": -1.05,
+   "mois_pct": -16.27,
+   "volume": 44.68629266,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbFhRUFFPaEwyQzNQX1FXbmt1Z0R6d1JlN1ZfY0tFWF9laUtpQ2stVF9yLWFWc0VSbXNhU1duSzBwWldnMlBiY3ZFUGJ2MEdNbVk1X2lKRnJjVE1MaGtMMGRGdWd3N01ycVZuYmMtUWNWWS1yWHA1eTNSUjBkS3dMNUhENV90cnk5VjZaMmhzcE1tWXlXR2RuTTRBbzJjMXVqYVhCUmhiZlI5eGdoemkybGJKUzRxc1JWbXNDMW0xZmlPNEZEcG0yaXBpWnYxQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 14:26:15 GMT",
+   "vu_le": "2026-12-26T15:40:39.961124+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVTFsZDlsUWMwZ1F1dno0R05rRDNISm16WkJVYWxDWldvdjd2TW1PeE1Vd2FxcVVRVU1tbTVpOWZrcy1icWhrNXhBUGF6S0tsSXVZMEk4c3lXOGl0YU5ZVnFyTFZZLWhub0NFbnFXa0MxcTJQMWxMdTl4MnJGSFFseXdVZGx5aURFNVBNWm8xWnFITkhiX2JGMXB3N0NCR0U?oc=5",
@@ -6417,13 +6424,6 @@
    "titre": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbjBtSzZrcm43ZzY2SzFGMm90TlZOSUw2TjVjZWdxckZYVmhaQW1EejhyZGs0Z0NwWERKb0paNzRUdUJwekpkTEo1eFJOU1JYWkRScE1lbE45bmhtOXgzVHp1WGNTVEc0WWNhTkNGMmFmQm93YV9BenJsLXZCMW9ESEpOZ0tsSm5YaGxLMGZsUFpkSW5KeDIw?oc=5",
    "date": "Fri, 25 Dec 2026 18:00:04 GMT",
-   "vu_le": "2026-12-26T00:20:47.544036+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Palantir falls 4.6% as Anthropic IPO and rate hike bets rattle tech - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWjMwSFRVdVZwTk5FV1RUZXdDRkk3M3hYaHpZLUx2aTloZ2IxYjljQTh0MmlfMzZkdVF6ZU5adXdwelBGNDVnbU1mUDZtdVFVN3pVSzNjdUJuLV9iMGRGYV8zQ0RIT05SYjQ3RTRnOUdhemk1THEwN0c4NHNYTGdCRUZTekFUZFVhRzlZWTNidGdaSWVCUDA3UFNfSWZSY0tHZ1RTQ3M5ZHl3dGZrdF9XeGxsVmJZQXduQkpN?oc=5",
-   "date": "Fri, 25 Dec 2026 09:25:12 GMT",
    "vu_le": "2026-12-26T00:20:47.544036+00:00"
   }
  ],
