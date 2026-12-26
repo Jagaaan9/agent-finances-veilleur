@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46145.78 EUR, jour -1.0 %, mois -16.23 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46123 EUR, jour -1.05 %, mois -16.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - 24/7 Wall St.
+- [Anthropic] If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy - Yahoo Finance
+- [Anthropic] Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - The Globe and Mail
+- [Crypto] Saturn price today, STRN to USD live price, marketcap and chart - CoinMarketCap
 - [Marchés mondiaux] The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990 - 24/7 Wall St.
 - [Petites valeurs en croissance] Fiserv (FISV), What Is Behind The Fresh Attention? - Simply Wall St
 - [Petites valeurs en croissance] Cohort (AIM:CHRT) Stock Still Looks Undervalued As Its 141% Run Continues - Simply Wall St
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] A Historic Deal Between Apple and Amazon to Boost Satellite Services on the iPhone - آي-فون إسلام
 - [Pays émergents] Rs 11,400 crore in 3 years! How India's IPO boom minted a billion dollar fortune for investment bankers - The Economic Times
 - [Crypto] Crypto in Your Employer Retirement Plan? Ask These Questions First - Yahoo Finance
-- [Anthropic] Where Will Anthropic Stock Be in 5 Years? - The Motley Fool
-- [Anthropic (FR)] E.T. et King Kong occuperont les après-midi de vacances sur France 2 - Mediaterranee
-- [Petites valeurs en croissance] Fervo Energy (FRVO) Stock Looks Overvalued On Its 81% Monthly Run - Simply Wall St
-- [Petites valeurs en croissance] Fabrinet (FN) Stock Still Looks Below Fair Value On Its 194% Run - Simply Wall St

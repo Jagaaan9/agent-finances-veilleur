@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T14:20:39.140115+00:00",
+ "mis_a_jour": "2026-12-26T14:27:27.712366+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46145.78,
+   "prix": 46123,
    "devise": "EUR",
-   "jour_pct": -1.0,
-   "mois_pct": -16.23,
-   "volume": 43.63363248,
+   "jour_pct": -1.05,
+   "mois_pct": -16.27,
+   "volume": 43.64184115,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdEptZHcxaXdtdkNHXzJPMnZDaER5MWZvVHAzNU9zdjhpcmc5dFFKeWFBSTZONEo4cmRCNVZ5MFRaSXFWZ0NpVzRfS1J1NWNyNzNrR0tyVjdVZXZnY282eW1xOThEWjhQV1VSdllPbDFTTGl2SHhfdWNFSzNMQngyRVBGT3F4dnFxcFhCUFdVQ1pkMGE0Vk41WGxvWktqNHZoeXBSbUR2d055a3hkUF9FXzBlMzRZbDJ6RTVBYW9MWDNXbnZQMUwwd2k5THpkMGs?oc=5",
+   "date": "Sat, 26 Dec 2026 14:22:00 GMT",
+   "vu_le": "2026-12-26T14:27:27.712366+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZlpWOEpDRkNaeDVIQk1HaFlvN2lfT28tX1UxYUhVckM1d3JhR0FpLTgyZ1lqSFplV3BrWms1b2l0RjA2d2FBeTZma3NOVDlaamVScjBkbFhCcEl0amtjOEwyOHowaFBGNmFCcXFPV1VRYmhrRjV2SXVQa28yMFQ4MG1obDREMU5XWXk0d2hPRDlzRFJGY24wdVRMdw?oc=5",
+   "date": "Sat, 26 Dec 2026 12:50:02 GMT",
+   "vu_le": "2026-12-26T14:27:27.712366+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNazd6ZGJmUms5Vm4wTk8xQ3NxZXFjT0lmZ1lENDV0OUNORmh2R2piZl93VVh2SWhtc0lrMHhZZWwtc01zck00OXhFUURLNkkzOVVuWHdTZEhmY0hHRFVXcnl1Z1lhNmphZzRQZlEtWFBtX3pJV1c1djB6NUhnSFRrdXZmZE03YXd5WTJCbmlLcG5qWXZPZkE3SkowZC1fT1k3bFJCVl9xdzRVajV1TjNDWGFWalp5ZWxtSFM2eFQwNXJQQkctWE1WelZkTzR1Zy1TTElWR1N4MTlPRFA5ckh3MUtmQkRfRm40Y2ZJXzB4T0hDUQ?oc=5",
+   "date": "Fri, 25 Dec 2026 14:33:48 GMT",
+   "vu_le": "2026-12-26T14:27:27.712366+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Saturn price today, STRN to USD live price, marketcap and chart - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96dFdPUndmbXRhMmxNOXRxMThMTFVjVGlNYllYLS1kbGx4Q3Q2RkVsaENSakJObUJMeVFwSVg1eFE0YS1OSlhScE9yWHh0eXBCUUVheHM1MW9jVkwwcVZSQ0xUVFNSdw?oc=5",
+   "date": "Sat, 26 Dec 2026 11:27:43 GMT",
+   "vu_le": "2026-12-26T14:27:27.712366+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990 - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWVITjFtYUF1R1N2V2paNTRzNElaR1NSU1lEQVdBSmtIZkNXMERhRXozNHdQRzRvVWtYbFZiaWgtWTNGQ3ZFbjc0bGZrdFhFM3YwcXQwQksyX3hRVHJaQ3dqUldUTE5MVEo1NFFDMnZrWTVFVC1ZdVUtM0ZZb0lrQVBWVEY3UVlMcHZFUGdIOTFnNW53RDctNHM2NVlzRnU5aDRDbHdCSkkzZ1FnVW03eDJvemoyOTZmbHlwSndPdXJ5NUdwY0JRVWRKSDBLQQ?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3bjVRUzlwTVlIb1ZKSEFqdC0zZC1QQjdwWDR0bXJoTUh5RG5qY05KcUxFUGxrcC15UDR6bTRBRTE4VUlMYkZxUWhFd1NJLTNxY1VLS3NFNmoxbG9KR3l0WXpPMy01dw?oc=5",
    "date": "Fri, 25 Dec 2026 22:22:00 GMT",
    "vu_le": "2026-12-25T23:20:46.311239+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - Forex.com",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUThIMkVHRzcwUXVDY0c5QzhFbzRoRDR6endMZnBiSXY0c19rSWQ2bEkyM1l6MWp0UnFQdXhTb042VVFWMU9aWE1YM0xpUGV2VThsWDVrbDhJQU81WVNVSEd2bkRxeF82MnpzNWR2QTJVMFZTS3NBbDFUcHItdEJ0aF82NV9kYWp5VlZ6WThZcV93TG1seXZpSHBERE42RC1yRWl3YWZTYlJ5N00zUV93WERpUW43MWM?oc=5",
-   "date": "Fri, 25 Dec 2026 09:50:44 GMT",
-   "vu_le": "2026-12-25T23:20:46.311239+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMEhPalhyWktoTGpKSTNXaDdFbUtWTnMwWmlsQzl0WnhpSTFZR016N2N2QzV1YXJ3Z20wYm1oTW56cXpRbk9TMDNVWExmU1ZzR2NLTEpsZXdXNmEzV29TT0V1cGhhRUotbXRwUHRLdG51M3FVT2ExT2xIMnlXcFV1N1RSRlpFSk82d183UW5seE5icnNybDNTeFBOR3pzcDJncS1PUUlnOFg0ZE5FbUpuUkhiNTFjZWRqcXlKdTdSS3pTMVlPTmdFeEo5ZnpXaTBKNVk0SElOR1dqQmhSaF9SdzFweERXWGtjSGZF?oc=5",
-   "date": "Fri, 25 Dec 2026 17:39:38 GMT",
-   "vu_le": "2026-12-25T23:10:38.255331+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le prix de l'or mondial retrouve son vert, les investisseurs restent prudents - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcGc0bkk5anVZODRCd3ZKeFVITEU0eVd3bm9FZ1hhUjlhNlE2MThoSjBobnNTSzhidVlOVHVLNElVazRyODZaV2xkMEVvNEYwcnJlZFdkZlJLLWFIbTNxXzJ5ZkpZQjNuQjRqSWNHZDJNRTNnTVg3bjVWZzBsTVdyQXhIMEcwckZleGlsUEM2cWZncElaY0V1RGw2cnRzdHMtYUxyOHZqcjY?oc=5",
-   "date": "Fri, 25 Dec 2026 09:45:23 GMT",
-   "vu_le": "2026-12-25T23:10:38.255331+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Stock splits calendar for: - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd09keHNmVkctMGJxNkJoNEpfS2Z5OHVSdk9PczAwYnBFak5vSFh4ZWZxR0thTEpndE9sUER3QkVNcF9ScFR2SGdDOHByZUN1SW5FdHlhNEl4ODVuSWdFbzZnNGdmSFRvUVdwNk53RkhEaXpnYjJvTlczcU1yUjBnU0dveERvdkIzazRpeFNpNXdIRmM?oc=5",
-   "date": "Fri, 25 Dec 2026 08:19:15 GMT",
-   "vu_le": "2026-12-25T23:10:38.255331+00:00"
   }
  ],
  "erreurs": []
