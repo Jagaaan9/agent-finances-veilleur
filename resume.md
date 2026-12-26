@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46693.81 EUR, jour 0.18 %, mois -15.23 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46780 EUR, jour 0.36 %, mois -15.08 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Trump s’en prend à nouveau à la Fed et juge ses hausses de taux « ridicules » - Cointribune
+- [Chine et Asie] China Targets Taiwan Chip Industry Through Espionage and Smuggling - Peradaban.id
+- [Intelligence artificielle] Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - The Globe and Mail
+- [Petites valeurs en croissance] Xylem (XYL) Stock Could Be 41% Undervalued On Future Cash Flow - Simply Wall St
+- [Petites valeurs en croissance] UiPath (PATH) Faces Fraud Probe And Soft Guidance, Is The Stock 57% Undervalued? - Simply Wall St
+- [Pays émergents] ScanX - Stock Screener & Market Research Platform Built for India - scanx.trade
 - [Banques centrales et taux] 2027: 4 dirigeants « faucons » de la Fed perdent leur vote au FOMC - Bitcoin News
 - [Marchés mondiaux] US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views - Livemint
 - [Rachats et fusions] Huayou Cobalt Eyes $322M Andrada Mining Takeover - TechnoSports Media Group
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Sensex drops in early trade, Nifty below 25,400 amid negative cues - DD India
 - [Banques centrales et taux] Prévisions EUR/USD du 28 au 31 décembre 2026 : l'euro faible face à l'ultime test de la Fed - Admirals
 - [Chine et Asie] Trump Backs AI Chip Export Curbs as China Stocks Slide - cwibc.co.id
-- [Anthropic] Anthropic stock soars past $2 trillion as its AI agents put each other to work - Investing.com India
-- [Chine et Asie] Chinese stocks face worst weekly decline in two months as Trump threatens tighter AI chip restrictions - Tekedia
-- [Intelligence artificielle] The 3 Best Stocks to Buy Before the New Year - The Globe and Mail
-- [Petites valeurs en croissance] Sensex surges 1,109 points, Nifty closes above 22,700 as IT stocks lead market recovery - DD News
-- [Anthropic (FR)] Forget Anthropic: Broadcom Has More Riding on the METR Audit. Here’s Stephanie Link’s $60 Billion Number - TIKR.com
-- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA

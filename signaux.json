@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T01:23:10.221875+00:00",
+ "mis_a_jour": "2026-12-26T01:30:40.825880+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46693.81,
+   "prix": 46780,
    "devise": "EUR",
-   "jour_pct": 0.18,
-   "mois_pct": -15.23,
-   "volume": 2.22324064,
+   "jour_pct": 0.36,
+   "mois_pct": -15.08,
+   "volume": 2.50078832,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Trump s’en prend à nouveau à la Fed et juge ses hausses de taux « ridicules » - Cointribune",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbWFuVDZpSFF6d1lGX0hzZ3dDUmRHd3J0ZXNpVi1EUE9HOFk0WHQ5bVBWQmZxR1dCYUFXWkNhTnJPcC05cHBpai1rM3YyekEwZ0xmeHgxTHhVMmhEbklyV19Sc3JGdDFMU3F3eHNFajEyTloweWh2YWJCMk1EZnZadjVKOXBtYTVVOU9nQ012cC1lbVBoQmstWjJpSEk2OV83SHVr?oc=5",
+   "date": "Fri, 25 Dec 2026 13:20:56 GMT",
+   "vu_le": "2026-12-26T01:30:40.825880+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Targets Taiwan Chip Industry Through Espionage and Smuggling - Peradaban.id",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15UlVoT0RvTGwwVUdsaURSOU5rNS1SazluZUJtaDBsMkY4amNpZGI2ZjBhbG5LQS1SS0J6bUVXYUFYMWNfVk5JdG5CeV9lUFJ0N2hnc3dSTGZraThCWDVkWEE2S1pHUFVVb3c?oc=5",
+   "date": "Fri, 25 Dec 2026 07:54:32 GMT",
+   "vu_le": "2026-12-26T01:30:40.825880+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOLXNGLTdaZ1VqR2paQ3J6RmFCNGhUR09YTDJ0dzJNdGVTYWR2YXRLTUlkYVpUSnBvVTJjZi11a1ZjR3ZheGRLSkhmY183ZHpFc05rSDlTUzRBUW9wcDluRVg4QkVpQmdkbmI3V0NpZTVMc205RlZ1OW1GdHRWYVI2VDlETlBud3o0WVV2RzUxQ2FudDFIdGNSYXJlcTV2OTlZelhqRlhNbkhuMHRnNzdzTDhUSUNOMzJaUmdzM2dJdEZ0RkxRNU5HdkVodEhIcUY1NWExd1VNalVoLWViOHhkQllDck1VNnFMakVwN0tCcnJBenVNYzRXSVZRLWlQemhWUDlGbEdBS3FvRGZISmFGVEhPcw?oc=5",
+   "date": "Fri, 25 Dec 2026 20:14:20 GMT",
+   "vu_le": "2026-12-26T01:30:40.825880+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Xylem (XYL) Stock Could Be 41% Undervalued On Future Cash Flow - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYjJVX1p5N2ZpV2FWWEQ5bHRrQkFNRTE4TXQ3bEpzWFpJSzJuZE5MRVdWNkNSMEZBS2lYdHdfQ2l6V1UwcU9VN3hTZFlEcjEyeHp1S09iTV96XzI1elZoM29QeFNSTFZHalRmam9femIwTWFWWjNtaWl5MWdaMENFa2ZRc1NjRVNEdnJMbWpDZE9SVi1ZQW1YTW1ybDZQU2FBNjRTNmVHOWI4TWhLYzFNUVFLcDRSUFMxUDNOcnJLSUVaTzTSAcgBQVVfeXFMUGxZSVhwZTVnSERaS2t3enprOEFIX19iOXRTRTZXYjFTYlEyUjFXZHI5T1VhdFB4N2VhMHZvR1g0WG1XQndUZmg1d0hERTNQbDZFaUlnTHFmaDcxdmdGUm9icWxGREkzZzYzUnBhTUJzXzJoekRFZGtNVXBPMXNuTjY4cWp4QW1DeVBWQ2lsVTR4a1Y3SWF0Ml9QQXBUczBnYmpXSUdEbkt6WDlxUXBWRGktTkNjZVNqZXRWQTg5ZGNaeG5scmVNTW8?oc=5",
+   "date": "Sat, 26 Dec 2026 01:08:04 GMT",
+   "vu_le": "2026-12-26T01:30:40.825880+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "UiPath (PATH) Faces Fraud Probe And Soft Guidance, Is The Stock 57% Undervalued? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcENQdTdlM2hxaExGbl8tb2dlUnJZT05OeWNtZktySHZDaHZJT2IxVF9oYy1PVVd2Wk9LeHIxTmpNUEFmTkhXdDRXallfRk13R09kUU5uMDd0WWF2cG5lY21ZdVVHMWlWcTJWZG4xQ1BKSWQ4NGRpNUx1azNMUUlSU2pMdTRQR0Y2eFpYZVd0WXR3a1lHYTVaSjkwaVUzUE1nZTRXS3U2QWpxVkljOGxMV2JQY0JUd2NEbFByckplRTHSAcYBQVVfeXFMTkVySUhqeGxNbUp0RnhqT0tBdTVKc0VFUUJmRi1vMFZwUHQwU2JVaFNEZDEyN0RzSVhPQTRJM1l4Tl9vZ0JPZ3dxRlZ0bnZVQ0ZWR0FLV0J5UFBvdWRMNVc4YmNjbzR5MWJvTlA4aHlfWHZaMmZ5N0dCVDk0bXdGSmVWZ2pFZUFpZHpHcXdreXY1aDJra01IX0k4M1lFUzlpbXBKUHJmYUdYOE9ybWY5dndYSGxTNTR4dE5udHl6WHNRTTBMRGJR?oc=5",
+   "date": "Sat, 26 Dec 2026 01:08:38 GMT",
+   "vu_le": "2026-12-26T01:30:40.825880+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "ScanX - Stock Screener & Market Research Platform Built for India - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE1Ma2JqczJwN00yaEpoM2hGdzN6VjJkdmEzcWxxVTlQTWZjWUVDUjhrZGxvaDFUaEk?oc=5",
+   "date": "Fri, 25 Dec 2026 16:24:47 GMT",
+   "vu_le": "2026-12-26T01:30:40.825880+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "2027: 4 dirigeants « faucons » de la Fed perdent leur vote au FOMC - Bitcoin News",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVZUVTZDVVhsaXEzVUh2UkVTTmJRRDdOZEVfMS1WT2pyNHpEQ0dhZ0plZlIwT29Pd2tGdzZ3MGRfaE90Qk53YldlUHpYbU8xWWJhakcxNC12dUdHcU52d2hkVVV2d2JEX05NRjF0WHNUYl8yNElzSEhLT0FrYnlOQUQ3cE1uZlRVTWRQajBRU2x5MnVa?oc=5",
    "date": "Fri, 25 Dec 2026 13:04:00 GMT",
    "vu_le": "2026-12-25T13:20:38.957720+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Ceres Power Holdings (LSE:CWR) Stock Looks Discounted Relative To Future Cash Flow - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN3EwclFHVWZiQkwyalJTeTk4cjQ0QXdNcTdlUllhSUdBdFlTcVVKMW5TcFktYlAzUUNJbTdnMEtCbTlYcDZLQ09iWTNSTE5FWm56dW83b25CTmR3UGt3ZFZoaXJiZGZOWUttbmFUZmZIdXIya0dmYUduY1B5NWxkdjBKeGpPUzhFT0tpR1pBNnJUQnpvSHF3QWxiR0JBRVVBZWhfVUhqM1lxa3djRzg5aTAtTkpWLWxrRmp4QnYxQzZmWVZGLV9vU1V5UFFyUk9DMmxnTC00cHVVWHBuYkFN0gHkAUFVX3lxTE5QTzhUaXdYNy1ZUkVnNVBJRjFNZUR6OUpjcm50OG9Wc2JaQU9JaFZNRV9obWpROF9jVlk1ckV2SjNVTDJ2Q05ONEIxQWVUU0diN0Qwa3pLLW92amJWQ1dtSW9OQms0Rm5KSHdwdGxIXzlqejdLR2p6aDU4cjhMMUhSWWdydm9ReUtzX19oU0xlQ0FldnBrdFFMVVBkRFdKZGFWOTVwUGZlLUFDWDVjOVdqS2N6VkxJX3dEcjhsZTJXcHNwaGxDNUlOeE5XTE1RQVVvdUdYTXdBSDFfZ2tEejB3LVByMA?oc=5",
-   "date": "Fri, 25 Dec 2026 13:09:16 GMT",
-   "vu_le": "2026-12-25T13:20:38.957720+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "From Soldier Field to Brazil: Netflix's big sports push (NFLX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZzc3U1hqT085Sl9NTUFlTV85bnNyZUNjWjI5dXFFQmpJeURfZjFQd0dhSVk4dF9oeF9MaE10LXdtV1BJZHN3ZmpJQlh6QmgxRGFVa3cyTncwcWZhSXFQUkhPMDVTQVM4T3lpdWU5YXh0RzZuMGE2LUFobDZ2Z1VKTWZqbjVJcFAzY24wZzFMZS0ycTNQMUE?oc=5",
-   "date": "Fri, 25 Dec 2026 13:00:50 GMT",
-   "vu_le": "2026-12-25T13:20:38.957720+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDdMRjd4dnBGT3JrMVU4dTNzaUlKNjIyeGY3eWJxZlhLM1NJNkpUdjFFWV94VkRzQi15R1pFbGwzTHZMTmZGendxOENndmd4MkFxcF96cjN2THlJRVNMZzFlWXpudUprNGp4N1VRRTZlcUhxSV9qMUdoVl9jTzVyMElvYjF3Uy1hYi15MndELS1rdVYwc2NMZm9vSQ?oc=5",
-   "date": "Fri, 25 Dec 2026 10:02:50 GMT",
-   "vu_le": "2026-12-25T13:20:38.957720+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "META_TITLE_SECTORS - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KOFBhX0cwcURCekpUS0tkVExiSFRVeXdtWF9qWnNuN1ZUU3A0eE80VGd0cVdDS2pNN0lpU1JncU1kSkp2UFd6R1JqYzJ5NjY3M2syZkphVQ?oc=5",
-   "date": "Fri, 25 Dec 2026 00:49:41 GMT",
-   "vu_le": "2026-12-25T13:20:38.957720+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Is Down for 2026. Is It a Buy for 2027? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN29VOVJWQ05tVEh4Y0xPVklhX0FQeFF3TTVEQWgyMGdJUElNZ3FQaXJxS2s2NGloWlR2WVBqWFFDVGVNRGZiUERmVzJ0SHU4VWZHUTc4dVUxUTBDcEhJWlFjTGE3SHJpdkFVazNybWNGNmo1LWJMWFNNWXVlVVNUUHczVE1MTk50SVZ6a0IwVjZEZw?oc=5",
-   "date": "Fri, 25 Dec 2026 13:08:02 GMT",
-   "vu_le": "2026-12-25T13:20:38.957720+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Un débiteur vous paie en retard ? Le taux légal monte à 7,57 % en janvier - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONXNpVW1XYWV4X0VJeHhUNGRDZnhsRWRUUXlBNWRJYldEOURSMVBIdTdtODA4c2FINFZWUkRBSG5BQTZwYklKbVJUbTZFUG9tbklWUDJCcU00MEJEZzRTNjlvRm1tYlhrWHpFOXpmQ1VaczBmcEJVQ2JzNnl1LUlMcHpoVHdZODNKZEVBTWxid1RUWVRxRGRlOERDVzVUOEtEa2ozQjY0NWN0dTB3c0E?oc=5",
-   "date": "Fri, 25 Dec 2026 13:02:22 GMT",
-   "vu_le": "2026-12-25T13:10:40.179876+00:00"
   }
  ],
  "erreurs": []
