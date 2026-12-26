@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T03:30:38.992814+00:00",
+ "mis_a_jour": "2026-12-26T03:40:40.921144+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -10,7 +10,7 @@
    "mois_pct": 88.31,
    "volume": 104023499,
    "volume_relatif": 0.53,
-   "capitalisation": 2099231211478.9998,
+   "capitalisation": 2099231250000,
    "per": null,
    "bourse": "NASDAQ",
    "secteur": "Technology Services"
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46181.72,
+   "prix": 46255.37,
    "devise": "EUR",
-   "jour_pct": -0.92,
-   "mois_pct": -16.16,
-   "volume": 5.8989833,
+   "jour_pct": -0.76,
+   "mois_pct": -16.03,
+   "volume": 6.00689687,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -395,7 +395,7 @@
     "mois_pct": -55.18,
     "volume": 556225,
     "volume_relatif": 0.41,
-    "capitalisation": 942643553,
+    "capitalisation": 942643564,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Finance"
@@ -523,7 +523,7 @@
     "mois_pct": 16.4,
     "volume": 440500,
     "volume_relatif": 885.43,
-    "capitalisation": 9485263413.948797,
+    "capitalisation": 9467071500.99967,
     "per": 22.7,
     "bourse": "OTC",
     "secteur": "Health Technology"
@@ -1006,7 +1006,7 @@
     "mois_pct": 72.08,
     "volume": 414419,
     "volume_relatif": 1.2,
-    "capitalisation": 1961879993158.0078,
+    "capitalisation": 1961880029158.6062,
     "per": null,
     "bourse": "TRADEGATE",
     "secteur": "Technology Services"
@@ -1262,7 +1262,7 @@
     "mois_pct": -12.89,
     "volume": 136530,
     "volume_relatif": 10.64,
-    "capitalisation": 661704129.8679452,
+    "capitalisation": 661704066.3171372,
     "per": null,
     "bourse": "GETTEX",
     "secteur": "Non-Energy Minerals"
@@ -1276,7 +1276,7 @@
     "mois_pct": 0.75,
     "volume": 157048,
     "volume_relatif": 6.57,
-    "capitalisation": 3291639743.2043066,
+    "capitalisation": 3301891964.2351193,
     "per": null,
     "bourse": "LSX",
     "secteur": "Energy Minerals"
@@ -1872,7 +1872,7 @@
     "mois_pct": -13.86,
     "volume": 21348100,
     "volume_relatif": 1.3,
-    "capitalisation": 1137654045,
+    "capitalisation": 1252859586,
     "per": null,
     "bourse": "SZSE",
     "secteur": "Producer Manufacturing"
@@ -1886,7 +1886,7 @@
     "mois_pct": -14.76,
     "volume": 1226000,
     "volume_relatif": 0.15,
-    "capitalisation": 672612790,
+    "capitalisation": 740659219,
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
@@ -1986,7 +1986,7 @@
     "mois_pct": 5.42,
     "volume": 22108439,
     "volume_relatif": 1.66,
-    "capitalisation": 34191056930,
+    "capitalisation": 27982429169,
     "per": 144.5,
     "bourse": "SZSE",
     "secteur": "Non-Energy Minerals"
@@ -2370,7 +2370,7 @@
     "mois_pct": 33.3,
     "volume": 2897800,
     "volume_relatif": 1.02,
-    "capitalisation": 11079729160,
+    "capitalisation": 9629355739,
     "per": null,
     "bourse": "TSE",
     "secteur": "Technology Services"
@@ -2412,7 +2412,7 @@
     "mois_pct": 0.56,
     "volume": 434900,
     "volume_relatif": null,
-    "capitalisation": 12575842438,
+    "capitalisation": 11092726517,
     "per": null,
     "bourse": "TSE",
     "secteur": "Technology Services"
@@ -2624,7 +2624,7 @@
     "mois_pct": -15.97,
     "volume": 2676200,
     "volume_relatif": 15.64,
-    "capitalisation": 77180087509,
+    "capitalisation": 68427706451.00001,
     "per": 6.7,
     "bourse": "TSE",
     "secteur": "Retail Trade"
@@ -3064,9 +3064,9 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
-    "capitalisation": 4323725302,
+    "capitalisation": 4323725098,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -3080,7 +3080,7 @@
     "mois_pct": 153.92,
     "volume": 246478,
     "volume_relatif": 1.9,
-    "capitalisation": 10745954871,
+    "capitalisation": 10745955109,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -3150,7 +3150,7 @@
     "mois_pct": 117.46,
     "volume": 1421330,
     "volume_relatif": 0.42,
-    "capitalisation": 17017542916.999998,
+    "capitalisation": 17017542968.999998,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Electronic Technology"
@@ -3192,7 +3192,7 @@
     "mois_pct": 97.95,
     "volume": 3566533,
     "volume_relatif": 0.49,
-    "capitalisation": 758018152,
+    "capitalisation": 758018127,
     "per": null,
     "bourse": "NYSE",
     "secteur": "Producer Manufacturing"
@@ -3208,7 +3208,7 @@
     "mois_pct": 86.38,
     "volume": 588205,
     "volume_relatif": 0.7,
-    "capitalisation": 1641949378988.8948,
+    "capitalisation": 1641949409118.75,
     "per": null,
     "bourse": "LSE",
     "secteur": "Technology Services"
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Le cours de l'action Anthropic atteint un nouveau sommet ; les investisseurs coréens achètent pour 345,9 milliards de wons net - 재경일보",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16dEVWWDdjSm9Pc0JyQUJVcUZ3d1p3R2llY0txOGN5cFYxVFFtMHA3SFlsdzVPRXphS1lhS2x2SlBJMnZseWNDc01IbUVmMzBKUktWd1hPcDZpRVFWb0NkVA?oc=5",
+   "date": "Sat, 26 Dec 2026 02:30:55 GMT",
+   "vu_le": "2026-12-26T03:40:40.921144+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 25, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0daV1dZeXNJVjZqRFVfMy1icC1GWm9JMXlhbnZ6cFpOQVpXQVN2NlZFQURkSEZ0UnRhUEc4QnpHcWtJMGZNWEtEZElpN1MyVTdrTV8zRmFOWjFzR19ZdDV4QjEtSnY5SmxRWjNmWUs4ZXhfcVV5c04zc212UWNzMUNuQUhNY3dOT0ZQOThhaXVCemNwTlBPVno3RENPc255cklzODhJOUI5TmZlaHBKMjNXbVF6Zw?oc=5",
+   "date": "Sat, 26 Dec 2026 02:39:51 GMT",
+   "vu_le": "2026-12-26T03:40:40.921144+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com",
@@ -6410,20 +6424,6 @@
    "titre": "Netflix diffuse en direct deux matchs de football américain ce soir - Mediaterranee",
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdWtSR3hsSkR2NmlwUHJQWjFMUFg4SVluNkx4NjhPTUZqLUI4d3lVY2dxeHVxdXQ1TjJsVU5tOE9CUDJVZlExMF9zcG9CYzZfMkgwRHNVYlh5RDgtTjR6ckVCSzREVU9jYVZHOUZEdTZXdTlwX3IzX2loY1BUZndhZFgtT1Z5MWRLOXdGTUg4WEhZcVpLVXpuOUZNY3VnWTBCRTRqZHBfaU55R3VaaUg0?oc=5",
    "date": "Fri, 25 Dec 2026 08:55:00 GMT",
-   "vu_le": "2026-12-25T14:20:39.767038+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Basis agrees to pay ¥1.248bn for disaster-prevention firm - Tokyo Brief",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVDUwZ3Z4UjJNWXdNMGV6bU1fLWN5MVRnMmw4cDZndTA4ZVc3X21BMGtLVE1iaW1CVXZGWkw1R0hDbzJHZ1NTZFpFZjN0NmZlMmVhd2xIbXpPekFNaTM0SEZ4aXpfNjFnY1JCWGtQcmRqd1VnSVFSSGZ5U3c2b2JWR2hJcnZCQmNVeXRGNThwNA?oc=5",
-   "date": "Fri, 25 Dec 2026 10:56:00 GMT",
-   "vu_le": "2026-12-25T14:20:39.767038+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "XP (XP) Following Strong Q2 And Buybacks Looks Undervalued But Is The Rebound Priced In - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb3lDSTA5RDNBX0JtQ1Azcm5ZczNRazMwOC03TTIyZEpVRjhISkNqbXpLRFU2MlpFS0NMcjNWd3lZYmtwWWVYSmJpN1JhZDhyeWF2NGs3cS1yWlVKWTRxMmtIclVXLWF2UDVoSHRINGtpLVI0bjc4aW9YcVQ5bjB1QjdYM24zdE9lTnlHbnNCdHpkRWlxd1lLUUppdVlTWC01ckxkZS1tNGJvaEJfcFBqZHJOZjhUU2h1b282S1ZLTGs5MmxIcVhVOEw5MkN3d9IB0wFBVV95cUxNNlNySkVlWEl5OHJxa1ljQk5nUTU4QmxuVmNNYjJIZmZuaWtWVGxOU0dqYWJyZjk4ejRxNllCNUxIeHdSUGtWY25DRWcyMS1CME1yUXJVZTRZb2RMRnlCRE0tNXpHd1V0RmFOeUt1UVRoa2RNcHdBV0VySXgwN2YwV3JUTU02Y2Q4WFpJb0d3Q0hYMERpSmF1VlRaX2ZPYmxOdm50T3BUSzBDdmM2VTc4U3RHNW9Pb0lQUHFIRmswN01KQnYtdUphb1JpdmpxTFpIT3pN?oc=5",
-   "date": "Fri, 25 Dec 2026 14:09:03 GMT",
    "vu_le": "2026-12-25T14:20:39.767038+00:00"
   }
  ],
