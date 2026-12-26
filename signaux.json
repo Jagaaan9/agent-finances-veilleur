@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-26T04:20:38.543042+00:00",
+ "mis_a_jour": "2026-12-26T04:30:39.779146+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45664.27,
+   "prix": 45644.9,
    "devise": "EUR",
-   "jour_pct": -2.03,
-   "mois_pct": -17.1,
-   "volume": 24.8928167,
-   "volume_relatif": 0.13,
+   "jour_pct": -2.07,
+   "mois_pct": -17.14,
+   "volume": 25.72232008,
+   "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725098,
     "per": null,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "3 Winning AI Stocks to Double Up On for 2027 - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOFhOTXBmaExMRlhRejFxUG1PU0hIcEI2enhGZElnZlR5RE1tZTZPQ3dHX1hUWklNMjdSU0JNaElPUmFNbG5XY2FoNUJWTHlUdE5oYVRwaXplNml5bXhWVU10cFRvNlRlY2xYN1Q5SmZmUWFLY1BKUVBMTU9CVjdCeHVWVkl2dVAwX2RBVzdKVVpNRHUzbUxPMGZOa1hYNzJiUlZUNg?oc=5",
+   "date": "Fri, 25 Dec 2026 10:50:38 GMT",
+   "vu_le": "2026-12-26T04:30:39.779146+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Oil rises 41% as Thai stocks beat Wall Street and Bitcoin falls 43% - Nation Thailand",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3RXc5ODd5SWpGWFJNN214VG5EdlNhUUx4Vk1IdWdfWW1WdW4xTXlkeUFjemxoQjVnSGRZdmVOdnkzRUZNazF4c0xBU1FGVWpKT2JDOUs3Y0NKN1BXeGdydkNqZEVzWEVhSzlEaG9Ya2tPQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 03:12:00 GMT",
+   "vu_le": "2026-12-26T04:30:39.779146+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQmJEdmFRYWk5Vzl6QXl3RTFSLTlmRWJ5cTV2QjZQcFJnWUc5NElkclJmaUtFMUI5eUVSTVhQZTBoaERGVm1Mb2xrR294V05CbkRGVG9MRkdjeElGR0xTVFJjLVNjVWFVb3k0aDFnZ0wyc2M5Q0xVaDdYUWxEYldaZnlJbGp3bHBqRHpFMTdQZklVcHZFUkM2NjR6UmptdWk2dXNEZUZNUFpWeUh1UjM2VFQ4SFR4ZDlJOVRfLXkxTXhwb0wzU3IyOEdqWGR3eFhZcE5ab0hpVlRsZ1RtQXRXcXdVZWFkY0JPcUp1Wg?oc=5",
+   "date": "Sat, 26 Dec 2026 04:22:29 GMT",
+   "vu_le": "2026-12-26T04:30:39.779146+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Action Anthropic : pourquoi le titre monte avec les acheteurs d’IA - FinanceFeeds",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcTdsZ3o1WGpPVFEwMEg2SDhXdnBHX0JCd2dkZlN4bnRMVW9Fa0JUbmdSbVB5LXBnRmQwSHlYZTU3azNtS0hYUXQwaGhNTnl0Qm51U1RCRlY4QmR0M1JRUkt0NHJ5ZDNTODJvRnlIbFVLcW1VVzA1UHRMUXdLVjFZWmpPeWxMUnRQ?oc=5",
    "date": "Fri, 25 Dec 2026 14:24:30 GMT",
    "vu_le": "2026-12-25T14:40:39.492317+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin’s Biggest Crashes Ranked — How Long Did BTC Take to Recover? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWRuT1k4RjdMWWdMeERQQmVMVndneXdmWTNaXzAzVWM1UE83cEN6MDljZ2xONE5GSzEzVlVhQkY1R2lBVEVXNU5fcnZaS1U1QW9VTlpOZ2J0bWp4dDZiUVZGd2ZzZmoybWlIOWtGdFFjLUlhUks4M1dfaU90ZUx4MDdZUXZUZWc3a1hsR2VlQXVtdXg1cGF0alNqT0VwRnVvSXc?oc=5",
-   "date": "Fri, 25 Dec 2026 14:07:15 GMT",
-   "vu_le": "2026-12-25T14:40:39.492317+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic IPO Filing Shows Customers Paying Over $1M A Year Has Nearly Doubled Since April - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWtJUEtHVG16c0xUdXc2aG54ZzJCc3hMYnFxZ1F1NTNkZHYycWZVNUlIVjR5ZFo2ajJjN1ZkSDZXazJULXVjdUpIUUM3R3ZHVldLa3lJb2p3NG9uVkQ1UERHbnNtOGpHa0UzdGhyQjFrTFpvRTVFaVRKSDhUZEdoQW1HaDIyVXJyQkxJVm00aE1LX1NaNVRqMUJIVklDUV9IM3FMbEZtSWFnOGFpZzN4MUt5SnFPSXVzVm5Nb2NTby15TmczNlNIRzQwVW1WQlFzTlE?oc=5",
-   "date": "Fri, 25 Dec 2026 00:08:59 GMT",
-   "vu_le": "2026-12-25T14:30:41.420688+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Débrief Transatlantique : les mots de 2026 et ce qui nous attend en 2027 - Mon Carnet – de l'actualité numérique",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXNXNktBMXB6QktTYTJla2k0WEpIcmhfVjRUYk5NQjZNMWNHMUxFRXk4UExWdmVqVkpSbjRPdGZGeWVERDNtVG1oM3QxUW8zTHpFLTF6YkFkYTVZSVNiSzJKWF9waUJhcllXSDBnOVV3YUlVanh3MHk0NXYwcVF1d3NRRE52eWZkX2xpQWxncDFuWHZGbkxZUVAxT1dzbXpZeDhWYzBPbw?oc=5",
-   "date": "Fri, 25 Dec 2026 14:21:02 GMT",
-   "vu_le": "2026-12-25T14:30:41.420688+00:00"
   }
  ],
  "erreurs": []

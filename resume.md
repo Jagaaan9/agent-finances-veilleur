@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45664.27 EUR, jour -2.03 %, mois -17.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45644.9 EUR, jour -2.07 %, mois -17.14 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] 3 Winning AI Stocks to Double Up On for 2027 - WEEX
+- [Chine et Asie] Oil rises 41% as Thai stocks beat Wall Street and Bitcoin falls 43% - Nation Thailand
+- [Intelligence artificielle] 2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now. - The Globe and Mail
 - [Anthropic (FR)] Action Anthropic : pourquoi le titre monte avec les acheteurs d’IA - FinanceFeeds
 - [Banques centrales et taux] BCE 4 février 2027 : dernière décision de Lagarde, une surprise ? - Admirals
 - [Défense, énergie, matières premières] HANetf ICAV - Future of Defence UCITS ETF - Accumulating (NATP.L) stock price, news, quote and history - Yahoo Finance UK
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail
 - [Anthropic] Judge appears skeptical of Pentagon arguments in legal fight over Anthropic 'supply chain risk' designation - ABC News - Breaking News, Latest News and Videos
 - [Intelligence artificielle] The 3 Best Stocks to Buy Before the New Year - The Globe and Mail
-- [Chine et Asie] Evergrande’s downfall to HSBC expansion: our most read business stories in 2026 - South China Morning Post
-- [Défense, énergie, matières premières] Aegis Critical Energy Defence Corp. (QESSF) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] Dogecoin price on Dec 25, 2026 at 9am EST Crypto Prediction Market - Robinhood
