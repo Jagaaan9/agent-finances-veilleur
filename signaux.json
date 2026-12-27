@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T12:40:39.700242+00:00",
+ "mis_a_jour": "2026-12-27T12:50:40.404170+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46521.67,
+   "prix": 46555.19,
    "devise": "EUR",
-   "jour_pct": 0.95,
-   "mois_pct": -15.69,
-   "volume": 32.382924,
+   "jour_pct": 1.02,
+   "mois_pct": -15.63,
+   "volume": 32.57980762,
    "volume_relatif": 0.2,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "La veille de Noël, 100 dollars coûtaient 8 euros de plus que fin 2025 - www.crypto-insiders.fr",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObVl0UkIxQzJ1RGVoX0ZCUndxbUVsenk4a29ZcU8xZktncUVydkdWdi1qOTZZQWlUd1dnbWFDMGdXdTZubmI1NEJRYzBDRWtZblplY01SVVpQWm9WeGlyYURrZ2NxeTNnYWdyMGhjVlJ0SmFZbFJ3QUdYMmJ3aWxDX1gtZ1I2SEdBZTFORTUzR1Q?oc=5",
+   "date": "Sun, 27 Dec 2026 12:16:00 GMT",
+   "vu_le": "2026-12-27T12:50:40.404170+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead - KED Global",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyOWVBZUVhamxyT3dITFViV05tWUstMm05cUNfaDhLZ1liNE8tVUdCZ2RpQmFtQmk5MjAydV81Z0ZYVTU1dWxLeFlvWUVMSl9FNnRhV0ttTmp3a2VQQnNZLVZfOE5MblRqZ2RGQjMzaXRkeW1oME93?oc=5",
+   "date": "Sun, 27 Dec 2026 11:29:55 GMT",
+   "vu_le": "2026-12-27T12:50:40.404170+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian Stock Market 2026: A Year of Volatility, Resilience and Reality Checks – What Lies Ahead in 2027? - JK News Today",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN3hWYTluUlAtS05zRUF4UXVrbzZ2aUR0TC1pZTlDWGEtNlhMVG5lYmgyeUZGWlhtN19jUmtYanBQUjhlRUhNYlV3RUE0djdqNGJvRDhSb0JHeXRHOVpiMnlXaldua1BnUHgzZzR1T3djaEpYSlhEd2tyci0zZURsM0oyZnIyVkRXNERhR2pwQXRYNFFxLXAxVVBjcXhjZExJb2UtQUM2MzVVSW0yZHpPTlhtdjllTkpkQzNqWUljN3VQdw?oc=5",
+   "date": "Sun, 27 Dec 2026 12:43:44 GMT",
+   "vu_le": "2026-12-27T12:50:40.404170+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy? - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWlhkUmtJWWdoWWtibll4NWJxajZxNDh2V1pXeU1oOWQyakRzTkZyQTFRcjR1UmU3U19uUzhTQTBtQzdNM1ctSHJkcnpodmlHTzhabjR2bFFJMjZiY2VycmVYRElrVGI2UnBJLVhTOENUcV9pQUNDTXlSZERNRUdXVndzTHZVRGV2NDl1WkNYVU9VM01CRnFLNzdoUERjcjJDbWp2MHpqRS0wRkFuQTlNX2ZHQTY3QUFzcVBHZE1hQ2x2dUtIc2c?oc=5",
@@ -6404,30 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc3JSWnplOHhnR0xxVUQ4clptbFF0VWtqc2lSYVo4WGwxblpyRUIxQUFMeDhFazNDT05TMlZfeXlaVUpDYjBwVUxVSFpIYXF2dWdxeXVVSkhIRWQtNkhZY1Nya2tVcW1QUjRJdWxiOUd0eFV6OHpZRTBSeUFiejFSYWZoWWlXWnVfSHEwYXhVcTRaNF9xWTFjcXlJSDRlSi1Ca1VPdExfRVk0UQ?oc=5",
    "date": "Sat, 26 Dec 2026 19:29:22 GMT",
    "vu_le": "2026-12-26T19:30:38.358849+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Can the US block China’s access to AI chips? - Al Jazeera",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzVjU1hWcVZhMkNSemdDaU1Ta1JJQndCVXhGcEczclExdXIwYjEybWJxRkczcXdFemprWjVpdWxSZ0tuaDZmQmYzeHdMS2FIN3I5M2lNTl8yOFJZNEFjZHYwVE1pWTRyNVFlN182cVcxUDgxekVaSUVVWnhaV3JIYWpDa2NlQ2VfYXZGaUZFMHBqUHlKenNkN1M2RkRTNlHSAaQBQVVfeXFMUGlxLWRzSTNoUHFHS296SzN5MUl0WE53WGxhQV85bmU2dVdrOXMyblp5RjBEU0VIS29rN0l5MUZDeDh6cEJDeHlBaGp2c3BodUNyMlN1cFVqTGRrMmxOVTJUR29EVy1IQmk3X1QyYnk2dDlZSUFGc0RjMDBvRzNiZDhPbFg3UDNwMEJxNmoxSU1yLVlmdlFUdDdjSnVFXzlDaWpMUGg?oc=5",
-   "date": "Sat, 26 Dec 2026 19:06:19 GMT",
-   "vu_le": "2026-12-26T19:20:49.420799+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Low Volatility Stocks For Higher Rates With Goldman Sachs In Focus - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbHZaTXRjMEQ2djV0NjluM0JhanBJOHlyUW1TVGtFOGNUX3gzc0FKd1BBRG43RC1lemxmSG5EYVpCZmZWTW5JbElBX2tWSkkwRlpyaW8wNkdSWG5DWG5xcDZ6RkhUWVl5eGlzUnBzYnVoTlBXdWVmeXlMTHYzYXNRUEJFN3lyQkhTTU9IZHpMUGt4Sl9weVZDSGdMWEdNTkdZ?oc=5",
-   "date": "Sat, 26 Dec 2026 11:07:34 GMT",
-   "vu_le": "2026-12-26T19:20:49.420799+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin’s Santa rally reputation leans on two big years, 11-year review finds - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjUwUEw5bGNWVEJZRHYxaktGcERDbTA2cmJYM0U0Mzg5Y0t4SGtNVlVCRVpSd2tESm1WWGtsUWF0dXRFbkVmaGEwRU9zRjY1RURtUl9yblB3b1oyaGxlVVNmdHh1UU1mY0ZMTTU0M2tXakM2WWlGbTIwdDZkenZMWEpmdEFSR2F6SGNFUkpfUWI0UzNqVHVCbi1rYTNyd2ZwUElLQw?oc=5",
-   "date": "Sat, 26 Dec 2026 18:01:57 GMT",
-   "vu_le": "2026-12-26T19:20:49.420799+00:00"
   }
  ],
- "erreurs": [
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
