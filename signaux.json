@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T03:50:38.580112+00:00",
+ "mis_a_jour": "2026-12-27T04:00:41.098616+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46055.93,
+   "prix": 46042.04,
    "devise": "EUR",
-   "jour_pct": -0.06,
-   "mois_pct": -16.53,
-   "volume": 3.58597419,
+   "jour_pct": -0.09,
+   "mois_pct": -16.56,
+   "volume": 3.6663399,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Record High: $157.05 Close, $165 Target - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRTM2MzJoVG1tZllnQ1hiSU45c19kS3MxWS1meElmQU9LMzhIUmVYOEUxdF9LQWhfNmJmcE1NSjQyUUx3TE9sTXJUQ3dwVGJqSnNhay1qUzBuRVp5VURVaVdSZEQ2UDdQd0JWLUpGUHlQSmZGUVkzRlNBM0hCa3UyRjU5R2p2SWVKdWktWURKYlNFQkIyZXlybFR4NA?oc=5",
+   "date": "Sun, 27 Dec 2026 03:58:44 GMT",
+   "vu_le": "2026-12-27T04:00:41.098616+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Stock Market This Week: Are SPY, QQQ Beating Asian Equities? - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS1d0ZENqR3ZDUGdGSURZdjRfbkJOQTZRMzB1Y2N6ZVpzNV9yNlVpdU5IMHRqMWtDOXRIMnFtMHBGUVc0aUU2ZGJuM3BLVV9iaW1wbGh4R0xHMEZRMW9QZzFwdFU5TUZNenE3Q3JWSERDZ0NCWkxOWGxQOHNHOXVuY01iWmFyRjUtbjVYSTd5eHlSZkM0M1RXUjRqdVRfcV9OclYtZmpnLWEydXZyc3RkUXhuY1dxd1ljQ29xVWwxZlZOQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 16:04:00 GMT",
+   "vu_le": "2026-12-27T04:00:41.098616+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Called 'Nvidia killer', AI chip company Cerebras has been sued by investors who claim that the company li - The Times of India",
+   "lien": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQdDA2WnlaMjZ1c0tUcXRYd0s2NVM4WFdrTWN6WEFvaVB0Si1LY2lmUWZxeTZFeWhpd0xmSXpQaldmRV80elNyUXRqVlZNTnNmZVRiU0RwbmVfcEFSWWVpYlNROUVsQVVZVEhBaUFmN01oc0NLdTV4QmNSMWtjME9qWS1hWmU4aG9WU25zamFEYWpMbC1aTUFidTZBSzlDanloRGZ5S1o4WHlWRDhnTHMzc0RZUzAySjhXeXBGODNrWS1Cc193YVEwUG9TZjhudXNfSkJEQk55bjA5SWxuQmdMSHBTM25za3ZtU2FZcU95MEo2dmd4eVduTldJQVZNWG4ya2lERzdqUERVOWVDYkdPMzJjWGYydTZiUkppQk9UYVd4NDdjTExndU5wal9IRnZfV3JuR1FraWtjUGczLUpHNnVqUlpFNXVWWC02dXZTZmpNOVUtSHIxSHdLazVmZVkxOURVREpfUGpnQWphMXfSAfMCQVVfeXFMTXdXejYtTk5rbW14dUtDYzZvQ0tleWJJazZhMG9sSU81SzhMQy1HZGJMRGdNNnFFS2w4RV9OblpEaTVkVG1MQVlRRHA1WVQyeVBxOTRCRWpxR0QyUFU5ODNzNUExeG1WMXFiYlJaS0h6b004TzFRUmgzUWQ1emVSNXQ5M050NUYxVUFEeHBJYWJLV1VYVzJGbGlfXy1VdDE0bUtlaTZXVnVwTDVoTl9mX0FuQmtEQk9tdXM5X0Z2dkVlOWVNVTF5aFpsOU1SRlZCMnZUVTE1Qnc2b0pxZkx0LW9pU0IxMnRyM1ktNF9EZWVEU2stc1I5OFZjSnZmbmtMUjJueElwOHI0dU9jclZMWFlZNF9kbUsyYjJ0TVRkRmVfZlpzdnZXQVQtRDQwM1NGN1o1R25HLW41X3JiQlRCSjdOUmplQ2dUd1hmd1NYZF8zZGVkY3l5WThFdnhadFZSbGstUEozbmh6b2h2Z19pbC1TbUk?oc=5",
+   "date": "Sun, 27 Dec 2026 03:41:00 GMT",
+   "vu_le": "2026-12-27T04:00:41.098616+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Bhayangkara Presisi Indonesia vs Persik Kediri: Total Goals - Coinbase",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEOTdYZzdqLXJMWVA1a1kybTdEMkpNYmtySXNWR2tGQkNOVHh2a3UwbGxIR1pLNXllLUtQZzE2VnRHeVZCUkVyY0w2WGpreHJPdEMxQjhZY3NnTzVCSlJPdVZLc2F5cGJEcm9WY3hzTFJUam9TbUpLTw?oc=5",
+   "date": "Sat, 26 Dec 2026 18:29:24 GMT",
+   "vu_le": "2026-12-27T04:00:41.098616+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVklVUWhVYk5vbUpJTUtReXZKdVVDRDBGSDV3dDh2SF8wNUt5YlBJNjNVcG5GYVhxbU5CbkZ6M1ZiWGRJVFoxbFN2NFQ2UG40UmpIaDNybzVlbkZRckVjbW0zRmhybk1sZ25ZOWtKNml5dmNaLWdPcDJ1WUw1cHQtSWsxSzNYNnJnVzl2b3NTZXRoNnlfTzNCVkdMMjRldlk1bjIzOTJOam9vY0FUQVJuMTRjc1VObFRCZUZESHRIVV9SZw?oc=5",
+   "date": "Sun, 27 Dec 2026 03:45:00 GMT",
+   "vu_le": "2026-12-27T04:00:41.098616+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin - Bloomberg.com",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGtMTlNSQ1lUOGcxRzV1YVhFLXJhMlVHNTdzeGtYZ3hSVGpWbU95SC1KTTY0Mm0ybjQzcDlVbHVYOHgyTDJ4Vm5PRTdlcVEwYkR0aWEzUmlDUHlFMVYxZ2gtU3NQVDhmZDhSaXRGcDJQSnNuQ3NnX2VWZ2Q1OTNHdjI1WDVIRGxIQ2JMSi1DVlVDV1NFUFRIMEQ1ZVhzSXBFbEhUTl9wQ2kzbTdITmw4U0IxNUI?oc=5",
@@ -6389,41 +6424,6 @@
    "titre": "Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV21nMXVXVTdVWHZFRGVFZXA5S0V3NVA1bFRUZ054Ny1KaWNqUzZlNWJIMzVWbTQ2ZDNwbnhoX2I0YVBuZW41bHAtUngzRlU1aWhhSF80YWM5VlRTUks0T3lCN2NkM0ZjUEhOb0loWGdOWl8yRGMwRFo2T0J2ZUNtZFhjb21ZTGd4Z0dwX3RVZFBPNlF6SVBNRWtKVVctVmc3TXpVYnlXaU5rMXlxTW1JMmFnc0REOFJNdHBpajlhZFBuWjA?oc=5",
    "date": "Sat, 26 Dec 2026 09:43:29 GMT",
-   "vu_le": "2026-12-26T12:00:39.524638+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "What Moved Markets This Week - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02OTkwVFlETkhLTWRocEVaN1VIN0puMjMtZWxqOTNtTjc2SnBXOEN4LXptNGZYNmItTHhvN0ExbHBGUlRlckpBb1Z0a0tnalNFTms1MVlwQmd0MElQTFp0b2F3WVJIZ3RlTnhjTnB6M0hPOEFHUVNGSA?oc=5",
-   "date": "Sat, 26 Dec 2026 11:44:10 GMT",
-   "vu_le": "2026-12-26T12:00:39.524638+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "IPO in HK fuels global push by fast-food chain - chinadailyhk",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jVDNEcHFqNjBDZGl5cEFnQ2F5cUJxeGgzX0hjTVcwMzQ2bjBhWTJQWFJGTld0RzV0bXp6a1RlMlRiMHY1QWxndGtfZ0YtWEp4UHJDNDdDRjk?oc=5",
-   "date": "Sat, 26 Dec 2026 02:04:52 GMT",
-   "vu_le": "2026-12-26T12:00:39.524638+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "3 ETFs That Hold Xiaomi Very Differently After Its Q3 Update - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOF9fbXE2ZWlGVllERmlWa0FCQW0yczVkNTVHV0ZQQW1uMTVFeEE5RFdscGw0SlEyb1gyWWl1aVB2S3J3d3U3cHB3LXdGU25DOFJXU2cyby1uaDZCU1VDQy1kaU5YRzFHeFN0VnNrTVNqM2ZJc3E5SUhUSjEydG9aSUNlNWVBQVI2NHhXZnhsRHBsdw?oc=5",
-   "date": "Fri, 25 Dec 2026 17:06:40 GMT",
-   "vu_le": "2026-12-26T12:00:39.524638+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Who Really Moves India’s Stock Market? Meet the 2% Behind 92% of Trading - Open Magazine",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOG0wSE9naHdvMDhqXzFUN2xKRkN6ZmtSOE1DazZ5NzJGZTBfRkNRMlRiMDI5N2p5ZERjM3RXSk0zTUU5akI0UFRWNGFuVnJQbXNneUFhcjBWTkpkMFJqVVZGQTdkWW82dVRBRlJicGQwckl3d1RuRHRlMHpHX3lfdnp6dk4tN2NCY0ZaV2p4dHdzNkFaZl9kVGdyYWw5VnF3bU5EbWxScks?oc=5",
-   "date": "Sat, 26 Dec 2026 11:51:45 GMT",
-   "vu_le": "2026-12-26T12:00:39.524638+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Politics And The Markets 12/26/26 - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oY2JUMktWSE1rU2pEb0JNUG9zWlVIa3dCaFMzU2hnaFFENFRRbklfY19zdno1OG9BY0I5QXJTQnZBZmliY2Y3al90NFdFMTVORXp6ekFic0U1eWVVckJWb1N4SW9VQ1d6MTZ0aUpWSm9BdTQyWkJFUHo1SmY?oc=5",
-   "date": "Sat, 26 Dec 2026 05:00:00 GMT",
    "vu_le": "2026-12-26T12:00:39.524638+00:00"
   }
  ],

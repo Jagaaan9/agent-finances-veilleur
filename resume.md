@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46055.93 EUR, jour -0.06 %, mois -16.53 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46042.04 EUR, jour -0.09 %, mois -16.56 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Record High: $157.05 Close, $165 Target - shattered.io
+- [Marchés mondiaux] US Stock Market This Week: Are SPY, QQQ Beating Asian Equities? - Stocktwits
+- [Intelligence artificielle] Called 'Nvidia killer', AI chip company Cerebras has been sued by investors who claim that the company li - The Times of India
+- [Pays émergents] Bhayangkara Presisi Indonesia vs Persik Kediri: Total Goals - Coinbase
+- [Crypto] Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh - Investing.com
 - [Chine et Asie] China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin - Bloomberg.com
 - [Résultats d'entreprises] Take-Two Stock Prediction: Can GTA 6 Push TTWO Above $250 Again? - TradingKey
 - [Pays émergents] Oil and gas GCCs in India moving beyond back-office work to high-value engineering and AI: Report - www.indiagazette.com
@@ -455,8 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail
 - [Marchés mondiaux] Is This the Most Undervalued Stock Heading Into 2027? - 24/7 Wall St.
 - [Intelligence artificielle] Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Nasdaq
-- [Crypto] How Much of XRP’s $51 Billion Market Value Could Holders Actually Cash Out? - 24/7 Wall St.
-- [Anthropic] AI Safety Measures Workarounds Reported - App Developer Magazine
-- [Anthropic] Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail
-- [Intelligence artificielle] Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - Yahoo Finance
-- [Pays émergents] Russia’s brokers cut 2027 MOEX targets to about 2,700 after missing 2026 by a third - IntelliNews
