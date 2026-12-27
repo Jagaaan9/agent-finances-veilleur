@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T03:10:40.894065+00:00",
+ "mis_a_jour": "2026-12-27T03:20:40.750745+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45997.98,
+   "prix": 46007.56,
    "devise": "EUR",
-   "jour_pct": -0.19,
-   "mois_pct": -16.64,
-   "volume": 3.5296491,
+   "jour_pct": -0.17,
+   "mois_pct": -16.62,
+   "volume": 3.53808836,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "BrandywineGLOBAL - Flexible Bond Fund Q3 2026 Commentary (LFLIX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSDBRZm1IMlkwLWlBN0FWY2Joa2pWU2NvSnNQWXU1RVVkMVVmTWhuU0NkdVhXdUZ0UDFJRkN4ZmtheFFEbzRFa3dyb3pkVDVPczVSZ2VSX18tY2lGNWNwZ3VqY1k4bUp0b2xXNkpSNGJ1U0wtZXNzWGJFVUlHbUVDLUYxazZiSEVFSVZZNks5bF9VRkZzU3VLMTkycw?oc=5",
+   "date": "Sun, 27 Dec 2026 03:05:00 GMT",
+   "vu_le": "2026-12-27T03:20:40.750745+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic may see about 14 billion shares becom... - Pluang",
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ1NOenNHeUsxWWM2aC1CM0pJbEFmRmdoNXVqTkVlMXVhdzN1UjJod2ZqaEhOcDJJY0VzUWtvWllqR0JObDAteVAxenJ0Zmxhal84dUxIUmNwS1hjTTNzUjZWcnNhbzM4RXpybXItSVVsUVJ3OHhoakJaYUxBUU9uclh1ci1JRmJmT0ZKVUVIdw?oc=5",
@@ -6418,13 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHk1aWxzRFNTUzM4UzZDbUdibi01cUEyMEdLTkpsSFplQkhrZDVITXp3ajBob1U5TVVndkZ2T1FfT05RaUh2WFdmUUxqQ2E4U25mN2xMdnZqbWgxeUwtbnZKN05JQ0VSRkJsNENXV2tCN2lSajZFeXoyeUJ5NjFDWHY0ZzNXR1RZem5JYWRSendEN1pDQlBLUjVQNXJjMUh2QnNKTzZ2QVVtUQ?oc=5",
    "date": "Sat, 26 Dec 2026 11:02:09 GMT",
    "vu_le": "2026-12-26T11:20:57.272056+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcDczNWNMak1KNFYzQWFlbzkzM1NCdnp0djFyZGhVZ2VXb2dhUjNNMDdTZVJ4TEhpZkgxSlZseUlkamFqeW5DejZxR3BoQmxNNVZCUVJSTFNXYWpOWWRCcVJjUjA1MjI5TkVndmpQYU1YOG5UWFhGNmZwUVFPazUzR29CVWI2WGNCSU1XWXpoYlhSLS1jb0hJOQ?oc=5",
-   "date": "Sat, 26 Dec 2026 10:48:01 GMT",
-   "vu_le": "2026-12-26T11:10:39.671317+00:00"
   }
  ],
  "erreurs": []
