@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T13:30:41.334340+00:00",
+ "mis_a_jour": "2026-12-27T13:40:39.292287+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46563.02,
+   "prix": 46186.67,
    "devise": "EUR",
-   "jour_pct": 1.04,
-   "mois_pct": -15.61,
-   "volume": 33.83209205,
-   "volume_relatif": 0.21,
+   "jour_pct": 0.22,
+   "mois_pct": -16.3,
+   "volume": 37.05913451,
+   "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3628,6 +3628,83 @@
  "actualites": [
   {
    "sujet": "Banques centrales et taux",
+   "titre": "La Fed face à un nouveau test sur le marché du travail américain - Antigua News",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXo0OFMyZnZjSjdIajUzVExKcWtTVzhHa1NEa0NQaTE3WEl2bFRKMVdrWlRDX1pQYU9KY19BZHE5dHZ3SXdKY2MwS3JQQS1WbHNzVG1IS3lDXzc0UVc2czd3eVRPOUxISUNwWTlETi15R2hXMUZyd3o5cmZyMWJyTUszUGFpdnNzRk81eHpna05XcEFqWVhDemc3dVltSmpMWFE?oc=5",
+   "date": "Sun, 27 Dec 2026 13:28:44 GMT",
+   "vu_le": "2026-12-27T13:40:39.292287+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Weekly Outlook | Fed minutes focus on分歧 over rate hikes—can the \"Santa Claus rally\" return? The deadline for Trump to sign the CHIPS Act is approaching. - 富途牛牛",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUnZsOFhSeVdfLWt5aVRIbVhGZzNaeExtU2QyMUV0eWNETEFFYW1sUHlOSWgzRHd1VVBwUTVQOFVzOWFKSU15QktMZXVGUlpTcW5HMjFicUllQUVyS2MyRjNmbzV2U2JWZmhPQl96ckFqN0Iya2hvSVV0TmdKM1E0ZGR3ZDN3UGV3TlJjbW1pLU9GRjJiOExmUzgyTTRwdlU?oc=5",
+   "date": "Sun, 27 Dec 2026 07:11:00 GMT",
+   "vu_le": "2026-12-27T13:40:39.292287+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDY2SFFCTzdyVFZ4MEpEYVlWUWdrdTlETWY1SGpsODNOZlcydG1Oc19nYnFHOUpnTEdiZzU1YXRaSjcyTTk3TVlpWExiWWtKUWZPSHB5aVdheWVWaGVvOHNFem5iSUdJRG9NR0xUS3NDS293WGdSNEtuX3N3TGd4MFBOdEdTYXlnN3NIMEY5LWJEeG9RY2RyOXE2Vkc2Z091dk9tY2ZKeTlMYzA?oc=5",
+   "date": "Sun, 27 Dec 2026 12:20:00 GMT",
+   "vu_le": "2026-12-27T13:40:39.292287+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia stock price prediction: China, Donald Trump hold key for Jensen Huang-led company - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT3FKdFZBaGJVODZfakY3aXpiVGgwR0hhX3hYa3JUaHlNRjZ5OGk5RDY0ZG5LU0pXYVZhdjVlY2lEYWtMRlFZZllvVkNPa2puSllXTlBnQUk0M1VlMHQ4R3lOb3pIc0JqREtLWnVEWGVZb0JRVTloa2hJV2FhcVRpNThhY2REdWlab0FBMDhPa1hvQ1J3Vk9XdjVHSTJOWk9zN2dBWnBValBHQS1Jd2hTc1kzWTlhM1BGbzBxN203dTFvcnpzQ2l3VldpZUV3QS1WS1RyUVJORU92NUxYbFM5VGNiaWtTV2FJbWRR0gHwAUFVX3lxTFBsVmRZNmpRaldVYkVna2s5X2FRZ2FiMUx6QlVFSGk0VlZWOTFvNTdZYlVsOU5kbklsbnBPbDVoa3VHUm5FTUNLUGMyN1dCQ1JOWTdhV0FvaFBZNGczM0x1XzhyemZhaVI1MVpUMmhsRF9SbHhEZmdOY1g4VXE1c29yTVVJY0VqOElOWmJXbXdJczdKM011SXVvNEFWbmx0dndXcGdjbTl1Zm5oWmJMSHRfQUNMOGlKOUxoVnRwTExzY1duZ0x3SzBqWUFRVmdzeEZDc1hSM211Ny1Wb1dBa1NQLTlzZl9XX3g4S2VlMERTVw?oc=5",
+   "date": "Sun, 27 Dec 2026 13:11:11 GMT",
+   "vu_le": "2026-12-27T13:40:39.292287+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "DoorDash’s Instacart deal comes with a $1.25 billion catch - TheStreet",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZVBfaW03VDJUUk9kbENwYWRCOHp0LURKZzdLeHZnTGZVUzh2ZDZZQ0s3TldDUEdNeXpZRkpNX01Nal9FeS1QXy1zWE9QeWxjSWJYQTVhYmxCZ3A5X0VocW02V043U05oNkRrWWpRUm1NZGkxeHpndVJDWFNyaEtLcHlJOWhJTXBuZ21ZZmtXcVBOcDA?oc=5",
+   "date": "Sun, 27 Dec 2026 13:33:00 GMT",
+   "vu_le": "2026-12-27T13:40:39.292287+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Microsoft's Azure Turbo: Beat on Revenue and Earnings, Raised Growth Guidance, Stock Jumped 15% - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR3ZBWnNicHhiTHRWNWRqdGlvU1dvaTh5WldIZE1DcmN5SHc3TVRDLS0xaE8tOWlRMHJBeHhhbl9IMTRaSW55RWtjYlBuaUJGTENzQlUxdWg4OWVRZ0w2SlRqOEJQbFkxZkZpYWJyWnUwUDhaenBxakxnYWt4U0dsdmF5eVpVeXp4N21oTlBNLVk5QXphOFF0RFRQQk1KUVo2bjVJSXJhSTIwNHdWdnJYVVByVl95cGpiUHA0cUE4b25ZaGFSaVUxUFQ5WnNaSUtE?oc=5",
+   "date": "Sun, 27 Dec 2026 00:22:31 GMT",
+   "vu_le": "2026-12-27T13:40:39.292287+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Markel: An Undervalued Compounder With A Capital Allocation Advantage (NYSE:MKL) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXhUdHhiQ2s4T19EV2swejl2UC0yUUJxc0h4XzlRWHRJY1JaanVtbmItMl9LOTRjdmZvalF6YVZQWlhCNHdCVnAzZEdmQTJQZkExTHpHblVjSjFKSy1ubExha3FFOVh6RVBOR2hPdm9UZEtVdWY4TW9NOE4tbzg2M09KOGxZQ3BObktZZHM3R1ByU1Q5Njk1QzJpVFZDNlFoS2FpOHVpZw?oc=5",
+   "date": "Sun, 27 Dec 2026 12:35:45 GMT",
+   "vu_le": "2026-12-27T13:40:39.292287+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "International Seaways (INSW) Lifts Its Payout Plan, Is The Stock Still Undervalued? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRGE3VG05dVZBX0pWdWhPdkx1cXZRU3VsNGVQNzE2NGthT2VsMnhqUGFha1laazVQdHNwZ0l3OHllLXk1ZUtVbG8xQUZXOU05WmNEMkdWZEYxTjRrSG1LeG1MSUhORGlya0I0N1U4YjVtR1gzVThDR2xBeFAwWVo5Zk52ZTJYZ0kyR0ZmRmF6UzNIaGp1emN6RGdrSXFlVDFJdXcxdjNlanFGV0FEVXB4U2tkZ1gzdWlIWXA2V0FQcjR4U3NXMnpTSEhOdE01LUdMb1HSAdcBQVVfeXFMUGY4RHJNeDRTenFSbVFwaTBicXE0OWdhSmp1OVY0VkZDQ3FiMzFOb1ZWb25JNThWYVRwWHpyUEJ3M3BEWENiVFhQLXEyQ2M2TjZVMXFxOGgtc21lYVNuY1g3WXRCZVJQaDQ2LUZyWHFvNlZUeVU2TXlRdDdVSE04ai1BbF9YUXV2NGRYV05fQXJ4c2lhWEJsY1lyVGRiQ0gwbnZ1VVlZM2oyQVVDalhBM21vWFVBY0MwMzFsMV9PYjR4dUpiOVBzUEg1SkpaSDQyTmwxQkw2U0E?oc=5",
+   "date": "Sun, 27 Dec 2026 13:09:19 GMT",
+   "vu_le": "2026-12-27T13:40:39.292287+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Upstart Holdings (UPST), Why Is It Getting Fresh Attention? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYlc1SW0wRWNEQ25wNUhTdVFlRmMzcURVTnB0X3pWWnFXcjRxUGc5ak5IalUxaXNYeU0teU81T1RYR09tWEFjSUNuenZ6aUVaSFhXaXRISlJna3F2b1l3VHRsX2FhSE9fREJzU1h4MmlWbW8tT3lubGlUSlA4R1V3Rl9tVml3Ml92SXVjbHI3LTItOUZrdl9wNzlyb0RHQXJDSU1OQkpqU1gxbDBEN3UzYnVCVFJuNWdwaVhndUVpU0xDTndaQXhCekVlaDgxYmFDM0hNcDZVbzI1czlv0gHiAUFVX3lxTE8xNG1LbUx4a1BtQ1VIcGxudHh6Wk52Y2RYZ2VKSndaTUpKcUFuZEJpelJxTWp4VGVuYTNMcnpKcHpxVkVoOFBCLVpFeEdMN0xheXl2TkFpT2FsMkdMaXZnUmloVHU0MFAtc0dKM2dxanpQcmlwdDlUcEE1ZEVVWnZ2TTQ1OXp0TUppa2I0THRaYlE4dzlzUWQydTU2MUY2Nk5ybkVFekFVVngyTVlYU2NRdG9oR3ZfNEtET3VLV3Z2b0tPRkJrWHJQWHp0YWUyZkd5Rk5hY0dzVkNrR0lQbWdDdVE?oc=5",
+   "date": "Sun, 27 Dec 2026 13:09:18 GMT",
+   "vu_le": "2026-12-27T13:40:39.292287+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTXlPMWp5MENzRXRIUjAzQzF0TnA3alFzY0V0UHVsdWRPbE5ILWgtdU9BWUZBcHN2MXVTdlVFeWVMT3lTMWVHWDk2Z2drMm81V2pOdm1Rek1LSzExdmFoREZuVWVJb1hqQkFTdFRES2oxdl8wNFRyQWpad0R4Q1U0TWE5a0tRY0tYR2tUVEZDeHJiaktXWnlQZTh4T2hOWk9Vb0lVTjNfT3lxVGtUUmNuTXdYWi0ySTZGY3h6LW14ZWxpX0pQMUFQaWFfa1EyX29UTTd2d3RmaGhvYV9JTFlXcEtMeGJCRU0?oc=5",
+   "date": "Sun, 27 Dec 2026 13:01:00 GMT",
+   "vu_le": "2026-12-27T13:40:39.292287+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Chainlink Has Outperformed XRP in 2026. What Could That Mean for 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ2N3SWdKUGNLc2xSVDJjRGRydG5TWHdFbFlqY2lpNWFBaGExZTNkeGdRSEpXanR4QmF3NG93bHJzRGRyUWx2NDVpOC02QWZqWDl2dE1fQl94emM2TkZVYU1iOFZHQThxVExlQV9GWnRzVi1ueTZfM0tCSGQ2amt3bzVhNFlKUTR6Wnl4Z2Z6Nm55Z3U1MFZnZVprbjNTajNfazBEczVnaVptWEo2TWlfaVNMSmxXTTlha2dYejFjdU9mZXhiN0E?oc=5",
+   "date": "Sun, 27 Dec 2026 13:19:00 GMT",
+   "vu_le": "2026-12-27T13:40:39.292287+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
    "titre": "Cours de l'or durant la dernière semaine de 2026 : Nous retenons notre souffle en attendant les signaux de la Fed et les données sur l'emploi. - Vietnam.vn",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDdtS3ZuaWpvZTlZamlMSzRmQVAwZEY4YlR0eGJjREcwZ01BdUl3UlEtZnloXzE5aS1SOUdJRDRpcFhlWGU2MzR5d242SldYNFN5SThVTGNCU1RTVFBvUjl3LWdLcENQSTlNMXZPRWNpYjdKcHFDdGE3TVl6R3NpOXczZ2gxQnFPOVNWbm05MU5SSWNzVTRxNk1FSUxfbU0?oc=5",
    "date": "Sun, 27 Dec 2026 13:10:36 GMT",
@@ -6348,99 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSEJfQW9XeEpIbTJseHlBMVp0ZW9fWHNqX1VNRENGMHdfSkx3UXYzTjA2Y2NXcWV1c2dlVzJVallnVHBOMlJ1WFVXS25kQ1hjczJ0cFRqRVNKUlRFeDM3b2QxbTN4ODE5WlhMVk9TNzB3M2VZQnFoRzI5cjUxYkxwZzFCYkJad1huc1VfMl9ZcV9vSG9iRC1KZmVaTlJOaldNa2dNQW93SV8wY1UzVE9namdVOTBCQUEyRGQzc3NQQWk1elU3UTNLemt6cWM2MWtWYUFjaUV6VDdWbTZWbkE?oc=5",
    "date": "Sat, 26 Dec 2026 20:30:02 GMT",
    "vu_le": "2026-12-26T20:40:39.172445+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWjFjcGljTEQxR2VrV0xaakdRZG5xaVd3V2dpNUtYZEpGZF9yWHZvRmdDR1RIdm1zWjluR1p1aDBHWnowRDBjcFRZSXZYdnFFSUtWT0xXVzNmUGd6MVcxOTEyQWNJWU93b3NMVDV2WF9vWnJmN24zdlpiaGgtVE45Sm83Mno5LVZSM0RqQjc3QmwzU3daV21FeGRqemloeWprQ01kWXlqQjFHOFUwQkU0aF9waUkzZWpkU255ZWJwRmNPaG01dTZvYzk2bGZHTFdnZGNQd0FQUW04NzZJQlE?oc=5",
-   "date": "Sat, 26 Dec 2026 20:15:02 GMT",
-   "vu_le": "2026-12-26T20:40:39.172445+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase CEO Brian Armstrong Takes On Stock Exchanges With Trades That Stay Open Overnight - Observer",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSi0wOXQyYkR3bUtIaGhrTVZYb1czTDBkbmd5bEN0UHZFN0d6RTNkcEZWaV85aEc1aHg3UVQ0elNJM0xjel9ERDRuSnpTRkpxelUtcEYtUVdLUWhhQnYwQy0wbk9WdFd6S3BEbkFnQkRDb2dyWTV4OEtiLU01SHNCVVp2YnZaWVFrS3BJNnktX0s3S2xPZTRINEczMFFNbUUwQjZndWFrQm9IWEJzMUx6ekhRNWJBb0hOTVFfbg?oc=5",
-   "date": "Sat, 26 Dec 2026 19:55:27 GMT",
-   "vu_le": "2026-12-26T20:40:39.172445+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La controverse sur le déménagement de la Banque de Corée à Sejong soulève la question de l'indépendance de la banque centrale - 재경일보",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YOTlqb21XSVlGb21COEk0UTJMS0haa2t3N0g5Z0NVZ1Vha05SX1VGTE5JZlRiVkhIeFZ6T2NEZWRQY0p5dTdSaFNSZWcyNlN2ajliX3F2RHJrSy02VjA0Ng?oc=5",
-   "date": "Sat, 26 Dec 2026 12:50:16 GMT",
-   "vu_le": "2026-12-26T20:20:39.706044+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Ares Management Corporation (ARES) Stock: Rises as XPLR Buyout Offers 100% Premium - Blockonomi",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXdya1ZmbkF5RnBaZVZDUFlWQmxOaTRNYUZETTNKVWpoUmI0TzhJWlU5eWtvVHJxMnI2ZmNuOUt2OFNTRm41TFJTNHhkNWxwUGQ4ejJ3V2c3TVZFc3pjcGdkWDZ1cU4ya3MwT1p1bmNtR2IwckllY0V5Q1dkUUNxc01WX05xNElJUnR3dVVvREdWNTBjckUyY2VsVnRiTlpTTTR0Rw?oc=5",
-   "date": "Sat, 26 Dec 2026 20:11:59 GMT",
-   "vu_le": "2026-12-26T20:20:39.706044+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Yearender: Global economy presses ahead amid mounting strains, shifting dynamics - https://www.indiagazette.com/",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONFFZc0pyQ0ZnQ1dXSjh6RzN6MHpDc09GN1FiUkZxa2VOc3VWM2JMbktxb1lzX0ttOEwya1J2R2VrY1ZzdWhHcFpwR3JjdTE5cGdlRFhwOFVwRVdEcXQ0Q1VtcFJnUzNHcDhmdExzQVdWeFVOV0IzQmFBVWEwSzlKdGQwa3pZamxpcHB6RHd0c1ZxbURJcmtSSy1oT09zVnNBLW55eVhYb1kzSG9xbW4zNkJ2NDdJRE9tX3ZROHlCYw?oc=5",
-   "date": "Sat, 26 Dec 2026 06:15:00 GMT",
-   "vu_le": "2026-12-26T20:20:39.706044+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Why USA Rare Earth Stock Surged 19.7% This Week - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHRMU19naXl4djdnUEJ4SHkwYkI1UTVUdXhBOWVtN2FGTUlXTzByY3lBUUZRNENoUFducVJyVVktVHFJOHBvcmR0RjFrbjRHQURNN1AwSU9tSG0wSnJuOGJWOGxHSExLRlFySW4wLWFZOW9VSDZtSEthWVNWLUNnNkxqNU4wUFhrcVZDZkNHYS04d3JUdDRRWUlxVmpFN0RhdWY2QWlHTzFYb0Iwam50T3Brd09Md1J3Skt0S2hEd3ZBRzJZLWZJd1Fn?oc=5",
-   "date": "Sat, 26 Dec 2026 19:28:56 GMT",
-   "vu_le": "2026-12-26T20:20:39.706044+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Solana or Sui: Which Faces the Bigger Supply Challenge During a Recovery? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmM3cGFlb0xHa2hhZktNemxkakpkbFJRQzdJcDRfZTJHbDRWWjRDWHY4cU5JTTl1Z3pCSzFNMnZTa3B5TlYzT21Sd2xKM2RONkRDa1l2QjRiYlo0WXJiNDFVa3BSWjBENlFyUjRvZ0lacEpRb0FkVUNlQ256dzQxSU5XX092Rl9uTUtUTDRLY1c2MWNKUk5BOHlYb2h1dmk0dFNRSE1qbW02SG85eTRfS1IwemprRVFSaDR2VVZ6dEI4MWpHY1ZrTXln?oc=5",
-   "date": "Sat, 26 Dec 2026 20:11:00 GMT",
-   "vu_le": "2026-12-26T20:20:39.706044+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Saab AB (publ) (SAAB-B.ST) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Qc253bVRQWGVxU2NBN1MtRnQ2aHhSOWRYSW5TTUJOWjJ0N0RZWTFWNmRFcG1SaXMwU3o1N0VIMkdIU2J3V2hHaF85MUdvRlhwSHVlSWlybzg?oc=5",
-   "date": "Sat, 26 Dec 2026 13:33:43 GMT",
-   "vu_le": "2026-12-26T20:10:38.646032+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Why USA Rare Earth Stock Surged 19.7% This Week - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV3lHV3Vrc2RPYk0tSEdaUmRZaE9NUFB5cGE0WDFUZ19pQ0VTdlpMRzRhQlE3S3NaYUhtNHRaUVQ4anB1Qm5ab3BkRTdYNmV2WjR4QzlweUUwbDE2TjVvN3dUVUNnSDJTbjBoSGZZZ3RmZ2tuR2lfUE1pTmtVRVV3UmlzaWZCaVVEM2Z2Q3pNWmZFTzN4Qy01amNnMXdZYXY1ZGZjbTRJVWFzaGh4YTB4ZU5xbzNRNFl0c3hpY2ZiSktXS05uUWVyZWRESXRYQQ?oc=5",
-   "date": "Sat, 26 Dec 2026 19:28:56 GMT",
-   "vu_le": "2026-12-26T20:10:38.646032+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 26, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTZpRkxCWHZSQnZ5ZXd3VjBCNjFaZlhHRm1jNzRhdF9WZ2RxOGt2cFY4Wms2VDhUNTVTOVpEeW1OeFM2c1dqMXdaRG8xZXFtOUEwZUpmdGdxMHNldENVUkNVV1Fhb0gtcFpJRFZKZkFnZjR3S182WloyeklXeFZrUzA2ZElISVVUNmhPeXdWMnh6aWUyVkpoY0lCVk9xWHYya3ZRSVBSNlliYXpGN2c?oc=5",
-   "date": "Sat, 26 Dec 2026 20:05:00 GMT",
-   "vu_le": "2026-12-26T20:10:38.646032+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 26, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNakFDaGZ1czlfWnpLOEp4SzVzVlNxYlo3RlJBaHd1c045T3ZpaG0yc1VONnZGX3B5c2oyVi1NSWRnWmVUSC1NYUNjWHpUMkNzWE9VQ1BhX0RyT2NOMlZlbThyckZHa3NEWkY4emNNWEVFLWJxams3S1JMUGdtMWhrYW1qRW5yTkZ3SERaSFl2eWgzNGFWbHRGejdmSGVmLVBOSkdYUEVYb2dpUHo3anNF?oc=5",
-   "date": "Sat, 26 Dec 2026 20:07:01 GMT",
-   "vu_le": "2026-12-26T20:10:38.646032+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

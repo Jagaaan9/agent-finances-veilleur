@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46563.02 EUR, jour 1.04 %, mois -15.61 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46186.67 EUR, jour 0.22 %, mois -16.3 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,17 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] La Fed face à un nouveau test sur le marché du travail américain - Antigua News
+- [Chine et Asie] Weekly Outlook | Fed minutes focus on分歧 over rate hikes—can the "Santa Claus rally" return? The deadline for Trump to sign the CHIPS Act is approaching. - 富途牛牛
+- [Intelligence artificielle] What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps? - Nasdaq
+- [Intelligence artificielle] Nvidia stock price prediction: China, Donald Trump hold key for Jensen Huang-led company - The Economic Times
+- [Rachats et fusions] DoorDash’s Instacart deal comes with a $1.25 billion catch - TheStreet
+- [Résultats d'entreprises] Microsoft's Azure Turbo: Beat on Revenue and Earnings, Raised Growth Guidance, Stock Jumped 15% - TradingKey
+- [Petites valeurs en croissance] Markel: An Undervalued Compounder With A Capital Allocation Advantage (NYSE:MKL) - Seeking Alpha
+- [Petites valeurs en croissance] International Seaways (INSW) Lifts Its Payout Plan, Is The Stock Still Undervalued? - Simply Wall St
+- [Petites valeurs en croissance] Upstart Holdings (UPST), Why Is It Getting Fresh Attention? - Simply Wall St
+- [Crypto] Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - 24/7 Wall St.
+- [Crypto] Chainlink Has Outperformed XRP in 2026. What Could That Mean for 2027? - 24/7 Wall St.
 - [Banques centrales et taux] Cours de l'or durant la dernière semaine de 2026 : Nous retenons notre souffle en attendant les signaux de la Fed et les données sur l'emploi. - Vietnam.vn
 - [Chine et Asie] ‘Very difficult’: young Chinese find FIRE dreams out of reach as markets dip - South China Morning Post
 - [Pays émergents] India stocks face year-end test as rupee weakens and foreign investors sell - Traders Union
@@ -446,15 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Prévision Bitcoin décembre 2026 : cours du BTC et objectifs - CryptoTicker.io
 - [Pays émergents] FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026? - Livemint
 - [Crypto] The Dominance of Stablecoins Declines in the Crypto Market, True Signal or Mirage Before 2027? - Cointribune
-- [Marchés mondiaux] Wall Street Says AI Rally's Second Act Belongs to Hyperscalers: $1.4 Trillion in 2027 Capex, but a $930 Billion Cash Flow Hole - BigGo Finance
-- [Chine et Asie] CXMT Corporation (688825.SS) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Chine et Asie] Don’t rely too much on AI, says entrepreneur who rebuilt Webb-site database - South China Morning Post
-- [Chine et Asie] Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security
-- [Crypto] Dragonfly partner admits $150K Bitcoin blunder despite 75% prediction hit rate - Crypto News
-- [Banques centrales et taux] [Perspectives du marché 2027③] L’IA aussi devient cliente du marché des actifs numériques - WEEX
-- [Bourse de Paris et Europe] Agenda Bourse de la semaine du 28 décembre 2026 - EduBourse
-- [Banques centrales et taux] Prévisions USD/JPY de Citi pour 2027 : taux et objectifs de change - Investing.com France
-- [Banques centrales et taux] Virements bancaires de Noël : certains paiements attendront lundi - business-times.fr
-- [Banques centrales et taux] McGlone : bitcoin sous 10 fois le cours de l'or d'ici 2027 - Bitcoin News
-- [Banques centrales et taux] Prix ​​de l'or durant la dernière semaine de 2026 : Le Comité fédéral américain de l'Open Market (FOMC) pourrait créer de la volatilité dans un contexte de diminution des liquidités. - Vietnam.vn
-- [Banques centrales et taux] Selon Ryan Fournier, une hausse des coûts d’emprunt est la dernière chose dont les familles américaines ont bes
+- [Marchés mondiaux] Wall Street Says AI Rally's Second Act Belongs to Hyperscalers: $1.4 Trillion in 2027 Capex, but a $930 Billion Cash Flow Hole - BigGo Fi
