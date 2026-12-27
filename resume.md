@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46526 EUR, jour 0.96 %, mois -15.68 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46479.68 EUR, jour 0.86 %, mois -15.76 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - The Motley Fool
+- [Marchés mondiaux] NVAX, EBS, ARCT, MRNA Rally After Russia Plague Lab Worker's Death: Retail Traders Eye 'Contract Awards' - Stocktwits
+- [Chine et Asie] China Mobile Limited (0941.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Chine et Asie] NIO Inc. (9866.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Chine et Asie] The Securities Association of China calls for coordinated support to curb market volatility: report - The Standard (HK)
+- [Chine et Asie] CITIC (SEHK:267) Stock Looks Undervalued As Its 144% Five Year Run Continues - Yahoo Finance
+- [Crypto] Bitcoin Update: Is BTC Stalling Near $45,000? - www.stonex.com
 - [Anthropic] Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - The Globe and Mail
 - [Intelligence artificielle] Nvidia Vera Rubin: Up to 10x Cheaper Tokens, Rivals Close In - shattered.io
 - [Introductions en bourse] SpaceX Stock Jumps 19% on Day One — What Happens Next After the Historic IPO? - TradingKey
@@ -449,11 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Indian Real Estate's 7-Year Boom Has More Room To Run, Jefferies' Abhinav Sinha On 8th Pay Commission Opportunity | Exclusive - NDTV Profit
 - [Chine et Asie] Luxury complexes leverage Shanghai’s history, heritage as affluent buyers flock - South China Morning Post
 - [Anthropic] A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - The Globe and Mail
-- [Anthropic] Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - NewsBreak: Local News & Alerts
-- [Marchés mondiaux] Singapore stocks lead gains as markets rally over Christmas: Weekly Market Recap - Beansprout
-- [Chine et Asie] Shakespeare’s Juliet meets Chinese heroine Zhu Yingtai in explorative play - South China Morning Post
-- [Petites valeurs en croissance] RELX (LSE:REL) Stock Could Be Undervalued On Cash Flow Alone - Simply Wall St
-- [Défense, énergie, matières premières] FDLO: More Defensive AI Exposure (NYSEARCA:FDLO) - Seeking Alpha
-- [Pays émergents] Still waiting for Santa! Will Sensex, Nifty enter 2027 in the green? 5 factors to drive market action this - The Economic Times
-- [Pays émergents] Taiwan’s Taiex forecast to reach 50,000 points in 2027 - IntelliNews
-- [Anthropic] Can Anthropic Shares Surge Further After Topping $150? A Breakdow
+- [Anthropic] Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - News

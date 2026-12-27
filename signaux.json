@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T10:40:47.174611+00:00",
+ "mis_a_jour": "2026-12-27T10:50:40.905449+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46526,
+   "prix": 46479.68,
    "devise": "EUR",
-   "jour_pct": 0.96,
-   "mois_pct": -15.68,
-   "volume": 16.2530725,
+   "jour_pct": 0.86,
+   "mois_pct": -15.76,
+   "volume": 16.2961775,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,55 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzlaWU1NSWttOU83SEJDYUY0UzR4WE01ZHl4dGlZcklfS3FDTm5PNFJWWE4weTNQZy1pNmc5S0tkSkswSzZKNlRkNlFfa0dBY1FUazFiS3R6akpxQnRhcWdCSWRDOHRsUE1GMXJ1MThENDVGWnVMcG80WThydGRKSmdXTjBIb3ZrWERWcGdoZ3A3UW1sUVlCcDlwYnZaMHA3VUlqamt6ZUJ0TEUyMTljeHp4el9yUEE?oc=5",
+   "date": "Sun, 27 Dec 2026 10:41:02 GMT",
+   "vu_le": "2026-12-27T10:50:40.905449+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "NVAX, EBS, ARCT, MRNA Rally After Russia Plague Lab Worker's Death: Retail Traders Eye 'Contract Awards' - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRlVxREZ4SW1EY0FhRWIyNHVCV0l1NVB6WE1nSzhWUUZTWnAta3liUXJkM3JwNWl5MXE5NFQwcXJoQkh0Z053NWMySVlCVGdabi1mQXRCN1VJMlQwZXphYUpsZ3RhelVIeW0zZ0R0VzZFNFlRLTFBTHpqVkgySXNpOXMzRE9nSDByMlBSRTZCMjRqR3Fxd1duTE96T0thWFd2dE1PaFdyc1FEdy1NV0lvRmtrTkFSa3Ayd3RHQ1lnclYzM1VPaHJYbDdyUGhUVElGaEdsZnpxU1o3Zw?oc=5",
+   "date": "Sat, 26 Dec 2026 17:12:44 GMT",
+   "vu_le": "2026-12-27T10:50:40.905449+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Mobile Limited (0941.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ST2RvdHRsZDVWamxCMUx5RXRCV1VQTnhsTmVNbU8zMlluVXYzbk9GdGUyRHVyRDBSRGJxeVJsRTRuWjJrTW5obkJJZDNUM2piZ3BmeHFR?oc=5",
+   "date": "Sun, 27 Dec 2026 08:52:21 GMT",
+   "vu_le": "2026-12-27T10:50:40.905449+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "NIO Inc. (9866.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wQ0h5ZHd0ekRvZ0R0Ymh0ZWNwaTFWSTdJUlJRdmJRbjNvMDFueFduTjRqOG11Z1dfd3g2VVFsZVVVbk9IZkVmTXE0b2pLX1FOLWxZb3hB?oc=5",
+   "date": "Sun, 27 Dec 2026 03:57:24 GMT",
+   "vu_le": "2026-12-27T10:50:40.905449+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "The Securities Association of China calls for coordinated support to curb market volatility: report - The Standard (HK)",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQXExUUZRTzlLZkphSVc1TzJKYzBoT05qcnVDajBDT0luQi1TSUxhSWZfMWFDdENiMnZFbmZlb01nVVRUcW0wNXJkTWEwRWd5NXJ2NklWMkRwNGJMcjBGWUs4MnoydzhVaElQYVdqb1pENjNkeTIzbVFrMHlBZUFyc0p1QWRVX2RyVWp6OGt4VHQ1VHJ3aGhoNzgxdWdHOGdYRW4wSGE2VFJ3R2JZZGx2cEJCODB3UkIyV0RtdHQ5b3gtZkpvbFozUzdaY0x0emF2TlA1dHIzRUI2ek95akZHT1czc1Fvd2s?oc=5",
+   "date": "Sun, 27 Dec 2026 09:02:09 GMT",
+   "vu_le": "2026-12-27T10:50:40.905449+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "CITIC (SEHK:267) Stock Looks Undervalued As Its 144% Five Year Run Continues - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa2laNlFHWnJVSXVfX19NOWV1ejlpZlV3WnJxUWszcVhkcktrS3VMT3FmOTVnZFBDSlRJTFo5aXlsclRIRi1VVzdxd1NXZVZBc1dIZEhxSHQ0dGM3am1RR3ZKRWF2dGZCWkhfR29WY2lhLTIzcEtaaXlpQS1vNFNCa3YyV044VldhZlZzMzVTZUpHNHZvVWc?oc=5",
+   "date": "Sun, 27 Dec 2026 08:07:54 GMT",
+   "vu_le": "2026-12-27T10:50:40.905449+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Update: Is BTC Stalling Near $45,000? - www.stonex.com",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcktveGtkdl90bG10YXFyV3Y2YklxQ2wwbmlyZm5GT3l2THF3ZWtYNG5VSGJ1Yll1aFpMNEg1NG5LNHJDUmhoRXVlZ3ZueUhIZkVfeTJaSWVmTWplXzlqSUdEdjlJQ1FBc0hPRzZQV3E5STYtbUFXTkR5cElsbUFMMk1wQ1pHYmJpMU4tRTlKT1NNQjdw?oc=5",
+   "date": "Sat, 26 Dec 2026 14:30:56 GMT",
+   "vu_le": "2026-12-27T10:50:40.905449+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMGtQakZsdldYVlBDcjRSODVyZktmb1Uyb2JHYVp0YVhMUlRMSl9FczBBNzMteE94Z2lfQTRuSG1FZS16VjBxdHRRYUF4b2RROTh0Nlp4NWE4MW9YNmJYTngtdG02eWlBUkllNFRPN2N5Ymx5eXdUcFZjQndHVEd4QVJua1BnQkxvaVZSd2xnZlRqcDJ2bWRlbGRBdlpFNFpiWlJHWkpPX1N3UGxRb2MwMk5sNlNVdEhWc0RvcS1lYkZkX0NWTG5vUGI1YUtDRHZLWTE2TXdTbUhGLW1FQUwzMEtQMVd5R3VJRkRwdHE2VHBJQ0k?oc=5",
    "date": "Sun, 27 Dec 2026 00:55:44 GMT",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOaGNBdnY4Y0FmT29rczVJenltaFVKLTJfSVBuaEc0X0VqU3pVOTVFeVhMb25lYk8tLUVMQ0N2alZkdU1aTUN5T1AxSURKeFNsLXpYOVRkbndlZ0tYYzlpcEtQOWJNQlhxVi05MnFVdFpjdF9TZUQzZnBiUHI2ejZhakhVQ3JuNTlhM2QySUE1TC03aGFvT1NTM05NOUU0S29JQjN5c0NWOWgyS1RpUTZXY2kyMGZ0MkhEZUxXWXFYWjc3bmluaWdQRzJVbThqUVlUTVJzODgzNW52M2ZqZ0U5VXBza2V0WExrcW9VOGs2WldSbFRCeTFWUEQxRTduTEp1bElSSFRRaHVyUU9XT21CWHVGal9LN1pvOWowc3VGRXg3U1oxbUxIV0FpQ25JY3d6dVZR?oc=5",
    "date": "Fri, 25 Dec 2026 17:30:21 GMT",
    "vu_le": "2026-12-26T17:10:38.819833+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Three stocks could take 57% of Oman’s FTSE inflows - Oman Observer",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVo4V3J4M3E0aGNUQ08tbVNGeGZNUDQySVVUUEg4dEtSOHVFWWNnQ1RtLS1McXhDVkVYN0k5ZWkwc1Z2SkNfUnRENlhJOTJuU1g2d0VtN2xWUzE2SW9abXRJMkFWMGdJYml5ZU1DOVV5NkNLZWUyTmdCVDlyclByemYtWm83cGZUdjhjaDZKR2VLOXlJNkhJQUx4clMtRXJWNVI00gFaQVVfeXFMTlhCdVJQal9TdUpUcTVlS2NyVE1pTWFxWExCSGEyTjZOMmdQNVNsaXVfQm9ib1VHN1M1cjU4eUdyWWxwV2tLZkJJNGpLNm9VV0dtOW1QR2pINVhB?oc=5",
-   "date": "Sat, 26 Dec 2026 16:57:01 GMT",
-   "vu_le": "2026-12-26T17:10:38.819833+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Columbia Small Cap Growth Fund Q3 2026 Commentary (CSGYX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTll1N1p1RnpJYlZiRGk0UVA2LTN5dWt3WVBmc3pHNmp3TzZ1SlU4TGZETzNUSEY4SFBibW9MalJyLVRPbklZMVBBNXNRdDJwMFpnLTh5S1E1VjlzcFFmTjZrT2d0NUl0Zm9LTFU2S1hzZTRYYjh0SWwzYUFmakZXS0Zxb3ZtcGpWUVI5ajF6UUo3RHBBM0hBbmNxTmh0VEVUNGpqUWdSX2ZFaTY4Nmc?oc=5",
-   "date": "Sat, 26 Dec 2026 17:00:00 GMT",
-   "vu_le": "2026-12-26T17:10:38.819833+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 26, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTE1JSTcwQk1zWFdwRkZwZENYdEFHdXF3U2tIZWpoRGNLTzNCTDA4d3ZoMk5LMWlYeUk2aUVzNVhxNVNuczB2WVZqOEF2bVBaR0lkQ3JHZW5IUkV4dXA5RjFWekhXcll5V1RGQlFqRk15cl9fbms1VEJvM3hzU0RGR3BsQUdzeTVXcmFFY3pCdVVuV3pjdlNFUXVIZ0Z4N1pnTXBNMGJkbG9teFJOMEE?oc=5",
-   "date": "Sat, 26 Dec 2026 17:06:40 GMT",
-   "vu_le": "2026-12-26T17:10:38.819833+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half - CryptoSlate",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHloYTE1bWJhWmxucFNfekh5T2VQXzRhZmlOX1NDYi1zZ1NNTE9aYlRjcmdwcC1IU0V5OWVtbHExMGJ3bUdoTDl0b1pnUk02a1ZEcmhQQUVFYS02LV84U2wyTWRJNTJxYndWMGtGdmZHMF9QdnlJRDNuU1dLNXBlMkI1QzZuYzBIY28xNUlZN3pVQXN2SjJzbDV6WjNjZldmOVlNbVVyeWZSaG5vVFE?oc=5",
-   "date": "Sat, 26 Dec 2026 16:30:55 GMT",
-   "vu_le": "2026-12-26T17:10:38.819833+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Circle’s USDC falls below half of Solana’s stablecoin market - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMG9PbHdfRnZZZ3l0eno5c1AxR3UyQUozYTJqSHU4X2xSdFQ3NDJIZzJaYTM5N0w1QjBPMWE0WjRMQmowX0xGaS1RbDBXTndLc1NmekdZejdSaTZLM3k3UFNfQjZ1SmsySF9sdkVqSG1EODdrZUZsSDdycW1vVGRVMTVqM2RScG8tMWpYVldB?oc=5",
-   "date": "Sat, 26 Dec 2026 17:01:48 GMT",
-   "vu_le": "2026-12-26T17:10:38.819833+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Where Will Anthropic Stock Be in 5 Years? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IWmlRX1lqSG9rMmhpWU1uSkJGYlNVT0VvcEJpZ2NOMmRVTDdTRER3N0w5QW0wY3VQY2piaTRrVGlJSDhYLWdxQ3JEWGJOeWpsTExUQTU1ZXFFRmJ4M2Y4TzlDNHlXWUQwRDZHX0lUZ2FZTnA3XzB5RmhPTQ?oc=5",
-   "date": "Sat, 26 Dec 2026 09:39:00 GMT",
-   "vu_le": "2026-12-26T17:00:40.922736+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Bloom Energy Is Up 144% This Year as Jefferies Calls SpaceX a Key Power Catalyst. Can BE Stock Hit $250 in 2027? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORW9CcDNpdTJma0IyeUgzdG5zWDRaSFYzZ211b2dKRjE3WkpURC1QaXo1RV9XTW5fNTFpOC1fWllPWEtYdllPRVNwT08wMlZmU1Bjek9OaGd1VUpuM0FtYWdJSkVSTDZfZlFTZnVMZnJTX25xeTZmWndza1NDblpPV1U2WkFwTzRzZ29PTTRYd0Q5NlZZeF9weTBBZHRXMWV5N2l5R0F2SUlGUXJ0LUxqUE01d3dIX2JFejVOY3lMaFQ5R1Uwam8yOG5zS1B2RUlYNS1kTFFrVEJPOV8xTk5IcFY5dGhwRWs?oc=5",
-   "date": "Fri, 25 Dec 2026 17:05:00 GMT",
-   "vu_le": "2026-12-26T17:00:40.922736+00:00"
   }
  ],
  "erreurs": []
