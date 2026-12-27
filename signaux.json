@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T21:10:39.889048+00:00",
+ "mis_a_jour": "2026-12-27T21:20:40.381167+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46531.54,
+   "prix": 46549.31,
    "devise": "EUR",
-   "jour_pct": 0.97,
-   "mois_pct": -15.67,
-   "volume": 74.70164216,
+   "jour_pct": 1.01,
+   "mois_pct": -15.64,
+   "volume": 75.17638302,
    "volume_relatif": 0.47,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic's $2 Trillion Valuation Faces a Profit Test as Nvidia Trades at a Fraction of Its Sales Multiple - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hTWc2blZMOXZ3QmxhRXpHZlgzdTJ4dVFUU1VEbFlmWms4cjRpZzhPMEVTMUZQOFJydFdMdHBUMW5adzJMbHZka3RQcFVlXzItdTJRekZhdmhNTlVnc2hXM20ycjJRcnVaSEc4WE1TWlNxeEwtd3c?oc=5",
+   "date": "Sun, 27 Dec 2026 19:25:00 GMT",
+   "vu_le": "2026-12-27T21:20:40.381167+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Rosetta Resources - Texas shale oil producer - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vV3BuSjdGQnpvNlZrTVdRb0FzWWdCVnplOUVfeFI4b2tYSzFNR3lFQk42Sk5sWC1RMWZ1NXJIMmw4ZlMxXzdxZ2dKRkMtZw?oc=5",
+   "date": "Sun, 27 Dec 2026 19:32:11 GMT",
+   "vu_le": "2026-12-27T21:20:40.381167+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 28, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaXl1OTl3OTNWc2NGblYtUmQ4QzdhbUppd2JGaTloNlNtT09ZSFpIR3pWMF92RF91b0NUbTY3Ukk4bUdUZDJITEtQWm9aNGVlZ3lqcG9lVUxjRlJFb2MxN2lFdVJpZHFReHFFUlBiSVFnMnZ5VE9wV1JaQ3pwdE5iZEluSGlSQkRyZlltX0w5MTR5Qmw3NnhmU2FTX21MLVBxRmt0NjJhTnpvMmxVdEZj?oc=5",
+   "date": "Sun, 27 Dec 2026 21:10:42 GMT",
+   "vu_le": "2026-12-27T21:20:40.381167+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "One market, two strategies: Why Bitcoin treasuries are moving in opposite directions - AMBCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcElDX25ac28tblYyaDRHeFltdXBKZXpBYTIyc1U2SGVNblFUQVJNQXRfZ2J2czROTEFVTGFfMkF2cl8yeUE4emFuM2ZvdWk0Q1RXM1RzOE1VUVNvelBYMFA3RzEyLXVrbWRSS0pvQTZDeUJRMkk5dG1vSTVTa0ZGY0c4cTk5NnBqbTdlMUE5MkJzNUpOSkQxU1JqNm9oX1VTbmdXYnRxY2k?oc=5",
+   "date": "Sun, 27 Dec 2026 21:00:46 GMT",
+   "vu_le": "2026-12-27T21:20:40.381167+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 28, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS0FodnBPWVJoZnZ0Ml85amQtS3dkUDRqdHlHRWVIeFBrc0plOEUyME84T01taXFycmpxcVF3UlhRbXo4cktsWG9QbHI5SzRMZktFdkM4eTFPeEROZHlxMkVSSDZCckxkcm5RRkhGVm55SERiN1Zpa3lsTnNnTDRfVTR2LTYxaFJiWDQ1X183NnVpVFpwVGdxcEEyMW9FRTdaTkE2MFRhNzVTaUxmOUE?oc=5",
+   "date": "Sun, 27 Dec 2026 21:10:44 GMT",
+   "vu_le": "2026-12-27T21:20:40.381167+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Capital B en bourse : 3 571 bitcoins, la dilution et la question du PEA - CryptoTicker.io",
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CU3owazNSZDZZYXBNWF90NmlKemdaei1uWXlJVmhDUE1EU1p0eEUzQmhvVGt1d3RPdEhvZFpIVDVoNDI0N1VjU3ZJRTlrRU1TTVh3bE1mMDRBVk5SYVlmbUNUQWIyMExmTVFvN1U3YjF4SUFpT1E?oc=5",
@@ -6389,41 +6424,6 @@
    "titre": "CATL Stock And 2 Battery And Grid Equipment Picks For Electrification Growth - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWjB3ZXZLSXc4VDNFTFF0SjUxb3NlaXdaOWpuNHlwVjVRdmxrMkJ2MVg3UUxoZ2puS19xZk40amdBam9BU2FWa3pud0Vxa0V6OWNzMjgzV1JTYmRHT09BaThvQ0ljSlN4ZGpzeDhLNUJwczVOSkF6MFEyTVVtYnZ4ZWQ4VXFqcFNtM0E?oc=5",
    "date": "Sun, 27 Dec 2026 01:06:00 GMT",
-   "vu_le": "2026-12-27T06:20:39.155259+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Stock Markets Falter on Concerns About Tighter US Chip-Export Controls - www.citynewsservice.cn",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ2dxa1RVNXN4dWJhVW5NWHFSVEpvQ0FHbDNVTXpHU0tSTkF4UWp2Z1gwUGMxV2RfamxOUjA0LV9YVVliRkFmc002LTR1Q24ydkNSVTdId0NCTjdpTDd1VkhuakZkUHE4SzR1TnFmMkNVUmZ0a2R1UTlZQ2JkaU9lOHIyYXRDM3gxVERjUkNIQmF6M1BMejl1VG9zdm4zTWhRNFpkdTVuRFN2dnVZalhTWkRqX0s3Rm9uRjVUYjc4b0xXcjMtZUFORHI5VVNLR00tVVRBY29LTTZrVk1BQkg0?oc=5",
-   "date": "Sat, 26 Dec 2026 06:44:08 GMT",
-   "vu_le": "2026-12-27T06:20:39.155259+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "New US chip bill threatens to widen tech war pain to suppliers, allies - Jamaica Gleaner",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZS10Wm50SC12dzZoei1kZXVhV1ExU1NiN3ZqZmUxTUZaclN6ZUt0RDFwQ05wRlFKd3k2dXFGbzJ3cnZjMU82dnBYR0ZMcVZaREFZdHBQaldCZEotcUhGOUpwcVdSaktVYUdGRHJfMGxtSHFmYzBsZ25JODVXYVp6ay1yel95SS15MkxCWUkxeGptMFJpNi1vRG0wcG55MF9JcXk0RUFLUldrdF9BaHZkQWxtejJwaTlk?oc=5",
-   "date": "Sun, 27 Dec 2026 06:06:43 GMT",
-   "vu_le": "2026-12-27T06:20:39.155259+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "3 Energy Stocks for India US Trade Exposure Investors Should Watch - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM25BRGNVaUlITGxMUXdZdFFib3BOVmQwTHg1a0RYN05DRU5XdTBsTnc4NW9aeDdhVy11Vllkc3RlaDV6Mmx6R1YyZjUycWlMR3BzcTcyRE5xNFRIS1BpZncyLWxXbDJhaFhxc3dFbDhiYVlXUTRxMlIzSXBCc003NlNKWUNfY3o4SUxnZnNEXzF2SG1BQ1Etb0Q1MUNaUElBckQ0TlpHdy04TkQwLWdZcFV2Z0stdUxLLURjOGV2QVlzaEU10gHKAUFVX3lxTE41V1YxNUt6LW9xQUJWcUI3NlB4dmRZNFhhbEVZbW93cThKc2JSc1BmVmJvQlJwSmNxLW9CZjYxSWdjYkhJRVRhZTExYjZGazlvSG5aY0dSWVFGNEtsZy1kRDYtQ0dLWHlwa280Uk9CUzl3dXF4Zm5CbFc5UURsc1JjdDFSaFZqTjN5VzM0NjRIaHJoSVVVekZIVlR0X0VvRUZ3ZUplbkhVYkl6X2ZDX3dnaXVYTEthX25lZjA4d2JwMWpNRFNoRUpZRVE?oc=5",
-   "date": "Sun, 27 Dec 2026 06:10:02 GMT",
-   "vu_le": "2026-12-27T06:20:39.155259+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Rs 13,805 crore selloff in 4 days, 1.1 lakh short contracts: Why FIIs are turning bearish on India again - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVVB0LWdUZ25YTWotTEhnZ19OREthTXFhUGFkd1VybDhDT3p6LVFMcFBqZmd0X2dmUXhnLURRdTJBVXdJcmxmTmZCYTEyaXpYeG1vWTN3ZkRqTFpJZWVwMmlPUGF4a3o2RURJX2dRaWNXTWJmOGlHckZ5dDZCY1pudXEtR0VOdEFFZDBnOW0xX2pEZHJXeVVhckhiNjhOdFlULVRGOC1tRk1iRV93RTBOeTYtODRkU0JjVmoxNFZrMmlBdjZhcF9RRmtEYmwxaDNnNFl1ckNEblV3TE5IUzgwUEVyYWVmQWoyVjRWdmp0cXM2WUptU2dvblp3cUpFSGh4MDNDMWhB0gGLAkFVX3lxTE1EUHBWSklhLVV1aU9iWTZQdDUwVjczc0VRZmg0TDZjZ0I2OW5YSHEwWXRxM3ZPSzl6WllvT0l2NVMtd2tkaWxKYjctbmdDdGNnaXZfZDJFWlBueXZ1MmZfZzNMOTVqMms4TnpvZkRpdDZFX1pLc2dheGNDZE80bXpWSEE2OWhBUHNaSTdncXRHSElMUmdyNUtULVVZZ0l0NTA5M3Z0RHZvdndnTm9wN1NCS3dBdE1UaDJWMkY3MDBYLTRCX2JjekhyOFBSZ2lNQW9uMWt1N1BoZlJibDlRU0w3aVcxbzk2MF9rWUZyenJTd05vRGx0UHN3WHREU2ttOVBSNTNaaG9QZ0NkTQ?oc=5",
-   "date": "Sun, 27 Dec 2026 05:44:53 GMT",
-   "vu_le": "2026-12-27T06:20:39.155259+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Generics & innovation: Indian pharma eyes high-value leap in 2027 despite global headwinds - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOUlJFcXhhT2doSm1LTS0tdkNPUW1xWjNDeVpHMS1OU2daWWhmZ3JEbTZFc3BpZ1puaUFQZjVRa0hJLXdXRmJIRWtuNUxVcTdjeXdYQXJfWmtYbDhuM09WOTVyNmVPdS00TkRkbkJzNmdaQU9EVHlpQl9ZNVp1UUJWUlRUYUNUNnF5RmRJVE8zNlM5aFU4Sm8yRjFObV9kNWVUT3llU0o4VE1ldlh2N0F4ci1hNHg4SlVVMm1uQUVzMjc0a0ZRMy1kYnVpNk54Um5OckxEX19iVUlZbTB4b3N3ZzhDd2pjSnQzVVE0aFZfSEpaUTFZdnpGdVlWVUFoVWo3RV9yLThscW9aWHhaRTlTYjJlbjPSAZQCQVVfeXFMTlJSRXF4YU9naEptS00tLXZDT1FtcVozQ3laRzEtTlNnWlloZmdyRG02RXNwaWdabmlBUGY1UWtISS13V0ZiSEVrbjVMVXE3Y3l3WEFyX1prWGw4bjNPVjk1cjZlT3UtNE5EZG5CczZnWkFPRFR5aUJfWTVadVFCVlJUVGFDVDZxeUZkSVRPMzZTOWhVOEpvMkYxTm1fZDVlVE95ZVNKOFRNZXZYdjdBeHItYTR4OEpVVTJtbkFFczI3NGtGUTMtZGJ1aTZOeFJuTnJMRF9fYlVJWW0weG9zd2c4Q3dqY0p0M1VRNGhWX0hKWlExWXZ6RnVZVlVBaFVqN0Vfci04bHFvWlh4WkU5U2IyZW4z?oc=5",
-   "date": "Sun, 27 Dec 2026 06:04:00 GMT",
    "vu_le": "2026-12-27T06:20:39.155259+00:00"
   }
  ],

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46531.54 EUR, jour 0.97 %, mois -15.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46549.31 EUR, jour 1.01 %, mois -15.64 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic's $2 Trillion Valuation Faces a Profit Test as Nvidia Trades at a Fraction of Its Sales Multiple - BigGo Finance
+- [Rachats et fusions] Rosetta Resources - Texas shale oil producer - yespress.io
+- [Crypto] HYPE price on Dec 28, 2026 at 5pm EST Crypto Prediction Market - Robinhood
+- [Crypto] One market, two strategies: Why Bitcoin treasuries are moving in opposite directions - AMBCrypto
+- [Crypto] XRP price at Dec 28, 2026 at 5pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Capital B en bourse : 3 571 bitcoins, la dilution et la question du PEA - CryptoTicker.io
 - [Pays émergents] Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027 - Nikkei Asia
 - [Défense, énergie, matières premières] Here's How Much Phillips 66 Stock You'd Need to Own to Collect $2,000 a Month in Passive Income - 24/7 Wall St.
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Columbia Small Cap Value And Inflection Fund Q3 2026 Commentary (NSVAX) - Seeking Alpha
 - [Petites valeurs en croissance] DPC Holdings (NYSE:DPC) - Stock Analysis - Simply Wall St
 - [Petites valeurs en croissance] PGIM Quant Solutions Large-Cap Value Fund Q3 2026 Commentary (SUVAX) - Seeking Alpha
-- [Petites valeurs en croissance] John Hancock 529 Enrollment-Based Portfolio Q3 2026 Commentary (JENFX) - Seeking Alpha
-- [Petites valeurs en croissance] Putnam U.S. Large Cap Value Equity Concentrated SMA Q3 2026 Commentary (PEYAX) - Seeking Alpha
-- [Petites valeurs en croissance] Invesco Income Allocation Fund Q3 2026 Commentary - Seeking Alpha
-- [Petites valeurs en croissance] The Gabelli Global Small and Mid Cap Value Trust (NYSE:GGZ) Stock Short Interest Report for December - MarketBeat
-- [Petites valeurs en croissance] Top 15 Low-Price Stocks In India To Buy In December 2026 - Samco
