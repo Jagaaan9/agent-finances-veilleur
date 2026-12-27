@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45956.64 EUR, jour -0.28 %, mois -16.71 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45994.36 EUR, jour -0.19 %, mois -16.64 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Why Are Nasdaq Futures Falling As Democrats Close In On Congress? - Stocktwits
+- [Intelligence artificielle] Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead - Nasdaq
+- [Petites valeurs en croissance] Ionis Pharmaceuticals (IONS) Ended Its Wainua Collaboration With A Partner - Simply Wall St
+- [Pays émergents] Koos Bekker’s family trust sells R2.8 billion in shares to fund luxury hospitality expansion - Cape Times
 - [Chine et Asie] NYT Reports on China’s Hunt for Taiwan’s Chip Know-How - The Defiant
 - [Pays émergents] Budget 2027: You Pay STT Even When You Lose, And LTCG When You Win. Is The Govt About To Change Both? - NDTV Profit
 - [Anthropic] SpaceX CFO Questions Anthropic’s Data Center Ambitions Ahead Of IPO – Says There’s No ‘Magic Wand’ For Compute - Stocktwits
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] ClearBridge Small Cap Fund Q3 2026 Commentary (LMASX) - Seeking Alpha
 - [Crypto] Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Yahoo Finance
 - [Crypto] How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price? - Yahoo Finance
-- [Marchés mondiaux] Rolls Royce Stock Gains for Sixth Session, Up 15.88% in a Month - JournalArta
-- [Marchés mondiaux] Wall Street Faces Rising Risks From Debt and Inflation in 2027 - BeritaJejaring.co.id
-- [Marchés mondiaux] M&G Extends Rally to Six Sessions, but Thin Volume Limits Conviction - JournalArta
-- [Banques centrales et taux] Livret A, LEP, compte à terme : hausse attendue des taux en 2027 - Dosya Haber

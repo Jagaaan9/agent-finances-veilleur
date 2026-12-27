@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T05:20:38.017939+00:00",
+ "mis_a_jour": "2026-12-27T05:30:40.651269+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45956.64,
+   "prix": 45994.36,
    "devise": "EUR",
-   "jour_pct": -0.28,
-   "mois_pct": -16.71,
-   "volume": 4.03785617,
+   "jour_pct": -0.19,
+   "mois_pct": -16.64,
+   "volume": 4.31179863,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Why Are Nasdaq Futures Falling As Democrats Close In On Congress? - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQclUtSFBHODhxN2ZNZGFMNVhvSklzZ2d4OW9ObFRnTUxhYzlWTFNPUzgwSGxuWFJybWZmdHhBblJKM1EyVlJGcFhha3pBTEFtcEVVSGhkaUZRRS04VHgtUDcwam1la2p5MTBxTWhORloyWWhJQWx2QWdNREEyUTBESC1kMXlwS3hyTnFzbFJtNk5EVHh2RmU1NzFTVGY1VHJ0c1lSazI2UEp6d0NEb1pDSXhmcXBkREpFNVFvNklKakV1LTZwZlU5Y3NtZ1hhT2ZOYmxpTzFLeFRtU1RBOV94MVpDT0hpYjYtelRmc0VwQUVaRVdiTlJ3MGNYMHlad01DRG0xYnB2QUFEdmp4ZF9BbE1n?oc=5",
+   "date": "Sat, 26 Dec 2026 15:26:59 GMT",
+   "vu_le": "2026-12-27T05:30:40.651269+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVVLMDg1bHJSeHZvM1BQa0h6Y1B4cDFDaExtNk1pZUtKTnlPNVllMmNhcEVkMUstMk1yR3JhcGs2WVpETTJGSTgwaVFUOFBkWlBFVzdKUkNVbFhnNG9aZ0ticWNOQ2tSU0FSYmRGQW14RzJnVzJnQktORmxZdHY1X3JzQWJ5aDI3YTliUDVGX0VBem5KVDM1VEJkdzI0TFlnd19ELVQ0SHZSeW9EeE02MzhVd2NEUW96?oc=5",
+   "date": "Sat, 26 Dec 2026 20:50:00 GMT",
+   "vu_le": "2026-12-27T05:30:40.651269+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Ionis Pharmaceuticals (IONS) Ended Its Wainua Collaboration With A Partner - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQXE4ZkkwdUl1YmVIVmpSV2F2NUtkZmt5eTRKdHZxUXhqY1ZLYnBydFZGZ09DcjNBMEJMOWsxWUJHc1p3a0txS2hjVkN5MklKN09JcTRxd0ZGU2t3ZzlFcUl1WjhJdG5hLS1YMUdESkc0TVg5T19vMGJWazFqVk1MSlk1NDBNYkx4bkRKaWdyTXVPYTlrb0RpaFZUTVI2WTJjTE94Z2ZUdk1sbWZhVm0xTVk2NEtBLVkxYkxBeUJxdGVZTVpENnhRbXNGb0pjVnJmQlpWYkFMZHd0THZKcXpWMm1tY3pxbEw0S1U00gHwAUFVX3lxTE9QejhDWE9hRGpaS1hzcWVvTGF3YkJTVGxxUHA3MzZGTmViN2hrc1N3TjZCWmtXajVOXzhvT21mUGdmUmgtdk15TVdCYjFVUmowQ2hWaVAxdnJ0NV9XX2hVbkZYM3IyZFl4c2t2N2hhNTI1N0wyRmdheWJzdjZVQmlBdHlfNkp1ai1fOHNYaXdVeDBJaVZaUWwyX2V6bnctdkFPNU1NR29qWVY0TnVzY3dPQkV0UDdSYmNrUEpLcTlZZGU5bkZFN2twUDRiQkJaMUJvNjk0OElCVlF0RExsaW5YY1A2cHRQbzZISl9uX1RMYg?oc=5",
+   "date": "Sun, 27 Dec 2026 05:13:40 GMT",
+   "vu_le": "2026-12-27T05:30:40.651269+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Koos Bekker’s family trust sells R2.8 billion in shares to fund luxury hospitality expansion - Cape Times",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc3NwSS1acXV6ZDB5UjVucmZhMEN6UmtuSlFYdXh5V1Bad0RDOXJYM2JSY0hDN0ZtOFZVRmxiMkRKUEpNd1QyV180NmtUSzFIU1huVGVjeG11YXFyUWJJbFF3THFiRTZqd3NzOEQ1VzNyeHFoeUlWclprZWxZYTB5VkR5LXNNY18tQjdreGoxdUh1TThnWUtLQjVMMnhNS2lvdk82N0tKU1FqRHUwOThEMG9OSXlGREtLWWxUVmlxejBGN2JNMjVUTWQ5TmdZcGtqVkpaVWFCdTBVNmlIYVl6Wk8xMnY?oc=5",
+   "date": "Sat, 26 Dec 2026 13:08:12 GMT",
+   "vu_le": "2026-12-27T05:30:40.651269+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "NYT Reports on China’s Hunt for Taiwan’s Chip Know-How - The Defiant",
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUNtSEdFRHVvZ0FSZnNRamhlZllqWmdpMjJlVHlLUVA0RUFMS0hUbmVEQzQ3TGs3SWJoYkJzRTI5SXkySXAyMm02a3VIWkg1cVdQUlBHLTdPbW9zR0NWMlZJQWlPb3NWXzZIRld3UVdCaHdVdTFLTmlQbExTSEZ5bmhjSjVuVEpOeFNqUF9DZHpsNHRRcHZ2Q2p4NW8?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZE9VeEFsb0o5cENnN0xscGxvOTExOUx0VGppOHpWOEhrdEtoenZUd3lHcmdQeWJFdUs0UTZZWWYtRVhkZ3R5NnludDRMbHB1bTJ2N0pmd0twZlJPWklUbWFfRmU2TWM1dC1lMHZxdGlSbzdEMWVnZGxaMzdQZzZPV2RtOXBhMWlvVGxVcGd1Y3JNMm1HaFV2dFh1enRoVS1jVXFpeDlIeDIyT1RGSHQ2Z2l1N2thNTRManhaNnZTZmEwdmpx0gHMAUFVX3lxTE1QOEgyVnZBYmFxODFjMDdseUJoOTFBSllBTkgzMzZ1RkVQV0gwSHlUcFctMU00Y0hBV3VYR3lodEV3N0w2bmFkZ0xPdHI0V3Y0RHQtdUthQlZqa1pjQklKUThiYVpHYTZ6Q0FWQWxCQ1AxTEVZMm55OW9VZEJZN0x3TUNmd3hhREd4YjF5ZUgtZnhQZnFkSXphY0x5d1JweFFUTnEwcURPNm01UjV0REpPTmhTUXBjdUlSbXRXMjFNZzdfME90TjN1OUNraQ?oc=5",
    "date": "Sat, 26 Dec 2026 12:53:49 GMT",
    "vu_le": "2026-12-26T13:10:39.167161+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Anthropic Prices $83 IPO Above Range for Nasdaq Debut - findarticles.com",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOazJpV3FQY1Mzdk9jOUVVYVZsWGdZMndqbTF6Yk5oRlJYUUZxa0J6c25XOG1JcGVIMGVFUkxVaHhlZHRTb29pWk9DTTJwODd1MFI3dTBLblR6RjNtczFMSkhCUDhJVEtGSEZNRzhtTDlQWWhrWEpvbXFOc0lSUXdOanl5cU8?oc=5",
-   "date": "Sat, 26 Dec 2026 12:28:43 GMT",
-   "vu_le": "2026-12-26T13:10:39.167161+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Foreign Investors Withdraw Rs 13,800 Crore From Indian Equities Amid Market Uncertainty - Bold News",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWk5XdDV0aHV4Y3ZCV2FvMzNvVjB2ZjNOQ18yMElxb2pabzB4bnMycEZoUGtsQjJSLXlITjFtdEM0WExpUXZicHRJbklOclZMbVhJS1BtRWpEaF83bG5DZkxNRUktWHFCNXBIWXhEWGctOThJeDJrc1F3X1dlbWpJX2dfS3VjNzhaTmNzUjc3bE1XWEE0NmdyLUhmaWM4ekZqRS0xSzNHT1gzQllsNWRZWld6ak4?oc=5",
-   "date": "Sat, 26 Dec 2026 05:30:25 GMT",
-   "vu_le": "2026-12-26T13:10:39.167161+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 26, 2026 at 9am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZl9XWU1RNkRNRUxuQzk4NTNxTE90UXprMDFYMlRaS21Dc3VqV2VFalpmSElIdHVsZEl5UXBJem9CZ1ROZ1U1cGNXbjBjN1ZuU08yXzRKRlBBMWlOa1pMa0ppZzlxNEEzZW1ZVEZDWWIyU1p4SGNSdWZtMi1jZ1RwUW1Dd3J1eHBIcUlmc3FOYlRocGNHbmU1ZExmbE1DU2UtS0dsWFBxcmt6VkpMOUE?oc=5",
-   "date": "Sat, 26 Dec 2026 13:07:39 GMT",
-   "vu_le": "2026-12-26T13:10:39.167161+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Why Hong Kong-based expats are looking to build up overseas property portfolios - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmZnZFZfTm5sbC1JUVd0WDliZTE3cFEtaDNJNkRlOWl1cVViS0NEQVdHdExyTGxqSkk1d0hzTjFHbHMyTVFJbm5uTWRjT1JadTVZSEhLa0FtSUxNUTB2Vmt2S0p1RU9RcFBYTW9BdEN3Z0J5bDFJWHdZeWRqekdPYktGekV1UXhHZ2NkOW03cllyRlpPNERRZjJhb2dlNFVWLUJBbGNLOEVJU1RaeWgwNU1PZmZUakhVQnJj0gG7AUFVX3lxTE9VREdXRktKcGZ4YVFUUVlwcXhVY2QxNHJqTnc2cWdXWm1rS3NsT3gwMENzVU90SzdTVHJ5c0FIMlF4V1AyLXRFejFlUDhLbkwteHhSdURlRi1sNE9TSHA4QTBKaE51TXRmV3pPN2F2OVBzVDVXbldqeUgtaDRQQ3RjRFBxWTNZUmRFY1hQMVVNaURCdjdZR0I0NklHUzdEcmo2dFgzSWhfeEpHZzhicVBmLVh6emt1VzJDZG8?oc=5",
-   "date": "Sat, 26 Dec 2026 02:00:11 GMT",
-   "vu_le": "2026-12-26T13:00:39.808412+00:00"
   }
  ],
  "erreurs": []
