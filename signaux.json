@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T13:10:41.033592+00:00",
+ "mis_a_jour": "2026-12-27T13:20:41.664734+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46574.23,
+   "prix": 46552.87,
    "devise": "EUR",
-   "jour_pct": 1.06,
-   "mois_pct": -15.59,
-   "volume": 33.1794678,
+   "jour_pct": 1.02,
+   "mois_pct": -15.63,
+   "volume": 33.63956334,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,27 @@
  "actualites": [
   {
    "sujet": "Banques centrales et taux",
+   "titre": "Cours de l'or durant la dernière semaine de 2026 : Nous retenons notre souffle en attendant les signaux de la Fed et les données sur l'emploi. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDdtS3ZuaWpvZTlZamlMSzRmQVAwZEY4YlR0eGJjREcwZ01BdUl3UlEtZnloXzE5aS1SOUdJRDRpcFhlWGU2MzR5d242SldYNFN5SThVTGNCU1RTVFBvUjl3LWdLcENQSTlNMXZPRWNpYjdKcHFDdGE3TVl6R3NpOXczZ2gxQnFPOVNWbm05MU5SSWNzVTRxNk1FSUxfbU0?oc=5",
+   "date": "Sun, 27 Dec 2026 13:10:36 GMT",
+   "vu_le": "2026-12-27T13:20:41.664734+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "‘Very difficult’: young Chinese find FIRE dreams out of reach as markets dip - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc2Z4MVhLaFFHOWhZVFp5U25oT1FvTVNvSHJuYV9UaDlYUzVDOWlnbWFKSlBFU2FEOHVfdG9xT3pYWEFsN3ZUTndqQ2tmaFFQckp3TEx6WS1pVjN4YndEX1ptY3lGOEtBTVRhQzAwQjRJYU1VemNQWVk4R3ltQm1IcW5sRHRLNlhwR1hqZjYybVloVndreHJ5LWw5cFRIMGdOSXRWVFk3ekNGOXJBektjRWtqcFZFaThPcWxXMzFBeTIyNXJEV0hJWHc5VUJoQ25lLXfSAdIBQVVfeXFMTjhGWExtWVNMaHlfX19udzVTT2Zyd1JVdnhwV0VUdDhtMHN5WHJuWmhNUXhJbVJ4dnlPRFRrUmhwUzJZdjlpZjdFcFBTckl3RTg2eGFGdGVCVEVVZVVhMmdLdGoyZnh5Zmo2dzhqcjVtaEU3OU40VEUyOWRuaDBYcDhPQmwtUUZ4MmxFSmo0c3czR1JFNm5jVUFMMkdWT0lGU2taU3BMM1ZxVXBJTkl2X3c5WVdYdGY2a2NOWDVaeDFEYTNBRGFleS1yR2FtU2xoQmhR?oc=5",
+   "date": "Sun, 27 Dec 2026 13:00:08 GMT",
+   "vu_le": "2026-12-27T13:20:41.664734+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India stocks face year-end test as rupee weakens and foreign investors sell - Traders Union",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSFFpWjVoRjZKRzlKd042bmFQWm5MdHQ5Y3VkQlBKOVQxeUd5cmNUX0dvNmhBVEV1a3A1dlBZb0pjRS0yOVZwTlhBQl9fMWdlNkJOT1pZdm5HU09WMkI5bGhwOElFRnhQbUE3Y1RFV1YxWE1fT3BpT01rbXF1ZzR0WGlUQm9lenFl?oc=5",
+   "date": "Sun, 27 Dec 2026 10:34:22 GMT",
+   "vu_le": "2026-12-27T13:20:41.664734+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
    "titre": "Crédit immobilier : jusqu’à 6 800 euros de capacité d’emprunt en moins - Le Revenu",
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNENZSC1sV0Z2eFRNclhqQkdpOTBZSmppOERQY3JWRlpZTWdNRmNUUUNUVWdCODliakJ4eldtZW5TLS0taUFzUTF6MW1NcGJDOW9GSEtMT3RaWU1VQjJjV2drMFVVSmNJU3I0SHdsVFhNcGVpOG1KZmhoQUVFSGo1UURGNzM4SGhEUEFIV3pYSFlMb3RDTlhvbEM5WHNtUF9GZS1aVXVMaE9vVVZxSEpHQkZQOWs0SGUwb3FoVlZ0OUFsSUtKX0pkbW4wOW1kVGdrZmdpdW82S2hvZ3dSRzJIcUtEQQ?oc=5",
    "date": "Sun, 27 Dec 2026 13:00:00 GMT",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNakFDaGZ1czlfWnpLOEp4SzVzVlNxYlo3RlJBaHd1c045T3ZpaG0yc1VONnZGX3B5c2oyVi1NSWRnWmVUSC1NYUNjWHpUMkNzWE9VQ1BhX0RyT2NOMlZlbThyckZHa3NEWkY4emNNWEVFLWJxams3S1JMUGdtMWhrYW1qRW5yTkZ3SERaSFl2eWgzNGFWbHRGejdmSGVmLVBOSkdYUEVYb2dpUHo3anNF?oc=5",
    "date": "Sat, 26 Dec 2026 20:07:01 GMT",
    "vu_le": "2026-12-26T20:10:38.646032+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPam1NMXJJRk5FanpZbTlzakNnZ3RncEJHejU2NTRGcm1lRkpLSjBHMkF4OW8zaTVxWk10Tm51Y3NXSUxMNTU5VXNRZlZCQWdnR1FSLUFYaUdmNW9EaUVkUmZpci1hZjVHSFlxOEdUS2VMTkRpT2JyQ2hPNWVXVzlTMk05UkRveVlKS3FtRjdhX3ZmdjhpUThwZ2M1OVNpbC1UMnh0WGhON2FqbXM5LXhyOTFidThLSHhzU2NqNDRfVWJRN3R6?oc=5",
-   "date": "Sat, 26 Dec 2026 19:41:15 GMT",
-   "vu_le": "2026-12-26T19:50:40.474417+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "GoPro: New Nasdaq Notice and Serious Doubts About the Company's Future - PTTL.gr",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2QUVzN2JtVUVocHpQM3BnbmpIRXJMbkJYNG81NjVsOEdJOFYtUzJCQUZmZGFmZ0EwNVRwR2hoSE5jbEhwRUFTb2FWMFB0a0ZwS2ZpemJRVGk2cENscW81di13U1VmMURYRWg3MVdBSFhJU2tycFpxUA?oc=5",
-   "date": "Sat, 26 Dec 2026 16:07:30 GMT",
-   "vu_le": "2026-12-26T19:50:40.474417+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Hyderabad tussle: IPL and PSL owners battle to acquire Melbourne Renegades - CricTracker",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOanA4Tm43MGFWOHZlek41WXVzS0VLckVDMndzZS1TMkVUM2w2WURDXzlUb0NYbGtiTS1vbWhGVDhURlJQQUo0ZnMyRjluZGJmcXdSekdrVFd1b3ZKYVpMTm85Q1NwV0R5ZDJaQ3FsZV9zLW1uLWlIc2lwX2k5blJnSHU3d1hEaXd5VXJkYXcyWmp1NTNFeXNDU19GbTFOSDA2OTlkUldkMVFXUG9Ba09jV0pHZ0xtQdIBvgFBVV95cUxQRlNheWo2eVJmbGZyc293X0tDSERXLWQweFlZZ1BNYWxLZEFjYWpqRWNaaVJwNVhOaFd3cFU0dF90dHNvNW1QbkthNk5oOG8wNDctdWZmLTVPS2pKTXhIT0xFblhuQWhab1FpeDN4dzFWUUJFNEtqNDM4c2wtcjZBdE9HQjRaSHhYX01ObC11Z1BtdlJEM1VYakJFYWR4dmZlWFVHaDgyZmJoVEJqaWlGdWNyRU1oMWduTWU1SlpB?oc=5",
-   "date": "Sat, 26 Dec 2026 16:50:00 GMT",
-   "vu_le": "2026-12-26T19:50:40.474417+00:00"
   }
  ],
  "erreurs": []

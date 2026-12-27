@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46574.23 EUR, jour 1.06 %, mois -15.59 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46552.87 EUR, jour 1.02 %, mois -15.63 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Cours de l'or durant la dernière semaine de 2026 : Nous retenons notre souffle en attendant les signaux de la Fed et les données sur l'emploi. - Vietnam.vn
+- [Chine et Asie] ‘Very difficult’: young Chinese find FIRE dreams out of reach as markets dip - South China Morning Post
+- [Pays émergents] India stocks face year-end test as rupee weakens and foreign investors sell - Traders Union
 - [Banques centrales et taux] Crédit immobilier : jusqu’à 6 800 euros de capacité d’emprunt en moins - Le Revenu
 - [Chine et Asie] ‘Very difficult’: young Chinese find FIRE dreams out of reach as markets dip - South China Morning Post
 - [Intelligence artificielle] AI's Cybersecurity Fears, Rogue Agents and US-China Chip Tensions: This Week in Tech - Benzinga
@@ -454,7 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Virements bancaires de Noël : certains paiements attendront lundi - business-times.fr
 - [Banques centrales et taux] McGlone : bitcoin sous 10 fois le cours de l'or d'ici 2027 - Bitcoin News
 - [Banques centrales et taux] Prix ​​de l'or durant la dernière semaine de 2026 : Le Comité fédéral américain de l'Open Market (FOMC) pourrait créer de la volatilité dans un contexte de diminution des liquidités. - Vietnam.vn
-- [Banques centrales et taux] Selon Ryan Fournier, une hausse des coûts d’emprunt est la dernière chose dont les familles américaines ont besoin à l’approche de 2027 - Traders Union
-- [Banques centrales et taux] Wall Street prévoit des perspectives positives pour les prix de l'or en 2027. - Vietnam.vn
-- [Banques centrales et taux] Wall Street prévoit une reprise du prix de l'or en 2027. - Vietnam.vn
-- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui, 27 décembre 2026 : Chute simultanée avec l'euro et la livre sterling. - Vietnam
+- [Banques centrales et taux] Selon Ryan Fournier, une hausse des coûts d’emprunt est la dernière chose dont les familles américaines ont bes
