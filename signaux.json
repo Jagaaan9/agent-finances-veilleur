@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T03:00:40.293578+00:00",
+ "mis_a_jour": "2026-12-27T03:10:40.894065+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45959.43,
+   "prix": 45997.98,
    "devise": "EUR",
-   "jour_pct": -0.27,
-   "mois_pct": -16.71,
-   "volume": 3.4125835,
+   "jour_pct": -0.19,
+   "mois_pct": -16.64,
+   "volume": 3.5296491,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic may see about 14 billion shares becom... - Pluang",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ1NOenNHeUsxWWM2aC1CM0pJbEFmRmdoNXVqTkVlMXVhdzN1UjJod2ZqaEhOcDJJY0VzUWtvWllqR0JObDAteVAxenJ0Zmxhal84dUxIUmNwS1hjTTNzUjZWcnNhbzM4RXpybXItSVVsUVJ3OHhoakJaYUxBUU9uclh1ci1JRmJmT0ZKVUVIdw?oc=5",
+   "date": "Sun, 27 Dec 2026 00:55:00 GMT",
+   "vu_le": "2026-12-27T03:10:40.894065+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Analysts are divided on whether the seasonal \"Santa rally\" will boost the stock market amid inflation and AI concerns. See link below ⬇️\n\n📸 Brendan McDermid, Reuters - Facebook",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVWhEZm53S0Q4M0hud1dMaF9ZeG9aLWtyYUROemFWSXBaVEMtcnR6cGJQRUI4dmZtb3c5SnhUTWFiZ3dtX3hDWTVORXcycHFfeGZQd3lkMkIxV1NJVl9lcWdyTlpEdGNVZzk3ZG5QRFhFc0loeC1YbVYtUjRqRXlqYlBFZkpnRjd4bDB3VzlVeDRNbVJEeTJ3b1JoeGt4cTZ0Q3ZSckFSOTBsMjhOQUNMOFd2UnpXWE9xVEJlMjBSVUZFU3VONHNEc21PUXZ6Z1NpWmIyVURJc1ZZZjEwREJEeA?oc=5",
+   "date": "Sun, 27 Dec 2026 03:00:05 GMT",
+   "vu_le": "2026-12-27T03:10:40.894065+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Harbor International Equity ETF Q3 2026 Commentary (EPIN) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNVM2WWgwWVhLQzZ3YXFjdGFWbVZsMGdGU0RoUEl2ZHhfY0s0U3RIbDdLRkIwMF94NExSRFl6TGJGMTJxV3J6TXh4dlpQcktIOFVFV2dldHhqNEpfckdpNjNIakl6QU8wZnVyMHNnaFhETXdLWUdsVUdsQ2VWVHA3cTAxX0R2Wm5pWGVWYTZ1QjBNa1lHU0E?oc=5",
+   "date": "Sun, 27 Dec 2026 03:00:00 GMT",
+   "vu_le": "2026-12-27T03:10:40.894065+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 26, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPckRHRnpTR2dLOGxtcTI2TXpTdGVaTGllUTNPV29od2dmMThncmVaTG5QMG1hRzFTaDhxbHA4WUVJZkg2RVR6cFVDV3lPVmFCS0hyVFc5MF8zNUZvbXdCLU1CX1dXSUpfclFBTmVYd0QzUjNSUTBoazRyU2JjOHNvWlFxYkpQS05OVkh2Z0FXWm42c2dQSlBVNFpFdUplLWlBN0hLSnVWMUYzaWI5UHdwWQ?oc=5",
+   "date": "Sun, 27 Dec 2026 03:02:47 GMT",
+   "vu_le": "2026-12-27T03:10:40.894065+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Palo Alto Stock is Soaring. Here’s How High It Can Go in 2027 - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb1V3R2FESS1RTFJyX2Q2LWZ2OVNiRnNUSDFHR192V01IdjNDdi0xWkhfVFk2emN2bHNuZGlLSDVFWVhpcV9VcHRVQUpPOGlTZWNwZXFGbjBYNmVoWFpETmx3eWtJNjhRTWxmRERYUzNMR3JZTVFpX0owc1FGU2o3RzZiZUdNeGs2NmRiNmdLeUhkU2lnNWdscQ?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcDczNWNMak1KNFYzQWFlbzkzM1NCdnp0djFyZGhVZ2VXb2dhUjNNMDdTZVJ4TEhpZkgxSlZseUlkamFqeW5DejZxR3BoQmxNNVZCUVJSTFNXYWpOWWRCcVJjUjA1MjI5TkVndmpQYU1YOG5UWFhGNmZwUVFPazUzR29CVWI2WGNCSU1XWXpoYlhSLS1jb0hJOQ?oc=5",
    "date": "Sat, 26 Dec 2026 10:48:01 GMT",
    "vu_le": "2026-12-26T11:10:39.671317+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOG9lNkZUWmp2T3E4bHlEeG5pR1pSeFl4NVp1TzBZbmdBQjdnamxnckpaaVg3SUdUdnF3ZmhzcjVtY1NkcWlkQkpoRzgyem9KS1ZKX05rUnhkVk1TdGpSZFExa3ZXYVJmVWE4enBnMXZXbkNwdmlqRVdvWmg3dEFlTTVSckdQOUFpWWVuR2t5REJYU2J0OE1lQnZNcDZwdEtoV0JsVHZaZWNRU29ScEhyOEhNUWkzWmJHVzRnbVlIamRfWWZpRU9qTkt6YjlCNnUxZDNkZUJGTHVrYkR4YlNqYkNXYXVZUmpGc19OSTlHZGtkS28?oc=5",
-   "date": "Sat, 26 Dec 2026 11:09:42 GMT",
-   "vu_le": "2026-12-26T11:10:39.671317+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "The 1-Minute Market Report, December 26, 2026 - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2FVMm5sTGk0QlpfVGhZTG5PN3BMcTA0OUlyR0UwX1B5ZXVuT1ZXX2w0NHZUajZwa2hfQWc5MVZpQmgyY2xnaEozRTVqdFdabWl2Q1VRblVQb2pnZlA5WGJ3YmVWeGYtUF8wNWI2TE0xVEZVWEFjLVJQR0FuQzlyWkVFZVhMdWs?oc=5",
-   "date": "Sat, 26 Dec 2026 10:49:50 GMT",
-   "vu_le": "2026-12-26T11:10:39.671317+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Identifies Four AI Stocks for 2027 - cwibc.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxc1IzYmh0TjlWUUNoSWw2R2hZWDVmNTFhOGtsNTZwdHlZdm5USjJIWTBhZnBoQ3djS3JtaVRRTldxZ3F1SUdZU2Q2eFAtcmFzaXFVQ0lMZ0xwYzV3YXc?oc=5",
-   "date": "Sat, 26 Dec 2026 10:39:44 GMT",
-   "vu_le": "2026-12-26T11:00:40.682264+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Fidelity Stock Selector Small Cap Fund Q3 2026 Commentary (FDSCX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2o3dG9nREFxeGoxM2RJZFZWQUZVVDhjZ1dyaDNXcXpsQ3B6MlF4clNvVDg2MWZRQTVUMGZJdXl1Y1dXNXJFdE5wM0J1cUNwdnQyZ2h6Y1BOVS0xQ09MTnhkSGFBckRBNEk0NWREUy02R3dCUERhaDNKbVQ2YlFqSkJiX2VkaUlETU9USlpMY0tJU0IzZHVXU0FpY3l6VmM?oc=5",
-   "date": "Sat, 26 Dec 2026 02:30:00 GMT",
-   "vu_le": "2026-12-26T11:00:40.682264+00:00"
   }
  ],
  "erreurs": []
