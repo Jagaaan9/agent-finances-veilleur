@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06926 USD, jour -0.16 %, mois -2.52 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46404.5 EUR, jour 0.7 %, mois -15.9 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06913 USD, jour -0.17 %, mois -2.53 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46546.04 EUR, jour 1.0 %, mois -15.64 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Cours de l'or aujourd'hui (28 décembre) : L'or est confronté à un test de fin d'année. - Vietnam.vn
+- [Intelligence artificielle] Trump says he will not sign bill that puts tight limits on AI chip exports - BBC
+- [Intelligence artificielle] In a reversal, Trump says he will not sign new export control bill but will allow it to become law - NBC News
+- [Intelligence artificielle] Trump reverses course, refuses to sign AI chip export bill over China concerns - NewsNation
+- [Intelligence artificielle] Trump Reverses Course on AI Chip Export Bill: ‘Bad and Dangerous’ - Newsweek
+- [Crypto] XRP price at Dec 27, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Stock Gets a New Claude Story to Watch - Barchart.com
 - [Crypto] Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027 - The Motley Fool
 - [Crypto] What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? - 24/7 Wall St.
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance - Nikkei Asia
 - [Rachats et fusions] ITV faces £200m shortfall from Sky takeover - The Telegraph
 - [Défense, énergie, matières premières] These 3 Industrial Stocks Have Record Order Books and Keep Giving Dividend Investors a Raise - 24/7 Wall St.
-- [Défense, énergie, matières premières] 3 High-Yield Chemical Stocks for January Including One With 17 Straight Dividend Raises - 24/7 Wall St.
-- [Marchés mondiaux] Santa Rally Hopes Lift SPY, QQQ, DIA In Christmas Week, But One Asian Market Is Missing The Party - Stocktwits
-- [Chine et Asie] Southbound Funds Post HK$5.5 Billion Weekly Net Sell; MiniMax-W Defies Trend With HK$1.311 Billion Inflow to Top List - BigGo Finance
-- [Petites valeurs en croissance] 3 Defense Stocks Retail Investors Are Researching As Geopolitical Risk Returns - Simply Wall St
-- [Défense, énergie, matières premières] Moderna's 745% Surge, Kioxia Tops Japan's Market Cap Rankings: The Winners and Losers That Shook Global Stocks in 2026 - BigGo Finance
-- [Anthropic] Zoom: Deep Value, With Or Without Unlocking That Anthropic Treasure Trove (ZM) - Seeking Alpha

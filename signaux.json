@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T22:00:40.764764+00:00",
+ "mis_a_jour": "2026-12-27T22:10:45.169908+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06926,
+   "prix": 1.06913,
    "devise": "USD",
-   "jour_pct": -0.16,
-   "mois_pct": -2.52,
-   "volume": 31,
+   "jour_pct": -0.17,
+   "mois_pct": -2.53,
+   "volume": 32,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46404.5,
+   "prix": 46546.04,
    "devise": "EUR",
-   "jour_pct": 0.7,
-   "mois_pct": -15.9,
-   "volume": 80.04583429,
-   "volume_relatif": 0.5,
+   "jour_pct": 1.0,
+   "mois_pct": -15.64,
+   "volume": 81.73792024,
+   "volume_relatif": 0.51,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours de l'or aujourd'hui (28 décembre) : L'or est confronté à un test de fin d'année. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa09LRWlDNU1xcXM1U1B4OEF5eERvZVJXTEVITGVXQzJmV0kwTXhUc3pNcjJJUTJSMTVzS2g4S0J4OThWektXdEFKTVlJNXg4ZEVjbVoxa3BBUUhBZkY3eGFHYXVKWDNOLTl1MnlaSm9zNXAySDM4S3lDUkZBenRmYXNKNWMzRDJZ?oc=5",
+   "date": "Sun, 27 Dec 2026 22:03:55 GMT",
+   "vu_le": "2026-12-27T22:10:45.169908+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports - BBC",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
+   "date": "Sun, 27 Dec 2026 21:55:02 GMT",
+   "vu_le": "2026-12-27T22:10:45.169908+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "In a reversal, Trump says he will not sign new export control bill but will allow it to become law - NBC News",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTVVqd3NxcHRPNzZmcklzVVpSa1lDbW5IWXpMaDd3d3lNM0Z0c0Nmd3NTMThnLTZva0xYeW9HVjVUSUZ6UFJzVEJZYzlVcndtaXgxcGlpNGM0T2hFWnhCRHAwMHh1VWc3a0xpMDlUREJzOThwTWI5dUVwdTJoZlpES0xXOUFyNjRJZmJmX2xPQ1lZQ1BfeE5GdTgtWTRWQWlpUS1KbWpyajFxejh6TjEteGpxNy1ZQXc?oc=5",
+   "date": "Sun, 27 Dec 2026 22:03:00 GMT",
+   "vu_le": "2026-12-27T22:10:45.169908+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump reverses course, refuses to sign AI chip export bill over China concerns - NewsNation",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWxSamszczVxYU9QS0ZIbDNSdnc1RUcyVFBSLTBZeEtfd1FoT3RLbWJPN2FHQVlacWVxejRJNlRQUWJUakNvOTA0SlAyZ2ZTZ2ZjNXd6bmJpeUZTR2plY1I1QW9mc3dXSWZhcFVLcFlrdEE4LVU1MDRaWjRwaFFKOHMwTmg5UdIBiwFBVV95cUxPem5PLTVPZXc4cU5ObXJnRnJGOHFTazN3VzRSdjFDRWFxVmdpRFJ2Q3hvUTJyLUl1eEpJd213TVlsLWxtN0QtTy1PaVJHd1FPdmVOUzEtTUt3S3dSbjFEYkpPX0h5QnlrZUdnajdvUXlIdGx0a3J4TjFPZ3Nkb1M5cWxtSjJlSHdKeEtV?oc=5",
+   "date": "Sun, 27 Dec 2026 20:06:31 GMT",
+   "vu_le": "2026-12-27T22:10:45.169908+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump Reverses Course on AI Chip Export Bill: ‘Bad and Dangerous’ - Newsweek",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHJvbHdnSkVhemRWXzVvb1VNWlNMQWZYc0IwOEJ3REk1cUMzTkFzQXVnUlFYV2JIbjcxTWtsSXVUaVZSc19WbER6N1M0encyNGVRUXl3Qm9peFBxdm8wMmRodDZxTzJOMHBNd3ZCaEl6MnkzbkRnLTZFT0NlZV9hZV9iTXhIVkxabjNiVExiNXFybzRELXd1RDI1aXI?oc=5",
+   "date": "Sun, 27 Dec 2026 22:02:00 GMT",
+   "vu_le": "2026-12-27T22:10:45.169908+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 27, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRW51aDN6OFVPUWIwWTNNUkJBa1FKLXlzUmxEVDR5YWhDNVFDOGtLRDJpMlhsU0NMbXBOYjlDdnJaT0JTQ1M0dHlaU2JVZzZRbXZSdi1EamI1eXpDV2RXTzIyR3pGYU1mVzV4UG9GQzlkTUx4SUNzZEtGZEZXRTNaUFdDMURZMkwwZnJMRmtFYU5jaXpTWjFQR3B2OTdnX3JieEZMeVdGZWIzYjgzc0E?oc=5",
+   "date": "Sun, 27 Dec 2026 22:08:52 GMT",
+   "vu_le": "2026-12-27T22:10:45.169908+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Gets a New Claude Story to Watch - Barchart.com",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmx6blRERGg3dkZIdjRkc01UQjM5WkI2UzM5OUhhNEhYUXNnNE1PR2ZhRnF4VzFlV044eUVhVFpkSmk4MGdUVGZoZ3BYM3R4M3dxb0pYdGl5VFhvSXZaNFRfMnJEckNKOG53VHRvSVZqOFVkeWdFbVl5N3FtVHhabldEcXRyQ0poaS1XaFFiM29GMlljajFv?oc=5",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUjVtRG12M2dHVW12UDFGOWQ3RWY2ckNVVTRVT1FXR2k0UDE1X3hXYmgtdXpWVm5McHJBSG84ajVubGNPLVdxVDhKYU9LVnMyeVMwSHYxOUEtajNVNElKUUxScFBCd29GMjJPQml4U3VNUDRYa0NEQTRtWlM5Vm1YSlJqdVBYLVI0RUZVaDN1WHpEZE9MNGQ1Zm5CSEtxVWZwT2lDU2gzUU1hLU9WSVRhdnJjQ0FFWVVfeW5meGFpOUZ4amlua2ZCRmFBcVBJLWJwVnJxQzdJTdIB3AFBVV95cUxNUzB2V2FXZ3E0cTBObXpJTElwODlYak1vOXNzcFZKSktUbTM2RnExYjNadGpkQmpqUzVUZzFEM3F1QUlfTWJ5ckw1UTJoQXp1dElZc0VCX2IwQTNPN0hWWHpvMjh0TDkwZ191VEJ4VThUMjlJdlR4UzZzZ0lrdWZVbGd3eWgyYkpGSlJKUzhHTnd0ekRQRktBaVU5N0gwQlJCMS1uNGtwclpfNG9ETVVIcXF3WkNHYXp3N0JJRGpXYVFvZktlT2F5UVIyazhwQV9ZVmlCTW9TOThDSWtG?oc=5",
    "date": "Sun, 27 Dec 2026 07:11:27 GMT",
    "vu_le": "2026-12-27T07:20:44.693892+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin mining difficulty falls 5.94% in second straight cut for miners - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcENXRjQwT3hxTHZnY3pSVGdpOU1VcEdNblVfRjdPYTNNX3BjTWRZVFdfVlNSUksydGRkVVl6dkZ6WnA2dGNDZ01FSDZXLTRxSlBtbXcxMzZ6OERDZElNdElNbVdRamc2QWtYMDBFRFpRV0lHRVkyckU1cW9GSkR2c0h5ejIyckZ2OEJJMGlwN2tkVEtsQlpKRzhpczc2QQ?oc=5",
-   "date": "Sun, 27 Dec 2026 07:01:55 GMT",
-   "vu_le": "2026-12-27T07:20:44.693892+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock $157: Worth More Than Meta on 15% of Sales - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUF9kcGpZeXl0djBqS1I2RFVvdUVDNTcyRDJpZDY2Wm9IQU93TGlzcVFVS3lwM01WMXNOR3dlTGFCTEhJZVRtMkMzVWlmMXk4ME5qVk9DNFJvU3NoVU9KQWZYWENZSWJzTEw4enNOTGtoN3lRSF80dXptQXBLZ3B4ZWNkVURCVjExY2R4Qnd2dXoyd3lkT3N3Y296ZzhrZnlub0kyaE5ncGpLVjA1TDF0SVJDeEExcUpyM1E?oc=5",
-   "date": "Sun, 27 Dec 2026 06:58:25 GMT",
-   "vu_le": "2026-12-27T07:10:39.650550+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Investir en 2026 : les tendances qui rebattent les cartes des marchés - Actualité Financiere.fr",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUzdySlpERW1xb3pNYWZDQ25ocjFPcmJ5XzZxNjF0QnJPYk0zOFhBZ3F3emlOblFjNC14S0hIRkU5OTlNZXZmOTd6OVM5T3QwWlZGaE9uemVkSTBON0dTWWJOWF9RbTJtUEZnSlpoclRQYXpKMjBUYXBaY1VFYXZNZVhoRzFqMFRRcXRPd0NFVQ?oc=5",
-   "date": "Sun, 27 Dec 2026 07:00:39 GMT",
-   "vu_le": "2026-12-27T07:10:39.650550+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia in 2026: A year in review and what lies ahead - Euronews.com",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObFFuN2tVWU9jVzZSUk5ZMUNlRmFGLXc1UXBxdWE2Njd3UVF4RWVld0pxSnNYT2pNRnBmMmRoQTZLdjJfTHFrbjRPSEVBamNwcTNTSU43U1JqY2hDNTRWMVRUWVdkdVc5ZEplc2l2QUdhd2tNWDBtbXpnWWF1RUc5ZGVKZGNlU0VHUFd2WHJDTmxZSDl4WTFCS1hEbmZCc1lBTmZ0Yy1wSjQ5NlhncEMyeFR3ODJGWFNsS3A5MQ?oc=5",
-   "date": "Sun, 27 Dec 2026 07:00:17 GMT",
-   "vu_le": "2026-12-27T07:10:39.650550+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "A new rival for KFC? Canada's Mary Brown's bets Rs 300 crore on India's love for fried... - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR1ViSW1kbndWaTR3NkZtZDhPWlFmVVNYYWh5Z05YcEhfWjJpRHNqWF85UTBRWHI3R2RPejJtZVEyLTU2OWplMlhVZGVGYUFtZEo3VjFaWW1NWGQ2Z0VtdjZrVVJYV2FhTFM3WHlqYVdBRXJ1UEtzakFkV09NMlBSOXgyTE05TmFqUEJ4WFBha1o1MXplZjBLdDJGZTh5U0xoVkxTdmpuTXB3eFJLZEtLS3M3NjdfNGw1cFduT29vb1RsZG5uQkNnNHF2UGVJdXZrRVZoOFBaSkVnRkRPWDhxRmdyUmXSAeoBQVVfeXFMT2JvTlpEa3RlR29fNUViMlI2U09GWmg1WE1UREdnZ0JrUU5JaXFtOWxXNDRmRU00ckM4c3BQb3AzNFpKVXFWcXZaQnBOd3gwTjVQeGNyZUVBd251c3VfcnFNaVVra1hqZWhIaTZzakFUaXpxUDh1Z1lnNHA2eWpCWmVBUmg3bXFIenNWdHVoaFJhNGlHRUZCSGlWU2RXZmtqbU5RMkwwVkxyRWt5S2VGUElWZEpfSG52LWU1SnZVczBGUWtYX1pOZEdjdkhKZ3NKTVFwUWhhdTZWbHplbldfNDFiT0Q1Q3JUTE13?oc=5",
-   "date": "Sun, 27 Dec 2026 07:00:53 GMT",
-   "vu_le": "2026-12-27T07:10:39.650550+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Defence stocks remain Dalal Street's winning trade for 4 years. Will 2027 be any different? - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX2REUU5TSVA2VzMtX1JWTW1jNFFKc3EyV2FqREh5c0dkSHE5TFoteXhOcjhuOXI5a0NZWTZNaXpXUEMtem8xcXNGN1BmZmVEMmxNSVExN2VYNE11M2xhM3Z1enZQN1IwRzdOc2pJNWNNZEpzMFVtQ29PVk00cWljektaeVc2bDdnUVlrUndVajBrSW1vclYwM2lSdEJDeUdnVHFKa0V6d0ZmTGtZeVYwMUNwTkxoVlNNOFEzbmxFRmFjcFRiQk9BR29hUUVPa1JvQjE1RGpSbTdGZVRiMjlGZGlWTG1SWHpUd3dkdVhYOGpWVnJt0gH6AUFVX3lxTFBqZTNHeGpudHRySnhNbVNCQ2c1LVQwaFJZUnFlUmlPRWlQdmpVeDJqNFhVNlMtb2I3YzRiUFRtYVRpVFl4cU15d21uMU9pWF82ZDYxeEVBbnhOUWxaT09XOFZFRFNVZTJNNVpTLS1NaWl3SVhnMGhSX2pHSEFSdlRfWld5RllEdEhlbDNfQlVJbDdoU2xibUpIOFpfVnVDRXpOeG1UdElUa0x3TjRxUDJPdXlIRXA4YktCSWNlbjVzSzY1TER2SGZ6d056eENJTDlZRlFDUlNobnAwOEJyWVc1NUVBbUk1aGlPMy1RWVRIcDlOVUVHelF2VXc?oc=5",
-   "date": "Sun, 27 Dec 2026 06:56:26 GMT",
-   "vu_le": "2026-12-27T07:10:39.650550+00:00"
   }
  ],
  "erreurs": []
