@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46588.51 EUR, jour 1.09 %, mois -15.57 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46485.15 EUR, jour 0.87 %, mois -15.75 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Bourse : en 2026, les Sept Magnifiques ont disparu - Le Revenu
+- [Intelligence artificielle] Cathie Wood on AI Chip Shortages, Elon Musk on SpaceX Shares for Trump Accounts and More: This Week in Economics - TradingView
+- [Crypto] Crypto Casino in USA 2027 Announced by JACK Highlights New Crypto Payment Features for Christmas Specials. - Business Insider
+- [Crypto] Bitcoin Was A Smoother Ride Than Chip Stocks For Nearly Half Of 2026 — But Chips Made The Money - Yahoo Finance
 - [Banques centrales et taux] BCE: pourquoi la hausse des taux directeurs pourrait favoriser l’investissement - Le Vif
 - [Chine et Asie] Horizon Robotics to raise up to HK$780m from BYD unit in AI tie-up - clb.org.hk
 - [Crypto] Matchengine Raft: Ex-Huobi VP 22B-Token Exchange - shattered.io
@@ -453,8 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh - Yahoo Finance
 - [Crypto] HYPE price on Dec 27, 2026 at 2am EST Crypto Prediction Market - Robinhood
 - [Crypto] Hackers exploit Coinbase platform bug to steal 'small amount' of corporate cash, exchange says - Yahoo Finance
-- [Anthropic] Chinese firms block Anthropic from using their work amid global outcry over book destruction, AI ‘double standard’ - Global Times
-- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street rally faces Fed decision and Big Tech earnings test - CNA
-- [Chine et Asie] Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Motley Fool
-- [Chine et Asie] Industrial firm profits up 14.8pc in first 11 months - 香港電台
-- [Chine et Asie] CATL Stock And 2 Battery And Grid Equipment Picks For Electrification Growth - Y
+- [Anthropic] Chinese firms block Anthropic from using their work amid g
