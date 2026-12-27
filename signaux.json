@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T06:00:40.171774+00:00",
+ "mis_a_jour": "2026-12-27T06:10:43.180764+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -51,7 +51,7 @@
    "prix": 25187.1508,
    "devise": "",
    "jour_pct": 0.63,
-   "mois_pct": 6.07,
+   "mois_pct": 9.76,
    "volume": 6177409408,
    "volume_relatif": 0.72,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46004,
+   "prix": 46005.48,
    "devise": "EUR",
    "jour_pct": -0.17,
-   "mois_pct": -16.63,
-   "volume": 4.37527741,
+   "mois_pct": -16.62,
+   "volume": 4.38633362,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,41 @@
  "actualites": [
   {
    "sujet": "Anthropic (FR)",
+   "titre": "[Chronique des marchés 2026] Édition internationale de novembre | Jensen Huang est revenu au bout de 11 jours… mais le rallye de l’IA, lui, n’est pas revenu - www.theconnectmoney.com",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yWnIzMkd5M2k2QXBKc2x1Q2NBV3ZSZlZSVnhyQ0NMS1hEU2FFNk1Kd0pRUlpyMG96S190LTZQSGlwSHM2M25ta2F0WGs0bTVTNkpBZGMtLVZCOF9aN09ZeA?oc=5",
+   "date": "Sun, 27 Dec 2026 05:17:00 GMT",
+   "vu_le": "2026-12-27T06:10:43.180764+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street’s value stocks beat growth by widest margin in decades - Financial Times",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5",
+   "date": "Sun, 27 Dec 2026 05:03:45 GMT",
+   "vu_le": "2026-12-27T06:10:43.180764+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Will China’s investment-themed AI microdramas educate or confuse? - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRE9FRktDeG85Z3lqWjdmMWtTbGhBYV9QM2Rpd2RBb1FiQmVUM0RzQUdWMXJnUzhfU2tEVnhJSk1sdnZVV3FzSmpwVHBxcDFnenNRU05lbkJzZHMzaEtWRkZxWUN2aHBNdGZ6ZEFybXJ6U2FMRnJwYnMxMUxGZEFwRkx5dkpLQlFvRjR0UFk1cmlLcGhCRHZKVkxSQ3hOdUpsaGpLSm44MENZQVNPVnRreGN2OGZRQmNyZGxuSnlPaTVabE4zWmw1RHgtdU5VdEd1UGdWTWRGcURzQdIB2gFBVV95cUxNRE9FRktDeG85Z3lqWjdmMWtTbGhBYV9QM2Rpd2RBb1FiQmVUM0RzQUdWMXJnUzhfU2tEVnhJSk1sdnZVV3FzSmpwVHBxcDFnenNRU05lbkJzZHMzaEtWRkZxWUN2aHBNdGZ6ZEFybXJ6U2FMRnJwYnMxMUxGZEFwRkx5dkpLQlFvRjR0UFk1cmlLcGhCRHZKVkxSQ3hOdUpsaGpLSm44MENZQVNPVnRreGN2OGZRQmNyZGxuSnlPaTVabE4zWmw1RHgtdU5VdEd1UGdWTWRGcURzQQ?oc=5",
+   "date": "Sun, 27 Dec 2026 05:00:07 GMT",
+   "vu_le": "2026-12-27T06:10:43.180764+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 27, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEk3c1dCZmEyNm1idXZLWDdvZUJFLXpIZDBmS00zQXdiQkZJX3BGeUdVVTZHSmtmZE05b2pQeXBBVVBvMi1yclhRLUpHZVFmX3AxNlZ3TmdTdXBfWThlV1BIUlp6bVB5a0hITnFzODJxZGRELVpZMkdlRy1jdFFkajdidGVLRy1jZ2dsa3hLLWVSOE5DVFFSSEprbHVuM05WRGlreXd1MEMzWkpYV2c?oc=5",
+   "date": "Sun, 27 Dec 2026 06:03:13 GMT",
+   "vu_le": "2026-12-27T06:10:43.180764+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bittensor’s TAO Ignites On Supply Cuts And Musk’s AI Shoutout — Is A 200% Rally Against Bitcoin Next? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmlyZ0U4clpCNTVEcjhNTVpyeHE3QWVXR3dpRlBQMlA0bGJoQTFUWEtIeUhYU2ZUTWR3NWRJTExDNzhxQlhvcmZSZnNzbHhGRmx6U0J2Ykl4dmZmSU1uN3U5eExqaVJlSks0ZWJqNXdWVjE5V3k4YUFoTjdiSDI4MDdBODhsR1pnRGFBUDg4bVhVSW1lTnZvVHNKb0JOeTg?oc=5",
+   "date": "Sun, 27 Dec 2026 05:55:00 GMT",
+   "vu_le": "2026-12-27T06:10:43.180764+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
    "titre": "L'autorité américaine de surveillance des marchés boursiers a demandé à Anthropic d'inclure le terme préféré de Trump, « superintelligence », dans ses documents boursiers - Business AM",
    "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNX1BYR0x4TjNFX2ZPQUs4dC1nNFAxTUJCRlItYWw4YnJCZ2pjZlBIdW1kb09UNlF1emJOcExfLV9tQ2lua2ZiR1RNQXBVZnhlOE5vZXpFTncxMTF4cGJjUW50TjZfWnpZWUttT3ZSZVFWMDBaUGltMElzQXB5T2FjR3dRbmtFOEY4UENDUW1rMEhnVmJWVkUxdnY1VGFGV3VRQUN4dF9aQUJWeDRwZGY3NmFCSks3b1BCTUJYaFN0TndzVzZiQUFCZnFYRHZPdEs1ZXBGZDB4MXoxb1VBWjdhdjZHYlVpeHJqMmNmVVdqSnp3NXpuUlRFYmZmVk9QNFVrUGJtN3lEWGVGNUo4V202RHNVeDNyWjg?oc=5",
    "date": "Sat, 26 Dec 2026 20:44:00 GMT",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdjZlMWlqLTdwYnhoaEo5c2JDNmZvVHZuNEJFUkpham1GZ3h1cWVfT3F0QVh0U2d2NXFBVzJpaXRVWlBPbnB1X2wzVk1BTU1vbFIyeldUVUxDMzhpRlptSURFUXd4MEN4MlRNNTBTSVBmcGdGMzV2MU41empIOGMzY1RDSTB3RVhYU1VQVk1sZjF5b0Jiay01YUJtRXQzN2NycFJlVmlhT3N2aUYzVlVIeF9TUm1Hak50TGtQWnBZZHY3ZnZjcFh3VG9SYm5JQ3BWMWhFSHpJczdVUQ?oc=5",
    "date": "Fri, 25 Dec 2026 14:42:05 GMT",
    "vu_le": "2026-12-26T13:30:40.894945+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Catalyst Watch: Santa Claus rally hopes, Tesla deliveries, and M&A votes (SPY) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGVSNnhsRHl6MzVBZDJrUFRuSjJHdUc5QnBYYWUyRk8yWGN6dXVVRVJHQ0lDN2VGdkg0SGF6V2g2dUlmM1hTM1RFYmJpbnFQYXYzdnZhTy1rWXVONmpKWmNPbWpMVFg2RDkwMmRtVlAzUTFIUHZ0M3gwS3NxQlk1cUZUSkpVTlpBY1lwNWMxVFdMVEotbmtmcTY0THpnSEIzbzNsUUwyeHJQUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 17:00:23 GMT",
-   "vu_le": "2026-12-26T13:30:40.894945+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nasdaq, S&P 500 Futures Pause After Record AI-Driven Rally: AMD, META, BABA, GME, HOOD, GRAB, VKTX Stocks In Focus - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQTlB1LUJjazNsQy1oLS11cjUxcEluZms5TkdnUjRVR21UVVJreUYyYU5jOWc2OC02NkpvYVZiU0c4MVVTejhNbWVPYWp1eDFyNWNxa3c2SG9qV0lmOXk5SlNXcjNocFZ0V2NDT1MxMmwxQXA0d0p0X1haZHpDam5BS29obWlmM0xuc19xVnVaaDRQWUpCZ1FSa1FwMU9QMUZiWElqQ3JPZGVSMWJjeW1kSjFLSXNKZmxReTRWRmNoZWQwODE5QWFKNHRicHczREtPcVdaeTNQa0hqZE13WDBBbHVjWm9fV1RaZ0I2WFpOcnBZVGM3MzFydVlyczc?oc=5",
-   "date": "Fri, 25 Dec 2026 16:32:25 GMT",
-   "vu_le": "2026-12-26T13:30:40.894945+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Myanmar's military-backed leader to visit China ahead of peace conference - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg?oc=5",
-   "date": "Sat, 26 Dec 2026 02:04:58 GMT",
-   "vu_le": "2026-12-26T13:30:40.894945+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "A $1.5 Billion Hedge Fund’s Stock Portfolio Is 51% in 3 Stocks. Alibaba Is Down 21% Since Sept. 30 - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbnFvYTlMVWtja0lKQXpPZkRIaUt6cmk5OEhLdnc1NTczQW1qUU1rVm1nbU13TW84WUdVZG1YZGFabTBfUFpaUnY3Z3JxakFJUkR0ajhjdzBzQVZBSVV6emFudGFETkx0cy1NWWZxcmgtLUFmTUNjTXdIbkh0cmMtbTJSUTdUZkRVOUhqX29Da0VCRk1XM1JtWVZKMEVJRVB2SEJFaDRCX0NaQ0ZDaXpfbk9uV1RydWZzNUo1RG1ZZmVHWGhYQ3dwRzJsUFEzX1o3dlZoSktodC1FTzVOSmQzN2JnYUNpaXZneWdiUjhxUEMyQXFOX0RmSHRSSGwxUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 13:28:20 GMT",
-   "vu_le": "2026-12-26T13:30:40.894945+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Immobilier : Villeneuve-Tolosane affiche des prix inférieurs de 23,2 % à la moyenne départementale - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdWRvQkVLUGlxWFhOM3pQMm1GT3lGcmQ3bnJaNThKSGJ1VlR5ZzZYSjE1bHlqQU5kY1VrR0FfZllWUkpGbDgyNGFuakttb3lUdUZXekVwdDN6SG5RQ2d1cnpVY0hyN2R6S3A5enJwVzBfNnlyTXBibTNEYVctd1ZBRWNnVGJpS2Jtc3hDRnRWQmNXLTF5N1QyVU9PNjNHVF9WYWJrek9NYUVrOFBCajlaZXJ6N0lnNXU2RjBqLTcwYmlScERXOU1lM0RmR2NvQ2w3SlF0MlY5ZDVKVVNsVkVEOC1ESVBkTUlaVm9vRFI4VQ?oc=5",
-   "date": "Sat, 26 Dec 2026 13:00:00 GMT",
-   "vu_le": "2026-12-26T13:20:37.849704+00:00"
   }
  ],
  "erreurs": []

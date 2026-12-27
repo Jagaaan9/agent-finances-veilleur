@@ -4,7 +4,7 @@ POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
 - iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 132.06 EUR, jour 0.6 %, mois 5.99 %
 - S&P 500 (SP:SPX) : 7430.93 , jour 0.71 %, mois 3.61 %
-- NASDAQ Composite Index (NASDAQ:IXIC) : 25187.1508 , jour 0.63 %, mois 6.07 %
+- NASDAQ Composite Index (NASDAQ:IXIC) : 25187.1508 , jour 0.63 %, mois 9.76 %
 - CAC 40 Index (EURONEXT:PX1) : 8382.2 , jour 0.32 %, mois 3.97 %
 - STOXX 50 (TVC:SX5E) : 6257.2 EUR, jour 0.25 %, mois 2.98 %
 - Japan 225 Index (TVC:NI225) : 60244.82 JPY, jour -0.61 %, mois 3.19 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46004 EUR, jour -0.17 %, mois -16.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46005.48 EUR, jour -0.17 %, mois -16.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] [Chronique des marchés 2026] Édition internationale de novembre | Jensen Huang est revenu au bout de 11 jours… mais le rallye de l’IA, lui, n’est pas revenu - www.theconnectmoney.com
+- [Marchés mondiaux] Wall Street’s value stocks beat growth by widest margin in decades - Financial Times
+- [Chine et Asie] Will China’s investment-themed AI microdramas educate or confuse? - South China Morning Post
+- [Crypto] XRP price at Dec 27, 2026 at 2am EST Crypto Prediction Market - Robinhood
+- [Crypto] Bittensor’s TAO Ignites On Supply Cuts And Musk’s AI Shoutout — Is A 200% Rally Against Bitcoin Next? - Yahoo Finance
 - [Anthropic (FR)] L'autorité américaine de surveillance des marchés boursiers a demandé à Anthropic d'inclure le terme préféré de Trump, « superintelligence », dans ses documents boursiers - Business AM
 - [Intelligence artificielle] SK Hynix starts making next-generation AI memory chips as Samsung closes in - The Business Times
 - [Pays émergents] Rs 13,805 crore selloff in 4 days, 1.1 lakh short contracts: Why FIIs are turning bearish on India again - The Economic Times
@@ -455,8 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Nasdaq
 - [Crypto] XRP price at Dec 26, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Market Cap Tops $2 Trillion After IPO: What Lessons for OpenAI? - TradingKey
-- [Résultats d'entreprises] Intellicheck earns $471,000 as Q3 revenue falls 5% - JournalArta
-- [Crypto] HYPE price on Dec 26, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] First it was EVs and solar panels. Now China is coming for diamonds — and your ring's value could take a hit - Investor Junkie
-- [Crypto] Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - 24/7 Wall St.
-- [Crypto] Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - The Globe and Mail
