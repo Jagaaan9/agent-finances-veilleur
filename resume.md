@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46837.41 EUR, jour 1.64 %, mois -15.12 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46829.09 EUR, jour 1.62 %, mois -15.13 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] 'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns - ABC News - Breaking News, Latest News and Videos
+- [Anthropic (FR)] Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy? - TIKR.com
+- [Marchés mondiaux] The Christmas rally has its sights set on 2027: here are the three risks facing the stock markets and bonds - Il Sole 24 ORE
+- [Bourse de Paris et Europe] Renault immobilise plus de 1.100 voitures Alpine pour risque d'incendie - Bourse Direct
+- [Banques centrales et taux] Memory Prices Stick Because “Demand Running Ahead of Supply,” per Nick Timiraos. The Fed’s Hikes Aim at Micron’s Margins - TIKR.com
+- [Pays émergents] META TECH VENTURES LTD. Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster
+- [Défense, énergie, matières premières] Ukraine's AI Warfare Threshold Arrives Ahead Of Schedule — What It Means For US Defense Stocks - Benzinga
 - [Marchés mondiaux] Charles Schwab Warns Stock Market Investors to Expect Less in 2027 - BeInCrypto
 - [Résultats d'entreprises] AEVEX Raises Its 2026 Revenue Outlook - Nasdaq
 - [Résultats d'entreprises] Prediction: These 3 Stocks Will Beat the S&P 500 in 2027 - The Globe and Mail
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] “Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - The Globe and Mail
 - [Défense, énergie, matières premières] Knowles: A Transition Turning Into A Growth Story (KN) - Seeking Alpha
 - [Défense, énergie, matières premières] PROGRESSIVE PLANET NEW (ASHXF) Stock Price and Data - Business Insider
-- [Crypto] Bitcoin’s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto - Benzinga
-- [Crypto] 2026 was a brutal year for crypto. 2027 is going to be even worse. - Yahoo Finance
-- [Anthropic (FR)] Musk explique le retard de Grok par l'âge de xAI, plus jeune qu'Anthropic - Gagadget.com
-- [Marchés mondiaux] US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week? - Livemint
-- [Bourse de Paris et Europe] Réseaux sociaux, Constitution, Europe : les derniers chantiers de Macron - Bourse Direct
-- [Chine et Asie] House Moves to Block Advanced Chip Exports; NVIDIA Shares Plunge 4.5%, Analyst Still Sees 65% Upside Next Year - BigGo Finance
-- [Crypto] Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - Yahoo Finance

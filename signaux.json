@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T18:30:41.883060+00:00",
+ "mis_a_jour": "2026-12-27T18:40:39.451655+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46837.41,
+   "prix": 46829.09,
    "devise": "EUR",
-   "jour_pct": 1.64,
-   "mois_pct": -15.12,
-   "volume": 67.09976319,
+   "jour_pct": 1.62,
+   "mois_pct": -15.13,
+   "volume": 67.68576283,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns - ABC News - Breaking News, Latest News and Videos",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjdJdVgyRlJXNV92a0QzcWQxNm5qd1B6ZWFyQ0xuWkM0NUpKbmQtV2U1bzAwRHpfY3FvWlZ0NU9xUTM3bHdPY2pKNGdreVM0emZNeTdWM01BajdWSmd1RWg5TXJiWmx5TmNPUVByVVhnQ2FMelVsNU5GTzF1RTlLWWxaNjJHN3RGV2VHU1U1RllGVElQb0dMQ0ZUUW1qX2xJX0d2QkxSZ9IBrAFBVV95cUxNazJtQUs1WXowT3FlY1JDQWdFX0hJcGJQWUxZWExIalVxWnhyMXRxR3ZyeU8xeWVRbTY0SGtpdjRPVVhKTU95T1l6Tk9uajU1dURWVlZqME9vUkUxX0RFMFVyeldBeTA3OTJZWnZMRm1MNnFIbV9BQ1RpaFl0T2lCUEVSLTg3b3liamszMi0zNVctalRQem9tV0cwRUwxVm5tSHMwMnE3enEyT1Yz?oc=5",
+   "date": "Sun, 27 Dec 2026 16:39:34 GMT",
+   "vu_le": "2026-12-27T18:40:39.451655+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTXhkVWhUVmpZcWNabHhtQ2M4enZYaDRyQ0M1bFNjUEdUclloU0l0LVBObmJtRGtuZ1hxYzJHZGpTdDdvd29NYTdmLS1QOFNFWkw0MlNuWUZyLTlpd3VMSXZlT3owcE0wWHdnMUprWFh5c1ZnclJxa2RlLXN3ay1iZGJDM25xMDA2Vm9OZTMzemdIc2sxMnRmRmlMN2JBbXh2YXZFcGZUVUJRc2NLU1Y5cTNzVDJPWGNNVmVMSy1aa2VBYV9P?oc=5",
+   "date": "Sun, 27 Dec 2026 18:06:43 GMT",
+   "vu_le": "2026-12-27T18:40:39.451655+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "The Christmas rally has its sights set on 2027: here are the three risks facing the stock markets and bonds - Il Sole 24 ORE",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWFlWQU5uczRnSXFNRjNFdVM3Q0NnSEI1WnNNMmRwc1JSZnVhVEl3T1NOM0ZGWXJZRWg4Qlg0OF84X0g2NER5c1JoWmljQUdQVy1ITDJzTGJuclotVGxwUC02REltcGpxaGd0eWFNNGJNRVp4Z2ZheFVyaENESkpmSzRKQnZCT0ZYZHFlb0RYZDduN29kd0FzaG1RRFEtcTVkb2EyMWxLb3Vwa1I0NEhvU3lHd3RCLXZaTVpNN2NTUWZxUk51TGxnS253?oc=5",
+   "date": "Sun, 27 Dec 2026 18:30:38 GMT",
+   "vu_le": "2026-12-27T18:40:39.451655+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Renault immobilise plus de 1.100 voitures Alpine pour risque d'incendie - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMVBzZC1CUXhiYlB5Q2Q4V09NZVNXTTNDTUNtQ1hqcVFaQlF3M2M2QUE1WlI3VTRrOTlQbVVNMThTYkxRZVh4SHhtZjNOeW16TmpnWTh4SVpCRVd2YUpLMEw1RHg2NVdnNXUtU3kyclpyS091eHJsT0tVU1JXa0JYemNWb2E0aWNjS2E1Zm1Wb3AxUU01RktBUElZRUs2UklPNF9CNmwzVTQtaHR1M1RuRG9tdGMzdHBoLTRuU3hLRmJwVnA4a1A0VFJudE52WDA3NG9NVGR6VWQtcHpZMHpfUWFwSndzUkZJQ2piN0ZoTFlILTk0ZEhWSU0zZDlYb1E?oc=5",
+   "date": "Sun, 27 Dec 2026 17:21:00 GMT",
+   "vu_le": "2026-12-27T18:40:39.451655+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Memory Prices Stick Because “Demand Running Ahead of Supply,” per Nick Timiraos. The Fed’s Hikes Aim at Micron’s Margins - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZmpUenJQMUhRaWZNWTJZMmtBUG5GNWpQNkdJMUgxVV9Ra3pRdUtiWkZ0VS1Zb2x4czNXTWhROERwNUVxNUlQVVlYS1pGRVowcWtQbUw4cFlSOXpsSEw3NlhDTWpzOUN2Uy1tOVJUbzhfMUJyOXNOU29NQS1ZSVd1TnQ1ZWhfYlhldlpXMGRMWUhMdGJEUVpGWENIVjFTVVVEUXlCVUk5aGhCZHo4U1FtLUJhNWxNZEozeWRYZFNfYlR2N2VmVkZKUU5GWWlMV2dZV01GNGdYVUQ2eTg?oc=5",
+   "date": "Sun, 27 Dec 2026 18:30:53 GMT",
+   "vu_le": "2026-12-27T18:40:39.451655+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "META TECH VENTURES LTD. Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTZVU3VLQ09QekpVV0dERHdNNUlBaW5keHEyZk9xVGRTREhneWthYVEtdXBEbXNsQTZ5dF8wMnd3YlJaRFVnYVdKbTdrak84RFpnaTM2Wl9LNm9NcnRqSi01YVJvd0UxbHRULXdrZ0N6MTlmaW9GYVp0ZTFGTF82b256QWFVRDB6Nk81MGhIMGJZdw?oc=5",
+   "date": "Sun, 27 Dec 2026 17:21:07 GMT",
+   "vu_le": "2026-12-27T18:40:39.451655+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Ukraine's AI Warfare Threshold Arrives Ahead Of Schedule — What It Means For US Defense Stocks - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMGF1ZFU2WUNpdF90ajNVYm56OW03MVlZSmhUbk8yRl9tYmZwZXk0TXVKSDRYTXl4SC05bXlDS2FYaWNIekZEel9wLUczSTdpWlVUTmI2RU9SSnIxbHAyN0xvQTVJcWdYZm5mQlhuVER0NVJHN0tPUlBhNlBoRVUycTVmMkVBQW5KcUktVVNNQ1RvOUg0MUZCd2tPWVZqNTRHZU1QdGNzUU4wZWNPMXRiVGp4TjhyOWM4RHo3WDR6aHF4ZnY5YW02Y2xES0RyM0FuTXpocjF4ZzFENmZK?oc=5",
+   "date": "Sun, 27 Dec 2026 18:30:05 GMT",
+   "vu_le": "2026-12-27T18:40:39.451655+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Charles Schwab Warns Stock Market Investors to Expect Less in 2027 - BeInCrypto",
    "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9scV91MUF4XzFLZ0NMVFVmdGZJQzNjWVRQNHQ4cVhKQkhFbmo3eEh4Yko5bHgycUJoRWZlQUxCNkc5RVlXUGJQMWUybUh0bEJiaHRqVHB1V1dZeFRQa2dnbGhmVFVjMXg0?oc=5",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQdDA2WnlaMjZ1c0tUcXRYd0s2NVM4WFdrTWN6WEFvaVB0Si1LY2lmUWZxeTZFeWhpd0xmSXpQaldmRV80elNyUXRqVlZNTnNmZVRiU0RwbmVfcEFSWWVpYlNROUVsQVVZVEhBaUFmN01oc0NLdTV4QmNSMWtjME9qWS1hWmU4aG9WU25zamFEYWpMbC1aTUFidTZBSzlDanloRGZ5S1o4WHlWRDhnTHMzc0RZUzAySjhXeXBGODNrWS1Cc193YVEwUG9TZjhudXNfSkJEQk55bjA5SWxuQmdMSHBTM25za3ZtU2FZcU95MEo2dmd4eVduTldJQVZNWG4ya2lERzdqUERVOWVDYkdPMzJjWGYydTZiUkppQk9UYVd4NDdjTExndU5wal9IRnZfV3JuR1FraWtjUGczLUpHNnVqUlpFNXVWWC02dXZTZmpNOVUtSHIxSHdLazVmZVkxOURVREpfUGpnQWphMXfSAfMCQVVfeXFMTXdXejYtTk5rbW14dUtDYzZvQ0tleWJJazZhMG9sSU81SzhMQy1HZGJMRGdNNnFFS2w4RV9OblpEaTVkVG1MQVlRRHA1WVQyeVBxOTRCRWpxR0QyUFU5ODNzNUExeG1WMXFiYlJaS0h6b004TzFRUmgzUWQ1emVSNXQ5M050NUYxVUFEeHBJYWJLV1VYVzJGbGlfXy1VdDE0bUtlaTZXVnVwTDVoTl9mX0FuQmtEQk9tdXM5X0Z2dkVlOWVNVTF5aFpsOU1SRlZCMnZUVTE1Qnc2b0pxZkx0LW9pU0IxMnRyM1ktNF9EZWVEU2stc1I5OFZjSnZmbmtMUjJueElwOHI0dU9jclZMWFlZNF9kbUsyYjJ0TVRkRmVfZlpzdnZXQVQtRDQwM1NGN1o1R25HLW41X3JiQlRCSjdOUmplQ2dUd1hmd1NYZF8zZGVkY3l5WThFdnhadFZSbGstUEozbmh6b2h2Z19pbC1TbUk?oc=5",
    "date": "Sun, 27 Dec 2026 03:41:00 GMT",
    "vu_le": "2026-12-27T04:00:41.098616+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Bhayangkara Presisi Indonesia vs Persik Kediri: Total Goals - Coinbase",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEOTdYZzdqLXJMWVA1a1kybTdEMkpNYmtySXNWR2tGQkNOVHh2a3UwbGxIR1pLNXllLUtQZzE2VnRHeVZCUkVyY0w2WGpreHJPdEMxQjhZY3NnTzVCSlJPdVZLc2F5cGJEcm9WY3hzTFJUam9TbUpLTw?oc=5",
-   "date": "Sat, 26 Dec 2026 18:29:24 GMT",
-   "vu_le": "2026-12-27T04:00:41.098616+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVklVUWhVYk5vbUpJTUtReXZKdVVDRDBGSDV3dDh2SF8wNUt5YlBJNjNVcG5GYVhxbU5CbkZ6M1ZiWGRJVFoxbFN2NFQ2UG40UmpIaDNybzVlbkZRckVjbW0zRmhybk1sZ25ZOWtKNml5dmNaLWdPcDJ1WUw1cHQtSWsxSzNYNnJnVzl2b3NTZXRoNnlfTzNCVkdMMjRldlk1bjIzOTJOam9vY0FUQVJuMTRjc1VObFRCZUZESHRIVV9SZw?oc=5",
-   "date": "Sun, 27 Dec 2026 03:45:00 GMT",
-   "vu_le": "2026-12-27T04:00:41.098616+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGtMTlNSQ1lUOGcxRzV1YVhFLXJhMlVHNTdzeGtYZ3hSVGpWbU95SC1KTTY0Mm0ybjQzcDlVbHVYOHgyTDJ4Vm5PRTdlcVEwYkR0aWEzUmlDUHlFMVYxZ2gtU3NQVDhmZDhSaXRGcDJQSnNuQ3NnX2VWZ2Q1OTNHdjI1WDVIRGxIQ2JMSi1DVlVDV1NFUFRIMEQ1ZVhzSXBFbEhUTl9wQ2kzbTdITmw4U0IxNUI?oc=5",
-   "date": "Sun, 27 Dec 2026 02:53:00 GMT",
-   "vu_le": "2026-12-27T03:50:38.580112+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Take-Two Stock Prediction: Can GTA 6 Push TTWO Above $250 Again? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMjdQQVlhSDFpeHlCdjJvUXhYaklxeW5ISVhVbGdtZ1drZnJUcEJFQ3RHWWt6bkd1V25GMnY3T1FYNDBPMTlleVJac0FvTHd1TTNaeENkeVZ1elhDbzBwa2gwRWMwRUxJUnVDZFBtYTNuYkNBT0tuck1SQlVBc0RpT292TEpicUF6dDJmOWp2azRNaHlvaFFYR1h5VXhYdkd0WHhoLWllMTJTRkpYUGk1aWZ2UEU5SUhXcGR5aWFHc0diRE1WTndtQjM0NWttSWoyUmdhVkF4eDJxbkNIQnlQSWRzcGtfSmxRSnlqbW9GYTNJOUVibTVqOVJmMDdvaE90ai01anpobEdFZw?oc=5",
-   "date": "Sat, 26 Dec 2026 14:08:38 GMT",
-   "vu_le": "2026-12-27T03:50:38.580112+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Oil and gas GCCs in India moving beyond back-office work to high-value engineering and AI: Report - www.indiagazette.com",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTHRGU0wzSDN0aE1VQnNPcElydXAtU3N0YlpBLTQwbS1WamgtMUJ0RmU2ZGEta1Z5ZVc2LXM4aWZZVEN3U0VpVEZVTWI4d2R0bkk2cjR2Q2dzM3ZzVHFMenNIbzU3Z0dUYnNTU2JHZmpVYXVUU2stSHpEbW5pVTI4aFNfQmNzb1k4NWE0N1JsUDRRR0F4UGtrcVluWlo5YkNJbGlYUkx2UFh4WWJxbnJXaEVOSThteWtibEhCM2oyRXpGcUhrQ2hlb0xOR1l2YkU0X0JwOVNoNA?oc=5",
-   "date": "Sat, 26 Dec 2026 07:40:00 GMT",
-   "vu_le": "2026-12-27T03:50:38.580112+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2h5eTRIQVdvUTdxVF90UXlnSkR1dlItX0t1bU90Vk4tOTFtaVJIbDVEdUZOUnktTlpENmswWWFwVzJ4QjJsZk9fQllWdVFMek1Lbi1HbVFaS0dURHNBYjdzeGRPWmRPWFh3d2MxTlF6WEpyM2h2djJHMHpoMzNCSlgwSThVcGV3UGpCWFczaEl6SW5WaTdial9aYUQ?oc=5",
-   "date": "Sun, 27 Dec 2026 03:28:00 GMT",
-   "vu_le": "2026-12-27T03:50:38.580112+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Fed devrait connaître un renouvellement des électeurs en 2027 dans un contexte d’attentes plutôt dovish - PortalCripto",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNenlnTTJ3dzd5MTRacFU4MFlhc21qc0FHMWxhdW1PTzlGXzhzMjFOaWthWXg3NjdXVEFlLUFtUUZ6QkVPSC04dGJhVlQ4dGdZQmVndURSajhpUmtLblRhWVpqZ0tndmFjWTZadDVyOVdabHJISThCZmI4bEJDX0Y1QjV4NDFnYVR4WVViVE5hWk01czVFamthX2NWZFhKbTV5Qmc1UVVha0duWEItdUZQTjJYb0tjNHU3bDlpQlllcDBBQnZCSmlmR24tVWtvdkVOdVdj?oc=5",
-   "date": "Sun, 27 Dec 2026 03:18:20 GMT",
-   "vu_le": "2026-12-27T03:40:39.537826+00:00"
   }
  ],
  "erreurs": []
