@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46134.55 EUR, jour 0.11 %, mois -16.39 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46247.69 EUR, jour 0.36 %, mois -16.18 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,22 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Agenda Bourse de la semaine du 28 décembre 2026 - EduBourse
+- [Banques centrales et taux] Prévisions USD/JPY de Citi pour 2027 : taux et objectifs de change - Investing.com France
+- [Banques centrales et taux] Virements bancaires de Noël : certains paiements attendront lundi - business-times.fr
+- [Banques centrales et taux] McGlone : bitcoin sous 10 fois le cours de l'or d'ici 2027 - Bitcoin News
+- [Banques centrales et taux] Prix ​​de l'or durant la dernière semaine de 2026 : Le Comité fédéral américain de l'Open Market (FOMC) pourrait créer de la volatilité dans un contexte de diminution des liquidités. - Vietnam.vn
+- [Banques centrales et taux] Selon Ryan Fournier, une hausse des coûts d’emprunt est la dernière chose dont les familles américaines ont besoin à l’approche de 2027 - Traders Union
+- [Banques centrales et taux] Wall Street prévoit des perspectives positives pour les prix de l'or en 2027. - Vietnam.vn
+- [Banques centrales et taux] Wall Street prévoit une reprise du prix de l'or en 2027. - Vietnam.vn
+- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui, 27 décembre 2026 : Chute simultanée avec l'euro et la livre sterling. - Vietnam.vn
+- [Banques centrales et taux] Les cours de l'or sur le marché intérieur restent inchangés, tandis que les cours mondiaux de l'or baissent pour la troisième semaine consécutive. - Vietnam.vn
+- [Banques centrales et taux] Cours de l'or le 26 décembre : Les cours mondiaux de l'or sont restés stables autour de 3 637 $ l'once, tandis que les cours nationaux ont légèrement augmenté. - Vietnam.vn
+- [Banques centrales et taux] Cours de l'or aujourd'hui, 27 décembre : Clôturant la semaine en hausse, l'or SJC affiche peu de fluctuations. - Vietnam.vn
+- [Intelligence artificielle] New US chip bill threatens to widen tech war pain to suppliers, allies - Jamaica Gleaner
+- [Petites valeurs en croissance] Why IonQ (IONQ) Is Back In The Spotlight - Simply Wall St
+- [Petites valeurs en croissance] Insmed (INSM) Stock Looks Reasonable Following Its 7x Five Year Run - Simply Wall St
+- [Crypto] Bitcoin mining difficulty falls 5.94% in second straight cut for miners - PrimeXBT
 - [Anthropic] Anthropic Stock $157: Worth More Than Meta on 15% of Sales - FinanceFeeds
 - [Anthropic (FR)] Investir en 2026 : les tendances qui rebattent les cartes des marchés - Actualité Financiere.fr
 - [Intelligence artificielle] Nvidia in 2026: A year in review and what lies ahead - Euronews.com
@@ -444,19 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Globe and Mail
 - [Crypto] XRP price at Dec 26, 2026 at 9pm EST Crypto Prediction Market - Robinhood
 - [Crypto] SOL price on Dec 26, 2026 at 9pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - AOL.com
-- [Marchés mondiaux] Stock markets fall in early trade after two-day rally - DD News
-- [Rachats et fusions] Deal of the Year 2026: Mastercard's $1.8B BVNK Acquisition Takes the Crown - Cryptonews.net
-- [Rachats et fusions] Trump's deal for government to sell historic Red Cross HQ to his library foundation for $25M sparks backlash - ABC News - Breaking News, Latest News and Videos
-- [Rachats et fusions] Alpha Modus Holdings Inc. (AMOD) Stock: Eyes Global RWA Market With $20M Acquisition Deal - Blockonomi
-- [Anthropic] Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - The Motley Fool
-- [Marchés mondiaux] Is Wall Street too bullish for 2027? - Yahoo Finance
-- [Chine et Asie] Can AI topple live-action? China leads as microdramas captivate global audiences - South China Morning Post
-- [Chine et Asie] Asian Stocks 2027: What Goldman Sachs is really betting on - AktienCheck.de
-- [Intelligence artificielle] Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Globe and Mail
-- [Crypto] Dogecoin price on Dec 26, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] [Chronique boursière 2026] Novembre, édition Corée | Le KOSPI passe sous les 5 000 points puis les reconquiert, et une option multipliée par 501… Un mois de novembre mouvementé - www.theconnectmoney.com
-- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui (27 décembre) : Le dollar américain conserve sa vigueur à l'approche de 2027. - Vietnam.vn
-- [Intelligence artificielle] Former NSA hacker talks Trump’s AI chip export bill, security risks - Fox News
-- [Pays émergents] India’s Rs 69,725 cr push to become a top 10 shipbuilder by 2030. Two PSU stocks to watch - The Financial Express
-- [Défense, énergie, matières premières] Invesco Balanced-Risk Allocation Fund Q3 2026 Commentary (ABRZX) - Seeking Alpha

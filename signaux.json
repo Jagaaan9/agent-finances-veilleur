@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T07:10:39.650550+00:00",
+ "mis_a_jour": "2026-12-27T07:20:44.693892+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46134.55,
+   "prix": 46247.69,
    "devise": "EUR",
-   "jour_pct": 0.11,
-   "mois_pct": -16.39,
-   "volume": 4.98370896,
-   "volume_relatif": 0.03,
+   "jour_pct": 0.36,
+   "mois_pct": -16.18,
+   "volume": 10.49189927,
+   "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,118 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Agenda Bourse de la semaine du 28 décembre 2026 - EduBourse",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tNUw3U0Z3YjV1MG1HQnJ5Vy1IaXlOOEZzeVNSTlNVR2FsREtqNi1Sa2ptTThrNW41MVJfa2hjUmx5VkxLUVRheUdjRG1nM2hGRmR6UUZyOEJSbU1rOG02X1RjWTVXMVlIYk04Yy13?oc=5",
+   "date": "Sun, 27 Dec 2026 06:56:55 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Prévisions USD/JPY de Citi pour 2027 : taux et objectifs de change - Investing.com France",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPXzhRajNKNGNrb3ZWbW9LWlB1LUNRSzZaeTZrQlMxc3RVSXo2U0w2UEFZclBreFRwODZpeWVjU0xOaWx5QUNqU1JpSTJhZFhJLW43OFg1U2thTWpXVmcxLVVuYWR3V3JNckxVc0dFMVV2bGstQnBUaElZeVl6OVlFRjM5ejd6X1MwYk1NT2JibG94aERSaEpQbjU5V0JxRkR3WDdwYlc4bjJlbUo1SGtZblgtYw?oc=5",
+   "date": "Sat, 26 Dec 2026 07:33:00 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Virements bancaires de Noël : certains paiements attendront lundi - business-times.fr",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ySkJQamRqU3RORDY3a0xhZUQybklmU0hUcXNDM25hc3VnemR3dkZqMjd3TkItNEtLME44NnN6MkxfSEhydkVjNjJ3UTZ2RmltWVotZWVXR2Uza0xqSnRMV3I1algzOHBzTDI3ejJjYnJ5aFN1M3c?oc=5",
+   "date": "Sat, 26 Dec 2026 08:41:00 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "McGlone : bitcoin sous 10 fois le cours de l'or d'ici 2027 - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFZEZUd6azZoa2pTM1Vtc0FNem95cWtsWHh5dE4xOTExcUZBM0toclliVzZSVkxkT2ZLclFMOXlrNkRFZ3JxZWVHZWZiZlhQZlctOGctWU5YZkNtNkh2SWQzSGFzZnRqUXdlODRzS1pPSUdkZzBnUU9xVWNwVzBJWGJOQkRETkp5RHlTZDI0STJvZlE2RlB0QnVEeWRCRkc3ZDNsMDhn?oc=5",
+   "date": "Sat, 26 Dec 2026 18:16:25 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Prix ​​de l'or durant la dernière semaine de 2026 : Le Comité fédéral américain de l'Open Market (FOMC) pourrait créer de la volatilité dans un contexte de diminution des liquidités. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWw1UlU0OUhLSXYxa2FpQWFYWTh0RXpIVm5uNDBleXEwTVRnS2JyYmwtQmJoZjZIVndjTFptWHdjeGlfNVhNb1hXaUNtN0tvTGNIVDUtMDdBYzE0emxPQl9qOFRiSmFQTnZmZDI0MEVrcGQ5R05qWDUxWVI3b25Uai00YlVHYjdPZFJPellPMWlpSDF3U2s2b2lOQUNqejkwakctUEZmMk1TQXRac04ydlVkSktHRDhrYWFXN2w4djBFMjhySlV3Z05xRnNESVU?oc=5",
+   "date": "Sun, 27 Dec 2026 07:10:58 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Selon Ryan Fournier, une hausse des coûts d’emprunt est la dernière chose dont les familles américaines ont besoin à l’approche de 2027 - Traders Union",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZmVLMGpLaFRiMDVtRGFRU25nUkpUMWVkckxqN0c1eWRfR2ZJMVNlZHRqUzdtd0FENGhUdThEVy1ZU1JvZmNRenM5aU1KdjAtM1RkZFAwT2Fxbk0wOVlqWWhzRGwyTHFrVkc2czhHTlNNd0FYQVBwV0JpTGZ1UXd6LVVaR0hEU2tE?oc=5",
+   "date": "Sat, 26 Dec 2026 13:06:44 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Wall Street prévoit des perspectives positives pour les prix de l'or en 2027. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GN3JmZkhLWTVBOTBjS1hpdmNSR2NPV2V4MTNiMVFrbWZjSTFCUnlGWThhN1RlQVBNUDF4SV9tOUU2a3dlb2N4akVUY3RKTmVobERGelQyWGZYdGpuYmt1VUJaQUNMWkZaSzZkSXdTREFaYi1tLW9heWh3UQ?oc=5",
+   "date": "Sun, 27 Dec 2026 05:10:48 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Wall Street prévoit une reprise du prix de l'or en 2027. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SRzkxSmhSc200TnA0UmVGbTVoUS1WMWxTOVVzU2ZLT25GNmtROWt0QXdweXlkOFo1TDJESTgyako3Y0x5VldsOWp4c3JWcm1JY2xaVzZmdV9pWURORG1zdGU3bWZtZFpNR0tKaTlfS2VtVnIwc3F4Z3B5WUJGWTg?oc=5",
+   "date": "Sun, 27 Dec 2026 00:16:52 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain aujourd'hui, 27 décembre 2026 : Chute simultanée avec l'euro et la livre sterling. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQlphRU9CbGF0QWd1c2ZTa2toR1dhN0trVU9yNTdnN253UWxjUnA0X3Y3N2xOQ3NsWHRKdHhkdGhBS0FLaktFMEZDcEttMXVFRnIwVlJuTmhRdzZXVEQzY29hTVZSZkFpV3llMEh5UXRBbU1oRDZmakhLb0VxRnlSSGxnbUU5Nmtob21IVS1HaUVyc2M?oc=5",
+   "date": "Sun, 27 Dec 2026 02:31:59 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les cours de l'or sur le marché intérieur restent inchangés, tandis que les cours mondiaux de l'or baissent pour la troisième semaine consécutive. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnFNbFllQVRpN0U3QzdfbzJ2SlAySnVIYnAzZTBWVW5wSmpaY05tNFhVVWRsSjExSVMyVVc3cl91aDFkOTU3dnNKUEFmekdlc0trOG41eDFyVVFBY3cyVmd3LWN3bjh2b2p6dFBPZHVCbFpLbWNsNkkzRnc1dW5iQklwNHRzNlY5?oc=5",
+   "date": "Sun, 27 Dec 2026 02:12:45 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours de l'or le 26 décembre : Les cours mondiaux de l'or sont restés stables autour de 3 637 $ l'once, tandis que les cours nationaux ont légèrement augmenté. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVXFBU2NPV3JBYy1vRGdnR0dkbVFHWGdTZXREQmZZWUhpMnpJMTNhN1JDNktCa2FyRVA5VlFGQk9XRjd4SGVEaDY0OVhKbXE3cGJnUjFIeFJxcnRtMmpHUnVJMV8zVFBGc1cwRlhQdV9Lek9XbzVLZFBZQV9LTnNpVEtMZnR6ZzJhV3FvU0I5Wm9QX3BiWHpqY040T2hhdWx0bXNPd25sNDlCOTBIWU9USjEwbC1rQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 11:01:25 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours de l'or aujourd'hui, 27 décembre : Clôturant la semaine en hausse, l'or SJC affiche peu de fluctuations. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZFdTaUNRbGRNS0ZXWU56Wml2TGQ1bVQyU3o2V01FUlludFVfOUxxNDNEeEdBM1hEc0p0ZlY2SS1kVVZEUzZBSTZFN1dac0xiejFxYVk1b1lJckZaOGZrUXM2T19xUWdWNGtDLUtJQUNpczdGaXBIRC1FVWt4aHpTb0tWSVFGSk52N05QV1lR?oc=5",
+   "date": "Sat, 26 Dec 2026 23:22:34 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "New US chip bill threatens to widen tech war pain to suppliers, allies - Jamaica Gleaner",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ284Zi1aQ3hBUUNGdVk3UEVEYlJic1RFbkJBNWQyaTBmbE9EZmxGbTZhemFSS2NMY1JHQUJ6Z3ppZjMtV0R1MjA0RzJQLWVQaWN5U2J5emQ4V1JFY0Jwem5YZmpGQkt6eF9rUjk4cEE4ZTZtXzQ0SndYYldXY2ozMWxSYk5xbmpCTUxkelVWV1NVLTZIQ1MxLVFqcVhES1B3bUZ6cEpTSnZsbEpVRloyZ2pURnJCSlU?oc=5",
+   "date": "Sun, 27 Dec 2026 06:06:43 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Why IonQ (IONQ) Is Back In The Spotlight - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV0xBem9qdGFnZGxBYzBNMjFwZllyN0dOVEFyLUxDMXl1NDl3UVdCMVlJZ2xPWmp6NEc3WXQtR3ZkMERIU18tbGs2RlJBSG02T0l2dVFXVTRfNlAtcnpLVlpfZVhlTVFpZ3ZSVFY1YmNpTW14bVhiMXlocENnNGxKbHBJNEwtUEM0Q1Ywb1FjOWRENXhsY0lLem1uOUxfdWdacEtqN0FLaUjSAa4BQVVfeXFMT0lmNmJmaElaODNOWTNoOWF1YTZlbkVpbkhrdVl0em9yRDE5bFVyVmVhVEJxQ1lERjBVXzJaN2JnQk9GdmxSY2p6Y0ZfNDhJamVYV3kzOFNPLTh2b3FWYURaeFRDUnZETjI5X2Vaa25QbTRFclRnVDd3eGkyaGo0N3RMSklKcmxWSUR6WXdCcHh6VWhfQ3hGcVh1TnFMTHdwV0szdGZ0dzNsRHltOXhn?oc=5",
+   "date": "Sun, 27 Dec 2026 07:11:43 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Insmed (INSM) Stock Looks Reasonable Following Its 7x Five Year Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUjVtRG12M2dHVW12UDFGOWQ3RWY2ckNVVTRVT1FXR2k0UDE1X3hXYmgtdXpWVm5McHJBSG84ajVubGNPLVdxVDhKYU9LVnMyeVMwSHYxOUEtajNVNElKUUxScFBCd29GMjJPQml4U3VNUDRYa0NEQTRtWlM5Vm1YSlJqdVBYLVI0RUZVaDN1WHpEZE9MNGQ1Zm5CSEtxVWZwT2lDU2gzUU1hLU9WSVRhdnJjQ0FFWVVfeW5meGFpOUZ4amlua2ZCRmFBcVBJLWJwVnJxQzdJTdIB3AFBVV95cUxNUzB2V2FXZ3E0cTBObXpJTElwODlYak1vOXNzcFZKSktUbTM2RnExYjNadGpkQmpqUzVUZzFEM3F1QUlfTWJ5ckw1UTJoQXp1dElZc0VCX2IwQTNPN0hWWHpvMjh0TDkwZ191VEJ4VThUMjlJdlR4UzZzZ0lrdWZVbGd3eWgyYkpGSlJKUzhHTnd0ekRQRktBaVU5N0gwQlJCMS1uNGtwclpfNG9ETVVIcXF3WkNHYXp3N0JJRGpXYVFvZktlT2F5UVIyazhwQV9ZVmlCTW9TOThDSWtG?oc=5",
+   "date": "Sun, 27 Dec 2026 07:11:27 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin mining difficulty falls 5.94% in second straight cut for miners - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcENXRjQwT3hxTHZnY3pSVGdpOU1VcEdNblVfRjdPYTNNX3BjTWRZVFdfVlNSUksydGRkVVl6dkZ6WnA2dGNDZ01FSDZXLTRxSlBtbXcxMzZ6OERDZElNdElNbVdRamc2QWtYMDBFRFpRV0lHRVkyckU1cW9GSkR2c0h5ejIyckZ2OEJJMGlwN2tkVEtsQlpKRzhpczc2QQ?oc=5",
+   "date": "Sun, 27 Dec 2026 07:01:55 GMT",
+   "vu_le": "2026-12-27T07:20:44.693892+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock $157: Worth More Than Meta on 15% of Sales - FinanceFeeds",
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUF9kcGpZeXl0djBqS1I2RFVvdUVDNTcyRDJpZDY2Wm9IQU93TGlzcVFVS3lwM01WMXNOR3dlTGFCTEhJZVRtMkMzVWlmMXk4ME5qVk9DNFJvU3NoVU9KQWZYWENZSWJzTEw4enNOTGtoN3lRSF80dXptQXBLZ3B4ZWNkVURCVjExY2R4Qnd2dXoyd3lkT3N3Y296ZzhrZnlub0kyaE5ncGpLVjA1TDF0SVJDeEExcUpyM1E?oc=5",
@@ -6313,118 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aM1dzN2JHTGhrRzUxMlBtZGl6dkMzeHBKM2x2N3RtZ2RVMW9VRm4wUjQ3WWZDUjY0bjd2bWZCNk9MdC1SRlZ4V2F1UXA?oc=5",
    "date": "Sat, 26 Dec 2026 10:17:00 GMT",
    "vu_le": "2026-12-26T14:50:37.862689+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto of Thrones (cot.gg) price today, COT to USD live price, marketcap and chart - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9md1RBRmt5cW9aSGQ2V3FGR3lDUEFXMzh4em1pVkpWX1h0Rk1vc0JCVHkzOE1RdmZVc21BN3YtUUNEMFNCblk4X2NuYlVPNE5ldGx2SDlRY0NWRHMxVHZvM0gzZUlaUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 08:43:59 GMT",
-   "vu_le": "2026-12-26T14:50:37.862689+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Teller price today, DEBIT to USD live price, marketcap and chart - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aTGxrUm5hR0RHMWxwcWJzMFJhLVJ5OU00aHZIdDU1bjFZbmc4YjFQVTBzRGxVdmJhOUNDMzV3TnV0WW84ZnVGblZ5OV9kZ0RfcjZmUkhTYw?oc=5",
-   "date": "Sat, 26 Dec 2026 09:23:13 GMT",
-   "vu_le": "2026-12-26T14:50:37.862689+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYkNjR2JzUF9sNWtqbXdZVVFxMl9za1dmTW84dDZTeG5iSVhudXBPMThtX0ZZZTdiblA0SUhlWTIxcmtxRnR3Z2xDSEZPX1NpTUFQQ1FmTkVLcExybmhJTVRwc2pHVjROcDFmWFZXaEZzZWVQRjdJWGdDVnBMenFSLTRBWGVueng2dXFaa1NxVUtfNjRhR0F0cXdET2U1Zw?oc=5",
-   "date": "Sat, 26 Dec 2026 14:22:26 GMT",
-   "vu_le": "2026-12-26T14:40:45.525720+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "L’économie de l’IA : levées, introductions en Bourse et risque de bulle - BlogNT",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GOG4ydUtOWlFDYTBDYldhbVBQRzlYZWdVdnhKNGZFc0pwQkdzQ1kxOWhOSXZTdVI3UzNlWnoyUTdnZmM0cGJ3Yzd5TVIySHRWUzdjMlNwOWdiNUpwZ2JGSUhGcUQwZw?oc=5",
-   "date": "Sat, 26 Dec 2026 14:32:12 GMT",
-   "vu_le": "2026-12-26T14:40:45.525720+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMnBFb0tnZDZDZnVYcWhIUjdPME56dkt0NzJGTVdVenJTS2hEZWw2NG1hSVRJRHZsY3BqRGIzcGU5cWZCTWRhZ212Wm9PWGNpaGtqbHRCS2twMDN5dF9WOGJuODcxZXFvTFlBTVU4RERzV2Z2dTFPUXVVWjc1ZE8tamh4aXgtcFNRSHhqSVVMVV9RcFVQR3paNWt5WlowejZlOHNVQVFYU3U?oc=5",
-   "date": "Sat, 26 Dec 2026 12:27:00 GMT",
-   "vu_le": "2026-12-26T14:40:45.525720+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "United States dollar - Internet Computer (USD - ICP) price chart - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94TUVGN3V5S19NSkp6UkRZNTVDWmhmeFJmbEYwZTgzeVdPTFphcGZrT2xaaW40LXlkZG1YOHlFN1ItckZySEFTY3VuVXZnWXRHYU1ld0dZY0ZwZm5MRFJ2RUlCOWo?oc=5",
-   "date": "Sat, 26 Dec 2026 11:52:52 GMT",
-   "vu_le": "2026-12-26T14:40:45.525720+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Sangdong Goes 24/7: Almonty Strong Buy Reaffirmed After 40% Drop (NASDAQ:ALM) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ29ub2lycXhjR3RJZ0MxaDJ2aW1odEpiRUZPZFo4VWpobEdaanVMVkNZckVSN2t4OG9NaWJSM0x1Yzc0WHFDWE5SUTFBY0RxQnVHZkJBSDFvNHJocXlxOGp3Y1d2dWNUVHZQVlpMcVRHUHo4dWRlS1FmN2RCcHQ2Mm1ZRzF0S0JMOGVUcUVTRHFvenBDVGp5Z1ZpbzBLVUVGTUF2emlJXzhveWN2X2c0VGhycWxaRWs0VmtpMXJhTzJpWVFkOHpTd1hjRlRIa1RLQkxIbkdR?oc=5",
-   "date": "Sat, 26 Dec 2026 14:26:42 GMT",
-   "vu_le": "2026-12-26T14:30:41.116627+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdEptZHcxaXdtdkNHXzJPMnZDaER5MWZvVHAzNU9zdjhpcmc5dFFKeWFBSTZONEo4cmRCNVZ5MFRaSXFWZ0NpVzRfS1J1NWNyNzNrR0tyVjdVZXZnY282eW1xOThEWjhQV1VSdllPbDFTTGl2SHhfdWNFSzNMQngyRVBGT3F4dnFxcFhCUFdVQ1pkMGE0Vk41WGxvWktqNHZoeXBSbUR2d055a3hkUF9FXzBlMzRZbDJ6RTVBYW9MWDNXbnZQMUwwd2k5THpkMGs?oc=5",
-   "date": "Sat, 26 Dec 2026 14:22:00 GMT",
-   "vu_le": "2026-12-26T14:27:27.712366+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZlpWOEpDRkNaeDVIQk1HaFlvN2lfT28tX1UxYUhVckM1d3JhR0FpLTgyZ1lqSFplV3BrWms1b2l0RjA2d2FBeTZma3NOVDlaamVScjBkbFhCcEl0amtjOEwyOHowaFBGNmFCcXFPV1VRYmhrRjV2SXVQa28yMFQ4MG1obDREMU5XWXk0d2hPRDlzRFJGY24wdVRMdw?oc=5",
-   "date": "Sat, 26 Dec 2026 12:50:02 GMT",
-   "vu_le": "2026-12-26T14:27:27.712366+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNazd6ZGJmUms5Vm4wTk8xQ3NxZXFjT0lmZ1lENDV0OUNORmh2R2piZl93VVh2SWhtc0lrMHhZZWwtc01zck00OXhFUURLNkkzOVVuWHdTZEhmY0hHRFVXcnl1Z1lhNmphZzRQZlEtWFBtX3pJV1c1djB6NUhnSFRrdXZmZE03YXd5WTJCbmlLcG5qWXZPZkE3SkowZC1fT1k3bFJCVl9xdzRVajV1TjNDWGFWalp5ZWxtSFM2eFQwNXJQQkctWE1WelZkTzR1Zy1TTElWR1N4MTlPRFA5ckh3MUtmQkRfRm40Y2ZJXzB4T0hDUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 14:33:48 GMT",
-   "vu_le": "2026-12-26T14:27:27.712366+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Saturn price today, STRN to USD live price, marketcap and chart - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96dFdPUndmbXRhMmxNOXRxMThMTFVjVGlNYllYLS1kbGx4Q3Q2RkVsaENSakJObUJMeVFwSVg1eFE0YS1OSlhScE9yWHh0eXBCUUVheHM1MW9jVkwwcVZSQ0xUVFNSdw?oc=5",
-   "date": "Sat, 26 Dec 2026 11:27:43 GMT",
-   "vu_le": "2026-12-26T14:27:27.712366+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWVITjFtYUF1R1N2V2paNTRzNElaR1NSU1lEQVdBSmtIZkNXMERhRXozNHdQRzRvVWtYbFZiaWgtWTNGQ3ZFbjc0bGZrdFhFM3YwcXQwQksyX3hRVHJaQ3dqUldUTE5MVEo1NFFDMnZrWTVFVC1ZdVUtM0ZZb0lrQVBWVEY3UVlMcHZFUGdIOTFnNW53RDctNHM2NVlzRnU5aDRDbHdCSkkzZ1FnVW03eDJvemoyOTZmbHlwSndPdXJ5NUdwY0JRVWRKSDBLQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 20:32:00 GMT",
-   "vu_le": "2026-12-26T14:20:39.140115+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Fiserv (FISV), What Is Behind The Fresh Attention? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdzZyNmgtQ18wNVlOcnB6cHJocndIRzBIdjMtd2ZfaDg0cVFvV21OWmlUUm5LcFJmdUVVNC11c2dfOWR2eEozUU9wSndvUk1kVDBxa2ROcFRJbF9MYldXWUVjNmNMeEFLTjJCQUtvaDF4UlE5OVEyRk9jZVNFdzg4VDIyZzVxSUZLMno5bFhxSG1OcTlLVkVPbDdIR1NYcEhhSURQOF9jNEoxdVZzTUplRWI5NTlOQUM0QmhYbXE0NzE2b0nSAcgBQVVfeXFMT01hQTRJMWRhblNvbUJjbHR6SndORk5DR1piNDZDcjNQRHg1US1DNHVlZVpTLUNhOFR0NGN5aldQdnRjRVRmUzNjdHBza2tWdU0wTWt1YXBUR19XMHNnNURZaFltZTMzQlA4MllOUUhHdTFtalBGVC1kS1RQYjB6SDM5Q1NqWldrUW9Zbk85S2xMYnpuVVJPU0d0UTB3bk5VLW03dlhuSG1XY1ZRc012d013dkI1N1NwaEI3N2FPYkZ5dTZFRjRRbjc?oc=5",
-   "date": "Sat, 26 Dec 2026 14:07:48 GMT",
-   "vu_le": "2026-12-26T14:20:39.140115+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Cohort (AIM:CHRT) Stock Still Looks Undervalued As Its 141% Run Continues - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY182NDVnSTJTN1V2Ql9JQlR1SE5fN2hWWlJoMmFqMzJLWF9pdDBsSTVYaFJEcVhoa0hoTTdiU2dPNXdfNGNENlN1ZzM1MFdrRnFPLTR1c1JOX3l0WUg4NHMyQmN1U3RlX1dxZFFuQU01azJVU3JHZ25ORGd2NGtlM2xRS0NkeVk0aER0bk9tbnM3eWlYQjN1RjJtT19VUFNYZTl0cHpUbnRlVTQ3NzJ3UXJ3VTZTR3VZVTRvUXBNTWhPbU1BdXY0bGZuWl9oUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 14:07:43 GMT",
-   "vu_le": "2026-12-26T14:20:39.140115+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More - Inc42",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVU94dFhyMVNPZFBOeklEbER6NHMwNzZpZDdzamhwdXpTYWZjWkh1cVN6WFhGV2UxZWlyVEZrOUlRak5NSFQ5UWstcjFjMHNzWFNuTzZaRUFVWXVhM0YzU0F6clJYMWp1VlBSOTV2SEdTYlVFbTZkYTJQMzYyNzRZWllNaWhDWFduSmhKcmxicm51d1JuMGVjR3R3?oc=5",
-   "date": "Sat, 26 Dec 2026 12:36:59 GMT",
-   "vu_le": "2026-12-26T14:20:39.140115+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto market has shed $1.2 trillion in 2026, Cointelegraph reports - Cryptonews.net",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrT29jQnR0alItMVczZGRxT1p5N0dxajhEWDVoTDlDSUk5U1VwZjFYOGJQbW5WaUdoMFNrSWh1Y20tbW1fa2ViMTNUNnFUa1duNl9lakVUN0xkMkU?oc=5",
-   "date": "Sat, 26 Dec 2026 14:16:04 GMT",
-   "vu_le": "2026-12-26T14:20:39.140115+00:00"
   }
  ],
  "erreurs": []
