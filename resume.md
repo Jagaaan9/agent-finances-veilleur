@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46643.45 EUR, jour 1.21 %, mois -15.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46649.26 EUR, jour 1.23 %, mois -15.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,17 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stock markets rally for 2nd day on foreign fund inflows, moderate crude oil prices - DD News
+- [Marchés mondiaux] Not the US, Korea or Taiwan: Bulgaria's SOFIX surges 95% to become the world's best-performing stock index - Livemint
+- [Petites valeurs en croissance] Columbia Small Cap Value And Inflection Fund Q3 2026 Commentary (NSVAX) - Seeking Alpha
+- [Petites valeurs en croissance] DPC Holdings (NYSE:DPC) - Stock Analysis - Simply Wall St
+- [Petites valeurs en croissance] PGIM Quant Solutions Large-Cap Value Fund Q3 2026 Commentary (SUVAX) - Seeking Alpha
+- [Petites valeurs en croissance] John Hancock 529 Enrollment-Based Portfolio Q3 2026 Commentary (JENFX) - Seeking Alpha
+- [Petites valeurs en croissance] Putnam U.S. Large Cap Value Equity Concentrated SMA Q3 2026 Commentary (PEYAX) - Seeking Alpha
+- [Petites valeurs en croissance] Invesco Income Allocation Fund Q3 2026 Commentary - Seeking Alpha
+- [Petites valeurs en croissance] The Gabelli Global Small and Mid Cap Value Trust (NYSE:GGZ) Stock Short Interest Report for December - MarketBeat
+- [Petites valeurs en croissance] Top 15 Low-Price Stocks In India To Buy In December 2026 - Samco
+- [Défense, énergie, matières premières] DrJaguar8 | BREAKING NEWS: America's Three-Front Geopolitical Risk: China, the Middle East and Cuba Threaten Wall Street's Year-End Optimism 122626 - Moomoo
 - [Marchés mondiaux] Arm Holdings jumps 11.5% as data center royalties drive semiconductor rally - scanx.trade
 - [Chine et Asie] Key Schedule for Next Week: Fed Minutes, China PMI, Deadline for Trump to Sign Chips Act - Longbridge
 - [Défense, énergie, matières premières] Moderna Surges 745% as Kioxia Overtakes Toyota in Japan - 조선일보
@@ -444,16 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin price eyes $50K, Ethereum approaches $1,600 as Pieverse rallies: Market watch - Crypto News
 - [Anthropic] Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - The Motley Fool
 - [Marchés mondiaux] NVAX, EBS, ARCT, MRNA Rally After Russia Plague Lab Worker's Death: Retail Traders Eye 'Contract Awards' - Stocktwits
-- [Chine et Asie] China Mobile Limited (0941.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Chine et Asie] NIO Inc. (9866.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Chine et Asie] The Securities Association of China calls for coordinated support to curb market volatility: report - The Standard (HK)
-- [Chine et Asie] CITIC (SEHK:267) Stock Looks Undervalued As Its 144% Five Year Run Continues - Yahoo Finance
-- [Crypto] Bitcoin Update: Is BTC Stalling Near $45,000? - www.stonex.com
-- [Anthropic] Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - The Globe and Mail
-- [Intelligence artificielle] Nvidia Vera Rubin: Up to 10x Cheaper Tokens, Rivals Close In - shattered.io
-- [Introductions en bourse] SpaceX Stock Jumps 19% on Day One — What Happens Next After the Historic IPO? - TradingKey
-- [Banques centrales et taux] 2027 : Un double défi pour la politique monétaire de la Fed. - Vietnam.vn
-- [Intelligence artificielle] $200M Nvidia chip heist reveals vulnerability in AI supply chain - Northwest Arkansas Democrat-Gazette
-- [Résultats d'entreprises] Arm Q1 FY2027 Earnings: Record Revenue and a Guidance Beat, but the Stock Sold Off - TradingKey
-- [Intelligence artificielle] China threatens retaliation as Trump says he will sign AI chip bill - Jefferson City News Tribune
-- [Petites valeurs en croissance] Real REMAX Group (N
+- [Chine et Asie] China Mob
