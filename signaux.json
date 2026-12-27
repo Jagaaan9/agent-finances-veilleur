@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T21:20:40.381167+00:00",
+ "mis_a_jour": "2026-12-27T21:30:41.005708+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46549.31,
+   "prix": 46427.45,
    "devise": "EUR",
-   "jour_pct": 1.01,
-   "mois_pct": -15.64,
-   "volume": 75.17638302,
-   "volume_relatif": 0.47,
+   "jour_pct": 0.75,
+   "mois_pct": -15.86,
+   "volume": 78.18250815,
+   "volume_relatif": 0.49,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cinq événements qui pourraient faire bouger Bitcoin, l’or et les actions lors de la dernière semaine de 2026 - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDZCWl9RX0JLSmtOaFI3TEE5bjAzZEFWakh3ZlA1b3JGeHh0R2gyUXFlX1NCbi1hWXM2eHZ6MUM4TlZuenVJN3BXWUVTZzVDeVdHbWxZWFAxdi1haEQ4QzRUem9QcElGVGtvV1ZtcUZGNWFFal92eGxHQURCUmZmajNDSjNQc3M?oc=5",
+   "date": "Sun, 27 Dec 2026 21:00:00 GMT",
+   "vu_le": "2026-12-27T21:30:41.005708+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever - The Block",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWHNpZTFkRlQwSG5VanpHbENUZkV0RTJvU2hoUldVTm5QN1hNcUpyc3NqSllGOFBRSGR2a1luNmhFMi1Ib3VEZ1FQNWVnUi1VX2FnMHJfY0tGcDJBamt1M2lmWFRrRnJwOFJWcnRpV0xubDJ6d2U1UTFoRTVuSmhQdjdDb3Rfbzdad09HTldTOE5TQmhCb2FzYUFRemRKbXIwc0V3cTJHc1NZeHdTR2FWRFd6dkNEYVdZVjY2WU9iT2dYOHhFdDYyNDNB?oc=5",
+   "date": "Sun, 27 Dec 2026 21:20:35 GMT",
+   "vu_le": "2026-12-27T21:30:41.005708+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic's $2 Trillion Valuation Faces a Profit Test as Nvidia Trades at a Fraction of Its Sales Multiple - BigGo Finance",
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hTWc2blZMOXZ3QmxhRXpHZlgzdTJ4dVFUU1VEbFlmWms4cjRpZzhPMEVTMUZQOFJydFdMdHBUMW5adzJMbHZka3RQcFVlXzItdTJRekZhdmhNTlVnc2hXM20ycjJRcnVaSEc4WE1TWlNxeEwtd3c?oc=5",
@@ -6411,21 +6425,10 @@
    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaHpCTDlEOWlOVkJqbW9jTzE1SkJIdDNWWm9YWEE1N1BULWQ2MjBkamVuSkFad1g2NkVwQmJONnI5c01wZDE5V2JnajFhUGxhV1NLNHFDQXRJLW5ST3RaVWI0RmdnR1M3OWR6Ym0yY3lXd2tmQU42T3ZndmJPR25WTm00M1Y5RGd6c3NmSG1FbGJzN1F2RHFQQkJjSjIxX1c4VUVNWGh1MnNWRFhBNkRuS01NblhfbDE3MFZmYUZJOUswMXpmTXZtTkhtNVlSa1pYVTR2bVQxNFFCdw?oc=5",
    "date": "Sat, 26 Dec 2026 23:45:02 GMT",
    "vu_le": "2026-12-27T06:20:39.155259+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Industrial firm profits up 14.8pc in first 11 months - 香港電台",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdkxKNnVhU3VTREYwSlE5Qjk0UjVjcHAwTHEyV0VZOFNCeFVhY2NZTDVJUFB1eFhBRnVySElFVjVlWjFCU1dCME5YTGlkRlJyMVdsUzhibWZERHBHTEotVkpjeXFhNHozYWVoaTJYeXJaY0JXTnlSangxbTJrd0RFMThkaDdiZURWdXM0N083aGZzVFRKT1JONVVtb0x6dmp0TE1r?oc=5",
-   "date": "Sun, 27 Dec 2026 03:32:00 GMT",
-   "vu_le": "2026-12-27T06:20:39.155259+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "CATL Stock And 2 Battery And Grid Equipment Picks For Electrification Growth - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWjB3ZXZLSXc4VDNFTFF0SjUxb3NlaXdaOWpuNHlwVjVRdmxrMkJ2MVg3UUxoZ2puS19xZk40amdBam9BU2FWa3pud0Vxa0V6OWNzMjgzV1JTYmRHT09BaThvQ0ljSlN4ZGpzeDhLNUJwczVOSkF6MFEyTVVtYnZ4ZWQ4VXFqcFNtM0E?oc=5",
-   "date": "Sun, 27 Dec 2026 01:06:00 GMT",
-   "vu_le": "2026-12-27T06:20:39.155259+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
+ ]
 }

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46549.31 EUR, jour 1.01 %, mois -15.64 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46427.45 EUR, jour 0.75 %, mois -15.86 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Cinq événements qui pourraient faire bouger Bitcoin, l’or et les actions lors de la dernière semaine de 2026 - BeInCrypto
+- [Crypto] Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever - The Block
 - [Anthropic] Anthropic's $2 Trillion Valuation Faces a Profit Test as Nvidia Trades at a Fraction of Its Sales Multiple - BigGo Finance
 - [Rachats et fusions] Rosetta Resources - Texas shale oil producer - yespress.io
 - [Crypto] HYPE price on Dec 28, 2026 at 5pm EST Crypto Prediction Market - Robinhood
@@ -456,5 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Stock markets rally for 2nd day on foreign fund inflows, moderate crude oil prices - DD News
 - [Marchés mondiaux] Not the US, Korea or Taiwan: Bulgaria's SOFIX surges 95% to become the world's best-performing stock index - Livemint
 - [Petites valeurs en croissance] Columbia Small Cap Value And Inflection Fund Q3 2026 Commentary (NSVAX) - Seeking Alpha
-- [Petites valeurs en croissance] DPC Holdings (NYSE:DPC) - Stock Analysis - Simply Wall St
-- [Petites valeurs en croissance] PGIM Quant Solutions Large-Cap Value Fund Q3 2026 Commentary (SUVAX) - Seeking Alpha
+
+Sources indisponibles ce passage : 2 (exemple : actu Anthropic (FR): HTTP Error 429: Too Many Requests)
