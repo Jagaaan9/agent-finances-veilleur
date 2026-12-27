@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46697.39 EUR, jour 1.33 %, mois -15.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46588.51 EUR, jour 1.09 %, mois -15.57 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] BCE: pourquoi la hausse des taux directeurs pourrait favoriser l’investissement - Le Vif
+- [Chine et Asie] Horizon Robotics to raise up to HK$780m from BYD unit in AI tie-up - clb.org.hk
+- [Crypto] Matchengine Raft: Ex-Huobi VP 22B-Token Exchange - shattered.io
+- [Crypto] Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH) - TradingView
 - [Anthropic] Chinese podcast host WavPub blocks Claude after 11,857 crawler requests - MLQ.ai
 - [Anthropic (FR)] Stripe et Kraken : ce nouveau contrat crypto sur Hyperliquid qui permet de parier sur leur valorisation avant l'IPO - Bourse Inside
 - [Marchés mondiaux] The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally - Yahoo Finance
@@ -453,8 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street rally faces Fed decision and Big Tech earnings test - CNA
 - [Chine et Asie] Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Motley Fool
 - [Chine et Asie] Industrial firm profits up 14.8pc in first 11 months - 香港電台
-- [Chine et Asie] CATL Stock And 2 Battery And Grid Equipment Picks For Electrification Growth - Yahoo Finance
-- [Chine et Asie] China Stock Markets Falter on Concerns About Tighter US Chip-Export Controls - www.citynewsservice.cn
-- [Intelligence artificielle] New US chip bill threatens to widen tech war pain to suppliers, allies - Jamaica Gleaner
-- [Pays émergents] 3 Energy Stocks for India US Trade Exposure Investors Should Watch - Simply Wall St
-- [Pays émergents] Rs 13,805 crore selloff in 4 days, 1.1
+- [Chine et Asie] CATL Stock And 2 Battery And Grid Equipment Picks For Electrification Growth - Y

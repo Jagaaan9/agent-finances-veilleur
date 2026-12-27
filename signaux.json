@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T12:10:39.757443+00:00",
+ "mis_a_jour": "2026-12-27T12:20:52.669793+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46697.39,
+   "prix": 46588.51,
    "devise": "EUR",
-   "jour_pct": 1.33,
-   "mois_pct": -15.37,
-   "volume": 25.69481986,
-   "volume_relatif": 0.16,
+   "jour_pct": 1.09,
+   "mois_pct": -15.57,
+   "volume": 30.15204213,
+   "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "BCE: pourquoi la hausse des taux directeurs pourrait favoriser l’investissement - Le Vif",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRTkxVjlBMDNZaV9adkpYSF8xOUZOMF9KWjRIYW1JalhfSVZhbnRvM1VoamhDYVROTXJOakRWdHAzUXJ2eGRoTDk4YmVUQVBkbmwxRWZfLVpGdzVISl9kaFJScXZmbnhDUV94emRGbWh0SXF6dF9EZnFQYTF4alNuanJVRXl6am1heGVxanRLS3BhZ0Y3azVQTzlJa1pOS3g3SVQ2WFJDOUpVTEVRaWdlREZfRzUyaWlla3dr?oc=5",
+   "date": "Sun, 27 Dec 2026 12:15:00 GMT",
+   "vu_le": "2026-12-27T12:20:52.669793+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Horizon Robotics to raise up to HK$780m from BYD unit in AI tie-up - clb.org.hk",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGg0ZjBvR01SM2dxNnVuWFZ4ZzJYSm0yQ2xqeWRibmV6SW5HbkYtMk11a2k4MW1IRVJtSGdBLTFsLXdfcXJjalRUcTJ2c0dtUU1HQThUN2x2OWwxaHBVcnJhNU5vdHBOTXBBcE5FMDlFb2k3WmhsV1BfQ1lubllEVGdDcG9oSHpfSERzaVZ6YnBjTU1udXlrUTFqNDlSZw?oc=5",
+   "date": "Sun, 27 Dec 2026 11:10:39 GMT",
+   "vu_le": "2026-12-27T12:20:52.669793+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Matchengine Raft: Ex-Huobi VP 22B-Token Exchange - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDhDUlJFOHdfOHR1YVpCU3NHd01RTENkOVdfVTdNejd6NkVoMEg0U2tsbTYzVFVuX0E5Qkgtdno5cmZpb2E5aGVScEpsR1NWQU5iQjRxdGw3WDkzZFpVVlJCeDhjM0ltRnFDR25TNUZweXg4Rkx1QzhRWVB2VW12WUVfWFhzS0N5SVhmT2pfTi1BWGNTYnBkZnppTV9uM1VoYUVPbEt3?oc=5",
+   "date": "Sun, 27 Dec 2026 12:15:48 GMT",
+   "vu_le": "2026-12-27T12:20:52.669793+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH) - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVnp2NG55VzU2R0lMb1BuN0UtY3oxOTJFcjNQMmdKZElsamdHaU54ejVNVjJKaDcyZ2JTdENWSy1WX3pHMDR3WlJGWU5JaTlEWlFzUlRfVFBQNm5KcDFvNTJkWllNbFp1cDFpWF9CbmhHSWVrbGpTcmc3R1VkRmhjWWh4Rm1HazVZUjdTb0pTTnBQSU9hY3BGWlVvWW5nWlp1ZGx1U0h2bk9PM3dSeTdVbzNJdmlTc05lS09wZ0wwa1FDc05oR0tlaFo1TGtKMjZnYlhhSlkzQ0QwZ3RZaHp0bGVn?oc=5",
+   "date": "Sun, 27 Dec 2026 10:30:00 GMT",
+   "vu_le": "2026-12-27T12:20:52.669793+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Chinese podcast host WavPub blocks Claude after 11,857 crawler requests - MLQ.ai",
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZDRPTWdtOWNyM3JteVMtbFpMWXdsal9ESEFzRmNqUjA5NXFjbUd4Uy1fbmRQNGNPc2Fyc2dfbGpHUDdPNHdSYy14Zlo2ZEhHVGZoV1pPc01IZGIzbzIwNExJT2ItN3AzdkFsMmF4ZkdmYzRYSk5HMkYtSVhsZXZMMThjYXI5d2xuQlJ6TkZiOFNWUlVqNlE?oc=5",
@@ -6397,35 +6425,11 @@
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUlVLTTdCVEFWQUJKYkVieFd2LUVwaGg1TEJWMG8waXl0Q0lPSkx2bEJ5QVllR1EyWTA3OGRvZ1JaT0Y4QjJOYk8xdEJfTnJPekkwYlRXX2s4cGhDaTZfY2ppbVY4RmJPeXB2RWJrQXRjQ0pFSTJ6NVRscDF4VWVJc3daa1NXbnVDRmJGN2laakRDMGVMTXJiZWVFSFZLMUU2YUZ5dmlSUkdxOHU0UnlrbzVTUU5KVkt2MU83YWZRQzY3dw?oc=5",
    "date": "Sat, 26 Dec 2026 18:30:06 GMT",
    "vu_le": "2026-12-26T18:40:41.656019+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "CORPWATCH: VTB may buy BCS, Russia's largest broker by revenue, as owners seek buyer - IntelliNews",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWDFYVDJHVFRrbmJTeUc1MTA5V01XdkVvVlZoV2tPbXBPY0pINk4zSEEyanI3ZGUtUDhsaEk4U1hvdnF4Z1dMVFlvTW9fRzlXOVFPZGlMWHZmRHgxejZEQlhyMzVFSHZCeTl6d1pJWWRLNnY4OGJESGxtOVlSUWZLbG9Rc2JrUEtuc05vbmZPMXNSLUU3YjJGV3VQTmk5LWhLbEdCU215UjNaLU40WlE?oc=5",
-   "date": "Sat, 26 Dec 2026 12:58:26 GMT",
-   "vu_le": "2026-12-26T18:40:41.656019+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Is COPT Defense Properties (CDP) Reasonably Priced On Cash Flow? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR0RUdWNOVmJPVHBHOFUtVnhFRUpDSVBxcGhSQWV4Y0lUTWJxSmxvWlJMeTVBb2ZTeEJoaHZiaXhya0lDbXJKcDBhMWxIMzE3QWF3dUJuZUowRTc1VEdZRVJsRU52X1dJclBySGdtSHJFZDJVWDRDemhQZHl1UGxzUDJDaXB4Q0lhTVhSNUVvN2szdUgtMFRfUlVlblktWEtjWjFXbGRR?oc=5",
-   "date": "Sat, 26 Dec 2026 18:05:36 GMT",
-   "vu_le": "2026-12-26T18:40:41.656019+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Thunder's Isaiah Hartenstein: Records four defensive stocks - CBS Sports",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVzVlNnRRQ0p0Z3R5REFTT0ZOLUZ6UDZGRW5lazFTaDRGdVRUdi11YUJSc043bExranVYTGZVV3ExM0RaUUVpeWFSelhrWW5HTHVpNDBWYl9oR080NWJhcjA5YmVmanJQaWpXV25uZTZ2d0M2bmJIQVRCWFUyN0UtLVF5T2Q4ZF9GZktKUlRGc1NianpXZ1dHakdnQU9YVFU4Z1BacEtyaW4tSlNx?oc=5",
-   "date": "Sat, 26 Dec 2026 18:07:19 GMT",
-   "vu_le": "2026-12-26T18:40:41.656019+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction: What Would Dogecoin Be Worth if It Became as Valuable as XRP? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU3NyekxUUjAwSTItWGJNb2RjeVhmMXZrZkQxNHJnUzM1NHItZ3dxLUVDdkxlX3VfV1hSWlBjMXQ2UF90cGpINkd5YWtKRHhmTlY3dXZkUEZWcDNESEJHSVFhOFp1azZpRFBucE9TaG8xWVFuMmVaRTNCSENiQ3ZFY2NMRHdRc1FVTnBrN1RqeWZqSUtGTTh6QWQyS3h4MXg5U0hBV2htNUtROHBsMHFJd1BkYkZDRU9YVFFETDlyeEd6M1lDNUlGSll3?oc=5",
-   "date": "Sat, 26 Dec 2026 18:31:00 GMT",
-   "vu_le": "2026-12-26T18:40:41.656019+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
