@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06908 USD, jour -0.17 %, mois -2.53 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46377.28 EUR, jour 0.64 %, mois -15.95 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46270.98 EUR, jour 0.41 %, mois -16.14 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Mélenchon dénonce la préparation d'une "invasion violente et destructrice" à Cuba par les États-Unis - Bourse Direct
+- [Intelligence artificielle] Trump says he will not sign bill tightening AI chip export restrictions - France 24
 - [Intelligence artificielle] Trump Says He Will Not Sign A.I. Chip Bills - The New York Times
 - [Intelligence artificielle] Trump to allow AI chip export bill to become law without signing - Yahoo
 - [Petites valeurs en croissance] Is Carnival (CCL) Fully Valued Following Earnings, A Dividend, And Leadership Changes? - Simply Wall St
@@ -456,5 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Réseaux sociaux, Constitution, Europe : les derniers chantiers de Macron - Bourse Direct
 - [Intelligence artificielle] What is the best AI segment to invest in for 2027: chips, cloud computing, AI models, or AI apps? - MSN
 - [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
-- [Crypto] Bitcoin’s Bear Market Became the Longest in Asset’s History - Incrypted
-- [Crypto] Solana Price Climbs To $60.65 As Broad Crypto Market Rally - MarketForces Africa
