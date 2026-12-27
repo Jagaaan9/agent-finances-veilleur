@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T20:40:39.005363+00:00",
+ "mis_a_jour": "2026-12-27T20:50:40.949420+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46855.4,
+   "prix": 46613.78,
    "devise": "EUR",
-   "jour_pct": 1.67,
-   "mois_pct": -15.08,
-   "volume": 72.14128459,
+   "jour_pct": 1.15,
+   "mois_pct": -15.52,
+   "volume": 72.96442046,
    "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,27 @@
  "actualites": [
   {
    "sujet": "Marchés mondiaux",
+   "titre": "New York Stocks Rally as U.S.-China Trade Truce Extended 6 Months… Nvidia Surges 4.4%, Dow Up 325 Points - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GS09jaHk5aDVxOHZDVG9xSG1LcHRtTi1hcHZsclJqU3VWbmpUc1Y2YXR2NXdnV3ZBRnFIRUhibFBCYW51VnVkVnVEV1VJRVJrQnNUVjVlSk5YNkVhRW52MS1PUzFUU1hpSEJKeFpqYTdPLVlUWGc?oc=5",
+   "date": "Sun, 27 Dec 2026 13:48:07 GMT",
+   "vu_le": "2026-12-27T20:50:40.949420+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Berkshire Rose on 39 of the Chip Stock Index's 59 Worst Days in 2026 - Startup Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY0psVC10ZGdZNzNhcW9hbzFhM2pfQVdVSEZmeUYtU3N5MkhleTlNTjZhczVLU3NTSzNBSmlxYjFJQVM3MXkxNGFXcnRsamlySG1QREJKWHVCT202TzV3WDFEM29vQjlEZldpSDZGRnlzbUk5dzNRZlN1Y0ZjTFlKaFhFYnFOd1N5SVFOTnZXYkNLMGJzVVlQcWcyQQ?oc=5",
+   "date": "Sun, 27 Dec 2026 19:38:03 GMT",
+   "vu_le": "2026-12-27T20:50:40.949420+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "RTX (NYSE:RTX) Brings GM Defense Into Missile Production as Supply Chains Head for Detroit - Kalkine Media",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY1pxQ1ZORnRHY3hfLTNPRjZ1SjFvdVlWNDA2VDlLMkUtWmFLdHV3ZXBvQlB4cDBrMEVDTHZrMnJscElVd2N1SUlYelR4Zk4zVEJIakd5OHhTVUlQR2hRZGxIc0RzRmsxMVE5UC1ldFRTa212ZkstWVJFQmtkejAtNDBEVVdRZEJzMklkRGF0NFRWRGdOT1NCZFFOSHpZbGFaYUh3dFVFMnlicnhXREJYdW9kYVdYMU9Sd0pMLXlkaVhMNFFEb0JJd0c2OA?oc=5",
+   "date": "Sun, 27 Dec 2026 20:38:00 GMT",
+   "vu_le": "2026-12-27T20:50:40.949420+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
    "titre": "The Santa Rally Reclaims The 200-Day - Seeking Alpha",
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX0R0MThITVpvc3d6ajNxTmc1OWt3WEVrTUZzdVU2dTZxMm9CM09QNjVXMHIzaHdZSGgwREE1TllFLWVIUzM3WElwZXpPWVNqTE0xYWZfaldhSEZFOWt4dk8tMDdRTmV2aFlQeEdwVy1DczZQUkNBSzJJLUhfaWI0OTRqRkhla3ZKWE84eVhKMFNMX3IyMmd0cEpuVTdWMlpfbmc?oc=5",
    "date": "Sun, 27 Dec 2026 18:30:00 GMT",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcE13eFY5WlF4UUdzVF84Y3hCTnVyMnVsTzZiRUVOckRkZ2JRRldYZ2hDanludFNPWmNqS3lOX1FtR3RBSEVlZlE2VERMUHBNSlJqQ2dCZnhwRnhxMHN1U1NpMmVKWFY5MEZFLUxrUUxjLTR1c09aX2YzYnZIYmRUSEc0ZC1lUmNoQm1oZktSdVJIRlVDLWRIdHNuWUUxY2J6NjNWYWNjaFNPaGtnc2N6ZS1JbUtZOEUzaGZvRUxfQ0J0cjhmSDhrLTRGaGFvbjhub1k3bw?oc=5",
    "date": "Sun, 27 Dec 2026 03:02:00 GMT",
    "vu_le": "2026-12-27T06:00:40.171774+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Rs 13,805 crore selloff in 4 days, 1.1 lakh short contracts: Why FIIs are turning bearish on India again - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVVB0LWdUZ25YTWotTEhnZ19OREthTXFhUGFkd1VybDhDT3p6LVFMcFBqZmd0X2dmUXhnLURRdTJBVXdJcmxmTmZCYTEyaXpYeG1vWTN3ZkRqTFpJZWVwMmlPUGF4a3o2RURJX2dRaWNXTWJmOGlHckZ5dDZCY1pudXEtR0VOdEFFZDBnOW0xX2pEZHJXeVVhckhiNjhOdFlULVRGOC1tRk1iRV93RTBOeTYtODRkU0JjVmoxNFZrMmlBdjZhcF9RRmtEYmwxaDNnNFl1ckNEblV3TE5IUzgwUEVyYWVmQWoyVjRWdmp0cXM2WUptU2dvblp3cUpFSGh4MDNDMWhB?oc=5",
-   "date": "Sun, 27 Dec 2026 05:44:53 GMT",
-   "vu_le": "2026-12-27T06:00:40.171774+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Oil prices, foreign investors' trading activity may drive markets this week - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTUFqd1ZXZF80bXZOdDJZRl9URUNpcmdzcDQxMnJUN0cySFhqN0JaMjhqRzdvR3N6NlZBenFta1YxVUtDOE1YNDJLaWlJRDNLX3ItYUIxX2xNcGZPZnctVmlJMzNWSzNUN3lWeEJHaFRPZ1J2OHItNkVZbEJnUVpiZTk3MUJScU9ocVFOekplekZyQXpER1g2bTFFYzhRNjhzMHFBVXhNY3R1NEJJOXlPUXpfRmdkeWJvNmJjUHlsT0xnUExLbGNWTG9LeUpxRDBtbFFsMDRMb9IB3AFBVV95cUxORzB5VEM3WVNYSjFuWnRvV0M3cTR5akVDQnkwRUtWTi05eWlVQmxnT0FvenEtdU1FUlBycjRSV2lyRG50SThxVE55elFzSlBoaFFVTTRnMWNUd2N6ZENOYXFFbERFWWZ5R3Z4UzRFMEt0R3hwMlBoMjllVVpHVTE3aUpOOUt5a29hVmRseGpQdEVyV3lFZS0wTk0zQ2RyTlJyaXJlTU9aaHJnZy02WXdFTUdHVXNwLUREa1R2QTB5Yi1UUDBxZUV2Um1hRTEyUlNoYjgzSUVjNnpDZWV4?oc=5",
-   "date": "Sun, 27 Dec 2026 05:39:15 GMT",
-   "vu_le": "2026-12-27T05:50:55.057295+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Futures Outtrade Spot 11 to 1 on Binance, the Widest Gap in 14 Months - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQamQzSWZCMHFGRjhSWmhhNnJuMmJ3cnVzR1JvTTNJbDhOcjV5ZjdOVU95bWlTSU8xUE9lMjk5RFVmZ19DUlJqdmI1eGZhN2hiMTNGdnR3WURFZ2dyWHVlZWhGT09fUFo0T3A1bVJLbUZfOWd2eWRHM3BLTXVmT0tvS0hINWdUUnR2ZUhHbjhPLXZrRldwbVpjaGVjSHNGVWJhMzk3VXRlMGJ0NjVBNlhncm00S053eTNCOS01MWM4OEctcjNmM0xtMGlreW83U2c?oc=5",
-   "date": "Sun, 27 Dec 2026 05:41:00 GMT",
-   "vu_le": "2026-12-27T05:50:55.057295+00:00"
   }
  ],
  "erreurs": []

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46855.4 EUR, jour 1.67 %, mois -15.08 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46613.78 EUR, jour 1.15 %, mois -15.52 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] New York Stocks Rally as U.S.-China Trade Truce Extended 6 Months… Nvidia Surges 4.4%, Dow Up 325 Points - BigGo Finance
+- [Intelligence artificielle] Berkshire Rose on 39 of the Chip Stock Index's 59 Worst Days in 2026 - Startup Fortune
+- [Défense, énergie, matières premières] RTX (NYSE:RTX) Brings GM Defense Into Missile Production as Supply Chains Head for Detroit - Kalkine Media
 - [Marchés mondiaux] The Santa Rally Reclaims The 200-Day - Seeking Alpha
 - [Bourse de Paris et Europe] "C'est terrible pour la vie du quartier" : le rideau se ferme sur le BHV, emblématique grand magasin parisien - Bourse Direct
 - [Intelligence artificielle] White House reportedly says AI chip bill makes Taiwan attack ‘inevitable’ as 1 January deadline nears - CASRAI
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Broadcom Stock and 2 AI Chip Picks Riding The Next Hardware Buildout - Yahoo Finance
 - [Intelligence artificielle] The Best-Performing AI Stocks of 2026 Were Memory Stocks. Are They Buys for 2027? - Yahoo Finance
 - [Pays émergents] US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect? - Livemint
-- [Crypto] Could Stellar’s Growing Adoption Push XLM to $1? Gemini AI Examines the Possibility - 24/7 Wall St.
-- [Crypto] XRP could post worst-ever Q4 loss - Yahoo Finance
-- [Anthropic] Quanqiugou Daily Briefing - 2026-12-27 - Buttondown
