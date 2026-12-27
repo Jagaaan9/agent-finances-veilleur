@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46462.33 EUR, jour 0.82 %, mois -15.8 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46484.74 EUR, jour 0.87 %, mois -15.76 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Immobilier à Wissembourg : les prix progressent en décembre 2026 - Le Revenu
+- [Intelligence artificielle] Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - The Globe and Mail
+- [Défense, énergie, matières premières] Zen Technologies - D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026 - The Economic Times
+- [Crypto] XRP price at Dec 27, 2026 at 5am EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 27, 2026 at 5am EST Crypto Prediction Market - Robinhood
 - [Banques centrales et taux] Cours de l’or aujourd’hui 3639 $ : quatre séances restantes dans une année en baisse - FinanceFeeds
 - [Intelligence artificielle] Trump agrees to sign strict bill against AI chip smuggling to China despite Beijing’s threats - UkrMedia News
 - [Crypto] COIN Stock To Face First Trading Test Since Christmas Exploit — Investigator Says Funds Linked To Attack Frozen On Bybit - Yahoo Finance
@@ -453,10 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 
 📸 Brendan McDermid, Reuters - Facebook
 - [Pays émergents] Harbor International Equity ETF Q3 2026 Commentary (EPIN) - Seeking Alpha
-- [Crypto] HYPE price on Dec 26, 2026 at 11pm EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Palo Alto Stock is Soaring. Here’s How High It Can Go in 2027 - Yahoo Finance
-- [Pays émergents] JPMB ETF Holdings List — BIVA:JPMB - TradingView
-- [Marchés mondiaux] S&P 500’s Narrow Rally Faces Fresh Tests From CPI, Bank Earnings: 3 Charts To Watch This Week - Stocktwits
-- [Chine et Asie] A $1.5 Billion Hedge Fund’s Stock Portfolio Is 51% in 3 Stocks. Alibaba Is Down 21% Since Sept. 30 - TIKR.com
-- [Intelligence artificielle] China threatens retaliation over US AI chip export bill | NewsNation Live - NewsNation
-- [Intelligence artificielle] Pr
+- [Crypto] HYPE price on Dec 26, 2026 at 11pm EST Crypto Prediction Market - Rob

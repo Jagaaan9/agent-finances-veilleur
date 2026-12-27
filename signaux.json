@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T09:00:38.409608+00:00",
+ "mis_a_jour": "2026-12-27T09:10:40.374135+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46462.33,
+   "prix": 46484.74,
    "devise": "EUR",
-   "jour_pct": 0.82,
-   "mois_pct": -15.8,
-   "volume": 13.62971775,
-   "volume_relatif": 0.08,
+   "jour_pct": 0.87,
+   "mois_pct": -15.76,
+   "volume": 13.77466229,
+   "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3628,6 +3628,41 @@
  "actualites": [
   {
    "sujet": "Banques centrales et taux",
+   "titre": "Immobilier à Wissembourg : les prix progressent en décembre 2026 - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOXBWZHNXVWdCbXlybHluZnlRdHFRcjlEVjFMTTQ1VHkyS2M4NjljRnZVT3Ric2ZaTGxNR1FoTzRXV2d3MmtLWjkzYUZsNUJkdVIxZzZKSnVIUXhDYVFmQVFmazVLa2xMU3R2TVJ3ZVYxSXZhWk9sRVg2WXA5Wlc2d3hWMEctREJnNEFCVXZMMGttbnV3eXRBUHl6MVVPdFlYTC1Tb1ZtcnZHVjR3Z1cwOTR5QmcxZEFPRGF0LVYtRk5UN3NyaXU1NHNTMHhJdDdtNlVKNUo5U0otdGpfaGM3SHRzTEg?oc=5",
+   "date": "Sun, 27 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-27T09:10:40.374135+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZXlNQ2V6bjk2bjBaVEw4TUItVFhTRlBESm1wd2IxWWFpbDFsSmNOS0VqU00ySW5Icl9YMHhCTW51eWlVcGctaVVRTXdoZXVMcWxHMW8xWVMxQTAyNXBzb2FEWTRTV1VrNWlDNHM5ZHlYWWJsV3ZuOWhISlBRSy0xZGVocEprYkJ1WHBmcGhLd0pZbm1CQ0FzSUdwTGRsLVNnZVVBWUtlcG5hQnV1QXY0bzk3V2xMdlhvR1dhQ3Z2a2NFbXEzTHRhRENTUUVDNXVFcGFsMnFhc2dJMlVEbGFHNkVhcENqeXNELWVvTGQ2bDlEUzZCeVE?oc=5",
+   "date": "Sun, 27 Dec 2026 09:04:22 GMT",
+   "vu_le": "2026-12-27T09:10:40.374135+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Zen Technologies - D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026 - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWkFEMFgzV29XMTcyYVQyV0pkMjRsaXktNFRNSzgwQS1oTEN1QmZhNzRZbE1xTi1PaUVtcm5fVnNHaFFIS3RsWXFweVVnSkN2VXJjWW11Vkd1X0NtWlY0eDhHc2dRMWNoUC1OUWdWSnZZWldFc000bjNCUTRwYlVfb3AxX01lRjVJSldRMnVBa1NCN2x4UHI5QVQyR3Nlc2VuNUkwdDVuRVpXSVNRaVktTXB1QkNZb2ZTek5ZMVlLdkw5Z2JKQW1FVTB0QjktaGdOTm9lZzVrZG45VjJHbkdKcWlXb21KWHN3ZWdid2d1ZFZGYW1s?oc=5",
+   "date": "Sat, 26 Dec 2026 09:16:33 GMT",
+   "vu_le": "2026-12-27T09:10:40.374135+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 27, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ3ZhVWUyV0N1Zkc0cHBKZzFBRUpOTUV1cWpVaUF1V2NrdnZpUmRidHNfZDQyNkVtbGltbkRfUVl1SFd4aXBUYWM0YWEtNHhYUnR2Zm0wT2xJalo4SHRkbWRVZ19BYlhBMlMwa0t3M3RkTjd2VFpYbFlxNVp3UzM3bmhLcFlWTVJwWE01cVBHcDlGbEE1SGxKSF9CYUJsMUExS3I1RElHR3N1TWVVcHc?oc=5",
+   "date": "Sun, 27 Dec 2026 09:04:17 GMT",
+   "vu_le": "2026-12-27T09:10:40.374135+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 27, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSVlzVmxOV3FQYURZSk04SkJMdlZ4Uk04YkJNck9mSDFYQkVjdEl2X3dXczdvd1NRaUEzQXNZS2ppeUN4NDVWbk8ydjhfbmQzVng0LTNjQi1XOG5jMmZqTHlqRG95UHJhRkZ3MTUtVmhvbmxtZVp6QlJGVEluUWVfT0dUUld5ZTc4YmRBcjRVNF9qR1ZBSDcxRXpGMnJqMnpRbzA4X1h2bEtnNXdod003X1FtNVQ?oc=5",
+   "date": "Sun, 27 Dec 2026 09:04:19 GMT",
+   "vu_le": "2026-12-27T09:10:40.374135+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
    "titre": "Cours de l’or aujourd’hui 3639 $ : quatre séances restantes dans une année en baisse - FinanceFeeds",
    "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hR0tHby1XVXNLMXowYTNWXzNsQWhDYms3aElEZ0FLTlVMcFNkZi1uYUdZaFZDRmFwbVJxcUx1TFZfYjhCbGRBWFREMVVQNWoyWElZT3pUZFNVZE16Sm8tdXk1YmVDa2xtQTl4cmt1ZWRFYk5aandXaWR3?oc=5",
    "date": "Sat, 26 Dec 2026 10:25:54 GMT",
@@ -6389,41 +6424,6 @@
    "titre": "What's actually in the AI chip bill Trump is about to sign? Things it would change, from China sales to your stock - AOL.com",
    "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rendPc1pHM2VSdWtONXVfN0o5MTY2aHVuZE1LUUMzWklDOW9nLUhaOEVwalZwS3o3WEV1Q1BpVXNWWjFmdGoyWHkza0poclhyMWZ3d3UtVUxKRFdMaG0wcUFnOTNlenU2ZC1ZeFhUTGZDQWx0NmlBUGlFNA?oc=5",
    "date": "Sat, 26 Dec 2026 15:55:00 GMT",
-   "vu_le": "2026-12-26T16:10:40.449533+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Microsoft-Backed Chip CEO Challenges Space AI Cooling Naysayers - SpaceX (NASDAQ:SPCX) - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSjlXNHdhN0VKdkVNWUcwZDM5Q1EwTEV4YzVBQ3ptNUlBaC1IX1l0WUtmcWVsWHRoclBrYnFBTXMzNnQ4ODNaOEV6ZFE1bEpTVXMzcjlnbWZwZDhpc1UybmNTN0l6dXV4UWhVNi1uOVRLbXZmV3RkOE9GNkctSlhIMmdKZ3FDNXc3T19UV25HYzNmcG9GRnh0VjRHYUhEQms?oc=5",
-   "date": "Sat, 26 Dec 2026 16:00:08 GMT",
-   "vu_le": "2026-12-26T16:10:40.449533+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "InvestingPro’s Fair Value model spots 60% gain in U. Y. Fincorp By Investing.com - Investing.com India",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb3dsZVBrSzRBZ09mZ3kybmM5eUV2UTI2bE1YSmt1X29jdVc2UFlSNWxzM0Q3aWllTXhjWVBQU09OOVF3YnJnbElPYk4yLWtKOTVnN3d1akNSNzZOazEtbFQwbU40cG9KRUdYa1p6QkdFakczcFlINkFkZnNzQnUyYUR4S3FxNE1OOWE2SlZfVFVfdXBuZUJibnR5bDIzcmQ5dU16SkI2ajJTY19PaGxpOGVpUkdlWHR2eFBZ?oc=5",
-   "date": "Sat, 26 Dec 2026 15:14:57 GMT",
-   "vu_le": "2026-12-26T16:10:40.449533+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Sangdong Goes 24/7: Almonty Strong Buy Reaffirmed After 40% Drop (NASDAQ:ALM) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDJNX3p0NG5KZVVVV2pXVzdILXpUZThRNUg5aXowbnI4T3NTM19wMmZSQUVCTDZnRzBZODc4ZS1laVBTaEs5R253dDZ5XzB5dlY1dXNlU2JISml1dHd3bnhycUd1UTRWM24ybWhGblM3Y08zckZ1QmVIaG5vWHJwRUxUN0xNdFJfT04xLTd5dElxNTNtUElkVVB0dl8yZVFpRVRxZ1B6Y3BNVHQzaEg1bA?oc=5",
-   "date": "Sat, 26 Dec 2026 14:26:42 GMT",
-   "vu_le": "2026-12-26T16:10:40.449533+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 26, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjZnTEJhWEd5d0RYQ1dkOU1Ba0EwSmlrbG9zVnlVQjVYTkZIMTlOTXNGZG1kZ1VjVWlvVWk0dkZfb2wtX3VUekQwcll1VkdlRFVlQ0N5a3o4ZndJdGtFODVRNy1McnFTT2pLMk9iTHRiTHB0eE1lcGhoWjNWRFBqRzc2eHdXZmZUdGtVRnlPVzcxVjF0Q1ZqdVNjZzA2VDA0T1RaOWkyOXpreUVPS0Nn?oc=5",
-   "date": "Sat, 26 Dec 2026 16:06:21 GMT",
-   "vu_le": "2026-12-26T16:10:40.449533+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeGhVa0xxaV81b0RrelBIWDVhNjhHbmt3TVI3aFE2eVh0MlZuYVd1c3NieTZHQnhqVDFBek9RUUFtVHViRTFwaEZrNlFwbnEwVnhmVnd6bU50d2R2a2ZhQ29qM2laaVNncnRKWWJlcE5Ed0lnbURYTkxIaXllRGc4RTcwcVM2N3JRMGloZWpma3hZWmp0VmNHdk1KVF9fWVhzajM2MndZaVVmWlJnUFdwODJQRFdKeUxkRUJwakxfNzM2YkE?oc=5",
-   "date": "Sat, 26 Dec 2026 16:03:00 GMT",
    "vu_le": "2026-12-26T16:10:40.449533+00:00"
   }
  ],
