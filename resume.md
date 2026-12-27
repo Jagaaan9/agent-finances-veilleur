@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45987.5 EUR, jour -0.21 %, mois -16.66 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46045.62 EUR, jour -0.08 %, mois -16.55 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] La Fed devrait connaître un renouvellement des électeurs en 2027 dans un contexte d’attentes plutôt dovish - PortalCripto
+- [Chine et Asie] Automaker CVCs are quietly taking their seats at the investment table, who is churning out IPOs in batches? - 36Kr
+- [Pays émergents] EYLD: Emerging Shareholder Yield Should Keep Working In 2027 - Seeking Alpha
+- [Défense, énergie, matières premières] Best and Worst Defense Stocks 2026: Saab +41%, Kratos -56% - Howl.link
 - [Marchés mondiaux] Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm - Nasdaq
 - [Marchés mondiaux] Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q - DD News
 - [Marchés mondiaux] Goldman Sachs: The Santa Rally and the Price of Complacency - The Dark Side Of The Boom
@@ -456,9 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] CALB: China's Battery Challenger Takes Aim at a Global Industry - EVWORLD.COM
 - [Chine et Asie] Taiwan to remove Chinese drones and components from government supply chains by 2028 - ANI News
 - [Chine et Asie] Asian Markets Deliver Mixed Weekly Performance Despite Wall Street Rally; Hang Seng Advances While Nikkei Retreats - Hindusthan Samachar English
-- [Intelligence artificielle] Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead - The Motley Fool
-- [Intelligence artificielle] Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - The Motley Fool
-- [Crypto] Coinbase CEO Brian Armstrong Takes On Stock Exchanges With Trades That Stay Open Overnight - Observer
-- [Banques centrales et taux] La controverse sur le déménagement de la Banque de Corée à Sejong soulève la question de l'indépendance de la banque centrale - 재경일보
-
-Sources indisponibles ce passage : 2 (exemple : actu Banques centrales et taux: HTTP Error 429: Too Many Requests)
