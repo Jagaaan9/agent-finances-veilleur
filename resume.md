@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06913 USD, jour -0.17 %, mois -2.53 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46546.04 EUR, jour 1.0 %, mois -15.64 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06908 USD, jour -0.17 %, mois -2.53 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46646.67 EUR, jour 1.22 %, mois -15.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,16 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Trump says he won’t sign AI chips export control bill but it can become law without him - PBS
+- [Intelligence artificielle] Trump Walks Back Support For AI Chip Control Bill—Says He Will Not Sign It - Forbes
+- [Intelligence artificielle] Trump reverses course, says he will not sign chip export bill - Axios
+- [Intelligence artificielle] Trump to allow AI chip export bill to become law without signing - USA Today
+- [Pays émergents] ACC Share Price, ACC Stock Price, ACC Ltd. Stock Price, Share Price, Live BSE/NSE, ACC Ltd. Bids Offers. Buy/Sell ACC Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes - Moneycontrol.com
+- [Défense, énergie, matières premières] 3 Health Care Dividend Stocks That Don’t Depend on Blockbuster Drugs - 24/7 Wall St.
+- [Crypto] Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027 - Yahoo Finance
+- [Crypto] Bitcoin treasury firms split as Strategy buys more and others sell - PrimeXBT
+- [Crypto] SOL price on Dec 28, 2026 at 5pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com
 - [Banques centrales et taux] Cours de l'or aujourd'hui (28 décembre) : L'or est confronté à un test de fin d'année. - Vietnam.vn
 - [Intelligence artificielle] Trump says he will not sign bill that puts tight limits on AI chip exports - BBC
 - [Intelligence artificielle] In a reversal, Trump says he will not sign new export control bill but will allow it to become law - NBC News
@@ -448,13 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Saudi Telecom Agrees To Buy Jordan’s Umniah In $575M Deal - Forbes Middle East
 - [Rachats et fusions] Global Funds Sweep Trillion-Won Deals as Korean PEFs Focus on Exits - Seoul Economic Daily
 - [Rachats et fusions] ARDCO, Al Akaria explore potential merger or acquisition - Argaam
-- [Rachats et fusions] Nine deals of Christmas: 12 days of mining - Mining.com.au
-- [Rachats et fusions] Imperial Brands board reportedly warms to £40-a-share proposal—but it’s not a deal yet - Digg
-- [Rachats et fusions] RHI Magnesita sets Vesuvius India open offer at ₹392.44 per share - scanx.trade
-- [Chine et Asie] Nvidia, Anthropic, MSTR, Coinbase, Generac, and More Stocks That Explain Today’s Market - Barron's
-- [Intelligence artificielle] AI Coding Agents Spend “Very Different Machine Time” on Intel and AMD Chips, per SemiAnalysis. That’s Bad News for Intel - Yahoo Finance
-- [Crypto] The longest bear market in Bitcoin's history. - CryptoQuant
-- [Crypto] 5 Crypto Narratives of 2026: Stablecoins Fall to $285B - shattered.io
-- [Intelligence artificielle] China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance - Nikkei Asia
-- [Rachats et fusions] ITV faces £200m shortfall from Sky takeover - The Telegraph
-- [Défense, énergie, matières premières] These 3 Industrial Stocks Have Record Order Books and Keep Giving Dividend Investors a Raise - 24/7 Wall St.
