@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46100.81 EUR, jour 0.04 %, mois -16.45 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46076.31 EUR, jour -0.02 %, mois -16.5 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027 - Business Standard
 - [Petites valeurs en croissance] Is Lenovo Group (SEHK:992) A Bargain After Its Vectara AI Deal? - Simply Wall St
 - [Crypto] Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh - Yahoo Finance
 - [Crypto] HYPE price on Dec 27, 2026 at 2am EST Crypto Prediction Market - Robinhood
@@ -459,4 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Watch President Trump to sign bill keeping advanced AI chips from China - The Big Weekend Show - FOX One
 - [Intelligence artificielle] Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock? - Yahoo Finance
 - [Crypto] HYPE price on Dec 26, 2026 at 8pm EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Hong Kong 50 CFD Trading - ThinkMarkets

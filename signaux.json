@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T06:40:38.129977+00:00",
+ "mis_a_jour": "2026-12-27T06:50:39.626334+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46100.81,
+   "prix": 46076.31,
    "devise": "EUR",
-   "jour_pct": 0.04,
-   "mois_pct": -16.45,
-   "volume": 4.83115494,
+   "jour_pct": -0.02,
+   "mois_pct": -16.5,
+   "volume": 4.85732069,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027 - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONnk0Zm1MYVlwWGl6NWlSeFFVWnk1Xzh0dHNRWUhLYkdvZXNuTTFSN3lSUjI0RnkwUGJ0Vm1Wb25PeEdrcHA5T016UkxGaFZGN0laRnJSTEpYLXd0Tk1EMzNTd1E0Q0NIcGh0bmNGcGVRbmx0d2hKSktjN3VKSmRyaWtGUzlpWUw1bWlyb0MwYTlfRGlsODRESVlsQXlTZFBRMktWTUFYc3NuMWJnc2dKRDVpWkR6R0NMWEZ6RVBuQUN3MEFCMGVVWEJGT0FyQjVYSkg0XzZR0gHbAUFVX3lxTFBJWmhKQm1HM19uOFYzZTJaRDhSU0RtVmJ5WmV1SjV2V2hGOGFyNHoxZDk4TTkyYzYxMTZZeHp5NFJ5RkE1U2wzYmp1Q3dfcnIxYk9kVUhqMXduQXF2VGEwT01FVFFRV0pUQWhsVkZ6dk9RVnlJUEkyS3RmYVNhaVdWMDhqLXg4cFYwalZ0aVpuS1dvT2R2aWwzYW42c1JqUW8xa1lXSzNoeFBVekNrZUZFQXZ2YnRSVWpJdTVFX1EzR0V6b2RfQzl1eXZkcmptdlhyNzFIZ0M1MEwyTQ?oc=5",
+   "date": "Sun, 27 Dec 2026 06:37:40 GMT",
+   "vu_le": "2026-12-27T06:50:39.626334+00:00"
+  },
+  {
    "sujet": "Petites valeurs en croissance",
    "titre": "Is Lenovo Group (SEHK:992) A Bargain After Its Vectara AI Deal? - Simply Wall St",
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeVVlV3dXTm5LektJWVNqVEE1MkRaaGdRcG53aG9IbGgxd084S3Z3ZHpQM0ZPTGw2WW81RGktRFlPdnc5RUd3ZTdXdTJGSXJhTW8xUTRic01vNUNyc0hBei12NU13bGNfUUQ5cHljZ0pETnhleVJiYkN0VWltcjNCaURrU21rWFlfY2xlRFF1bzBObEZIWXNjOVNQdy10TUxUSEF0Y0lobmV0SjBLR3hZNm5nN3N0T2hueHRZY2Q0SjZyazZtVF9uVtIBzgFBVV95cUxNQVZsRHRpWTd5OGVGTHFINEo5d2VlWWh5WF9lMDVFTFF4TXMzTl9kempuUnl6dTA1bUlqUy0tZXh0S2t2aTJraHU5WDNHUHdHX1JZMVdqN2pVeVBUeENEUmRqTTlZcnJSSm1FVE1mQ2RWWmVKNTJiX2o4Vm9RNGFlWnBnaDlRV1BjV1F4TTh2dlhVSi1WM0tramc0bDgwUW1rbDVvWWczeWJyeHM2aXZ1NHBPOWsyTV9DLW5Hb0FYM2N2OEg2ZDBJcmNuSHdQQQ?oc=5",
@@ -6417,13 +6424,6 @@
    "titre": "Closing Loopholes: How the US Congress Is Expanding Chip Export Controls - orfonline.org",
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFpNX0d1V0N1V2hxRDhZcXJ1TkhZZ2RTTmdWVEVQamlpMGhuVWk3MXlNT0dockZPS1R0ZHJWd3hqa2ZHd2J3U3daRi10Q3gzdlBFUlV3NmpTdERObE9WNkJwUTlpY29RcnFrZEpvTjhyd0ZoX2hrZ1dGVFFIcVpmUmZnV2s1cG13WmoyNFloM1JQUUR4bnVFWjEyV25lRXhrLW0tTWxlY2JMUQ?oc=5",
    "date": "Sat, 26 Dec 2026 13:51:31 GMT",
-   "vu_le": "2026-12-26T14:00:55.246424+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXdhV0FROVdVQjBGTFo4VTdOTVpSalRVaFhXOGlKcm04MWc0OGtmekc4TnN4dUFmZEQ4VzhXeW55dktoS0ZaeU1EVGh1ZGgzQ2xITEZMZDcxNmo4cEdxdl9lNW9EZEdvLUctVzhRMTBPZHprQXROZTNhOVBvRlhKcTU2VzFaVVZtRU9ZM19McFFIY1ZwNUlyRDhFWVdPUjlpalh1Z2JLQ3Zfand0OElCNlhXdUFScTlsRExRUTVqY2dzZXhi?oc=5",
-   "date": "Sat, 26 Dec 2026 13:52:00 GMT",
    "vu_le": "2026-12-26T14:00:55.246424+00:00"
   }
  ],
