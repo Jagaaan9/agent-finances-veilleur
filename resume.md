@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46121.4 EUR, jour 0.08 %, mois -16.41 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46072.64 EUR, jour -0.02 %, mois -16.47 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stock markets fall in early trade after two-day rally - DD News
+- [Rachats et fusions] Deal of the Year 2026: Mastercard's $1.8B BVNK Acquisition Takes the Crown - Cryptonews.net
+- [Rachats et fusions] Trump's deal for government to sell historic Red Cross HQ to his library foundation for $25M sparks backlash - ABC News - Breaking News, Latest News and Videos
+- [Rachats et fusions] Alpha Modus Holdings Inc. (AMOD) Stock: Eyes Global RWA Market With $20M Acquisition Deal - Blockonomi
 - [Anthropic] Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - The Motley Fool
 - [Marchés mondiaux] Is Wall Street too bullish for 2027? - Yahoo Finance
 - [Chine et Asie] Can AI topple live-action? China leads as microdramas captivate global audiences - South China Morning Post
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds - CoinDesk
 - [Marchés mondiaux] Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue? - Benzinga
 - [Marchés mondiaux] "The Bulk Power Overhang Is Over": Why Generac Stock Keeps Surging - 24/7 Wall St.
-- [Chine et Asie] S&P 500 rises 1.8% as chip stocks fall 4.4% despite US–China truce - Antigua News
-- [Intelligence artificielle] Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - The Motley Fool
-- [Défense, énergie, matières premières] Top Defense Stocks To Research - December 26th - MarketBeat
-- [Défense, énergie, matières premières] Columbia Small Cap Growth Fund Q3 2026 Commentary (CSGYX) - Seeking Alpha

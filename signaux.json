@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T00:40:44.317076+00:00",
+ "mis_a_jour": "2026-12-27T00:50:38.697762+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46121.4,
+   "prix": 46072.64,
    "devise": "EUR",
-   "jour_pct": 0.08,
-   "mois_pct": -16.41,
-   "volume": 0.41732946,
+   "jour_pct": -0.02,
+   "mois_pct": -16.47,
+   "volume": 0.54489947,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock markets fall in early trade after two-day rally - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMC1hYjlmUGFzeUphNkYyOEhoNENDZXU1eFBqd1JVU0hLQ3JRaWdTbkU5RjJzVjIzRzVOWWtEQmx2NWpTc1gzNHdvcGdpUWRXSk5VRTAydXVzcUhfVm8tcEh4TmRxYWpYemVONkQwaTlCckZLVjhRTm8wdi0tNkVSZFhLc2VwZw?oc=5",
+   "date": "Sat, 26 Dec 2026 19:15:38 GMT",
+   "vu_le": "2026-12-27T00:50:38.697762+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Deal of the Year 2026: Mastercard's $1.8B BVNK Acquisition Takes the Crown - Cryptonews.net",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vcTJhTm1UaHV4OGQ5OTRJUVVkTlZDSW50T1dDZmtoZ3R2QzJYd1h4dG1ZSHBlekVzOXNmZk1wN2Njbm5aX1c0MjNXUHl0bzBnanpseWxB?oc=5",
+   "date": "Sat, 26 Dec 2026 20:50:04 GMT",
+   "vu_le": "2026-12-27T00:50:38.697762+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Trump's deal for government to sell historic Red Cross HQ to his library foundation for $25M sparks backlash - ABC News - Breaking News, Latest News and Videos",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWt5YXZ5Z0Mxb19UY19na0xIXzFGMU1mSUNzb2w5NVIwRV85b2tDaElwUlVRLXVKVWF2Tlg0Tzd1cFBWQkZLbldWQURCRHMwV2VzZ0NyTVFZOFlUNmU4VUZSYzdtRHJCLUR6ZEl3V0YyWnZ6RmJGU2N5QTFuOFNETGhsZE5qazlMOTVOdTdweFJLYTZpSnpDQ3pDT2tOYzJ1VC1QMjNXQWU?oc=5",
+   "date": "Sat, 26 Dec 2026 10:11:39 GMT",
+   "vu_le": "2026-12-27T00:50:38.697762+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Alpha Modus Holdings Inc. (AMOD) Stock: Eyes Global RWA Market With $20M Acquisition Deal - Blockonomi",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUF9xUk9HUmpOYzI5VDJtYzFwNmItZzA5RlE5X3gyOXJDY1lLVEpNQ2htUGNrSXh6ZzdYZHNRcmRVS3c1a1p3ZWw5b0sxQ3JaN1VZSzh1VDNaSlFXbHNoQnEwNnpuR2FENmRZcXg5YzVyMDRDV1I5WmQwbVdzQ2Z2dEh4WXR2bldndnJCM0Y5SHVSbWZzTWVuWFBGT3RLbDdiS1RDOGs0bUhjcEUt?oc=5",
+   "date": "Sat, 26 Dec 2026 16:45:43 GMT",
+   "vu_le": "2026-12-27T00:50:38.697762+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdzZYVGFfalFpU3VrVGI5S0txNmNVTmdiVVVUZ3FjOWtCS0NVYWVEdzNZNjQ0OTJXRE5uQ19kR2lsZmF6UldHM0EwZl8tYzZQZUtPbTFYTzNULS13ekZoMWRKVzNUOG1ic3hjYXpyZ1VESXIxVGFzRmRQdXM2WEhFUlZXbXBaT3RjZUhlUVhicmNlNjlWWGZrZW5RYlhRbjFTUXFITERWUk1SYk53QWhkVDhTc1dFMWQyeHNmaHRDMA?oc=5",
@@ -6396,34 +6424,6 @@
    "titre": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000 - Livemint",
    "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOUlBcUhjZU9FRWJiMXlvWWVDaDh0MkN5S1R1SkVQNUcwQUJaa0tvZnVMODVfNVVfc1hkS1pjX3E2Z2E0ZFRIemF4TkxFOE5UVDU5cDAwMHNmVUpNTDk0bV9VNWkybWt5N0Vuck5BQkVOajRvS3JPZEEzdWVkY0pBOGdPeml4dVlXcDRIcWZROFJVb1pOdjRDdktfVU9fVUtzUjljaUhFMi1vcjNsdG1nUEVrbzVaWHozclozNmx1RC1oZUt3LXBMMWNtMDZkcHJ0YVkzY0RrZlBPVGlTSkt2Sm5uRWRDTThkMWU3Z2xGWVZXYVRw0gH6AUFVX3lxTE8zOFlmSEloV2Q2NTBsRWpiN01vT2ZzRFBkM0lKbGhxRU9TMjJ4WVRtZVJmY2k3MVZfVTU1ZVNPSjhvbllrRTRvdGJzMnZLMnE5c3B2NG85UE1yNnN0XzhYQUtZN2hLN2dESXpmeklvXzNNNjlTd1NuNkRGeXZuWlJER2t5TTQxQjFQRXY1VmhuSUk1WVkycTNwdHBDUDNvSEg3QkN0MGhYQnVDMW5jcldaaWV3Y3FFNzBTWTVfVWlGUzlRaTVzaHd0UFlWUWtrbWpwNUZvb2tMZlZ3M2hFN3NYaGwzOUpCRTRpM2RjTUNjNllPYWVnT1drb2c?oc=5",
    "date": "Sat, 26 Dec 2026 03:48:09 GMT",
-   "vu_le": "2026-12-26T09:40:37.809095+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le « dollar de l’IA » fait plonger l’euro, vers la parité en 2027 ? - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdVFWYk1vLUx3ZFEyMGNjOWptbHZZcEw5Yk84OUE2MjRZQ2MxVkRfMkFsSkJWOVhDSEV0d2U4UkhGOGR6aFJ4Mzg1MkRjbTdXcXFfazd5Q3RPSFlKSVpEbDRfTGRnMmlQV3oxT3dhalZJSjZMNnNwZy1rWVhKOVlnZGpPd0tBdw?oc=5",
-   "date": "Fri, 25 Dec 2026 21:18:00 GMT",
-   "vu_le": "2026-12-26T09:40:37.809095+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - Forex.com",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5",
-   "date": "Sat, 26 Dec 2026 08:55:26 GMT",
-   "vu_le": "2026-12-26T09:40:37.809095+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Isomorphic Labs has $5 billion to prove AI can discover better drugs - Drug Discovery News",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUjVCQlV3ZTlPeGVNVkVBN3dvM0RURVVtcjJsLWdxcklNTzRXdk1ubk1QdmRTNUY4Zm9GOWJ1NERiMDZWLUM1TVZXNDI2c3U1STlSWHdaaTg2bjltRnctVTQ1MDhLTHJmME02dkgteWJPU0NGdnNRcmtzVzRCMDJMOGM2LW5waEozR0NaUXpCRjUtUVE2OXUydVNMYUk5d0RvQzVtSUxZS0lXNXM?oc=5",
-   "date": "Sat, 26 Dec 2026 08:04:33 GMT",
-   "vu_le": "2026-12-26T09:40:37.809095+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "A Historic Deal Between Apple and Amazon to Boost Satellite Services on the iPhone - آي-فون إسلام",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUzdzUUZnMVYzSEk1QzFncGt5ck1QQkR5aDFWanAzVk5DVWE1bUdrYUFGVFhiRlpWUUs4WXcwNkV1Vk5jZmVVZURES29YVzNGVFVsMll3T0FPUzdwV0xKYkJwNnlrd2lQd052d1hyUFROZGdNS2RoRTd4SThiOGpoOEw4VmlGZFU0dE5EcnR4RE0zdG14RjRQYWNncHpvcFp0blhjckVySDlPdWVRcElGYTMxbFBEc0hyNHZUZkt1MVE1WFM0YnpvVENiaVFqdw?oc=5",
-   "date": "Fri, 25 Dec 2026 17:02:07 GMT",
    "vu_le": "2026-12-26T09:40:37.809095+00:00"
   }
  ],
