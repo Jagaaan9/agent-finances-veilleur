@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46555.19 EUR, jour 1.02 %, mois -15.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46526.72 EUR, jour 0.96 %, mois -15.68 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027 - Yahoo Finance
+- [Bourse de Paris et Europe] Comment les appellations d'origine protégée (AOP) sont visées par une loi américaine - Bourse Direct
+- [Chine et Asie] Hong Kong export data kicks off holiday-shortened week - China Labour Bulletin
+- [Chine et Asie] Russian court fines Chinese tourist for ‘inciting hatred’ in Vladivostok video - South China Morning Post
 - [Banques centrales et taux] La veille de Noël, 100 dollars coûtaient 8 euros de plus que fin 2025 - www.crypto-insiders.fr
 - [Intelligence artificielle] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead - KED Global
 - [Pays émergents] Indian Stock Market 2026: A Year of Volatility, Resilience and Reality Checks – What Lies Ahead in 2027? - JK News Today
@@ -451,9 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Cours de l'or le 26 décembre : Les cours mondiaux de l'or sont restés stables autour de 3 637 $ l'once, tandis que les cours nationaux ont légèrement augmenté. - Vietnam.vn
 - [Banques centrales et taux] Cours de l'or aujourd'hui, 27 décembre : Clôturant la semaine en hausse, l'or SJC affiche peu de fluctuations. - Vietnam.vn
 - [Intelligence artificielle] New US chip bill threatens to widen tech war pain to suppliers, allies - Jamaica Gleaner
-- [Petites valeurs en croissance] Why IonQ (IONQ) Is Back In The Spotlight - Simply Wall St
-- [Petites valeurs en croissance] Insmed (INSM) Stock Looks Reasonable Following Its 7x Five Year Run - Simply Wall St
-- [Crypto] Bitcoin mining difficulty falls 5.94% in second straight cut for miners - PrimeXBT
-- [Anthropic] Anthropic Stock $157: Worth More Than Meta on 15% of Sales - FinanceFeeds
-- [Anthropic (FR)] Investir en 2026 : les tendances qui rebattent les cartes des marchés - Actualité Financiere.fr
-- [Intelligence artificielle] Nvidia in 2026: A year in revie
+- [Petites valeurs en croissance] Why IonQ (IONQ) Is Back In The Spotlight - 

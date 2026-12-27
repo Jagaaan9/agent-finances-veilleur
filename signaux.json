@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T12:50:40.404170+00:00",
+ "mis_a_jour": "2026-12-27T13:00:40.673712+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46555.19,
+   "prix": 46526.72,
    "devise": "EUR",
-   "jour_pct": 1.02,
-   "mois_pct": -15.63,
-   "volume": 32.57980762,
+   "jour_pct": 0.96,
+   "mois_pct": -15.68,
+   "volume": 32.71289842,
    "volume_relatif": 0.2,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWFE2TzRIRW1mbkIxWENwdTZlWmFsUi02ejdfbDJXVVN5REpCVUtmRTUzQU5vQnlqMU13SGlXN2d4TWVMelg4cFlpYTRYUTdFMEdVQ1NNcm1OZUU1TmZIZGsxeF9NeXphckNmX09PbC1rRHZKWWJvREJBQklWVmozZHFuY0FBR2s0VFE1d3VSbXpKY1dO?oc=5",
+   "date": "Sun, 27 Dec 2026 06:40:00 GMT",
+   "vu_le": "2026-12-27T13:00:40.673712+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Comment les appellations d'origine protégée (AOP) sont visées par une loi américaine - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOZTRmYk4zLWNtR0JGU2pFRG5zb29pYzlhSlphXzZYX3FsQmNuSEpDdjJrMGliZVNoMlZpWjFqbXhBQXZmcjlnOURJclZkQV9nRzBtaVlaR09va0NNQm4xM0RZcE5IcWRRRFZDLUdFblJqdU13aGJMU0p4WHUwallMMl9qMm1tclJ6ZG95ZmwtMVhadF9oVWRrQThobnFvRmJGQ3hpM3pIdk1BdHJ5TkRkb2dZRDJHSk5tdWltdzN1cEx3aW00WnB1bGVHeXYwWjhIVWhmTFpmdG1rYXl4YzZhalpYX2EtNm9VaDFxNElIbXlJVWdMN1FpdC04WmRsdzJueVdfaEY0ZjdKRWVxY1h2Q3dwanE5MHc?oc=5",
+   "date": "Sun, 27 Dec 2026 11:52:00 GMT",
+   "vu_le": "2026-12-27T13:00:40.673712+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong export data kicks off holiday-shortened week - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSjFKM2wxaHBQZnNJVE1iNUtWZWMxM3Z3aGxpNXNjZGlpUVBtZGJXNnBpcVNkbFZKTXZlWlB3cjllVDIxbE1qZnE4UjRSazNlclB5RW9jWFBNQkRSaVhLNTJqVFBISWZzMjFzSGViblNuaTJQSzhaUzlCbjkxWm8wNi1CQ0tYQlNrbGU4d0tReVBGbTJGc1lN?oc=5",
+   "date": "Sun, 27 Dec 2026 11:01:17 GMT",
+   "vu_le": "2026-12-27T13:00:40.673712+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Russian court fines Chinese tourist for ‘inciting hatred’ in Vladivostok video - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaGJMbjRIQWU1UDNHWHBrc3N1NlhPYjhvVFIyQ1h3alFveHZDdDF1N25hYmtOZ3c4RzdVM2ItTkJ1TmhhU1ZjM2tLb05pSTdhQlEzYXFfbHFHeFRaNkRNNW9vRkpwQS0yLWZWTnhwTV9LdGVNNVNUTF85cWk5Zl9QbnUzcEVpYUdvb21zaHRGODAtVUZ3bFZyc1ZHSFlwM3FQTUFOZWJBZjkzbGN5OVhVelVIRmQzMFVkbTRSVHpyX3dYWDVCZHfSAcYBQVVfeXFMTmhiTG40SEFlNVAzR1hwa3NzdTZYT2I4b1RSMkNYd2pRb3h2Q3QxdTduYWJrTmd3OEc3VTNiLU5CdU5oYVNWYzNrS29OaUk3YUJRM2FxX2xxR3hUWjZETTVvb0ZKcEEtMi1mVk54cE1fS3RlTTVTVExfOXFpOWZfUG51M3BFaWFHb29tc2h0RjgwLVVGd2xWcnNWR0hZcDNxUE1BTmViQWY5M2xjeTlYVXpVSEZkMzBVZG00UlR6cl93WFg1QmR3?oc=5",
+   "date": "Sun, 27 Dec 2026 08:59:14 GMT",
+   "vu_le": "2026-12-27T13:00:40.673712+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "La veille de Noël, 100 dollars coûtaient 8 euros de plus que fin 2025 - www.crypto-insiders.fr",
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObVl0UkIxQzJ1RGVoX0ZCUndxbUVsenk4a29ZcU8xZktncUVydkdWdi1qOTZZQWlUd1dnbWFDMGdXdTZubmI1NEJRYzBDRWtZblplY01SVVpQWm9WeGlyYURrZ2NxeTNnYWdyMGhjVlJ0SmFZbFJ3QUdYMmJ3aWxDX1gtZ1I2SEdBZTFORTUzR1Q?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVVV5R25mcHRReDktZ0FuT3pYMU9RNGZmWGFkdEVac0Z6SXhwRWZWRzZ0c1lyVEFjLUJ5VU5naFNHMk9aenJwdW1pVUZRRzNFOVQ2aFRMRFEzMHlDVjU3V3phTVI2NUFpTy05T3RRVlhTazAxY2pDSUJiempmdkRsbDgyakNaTV9VcmdGNGtlSVEtcmJiQzZVUUYxWkxhR1hBbUtiSjFKaExZMU5Da2Z4WTVOM1otUVIwSmNSd21IX1NaSXhZcFExdFJxWVNkaVl3cEFiS1NQQ1BqTnJlNFhvZFNwcTRhUQ?oc=5",
    "date": "Sat, 26 Dec 2026 16:17:26 GMT",
    "vu_le": "2026-12-26T19:40:41.668678+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50Yy1wZjQtcEg5QXRPMjY3MFFhUGxsTDBfdWxJbTkwM29BUDcxRjgtM0JWT2lkUGx0WmxURjFwZ0F2cHE3MXRaWTlCajJhenRLem1va2dKc3A3VkQwekN0bF9PU1NkZUh5T0dmaw?oc=5",
-   "date": "Sat, 26 Dec 2026 19:02:09 GMT",
-   "vu_le": "2026-12-26T19:40:41.668678+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Unity (U) Stock Looks About Right Following Fresh AI Ad Growth News - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOWY2bXl4QlRTUnpiNHRjZ21yVXJNUnZxRlJhY3prd2RpQWRfd0VTOVZEM0pWbmZKcWxPM0R0SHk4T1c4eUlvQzRucldISUNYSk5lVFVSMkY3cDBocDV0NVhLWTFrMHFMeHluQjREMEU5c2lzeENlQjdSSnpCWlBIQlRSZXAxdDJ6SXl3WTFQell1Snd5WFBjSzdB?oc=5",
-   "date": "Sat, 26 Dec 2026 19:05:34 GMT",
-   "vu_le": "2026-12-26T19:30:38.358849+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Is Gen Z Borrowing Too Much? The Truth About India's Credit Boom | Bhavesh Jain | FO605 Raj Shamani - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0dHkxUmZJVTExVXRDd3BDTURwT2lqWXVYQnp6anFET3NqTlFXYWxtenEwM0QzODRtNUl2QW9ERDZmQUtsV1hnSTg5MVM1QjVaS0Q4X0V0a00yRE1rOGVV?oc=5",
-   "date": "Sat, 26 Dec 2026 15:39:32 GMT",
-   "vu_le": "2026-12-26T19:30:38.358849+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Best Space Stocks To Follow Today - December 26th - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc3JSWnplOHhnR0xxVUQ4clptbFF0VWtqc2lSYVo4WGwxblpyRUIxQUFMeDhFazNDT05TMlZfeXlaVUpDYjBwVUxVSFpIYXF2dWdxeXVVSkhIRWQtNkhZY1Nya2tVcW1QUjRJdWxiOUd0eFV6OHpZRTBSeUFiejFSYWZoWWlXWnVfSHEwYXhVcTRaNF9xWTFjcXlJSDRlSi1Ca1VPdExfRVk0UQ?oc=5",
-   "date": "Sat, 26 Dec 2026 19:29:22 GMT",
-   "vu_le": "2026-12-26T19:30:38.358849+00:00"
   }
  ],
  "erreurs": []
