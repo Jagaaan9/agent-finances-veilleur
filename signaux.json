@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T07:00:40.620713+00:00",
+ "mis_a_jour": "2026-12-27T07:10:39.650550+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46073.74,
+   "prix": 46134.55,
    "devise": "EUR",
-   "jour_pct": -0.02,
-   "mois_pct": -16.5,
-   "volume": 4.94450884,
+   "jour_pct": 0.11,
+   "mois_pct": -16.39,
+   "volume": 4.98370896,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock $157: Worth More Than Meta on 15% of Sales - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUF9kcGpZeXl0djBqS1I2RFVvdUVDNTcyRDJpZDY2Wm9IQU93TGlzcVFVS3lwM01WMXNOR3dlTGFCTEhJZVRtMkMzVWlmMXk4ME5qVk9DNFJvU3NoVU9KQWZYWENZSWJzTEw4enNOTGtoN3lRSF80dXptQXBLZ3B4ZWNkVURCVjExY2R4Qnd2dXoyd3lkT3N3Y296ZzhrZnlub0kyaE5ncGpLVjA1TDF0SVJDeEExcUpyM1E?oc=5",
+   "date": "Sun, 27 Dec 2026 06:58:25 GMT",
+   "vu_le": "2026-12-27T07:10:39.650550+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Investir en 2026 : les tendances qui rebattent les cartes des marchés - Actualité Financiere.fr",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUzdySlpERW1xb3pNYWZDQ25ocjFPcmJ5XzZxNjF0QnJPYk0zOFhBZ3F3emlOblFjNC14S0hIRkU5OTlNZXZmOTd6OVM5T3QwWlZGaE9uemVkSTBON0dTWWJOWF9RbTJtUEZnSlpoclRQYXpKMjBUYXBaY1VFYXZNZVhoRzFqMFRRcXRPd0NFVQ?oc=5",
+   "date": "Sun, 27 Dec 2026 07:00:39 GMT",
+   "vu_le": "2026-12-27T07:10:39.650550+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia in 2026: A year in review and what lies ahead - Euronews.com",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObFFuN2tVWU9jVzZSUk5ZMUNlRmFGLXc1UXBxdWE2Njd3UVF4RWVld0pxSnNYT2pNRnBmMmRoQTZLdjJfTHFrbjRPSEVBamNwcTNTSU43U1JqY2hDNTRWMVRUWVdkdVc5ZEplc2l2QUdhd2tNWDBtbXpnWWF1RUc5ZGVKZGNlU0VHUFd2WHJDTmxZSDl4WTFCS1hEbmZCc1lBTmZ0Yy1wSjQ5NlhncEMyeFR3ODJGWFNsS3A5MQ?oc=5",
+   "date": "Sun, 27 Dec 2026 07:00:17 GMT",
+   "vu_le": "2026-12-27T07:10:39.650550+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "A new rival for KFC? Canada's Mary Brown's bets Rs 300 crore on India's love for fried... - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR1ViSW1kbndWaTR3NkZtZDhPWlFmVVNYYWh5Z05YcEhfWjJpRHNqWF85UTBRWHI3R2RPejJtZVEyLTU2OWplMlhVZGVGYUFtZEo3VjFaWW1NWGQ2Z0VtdjZrVVJYV2FhTFM3WHlqYVdBRXJ1UEtzakFkV09NMlBSOXgyTE05TmFqUEJ4WFBha1o1MXplZjBLdDJGZTh5U0xoVkxTdmpuTXB3eFJLZEtLS3M3NjdfNGw1cFduT29vb1RsZG5uQkNnNHF2UGVJdXZrRVZoOFBaSkVnRkRPWDhxRmdyUmXSAeoBQVVfeXFMT2JvTlpEa3RlR29fNUViMlI2U09GWmg1WE1UREdnZ0JrUU5JaXFtOWxXNDRmRU00ckM4c3BQb3AzNFpKVXFWcXZaQnBOd3gwTjVQeGNyZUVBd251c3VfcnFNaVVra1hqZWhIaTZzakFUaXpxUDh1Z1lnNHA2eWpCWmVBUmg3bXFIenNWdHVoaFJhNGlHRUZCSGlWU2RXZmtqbU5RMkwwVkxyRWt5S2VGUElWZEpfSG52LWU1SnZVczBGUWtYX1pOZEdjdkhKZ3NKTVFwUWhhdTZWbHplbldfNDFiT0Q1Q3JUTE13?oc=5",
+   "date": "Sun, 27 Dec 2026 07:00:53 GMT",
+   "vu_le": "2026-12-27T07:10:39.650550+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Defence stocks remain Dalal Street's winning trade for 4 years. Will 2027 be any different? - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX2REUU5TSVA2VzMtX1JWTW1jNFFKc3EyV2FqREh5c0dkSHE5TFoteXhOcjhuOXI5a0NZWTZNaXpXUEMtem8xcXNGN1BmZmVEMmxNSVExN2VYNE11M2xhM3Z1enZQN1IwRzdOc2pJNWNNZEpzMFVtQ29PVk00cWljektaeVc2bDdnUVlrUndVajBrSW1vclYwM2lSdEJDeUdnVHFKa0V6d0ZmTGtZeVYwMUNwTkxoVlNNOFEzbmxFRmFjcFRiQk9BR29hUUVPa1JvQjE1RGpSbTdGZVRiMjlGZGlWTG1SWHpUd3dkdVhYOGpWVnJt0gH6AUFVX3lxTFBqZTNHeGpudHRySnhNbVNCQ2c1LVQwaFJZUnFlUmlPRWlQdmpVeDJqNFhVNlMtb2I3YzRiUFRtYVRpVFl4cU15d21uMU9pWF82ZDYxeEVBbnhOUWxaT09XOFZFRFNVZTJNNVpTLS1NaWl3SVhnMGhSX2pHSEFSdlRfWld5RllEdEhlbDNfQlVJbDdoU2xibUpIOFpfVnVDRXpOeG1UdElUa0x3TjRxUDJPdXlIRXA4YktCSWNlbjVzSzY1TER2SGZ6d056eENJTDlZRlFDUlNobnAwOEJyWVc1NUVBbUk1aGlPMy1RWVRIcDlOVUVHelF2VXc?oc=5",
+   "date": "Sun, 27 Dec 2026 06:56:26 GMT",
+   "vu_le": "2026-12-27T07:10:39.650550+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 27, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc2xFZ2tVWkZvWkhFVzNsb1JJS1JkTDhJcmo2LTRBWXdCYTNEMFdROGlPa0Nwa25oU29QMXAwS3RPWXR5Y2JSMXBtSk9TYzFLdTZVSnphTFhLX0RHZVN5bURfVEp0cVpCWGNxVGhKYm1LN3RicnY2QldQWlVSVXozMDBoNDRuU1Y0WTZkOE10aFQ0NVRiZkpORlpDeGJzVG9TVnB2S09hTjlFeDJKSHc?oc=5",
+   "date": "Sun, 27 Dec 2026 07:07:26 GMT",
+   "vu_le": "2026-12-27T07:10:39.650550+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027 - Business Standard",
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONnk0Zm1MYVlwWGl6NWlSeFFVWnk1Xzh0dHNRWUhLYkdvZXNuTTFSN3lSUjI0RnkwUGJ0Vm1Wb25PeEdrcHA5T016UkxGaFZGN0laRnJSTEpYLXd0Tk1EMzNTd1E0Q0NIcGh0bmNGcGVRbmx0d2hKSktjN3VKSmRyaWtGUzlpWUw1bWlyb0MwYTlfRGlsODRESVlsQXlTZFBRMktWTUFYc3NuMWJnc2dKRDVpWkR6R0NMWEZ6RVBuQUN3MEFCMGVVWEJGT0FyQjVYSkg0XzZR0gHbAUFVX3lxTFBJWmhKQm1HM19uOFYzZTJaRDhSU0RtVmJ5WmV1SjV2V2hGOGFyNHoxZDk4TTkyYzYxMTZZeHp5NFJ5RkE1U2wzYmp1Q3dfcnIxYk9kVUhqMXduQXF2VGEwT01FVFFRV0pUQWhsVkZ6dk9RVnlJUEkyS3RmYVNhaVdWMDhqLXg4cFYwalZ0aVpuS1dvT2R2aWwzYW42c1JqUW8xa1lXSzNoeFBVekNrZUZFQXZ2YnRSVWpJdTVFX1EzR0V6b2RfQzl1eXZkcmptdlhyNzFIZ0M1MEwyTQ?oc=5",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrT29jQnR0alItMVczZGRxT1p5N0dxajhEWDVoTDlDSUk5U1VwZjFYOGJQbW5WaUdoMFNrSWh1Y20tbW1fa2ViMTNUNnFUa1duNl9lakVUN0xkMkU?oc=5",
    "date": "Sat, 26 Dec 2026 14:16:04 GMT",
    "vu_le": "2026-12-26T14:20:39.140115+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies. - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTldfczh4ckRSTEVTZzhFX21PTDY5Y25iQndjdnlfTVZGT2RMZ2w5MFBYbjVWaW96N2cyZVlSTkVkRVd5UEFzWklEVVBEUW5LeDB0NFp4MkxUMmdILXFxOTNLMV9GX3ZSOEpsVVpHWnJEclhXdFVKLUNWbk1UQkpsQWowdkFPR1ZJYWJlaWdWMUd1czcyTGZZUy0yTzdRM1IxTTZyNTRzc3lyM3VjNklRN1h5N3lFdG5UT3BCWXByVXNvVW5sSUE?oc=5",
-   "date": "Sat, 26 Dec 2026 14:03:00 GMT",
-   "vu_le": "2026-12-26T14:10:39.680754+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "A year of market shocks leaves Wall Street split on 2027 trades - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVjYxM2ItNlE3dHlGeHVqYUNRS1dmTmJEZkVrN1p6cGJHQ2NGV1ZhNUpLUVZCVTRObU5LdERZaHpERzlqZFVlYXh5V1NTYUZJSjMzaFBTYnBWVS1tNnlzTWNCR04wQ29kUlpob3J4NTV6UC1mcXZuMHhaa2VJVEwyakJpRnZzc2EtMGI5OGdRX0x4cHl4RFRRNmVLMHVXV3U0SzJ1TGQ2dmFtRmxRRVBZbkdxS1ZwMTg5WF9wazgzb0VPa3RkNFlaZU84cFhWSG5QU051M2VQc9IB3AFBVV95cUxOVmdZY1ZnczlHX3pjNF9jRGthRmY2djhJZjdzU0owZzFZZzBxMXZCTjR5RjFmaFJNQnFDWjUwWlBpWDlJSUstdTlqeV9TUXI1dTdEXzdkRUh1a2hvVjRtUUhxc3FKSmFMbWQ5T0RqM3dBSndWLVpVXzB1Y3VzSXRyeXpuVWJieldiZE5EemY1Q3lBcmpYeDlhVXRnREljdEd2ZTRiR2NOTFc0TUZzaVE1U3I0dElJcy1CenVFSzQtenprRHhBZlYwbFpjY1dlbHdrc0RiMXI1SGRlOVpP?oc=5",
-   "date": "Sat, 26 Dec 2026 02:59:32 GMT",
-   "vu_le": "2026-12-26T14:10:39.680754+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 26, 2026 at 10am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVFRxQ0tiSTdOcmR5QjR3SE9PdTdIdlN4VF93RVAtRENwT1dPZWcteDJISDdGNVVQX01BXzVrczg1ME9WMU5pYmY0RXdmOEp5RFlZTzJBV2k4VW5hUWtrTWJpUmk0S2VuRGs2anJGYUQyd0tHUVYzby1vNTBKelRwdFdyN2ctTHpUR3pfVVdWWWlBWHdfNUxKdjFFV3YtRVBWaFZwUlRlajFFbmdtd3BaZA?oc=5",
-   "date": "Sat, 26 Dec 2026 14:05:47 GMT",
-   "vu_le": "2026-12-26T14:10:39.680754+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin long-term holders booked $212 million in net losses as price rose toward $50,000 - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVFBQXZ1ZXJaS3F4VzZhSmYtOGMxQ0JxNGNya3hZQk9UZERoZmY5cXFjU0ZwUjN4dzQwaDF6eDNRbEVlNzlFSkxUVjNlNlJsaG9TRG1LR2FsVHVUTGJsNGExYUU4ZTgxQ2VIQk9MQ3IwQ0FKMUJSUEZ0VUNuMElaWWxaY0loY01veUVjMWhJM1JqZlhrRlc0a3NuUlZlTkhSWkRzelBJSVlDdw?oc=5",
-   "date": "Sat, 26 Dec 2026 14:01:59 GMT",
-   "vu_le": "2026-12-26T14:10:39.680754+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin ETFs erase weekly outflows as IBIT short interest sits at a record - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMFhRcUFPdkF1MkxSUDlHcGQtdzFhR3otX2JGb2ZtcGx6dWNfNjRxNWxUTjJER0Q4M2V1TDh4SGEtZUFVMlJTaEt0TWxlRUhDX0o2ZzFsTVRtRmhCU0xrQ2NuUDYxbVUzaWh2LWpoUE9CMHh4c1BFeU40M2NvbDlaSDJGNlNyc2MyaUhadTh2RzlFTDFhYWwwQ2h3cDlDeXVlVk5J?oc=5",
-   "date": "Sat, 26 Dec 2026 13:05:21 GMT",
-   "vu_le": "2026-12-26T14:10:39.680754+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Closing Loopholes: How the US Congress Is Expanding Chip Export Controls - orfonline.org",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFpNX0d1V0N1V2hxRDhZcXJ1TkhZZ2RTTmdWVEVQamlpMGhuVWk3MXlNT0dockZPS1R0ZHJWd3hqa2ZHd2J3U3daRi10Q3gzdlBFUlV3NmpTdERObE9WNkJwUTlpY29RcnFrZEpvTjhyd0ZoX2hrZ1dGVFFIcVpmUmZnV2s1cG13WmoyNFloM1JQUUR4bnVFWjEyV25lRXhrLW0tTWxlY2JMUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 13:51:31 GMT",
-   "vu_le": "2026-12-26T14:00:55.246424+00:00"
   }
  ],
  "erreurs": []
