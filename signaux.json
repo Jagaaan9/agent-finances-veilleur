@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T02:20:41.332139+00:00",
+ "mis_a_jour": "2026-12-27T02:30:40.832195+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45919.71,
+   "prix": 45942.77,
    "devise": "EUR",
-   "jour_pct": -0.36,
-   "mois_pct": -16.78,
-   "volume": 3.32039656,
+   "jour_pct": -0.31,
+   "mois_pct": -16.74,
+   "volume": 3.33763533,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZUg0d3l3eFBTdExXdTYyVVBYMWxZQWZKTFlHYm5wd0w2OHVTOXRINWhNSHQyVjFKMk5RTk9XblJrMkJWTHlxQkpSRWZJS1VZZVYtZUNMM05uTkVYWTRKNHNLeVRiRVNyT0pVN0hJR3RfNGE2eUp5aFBOeEEweHRmQUV1UkExMDVwRWdRSHQzWjQzQkxud290Z3c0aGtwMGM?oc=5",
+   "date": "Sun, 27 Dec 2026 02:20:00 GMT",
+   "vu_le": "2026-12-27T02:30:40.832195+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China's Profit Growth Slows Sharply as AI Hardware Makers Double Earnings - Startup Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTThnbEwtM3NQRTBQMTA5cm9fTUZsMnM1N19ENlEyTkhSai1TbWZ6S2lPV3JMNjktMHpsTnVCZnNFa2xTNUNqXzVzb3VDVnp2VnlYQ0lrQzMwVE5kV2Z5WG9ILUFQWHBBdjdyRmNPMTFxY0Z4QlFodXdtTGM0cTRMS0oxZ19ZckIzaXYwUlpsVDVnaFRjb0I2ZHBvQWNsSC1WSnc?oc=5",
+   "date": "Sun, 27 Dec 2026 02:17:54 GMT",
+   "vu_le": "2026-12-27T02:30:40.832195+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "NVIDIA Q1 FY2027: Revenue $81.6B Beat, Data Center +92%, but August 26 Guidance Test Will Prove Sustainability - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOSmppUFVTbFJ6dEtndmF2WUUxekw4NWQxMG1NU09JSFV3bVpvVEs1VnZaU1ZucDlSSHJScHA5clJwM1RUcEUta24xVW5tZHNSN0dScTItRkViakl5UTk3NlgzRlFvM0JPTU1DRG5ybVdPdjI3VDZEeVVMN1Zjc2dCTVM2Z055UHcxZTliZ3J0aVRPeGFycG15MTFRam5BazM3aVpVeGpDRXlPSjBYUXhlRENpd1BscVF1SWViM01FYW9vdXg0ZjB5OUNIU2pOSXV2VnBfS1puSzE0aEhhZlk0N2xMRDB4eDJEV2o2UmZtangyWWVNa05vbU5ld3ctUGQ2cG9UYnlDdWxlWGhUa3J5c3Rvd1pKZHp3Ym80?oc=5",
+   "date": "Sat, 26 Dec 2026 13:27:30 GMT",
+   "vu_le": "2026-12-27T02:30:40.832195+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "How Share Buybacks At XP (XP) Have Changed Its Investment Story - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN21LUjdoalBuLXVQaVhCdkUtWDRya1RUekNMV1ZGaXVjQUdKMlFLMy1fc05VY3I5YnlTQkhkMjV4LXl5VDhjT2hCOXJUNlZpQmFHLXF4WmdtZDJKRWQ1bkF5MlhpclcyYkoyb2RsbVZ1T3QyallXMWNIQk9nZGlIRm91T0N5NVV4bkoyd3FRaWZPQ2picGhwWG83UVIzOFBETzlhS1FJX19Cc0pzeUFEVW52NUh2bDNQaUJZWGJZVGxIU1dXbFZ5NkRyNWNoUdIB0wFBVV95cUxPaWRkcVRDYWQ4YmFaWHA3Vm5qRzllZXhMbDc3a3U5Y3oyZS1lemRLS1JXaW1mYTg2VWdOZnp0Rk4yaU1BY2dUM0RJU2pTZ2xRQkdlTnZQMzAzdGZWdGhoaWRZRjMwWWRLTzAwZGk1d1hON3Nmc2xyaExrUEtUb0RzR1k3UmxXd3NsYWJMZ2N1N0Jsb3dOaklDczdrRFZRcmJzQXQ0anJ4cFpNUW40enI4cHViV0hOeFV3WnU0WUJvMGVqTVJFZkdTRmZCVDFxWGJLbllR?oc=5",
+   "date": "Sun, 27 Dec 2026 02:11:01 GMT",
+   "vu_le": "2026-12-27T02:30:40.832195+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Stellantis Stock: Contrarian Value, Large Upside, Not For The Risk-Averse (NYSE:STLA) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUTdMMHZ3X00yNGJ3ZzRFVXZLX3d1Nng1Y1NfdFFsTHFkWTZVTW1teUt6SENja1otNVRjU0VkcEtseEt2NlJ4b1JiQWl4Z2pGMkYwb3lDQ3QtUW5paGVxVUFHVmhNa0JOcERrS0pGbi1aRDhCcEhOdzN1RVVyTEl0WTVpVi1oLVNZY29ReEZ0MkJuUWotYTZBX2JUY2tDSzRqQ25UQnhGbGowZ1dFZGJJMlRrdHFVTzB6TW9oaHVUaWdjd0FTdGhOX2wteVRSdw?oc=5",
+   "date": "Sat, 26 Dec 2026 04:27:00 GMT",
+   "vu_le": "2026-12-27T02:30:40.832195+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Defense Stocks With Long Term Revenue Backing In Uncertain Markets - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWmdMaDVESi1NZmgxYl85cmRQUUEydFY2MkZYM1dTVVM4SzNNODI2bWZuVXRhRzR3U1dRRWZCdXh2MFkxNElVcUNoSEFZZjF6MkVTX2tDOG5FVGxzQkQyN2k1ZUF6MGdRRl9oWU9xVDdNcmpqUThWYVIzcUtKUVlldnZWWGEwckVOcG5PWWVIZmxiQzZEZEtpYkFmZjRwOXk2d3F3dWdzZTE3SkJfY3lUb29uS0RaUkh2Ty1kcEdYODhmVGtxQzFNMXl6cjFvMlM1MlHSAdcBQVVfeXFMTXBvdm11b0ZCY3lMQmg3WTR3LUdVdk4ydEstVW5qdWZ6VFFpS2JIcVNJUHhuX1ZVOC1DaFM2ZHhTU1NLeHJNLW5NZFRQazlCX3VPWlcyMldmQjR2QWNVZVBlaHRRVGRFU0UweVF2ODNXSDRYSTFrbTJzcWdQYVVvcG1zNWxpb1p6LXVtMF9wN0RIYWd2UUdtVnRQbExSeTMtU3ljNnRoQWkwcktLVzVXQWZ2ZGNybC1ocWl3TmdmcTVIanFMbWJtT1Nnc2FyejBJT0paX21jM00?oc=5",
+   "date": "Sun, 27 Dec 2026 02:10:26 GMT",
+   "vu_le": "2026-12-27T02:30:40.832195+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Le dollar américain est en voie de réaliser sa plus forte hausse annuelle depuis 2022, sur fond d'anticipations de hausse des taux d'intérêt de la Fed. - Vietnam.vn",
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0xNUEFvOTVGaUIzcVM1bnQzX29fb3J4VjROa0o1cnBESC14Q1l0eEFDVTYyakU0TlFUTFNoY0ZPN21DWldmWmZSUjFGcHVTdEZ4VlhBMDdVam1Vb0ttVEtEeFBkZjBYOUwwdnJDakg0bWNUSmxFdUFUdnZ1RG02QW9GWktOV0JOV1VjWnhZNS1HYWgyN2RjRkZmVXlVWHdPLTFzYlV2aw?oc=5",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVB2a3pDN1RyZWcySmhWQUlDSFRWLUd1OXYxZFBzM3d3TTZGUjlrNFRTbFJyeURROG1HclJFakV6aUVXZXNDRDdaaENLN1BOaVFLaUUxaVRyR3JPNXhBYzNwUDFHSEpIN1BQZC1QZzRBRHpsb1JNaXd1d1BtYjBVX3BsYzhGRmhxU0EwTzlGal9URm9qcG1vRXBtUTVSMmNkX1NtdjVyaXdfYW9xTmxRbmZDeWpaX1Nq?oc=5",
    "date": "Fri, 25 Dec 2026 13:55:37 GMT",
    "vu_le": "2026-12-26T11:00:40.682264+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "META_TITLE_QUOTE - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mbWY1cHQ5MEJvWUhYRWtaWjBMdEVIMlB0cnRkdFpKNDRCMjVIWlJmWDVxdE5jUlhkWGFHeU9DSDFGamNwR2ROYmx6NDhZZw?oc=5",
-   "date": "Sat, 26 Dec 2026 09:19:48 GMT",
-   "vu_le": "2026-12-26T11:00:40.682264+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Cap Falls To $1.78trn As BTC, ETH, XRP Pull Back - MarketForces Africa",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnlnT2xscDcweFJmcUU3ZnJ0VEVRcExrdFpnTEJYRkppdzVSWUhDOVFtVTF2NHI4b1dNVUNmUUNVT00ySlVkdHYwRkFyempWTTkzSUVEWUw0X0lUOEVGTTBkOV9xRFdPMHdzQnRBQlpZa1k2N1hZUVlKMGF0c0dLOGMxYXRqZURBQUE4Q1MzSQ?oc=5",
-   "date": "Sat, 26 Dec 2026 10:56:54 GMT",
-   "vu_le": "2026-12-26T11:00:40.682264+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQelkzbmFCR29XUThDdkJTdGlCS2s4dzdod0xGcXhfRFI0TUxUcllPdkRnNmg5cnp1RmdsTW8xeVAzT2tSS3FQbU5IQkstNmVWdzZnT3N3akRObE03UzdHdTNnWjdjVXRyMlB4el9teE54NVNHNzJpNTdNOW5fMHVCLUlQZUZmSGJmNHBHeWhWWTlzRlRqcTdBekdJZVRIdDE1OWRhc2FTS2M1aDM4bW16Qmp2QUZmUlVqRGR4QXlPMUNtdHhIeTgzNWJjVW1nUm5oSkVuSkFkT2NRZWp1eVNhRkFlZ19pejdKVDd2clR6bGY3UnFXVW52VE9SckRDSnBMbDluVDJhMmJFcWswLWZ3UlljTk5zZnJ6?oc=5",
-   "date": "Fri, 25 Dec 2026 14:13:03 GMT",
-   "vu_le": "2026-12-26T10:50:39.932771+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin market value surpasses $1 trillion amid holiday rally - Qazinform",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ1FNM21lOHFWM2psSno3eXgzWHBMOGlyTDVidlljbDJNeGJWS1p1Y3pZY2cyc0NDUlBFYnEtQ0haNGpMVlJFejl5NldwTzdSTFNhYkE1RnBfdldsRlhVdjAyd0lsX24yMVFYcHp5MTREMjc5V3VRcmp5TWZfTXdrbHBTV1V4bGhpa1ljTENYbHNDal9GVi16aVZB0gGaAUFVX3lxTE5xZFVPRzlXc1R4V2JaQnVycGVlbGpYRXZQM01oblR5dFF3WFIyX3pVMUVXVEJza01KSWczSUF1QUpnYmlGMWlpclhKWlhXcUFwUUpmemx0MEpWMGc3aGJJYU9NT1UxWkQ2NHdRQk5wdkkxUFp3QWdZcF8zZ3FOaUxBVE9helVYU09VQTN3XzlWRjM4M3NNSlZKcEE?oc=5",
-   "date": "Sat, 26 Dec 2026 10:44:33 GMT",
-   "vu_le": "2026-12-26T10:50:39.932771+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 26, 2026 at 5am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZG1jeno0SlJCNXdnWURmZm1XbkNuSTh0c1FSU2VyTExjSWdfLXlVQjVuR0JzVlllTE9rbWdGU1dyMWZWOVBHZ3pjSjJicl9IVndpNVZBQzNnRzRIVGJ2X3FqbTFWQWFwUWNtcFFVb2g0NkNNNU5qM0NoY0tKd1hVTjZMY093VnQyN2xGN1I5LXFmQzdwNnpZWW5TYTQtOFI1RUNFSGVNWF84X3drZFRr?oc=5",
-   "date": "Sat, 26 Dec 2026 09:17:09 GMT",
-   "vu_le": "2026-12-26T10:50:39.932771+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Wall Street analysts split on Anthropic stock after nearly 80% post-IPO run - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaVU3UlVMekNha0g0OXAyc1JpSWg3NnJ3QXgyWUF4bzJXeEtteFFZbG5Ealg1czNXUDRDaGxzZzBjNzBwRmFqS3ZKNVZIZTVtQTdjdkh1ZUdzc0JhZF9Ibk1yVHBncm1YUFhfRktxNU9OanZjaHhfU3VxVjBUMGpVZEFHMEM?oc=5",
-   "date": "Sat, 26 Dec 2026 10:37:46 GMT",
-   "vu_le": "2026-12-26T10:40:39.975055+00:00"
   }
  ],
  "erreurs": []

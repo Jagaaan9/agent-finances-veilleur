@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45919.71 EUR, jour -0.36 %, mois -16.78 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45942.77 EUR, jour -0.31 %, mois -16.74 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - Yahoo Finance
+- [Chine et Asie] China's Profit Growth Slows Sharply as AI Hardware Makers Double Earnings - Startup Fortune
+- [Résultats d'entreprises] NVIDIA Q1 FY2027: Revenue $81.6B Beat, Data Center +92%, but August 26 Guidance Test Will Prove Sustainability - TradingKey
+- [Petites valeurs en croissance] How Share Buybacks At XP (XP) Have Changed Its Investment Story - Simply Wall St
+- [Pays émergents] Stellantis Stock: Contrarian Value, Large Upside, Not For The Risk-Averse (NYSE:STLA) - Seeking Alpha
+- [Défense, énergie, matières premières] 3 Defense Stocks With Long Term Revenue Backing In Uncertain Markets - Simply Wall St
 - [Banques centrales et taux] Le dollar américain est en voie de réaliser sa plus forte hausse annuelle depuis 2022, sur fond d'anticipations de hausse des taux d'intérêt de la Fed. - Vietnam.vn
 - [Banques centrales et taux] Le prix de l'or mondial se redresse de manière inattendue, les attentes de taux d'intérêt inversés - Laodong.vn
 - [Chine et Asie] Thai prime minister visits Hong Kong’s Che Kung Temple on private Christmas trip - South China Morning Post
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Iran suspends Jam Petrochemical shares over missing audited accounts - IntelliNews
 - [Pays émergents] Stellantis: Contrarian Value, Large Upside, Not For The Risk-Averse - Seeking Alpha
 - [Crypto] How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price? - The Globe and Mail
-- [Crypto] XRP Open Interest Surges $80 Million. Is a Price Rally Coming? - BeInCrypto
-- [Petites valeurs en croissance] Unity (U) Stock Looks About Right Following Fresh AI Ad Growth News - Yahoo Finance
-- [Pays émergents] Is Gen Z Borrowing Too Much? The Truth About India's Credit Boom | Bhavesh Jain | FO605 Raj Shamani - BigGo Finance
-- [Défense, énergie, matières premières] Best Space Stocks To Follow Today - December 26th - MarketBeat
-- [Intelligence artificielle] Can the US block China’s access to AI chips? - Al Jazeera
-- [Défense, énergie, matières premières] Low Volatility Stocks For Higher Rates With Goldman Sachs In Focus - Yahoo Finance
