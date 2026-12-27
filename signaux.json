@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T17:10:50.203813+00:00",
+ "mis_a_jour": "2026-12-27T17:20:39.348285+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46651.65,
+   "prix": 46628.16,
    "devise": "EUR",
-   "jour_pct": 1.23,
-   "mois_pct": -15.45,
-   "volume": 48.33813982,
-   "volume_relatif": 0.3,
+   "jour_pct": 1.18,
+   "mois_pct": -15.5,
+   "volume": 49.09346675,
+   "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "US Strategic Bitcoin Reserve Sparks Market Shock - Briefs Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTR6d0pHRG94cXZha1Y3czFqby03VTFEejNGeU5zYXVRaTh6WnNnR3otZk81eVRQT2ZHOVFaVWtJUGRfblIxck50Q1lKY1l1dmNoN0h5NzVRbW9ma3V5YVNEdkxtR090eVFaRUZsSk5ocWRxTDZiMFl4cmU5UmdwOEl6Q2VGVWhDTFBzRm5KRHZyZw?oc=5",
+   "date": "Sun, 27 Dec 2026 17:10:00 GMT",
+   "vu_le": "2026-12-27T17:20:39.348285+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSzhCZlI0SWU0TTRiNE1qX1NmM1V2S2NCNVVZOTVYZTlEemRUcXZwZWJQelN3SjdLQzNQengzY1hHOUdxSVR3OVBuM19JdnZwcmg4WmhCV0JrVFo0cXlYcXNiUVNVbDR1cHg2dHRiZS1hcjY5bG1oT0tNWG9KRXJxSk9YQW05bzNSVkZWQUZDZTZtVGYzNTJiWUFOMEN3TWs4aWJyQko2a1pFc19ITXc?oc=5",
+   "date": "Sun, 27 Dec 2026 16:07:54 GMT",
+   "vu_le": "2026-12-27T17:20:39.348285+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Should You Bet Against Anthropic Stock At $157? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHctNkh1VVJ2cGw2WnZkbmxYaF9LUE0tRjNzeEp6alNTSWFDLXhueVJHS3BFbTRTNjRadjdlQWNvT0Z4LW9TMGhjS0dTQzVuU0toNHJEZFA2ZVpGckJhU3RHLVNRa3QzVzgzcWNoQS1nR2tYS1FNNGJLbEtjekhrRGxLa01sbzVNR1RKQVZ1ZVFBQUF6WFkxNUxnalI?oc=5",
@@ -6411,23 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMFVyYTJaRTR5dFJyWU1rWmZYN0hjLWdLR0ZndGg0MmlIR0k2cW9RVnY1RFRfRGMySDRBTGdQNnFOZnhfcnQyTHJ0cGRLRG1VSmEtV3NiNzc2ZENTNUEwMTdvLV9KMnkweHdFcUpjZlpCR0d4RnBXMk1KU2I2MFNKU1pwSUV3Zy1DYmVkWFE2SHU0RHlfRkRucXlwX0JqRXpFLTIyTEVrREM5UVg5?oc=5",
    "date": "Sun, 27 Dec 2026 01:55:00 GMT",
    "vu_le": "2026-12-27T02:10:37.976169+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "2 ‘Under-the-Radar’ stocks to watch in India’s Rs 2.65 lakh cr battery storage boom - The Financial Express",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkw4YzR5dFV4TFdhZWV6d2xGU3FKa1o0NkdKbFJGMDFRZHpwWTRabjZzVzBNMXZlX3NOemlka0I3QzA5bDNrWjVjb2dRS1dMZ3kzVEV0d2R4NEIyclZuM21HMkNOOF9KMFI2THc4azIxNGZaSXNjSUc3eXlTeFBRSEVEQ3Z3NXFudXFrWXl1WEdmVVhkYzRqRmxRYVQ2M3U4Sm00a1laRXRMZ2FuNHVKa2tERHN3QzFuQlFmZFpCTDR3Q1BCS0Y0WTluNDF3SUprdllYWFNPTURnM2gz0gHjAUFVX3lxTE1MQ0t5RF9tZXFTWU1LSXpPM1JjRVNIT2FTOUFFcTBCTEJjOS1PUnllWjNYMnZxdHNTVGZQMi1IQWZZeGVTY1hsTEJtSVRXZHVhNDhiQ2I2TFBld1VqUmJrSGFtTjFIOTNYbFl0TmlfTXpfQi1WWGJLZmRKQ2lVb0s2bmc5TXVJNVBUS1hsRUkyYXJUSDRNbk9ySDhfUXI2TGhnVEUxTWNOcnNwM1ZsY2EyVjRVT2xuSEp3V2hsMTVwVUs3Mkg2djQ2cFhucmJ5bFZVZVNPU1BZZ3FzdzM3REczN244?oc=5",
-   "date": "Sat, 26 Dec 2026 23:55:00 GMT",
-   "vu_le": "2026-12-27T02:10:37.976169+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "META_TITLE_SECTORS - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uaGVYeUZRdzMwa3Y4ZkZVZ2RnUDJLU1hhZU5pZ1pvSXI1TnF5bWVQeXBhaVNMWGZOTERHU0tZZi02V25NTHdpdkQ0T1FFdDNmNEdJWTNLZEQ4c29Ubm1TYnJ2SFVqYjRCMmFCS3dRVGZqQmhPblVFZQ?oc=5",
-   "date": "Sat, 26 Dec 2026 16:05:30 GMT",
-   "vu_le": "2026-12-27T02:10:37.976169+00:00"
   }
  ],
- "erreurs": [
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

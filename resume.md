@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46651.65 EUR, jour 1.23 %, mois -15.45 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46628.16 EUR, jour 1.18 %, mois -15.5 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] US Strategic Bitcoin Reserve Sparks Market Shock - Briefs Finance
+- [Crypto] ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP - Yahoo Finance
 - [Anthropic] Should You Bet Against Anthropic Stock At $157? - Yahoo Finance
 - [Bourse de Paris et Europe] Les grandes dates du BHV, des débuts à la fermeture définitive - Bourse Direct
 - [Chine et Asie] Book Review| Chinese tech in Nairobi I: Who taught cheap phones to see African faces? - Ahram Online
@@ -455,6 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Saudi stc’s $575m Umniah deal includes fibre and a digital wallet - https://houseofsaud.com/
 - [Petites valeurs en croissance] Insiders In Rent the Runway Left Out From 22% Price Rise After Disposing Stock - Simply Wall St
 - [Banques centrales et taux] Bourse : en 2026, les Sept Magnifiques ont disparu - Le Revenu
-- [Intelligence artificielle] Cathie Wood on AI Chip Shortages, Elon Musk on SpaceX Shares for Trump Accounts and More: This Week in Economics - TradingView
-- [Crypto] Crypto Casino in USA 2027 Announced by JACK Highlights New Crypto Payment Features for Christmas Specials. - Business Insider
-- [Crypto] Bitcoin Wa
+- [Intelligence artificielle] Cathie Wood on AI Chip Shortages, Elon Musk on SpaceX Shares for Trump Accounts and More: This Week in
