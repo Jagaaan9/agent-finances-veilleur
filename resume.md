@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46899.63 EUR, jour 1.77 %, mois -15.0 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46861.8 EUR, jour 1.69 %, mois -15.07 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com
+- [Marchés mondiaux] A Powerful Rally, But Has the Bear Market Changed? | Wrap Up - Financial Sense
+- [Chine et Asie] BOC MAR7 (BOC2703) Futures Forum and Discussion - Moomoo
+- [Intelligence artificielle] SK hynix Just Strengthened Its Lead in AI Memory. Is the Stock a Buy? - BeInCrypto
+- [Petites valeurs en croissance] USA Rare Earth (USAR) Stock May Be Below Fair Value Following Funding Risk - Simply Wall St
+- [Petites valeurs en croissance] Learn Why The Bull Case For Resolute Mining Stock Could Change Following Doropo Reserve Update - Simply Wall St
+- [Défense, énergie, matières premières] Sysco Corporation (SYY): A Defensive Dividend Stock Worth Considering in a Volatile Market - Yahoo Finance
 - [Marchés mondiaux] The Santa Rally Reclaims The 200-Day - Seeking Alpha
 - [Bourse de Paris et Europe] Lecornu en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal - Bourse Direct
 - [Chine et Asie] Cathay Pacific London-bound flight diverts to Chengdu over technical issue - Longbridge
@@ -451,12 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Hjalmar Wijk's Anthropic Audit Tested Who Watches the Agents - GitHub
 - [Intelligence artificielle] Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers - Tom's Hardware
 - [Anthropic] Will Anthropic Stock Be Worth More Than Amazon? - Trefis
-- [Anthropic] Should You Bet Against Anthropic Stock At $157? - Trefis
-- [Chine et Asie] ‘Very difficult’: young Chinese find FIRE dreams out of reach as markets dip - South China Morning Post
-- [Chine et Asie] Hong Kong Market Quick Look | All three major indices rose by more than 1%, with the Hang Seng Index up 1.63%; tech stocks advanced, with NetEase gaining over 5%, Tencent up nearly 5%, and Meituan rising nearly 4%; AI large-model stocks showed mixe - 富途牛牛
-- [Chine et Asie] Year-End Nighttime Filings Flood In: Buybacks and Stake Increases Surge; ST Chenming Wins CNY 1.586 Billion Debt Forgiveness - BigGo Finance
-- [Anthropic] As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns - Yahoo Finance Singapore
-- [Anthropic] Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy? - TIKR.com
-- [Intelligence artificielle] Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs - Tom's Hardware
-
-Sources indisponibles ce passage : 1 (exemple : actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests)

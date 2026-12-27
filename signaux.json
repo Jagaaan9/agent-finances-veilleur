@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T19:30:39.988887+00:00",
+ "mis_a_jour": "2026-12-27T19:40:40.504629+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46899.63,
+   "prix": 46861.8,
    "devise": "EUR",
-   "jour_pct": 1.77,
-   "mois_pct": -15.0,
-   "volume": 68.25752989,
-   "volume_relatif": 0.42,
+   "jour_pct": 1.69,
+   "mois_pct": -15.07,
+   "volume": 70.40356275,
+   "volume_relatif": 0.44,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3628,6 +3628,55 @@
  "actualites": [
   {
    "sujet": "Marchés mondiaux",
+   "titre": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa0xWUWFuQnVVb0gtU3hDRW5WdldSSGQ2T1YwdE9IcW1fcUxVVEJLWGhIRzdMb3NxUUIxbUltdkVOUnR0YUhJTENIWGVLZmIwcW9Ib0dyM1dhVFB0Y1Y0SEJmRi10YnpZS21jNjE1U01NWGVacEpkMWZ6M2VnM3NEQmpLcHhvTmRsRlhyNWViNlJaMU9VYlRZS2x2eUpBR2hFX1ppZ2N2ZVAxT0NNZnBYc0NfZlA0WDVRR0E2Y19nTEQtNnU3ejdPTGk2X1poeFRSX3p3dmFmaTY?oc=5",
+   "date": "Sun, 27 Dec 2026 17:38:34 GMT",
+   "vu_le": "2026-12-27T19:40:40.504629+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "A Powerful Rally, But Has the Bear Market Changed? | Wrap Up - Financial Sense",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdHNpYlh3am9zZjdwcVgzZ3FJei0xOFVIZlI3eERtbm0xWG84NlhsN3hfTEpNcU5JMUk4c29jeEN4ZzMyM09obERUeTBRU0hqaTRVazNnU0JMT3YxWVdaSTZfTXRSbEJIaVdNcS1yVDV3bWRnckZZTHI0cmpUYXo2UkIxMmRMQlBQZXFiNklCcmhwQQ?oc=5",
+   "date": "Sun, 27 Dec 2026 18:15:52 GMT",
+   "vu_le": "2026-12-27T19:40:40.504629+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "BOC MAR7 (BOC2703) Futures Forum and Discussion - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JaFJWMU5PdWs5Rl9VSXRhaWZTYXQyS0lWcDJtdjM1OThfUjg0N1BTdE9hcC0wNWVwX2pRbXpLV1YzY3J2UzVKOFp2bllVZ0RJdVV5QjJmX25aVDdGRGM1WA?oc=5",
+   "date": "Sun, 27 Dec 2026 05:29:16 GMT",
+   "vu_le": "2026-12-27T19:40:40.504629+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SK hynix Just Strengthened Its Lead in AI Memory. Is the Stock a Buy? - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoU2hmVUJDNGdpWm44Vmhzd3kyM1NnQmF4dGV2VTBZbEgzVDlyc1lNUHFvWXpvSm5CREVya3UxS3NxeF94MjZVTFhIZXhLaERSSzhjc2w1NE9oemN0dF9aNjFZdw?oc=5",
+   "date": "Sun, 27 Dec 2026 16:36:58 GMT",
+   "vu_le": "2026-12-27T19:40:40.504629+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "USA Rare Earth (USAR) Stock May Be Below Fair Value Following Funding Risk - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcVlkTFBxR1M1MWItYXVRelZjQzE3bUxxbmsxOWV6Nk1wU20tVndxbjVhcjF4cHQ4cDFlYjJCcmxPU01vUGI0N0VsRThDOENrSElJczBfZDk4V3MyejYxNzhrdnlOcEdGcTluclZiM05oMFNiMDdkRnRjOFJ6ejM5Y3NsUmt4XzM3YUg3blh5UlVxa2JqaWlMY1JkRXk2WkUyQkVqdExPTnoxN2xXWWltNWdXSFdNZ0d4ZzVFbnl1QnhGZVR2akk0X1ZCOWlIQdIB0wFBVV95cUxPOHBiRURyRWtrUUtuZ1dWMDdRN0Z2UHM1TGtsVzViMGFxZ0ZzNUVva2laMGg2M2NnSWJJRGlZQVNWazRSa1ZFZWczTF9OWDN5djBzUno0MnJNaWl3SkxJQmlBMl82cVc1Z1JOcmlrZWVCcjdLLVFiVzh3cV9McDZfWG5JSWtzWHhyMkV3WHIwaFZFSl95NWxXNjU0NmpUNmxUUkV0S1oySmhiZ1pFMW9LX0tvUlI4XzNtQkhsY05fbldidUJWQlpUS1FMTEp0b21oTURr?oc=5",
+   "date": "Sun, 27 Dec 2026 19:10:05 GMT",
+   "vu_le": "2026-12-27T19:40:40.504629+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Learn Why The Bull Case For Resolute Mining Stock Could Change Following Doropo Reserve Update - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUzNGSklBeFh2LVhMNDVRbDZWVmp5VWszdUdDc1lkX0FwRmk0T1NRR29pTmg0NmJnODdva1R3ZHFYeF9LZUgtM3NWN3hDRG5XWEdZRDFhOGp0UERqalJzZTdpbTBJMlhtVVdKNGZJTTZQbl9jLXBOV2NvWUlNai1pc2ZmWUhORF9qT2N1RmRMaUlPdUw1MmpiREZOSW5TWU5FblB0SVFTU1laSDg1dW9vT1BwZHVLb2lkUFIwaFFscHVOTDYwTE00dnhpRXVtRGhma2lhV9IB2gFBVV95cUxQUEktZF9YRm9RQVRCM2s3N2RDS1VrYlpQeXE1R3BqVkpjMTJES3pZQ3ljSlBVUmMteTFtdFFMd1JlU095NWU0NFJFVV9uZENUMmZpVUlKRURRNVVSTlhHeHVYdW4zQ2MzTHdKZXVIXzNUdk54d2llSF9LdHp5NVlaaUFXMkJBYS1HNlgtcHg1ZFRiT0lBalNyWWc4SUhlYkl3dS10d2Q3eDhxbG81M1pmSExqS0RfRHk5RGk2RmY5Yng3aG9xTUZKdVNsMjhZMW5XRGp4NUFydy1XUQ?oc=5",
+   "date": "Sun, 27 Dec 2026 19:10:36 GMT",
+   "vu_le": "2026-12-27T19:40:40.504629+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Sysco Corporation (SYY): A Defensive Dividend Stock Worth Considering in a Volatile Market - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2NqbThNYjJ0VG5rWlJ3R0xuMXBJZzJISFU2ZmE2ZFozVWtDb2tyNXh2TWZmYUtyYjdEeVpMMThmWllSRmR0endHcnNqemdSLU0zQWtxR2FNNS1KaTlPOGU5a1RKUUljRG1kSk9CdXpQT2ljSjRkZmVVeEZPSDg1MkliZzlnWk92aFQweUFUeV9ZR3JPR0VidTFEbUZ0a2hIOTVwQm9Ddlo?oc=5",
+   "date": "Sun, 27 Dec 2026 19:14:49 GMT",
+   "vu_le": "2026-12-27T19:40:40.504629+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
    "titre": "The Santa Rally Reclaims The 200-Day - Seeking Alpha",
    "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ISV91OEFMcWlyNVJZR19ub3BoX21rRG9LOHpVMVFZdVIwVDBtcEwzdEZFb0s2ZTRQYXJscURoT2VoSU1UMW1nUGFvNVhyZ2gwalRIbUdGOFcwcURGNTZlcExmbzdFeV9LVmI4d2tVTzlkcnA3ZjFpcg?oc=5",
    "date": "Sun, 27 Dec 2026 18:30:00 GMT",
@@ -6376,58 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0JQeC1IT0tuOUN0NUQ1R3JYS0JQWlZWanIzeFNudVJBMHJpLS1tQzNKOEg0d05EcnV0UDkyZFFFUmZjWDZHS1Y0bmhhVE9TYkJtcGpLTTN5NmhBTWRDTkNfbUlYSVVJMk9IT1F4a09WcUhfS0pIUGtJazNtc2RwRDhESmhvLTJIU0xXSi1IaGFYWGxRcGFSNTNXMzA1aTZYVTJoaUFUZVRpTm1hSF9nVA?oc=5",
    "date": "Sun, 27 Dec 2026 00:01:47 GMT",
    "vu_le": "2026-12-27T04:50:40.179898+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian Real Estate's 7-Year Boom Has More Room To Run, Jefferies' Abhinav Sinha On 8th Pay Commission Opportunity | Exclusive - NDTV Profit",
-   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNcV9WQ0N2aXFmNHNYMk05Qy00UG9qSkQ4SWdFTHBnUVdPa0M3WjFwU0JYUVhtLW9jZ0J5Z1VzYkt3ejNodGdkeFRyTUtvV1NJNjc1MDdpRXpTa0lXVGFqLTRIRGZXbjc1ZkRRZ2x6OG91U3Nrd2Q1TEZ5eWd1NVJGYmtkMmtKYzZoSUp1NDFWdjUyM1Zrd0tBTDR3V3JIR0Y1YnJZU0k3RXJSRlZMUXZrZkppRG80dVNuX2wzTjR4TFdTbUZ6LVZ4UDZCM3hqYUVLWG9aY3E5S0lTRVNoSGpMWERvTWFkd1JkaGhQc0NueVlob1ZpRjJiZGp0VGxFUkFrQ3QwZy1PSGMyZHdSRXpJdmVqd2hHZDRYeTBRUmRUMNIBpwJBVV95cUxNd2VrbTFpeUhuanFxellwUWF4OWdicXg0VVI4clU1WFVOZUFzT0JSZkdwUUJYcmJSZk9yY2pzVGZOYUtDX2xOMWJLS21nN0ZJTDIwSmJhWkdCeDFtY0Q4Yl9SeHRSRjBlMEFGWHNPWHBJTThoMWtfMUQ1dGQ4ZkhPZS05RVpHb3dtZDFYMEl5d0ZMMEU1c292QUNsSVQwUTFFTWRaZDY1eDVxbXBUTWFjWXd2MmlrY3VLOElBaWVoXzFoSjRfZW9WRnJQWktOZTRhaEtQem5sZ2l2WG0xLUhGcEg3TXJxVHBraGVfblpIZjNUTDZ4RU8wbnFia3Rta0hHeWN0X2NOaFBzR0dhZmFfY05HR203NGVhcEFVSlZIekFNaVdSZjRB?oc=5",
-   "date": "Sun, 27 Dec 2026 04:30:08 GMT",
-   "vu_le": "2026-12-27T04:50:40.179898+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Luxury complexes leverage Shanghai’s history, heritage as affluent buyers flock - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVXVUUzdVLWlBR29nQmdtU09TSDZ1TTdiaklyV3JUdm81S25GWUg0N3pFX3dQTjhVZk1PUjFqV1lFODBiZTYxOXh3MnNNNWJjaUREc3V1dHotT2E3cnZXem5pOU5wYVpRMFJYSHlmR0YweDNaTlo3R3Q2U0M3ZlU2ZVhfNDZKUmtOZHNuMWM2eUVaNUZxTU9CbGVJWFcySTh0RVpXQ2N6NlZnVm9aakxqMjFyUExxZmdTbjRtbNIBvAFBVV95cUxPS2VOZGczU3c1NU92bTd0RmsxZ1NGUEl6TkcyRVhpb21GU1BRVE5WcGdHS2Q3RTZOZ0YySC1uSklCak9QVUE2UC1Hcm1UV291ZnpyQ2dDT0o1T1k1Yldra04wR3l1YU4wQm9zOXUyVWhRNkdLVC1iRFkzek5TZXAwNGV4U2ZaQkQ1UkNRUXRCSmQ2Ry1GbkUtbE1FX1gzY1FJRVVUTHZqSS0zdlU3bWV2YWVkTGJ1Q2JWcnhJUg?oc=5",
-   "date": "Sun, 27 Dec 2026 03:00:07 GMT",
-   "vu_le": "2026-12-27T04:40:39.686160+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMVJuMUZCQ2F5dlFpRzFzeElYYm9RcEwzdXFaVXJpajMxWjI4TTNSMXY1WmF0YTNCanRJYk9mdHhnMUdLWmF6VmlhRVpxZHBoX2d3UF9nTW01cUlvbUJFUDlOUGlFRFZESTFlWDJoRkNMakFQSmY1YmJyekpNd2tYY3lUMjhFZGtCd3NEUV9mLXJTYTVlQVZLdVMyd0RDX19OdnNmb01vZUNXdFZqNlRxS3BwUGk0SjA2SXpyZVRoZkF5R2VTRVdqSDdka2xOLWRndXhBSjQwWFIweGRIMXFGVFY0ZkV1bnFSOXJ1cmQ5SG1sMXpaUl9CS2RVZ0ZTMk9uV0lR?oc=5",
-   "date": "Sun, 27 Dec 2026 02:12:04 GMT",
-   "vu_le": "2026-12-27T04:30:40.937795+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX3V1a3IzQ09oSmtDSXVPQXM5Ym9ZUDhYUTZSczA5QV9fMVQ2TmxqeWUxc2o3M2IyR0xydEkzeFZNdWUzWW9IN0lwa3VOcE9xYUpnLWtXcWlXN1BKQjZOSExEZEg3RUloMXRsT2QtYVpEa1B6LUdfcUUtRFVRWkVWRWotenlKSF9tcllKTkxKLVl2UDRHaVFHM1h0M0RHZVhlMUFTOGdSTjZGTmFYNEd6QWJyd25VRHdwMlRBTlc4VzdIczlSNGdQNFdPNklxc0tuV2hlWHFoRjRHRkZPX1BMT0ZUY0VvY1Uyd0pQZmFERk9fTGVGOGNibFJn?oc=5",
-   "date": "Sun, 27 Dec 2026 04:00:57 GMT",
-   "vu_le": "2026-12-27T04:30:40.937795+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Singapore stocks lead gains as markets rally over Christmas: Weekly Market Recap - Beansprout",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERHBldWhnVTNVODFVOV9KbFUwYnQ3ckJHbUl2cGZUd0x1UEUwcDItVFNtS3U4dFIzMVhpMXl5emxzZ0pXMGlaeTZkREFyVnc4NDJGazJ5UjBialk2alBGWVRB?oc=5",
-   "date": "Sun, 27 Dec 2026 04:25:11 GMT",
-   "vu_le": "2026-12-27T04:30:40.937795+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Shakespeare’s Juliet meets Chinese heroine Zhu Yingtai in explorative play - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZm9DVy1UOGVXSnBqSHZhMWJPZ0JNRVpENHlYUXVlOXZab3UyNUhfckVSSWJVQzhEeVljUzlqbXA1VnFvTlpaX05tSzVvN1BITHZEM1BnQTJSbWVMaFdKOVVPMkVGcXB4WF9TbmowMGk5MUxYby03aG9Cb2JTNldBdmVBbjV0Nm5GcEhzZ3J4aGFxUmsyU3ZJS1JpNWxjYVpkM1RsM0JTYlMtbDF4SVU2R1ZuMEpVekRWWmtLN1BLZw?oc=5",
-   "date": "Sun, 27 Dec 2026 04:15:09 GMT",
-   "vu_le": "2026-12-27T04:30:40.937795+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "RELX (LSE:REL) Stock Could Be Undervalued On Cash Flow Alone - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNk43TzdxVnEtcTB1ZDFiWWY4azNxX1BlRnp6WnFpRV9DdklZODhDc1JFSThyMjE5TXhiT21VeGJFRENVdHpPVmZZWWwxM3F0eU95ODIyUzI1NjlIVVM5LWxjalY5N01kQkJyU0t6eFMxRkI4MUVrMGVlWUp0aDdUMnYtN3BtSmpsMTR2ajNXMWNjMDdmMFQ4OEdJcXlSUzlZS1k2dHpnUzdNbndiaHB3a05weVQwUlJqTHFRSWxmV2pCVEt0cDhnS1NBN0UxdDg?oc=5",
-   "date": "Sun, 27 Dec 2026 04:12:23 GMT",
-   "vu_le": "2026-12-27T04:30:40.937795+00:00"
   }
  ],
- "erreurs": [
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
