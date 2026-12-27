@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46355.46 EUR, jour 0.59 %, mois -15.99 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46379.76 EUR, jour 0.64 %, mois -15.95 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] AI-powered hackers breach over 50 Chinese payment firms - China Labour Bulletin
+- [Rachats et fusions] Riyadh Development and Al Akaria sign 360-day agreement to explore a merger - houseofsaud.com
+- [Rachats et fusions] The deals reshaping Cyprus in 2026: From multimillion-dollar energy acquisitions to fintech and defence - Philenews
 - [Chine et Asie] China's industrial profit growth slows to 3-month low in November as demand stays weak - AsiaOne.com
 - [Pays émergents] Daily Voice: This CEO sees rare opportunity in banking stocks, names top bets for 2027 - Moneycontrol.com
 - [Crypto] XRP price at Dec 27, 2026 at 4am EST Crypto Prediction Market - Robinhood
@@ -454,8 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] 3 Defense Stocks With Long Term Revenue Backing In Uncertain Markets - Simply Wall St
 - [Banques centrales et taux] Le dollar américain est en voie de réaliser sa plus forte hausse annuelle depuis 2022, sur fond d'anticipations de hausse des taux d'intérêt de la Fed. - Vietnam.vn
 - [Banques centrales et taux] Le prix de l'or mondial se redresse de manière inattendue, les attentes de taux d'intérêt inversés - Laodong.vn
-- [Chine et Asie] Thai prime minister visits Hong Kong’s Che Kung Temple on private Christmas trip - South China Morning Post
-- [Petites valeurs en croissance] Northern Small Cap Value Fund Q3 2026 Commentary (NOSGX) - Seeking Alpha
-- [Petites valeurs en croissance] What Constellation Brands (STZ) Non Alcoholic Push Means For Shareholders - Simply Wall St
-- [Anthropic] Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - The Motley Fool
-- [Chine
+- [Chine et Asie] Thai prime minister visits Hong Kong’s Che Kung Temple on private Christmas trip - South China Morning Po

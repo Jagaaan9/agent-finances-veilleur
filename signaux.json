@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T08:10:40.948248+00:00",
+ "mis_a_jour": "2026-12-27T08:20:39.745249+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46355.46,
+   "prix": 46379.76,
    "devise": "EUR",
-   "jour_pct": 0.59,
-   "mois_pct": -15.99,
-   "volume": 11.38844763,
+   "jour_pct": 0.64,
+   "mois_pct": -15.95,
+   "volume": 11.46035216,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,27 @@
  "actualites": [
   {
    "sujet": "Chine et Asie",
+   "titre": "AI-powered hackers breach over 50 Chinese payment firms - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelZESDl2SlpqNVplejgyTmZicG5JWWEtczBLc2Etb1AwaEx2emNHSUVTazVoU0NaWXJZYkxkVndxSldQMnZwckg2MUFlRzJiRDFLZW90bG5KbEFrQWozUTlBWGF0bGpZZmZwc3BPSFFpQVprblJoOTNaT3FSTHBraVhwM05fakJZd1hmRlplUFJQcWpRQ29kdjBVUkRPMWpiZWxKYlJMMDlmd0pW?oc=5",
+   "date": "Sun, 27 Dec 2026 06:39:00 GMT",
+   "vu_le": "2026-12-27T08:20:39.745249+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Riyadh Development and Al Akaria sign 360-day agreement to explore a merger - houseofsaud.com",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTW9fVm1mc0wyZnZ5Wm8wb2ZIaVRIakItV3Y4TDZFdGUtbzREWmJPdGJpRmpTYktrLVdtX0ZSUGNmU0RiZHZPQzVkZVFEcmZob2l1TTd6T2NjTHhQWVl3VTlmUEZKUGh3allmMGVnajZwQlJsNDh5NWFJUXNBaGhUa1QxNVRHZw?oc=5",
+   "date": "Sun, 27 Dec 2026 08:16:15 GMT",
+   "vu_le": "2026-12-27T08:20:39.745249+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "The deals reshaping Cyprus in 2026: From multimillion-dollar energy acquisitions to fintech and defence - Philenews",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTlllZnh0d1FGTVdCbUVvRVE1MUFMeklWQ05EZWNTNk9LMWU2eTBWWFp2WHFob1JiT2J4cHh2TG90V0F3RUx4Vldicm5NU21kYWw5XzVpMl91YzJxVmZ3clZiVUtRZE1CVEx3bjBaZTFDVXhwUHVINnJLRU5FZHc3dnVsNHhPcUFHUC1Vc1Z0cXBXdFE?oc=5",
+   "date": "Sun, 27 Dec 2026 08:08:44 GMT",
+   "vu_le": "2026-12-27T08:20:39.745249+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
    "titre": "China's industrial profit growth slows to 3-month low in November as demand stays weak - AsiaOne.com",
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNenBlQktWWEs0RFlqVFlyeHRnd2lsYlRsdkxZcEtjMXA1WE40aExKRlZrVHpGc0xqQ1lmY3FRenE3Y3FjaTZMNEJpSHQ0ZE5PM3plYi1XRi1VaDNxMXp4VmY4ei1QcmEtbnhLMXAwYXprNUM1OW5yS0hGZnJHaFpiLWF1N1BMdkJHckd5N2ZGUHR6WE9UQkpaVnNNSkFhbkt5Ulg3U0NNTXEydw?oc=5",
    "date": "Sun, 27 Dec 2026 03:30:34 GMT",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUUZNVHA1V0U1NWtGRTBoSDVrUVVvX2E1UTFlOFlpVVlrUFZlVkNUUDF6bU8xVHRSNEo2VEtvV3hqS1VYaXNzc3VGdW5lMzItem1rTks3bWdVTi1rZW8wMEFNN2dtTmEzc0RzV2FLY0J0UEoyNlBsMm11dnB2UnBONFpyLTdQdGF6VHR4TUZJSmwzWk1GVDMyMVR1Rm5IS3FQcDJaWWZB?oc=5",
    "date": "Sat, 26 Dec 2026 06:21:45 GMT",
    "vu_le": "2026-12-26T16:00:40.697836+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP Price Prediction for January 2027 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2ZKVjAzRk9rX2xUQXNDVHpZcmJSVW9PN3kxMzRqZW5kQUN6Z1QzTzBDUXlyLXZDblJ2VnlwWkZCbkZsRWZsVjBTLWpabHNXRV8zTlJUczlnQVNuYmNzbnc3R3ZYWW5CLVNkLWhmeUVGVkNfRHpzd3JKdkU3LUF1Y3lHVTJNUE1TUlVzaUVEZnR5WmRPOUpqRmtiamM?oc=5",
-   "date": "Sat, 26 Dec 2026 15:39:00 GMT",
-   "vu_le": "2026-12-26T16:00:40.697836+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdURrZl9nWXl2V3d2a1d4dkhsZjU4dzZLX1NFaDRkT0o3eFZaRXZreTBVMWtiSmExd216ejBiVG5LczZnT2JBMWhQaVZjSERRU3pLX2wwa1NlS3pOSU1RYzlBNDhyQ3UtcHpGNjMxZVRNUWdRZ0w1Rmw1VHJTVzZoaXk5eGtXSGlfQmxvbkVjVmNneGl6RU9V?oc=5",
-   "date": "Sat, 26 Dec 2026 15:20:02 GMT",
-   "vu_le": "2026-12-26T15:50:39.672997+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Jim Cramer on Micron’s China Slide: “It Shouldn’t Be Down.” Its Shrinking China Share Says He’s Right - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbFhRUFFPaEwyQzNQX1FXbmt1Z0R6d1JlN1ZfY0tFWF9laUtpQ2stVF9yLWFWc0VSbXNhU1duSzBwWldnMlBiY3ZFUGJ2MEdNbVk1X2lKRnJjVE1MaGtMMGRGdWd3N01ycVZuYmMtUWNWWS1yWHA1eTNSUjBkS3dMNUhENV90cnk5VjZaMmhzcE1tWXlXR2RuTTRBbzJjMXVqYVhCUmhiZlI5eGdoemkybGJKUzRxc1JWbXNDMW0xZmlPNEZEcG0yaXBpWnYxQQ?oc=5",
-   "date": "Sat, 26 Dec 2026 14:26:15 GMT",
-   "vu_le": "2026-12-26T15:40:39.961124+00:00"
   }
  ],
  "erreurs": []
