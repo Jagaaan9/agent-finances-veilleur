@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46519 EUR, jour 0.94 %, mois -15.69 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46558.6 EUR, jour 1.03 %, mois -15.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] 2027 : Un double défi pour la politique monétaire de la Fed. - Vietnam.vn
+- [Intelligence artificielle] $200M Nvidia chip heist reveals vulnerability in AI supply chain - Northwest Arkansas Democrat-Gazette
+- [Résultats d'entreprises] Arm Q1 FY2027 Earnings: Record Revenue and a Guidance Beat, but the Stock Sold Off - TradingKey
 - [Intelligence artificielle] China threatens retaliation as Trump says he will sign AI chip bill - Jefferson City News Tribune
 - [Petites valeurs en croissance] Real REMAX Group (Nasdaq:REAX) - Stock Analysis - Simply Wall St
 - [Crypto] 'Exactly What Satoshi Designed': Scaramucci Explains Bitcoin's Built-In Shock Absorber - TradingView
@@ -452,8 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Taiwan’s Taiex forecast to reach 50,000 points in 2027 - IntelliNews
 - [Anthropic] Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - TradingKey
 - [Pays émergents] Nifty's 25,000 battle: Why the last week of 2026 could be crucial for stock market bulls - The Economic Times
-- [Pays émergents] India's MSMEs face Rs 29.2 lakh crore credit gap despite growing digital and technological capabilities: SID.. - cfo.economictimes.indiatimes.com
-- [Pays émergents] DRDO conducts successful deep-dive trials of underwater autopilot vehicle HEAUV in Arabian Sea - The Economic Times
-- [Crypto] XRP price at Dec 27, 2026 at 12am EST Crypto Prediction Market - Robinhood
-- [Crypto] XRP price at Dec 26, 2026 at 11pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 27, 2026 a
+- [Pays émergents] India's MSMEs face Rs 29.2 lakh crore credit gap despite growing digital and technological capabilities: SID.. - cfo.economictimes.in

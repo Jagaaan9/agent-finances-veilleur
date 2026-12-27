@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T10:20:40.167252+00:00",
+ "mis_a_jour": "2026-12-27T10:30:39.715765+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46519,
+   "prix": 46558.6,
    "devise": "EUR",
-   "jour_pct": 0.94,
-   "mois_pct": -15.69,
-   "volume": 16.00586373,
+   "jour_pct": 1.03,
+   "mois_pct": -15.62,
+   "volume": 16.12719366,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "2027 : Un double défi pour la politique monétaire de la Fed. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORzZETHF3OVN3MG9KZnQ3Rl94a2k5Zmw4d0NWaldacGNtZ0RIRmsyWk5hYUhXem1OOXNfQUZNMEltdHlyajhIVUdqYmxqQVhsZ1FKWlBZeXVKQzdNRnNVUFdpTlh5THNQNHo4LXpZSFUwZUdKNXUzcXdvTnVfcE8zZzhEVHQ0UmJGRmpwWA?oc=5",
+   "date": "Sun, 27 Dec 2026 10:26:46 GMT",
+   "vu_le": "2026-12-27T10:30:39.715765+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "$200M Nvidia chip heist reveals vulnerability in AI supply chain - Northwest Arkansas Democrat-Gazette",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb3RSbjlzbTBQSW1NbFJtSV93cC1WTldMeVd3enFCeUJfc2FNR0h6YW83Rk1Qdkl5WWR3dS15SlVKcXduWFk2Z3I3Z05zMDNTVmlqLTNzcGVQS1dUWEdrQVl3UDNkYzU0c2ZBR0kwRm1ZWkJwempFZUxBbDdKdFNIM0JqOTNCUWdYZk9jVmRsVzRDcUJKTWc?oc=5",
+   "date": "Sun, 27 Dec 2026 09:10:00 GMT",
+   "vu_le": "2026-12-27T10:30:39.715765+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Arm Q1 FY2027 Earnings: Record Revenue and a Guidance Beat, but the Stock Sold Off - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0VHdW9ZVVg1MmFPaWlyX1lxdUpCN2VuZlVwUzJldE5HNHUwVXU1QjB5UU50cVJTSFl5MTJqYWhxWVRmQklVcWE4US1IZFdfMVhqNGpFN2w5MFU5cFMyVzBYdVdjTUpTRXBMRURPT3UxSHRuQnlOWjNWNWNOMVd0MGNaby1Cdzhzd1ZKSnZkQjBJRF9wVW5QejdEZE1VNkRkTTU0QTk1Q2xicnZLR2NjRHY3SUhNeWRaSW9r?oc=5",
+   "date": "Sat, 26 Dec 2026 21:35:30 GMT",
+   "vu_le": "2026-12-27T10:30:39.715765+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "China threatens retaliation as Trump says he will sign AI chip bill - Jefferson City News Tribune",
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzg5V2t4Q01HUko4amhhc3plUHh6Q29nNnlSNDBhNlk5a3lPWkRqekdra1VpQm9DQzlicVBBcHlwMU13QU5Yck85VWNrVzByaVpGUmllZUFINDFHUDZXN21xVW10RXVlWnMyd2tlcUJURHlZUmk1Ym56dUM0dlRMcEhEdnhKX0ludTRZSWJjZmpZblNDS3pCbWI3cw?oc=5",
@@ -6403,27 +6424,6 @@
    "titre": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdE1aWW5DNEVOa09fN0pTNDJWdy1ZeTJSSVRQcGE2X0dsSXhMclU5WEd1N0x1YXozTHBndUpBLVdSaVk5QjdsdTgyZVZSS0d3VjVaeTRPZVZvSlV3QTZOQ3FwQlB2aExPTTl6U1NhM1BodWFSd3ZNUmZjUlY4MFhaeVo0QVJHOWE4d0Q1b0RlY3pIeTJ5MU5QOHNfUkZFYUozckVmbkU1U2xQN3FQbEZyU0FkVGR0WFBvdW42THc5dkhnajlZcTJ2bW1IWHZGcmtYYkE?oc=5",
    "date": "Fri, 25 Dec 2026 17:47:00 GMT",
-   "vu_le": "2026-12-26T16:50:38.989459+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Trump's government portfolio set to end 2026 with stakes in 41 companies after 30 additions this year - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMDRpM01jQk9xTU1yOUk4VnBhSmRlMjRpTDU4U2FtUmlnajZHMEFBUUR4Y1cwcjRLaGdNRVFKcERWVjl1VEczVmlXdld3UkQ5RjhueVR6UktndVh6UGZUYXJhM2hINEQtMHpvWUQtcEs4OVBtdmVBbF9fUmcxaDRXeV9SM0kyV20wcUZIUFhYNGJxNGdSSHNPTWxkX2xYcWVaRGVuVjZUNC1CQWlJWWZWNjF1MjRhbFFTemVtSzB2WjMzM01sa2h3T28zTWpGQzd6dEdveGhNVzlMZVFfNmsxTjljRFNpMWlVTnNfNFpB?oc=5",
-   "date": "Sat, 26 Dec 2026 14:00:00 GMT",
-   "vu_le": "2026-12-26T16:50:38.989459+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Analysts See 69% Upside for Coinbase Stock by 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUzFPWnIxSGtYQ2hORWdYNDY3dURhdDBpcXZ6S0UzTFpCZVRDc25Qbm5idHUxSTBJdWlISnZFRW1IWWRMaTA4TWtqYUlOTTJQQk9hNTJFUXZCQUtBQVNxZ2dVYnc0YzN0VXBSbVdscEwtMlZLN05jWFNtQ3hVNVF3N1lPT1Y2MDNVNTdzeTB3ZVlNeVhXd05ZX1g1WnE?oc=5",
-   "date": "Sat, 26 Dec 2026 16:33:41 GMT",
-   "vu_le": "2026-12-26T16:50:38.989459+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Analysts See 69% Upside for Coinbase Stock by 2027 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0hiQ3F2QWpMQ0tlVXVzcUNiSzY5YjZNXzJvaWpEazNqM1BteVZGRllZNnBWT3hXR2xpOHcwVkdfcDJVSmhlUWtndFp4MkhOU3czVy1kM0NQLXZaa1JrT1NJM3pmMld6X3A2NWtCRGV3ellmX0tVUDhIT2lVZ1BYMWpIOEY5ZDBzSVAyaWV5cHIydU5udzBiVQ?oc=5",
-   "date": "Sat, 26 Dec 2026 16:33:00 GMT",
    "vu_le": "2026-12-26T16:50:38.989459+00:00"
   }
  ],
