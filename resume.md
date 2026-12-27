@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46005.42 EUR, jour -0.17 %, mois -16.62 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46021.87 EUR, jour -0.13 %, mois -16.59 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] Oil prices, foreign investors' trading activity may drive markets this week - Business Standard
+- [Crypto] Bitcoin Futures Outtrade Spot 11 to 1 on Binance, the Widest Gap in 14 Months - TradingView
 - [Chine et Asie] Tesla Stock And 2 China Exposed Shares Worth A Closer Look - Yahoo Finance
 - [Petites valeurs en croissance] Cohu (COHU) Reworks Leadership As Fair Value Narrative Still Points Higher - Simply Wall St
 - [Pays émergents] Yearender 2026: India's real estate market shifts towards premium housing, flexible workspaces - Fortune India
@@ -458,5 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] HYPE price on Dec 26, 2026 at 12pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Market Cap Tops $2 Trillion After IPO: What Lessons for OpenAI? - NewsBreak: Local News & Alerts
 - [Marchés mondiaux] Santa Claus Rally As 2026 Comes To A Close - Seeking Alpha
-- [Petites valeurs en croissance] Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds - Yahoo Finance
-- [Petites valeurs en croissance] Northern Small Cap Index Fund Q3 2026 Commentary (NSIDX) - Seeking Alpha

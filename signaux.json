@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T05:40:45.239116+00:00",
+ "mis_a_jour": "2026-12-27T05:50:55.057295+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46005.42,
+   "prix": 46021.87,
    "devise": "EUR",
-   "jour_pct": -0.17,
-   "mois_pct": -16.62,
-   "volume": 4.31856118,
+   "jour_pct": -0.13,
+   "mois_pct": -16.59,
+   "volume": 4.34412552,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "Oil prices, foreign investors' trading activity may drive markets this week - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTUFqd1ZXZF80bXZOdDJZRl9URUNpcmdzcDQxMnJUN0cySFhqN0JaMjhqRzdvR3N6NlZBenFta1YxVUtDOE1YNDJLaWlJRDNLX3ItYUIxX2xNcGZPZnctVmlJMzNWSzNUN3lWeEJHaFRPZ1J2OHItNkVZbEJnUVpiZTk3MUJScU9ocVFOekplekZyQXpER1g2bTFFYzhRNjhzMHFBVXhNY3R1NEJJOXlPUXpfRmdkeWJvNmJjUHlsT0xnUExLbGNWTG9LeUpxRDBtbFFsMDRMb9IB3AFBVV95cUxORzB5VEM3WVNYSjFuWnRvV0M3cTR5akVDQnkwRUtWTi05eWlVQmxnT0FvenEtdU1FUlBycjRSV2lyRG50SThxVE55elFzSlBoaFFVTTRnMWNUd2N6ZENOYXFFbERFWWZ5R3Z4UzRFMEt0R3hwMlBoMjllVVpHVTE3aUpOOUt5a29hVmRseGpQdEVyV3lFZS0wTk0zQ2RyTlJyaXJlTU9aaHJnZy02WXdFTUdHVXNwLUREa1R2QTB5Yi1UUDBxZUV2Um1hRTEyUlNoYjgzSUVjNnpDZWV4?oc=5",
+   "date": "Sun, 27 Dec 2026 05:39:15 GMT",
+   "vu_le": "2026-12-27T05:50:55.057295+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Futures Outtrade Spot 11 to 1 on Binance, the Widest Gap in 14 Months - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQamQzSWZCMHFGRjhSWmhhNnJuMmJ3cnVzR1JvTTNJbDhOcjV5ZjdOVU95bWlTSU8xUE9lMjk5RFVmZ19DUlJqdmI1eGZhN2hiMTNGdnR3WURFZ2dyWHVlZWhGT09fUFo0T3A1bVJLbUZfOWd2eWRHM3BLTXVmT0tvS0hINWdUUnR2ZUhHbjhPLXZrRldwbVpjaGVjSHNGVWJhMzk3VXRlMGJ0NjVBNlhncm00S053eTNCOS01MWM4OEctcjNmM0xtMGlreW83U2c?oc=5",
+   "date": "Sun, 27 Dec 2026 05:41:00 GMT",
+   "vu_le": "2026-12-27T05:50:55.057295+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnNJSVU5SFJzeFJlOHZQX0hyR2wtUEJsQVA0NEtkN3M2NnZfWlpQSE8zclRDYmxvQmgwM1dxbzFkLUZzVU1KbFVraVVoWmVBNGo0SkMyZjUwMU4xQ2ZlY19XWk1RTkdCS1NfM2F3bmxZUHZLSEFNWmVHNkt4QVJuempzdG85dVp6Z3hnMHFtdFY1RWk0eURV?oc=5",
@@ -6411,20 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQzR2LVNKWDVVaWJZSm5TOVFtbWFWemlCSG54ZkRGTk1rbFF4Z3lKaEg0a0EtZFhXbElVUFV2Z2NMUXlnMm03YVBSSVk4MWtORkk3X1hZUmprcGZ5R1BHeUxXeURtTjB6Y2hWMC1wZWh3Z0FGdExaVTIwQzkzSFM3WTFDeW51RWx1MElnNE0zbXNzdFFHbTVnN2M1eVU0bjhUbVZiT0VaZ19JNjBKbGNwWkhn?oc=5",
    "date": "Sat, 26 Dec 2026 13:07:10 GMT",
    "vu_le": "2026-12-26T13:20:37.849704+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "The Melancholy of Semiconductor Equipment Stocks｜池田伸太郎 - note",
-   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kWF9FZkJNQ0diZ2FOQTlVdTJqNFpRdWczZnFOanVyWl82MXZ1aFB1cXBHM3N6NFQyLTl2LTZqc09wRTBfN3BMaWJYZlNwRDJGT0gxZG1vcHRiQQ?oc=5",
-   "date": "Sat, 26 Dec 2026 12:09:16 GMT",
-   "vu_le": "2026-12-26T13:20:37.849704+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Unusual Whales reports Anthropic stock up 10.2%; TheZvi isn’t buying a tidy explanation - Digg",
-   "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9KVWswYTZTN3pON1Vmd0c3WkJnZHVMRURPX2ZVT3ZJUWZtdGcxSWFjUmJ0cFpGUDROSm9SdFVWMjJvUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 20:44:24 GMT",
-   "vu_le": "2026-12-26T13:10:39.167161+00:00"
   }
  ],
  "erreurs": []
