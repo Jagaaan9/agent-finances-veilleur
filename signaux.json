@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T21:40:40.289105+00:00",
+ "mis_a_jour": "2026-12-27T21:50:56.026561+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46292.04,
+   "prix": 46368.31,
    "devise": "EUR",
-   "jour_pct": 0.45,
-   "mois_pct": -16.1,
-   "volume": 78.24721099,
-   "volume_relatif": 0.49,
+   "jour_pct": 0.62,
+   "mois_pct": -15.97,
+   "volume": 79.93589256,
+   "volume_relatif": 0.5,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - AOL.co.uk",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczdPeWFJSHRWRko3LXd5Tm1TN3hGeTFNN2ZyV0x4dHFpUjIydk1vRHdfbDFkVko3enF1dy1la0ZMVjhsQ1BvbG80TC1PNkN0a2xOakxwSm5rNnBsUFQwMzlGQzZsaDJZaWZrTjJHNVd3cmpCdHZhZTBjRjRJX211YUM2SGVvNU0?oc=5",
+   "date": "Sun, 27 Dec 2026 02:20:00 GMT",
+   "vu_le": "2026-12-27T21:50:56.026561+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Renaissance 华兴资本 - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaZTVydlJkLWxvQk82bUo4eTcwQ3dkeTRsaWlZN0hoY2E2alhIOHMwOURrLWFmNG00bDNwOF91bE1fUWl0TGtITlBfTmVyZw?oc=5",
+   "date": "Sun, 27 Dec 2026 21:04:43 GMT",
+   "vu_le": "2026-12-27T21:50:56.026561+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "FACT-CHECK: Michelle Alozie Not Buying Rivers United for ₦530 Million – Club Is Government-Owned - Howl.link",
+   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB1RUs3S2hwZmREcHUwdGVubl9nVDBLdEoxNV80TmFNMFNnX2NDRWFCNm91bnRCSHJoMFRj?oc=5",
+   "date": "Sun, 27 Dec 2026 21:37:02 GMT",
+   "vu_le": "2026-12-27T21:50:56.026561+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Trade Setup For Dec 28: Bulls On Back Foot As Nifty Faces Heat Below 25,400; Check Key Levels - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc3FTWktzU0gwaVctRXNYWVVmdThpUE1FMFVRTXB6ZXNwMXVFS0d5Q1BPdW5sRXVoWlJvcF9Ca1MyVXo5eGpJVm10TTRJcDJ6aUFNX1A2VlRUZi1PUV9xdE0wMTloTHJtS0xvVzZVYjZSQXhwc3F3NmJ6QWxGbXhmeHRvdTF2X1JBMWlfQVpzb0RXOVQwZE9lVEdWbnZCX2ZTOG1TcGpJWkZ4YUZMTjlpV040SThrRVNWYXJTaG9aRTZmaHNGSjBNMS1vRFZVbGZt0gHYAUFVX3lxTFBYV2tfRHNKRHF2T04ybmI2b2tudDJYLU52SXRQTXZtWkxQTW9pN1I4N2Z6S0tTeE90YzF5c25WeDVXLV81VElNQjVsNlJHb3JkN1dOekloVE1pWFdCUkEzTU5odml0Y2ZoMUh4QllSNHk2RFQ0ODRQS01KMkViUnRlZkJGbTZySVg3ZXdZbVNxcVhXQndKX2tiZk0tVUc1clRHZVJ2dmptLWk4dUVWcnhDc3MwbVRHdms4SXNCa0RfMzg3VDRKaHU4Tzd6UmRiSUMyUmpiUUxydw?oc=5",
+   "date": "Sun, 27 Dec 2026 17:53:27 GMT",
+   "vu_le": "2026-12-27T21:50:56.026561+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Understand the Asset Before You Buy Crypto - Western Queens Gazette",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWWVEWDJPcmNmWllxTktUTWJCTDhhT0xyM1JuVzBsOFZSZEZ2dm1mT3ZEOXJuVDNFQ0JBRVd0SDRmTVFEVmZXdlVua3RXbjNUbmlITkJCMWVEYmhaazdMakVoSEdrR0l3Z1l1RmdjYmdEUEUtSEFlc3d2V1NSanJxS1htbw?oc=5",
+   "date": "Sun, 27 Dec 2026 21:46:30 GMT",
+   "vu_le": "2026-12-27T21:50:56.026561+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Beijing's \"No rare earth's for you!\" option hangs over Trump's AI chip decision - investingLive",
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnFsdGtkTE1BTWxMVTFJdEhjb2R0T0xzZGdyTVRZTk9QYmFMR0kzYjdZVkczZlUyalROUzd2UDJXaHhsZm82U1p1TDlKY3hqMGZiSm1XVEZOeGFtSDNyMHVOTTJNQ3Y3UDNJTGZHRXR0OUpGekgxcHNDN1RHdkVhazYtUmU4bFR3TXluXzE4bmozcTRUUlBKUTdDc2N6NjUzdUQwOFd0andEcmFjVVdyUnlCckNTZw?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeVVlV3dXTm5LektJWVNqVEE1MkRaaGdRcG53aG9IbGgxd084S3Z3ZHpQM0ZPTGw2WW81RGktRFlPdnc5RUd3ZTdXdTJGSXJhTW8xUTRic01vNUNyc0hBei12NU13bGNfUUQ5cHljZ0pETnhleVJiYkN0VWltcjNCaURrU21rWFlfY2xlRFF1bzBObEZIWXNjOVNQdy10TUxUSEF0Y0lobmV0SjBLR3hZNm5nN3N0T2hueHRZY2Q0SjZyazZtVF9uVtIBzgFBVV95cUxNQVZsRHRpWTd5OGVGTHFINEo5d2VlWWh5WF9lMDVFTFF4TXMzTl9kempuUnl6dTA1bUlqUy0tZXh0S2t2aTJraHU5WDNHUHdHX1JZMVdqN2pVeVBUeENEUmRqTTlZcnJSSm1FVE1mQ2RWWmVKNTJiX2o4Vm9RNGFlWnBnaDlRV1BjV1F4TTh2dlhVSi1WM0tramc0bDgwUW1rbDVvWWczeWJyeHM2aXZ1NHBPOWsyTV9DLW5Hb0FYM2N2OEg2ZDBJcmNuSHdQQQ?oc=5",
    "date": "Sun, 27 Dec 2026 06:09:13 GMT",
    "vu_le": "2026-12-27T06:40:38.129977+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc084bFRBWmptd04wNjdjZHp6RFNWZ19IUENEUGt2cDhfaWNpVkhzQW9fMHBhaTFuSnkxR0M1eVVUOUVoM3RvSkhOYUd2ZGp3cTl6NnBDRG1HanhqVnA2VG1ncDEtR01oZkZ4a3RwVXRnaFlQNDVJVS1SYnFhWVFlZDE1dU42VnFBTmx3Nk5xdVA5N2M2?oc=5",
-   "date": "Sun, 27 Dec 2026 04:12:00 GMT",
-   "vu_le": "2026-12-27T06:40:38.129977+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 27, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTG5lZ01zZUozeVF5S2lvX3BfUjlrVE1TT1dIdm5LMHR6MjR6UzgwOHB0UzFuMGl6QkZIU3kyMzJpY1FDcUo0dERLQVFMRU9nS3RJbThmd2tGNVlEUzlYYk92eE1XMkdpRUFnTjk2WmpVeC1UTVI4TENFMlB4S1p0WXdXMnZLaHphWHNKN0dmOVNTbFF5cVJLSl9OdTYyY1FCbkktcFNjOVpLMnNycFdF?oc=5",
-   "date": "Sun, 27 Dec 2026 06:03:14 GMT",
-   "vu_le": "2026-12-27T06:40:38.129977+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Hackers exploit Coinbase platform bug to steal 'small amount' of corporate cash, exchange says - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdFdsblVsbXBVenpEVEZVbDhaN2FTODJSUUZKUlRmOXo4eW1RQngzTl8tNHF1XzZZQUN4Z3lyeHNOUXdpLVZILURjQ3RRcWE1OUxlSEVmWm5NRFhUTFFrNmlhcmNCeTVGYmZiYXBXbElOczUzMk81bklDUTVIVGk1cUxCVzJMSldqX0VXd1pQakEyRWhvSnBxS2o1N0ktRDVOa2VYcg?oc=5",
-   "date": "Sun, 27 Dec 2026 04:15:00 GMT",
-   "vu_le": "2026-12-27T06:40:38.129977+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Chinese firms block Anthropic from using their work amid global outcry over book destruction, AI ‘double standard’ - Global Times",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjRU1Wd0JFdGVOWnZidlNwNk9MVm5ZdG9ZMHBmRWI5Q1lOZnZyOXUxbjhIb2prRUNGUG9Cb2NhdlgzNklOaUJ4VVpLYXU3djFTTERQaTlFeGluVlA4d3NkYVNn?oc=5",
-   "date": "Sun, 27 Dec 2026 04:42:00 GMT",
-   "vu_le": "2026-12-27T06:20:39.155259+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CNA938 Rewind - Stock take today: Wall Street rally faces Fed decision and Big Tech earnings test - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcHNxQ2FDVWQyR044eGRqTVNFZFROSGo5V3dHSjgwNzZCQTFDTElMZTZNYV9kMXFSVDU5REI3Ujd0LUUtelNnYzVfX0htTXZkSG1PbjBLQlFqVVBwbGpvdTNlVUR1VlBiWVloRVE5T0poVVZjWVJlVkN3R0dxY044RHIyTWxGdG5iZTUxa0hUODhtY0oyX3BVLUVqblFnMThlS0Viek1hV29mdnlYMDlsb3BkYkswbmtwNUNtc2FtY19UUzJHazlWZjc1VkE1aTYtSjV2a0JNWnBlVzgydnBVVm9jaw?oc=5",
-   "date": "Sat, 26 Dec 2026 18:59:58 GMT",
-   "vu_le": "2026-12-27T06:20:39.155259+00:00"
   }
  ],
  "erreurs": []

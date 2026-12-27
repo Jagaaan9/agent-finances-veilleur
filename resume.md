@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46292.04 EUR, jour 0.45 %, mois -16.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46368.31 EUR, jour 0.62 %, mois -15.97 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - AOL.co.uk
+- [Chine et Asie] China Renaissance 华兴资本 - yespress.io
+- [Rachats et fusions] FACT-CHECK: Michelle Alozie Not Buying Rivers United for ₦530 Million – Club Is Government-Owned - Howl.link
+- [Pays émergents] Trade Setup For Dec 28: Bulls On Back Foot As Nifty Faces Heat Below 25,400; Check Key Levels - NDTV Profit
+- [Crypto] Understand the Asset Before You Buy Crypto - Western Queens Gazette
 - [Intelligence artificielle] Beijing's "No rare earth's for you!" option hangs over Trump's AI chip decision - investingLive
 - [Banques centrales et taux] Cinq événements qui pourraient faire bouger Bitcoin, l’or et les actions lors de la dernière semaine de 2026 - BeInCrypto
 - [Crypto] Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever - The Block
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Quel est le meilleur segment de l’IA où investir en 2027 : les puces, le cloud computing, les modèles d’IA ou les applications d’IA ? - WEEX
 - [Banques centrales et taux] Les cours de l'or ont continué de baisser aujourd'hui, le 28 décembre 2026, la Fed limitant leur potentiel de hausse, ce qui laisse penser que le précieux métal va augmenter. - Vietnam.vn
 - [Intelligence artificielle] SK Hynix launches next-gen chip mass production - Taipei Times
-- [Crypto] XRP price at Dec 27, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Narrative of the Year 2026: The Crypto Ideas That Grabbed Investors and Markets - Bitcoin News
-- [Crypto] SOL price on Dec 27, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Stock markets rally for 2nd day on foreign fund inflows, moderate crude oil prices - DD News
-- [Marchés mondiaux] Not the US, Korea or Taiwan: Bulgaria's SOFIX surges 95% to become the world's best-performing stock index - Livemint
