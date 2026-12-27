@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T10:10:41.106626+00:00",
+ "mis_a_jour": "2026-12-27T10:20:40.167252+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46392.28,
+   "prix": 46519,
    "devise": "EUR",
-   "jour_pct": 0.67,
-   "mois_pct": -15.92,
-   "volume": 15.7042943,
+   "jour_pct": 0.94,
+   "mois_pct": -15.69,
+   "volume": 16.00586373,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "China threatens retaliation as Trump says he will sign AI chip bill - Jefferson City News Tribune",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzg5V2t4Q01HUko4amhhc3plUHh6Q29nNnlSNDBhNlk5a3lPWkRqekdra1VpQm9DQzlicVBBcHlwMU13QU5Yck85VWNrVzByaVpGUmllZUFINDFHUDZXN21xVW10RXVlWnMyd2tlcUJURHlZUmk1Ym56dUM0dlRMcEhEdnhKX0ludTRZSWJjZmpZblNDS3pCbWI3cw?oc=5",
+   "date": "Sun, 27 Dec 2026 10:00:00 GMT",
+   "vu_le": "2026-12-27T10:20:40.167252+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Real REMAX Group (Nasdaq:REAX) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkpTbFlFRUJVZkt2UHJvZjdQTWh2Z2IxSHVjSFNjNERNTHZYMEx2REp2RHZQNkpUaU1maUNRQ3V2MElJTmc0Nm5XejVwYmpsRVBHZ2xTSHk2aF9nQS00ZGxvTUpMMjFGRHJWZ2dHcTMtN2M0REt4Tl84bFVMclVEWVEyTklXRWlBMWZXWFdwZFJJSzlCV1psVV9Qb0xUTkhU?oc=5",
+   "date": "Sun, 27 Dec 2026 07:28:32 GMT",
+   "vu_le": "2026-12-27T10:20:40.167252+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "'Exactly What Satoshi Designed': Scaramucci Explains Bitcoin's Built-In Shock Absorber - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeDlNWjZYWGtNano5bUMzMnZoWW5XUGNRVUJsOUhSdXRsSEdhNm1oMkZ3eGtYaXczMmlvQlBSdkczRGthLVBrRVlzOHJGTTREa2pxdldfdUZudUt6dUwydUZVZmxta3U4WGZ5T3BKSWt4aThaZzBtLW0zX2JGb1hKelFGOGZIVUxQZ1R5Q3UxdFE3S2QwWXItTDJXakl5Z19HOTFtR2lMUVdlX2xtVWlQb2pqa3VmTms1dTBPSHBvbkZBZnJxNHdfNVFkaXpYekZnRGJ3WUx3Smk?oc=5",
+   "date": "Sun, 27 Dec 2026 08:55:19 GMT",
+   "vu_le": "2026-12-27T10:20:40.167252+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Immobilier en Île-de-France : 26 % des ménages vivent dans des logements trop grands - Le Revenu",
    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaE11Qm9iTHFWSDNHeS1JVlYzcUZoTGY1MFZ2ZkhzTXdERjF2NnFBbDRuOGxVODVrb3o2UGtkMjM0X2dteXJvVjh6NGlkaUFTV2VQd2pFSFNoUTk2S1ZlQ0ZBR2dYSjVBdHBKcU5BZEtKUXhZVk9PZWQzVWdlWWJiMG90dFRsWVA3TkY4YjZDNTJfQzBPUEo4dVlkX1VYV3NXeUtSZ043RTNDNXFRaVdWMC1KWS05dTZ3bEFMTi1oSXhyX19yLTlJT3hUaWw5UUZ5bTd6SklEWEc2dkdpeFo4?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0hiQ3F2QWpMQ0tlVXVzcUNiSzY5YjZNXzJvaWpEazNqM1BteVZGRllZNnBWT3hXR2xpOHcwVkdfcDJVSmhlUWtndFp4MkhOU3czVy1kM0NQLXZaa1JrT1NJM3pmMld6X3A2NWtCRGV3ellmX0tVUDhIT2lVZ1BYMWpIOEY5ZDBzSVAyaWV5cHIydU5udzBiVQ?oc=5",
    "date": "Sat, 26 Dec 2026 16:33:00 GMT",
    "vu_le": "2026-12-26T16:50:38.989459+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTTNfT2Q2V2NRWmdrUFk5Z1owOFp1bW1XYldjOUpjM0FIMUN6NUJ5bUh0UzN4eGotVEkzV2lacXFjMWY5Qm8zeEp3QW1zQkpaYk8wdUZHS0dpYmtGM05FRTdxSTJtU2VCY3BfRHozYjdPWWVYeGRVWU03NGFMRjY0T2hfdUFEdWpqNDM4WXQ0R1hBRnF4NndxcHh2OFNUMm1qbGxDa2dad2U1Sk0wUVJZUTY3TFNtUnJuU3NmelpFdkJsb3B4Y3dfYQ?oc=5",
-   "date": "Sat, 26 Dec 2026 16:38:06 GMT",
-   "vu_le": "2026-12-26T16:40:40.748520+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "S&P 500 posts best four-day rally since April 2025 - The Edge Malaysia",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55a0hieDQ0bzNqQ1YwSUdDUTJOcFByWlg5N3dyaDNpMmE1aXpLcGpTaFZ0NEVwSE9GRjNjZEx5ZU9kUkcwY1lOVHdoSlF5Z3JE?oc=5",
-   "date": "Sat, 26 Dec 2026 00:05:48 GMT",
-   "vu_le": "2026-12-26T16:40:40.748520+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le rendement du Trésor à 10 ans franchit les 5%, en passe d'afficher sa plus forte hausse annuelle depuis 2022 - CEO Economy",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVXJ6R1VCT2dvLWt5OVM4UFZBTnZaSGVfZXdWcFc2WVctbFJ3N3hEUEdMcllKMGFLQXo0Z0d4dy1IbmNQLUVpSlNiTUlqYWxPMGZEWnVNVVVGRFdid2szQUpNYzNtYmVpZTRsMXhHSkIwOUVwclB2RzJaUUwxeDFDbE1VZFZGMnhfdXBZQks4cUFtdnhTLUVDaFlsVnVodDlJcHVXRmtR?oc=5",
-   "date": "Sat, 26 Dec 2026 04:21:54 GMT",
-   "vu_le": "2026-12-26T16:40:40.748520+00:00"
   }
  ],
  "erreurs": []
