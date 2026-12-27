@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46534.23 EUR, jour 0.98 %, mois -15.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46667.37 EUR, jour 1.27 %, mois -15.42 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - WEEX
+- [Anthropic (FR)] Action Anthropic 157 $ : vaut plus que Meta avec 15 % des ventes - FinanceFeeds
+- [Pays émergents] The Asian equity investor's New Year's resolution? Cut concentration risk - Awani International
+- [Défense, énergie, matières premières] Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - The Globe and Mail
 - [Anthropic] The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027 - The Motley Fool
 - [Marchés mondiaux] Ahead of Market: 10 things that will decide D-Street action on Monday - The Economic Times
 - [Intelligence artificielle] U.S. Senate rushes through AI chip export restrictions in wake of Nvidia scandal - Mashable
@@ -451,8 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 27, 2026 at 2am EST Crypto Prediction Market - Robinhood
 - [Crypto] Bittensor’s TAO Ignites On Supply Cuts And Musk’s AI Shoutout — Is A 200% Rally Against Bitcoin Next? - Yahoo Finance
 - [Anthropic (FR)] L'autorité américaine de surveillance des marchés boursiers a demandé à Anthropic d'inclure le terme préféré de Trump, « superintelligence », dans ses documents boursiers - Business AM
-- [Intelligence artificielle] SK Hynix starts making next-generation AI memory chips as Samsung closes in - The Business Times
-- [Pays émergents] Rs 13,805 crore selloff in 4 days, 1.1 lakh short contracts: Why FIIs are turning bearish on India again - The Economic Times
-- [Pays émergents] Oil prices, foreign investors' trading activity may drive markets this week - Business Standard
-- [Crypto] Bitcoin Futures Outtrade Spot 11 to 1 on Binance, the Widest Gap in 14 Months - TradingView
-- [Chine et Asie] Tesla Stock And 2 China Exposed Sha
+- [Intelligence artificielle] SK Hynix starts making next-generation AI memory chips as Samsung closes i

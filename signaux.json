@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T11:40:39.432386+00:00",
+ "mis_a_jour": "2026-12-27T11:50:39.888662+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46534.23,
+   "prix": 46667.37,
    "devise": "EUR",
-   "jour_pct": 0.98,
-   "mois_pct": -15.67,
-   "volume": 17.41179309,
+   "jour_pct": 1.27,
+   "mois_pct": -15.42,
+   "volume": 17.60411053,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,34 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaUJGVklGOF8tYWZXbHIyS3dSTk9JakRSODJIUTdMR0V1V0dhc0V5R0dBR2tnMGY4cG40TTMtTFhWWk42aXE5VVZ5dzhUODlZTy1IUFVMekVMUklEVW9WWnNXaGJDcE11NTQzNHk4UnJfREY0Q0YwZ3RlUVpmRVRWSHJWOU1jbGhhVW80N2t5WWtZVVpyajJPY3YzclZrOW55WGh4ZnVzMVBEMC1WalJyeHVXazhJaDgzdEhCNlY0SmlfRUE3b2FwVkFR?oc=5",
+   "date": "Sat, 26 Dec 2026 12:37:00 GMT",
+   "vu_le": "2026-12-27T11:50:39.888662+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Action Anthropic 157 $ : vaut plus que Meta avec 15 % des ventes - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYSVpDeVhrd0ZPT3lxSV8wbER4YkpwY1hCV2dKSUlSVWpDQ0Q5MEd1TG9VdU1MWnpVaG1zelNoeFYyWXFuXzk4SC1IdUo0VHBqVThsOURhREhtQmpOT05leU4xWjBFbFhjSjY4VkpuNGJnXzFTLVRj?oc=5",
+   "date": "Sun, 27 Dec 2026 11:45:50 GMT",
+   "vu_le": "2026-12-27T11:50:39.888662+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "The Asian equity investor's New Year's resolution? Cut concentration risk - Awani International",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaUw0dHIwNXJGY1NCZ0g5ZW11ck5ObXJfSmdaZ3YyN2htakJQVnp0Z040X1d5d0RHa2NIRnNaTGdZODF1b09ONWhxdU9PQnplQjdoQkgwdUhOdDFJbnhEeDlTOU9vaHhEM2FWYWJUZEFBcjVvaHpuc24wQ25KZTY4a2xzZU1ORTlNYmhzV3djamVqbzNzbmZ3NW5QMHRIam9IUHdyNUxWd0hKTWpzMjBfR3NuTUJsSjd6?oc=5",
+   "date": "Sun, 27 Dec 2026 11:40:20 GMT",
+   "vu_le": "2026-12-27T11:50:39.888662+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWUlNSnZ5RjBzZ0RVc3RGRTVMUmZjeURjRElWWHhKOUh0aFBJeDNZb2ZJNktHUWctaGRqTHA4XzVrM2hTVVZsaDQtY0NJWVhkVmVqLWRiZFN3Zndka09SMlV0U2daM1VyWlZqejB5dHZtalZjR09sVHlNQnJUNWhQTXdJZW1KQ0xBZFFYMmp3ZmlpZ0tma3BrdG9kV1JRZG5ReWhUVkFFdFdoTFBYVk5vNm5vTHVZOV9scWs2T0kzVWtUSENiM21zS1UwZTNuZUtOQmtuLTlSaTY5Um9hTXI3MnB0WENNdw?oc=5",
+   "date": "Sun, 27 Dec 2026 11:33:18 GMT",
+   "vu_le": "2026-12-27T11:50:39.888662+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027 - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOTJBZzYxMlFydnJJVXVTZml2bGFZNG9QYzZoQUtTUmwxaGlEYXlxQWRFeDBvbTB4TDMtVVppZ29tV0R2NWJZTEdQQTdzc1FPMlNoQVBuWEdaVWpSMjRqNW5lMElLXzdTMlJ4b2tLYlZfZUxLcGlwYVBXaUx0eHhjazVtQ2pKOWtSaUxfQzRtLTFGOW5haU1VUFV1VDBGVHFSclpTalgxWjJ1VUJPZkNSdFR1RGtVd29SaF9XQXVYR2c4ZUQ4Mi1LSFM0N3B0RTh2QkwwWVJTRzV3S01KRVMxRTNpWnc1aHlH?oc=5",
    "date": "Sun, 27 Dec 2026 06:20:02 GMT",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZFJzZUZNZjhzcWtlMHdxQlVqUUZQMjktMWJwMlVUMnduVVM5LWNncVl2S01WbGVJMUExZFV3X01LVmVMSG9HVExJWVV0b2NFZXBPSk5IX1U2eTQ2NGxoSV9VUzVRSWVSTWpyOTFNOFUzWWg4eC1KRHlZMjV5Q09lZV9vZV9meWJ1LXlJZUw1bFdmSG1p?oc=5",
    "date": "Sat, 26 Dec 2026 17:35:02 GMT",
    "vu_le": "2026-12-26T17:50:41.096640+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Japan to Boost Defense Budget to ¥12.7T - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYUs3aXFGSHhTTVdMVlJWT1l1d0xzYVBrLUtvZEVlcWl2X0lrUHVxVm4tbFlTMEE2WldBY0ZvU2Zybm9RTE1sNVp1NGxITDZaM1ltcTVPSEFBTWpKeTFsTnVzMjRnSmhTdGpaZ05LYk9Pel9FT1c3MnUwcFBkZ2U0SzQtdFBPWnk3ZkVNUWZEMnVHUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 17:38:00 GMT",
-   "vu_le": "2026-12-26T17:50:41.096640+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "EU’s MiCA register sends investors to 86 dead crypto white paper links - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUUFPbUVZcFVMWFAzQWVINlJrbXJIN1VnNEMwR1NSSmd0N0xuUnZiMzNUX1k3X1EzaXRUWXFiYmM2MDFvbWRidTV3TS1MZ2tRV2hVRnJlelI5SUE1WWJpMzRhQ2NERFVCQ0VNMlgwQnJyQ0cxdDMtdGg3R202YTJiTWlpVV96cy1PMnFucmItSDY5VWNuamNYLUgwcFcydw?oc=5",
-   "date": "Sat, 26 Dec 2026 16:15:02 GMT",
-   "vu_le": "2026-12-26T17:50:41.096640+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU29SVllsUXhPYlVoMmY2MnZuMXF3SXBlXzdfb08wcVUxMWF1cVRlX2pkUHkzempuOWplUEZfaFpXM3pDaXR1QXRSVkJBT2lnWG1FQTQtc05zY3dCVFdZc1hyY0pyazY5OW1qV3V0ckFFSVR0cVlxQ1BuSUVlQUYyQXIwSWZ3WVRWWTl6a2ZDZ2ZKRU91THFxRFdQWXp2N2V2ZURmTVAxcHBhMGpMQlpzcHhneVVRdU5h?oc=5",
-   "date": "Sat, 26 Dec 2026 17:30:00 GMT",
-   "vu_le": "2026-12-26T17:40:52.956555+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue? - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYUVBd3FFMW5FZHlzVjFWZWNiY3ZYUWNXbGNoZEdSMW1qY2xPZk9EWVVNaER6blhpOVFUS1JoS2IxQWFsNFlLUFduWk1iYVAwMHIwQWVqV1E1MnZlVmVMRzhPRWg4VUhmRWdtZDNDZmNfWmpvT18zY0dXMnNmMkRxTDUyX1hoUk15SktXb1B4LUdEZFlUa0Z1QnJrbjR2aWRPWGstVnJNMEZCOGxGRW1RWWYzUkdZdEptODY5U1c3OE1sc2dWUS1zZHZXdGt4Q2p6VEd3?oc=5",
-   "date": "Sat, 26 Dec 2026 17:30:05 GMT",
-   "vu_le": "2026-12-26T17:40:52.956555+00:00"
   }
  ],
  "erreurs": []
