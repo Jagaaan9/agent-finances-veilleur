@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T20:02:40.204389+00:00",
+ "mis_a_jour": "2026-12-27T20:10:38.380908+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46775.7,
+   "prix": 46778.79,
    "devise": "EUR",
-   "jour_pct": 1.5,
-   "mois_pct": -15.23,
-   "volume": 71.2401007,
+   "jour_pct": 1.51,
+   "mois_pct": -15.22,
+   "volume": 71.27838342,
    "volume_relatif": 0.44,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "Venice Token: Why This Crypto Surged 2,215% in 2026 as Bitcoin Slumped - Grayscale Bitcoin Mini Trust (BT - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOczFkOVNVVkxTWjBvVzM0cVlOUlFSUU51c2tNM0FfVFRndlFfNkEtWW94ckthVnhZc0hiNVY2Y1RmTVEwdVJXNGdPNmtjQmk1RFBnWFlLU21lQW9iMWhyMFFLVVBCOG13SUJuNElqZFZWSklrNWJCSmlRMnFMbUZZbjJzV3JISENqZTFRRVRoZGVHTFUxX1p3RlJRNzBTaXR5X0kzWjBRSDlTMG1JT0UydW1JYTY?oc=5",
+   "date": "Sun, 27 Dec 2026 18:00:05 GMT",
+   "vu_le": "2026-12-27T20:10:38.380908+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "AMD Stock $481: Even the Lowest Analyst Target Is Higher - FinanceFeeds",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTXVyM1pxR2hBYUNfUktVTmRudjdLM3FrLTl0N0Ryc09JUm1VWHNuWHFiWlFlM2FBbTExTlRLNFR0ZVk5SE5sWVhMeVVCUmpVX0dQeW14Ql96dnRLTzBrZWdXY1ZibVZmd2RXYktNOWd1NzFxQkNicGtGZHZxNVRyQWJkUWkxaVlWX081LXFrd0lRc0U4ZExEVG02Y3BvaUE?oc=5",
@@ -6418,13 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX2lHa1AyS2RfQ0ZCSG1QNGlJRDVrNEIteXNFSTF1TGR0cXltRUNxV21LWmNQbXNUdUIzMV94SFZfYUwwQzlqUzVHMmJLeUt1Z09xX1BqZDFLakVKTUZSZWVFdWlSTjI4MGVGOFNleTRjX1hMYndtaWd2WWxEOHdaWTdNeGpSeFowS3A5NmpRenI0UUNnVFNXU2VGZ190WWJvei1kZ0FidHN1UGZ3UXROMXV5TGtBZFlXejZaby10MEMyUzZ0U3dXTVVvbDRGN2RqWHE4ZW80cEM4Z9IB4gFBVV95cUxPck5NSmcyLTlmV1JMb29OOFlYTGh0RWJ3cVNCeHoyaDFxM09kN1RSODQtNTljZGJlelMwM0RHSTE1R0N1cDdodzUwaFI5cmZSWFNMN0k3aDlnNlpMbVBCYS1yYlFwSGVuZ0U5TWxydG1iOXFJNjBPcVdSYXRWRTJ2UnFvcWUyOUZLdl9nVWdLVTNsazluQXR2dmhuUVJvemtTcldGYm52eGlJN2dXTUhjYVBCNU8wOV80ZS0ycWZqRTJja0xtbXMzNHpCNXVnZk85OGtjUFNYRVhfYWVYUFRyVGhR?oc=5",
    "date": "Sun, 27 Dec 2026 05:09:24 GMT",
    "vu_le": "2026-12-27T05:20:38.017939+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "SpaceX CFO Questions Anthropic’s Data Center Ambitions Ahead Of IPO – Says There’s No ‘Magic Wand’ For Compute - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ0s5V0N1dS1qR2hOV0NpZXlzaFUwTFRGYjAyQ1ZVaEw5em1ELU1Ud0hnWWJ1VG94M2RJOUNiblFhbXZJREhUZ1JHcDNnTjFOU2JnNUVqN1Iwajczd21Kd1o4OThoM1pNaUFvVnVtbUtLWVNRTTdTdGpKUTZ2NmNUbmhQSVNlZWhiOHBhYTdLelV5WktsMEtWN3U1dFNPQVVPMlZ5VElfZ2k4YVBQZnNuTnM3Yl8xeTRFSWVhOXBmZmliSGRVQ1JhRWtNZEtsSnBROVpPNGh3?oc=5",
-   "date": "Sat, 26 Dec 2026 15:00:45 GMT",
-   "vu_le": "2026-12-27T05:10:51.893271+00:00"
   }
  ],
  "erreurs": []

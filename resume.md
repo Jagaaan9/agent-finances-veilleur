@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46775.7 EUR, jour 1.5 %, mois -15.23 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46778.79 EUR, jour 1.51 %, mois -15.22 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] Venice Token: Why This Crypto Surged 2,215% in 2026 as Bitcoin Slumped - Grayscale Bitcoin Mini Trust (BT - Benzinga
 - [Marchés mondiaux] AMD Stock $481: Even the Lowest Analyst Target Is Higher - FinanceFeeds
 - [Résultats d'entreprises] Sandisk Q4 FY2026 Earnings Preview: $8B Revenue, 80% Margins, and a Raised Bar - TradingKey
 - [Anthropic (FR)] L’accord de 120,5 milliards de dollars qui lie SpaceX et Anthropic, et ce qu’il pourrait signifier pour les deux actions d’ici à la fin de 2027 - WEEX
@@ -457,4 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Introductions en bourse] Jio IPO Live Tracker – Subscription & Latest Updates - Multibagg AI
 - [Introductions en bourse] Four IPOs to Hit the Market Next Week, While Nine Companies Prepare to Make Their Stock Market Debut - www.thehawk.in
 - [Introductions en bourse] Bank Jakarta Strengthens IPO Plans Aiming For 2027 Debut - rancakmedia.com
-- [Résultats d'entreprises] Earnings Guidance Might Change The Case For Investing In Nucor Stock (NUE) - Simply Wall St
