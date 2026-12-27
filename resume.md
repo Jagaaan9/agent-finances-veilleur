@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46658.31 EUR, jour 1.25 %, mois -15.44 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46698.24 EUR, jour 1.33 %, mois -15.37 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
+- [Pays émergents] Invest long term in equities; let specialists do the job: Anand Rathi - Business Standard
+- [Défense, énergie, matières premières] Lockheed Martin Stock Leads Defense Picks As Geopolitical Risk Returns - Yahoo Finance
 - [Banques centrales et taux] Pourquoi l’or baisse-t-il de 16 % en 2026 ? Hausses des taux de la Fed et dollar fort - FinanceFeeds
 - [Intelligence artificielle] Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip. - The Motley Fool
 - [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 27, 2026 at 9am EST Crypto Prediction Market - Robinhood
 - [Crypto] Bitcoin near $49,000 draws late-2022 comparison from analyst Chris Burniske - PrimeXBT
 - [Crypto] XRP price at Dec 27, 2026 at 9am EST Crypto Prediction Market - Robinhood
-- [Anthropic] The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027 - Yahoo Finance
-- [Bourse de Paris et Europe] Comment les appellations d'origine protégée (AOP) sont visées par une loi américaine - Bourse Direct
-- [Chine et Asie] Hong Kong export data kicks off holiday-shortened week - China Labour Bulletin

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T17:40:41.355039+00:00",
+ "mis_a_jour": "2026-12-27T17:50:38.694932+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46658.31,
+   "prix": 46698.24,
    "devise": "EUR",
-   "jour_pct": 1.25,
-   "mois_pct": -15.44,
-   "volume": 49.24281222,
+   "jour_pct": 1.33,
+   "mois_pct": -15.37,
+   "volume": 49.49776596,
    "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMlFUYnBsRFRRM1U5SkNVeDJMZlZnUGxvQUJYRUpSSFVxQVB3Y2plenUwVVZPaTI1bDJMSTE0Z0ZnVWhrRlZyMzhvYWhhQ2NydFFxZmtBb2ZjajBtU2sxY05iMmFLZnRZUWZBZmxkM2J4cEhnUWQ3dy1HSTFKTHh5UVdfSE92TXBMTXJWMXhPT3JLM0VLVmhhWi02WWJRaDhYVzR6QW51RWFGOExGQzNZUUFhMkxKV0ZWQVpoUnY0MFZwaXp6Vkt6V2hlM0d1NWZ2MmVnQ2tJUFBIUVJpQkJTYQ?oc=5",
+   "date": "Sun, 27 Dec 2026 16:43:35 GMT",
+   "vu_le": "2026-12-27T17:50:38.694932+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Invest long term in equities; let specialists do the job: Anand Rathi - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMmJteXZGX1FUQlFxdzBPcG9rdThTZWZiaktJVENaQ1pFN3I0dTB2TWFiOElpcEdSZEozSGRJd2U1OER5NEZoNEdRM0R0cWE0dW13UVExVVAxZ3BYd0RxZXdyTEQySWR1bWRnQVVoMHFESUo4VlAzanhNM0xrREhzOGRtcTdqSFJpWl9DeTU0OFhTU2N3QVVFLVl4T3JfRHRRcVRuUHYwU2V2WWRxblN6dmJOT3NlbXE1bC1tdjhRYU5VSk50bzhNaHpsSVdZaUJEcW9IbC1nb9IB3AFBVV95cUxOUEVCU2xKRVgtWURHYzJlNjJkRXNZV09lcTFBM2c3WEFYTkhRVUFWM2p1aEJ1Qk83YTJrY19SWVhydk9sN2xYd0wtVzlpZnA1MG5udnNRYzJ5S1hyR2dLd1V6SFRXckZucFpTWTA0S1B4UHJtV0U2NTBlWmwwNE02cFFKOGNvdmRobzdZTTA4UDdBNlZfTWwxbmZJT2hOSXFiNmM3QnYtOHJZb0FEcmUxSTJmZFVCZ21PVURob1dERTU0enZCX0FNQVpOR2hKV3Z3OTZ0S1dENFhjSnJv?oc=5",
+   "date": "Sun, 27 Dec 2026 17:35:16 GMT",
+   "vu_le": "2026-12-27T17:50:38.694932+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Lockheed Martin Stock Leads Defense Picks As Geopolitical Risk Returns - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOFd6VXo2TV9nVW1jSWF0UjVFSHdNb3p5YnhjRllnT3pMaC1KYjdUMzFfOTRmRnpraklXcWpQdjV4bmlSYXo3RVBONzhjdno1ZzY4UTZJS3owazliUkZBSTJfSUFHVHFNY29CMnRfOHpCSjlPRnA0VHhzT0poY1dwdzBzNTRScmJ1SENPb2pnbExmSHJiMVNTVXJycTl4N21CR1E?oc=5",
+   "date": "Sun, 27 Dec 2026 17:07:50 GMT",
+   "vu_le": "2026-12-27T17:50:38.694932+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Pourquoi l’or baisse-t-il de 16 % en 2026 ? Hausses des taux de la Fed et dollar fort - FinanceFeeds",
    "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aTmg3eFNxUUZOeG14NjdqNXlkZ0ZxNnh1Z3diQkFBN3RwQXRrLUx6Sk16Q3NDTVBBNWs2NlVkRUxIT1YxOHJvaU5jYlNHQ2tQc2lrU3RER2w3dEtFQWc5Tm1DZDkyUk1tb2hEVk85dw?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVzZGUUZrWnExNE1kN2ZfeWdaLVR2R09uNmZueDNWU29FUjMtUUJxakVJVlFmNGVSODdpdndNQUs5QTAtTmdCTFZIWlM2NTU1V0FzYkVGUVhfZ1R3Umw1cjdfTWZDdEZnRXlUWFlOVFNKRmpaSUNxUkRTQmFGdmVZWjNLSTMzOHNMY3U3T3lGUmIta2lKa3NBTVVUMm8tTFdNcE8xcw?oc=5",
    "date": "Sat, 26 Dec 2026 19:08:39 GMT",
    "vu_le": "2026-12-27T02:40:39.456204+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZUg0d3l3eFBTdExXdTYyVVBYMWxZQWZKTFlHYm5wd0w2OHVTOXRINWhNSHQyVjFKMk5RTk9XblJrMkJWTHlxQkpSRWZJS1VZZVYtZUNMM05uTkVYWTRKNHNLeVRiRVNyT0pVN0hJR3RfNGE2eUp5aFBOeEEweHRmQUV1UkExMDVwRWdRSHQzWjQzQkxud290Z3c0aGtwMGM?oc=5",
-   "date": "Sun, 27 Dec 2026 02:20:00 GMT",
-   "vu_le": "2026-12-27T02:30:40.832195+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China's Profit Growth Slows Sharply as AI Hardware Makers Double Earnings - Startup Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTThnbEwtM3NQRTBQMTA5cm9fTUZsMnM1N19ENlEyTkhSai1TbWZ6S2lPV3JMNjktMHpsTnVCZnNFa2xTNUNqXzVzb3VDVnp2VnlYQ0lrQzMwVE5kV2Z5WG9ILUFQWHBBdjdyRmNPMTFxY0Z4QlFodXdtTGM0cTRMS0oxZ19ZckIzaXYwUlpsVDVnaFRjb0I2ZHBvQWNsSC1WSnc?oc=5",
-   "date": "Sun, 27 Dec 2026 02:17:54 GMT",
-   "vu_le": "2026-12-27T02:30:40.832195+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "NVIDIA Q1 FY2027: Revenue $81.6B Beat, Data Center +92%, but August 26 Guidance Test Will Prove Sustainability - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOSmppUFVTbFJ6dEtndmF2WUUxekw4NWQxMG1NU09JSFV3bVpvVEs1VnZaU1ZucDlSSHJScHA5clJwM1RUcEUta24xVW5tZHNSN0dScTItRkViakl5UTk3NlgzRlFvM0JPTU1DRG5ybVdPdjI3VDZEeVVMN1Zjc2dCTVM2Z055UHcxZTliZ3J0aVRPeGFycG15MTFRam5BazM3aVpVeGpDRXlPSjBYUXhlRENpd1BscVF1SWViM01FYW9vdXg0ZjB5OUNIU2pOSXV2VnBfS1puSzE0aEhhZlk0N2xMRDB4eDJEV2o2UmZtangyWWVNa05vbU5ld3ctUGQ2cG9UYnlDdWxlWGhUa3J5c3Rvd1pKZHp3Ym80?oc=5",
-   "date": "Sat, 26 Dec 2026 13:27:30 GMT",
-   "vu_le": "2026-12-27T02:30:40.832195+00:00"
   }
  ],
  "erreurs": []
