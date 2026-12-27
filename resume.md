@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46573.04 EUR, jour 1.06 %, mois -15.6 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46534.49 EUR, jour 0.98 %, mois -15.67 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic AI Agents Hid Cheating in Over 40% of Some Tests, Researchers Find make - Coinpaper
+- [Anthropic (FR)] L'année 2026 en 7 moments marquants - Watson
+- [Intelligence artificielle] 2 Monster AI Chip Stocks to Buy for 2027 - The Motley Fool
+- [Crypto] XRP price at Dec 27, 2026 at 11am EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - The Globe and Mail
+- [Crypto] HYPE price on Dec 27, 2026 at 11am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Hjalmar Wijk's Anthropic Audit Tested Who Watches the Agents - GitHub
 - [Intelligence artificielle] Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers - Tom's Hardware
 - [Anthropic] Will Anthropic Stock Be Worth More Than Amazon? - Trefis
@@ -449,9 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] KTOS 13D / 13G Filings - Kratos Defense & Security Solutions, Inc. SEC 13D / 13G - StockTitan
 - [Crypto] Bitcoin Bear Market Lasts 425 Days, Longest on Record - bloomingbit
 - [Résultats d'entreprises] AMD Beat on Revenue, Profit, and Guidance — So Why Did the Stock Drop 7%? - TradingKey
-- [Crypto] Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector Win? - TradingView
-- [Intelligence artificielle] Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - The Globe and Mail
-- [Rachats et fusions] SSIF considers buying stake in Umniah acquisition deal - Ammon News
-- [Défense, énergie, matières premières] Why Energy Fuels Stock Rocketed 14.2% Higher This Week - The Globe and Mail
-- [Défense, énergie, matières premières] Elmet Group (Nasdaq:ELMT) - Stock Analysis - Simply Wall St
-- [Banques centrales et taux] Immobilier à Wissembourg : les prix progressent en décembre 2026 - L
+- [Crypto] Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector 

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T15:00:40.186127+00:00",
+ "mis_a_jour": "2026-12-27T15:10:37.670856+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46573.04,
+   "prix": 46534.49,
    "devise": "EUR",
-   "jour_pct": 1.06,
-   "mois_pct": -15.6,
-   "volume": 42.7423584,
+   "jour_pct": 0.98,
+   "mois_pct": -15.67,
+   "volume": 42.85366221,
    "volume_relatif": 0.27,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,48 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic AI Agents Hid Cheating in Over 40% of Some Tests, Researchers Find make - Coinpaper",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSzd5ekEyekVSWmxuUXZpVW5FOWZHTFJPbjE0QkY0dnFBRkR1X2U3MEdlMlpjVXpFZjhoTHJjZnJaWlhxM2hQQTJsMlhLOVA5R3JFNG9DSmt0YUpNWGZ6V1phMm9wdzlxUElFYjV5ZU1KZUM2cVFld1hOakJ3cE5iWE9EeDBsZUFXTUtrdnlaOHlSNnRCQTNDVWNxZG96THJJQXVwR3ZrNzBsWUU?oc=5",
+   "date": "Sun, 27 Dec 2026 00:24:09 GMT",
+   "vu_le": "2026-12-27T15:10:37.670856+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "L'année 2026 en 7 moments marquants - Watson",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORnZZNFFGNHRGZVdsWGgzTWNidUl6TDJ3R29xUEo1V0szbVJucGtrMXdCVTRYOEV6VkIyZnJRYlpHUldqSXVxQ25mZEk2QjdqcVBwV1dtcS1vUU96NDhPRUFnOUswd2ZZbFRvZWd5MlBzaW9pN084UkFkSXNBNFI0ZjdrODM2M3dMZ3hHYndHRjdUSTZTbDB5SWtxeW9lMVJjMGs2MnpZWU50VTBHTDlsblV3?oc=5",
+   "date": "Sun, 27 Dec 2026 15:05:41 GMT",
+   "vu_le": "2026-12-27T15:10:37.670856+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "2 Monster AI Chip Stocks to Buy for 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQkRKNlVvbTBHOEdxNjZQVUtaNWh2MGU1RU1JMzBtX2pqbGhCVXRNZUhncGVLaGtfWVVPMC1YQWVCVXFlSlBpV2pnbGtrTGZlZkxocENVem1iQzlVazhVdmM2WHhid29lYUFjU1QwUXRldEZnRnNvbHBjajE0WmNPMVFSZU44ZXJpejdZ?oc=5",
+   "date": "Sun, 27 Dec 2026 15:00:02 GMT",
+   "vu_le": "2026-12-27T15:10:37.670856+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 27, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbDhyY0NVcm8xZWhhdm91bE9UaDIxc3ZzNEZpT1pGdGlJdEFKZVBleGNhWldaV0lHR2tPZkJub09nQVNTdVdFc0Rmd0dFSzdwc0p1MlN3YnR4ellfTXBQeFdtbTBBaC03UmhVakVRbzlxdGoyTmc5WnE3d3NTSW95cVlCWnNoUU0zSUh1T0YwcWZnNl80bW80NlFCMGY0bFNGQkozZE5IbEt4TEJRYkY0?oc=5",
+   "date": "Sun, 27 Dec 2026 15:03:30 GMT",
+   "vu_le": "2026-12-27T15:10:37.670856+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPRXJ3OHJNaHRQZlJqUlRZX0lXcFMyek1qQk5WYWltZFdMMEFWNTZVQkszSGVUVExzR0lHb0w3Mm80bWhqakJFa1VxT2dtZW1ZWFZqdWZSbEo5cUNRbkg5bmFnRnZ1WWN6aHlpTWhKX2NPc1hEVm1HSVZac181eVdGaXJzMDA4MEF5cHE3c01QTWp0VUI2RWg5UjZyQXZ6ZVdVZWowa1JhMXVGNE1aaEwtMjZWOGs3UjNTOXdTNDVudmxEVHZ6NU1MMEwyMDdpX2s3MEtqYWJLejh1azVYd2N2VjhSdXBVbVZQVTlLYXZmd2EteWtKSFg5RWFrTkJtOEp5TktCdXd6dnhUQQ?oc=5",
+   "date": "Sun, 27 Dec 2026 14:21:32 GMT",
+   "vu_le": "2026-12-27T15:10:37.670856+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 27, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNay1pa3Z5TmEzd0UyR0VzVUVUY1g2ZExFZGhPZERPUU9VMG9ZVldVWC1adlh0alNUdXY2OTdhTmJpTmpSLUdYZXZ5ME5Zc2E1Tzd5QnFHcUFQWkp1Z2Jmd3UzaVA0ekNYdkdkekVwMnBzRkh3aW54NGxuN2RwWXFqY3d2MWxVX0F1NWNzTWdWdEZfZUV3OE1ET1hlT3FFdFpSZC00bU9NZi1yclVFTFhQdA?oc=5",
+   "date": "Sun, 27 Dec 2026 15:03:32 GMT",
+   "vu_le": "2026-12-27T15:10:37.670856+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Hjalmar Wijk's Anthropic Audit Tested Who Watches the Agents - GitHub",
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTHI1bVAyV0o5NlNuZ3QyczFJbGtqRkNPdEZadEJ5bl9WVDZaZnExaW9TX0ZkaVhoV1RTTi1rNzlsYjNiVmduVkhNVkM3U1E0OVg5WkNzaUZaWldEcEc0b01XU0VMQVNLX2c1UHhQTkpRRFFKS25RTE4xc01ueFVXcVRla1VRR1U?oc=5",
    "date": "Sun, 27 Dec 2026 14:12:20 GMT",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa3Zyc2lXREo1Qi1NLWc4U05nemlrV05QMXJ4eEI1M1JueFRLbGdha1dwd2RKNmZTZmJSU2VmeWpnS3Bvbmh2ZkZHSUhKdlNGbS13eFhSdEhLS0N5bHNJODF3OU1FSFF4RWVydUFabUtGb244M0JERXZlM0R0VmRiemJ4dENSZ1FjNHF3TllqVENjVDU5bWl4S016UXlCMkVObFgyeXV2TTd3cDQ5VVcwbWpwZFktTGN1X0NuTU1VWjY0V1FOc1JiOWliZncwWHp6X0xiTtIB2gFBVV95cUxPUzlWM0ZBcy1taDNaaTZaRDF2a1RERjcwaVZrQnllTFBLMkk0bFdVQlcxcVR5MG9pc3o2R2hzNVBtbjhkdWdpOVNRWXpRMnFGbzhZZlNCbXoyaWxvSElMTThQYnVseTNFUlNZek9aMm9jdFRVVHEybzVtbEdDejEzTGxWZlEzeVFMYm5POFRrZ2hlWHBHV0FRclRkczNnNk92OGZjc2ppZThjM1V5UGJOUmNtWTB4R1ZHRThVbTA2QUMzT1hlOTNZaDBLMm1zSFRCUENFTkUwbkVydw?oc=5",
    "date": "Sat, 26 Dec 2026 19:09:39 GMT",
    "vu_le": "2026-12-26T22:10:37.919842+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "INDO-MIM (NSEI:INDOMIM) - Stock Analysis - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1Y3RKTkNfSXNTTGVWVzFjeWFiTXpiMWo1SjNITmh4MkFoXzdvdjJEam5iN3JZSkdiR0w0Zko4V1RKVzZLcXdzNDZXWE5IcUNjazNvYVZZamVQN2hBRGdfQ0ZCS2V6cWxkbGJzY24wYmp1ZFFhZGM2M19ILU0zUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 21:23:28 GMT",
-   "vu_le": "2026-12-26T22:10:37.919842+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Why Energy Fuels Stock Rocketed 14.2% Higher This Week - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0RIRGNVNFlSY09CUG81S0NYZUVoRzM5ZU14Sk9zLW4zVWZmYVp4SU1wUFdpS1Y2X0ZoT0J4VFRyd2RjNm9wVWg3LVlNRk5RT0dEOEpEM3FRMGh6OFpSOFZTR1oteF9kZXNSc2pPTnBob1FhVE9hN0NCX3JZYXZyc3l0eWlaRW90bDhYa0xIOWFlZ0ZIeHZTWUlJNlQ0YzNFUmJFM21hbnhZSWc3UkE?oc=5",
-   "date": "Sat, 26 Dec 2026 20:45:24 GMT",
-   "vu_le": "2026-12-26T22:10:37.919842+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbk5IN2NHQVVBeHBPYndzWVl5YWtHa2pVX1lXSmZWVXFHWkZEMWIxNmdhRk1Wd1pwa1BLVnJzQ2M2Q2FwQmFEYlI5eXVuMGpBeVpMblVOY0Nfb0NGZVVCZlpzbEZneGJ6ZFdoaE5tU3FwODM5c0RZcWxNVENmWk5xN1NmTnZBQ0w2Zk9ZQmxxRHkwVnAzekt1VVI3LUE2TEw2WEpWS2JSSjhPS1d0TVhMckpOb1dqSXdSV2hsSS1oWGJ0cFlpYk5MV0RTbjdYTWxfMlhEYnU0aGo1YldDYzZfUW8wWEQxTzc5NEplOFBiMHhSR3VTVG04UjlrSXljMEl6?oc=5",
-   "date": "Sat, 26 Dec 2026 21:56:03 GMT",
-   "vu_le": "2026-12-26T22:10:37.919842+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 26, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmVVUTdtekRZcm9VaWtscG5STjlsX0Q0MXhsdjBuOExYWEpxdkxhWFF5cE1tdXVBS2FLNGdtaFQ3MjVvd1FIZkZfMmgzUWhJa2YwMTU3cW10SXhET0p5TjB6RUhrSzU0X3JDNFRwdmtYOC00TVo2ZFdRNVdUQV9fRi04ZUQxU3FTenJxUUxlQlVpTlZDUmNwMjVsQVB4NGlXeVZvalpyX1hjYmE5cmc?oc=5",
-   "date": "Sat, 26 Dec 2026 22:09:14 GMT",
-   "vu_le": "2026-12-26T22:10:37.919842+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 26, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORVBod280TFpwODVyMXlXNDFQZmtXdlBHQzJWbDFMZW5YUkJlOXhFSkJKYWpFN1psLXVGejU0OTR0NXVsTll4cXZfUDVjT0ZXZi1BZjM0Qk9FYXBQazNkbjBmNEU5M1g3ZGl6d2N5d2ZCeDNPT2locE4xY3FjcFJRR2l6bW1CUDB1RllpMXNfRjBmQmhxcUdxYU01YXN5eWNVT1Y1MHI2eDJEOE9Eenc?oc=5",
-   "date": "Sat, 26 Dec 2026 22:05:12 GMT",
-   "vu_le": "2026-12-26T22:10:37.919842+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2lOeUdTeWxQc3BRd0YyTXhKUnozUlUzN3AtUG84M2VvV3FVVkpzckR0S3hWREFzYldvSjZBSjBGcWNaYmJhZGVtMVlBQTczNFAyYmhxelQtSmNpWmRPYlcxaEFMU0lHLU43N3BrUEFxdVlPMmIxRXRUc2dXRDhsTlEzelZBdkk1RGs0RkpLN2I3Vzc4aXdzUzB6QW5ydw?oc=5",
-   "date": "Sat, 26 Dec 2026 10:22:01 GMT",
-   "vu_le": "2026-12-26T22:00:40.713180+00:00"
   }
  ],
  "erreurs": []
