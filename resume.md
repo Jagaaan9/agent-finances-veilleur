@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45979.83 EUR, jour -0.23 %, mois -16.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45967.59 EUR, jour -0.25 %, mois -16.69 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] BE Stock Extends Selloff After Q3 Print, But Morgan Stanley Sees A Production Ramp Ahead - Stocktwits
+- [Chine et Asie] "Buy the Future" With This Trio of Tech ETFs - Barchart.com
+- [Intelligence artificielle] Watch Former NSA hacker talks Trump’s AI chip export bill, security risks - FNC - FOX One
+- [Pays émergents] Indian Real Estate's 7-Year Boom Has More Room To Run, Jefferies' Abhinav Sinha On 8th Pay Commission Opportunity | Exclusive - NDTV Profit
 - [Chine et Asie] Luxury complexes leverage Shanghai’s history, heritage as affluent buyers flock - South China Morning Post
 - [Anthropic] A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - The Globe and Mail
 - [Anthropic] Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - NewsBreak: Local News & Alerts
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 26, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Crypto] SOL price on Dec 26, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next. - Yahoo Finance
-- [Intelligence artificielle] China threatens retaliation over US AI chip export bill - NewsNation
-- [Pays émergents] Indonesia’s Stock Market Warning: What Emerging Economies Must Learn -By Kresna Kusumawijaya and Rif’an Hanum - Opinion Nigeria
-- [Défense, énergie, matières premières] Stock up, stock down for Northwestern’s Pinstripe Bowl victory - Inside NU
-- [Défense, énergie, matières premières] Xerox jumped 42% as cyberattack fears push firms back to paper - TechRadar

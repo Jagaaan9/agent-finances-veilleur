@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T04:40:39.686160+00:00",
+ "mis_a_jour": "2026-12-27T04:50:40.179898+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45979.83,
+   "prix": 45967.59,
    "devise": "EUR",
-   "jour_pct": -0.23,
-   "mois_pct": -16.67,
-   "volume": 3.77633179,
+   "jour_pct": -0.25,
+   "mois_pct": -16.69,
+   "volume": 3.87148433,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "BE Stock Extends Selloff After Q3 Print, But Morgan Stanley Sees A Production Ramp Ahead - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM3hzN1Z1MWtiTWV6Zm8yVVZsYVRjenh4ZEFjLWZXUE5xTl80NEdvWGx5MW5DN3lsMlJ5c1VGaTNCSm1vWThWQUk0YVNqbnJLenIzLUtQNWdLeW9DdlZpM013dF94aGx3YjRSbFhYSGh2OHJBM0wxU19JWm9zc2J2V21sQ3ptSFhfSUR1c1ZiTWpRZ1BVaE04UWFjNGs1SHBvT3hZOVlqTWo0VTJqMXJCVXBPZTY3Q3NuQkZVRG9NU1ByZ3BJTXhoalYzSG02U0NmVHJULUdMX3pGU2hxMkNPa25fbktwZw?oc=5",
+   "date": "Sat, 26 Dec 2026 17:01:34 GMT",
+   "vu_le": "2026-12-27T04:50:40.179898+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "\"Buy the Future\" With This Trio of Tech ETFs - Barchart.com",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTjliN0g1b1IxQXI0YTZHZkNfcFpId3B0VzhVNGZxY3N0SGt1U2RrVFAyY0VwN25WZ3dXeWdwNEYxNlh4TVVZenI0MGM4QnRmQXlnaVFUcDJ4TzNOUUxPQjcxWEwwOEg2T3BINnNvczdPdWlxeUlheExvaE51Q0Jnemx4cU1wN3I5anBzUHUxbw?oc=5",
+   "date": "Sun, 27 Dec 2026 01:00:03 GMT",
+   "vu_le": "2026-12-27T04:50:40.179898+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Watch Former NSA hacker talks Trump’s AI chip export bill, security risks - FNC - FOX One",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0JQeC1IT0tuOUN0NUQ1R3JYS0JQWlZWanIzeFNudVJBMHJpLS1tQzNKOEg0d05EcnV0UDkyZFFFUmZjWDZHS1Y0bmhhVE9TYkJtcGpLTTN5NmhBTWRDTkNfbUlYSVVJMk9IT1F4a09WcUhfS0pIUGtJazNtc2RwRDhESmhvLTJIU0xXSi1IaGFYWGxRcGFSNTNXMzA1aTZYVTJoaUFUZVRpTm1hSF9nVA?oc=5",
+   "date": "Sun, 27 Dec 2026 00:01:47 GMT",
+   "vu_le": "2026-12-27T04:50:40.179898+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian Real Estate's 7-Year Boom Has More Room To Run, Jefferies' Abhinav Sinha On 8th Pay Commission Opportunity | Exclusive - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNcV9WQ0N2aXFmNHNYMk05Qy00UG9qSkQ4SWdFTHBnUVdPa0M3WjFwU0JYUVhtLW9jZ0J5Z1VzYkt3ejNodGdkeFRyTUtvV1NJNjc1MDdpRXpTa0lXVGFqLTRIRGZXbjc1ZkRRZ2x6OG91U3Nrd2Q1TEZ5eWd1NVJGYmtkMmtKYzZoSUp1NDFWdjUyM1Zrd0tBTDR3V3JIR0Y1YnJZU0k3RXJSRlZMUXZrZkppRG80dVNuX2wzTjR4TFdTbUZ6LVZ4UDZCM3hqYUVLWG9aY3E5S0lTRVNoSGpMWERvTWFkd1JkaGhQc0NueVlob1ZpRjJiZGp0VGxFUkFrQ3QwZy1PSGMyZHdSRXpJdmVqd2hHZDRYeTBRUmRUMNIBpwJBVV95cUxNd2VrbTFpeUhuanFxellwUWF4OWdicXg0VVI4clU1WFVOZUFzT0JSZkdwUUJYcmJSZk9yY2pzVGZOYUtDX2xOMWJLS21nN0ZJTDIwSmJhWkdCeDFtY0Q4Yl9SeHRSRjBlMEFGWHNPWHBJTThoMWtfMUQ1dGQ4ZkhPZS05RVpHb3dtZDFYMEl5d0ZMMEU1c292QUNsSVQwUTFFTWRaZDY1eDVxbXBUTWFjWXd2MmlrY3VLOElBaWVoXzFoSjRfZW9WRnJQWktOZTRhaEtQem5sZ2l2WG0xLUhGcEg3TXJxVHBraGVfblpIZjNUTDZ4RU8wbnFia3Rta0hHeWN0X2NOaFBzR0dhZmFfY05HR203NGVhcEFVSlZIekFNaVdSZjRB?oc=5",
+   "date": "Sun, 27 Dec 2026 04:30:08 GMT",
+   "vu_le": "2026-12-27T04:50:40.179898+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Luxury complexes leverage Shanghai’s history, heritage as affluent buyers flock - South China Morning Post",
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVXVUUzdVLWlBR29nQmdtU09TSDZ1TTdiaklyV3JUdm81S25GWUg0N3pFX3dQTjhVZk1PUjFqV1lFODBiZTYxOXh3MnNNNWJjaUREc3V1dHotT2E3cnZXem5pOU5wYVpRMFJYSHlmR0YweDNaTlo3R3Q2U0M3ZlU2ZVhfNDZKUmtOZHNuMWM2eUVaNUZxTU9CbGVJWFcySTh0RVpXQ2N6NlZnVm9aakxqMjFyUExxZmdTbjRtbNIBvAFBVV95cUxPS2VOZGczU3c1NU92bTd0RmsxZ1NGUEl6TkcyRVhpb21GU1BRVE5WcGdHS2Q3RTZOZ0YySC1uSklCak9QVUE2UC1Hcm1UV291ZnpyQ2dDT0o1T1k1Yldra04wR3l1YU4wQm9zOXUyVWhRNkdLVC1iRFkzek5TZXAwNGV4U2ZaQkQ1UkNRUXRCSmQ2Ry1GbkUtbE1FX1gzY1FJRVVUTHZqSS0zdlU3bWV2YWVkTGJ1Q2JWcnhJUg?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPbTR4dXdXSkFQMFlEenp4Ykk5ckVCYTJGMHN6T01veUw4MEltZmtzSjZlZG1rLTFjaUV2b0g1XzUtMGx1eFliWThGc1JLWDNaQWFjWkpPUDJMRkoyU0ZfZE9SVVY4dTM3Rk51bVJFRGtCSnJnOGdOajZYWk5vMTBIWFhTTVNUNjNNVURtNkx5XzBxc3NtcmRjeE5sejFpRXk2dmRiVFJCQlRlamtTS0tVZkllQnhVSUttYVE4QS1iVWdxN3BHejhuTnBiZzltdlpPZjJCcWlQZl9BQXJwVUVHZHYzdS1xSGFVRTZWUl9PS09hNE9BQ3ViZC02eEZvcWVU?oc=5",
    "date": "Sat, 26 Dec 2026 12:30:29 GMT",
    "vu_le": "2026-12-26T12:40:55.603403+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "CC Defies Altcoin Correction While Bitcoin Slides to $49K: Weekend Watch - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa0xaSVpjVTJTWGtMVEpNUUNRQVQxWk5MRXFjcUdtYzBFU2JfczRkcVQ1QWJUZ3dncl9jbklVSW5QZFNQRS13bmh3SlNQOEdqYnZRLVNkcHNGVG8ycktUWWczNGYybndnZk9NSnZvZ3hoWUVaek1welpMQWg1U3B1TkhWQXk0MU1Qbzlaa2NFZG1VdFpiSlFuWjRtS0k5b25kYjR5dmhZdDFtNzVT?oc=5",
-   "date": "Sat, 26 Dec 2026 11:44:35 GMT",
-   "vu_le": "2026-12-26T12:40:55.603403+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "HP Stock Is Up 7 Straight Days and 23% Above Analysts' Average Target. Time to Take Profits? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWmF6czVLREp1QW9FQTVWM3FBU1Y2N3UybmxDcjIwcmZLYVFhZ0hYRnFVUUxTVkZ5RU1US3d4enBTMHU5Z0RmVG5BWjUwM3VlOFdNVmFrTmtMX3dNZ2I2NXREdFFBSHhfRVRHS3BqaE12bjlhdGJHU1RZeFhLSXNaWnNKSngwZXhDY3Npa2M2bFVoWkZtajQ1X0JycFU0MTgxX2pmMEpieDFXZ0dtZHZIa1N5VTc0U0JmYm9MY0pfOXlSZHFTdS1QYm50YzRiVXBSdXdoZWJEWjdMTk8wcXpqbE9RNFBJbWJvQTQ4aHNiWHI3SkpEZDUtQ2VhNA?oc=5",
-   "date": "Fri, 25 Dec 2026 14:37:00 GMT",
-   "vu_le": "2026-12-26T12:30:54.414669+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Occidental Petroleum Stock And 2 US Energy Plays Built For Higher Oil Prices - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVDJ3WTZEVjNwT25yNEtnWXZVdzZEUW9zOEdKWXZJVS00ZVJ3bTg1RVItbTF5R3c0RkIwb0FETTFlQ1h2STBEWWJNMXM4bllhWTcxWDNPc3pCX1A4ZGM2b3VOYmwtTFJiZERIZTV3VWdEckVQblVZcEdLOUVWekt2RHlzM0xaNG9Jc0czX3llX2hPR0xBNVcyaUhxM29jRThhNmlVV3A4UHJ6djlwb0NHOUZKMG9jY3Y0OF9MNWxJaExNaFpnc2FRT29WRXl6YkXSAdQBQVVfeXFMUHNZSV9XZjZmRHNvZWd5MzYwdldiQ0M1VThjVnFVMFdBV3A4M0hIZXBEVG9ud2dQNGdyQlNXTk9FZkFsbno0al9ZbVljLXZNNnNYTVREVTdQVER0QkExOTB0cW9FdlBtZERNeU5lN09FUkdQRno4c2F0cGhNYVZrUXhlODZCSElmbWp2RmY0eGVuUUFRTXIxZkp2NE12bHdtZXgyd3oyNU5hSXppbnRzdXpGLV9yRUVsOVpIR05CSHdLNEpGUDJFbnlfN2RTdEdvc0FrdGg?oc=5",
-   "date": "Sat, 26 Dec 2026 12:09:49 GMT",
-   "vu_le": "2026-12-26T12:30:54.414669+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTjFyb3hRRWhWWUotNE5BYUpxaUhENkZfdkRWaGJvX1V5QnF6bXVuT0phZ1M5RVJEZHV1Y2dROENKN1NHMnZxSkxMa2lpeFpTUV9nOUtvcjNhRXFSZU1kWWtlZzN1aXY5a0FhNF80WmQ0Y1lVNDlJSVZkMFZDMFBtZldPX1V3aXF6R2hTVjIxOWxsV2RMLWhCZjNXYVgwcFNONjczRGJwZ0dscEJtR2FqakZ6dkp5VzcwS2pEYXMtVzFzbVVf?oc=5",
-   "date": "Sat, 26 Dec 2026 09:39:43 GMT",
-   "vu_le": "2026-12-26T12:20:40.176410+00:00"
   }
  ],
  "erreurs": []
