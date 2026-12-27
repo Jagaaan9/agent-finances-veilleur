@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T01:00:41.511047+00:00",
+ "mis_a_jour": "2026-12-27T01:10:40.530007+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45996.81,
+   "prix": 45955.29,
    "devise": "EUR",
-   "jour_pct": -0.19,
-   "mois_pct": -16.64,
-   "volume": 1.53180046,
-   "volume_relatif": 0.01,
+   "jour_pct": -0.28,
+   "mois_pct": -16.71,
+   "volume": 2.50231511,
+   "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Ends Holiday-Shortened Week On A High Note - BusinessToday Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkMwRTFGUVNubllLeEN3bGJpYU5iak5sVTZLd0R3MjVyVVRsZ2YtTXQybUlKZzl0WlYxakpndnlWcWs5V1plMVkxbmN0ZndZUHhKOTllcnlSN0hyX2NkbnF3U2MzX3Z5bTJ1ejJMeno5aEJpeXdvUnBCbjBNOFExdmgxeW12M2xjMWNDc0pIQnJPOHhyelhleEFqYXRTSU1u?oc=5",
+   "date": "Sun, 27 Dec 2026 01:00:38 GMT",
+   "vu_le": "2026-12-27T01:10:40.530007+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "The Santa Rally Reclaims The 200-Day - Real Investment Advice",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTy1SQVFCNjJsU1FLZDc5c29NVlNkT3o4QWRobDNTNUZObTdEMGIzQThhaEVldk1JU0MtY3NUOUVFMVBkbFZLS2pYRHR5T0diR3NwSFNlRFV4V3FSb3NMMC1mc0V0WUd5UFcyZWhLNmMzZzNJNHJhZjc5RGg3WklYVHFETWJUVkJuMGRrTXdR?oc=5",
+   "date": "Sat, 26 Dec 2026 13:05:41 GMT",
+   "vu_le": "2026-12-27T01:10:40.530007+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdjBVMXJtbmEyQUg0ZlMxTVAweHZCZnM5M1ZTdWphUUhEM2xlUFB0alFRdUZ0MkdHbkc5STFiOUFYS0pFVjBmZGdVNkxrbjB3VDhHMG5FNGhZdXNDeGxrQlNJSDVERmkwdjZNSmx6bF9sWkhnT3JOWnBsUllKQmQ5a3FqZXEtU2N0bU9jek9ZTFp4Mm9iVkp0X0k0N1ZOb2RVaFlocEo5V096aXdVUHZia1FIS2dHTUpncVhDYThZWVRiLTJ3VG40by0zX2ZhSlRpZnN3Q1pTTjNzeVFaanZjaEg5a2pTRnRXQ0pZNW84c0tBWGRrd0RvTE5DUi1BMDhFSDNPWVluVDBaYlQwcTZXbjVn?oc=5",
+   "date": "Sun, 27 Dec 2026 00:08:01 GMT",
+   "vu_le": "2026-12-27T01:10:40.530007+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 26, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV1dyYl9JcXRNYTdXci0xYUI4QzVKQ2FEekZ0dzRBRC1ETmo4M3hZcW01NzRaRWJ4QzNYT2hWa3JrR1JKWlVJdVUtQmZEQmJ4SXVSTVRUZ0ZSby1ESzItLTJiODVBM1pJZ2NjdWRWRkxtSGs0YnJaMW1CTF9JYXRza0RmU0lwbjA5My1Uc3NBSWxjcG96OHpId0RjTjJWd2dqeE1oT3V0M2t3UmxPWUE?oc=5",
+   "date": "Sun, 27 Dec 2026 01:06:19 GMT",
+   "vu_le": "2026-12-27T01:10:40.530007+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 26, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMGotMWhEcFlhaUltVS1SWldpaEMyUlhCNEEtbkR4cmlXQTBpT2R1VnptRjZ4X1lVRWFiejdGT3JJZUdXWlUzZFo3VGVyemZFUFR2YUxOTUF5TlkzdXYtZ1l0dFcwc1dlQldfaHFveTJrekFJRnhtREJDbXhrS2trZHgtWGpuVDhsOVlpaGZFYXNueVhkV1NvdXd5M19WWEFGbnlBb1lCeVhOeEVMOWc?oc=5",
+   "date": "Sun, 27 Dec 2026 01:06:20 GMT",
+   "vu_le": "2026-12-27T01:10:40.530007+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - AOL.com",
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY3hXZS1xTGtoUklpR3FkaWt6VUFhUUlJVGZ3Qk5FanhLTzhfdmxiNlBIQTdCRE9QRnlucndibml6WWN5MnpaNGg3ZjVOYjVuSEtNazM2dVRvWU1aVjFPb3BhdHdwNTctbXZraGQ5dlY3aHlZUVF4Q0VGMkIyMHpubXBmMlliYW5vd3JxSkRR?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVUFiV1VSYm9LZVExeEtlQTBrUGNRUGRnd3hKajU3WXdrY19KRlI4ZWJURFZJTjRlUFJjU2ZZYnFIRS0xMlN5U1IxOTgtNGRZZThiYWlXbmdsbTFZWkZ6eDNibDh4QV9nSldIZ3l1bVo2ekcyMFkxTVZiT0VPUTR5TmFCOFZ1N3JqRTlZZVJPY1Q0V09Tcl9FaWlTcXVnN3JSc0NJcDhMUkNSUGlXQXIxUTZOVjUtMFlpT2FKVzZkRnVyTnVKSmV1Q2RXbkpYS1VIQ3RKdENxYkhYYnM4ZnFtSkkxUy03bEI3eWJFcHZmQU1YTVNFVENpcGg3bkpObFN1MzR3Y2JEQkVNLV9OYzdJ?oc=5",
    "date": "Sat, 26 Dec 2026 09:54:39 GMT",
    "vu_le": "2026-12-26T10:00:38.626395+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Are Bitcoin & Ethereum Preparing For Another Crash? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHdKTmUwZVUzR1RoUVg5QXluQU55UmlEaWVDRVBqZ0k0aFVLekctbVRuQnhyWHVJYTR5MW1qTi13LWJQTFZoaUl0WmFDeU9OcnlCVU1EQndfQnk0SlhVY2dsc1dNQ3JPVFlCRFQ5cXhfN2w5WlhjZXN1Q3Nna29ZajRxSEpzY1ZTQ3RGS2M3RVlOaXNIQXpyWGNQZFcza3I2WE83SXFjLXpBTktw?oc=5",
-   "date": "Sat, 26 Dec 2026 07:31:00 GMT",
-   "vu_le": "2026-12-26T10:00:38.626395+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic vs. SpaceX: Which Stock Is the Better Buy? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFFvU1U0WEk3Snh3bkc4cDNITXdVTGtjbzhVejNRMWRqalNtcnY1MDFUazBmc3JqTDNSN0xYbTRFQjRtQUdnRkhIRS1zdkRwZFFHTlVBWk1HT28wbVBJVXRWRjRmeEFLTVVHUXJRdEpIRzVQSEo2NjNYNExONzY1elphVWR4WWg0RzhMNWVReUw5OEUxeWI4?oc=5",
-   "date": "Fri, 25 Dec 2026 10:43:01 GMT",
-   "vu_le": "2026-12-26T09:50:39.740622+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "3 Winning AI Stocks to Double Up On for 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMm8zWTRxSndad0lkNGx0YTQtbExwMmdYeHIzS1djU1N1UFJZVGR6cEs4OTBTNGlZVHUwQnZ4ZFdYaVJjNTFkamloM3pIaDYyaHVQYzVRNklHa3M3amFTZFRjVmwyX1JOOG11bVFjeVR4enZ3eHQ0WFI3TEhWQXFOa091YWQ2V1hldlJ6Q3dlclNaRzhrSFBYVVpEYWJvTTJhV1pFUTNhUkpHLUlRRlo2dkRQN2VGUkM3MTI4dlE4YzN3dzN0eUQ2WWlB?oc=5",
-   "date": "Fri, 25 Dec 2026 09:59:18 GMT",
-   "vu_le": "2026-12-26T09:50:39.740622+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic “Has Never Made a Profit (With Some Asterisks Around Q2)” and Is Worth More Than Meta. Buy Meta? - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWE1vbXUxc1o4Y2l2bElRLUw0NFhtT2hDZzdLWGxiM083dHhMQXBvVFVsbDlSN21keDM0QWs1YjJNUzIxOHpUM08wYlVxSXNwM2RmSG9sSXhjRTQ3aktuMFF4cE0zaXVGNHl2SGVNczNPVk1jN0ZpbWxqNFRxemlQRXRIeUhVdVpIUzdaMVUxVS1fSnlYUEhRVGoyaGdZUHBnZ0h6S1hQZHF6blJRSUx0c2ZWa3Y0YXI3OUtXOTdGWlpNcmlPdGc?oc=5",
-   "date": "Sat, 26 Dec 2026 09:30:50 GMT",
-   "vu_le": "2026-12-26T09:40:37.809095+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Today: Santa Rally Starts With a Trade Truce, but Trump Says He'll Sign the Chip Export Bill Anyway - ChartMill",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVC1pbnV1M0swbjViN0J1X1dJeFZCWVdwSENvVnRQZ2NzZjFaM3VlcndGQlZKODhDREpQVEUyUU1mTnJlaXJURllObVNlQ2diRzJkRlBzbVVwNHR6Q1lzMFVuX040b0tYVE1SaXBwT3VDek5zT09GbnVRSW1ZdXRpQkYwTjFJanRBMzZEbjNPM3phRWdwQnRHTVNvblJvdw?oc=5",
-   "date": "Sat, 26 Dec 2026 09:18:33 GMT",
-   "vu_le": "2026-12-26T09:40:37.809095+00:00"
   }
  ],
  "erreurs": []

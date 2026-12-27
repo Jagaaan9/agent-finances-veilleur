@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45996.81 EUR, jour -0.19 %, mois -16.64 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45955.29 EUR, jour -0.28 %, mois -16.71 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street Ends Holiday-Shortened Week On A High Note - BusinessToday Malaysia
+- [Marchés mondiaux] The Santa Rally Reclaims The 200-Day - Real Investment Advice
+- [Chine et Asie] Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Globe and Mail
+- [Crypto] XRP price at Dec 26, 2026 at 9pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 26, 2026 at 9pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - AOL.com
 - [Marchés mondiaux] Stock markets fall in early trade after two-day rally - DD News
 - [Rachats et fusions] Deal of the Year 2026: Mastercard's $1.8B BVNK Acquisition Takes the Crown - Cryptonews.net
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk? - 24/7 Wall St.
 - [Banques centrales et taux] Donald Trump estime que les taux d'intérêt élevés de la Réserve fédérale constituent un problème plus grave pour l'économie américaine que la concurrence chinoise - Business AM
 - [Crypto] Bitcoin Above $45,000? Manifold Traders Say 92% as Quantum Scare Fades - shattered.io
-- [Intelligence artificielle] Should You Forget Micron and Buy This Other AI Memory Stock Instead? - Yahoo Finance
-- [Défense, énergie, matières premières] Japan to Boost Defense Budget to ¥12.7T - Briefs Finance
-- [Crypto] EU’s MiCA register sends investors to 86 dead crypto white paper links - Yahoo Finance
-- [Marchés mondiaux] Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds - CoinDesk
-- [Marchés mondiaux] Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue? - Benzinga
