@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T01:20:39.253638+00:00",
+ "mis_a_jour": "2026-12-27T01:30:37.688395+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45987.67,
+   "prix": 46051.14,
    "devise": "EUR",
-   "jour_pct": -0.21,
-   "mois_pct": -16.66,
-   "volume": 2.54631799,
+   "jour_pct": -0.07,
+   "mois_pct": -16.54,
+   "volume": 2.65028625,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "China threatens retaliation over US AI chip export bill - NewsNation",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeEpTYXk5eFNCOEs3M1QzUFpvdnYzb0VnQVNKblBoS3BJRERpSEpFSzJDR0hsS2YzU0lqTzdnaXVJX19mdW0zZUNLS3FUZF9ybDF0QUhRUUllZjZUUmtiTDFKbVdkbWltOXpUdDgzZkMzVms3aDlqODREcEROeHQ4cXhmekRQcWs1NHBQQWFiSVJXQWQ4QjEtZ18zcE1MWUlfaHNsUDVCRFpuTS14VDh6NU92cmh0eExw?oc=5",
+   "date": "Sat, 26 Dec 2026 21:47:24 GMT",
+   "vu_le": "2026-12-27T01:30:37.688395+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "3 Indian Export Stocks To Watch As New FTAs Reshape Manufacturing - Simply Wall St",
    "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWnpUN1RraEVwcDVDUENNNENQVGtCWlNiN0x5RzlhbXIwczVFcG5NRXJHWHN1dXJsZkxvWUEzcUhjXzVEOXJNWlNhcmlfUGZwbWxRTl9TVWJNUmN2Ulk2Y3h5Uy1GemVxT1h4WFhqVUlqN3laekNnQXdLOFM4ZEloejVPMkR6ckJtZnYxZmx5eGN4a3JHdU8xQ2s0cG0tTzdPUDB3aTdIWFpPVkRkSGV5bVRlNU9hWWFENkpNRl9xaWg3SEV2Q0ROZnUzNi1PR0ZYcElYRFZuNzYtRHJJX25NSmt4dmF5YkVoLTZfNmlPSEdtOWVRUmfSAfsBQVVfeXFMT01RdFIwZ3hGYTNYOTdwQ1N3YjlEVlhJYktTekd3eE92S0NDc0dCaTVVZjNVdUpRTVV3eVp0M2NNZ2xvQi1vaHB3dkNJQ2NCWU04dVVQUVJvV19teXNxbmdBWlBiRTBBNnNKb2hCTGpnbTZSdnpWWVNMSXdDUW1Wem9GQndzQ19QdGVCa3RtdUFDcm1TTWY3RVdZeHNfYlYxZkdZS0ZPNFQ0S3lXRlNEa1BabHUwTkdybW9DYi0xNzA2ckRIcld5UG9JUjVNckx0YV9oXzFjTDFmVTcyNUs2dFByQWRiS0d1QnhKdHhjN0ViOFoyTTBHN2U0VDA?oc=5",
@@ -6418,16 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IQ1NaVnJ0ZFZqdUJqN1EtZzJHT2lyZUs5c01HRkIyeTl1ZUJWRDd4OWNjQWVjbkVkRVR0aEtkSzBQenpOcWhiZWVnektWS1FTb2lpbzIxRnZmRHFXbnI5dk1DMFN0b3NSN1duT3dleXFxRVZxYlE?oc=5",
    "date": "Sat, 26 Dec 2026 03:05:00 GMT",
    "vu_le": "2026-12-26T10:00:38.626395+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPekhyRnVRN0Z0V0RxbDZMTnh0SVdSVEdqVEFXMHRqLWxHV2JtRTdOX2N3RGpIbDFmQ252UDZFcEZJdVQ3dl9nQzViSkJCME1NUUdqQW1NM3lwVXFWbFVkR21xWHY2TnliRVg5cmF1RHVNV3dVNktXWDVkakhnSHJabTQwVmE5Yl9YMENTdXE5UDdSOUVJUGhiLXMxRmVZZ1J4dXQ4NTl2VVRKX3lDSG9NNkZra3JXZGdkcnp4NDJkNUpzMEdwZ0liNERHaDY3QmF6Yzh6RFFTNHpmMGw4clFTODZ0OFlEVjROYmRFU1l3UzUwUGZXVmdObERQckZlMlRQdkFLa016OU14UQ?oc=5",
-   "date": "Sat, 26 Dec 2026 09:47:48 GMT",
-   "vu_le": "2026-12-26T10:00:38.626395+00:00"
   }
  ],
- "erreurs": [
-  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
