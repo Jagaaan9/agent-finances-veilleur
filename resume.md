@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46049.36 EUR, jour -0.08 %, mois -16.54 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46028.81 EUR, jour -0.12 %, mois -16.58 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - The Motley Fool
+- [Chine et Asie] Can Hong Kong’s drone shows scale new heights with end of ‘Symphony of Lights’? - South China Morning Post
+- [Petites valeurs en croissance] Northern Small Cap Value Fund Q3 2026 Commentary (NOSGX) - Seeking Alpha
+- [Pays émergents] 2 ‘Under-the-Radar’ stocks to watch in India’s Rs 2.65 lakh cr battery storage boom - The Financial Express
+- [Défense, énergie, matières premières] META_TITLE_SECTORS - Yahoo Finance
+- [Crypto] SOL price on Dec 26, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Une preuve assistée par l’IA pourrait résoudre un grand problème de mathématiques, mais personne ne la comprend encore - www.dukagjini.com
 - [Marchés mondiaux] US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish? - Livemint
 - [Banques centrales et taux] Une série de nouvelles données économiques publiées pourraient dominer le prix de l'or au cours de la dernière semaine de l'année - Laodong.vn
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Qu'est-ce que Claude AI ? Propriétaire et usages (2026) - Fello AI
 - [Intelligence artificielle] Business - Denver Gazette
 - [Crypto] SOL price on Dec 26, 2026 at 10am EST Crypto Prediction Market - Robinhood
-- [Anthropic] 19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - Yahoo Finance
-- [Banques centrales et taux] La rotation des 2027 votants de la Fed pourrait orienter la politique vers les dovish - Cryptopolitan
-- [Marchés mondiaux] Wall Street Stocks Rise as Investors Anticipate Year End Rally - BeritaJejaring.co.id
-- [Marchés mondiaux] Wall Street Analysts Raise 2027 Targets for AI Stocks - Limapagi
-- [Anthropic] Anthropic Stock Has Surged Since Its IPO, but Key Risks Loom in 2027 - Benzinga
-- [Pays émergents] CORPWATCH: VTB may buy BCS, Russia's largest broker by revenue, as owners seek buyer - IntelliNews

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T02:00:51.856908+00:00",
+ "mis_a_jour": "2026-12-27T02:10:37.976169+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46049.36,
+   "prix": 46028.81,
    "devise": "EUR",
-   "jour_pct": -0.08,
-   "mois_pct": -16.54,
-   "volume": 2.81380999,
+   "jour_pct": -0.12,
+   "mois_pct": -16.58,
+   "volume": 2.9555252,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnhkRGNpTVJZbWZ1QU9CNHVmT1JkZmdRZ0NMU29GYlYxd3JVYk5EOWdhU2U3LWprTHkxUG9PSWN3cVBHdWgtWjE4UDQ0MlRwNVZtTWVubjZaNFA3LVIwaW1JTzJ4QUI0YWlxTFpSZlNVR2E3WlRSTk1VRG80VnJCVXdxRlJ6VzRoQW5rQlNMTGJlOTRVUVQtNzduTVhXS0JfcElHN2Nzc3lTU1gzWjl0VGp4OTNuTmYtSkNJbHVmcTU?oc=5",
+   "date": "Sun, 27 Dec 2026 02:00:00 GMT",
+   "vu_le": "2026-12-27T02:10:37.976169+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Can Hong Kong’s drone shows scale new heights with end of ‘Symphony of Lights’? - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGRQZkpOY3RZcDk1MkpkWnJScFpJdWF4aFhJNjhxbDhxTW5aNmxzRjBkbWV4RHAyeDB3SjhKam1NMnV0YkMtdTAzUm1WNnY1ZVM2eVNxNmxSTlVZMTVRVVVEMzdBY25WejF0dWN3TGR6MlMxMHlZbU4tNnR2d200cy1jRDJobTBFeDdrUXRyWDk1aDVnaGlsd2dUbXpScDBlWWItWXNsVkxwUjN3UFUyV1JoTTFvalFIMjk1YzZmV0VDZFByLW9oa1RDb2ptLUXSAc8BQVVfeXFMTURkUGZKTmN0WXA5NTJKZFpyUnBaSXVheGhYSTY4cWw4cU1uWjZsc0YwZG1leERwMngwd0o4SmptTTJ1dGJDLXUwM1JtVjZ2NWVTNnlTcTZsUk5VWTE1UVVVRDM3QWNuVnoxdHVjd0xkejJTMTB5WW1OLTZ0dndtNHMtY0QyaG0wRXg3a1F0clg5NWg1Z2hpbHdnVG16UnAwZVliLVlzbFZMcFIzd1BVMldSaE0xb2pRSDI5NWM2ZldFQ2RQci1vaGtUQ29qbS1F?oc=5",
+   "date": "Sun, 27 Dec 2026 01:00:11 GMT",
+   "vu_le": "2026-12-27T02:10:37.976169+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Northern Small Cap Value Fund Q3 2026 Commentary (NOSGX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMFVyYTJaRTR5dFJyWU1rWmZYN0hjLWdLR0ZndGg0MmlIR0k2cW9RVnY1RFRfRGMySDRBTGdQNnFOZnhfcnQyTHJ0cGRLRG1VSmEtV3NiNzc2ZENTNUEwMTdvLV9KMnkweHdFcUpjZlpCR0d4RnBXMk1KU2I2MFNKU1pwSUV3Zy1DYmVkWFE2SHU0RHlfRkRucXlwX0JqRXpFLTIyTEVrREM5UVg5?oc=5",
+   "date": "Sun, 27 Dec 2026 01:55:00 GMT",
+   "vu_le": "2026-12-27T02:10:37.976169+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "2 ‘Under-the-Radar’ stocks to watch in India’s Rs 2.65 lakh cr battery storage boom - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVkw4YzR5dFV4TFdhZWV6d2xGU3FKa1o0NkdKbFJGMDFRZHpwWTRabjZzVzBNMXZlX3NOemlka0I3QzA5bDNrWjVjb2dRS1dMZ3kzVEV0d2R4NEIyclZuM21HMkNOOF9KMFI2THc4azIxNGZaSXNjSUc3eXlTeFBRSEVEQ3Z3NXFudXFrWXl1WEdmVVhkYzRqRmxRYVQ2M3U4Sm00a1laRXRMZ2FuNHVKa2tERHN3QzFuQlFmZFpCTDR3Q1BCS0Y0WTluNDF3SUprdllYWFNPTURnM2gz0gHjAUFVX3lxTE1MQ0t5RF9tZXFTWU1LSXpPM1JjRVNIT2FTOUFFcTBCTEJjOS1PUnllWjNYMnZxdHNTVGZQMi1IQWZZeGVTY1hsTEJtSVRXZHVhNDhiQ2I2TFBld1VqUmJrSGFtTjFIOTNYbFl0TmlfTXpfQi1WWGJLZmRKQ2lVb0s2bmc5TXVJNVBUS1hsRUkyYXJUSDRNbk9ySDhfUXI2TGhnVEUxTWNOcnNwM1ZsY2EyVjRVT2xuSEp3V2hsMTVwVUs3Mkg2djQ2cFhucmJ5bFZVZVNPU1BZZ3FzdzM3REczN244?oc=5",
+   "date": "Sat, 26 Dec 2026 23:55:00 GMT",
+   "vu_le": "2026-12-27T02:10:37.976169+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "META_TITLE_SECTORS - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uaGVYeUZRdzMwa3Y4ZkZVZ2RnUDJLU1hhZU5pZ1pvSXI1TnF5bWVQeXBhaVNMWGZOTERHU0tZZi02V25NTHdpdkQ0T1FFdDNmNEdJWTNLZEQ4c29Ubm1TYnJ2SFVqYjRCMmFCS3dRVGZqQmhPblVFZQ?oc=5",
+   "date": "Sat, 26 Dec 2026 16:05:30 GMT",
+   "vu_le": "2026-12-27T02:10:37.976169+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 26, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNTFVaV91ZkRVeHVYNWtwSDBWSXBNaVpNdE52NG82ZXVqQ0U3eVBZVlp0UTNza0JqZ0kxRHFpdHJ1Nm9maUx0cW1UQmZtMElkNDVVR2RVWXZYT3RSdFdWbjJqRXJ6UkZTbzJiSi12VlY4aFh3ZHBvbjJ4UjlvTjdtSzF6WmtYOXlNa2NEWkVQa0s3Z2pSQ1dYNGw1cGZXbkl4NnIxUnE4Q2RFbnBMd0E?oc=5",
+   "date": "Sun, 27 Dec 2026 00:06:07 GMT",
+   "vu_le": "2026-12-27T02:10:37.976169+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Une preuve assistée par l’IA pourrait résoudre un grand problème de mathématiques, mais personne ne la comprend encore - www.dukagjini.com",
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOHpCc05HS0ozcGtXWTljVTRVVVNSb004Z0Qtekdwc2l3aGVBVVV5dmZjVzdZMy14VzY0Y1o4d0ppTlpOZ3BJZ2hORzNaQzQwYmcwTW8zRFNUVjNRZUFhWlVkckprV1dfZVBERzlHbllSTGlCaGZWZHFhVDlfZjVFcDNiMWpQeW54YURWOEl3aEVUZzI5eWlBYko2Y0t5RThFSjByNDFtbw?oc=5",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNRHVNZUtRQV9adURGOXU5b0dlT3VUZnUwVW5wRnl1TWlBeVFBMDF1dFpEMUlMaUp2TXRDb3NlcGY5aFkxZGZCQTVrempCekFwMzRJSDdCOGFBRXY1Z2E2MUZOS0JvY1RiSFp1cXhFU3hTYzlvUnRvQjlXanl5QnNsdkxDVWkzcHBid3BmZmVoZDU1LVdiUnN1QkZtNTZzX3pYUm02ajFPWDVLMXF1OVFrVkdteHk1QURpVkNabERYWkJxN192UjRMWURGdzMxLWtFdDhHMmUzVzR2YlhqYnpKSkVRSTJTTnRUcW1aUUlEOTdyQWpkTkt4WnBLeXhPNk4wSHA0WVlPVTZuc1hlcjRhU2FtVmZzcmtXMmdPUTY2TEM1VjVKUnBNTUlJdU15eEZkeFlyRFZsU3pFMXd4LThrU2tIY1V0Z0Z0MlFubTVMMk1RdTFWbGF3RWl5UzZzM1FEMlppTXR3dXRxeDNjemFYUEt5M1FkeFhHZGJScU1ha1g3SjhuS1hSQ0NSZDJNNjhfNjhrQ1dOOA?oc=5",
    "date": "Fri, 25 Dec 2026 13:02:23 GMT",
    "vu_le": "2026-12-26T10:30:48.464238+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbG1CQTlxTHJGc3FNcVVyclI4aVNxYkpmWWFBZjl2OVUzREhFc1ZPTzV3RGh6M1duR3RsX0k4VXRCMGxQemIxMy1NUVB6WTlmQVRtYkdJUU1UWTZya2dmQTcwbDduOFVMUm5mV2dMVFRkZ1NEUHBIejJvVVNPSElCMGljRllJTnItN2RXdDVMSG1kNW8tdGVwdUxHRzN0eWdyaFpCWE5B?oc=5",
-   "date": "Fri, 25 Dec 2026 16:05:12 GMT",
-   "vu_le": "2026-12-26T10:30:48.464238+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoSEEyTXp5MHo1MVhWNGJFaWU2ZXdxRmdOMkpKVzdQMXBFTldkS1ZFNEhSUHdjclpZZHpWczlyd0JXY2h6bVBDUTRhczlHZkU1czhET3ZsV2ttMVY3TENzc0hMQ1J2d09fZUxMSExWZk9pMGs5aDR3Mm5R?oc=5",
-   "date": "Sat, 26 Dec 2026 10:22:01 GMT",
-   "vu_le": "2026-12-26T10:30:48.464238+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Leonardo (BIT:LDO) Adds Sixth Coastal Minehunter To Italian Navy Order - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUm9XTmtScFJia0JvcEg3M0pFT2c4TnRlQ2l0VWtyR294Y05xLTc4cnRHVTA0azJramVFY3hkTzloanVMN0RseEVXSHFfbXFfVFY0bWdWcDZFX2hpOVJldzZyb3kwXy13SEJQLWo5LVhmQ1BDWFYxRHN5cmlKQmM0NGFPOFJ1WmdtZDhSbkQwMnAtTFBHaUZMWFhVU3NVMW0wQkV3LXJMYUNYLS1tUlRVcllqVDZXZFBsNEUwUnQydkZpcWVMT3FyaUE1QWpRbG1i0gHWAUFVX3lxTE5zYlF1TDB2b1RzLUQ0T0swSW5ZdHpZdEM0dmEtTHRGdlFiMUFEaVpabjU1Tnd0WWtJY2czaXdsLXEtYS1fNzUzLVk0cTh1NTRpOUYzdTdVWkxRekFieHVOeWh5UEFJOWYwVENUb2Q1MEc0OHNzbkRZcXdxUVJwaGxlWEdaMl9kbWxGazNGbFRvTU55elJ2WVllczBXeUtFbUVsRU9ULUVvRHJyVXZuWktpTXNrYUJpMlFWLVMzU1l5MDhTd3VPbzFUby1VQU5WYVhUWTRHVEE?oc=5",
-   "date": "Sat, 26 Dec 2026 10:09:09 GMT",
-   "vu_le": "2026-12-26T10:30:48.464238+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "SpaceX, Anthropic: 2026, l’année de toutes les démesures pour les IPO, en attendant OpenAI - L'Echo",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUy1nOFdHYkRNYko3LWY0QzN5U2hyYml4X0s0WnM2b2pmMndDOXYta3hPdzczU2ZHNFJmRWQ1Q01vNFlxamx5WEtyb3hKdFhhb1FDMnJWTHpPNW5BeHdhNlktLXozUkxSY0dVNU91M3dCRzJQU1RvRVpyX2ZfTGpnX3hDNjBQMDFud1hDT01kOUJybm40NXdlTmR2Qld0QTNPMjcxN1VyazB3cFM1UWdiNWViNXN1bnFqZzFHWHMzTHlHNmhuNUtuZUN3UVpLZ0tPaFBDVXdSUlE?oc=5",
-   "date": "Sat, 26 Dec 2026 04:06:56 GMT",
-   "vu_le": "2026-12-26T10:20:49.421511+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The 2026 Lifestyle Stock Market: Pilates extends rally, but strength training could be next breakout - The Straits Times",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeFhVaHdxaTF3bjJfVjh3RXMwUlVJak11NnBKdDVhdTVjU1VFblVteTdGV1VHZVR0b3BYZEY4YUVSYXV6Z1loaHNRVmdSX3FuQTBLZGtWd2VfOGJLNGRjdXlpUzhrRzNzZGNYUXVuTFZnemlTZlJHb0M4TnUzYW9WV3hwNzl5eUwxT3M4X1BjR2hsdk11YzVIV1JzaTFlN1d4UGUyVXRyTG1MSlpr?oc=5",
-   "date": "Sat, 26 Dec 2026 00:05:00 GMT",
-   "vu_le": "2026-12-26T10:20:49.421511+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "U.S. Could Widen AI Gap With China by Over Two Months - 조선일보",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcV9FYzVJdzNNT2ZWSWlCYVdlcDJPYW1WV0FxV2I4cUU5S1M5NXFHNC1jUWFEcmg3LVRmNEJFM212TlNLYld1XzdLX29vZXJPR1B4SWNJUGVkR3BpcmtfSENIbDB3eThGb2ZDY3Z3VlBpbWhZSXB2aDBxb1V4OGFDT1hSWWdKbDlq?oc=5",
-   "date": "Sat, 26 Dec 2026 08:41:24 GMT",
-   "vu_le": "2026-12-26T10:20:49.421511+00:00"
   }
  ],
  "erreurs": []
