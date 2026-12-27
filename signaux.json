@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T05:30:40.651269+00:00",
+ "mis_a_jour": "2026-12-27T05:40:45.239116+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45994.36,
+   "prix": 46005.42,
    "devise": "EUR",
-   "jour_pct": -0.19,
-   "mois_pct": -16.64,
-   "volume": 4.31179863,
+   "jour_pct": -0.17,
+   "mois_pct": -16.62,
+   "volume": 4.31856118,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnNJSVU5SFJzeFJlOHZQX0hyR2wtUEJsQVA0NEtkN3M2NnZfWlpQSE8zclRDYmxvQmgwM1dxbzFkLUZzVU1KbFVraVVoWmVBNGo0SkMyZjUwMU4xQ2ZlY19XWk1RTkdCS1NfM2F3bmxZUHZLSEFNWmVHNkt4QVJuempzdG85dVp6Z3hnMHFtdFY1RWk0eURV?oc=5",
+   "date": "Sun, 27 Dec 2026 05:09:00 GMT",
+   "vu_le": "2026-12-27T05:40:45.239116+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Cohu (COHU) Reworks Leadership As Fair Value Narrative Still Points Higher - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVDU1cGx0WUMwLVQ4bE1sVkhCMFloOEhzNEdIcGY4ZC1JbGRJdkxYSVotQnZtdHB4YjN3MDhsVXNHQzVnbkhhaXJ2M0QtYVpfd2dSNUZLczZQWTgyaWg5SWRwMm81Q3ppMmRocmFTaUQ1ZFpwSXViYUlNdEFJb0N4dnVpeWY4dUpDQ0pSU2d1V0ZlRXpFZVZBb3NUOVlPT2pXLWpnYThFNUk1cGVhby1UV0dvbE01RnJxN0J0eElUXzI4T1FNRURXbtIBzgFBVV95cUxNaEUxQXlQLWluSU9aSzRjWHBzMHlJMXl4Snhmc2pkWVRyZ21YbksxY3BtVGN1clNGSTd2eVAxUEh3NlJfVDZzdjlJVXJsVDAtVWJ5a1BhR2p6M2F4NWpPNm9HTW91bnR3bnNjTWNSeDBDNExHVW1MZlpPZ3hTZm1wR3pEQkw0dVN0ZXZJT2N2SXhyZ2k0S0RXYk9NcWQyY1M5Q3hTMFlPX3BZbDVLOUtfSzViWlJ2bXpCU3lLY0s5NWxSaGU2dU1pejB1elh2UQ?oc=5",
+   "date": "Sun, 27 Dec 2026 05:13:37 GMT",
+   "vu_le": "2026-12-27T05:40:45.239116+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Yearender 2026: India's real estate market shifts towards premium housing, flexible workspaces - Fortune India",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZVdPNmlESTZnV3g0azEwblVQU2tfM0Q2bDNDakZ1a2xELThIVGJfSzhQNlM4c2EyNjRKNVNrMjc1T1FkX0Y0YWdfYXF2UEZ2MmRDZk4yNmwxUnUyNWxvdnBtMmhqV25RQkMycW15QzBXdHpDQjAyZHJVNklhRmVtcnZqYjJJS2xKLUNDWERadFpZM3MxS2llYXlrbGRzMm1pd3RCVEpzMWRwSm1hdi1EUENBYXptOFVJYlRBbG9wcV8tOWFFbmRBRHdwQl9BRnpHWklHSDF30gHjAUFVX3lxTFBVRnVGTW04ZHJYNzJESzNZYXh2X01EMmdWY243MF9ROE1uSWdscDFFQlNZNmtGaFkwZDZaRVMyZnFDWlRzWVVkT1lYR1h2NTBKc2RkaUVFc193dDlSUlVYS24zUjJYLXNfZU1ubmlkVDdlSkp1Rnd5UnJYZDVRUF9tVmVqT2ZXWFRzX3BrTmROTXlZSG1ka09PeDItWG5CdTEyV1VfUmowX0hUU21MeDFKUS1uNjVhQ0JrUlJoX2lYT1FkTG5Od3hVSnFJajZFT0hJajRLRnpicTZYcjRuSE1Cb3Rz?oc=5",
+   "date": "Sun, 27 Dec 2026 05:30:00 GMT",
+   "vu_le": "2026-12-27T05:40:45.239116+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Why Are Nasdaq Futures Falling As Democrats Close In On Congress? - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQclUtSFBHODhxN2ZNZGFMNVhvSklzZ2d4OW9ObFRnTUxhYzlWTFNPUzgwSGxuWFJybWZmdHhBblJKM1EyVlJGcFhha3pBTEFtcEVVSGhkaUZRRS04VHgtUDcwam1la2p5MTBxTWhORloyWWhJQWx2QWdNREEyUTBESC1kMXlwS3hyTnFzbFJtNk5EVHh2RmU1NzFTVGY1VHJ0c1lSazI2UEp6d0NEb1pDSXhmcXBkREpFNVFvNklKakV1LTZwZlU5Y3NtZ1hhT2ZOYmxpTzFLeFRtU1RBOV94MVpDT0hpYjYtelRmc0VwQUVaRVdiTlJ3MGNYMHlad01DRG0xYnB2QUFEdmp4ZF9BbE1n?oc=5",
@@ -6403,27 +6424,6 @@
    "titre": "Unusual Whales reports Anthropic stock up 10.2%; TheZvi isn’t buying a tidy explanation - Digg",
    "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9KVWswYTZTN3pON1Vmd0c3WkJnZHVMRURPX2ZVT3ZJUWZtdGcxSWFjUmJ0cFpGUDROSm9SdFVWMjJvUQ?oc=5",
    "date": "Fri, 25 Dec 2026 20:44:24 GMT",
-   "vu_le": "2026-12-26T13:10:39.167161+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Could Become Nvidia’s Biggest Customer in 2027. Here’s What It Means for the Chipmaker. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSnhVZ3pKdW8wWXF6a1Vkd1FQanhKWUk0S1ZQRFlVdmxEZVZvT3o0bjIwNEwzTDJ6ZjR2dWVJZFFfOTNPUU9yUk85OC1rYVp5QmFsbW5QM0k1cGRFd1I4bHpJcFlFc01jeE8yckZZNHZqazBSM2IxcHRsUmJKTjB5RF8tU0ZIZElxN3llZHlleVYxa2t5MGVfdEx0NA?oc=5",
-   "date": "Sat, 26 Dec 2026 12:05:01 GMT",
-   "vu_le": "2026-12-26T13:10:39.167161+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Top 5 IPOs Globally In 2026 - Forbes Middle East",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80Zk9KU2xfQVltU21xVHlqN0cyNkZRdG9Benhab1N5XzhRRFlfcXg0U3I2Yl9kUVFTWDc2bkVIRElqVXdDOHRnekFwLUVxVGlXQm94cU1sWTBvN2FxbjBmSmF0dmd5Y0k5TW5TbGtFQi1rLUFramZEVjRR?oc=5",
-   "date": "Sat, 26 Dec 2026 08:56:32 GMT",
-   "vu_le": "2026-12-26T13:10:39.167161+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Dec 26 IPO Market 2026: Biggest Listing Gains, Losses And Most Awaited Public Issues - NDTV Profit",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZE9VeEFsb0o5cENnN0xscGxvOTExOUx0VGppOHpWOEhrdEtoenZUd3lHcmdQeWJFdUs0UTZZWWYtRVhkZ3R5NnludDRMbHB1bTJ2N0pmd0twZlJPWklUbWFfRmU2TWM1dC1lMHZxdGlSbzdEMWVnZGxaMzdQZzZPV2RtOXBhMWlvVGxVcGd1Y3JNMm1HaFV2dFh1enRoVS1jVXFpeDlIeDIyT1RGSHQ2Z2l1N2thNTRManhaNnZTZmEwdmpx0gHMAUFVX3lxTE1QOEgyVnZBYmFxODFjMDdseUJoOTFBSllBTkgzMzZ1RkVQV0gwSHlUcFctMU00Y0hBV3VYR3lodEV3N0w2bmFkZ0xPdHI0V3Y0RHQtdUthQlZqa1pjQklKUThiYVpHYTZ6Q0FWQWxCQ1AxTEVZMm55OW9VZEJZN0x3TUNmd3hhREd4YjF5ZUgtZnhQZnFkSXphY0x5d1JweFFUTnEwcURPNm01UjV0REpPTmhTUXBjdUlSbXRXMjFNZzdfME90TjN1OUNraQ?oc=5",
-   "date": "Sat, 26 Dec 2026 12:53:49 GMT",
    "vu_le": "2026-12-26T13:10:39.167161+00:00"
   }
  ],

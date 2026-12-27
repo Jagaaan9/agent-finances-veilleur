@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45994.36 EUR, jour -0.19 %, mois -16.64 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46005.42 EUR, jour -0.17 %, mois -16.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Tesla Stock And 2 China Exposed Shares Worth A Closer Look - Yahoo Finance
+- [Petites valeurs en croissance] Cohu (COHU) Reworks Leadership As Fair Value Narrative Still Points Higher - Simply Wall St
+- [Pays émergents] Yearender 2026: India's real estate market shifts towards premium housing, flexible workspaces - Fortune India
 - [Marchés mondiaux] Why Are Nasdaq Futures Falling As Democrats Close In On Congress? - Stocktwits
 - [Intelligence artificielle] Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead - Nasdaq
 - [Petites valeurs en croissance] Ionis Pharmaceuticals (IONS) Ended Its Wainua Collaboration With A Partner - Simply Wall St
@@ -457,6 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Santa Claus Rally As 2026 Comes To A Close - Seeking Alpha
 - [Petites valeurs en croissance] Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds - Yahoo Finance
 - [Petites valeurs en croissance] Northern Small Cap Index Fund Q3 2026 Commentary (NSIDX) - Seeking Alpha
-- [Petites valeurs en croissance] ClearBridge Small Cap Fund Q3 2026 Commentary (LMASX) - Seeking Alpha
-- [Crypto] Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Yahoo Finance
-- [Crypto] How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price? - Yahoo Finance
