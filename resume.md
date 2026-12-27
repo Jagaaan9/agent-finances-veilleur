@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46527.48 EUR, jour 0.96 %, mois -15.68 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46556.03 EUR, jour 1.02 %, mois -15.63 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Résultats d'entreprises] AMD Beat on Revenue, Profit, and Guidance — So Why Did the Stock Drop 7%? - TradingKey
+- [Crypto] Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector Win? - TradingView
 - [Intelligence artificielle] Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - The Globe and Mail
 - [Rachats et fusions] SSIF considers buying stake in Umniah acquisition deal - Ammon News
 - [Défense, énergie, matières premières] Why Energy Fuels Stock Rocketed 14.2% Higher This Week - The Globe and Mail
@@ -454,6 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q - DD News
 - [Marchés mondiaux] Goldman Sachs: The Santa Rally and the Price of Complacency - The Dark Side Of The Boom
 - [Petites valeurs en croissance] Why Xylem (XYL) Fell Even As Profit Rose - Simply Wall St
-- [Petites valeurs en croissance] Inovio Pharmaceuticals (INO) Stock Looks Hard To Judge On Its 98% Slump - Simply Wall St
-- [Pays émergents] Catherine Pollard’s Historic UN Appointment Leaves Africa With Unfinished Business - Proshare
-- [Pays émergents] BrandywineGLOBAL - Flexible Bond Fund Q3 2026 Commentary (LFLIX) - Seeking Alph
+- [Petites valeurs en croissance] Inovio Pharmaceuticals (INO) Stock Looks Hard To Judge On Its 98% Slump -

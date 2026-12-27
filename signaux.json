@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T09:20:40.239574+00:00",
+ "mis_a_jour": "2026-12-27T09:30:39.267821+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46527.48,
+   "prix": 46556.03,
    "devise": "EUR",
-   "jour_pct": 0.96,
-   "mois_pct": -15.68,
-   "volume": 14.20582527,
+   "jour_pct": 1.02,
+   "mois_pct": -15.63,
+   "volume": 15.14757867,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Résultats d'entreprises",
+   "titre": "AMD Beat on Revenue, Profit, and Guidance — So Why Did the Stock Drop 7%? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOWgycWIzMXpJOU1OaWNtTm1HRll3eGFEcllxZ0htNzgyRVFyWWJ3VHl1NGJSQnBqbUd6RU1tcXVwVVNtM0pEUWhxcmwxa3k0NF9qU1N2dnJIY0NsV2I0ZWZoTzlWamNLVHJxdjhNeEVkYmMwUEl5dUlLRVU3eHI0MDB6Y1NBLXMtRGctcDhzV3NuQ3FFa1dFbTFJNXVJemsxU2FSaDhZQXRWNVpMS3pLWVV2WGVLVTRkT0E?oc=5",
+   "date": "Sat, 26 Dec 2026 21:11:11 GMT",
+   "vu_le": "2026-12-27T09:30:39.267821+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector Win? - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSXRkR2xkNHhCRHhRRklwZUJ0OEI5WHR0N0dNbmxSeGg1VnFoZFQ4emtQRDdDMEswNi1pV0RqMmdEd0RoWTFrdHprZFdrU2M4c3dGcEs4Q212TlB6ZFUxQ2F6bjJHOUZBQW82S3pqYjRVOW0tM2t3ekVNWWxJTkFUMXNfWVZHTUk2TDRkbFNlZE0wc2M2cmF6VmlQNjFBQ2k2UkF1UXktVzQ3RHFuVFZoN0xkRTNBZ2d1T1RRNDdJT3YyV0tpSk1taWxhSkVDWXBOUEdyVEU4bGNQR1lD?oc=5",
+   "date": "Sun, 27 Dec 2026 09:06:50 GMT",
+   "vu_le": "2026-12-27T09:30:39.267821+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNHQ5ZDNINkNIWm9JcFd0X0lGZzgtODRsek55X2I0aFhKbWlnTlRtbUVFRUdaM1h6bVdIOTctcGhiRVRNd0t5Nm5xTU9ZWVVldVJnRGx2bjNOMzZyRXRIVG1qak1CdnZVZndEdDdCSDZrOEhMV0dTZ25nUF9NN2RFdnlYMUFSRkZHNHExRnVRaldjOEVmSVoySWJVa2IwTDV4WUJ1SGR0ZEQtVkVCTmRFcWUtVkNaSDdnNmlRQmQtTFAtdmdkTzVOdEJxRk9weGp2RUY5azNTNW5XemhqWmtvMGtzdlpPZW5xVW9DZ2pzUnNQZTJJdXJhMFZZMndRc1Fo?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "Learn Why The Bull Case For Dycom Industries (DY) Could Change Following Earnings Beat - Simply Wall St",
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZXMtUFBNT2h6cjUtS1U1cElaTFpUNzlnYUg3UE9qaWhLREVGaVlWS1FnRXpxTmh1SV9tMHZZcXozMzJ3dlFmSU5ETUQ4MkpiUGxmeDV0WktmTFp6a0Y0WndDU3RKaDZqUzFadHhwY0s1OW1tcm5VdUNsWFQxRjFtZXNrVzh3Z0ZGNER2eE1yM3A3aFVSUmN0a2x1aEpfUzh3dEtfNDE4Sk15LWhRcG5kTkNsRmpjcjB1VHJFamh6bXU5bFhJOUpQWFduNkNtNGZjcEHSAdcBQVVfeXFMT0tSUGs2TnNwQXlMZU1UbE54b2hIbGg2QmRPamIwaVJYaHJ4MW1BeW5kSDhpWU1TcGEwV2Z6akh0QlFLOGlsNjVKVXp6aFlyOVBUeWtyMEl1YWZOUDU5MzZaM0d4WTRvdjdHRW1KS3pWX2FhbVBkNTd1VnM0NUY1QVZvOVZfTWMwM19ZS1doTjFYVW9CaXB3WVVnc0tUSHlBRTFsMThvT2RPQ2tKSnF2aGJFYWUtNHgweWREZTVxVXB4dmU0SmFUY19fX2RqRzA1ZFlOWEoya0k?oc=5",
    "date": "Sat, 26 Dec 2026 16:07:15 GMT",
-   "vu_le": "2026-12-26T16:20:40.064245+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "IES Holdings (IESC) Stock May Be Undervalued On Its 7x Five Year Run - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWjk1a0sxSlJXeDlpTWFnSzVuYW1PQlBLTGNiWmUtTDFiUThHQndCTVR3VER1Tm5wUGdzcmNjdXdNaFVwUUphQkRaR2RJRnd2TGJsOHVIcWpyZnVadTVTNi16Rld2MnExY3V4QXNiRHU4U1FZTE51MWo0VThJWWpsN2JmTG1oWE1Kemlqc2tadkJnTktfM2gtYnhJbncyT0VNRDBQZndBeUdLZDN2cnladk1pcEZHZ251WWllbGhaR0k1QUVONVJxUk5pSktGQm1SVHfSAdcBQVVfeXFMTUNlemhZbmV3WkdhVUdRMXVIM05MNDBKcXp3dXI3M2drenB3ODkzZ0hIY0poZjRLQWJDalZFY0prWkNISkxUY1JQcU1uMGhVMTU3Z1d6SVVtbVFrRVN6dFNiU0R2X3owTURYNlJGblJjS2pZaU42MVE3U2ZPV0NLdVRBQ0F1RDlMU0lXUjRKM0pYWVc2WU9KYnZkV25iUjI2aG1DN3ZyTWt4QmJTRDNMNHNMQWNYV1liZlhMVndneEpFT1liT1U0TnpieHI2d21EM1RYakxoSlU?oc=5",
-   "date": "Sat, 26 Dec 2026 16:08:04 GMT",
-   "vu_le": "2026-12-26T16:20:40.064245+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "New to The Street Show #786 Premieres Tonight on Bloomberg Television with SafeSpace Global, Roadzen, CleanGo Innovations and The Metals Company - FinancialContent",
-   "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQOVAxajd0a2Ixa1ZCcUNPZTJLR0g4bWxYU3gzdHJpUHlMWnl3VzFWSTN1OTlBWVlMeWxtUkMtb21CRU5oUmlnWEYzN1YxV0REbnZXeUM5NlBTYWxScXlQSlFwVUUzX1JWcmhCZ3NOZmV2U1hsZndQbVVKNF80UTAzbXRnQWVQZXZTejI0T0phclh5ZHZzWkVaTVFmYm8zLXUwakl4U2w1d3RnOTViT2ttQjVoX0x6V3pLWjl3cWRNbFhUeWF2c2FtVkNFeGxjNXR3TzFiWlZ5UUtJbVJ5dWlBUVZmaHdfTVR1aUtNX2dtTWV4MVFzWHhIQ3k4bGFJcUJqaWxnZ0xCSXhyNjJtbTA2dGp5NHdiZFM1QkRodzVlYnJRU09hcWJZdWpnZVpKVXZURXZFbTdwMWRJQQ?oc=5",
-   "date": "Sat, 26 Dec 2026 15:30:00 GMT",
    "vu_le": "2026-12-26T16:20:40.064245+00:00"
   }
  ],
