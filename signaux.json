@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T18:40:39.451655+00:00",
+ "mis_a_jour": "2026-12-27T18:50:39.221841+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46829.09,
+   "prix": 46853.01,
    "devise": "EUR",
-   "jour_pct": 1.62,
-   "mois_pct": -15.13,
-   "volume": 67.68576283,
+   "jour_pct": 1.67,
+   "mois_pct": -15.09,
+   "volume": 67.92559229,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les grandes dates du BHV, des débuts à la fermeture définitive - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNLTVrSzI1MDhlT0dMQ2lIbkZqRHJ0MVp3OEoyOG04RFFRMmpZRThkZEpnOE9FaHFJY2QtVGtKM2NfTGZLN2pENDdWU0V6MnlRNlBXb2h5ZDBuMnFUYXBTallMVzVUOVNqS1VPMXJMWVcwM1BLaUJGU2Y1YTlRaTlUWXA3Q1VtemU3WHItT1VKWXAxdDhxb2JmZUxXV3dXREw4emc1VklMM3RzMlZFeDY2TV92ZnMtTFNsS1RwZ0dJbzh0M25sYVZIMEhKNTRoVVJOZXQzM0JNUVJuczhqQ0lVaEhhT2tVMW50LU9WX0h6dmFfUTMxMHhoZ0NvU1ExR0REX3c?oc=5",
+   "date": "Sun, 27 Dec 2026 13:35:00 GMT",
+   "vu_le": "2026-12-27T18:50:39.221841+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hunan environmental firm Lihe Technology uses Hong Kong as launchpad for overseas growth - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVjNONWFaVUY3TGd1dGF1WkxIc3Rib1VhQU9hcHhGck5GU2JPUE41bFFlNXdsVFhrUk5UdFZiYjhCYjJTSjZ0Q0pidkRqRkFtaGFGMGJpVDQ0T2gwVThZd2pSd1RJUkFVSzNqdG1VQktMS2NBazVfOHlaZUpLTVpWbWNXNDBNZ1FzYnR5cHZyRXJMVDFEVlJFNkZ0Ni1zTE0?oc=5",
+   "date": "Sun, 27 Dec 2026 16:49:03 GMT",
+   "vu_le": "2026-12-27T18:50:39.221841+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance - Nikkei Asia",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2lhanE4QkpCbm1vc3BnQ09yY1I5RGxtOHBHNXk1QTJpampZcWJDSHZnS204a0l5YjRTa3FUc2p4cl8zbmVvUkx2WnltWFZRcGYwRzgtTEw1clNKaWZiMmJkNURNejh0eUdiZmZHWFBDQmhVcnhkcGZtVmIzQ2E1RzItNi1JVzE3Z2dFSU1veGVhemRhRnZkb2trM0EzRmlsLUY3UTgxaVgtY094a2ZuZGR3eFhKV3Boc1pFcmVndWV4cGNERXAwdURFQnV5b0ZLRllpXw?oc=5",
+   "date": "Sun, 27 Dec 2026 16:17:00 GMT",
+   "vu_le": "2026-12-27T18:50:39.221841+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns - ABC News - Breaking News, Latest News and Videos",
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjdJdVgyRlJXNV92a0QzcWQxNm5qd1B6ZWFyQ0xuWkM0NUpKbmQtV2U1bzAwRHpfY3FvWlZ0NU9xUTM3bHdPY2pKNGdreVM0emZNeTdWM01BajdWSmd1RWg5TXJiWmx5TmNPUVByVVhnQ2FMelVsNU5GTzF1RTlLWWxaNjJHN3RGV2VHU1U1RllGVElQb0dMQ0ZUUW1qX2xJX0d2QkxSZ9IBrAFBVV95cUxNazJtQUs1WXowT3FlY1JDQWdFX0hJcGJQWUxZWExIalVxWnhyMXRxR3ZyeU8xeWVRbTY0SGtpdjRPVVhKTU95T1l6Tk9uajU1dURWVlZqME9vUkUxX0RFMFVyeldBeTA3OTJZWnZMRm1MNnFIbV9BQ1RpaFl0T2lCUEVSLTg3b3liamszMi0zNVctalRQem9tV0cwRUwxVm5tSHMwMnE3enEyT1Yz?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMmVpZHoybWNUajYtUll3Y1ZDajNSQUx5VUFMbkZxRnd0cTVGTjNhT2FHVVZNUEV6T2ZiT3lyZ0pFc1dfSEZiN2ZwOEF5bUFMMENxb0dEZkxLZF9JOURYLWswY293TVVKekFVb2R2eUd2cEdyWjFiOWxhWUx2cHhYRXZ0X0FzQ2tLeXJLSWw5OFZmaHhDZ2RGQ09Td1pKN25XTFpDekpFZHBFMjVHV3Nn?oc=5",
    "date": "Sun, 27 Dec 2026 04:02:58 GMT",
    "vu_le": "2026-12-27T04:10:39.884006+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Record High: $157.05 Close, $165 Target - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRTM2MzJoVG1tZllnQ1hiSU45c19kS3MxWS1meElmQU9LMzhIUmVYOEUxdF9LQWhfNmJmcE1NSjQyUUx3TE9sTXJUQ3dwVGJqSnNhay1qUzBuRVp5VURVaVdSZEQ2UDdQd0JWLUpGUHlQSmZGUVkzRlNBM0hCa3UyRjU5R2p2SWVKdWktWURKYlNFQkIyZXlybFR4NA?oc=5",
-   "date": "Sun, 27 Dec 2026 03:58:44 GMT",
-   "vu_le": "2026-12-27T04:00:41.098616+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Stock Market This Week: Are SPY, QQQ Beating Asian Equities? - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS1d0ZENqR3ZDUGdGSURZdjRfbkJOQTZRMzB1Y2N6ZVpzNV9yNlVpdU5IMHRqMWtDOXRIMnFtMHBGUVc0aUU2ZGJuM3BLVV9iaW1wbGh4R0xHMEZRMW9QZzFwdFU5TUZNenE3Q3JWSERDZ0NCWkxOWGxQOHNHOXVuY01iWmFyRjUtbjVYSTd5eHlSZkM0M1RXUjRqdVRfcV9OclYtZmpnLWEydXZyc3RkUXhuY1dxd1ljQ29xVWwxZlZOQQ?oc=5",
-   "date": "Sat, 26 Dec 2026 16:04:00 GMT",
-   "vu_le": "2026-12-27T04:00:41.098616+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Called 'Nvidia killer', AI chip company Cerebras has been sued by investors who claim that the company li - The Times of India",
-   "lien": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQdDA2WnlaMjZ1c0tUcXRYd0s2NVM4WFdrTWN6WEFvaVB0Si1LY2lmUWZxeTZFeWhpd0xmSXpQaldmRV80elNyUXRqVlZNTnNmZVRiU0RwbmVfcEFSWWVpYlNROUVsQVVZVEhBaUFmN01oc0NLdTV4QmNSMWtjME9qWS1hWmU4aG9WU25zamFEYWpMbC1aTUFidTZBSzlDanloRGZ5S1o4WHlWRDhnTHMzc0RZUzAySjhXeXBGODNrWS1Cc193YVEwUG9TZjhudXNfSkJEQk55bjA5SWxuQmdMSHBTM25za3ZtU2FZcU95MEo2dmd4eVduTldJQVZNWG4ya2lERzdqUERVOWVDYkdPMzJjWGYydTZiUkppQk9UYVd4NDdjTExndU5wal9IRnZfV3JuR1FraWtjUGczLUpHNnVqUlpFNXVWWC02dXZTZmpNOVUtSHIxSHdLazVmZVkxOURVREpfUGpnQWphMXfSAfMCQVVfeXFMTXdXejYtTk5rbW14dUtDYzZvQ0tleWJJazZhMG9sSU81SzhMQy1HZGJMRGdNNnFFS2w4RV9OblpEaTVkVG1MQVlRRHA1WVQyeVBxOTRCRWpxR0QyUFU5ODNzNUExeG1WMXFiYlJaS0h6b004TzFRUmgzUWQ1emVSNXQ5M050NUYxVUFEeHBJYWJLV1VYVzJGbGlfXy1VdDE0bUtlaTZXVnVwTDVoTl9mX0FuQmtEQk9tdXM5X0Z2dkVlOWVNVTF5aFpsOU1SRlZCMnZUVTE1Qnc2b0pxZkx0LW9pU0IxMnRyM1ktNF9EZWVEU2stc1I5OFZjSnZmbmtMUjJueElwOHI0dU9jclZMWFlZNF9kbUsyYjJ0TVRkRmVfZlpzdnZXQVQtRDQwM1NGN1o1R25HLW41X3JiQlRCSjdOUmplQ2dUd1hmd1NYZF8zZGVkY3l5WThFdnhadFZSbGstUEozbmh6b2h2Z19pbC1TbUk?oc=5",
-   "date": "Sun, 27 Dec 2026 03:41:00 GMT",
-   "vu_le": "2026-12-27T04:00:41.098616+00:00"
   }
  ],
  "erreurs": []

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46829.09 EUR, jour 1.62 %, mois -15.13 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46853.01 EUR, jour 1.67 %, mois -15.09 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Les grandes dates du BHV, des débuts à la fermeture définitive - Bourse Direct
+- [Chine et Asie] Hunan environmental firm Lihe Technology uses Hong Kong as launchpad for overseas growth - China Labour Bulletin
+- [Intelligence artificielle] China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance - Nikkei Asia
 - [Anthropic] 'Do not ignore this': Tech and government urge action amid AI cybersecurity and encryption concerns - ABC News - Breaking News, Latest News and Videos
 - [Anthropic (FR)] Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy? - TIKR.com
 - [Marchés mondiaux] The Christmas rally has its sights set on 2027: here are the three risks facing the stock markets and bonds - Il Sole 24 ORE
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies. - The Globe and Mail
 - [Banques centrales et taux] La semaine à venir à Wall Street-Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année - Boursorama
 - [Intelligence artificielle] How AI Affects Chip Supply Chains - IDN-InDepthNews
-- [Résultats d'entreprises] “Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - The Globe and Mail
-- [Défense, énergie, matières premières] Knowles: A Transition Turning Into A Growth Story (KN) - Seeking Alpha
-- [Défense, énergie, matières premières] PROGRESSIVE PLANET NEW (ASHXF) Stock Price and Data - Business Insider
