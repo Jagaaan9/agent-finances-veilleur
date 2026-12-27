@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46951.32 EUR, jour 1.88 %, mois -14.91 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46855.4 EUR, jour 1.67 %, mois -15.08 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] The Santa Rally Reclaims The 200-Day - Seeking Alpha
+- [Bourse de Paris et Europe] "C'est terrible pour la vie du quartier" : le rideau se ferme sur le BHV, emblématique grand magasin parisien - Bourse Direct
+- [Intelligence artificielle] White House reportedly says AI chip bill makes Taiwan attack ‘inevitable’ as 1 January deadline nears - CASRAI
 - [Chine et Asie] AI-powered hack hits over 50 Chinese payment firms: report - The Business Times
 - [Crypto] 5 Altcoins That Could Deliver Significant Gains Despite Bitcoin’s Market Dominance - 24/7 Wall St.
 - [Crypto] Trade Crypto CFDs Online 24/7 | Tight Spreads - ThinkMarkets
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Could Stellar’s Growing Adoption Push XLM to $1? Gemini AI Examines the Possibility - 24/7 Wall St.
 - [Crypto] XRP could post worst-ever Q4 loss - Yahoo Finance
 - [Anthropic] Quanqiugou Daily Briefing - 2026-12-27 - Buttondown
-- [Bourse de Paris et Europe] Comment les appellations d'origine protégée (AOP) sont visées par une loi américaine - Bourse Direct
-- [Intelligence artificielle] SpaceX $74B AI Data Center Plan: Texas and Arizona - shattered.io
-- [Résultats d'entreprises] Micron Stock Looks Dirt Cheap—So What's the Catch? - MarketBeat

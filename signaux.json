@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T20:30:41.232097+00:00",
+ "mis_a_jour": "2026-12-27T20:40:39.005363+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46951.32,
+   "prix": 46855.4,
    "devise": "EUR",
-   "jour_pct": 1.88,
-   "mois_pct": -14.91,
-   "volume": 71.95780993,
+   "jour_pct": 1.67,
+   "mois_pct": -15.08,
+   "volume": 72.14128459,
    "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "The Santa Rally Reclaims The 200-Day - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX0R0MThITVpvc3d6ajNxTmc1OWt3WEVrTUZzdVU2dTZxMm9CM09QNjVXMHIzaHdZSGgwREE1TllFLWVIUzM3WElwZXpPWVNqTE0xYWZfaldhSEZFOWt4dk8tMDdRTmV2aFlQeEdwVy1DczZQUkNBSzJJLUhfaWI0OTRqRkhla3ZKWE84eVhKMFNMX3IyMmd0cEpuVTdWMlpfbmc?oc=5",
+   "date": "Sun, 27 Dec 2026 18:30:00 GMT",
+   "vu_le": "2026-12-27T20:40:39.005363+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "\"C'est terrible pour la vie du quartier\" : le rideau se ferme sur le BHV, emblématique grand magasin parisien - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRTJyd1dTcFlqQXlQLTZ3UUw2QzVESElUX0VSamxYekRuQmd4dEVOR0s3OXlqTHlpZFM4eDJ0SzVKNWxYRVRKajZrNEVxakFRUmtoUXlSd2tmbHhpTnVhUEhzSE1YbWJTVTdJcFhpT1R5ckFIQVFIYTByQ1VMaG5oU182ZVpaTm5hUDhNemcwMy05VDdDV21ldHk5UVpCWHRwdUtWTGluZ3NubFd3SW5wQzFHVVM0bF9HczQ4Vy1KcDQwdThzNWNNRl9VcDF1REg2OEVYY0I1OU5jS0tHMzNwOUVzVGJPa01tZ1FRNXFKZlF3Mm56UEMzUzdPLTlvNjFObjZEcXRSR1RoN0tpN3FYQTBXZXgzMmR6MGlSaU9acU80NHFCLUNsOWJGWQ?oc=5",
+   "date": "Sun, 27 Dec 2026 14:13:00 GMT",
+   "vu_le": "2026-12-27T20:40:39.005363+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "White House reportedly says AI chip bill makes Taiwan attack ‘inevitable’ as 1 January deadline nears - CASRAI",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYlFoYm9DdVdiWlRXX1BPbWlMbGh5akJKZVp1LXBWeUlpelZRd2h4OEpmRXZTLXJCSURDWWd1ckg5WlZncDdXU0gwZHhDUkVIYmxGZVZETWxubTZTTk40M3pRZ2FkRTltUVBiNFpzbGs4M3VsODB1N0F3X3BCZWd3bmlXRlFIQThETkRZLWh4dXQ?oc=5",
+   "date": "Sun, 27 Dec 2026 20:30:01 GMT",
+   "vu_le": "2026-12-27T20:40:39.005363+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "AI-powered hack hits over 50 Chinese payment firms: report - The Business Times",
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY0xjamhpa3haR1RxM1paTWtTTFk5Q2dmZGxnUUVfbjI5UkJmam1YanhObDI3M0NmT3JwSm85RW5JY1RqaWYtZXg0WVFwZ3RkTFlaQWZNWHBGWGxxUHpyMi1Kbkl6dXdXaDVfakt6VnBsRUI4UVJVT2dEMVBCdVJMZGVOcXM1bkpSMXRIUEVfcl9sdXY4Q0VkdjNjcjF3aUNiTXpzeUZ6VzJ4d3dyTURKbDZhS0RLMnlvSGNZMktndlZVdw?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQamQzSWZCMHFGRjhSWmhhNnJuMmJ3cnVzR1JvTTNJbDhOcjV5ZjdOVU95bWlTSU8xUE9lMjk5RFVmZ19DUlJqdmI1eGZhN2hiMTNGdnR3WURFZ2dyWHVlZWhGT09fUFo0T3A1bVJLbUZfOWd2eWRHM3BLTXVmT0tvS0hINWdUUnR2ZUhHbjhPLXZrRldwbVpjaGVjSHNGVWJhMzk3VXRlMGJ0NjVBNlhncm00S053eTNCOS01MWM4OEctcjNmM0xtMGlreW83U2c?oc=5",
    "date": "Sun, 27 Dec 2026 05:41:00 GMT",
    "vu_le": "2026-12-27T05:50:55.057295+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnNJSVU5SFJzeFJlOHZQX0hyR2wtUEJsQVA0NEtkN3M2NnZfWlpQSE8zclRDYmxvQmgwM1dxbzFkLUZzVU1KbFVraVVoWmVBNGo0SkMyZjUwMU4xQ2ZlY19XWk1RTkdCS1NfM2F3bmxZUHZLSEFNWmVHNkt4QVJuempzdG85dVp6Z3hnMHFtdFY1RWk0eURV?oc=5",
-   "date": "Sun, 27 Dec 2026 05:09:00 GMT",
-   "vu_le": "2026-12-27T05:40:45.239116+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Cohu (COHU) Reworks Leadership As Fair Value Narrative Still Points Higher - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVDU1cGx0WUMwLVQ4bE1sVkhCMFloOEhzNEdIcGY4ZC1JbGRJdkxYSVotQnZtdHB4YjN3MDhsVXNHQzVnbkhhaXJ2M0QtYVpfd2dSNUZLczZQWTgyaWg5SWRwMm81Q3ppMmRocmFTaUQ1ZFpwSXViYUlNdEFJb0N4dnVpeWY4dUpDQ0pSU2d1V0ZlRXpFZVZBb3NUOVlPT2pXLWpnYThFNUk1cGVhby1UV0dvbE01RnJxN0J0eElUXzI4T1FNRURXbtIBzgFBVV95cUxNaEUxQXlQLWluSU9aSzRjWHBzMHlJMXl4Snhmc2pkWVRyZ21YbksxY3BtVGN1clNGSTd2eVAxUEh3NlJfVDZzdjlJVXJsVDAtVWJ5a1BhR2p6M2F4NWpPNm9HTW91bnR3bnNjTWNSeDBDNExHVW1MZlpPZ3hTZm1wR3pEQkw0dVN0ZXZJT2N2SXhyZ2k0S0RXYk9NcWQyY1M5Q3hTMFlPX3BZbDVLOUtfSzViWlJ2bXpCU3lLY0s5NWxSaGU2dU1pejB1elh2UQ?oc=5",
-   "date": "Sun, 27 Dec 2026 05:13:37 GMT",
-   "vu_le": "2026-12-27T05:40:45.239116+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Yearender 2026: India's real estate market shifts towards premium housing, flexible workspaces - Fortune India",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZVdPNmlESTZnV3g0azEwblVQU2tfM0Q2bDNDakZ1a2xELThIVGJfSzhQNlM4c2EyNjRKNVNrMjc1T1FkX0Y0YWdfYXF2UEZ2MmRDZk4yNmwxUnUyNWxvdnBtMmhqV25RQkMycW15QzBXdHpDQjAyZHJVNklhRmVtcnZqYjJJS2xKLUNDWERadFpZM3MxS2llYXlrbGRzMm1pd3RCVEpzMWRwSm1hdi1EUENBYXptOFVJYlRBbG9wcV8tOWFFbmRBRHdwQl9BRnpHWklHSDF30gHjAUFVX3lxTFBVRnVGTW04ZHJYNzJESzNZYXh2X01EMmdWY243MF9ROE1uSWdscDFFQlNZNmtGaFkwZDZaRVMyZnFDWlRzWVVkT1lYR1h2NTBKc2RkaUVFc193dDlSUlVYS24zUjJYLXNfZU1ubmlkVDdlSkp1Rnd5UnJYZDVRUF9tVmVqT2ZXWFRzX3BrTmROTXlZSG1ka09PeDItWG5CdTEyV1VfUmowX0hUU21MeDFKUS1uNjVhQ0JrUlJoX2lYT1FkTG5Od3hVSnFJajZFT0hJajRLRnpicTZYcjRuSE1Cb3Rz?oc=5",
-   "date": "Sun, 27 Dec 2026 05:30:00 GMT",
-   "vu_le": "2026-12-27T05:40:45.239116+00:00"
   }
  ],
  "erreurs": []
