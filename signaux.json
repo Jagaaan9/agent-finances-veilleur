@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T17:20:39.348285+00:00",
+ "mis_a_jour": "2026-12-27T17:30:38.526303+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46628.16,
+   "prix": 46629.05,
    "devise": "EUR",
    "jour_pct": 1.18,
-   "mois_pct": -15.5,
-   "volume": 49.09346675,
+   "mois_pct": -15.49,
+   "volume": 49.16420215,
    "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Cisco’s Next Big Move Could Catch Wall Street Off Guard - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaExLUWlsWEZpZkNBRnFJYzluZk9vMGpWeWtxWjNCVWxLMnpjTUY5S2NQZm1vWnV4R3JpUzR2UEg0TXdIczJoZXU3b29jbXV2ZjRjaWpFZmFjSWY1eVlYemZjc3RTRHdDWTc0OExIWGdrdzFqaDlJbkRvdUhmVmxKMGFGM2pjRm5OTDhBVWlpbGp6Mzl6R1ZTbDJPVEFoYkE?oc=5",
+   "date": "Sun, 27 Dec 2026 17:03:00 GMT",
+   "vu_le": "2026-12-27T17:30:38.526303+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le WSJ alerte sur une nouvelle menace d'inflation, prix en hausse - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXd5dDFlUkJlN1dVR1N3UkJ1Z3BDNWZjTzRCRDhrUTJuX1FkaGZsR3ozcm1QaHpYdlh6MHB2ZUFJaGUtMk1pYUlsQ3dSSGlQc09WMFdBMHZoa1JpV2g5RFVyRGFNX2RiMUVOSGF1eUFsTjg3bzcwc2Y4U0NuR00xYzIzdDNCdUVRbWpCNHJsbTlBTXk4QWk1U0dKTFpVdEpzUXBB?oc=5",
+   "date": "Sun, 27 Dec 2026 17:27:49 GMT",
+   "vu_le": "2026-12-27T17:30:38.526303+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "HK ready to anchor a new era of global bay area cooperation - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrd1JfdGhYYzJFanExMmc3eGk0QWVFZGZ6Wm05SzNOYnh4VFhfR092NXdRaWM5dmQ3VzFzUWcxbEpOeEtvbkdnWVdERUIxdHhLNWc0X2c2YnQ?oc=5",
+   "date": "Sun, 27 Dec 2026 17:14:08 GMT",
+   "vu_le": "2026-12-27T17:30:38.526303+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "PERNOD RICARD SA (RI.VI) H2 FY2026 earnings call transcript - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUDhob3ZCS2dYY0haM0JJNjdCLURDeFVCWjdNejBBcFUyeHU3a3dvM0JNSldpa3Z5a3FiTW54Q0NUZlFSWDJGSHpONVFySUp5N1Zfd2xvcDdKWEtSWVVtX2ozRkZWYWFRX1VvMG1HWllNZkw3alNJSDU5cnpmbjYtcGtmdktJMDVyM2JqVy0zcw?oc=5",
+   "date": "Sun, 27 Dec 2026 02:29:35 GMT",
+   "vu_le": "2026-12-27T17:30:38.526303+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Want $10,200 In Passive Income? Invest $100,000 In Each of These 3 Canadian Bank Stocks - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa1ItQ19PX3E0SWxUVFB0YTlSSGNXamF0cS0zTlpKMHlwYTNTYmxoQS14QXF2b1pqQjBQQV9DNEJnTTI1SjhjejN2MVBDT3JwY1ZaMG9aRnNUbWw4YkJjNHdFVk4xZHJGblA0Y1RWTHhESnc3OG14OUlMRi1TUU5BN3JoaElqWXVzMkVyelpBeV9TYTFVZHl2V1pPTW5TWHFoUGpCelZza0lMZFhNZW5IWjZMWEVtV1RIY0VHN0dVZVVZZzVT?oc=5",
+   "date": "Sun, 27 Dec 2026 16:07:00 GMT",
+   "vu_le": "2026-12-27T17:30:38.526303+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 27, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLWY0enBrd0Viak5HbjBOV2xCc21wZUFaaDljTnNvX3Y5SUxodWZELWRDYzZWQTRQYmVqNTN0ZW9BZGc3WDdYUnlKRFY0Z2M3TWFOSEFPVWl3RkVQVGFJdkN4bE12ZUFmOG1iOUVQTjdzdE9uYzFveTFFWkhFNE1RTEZ6ZG1WOXg0ZWlnRUc3RXVMZXhxSzRNVjkzQ1FvR200OGh6Z2FHZE95MHNNbTdwUw?oc=5",
+   "date": "Sun, 27 Dec 2026 14:03:17 GMT",
+   "vu_le": "2026-12-27T17:30:38.526303+00:00"
+  },
+  {
    "sujet": "Crypto",
    "titre": "US Strategic Bitcoin Reserve Sparks Market Shock - Briefs Finance",
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTR6d0pHRG94cXZha1Y3czFqby03VTFEejNGeU5zYXVRaTh6WnNnR3otZk81eVRQT2ZHOVFaVWtJUGRfblIxck50Q1lKY1l1dmNoN0h5NzVRbW9ma3V5YVNEdkxtR090eVFaRUZsSk5ocWRxTDZiMFl4cmU5UmdwOEl6Q2VGVWhDTFBzRm5KRHZyZw?oc=5",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOenc4UmlFVVlpTTE2eVZ3cVVxNmowOGE4X1NvM3I5aVRmbXJaX3VkeXptV0xaVTFoeVJtbXI2Q3Q3MGNlZ0NUcHNYS2tCQkkxODJVM3dkbHpCNE85ME1HdkFVbzAxa3lVS0doamdqdFEtcEYzb25FSllYelpENjcyR0YwcXh2bU9HdFlFZjZsZF9zNVFNUVZXaTJ6NU5sb1FtRlpqS0I4QXFSNVhTU2dF?oc=5",
    "date": "Sat, 26 Dec 2026 06:08:30 GMT",
    "vu_le": "2026-12-27T02:20:41.332139+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Thai prime minister visits Hong Kong’s Che Kung Temple on private Christmas trip - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdEptSTBjaC1KUTlFOFRMNWlCOWl6LUxLcm9sQkRtcXV5djJ5TlhzbENIM0VScG15TkVFemJHakg5Zm1uQUtTMU9lRjVMblR2LVljeHg4UDlhbTdXOGsyY3VOV2FRRmI5ZmNPOHh6TWFqeDJxOXlCUDRVYnFIWjNGdWZLTHFJVzJqVUp6ZFhKeVZfWUQ2MlNtTW9kUjUtOFczSkFwV0xEWXJpeUYySUpwTkhBQU93cGUyQUxBeGNQdXpTb2_SAcMBQVVfeXFMTXRKbUkwY2gtSlE5RThUTDVpQjlpei1MS3JvbEJEbXF1eXYyeU5Yc2xDSDNFUnBteU5FRXpiR2pIOWZtbkFLUzFPZUY1TG5Udi1ZY3h4OFA5YW03VzhrMmN1TldhUUZiOWZjTzh4ek1hangycTl5QlA0VWJxSFozRnVmS0xxSVcyalVKemRYSnlWX1lENjJTbU1vZFI1LThXM0pBcFdMRFlyaXlGMklKcE5IQUFPd3BlMkFMQXhjUHV6U29v?oc=5",
-   "date": "Sat, 26 Dec 2026 14:42:32 GMT",
-   "vu_le": "2026-12-27T02:20:41.332139+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Northern Small Cap Value Fund Q3 2026 Commentary (NOSGX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGh0WTBFN0Rja0x3U1BidVk3MVpjaHY5cEVYV2JkcEtCNnNkdWdBX1VQRnh3YzUwLThVa3cxVEsza0dJUEJyNUtqd2tBLTd3NWk5bER0YjNpX2REX2RpZGkwWV9RUlZ3VVFtWDEyd29lcGw1V1ptX3Bmcm1jeGxvQ09MUmUzUVBrd3c4T3BrM2VLaEE?oc=5",
-   "date": "Sun, 27 Dec 2026 01:55:00 GMT",
-   "vu_le": "2026-12-27T02:20:41.332139+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "What Constellation Brands (STZ) Non Alcoholic Push Means For Shareholders - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX0ROejF0NHVNd1A0VG9icUtXLU9mY2dWYlBrdG1DMGQ3cU1RLV9ULUVzQWxFU1JxYk5lcC04VkVDZXk0Tmc1UmdFdmQ1bmx0Y1NqcEtDNlVaMzd6bWVvMjkzOFAyb3ZzeGQ3cnEyV3FPTDRrUklvTDRNZjUtaGNmNjlZYWZSNDNpU3QtUFBndG45R2xHNl9NcjdtZGtJQ1Fud2xpYnUtUXZ3d2xtc2dTQURSSWhYRS1GNndhTG5PRnB2WTBxb0pIYzV6WEhTa3ZCdF9WUjNxcjBSeS0tYkhnU0JjSdIB6AFBVV95cUxPQmplcU55MGtISFRvX2NWbkRpZjQ0TnV2NDg3ajJ4WENGMFJTZ0czenpoS2hLeEVKZWxtb2hfV0UxbnpwRXFpeUl0aUJtcEI0R0MtdC1EX01hUzU4amNPN2l0QVV3OUtrcmxlWG9teWtOOUhWNkhoN2kzY3ZNY2h2RUFBcmZqRzFoa2dyNTJ4SncwM0s1RUtpYUlZRXJoT0ZBUFVUMGxvWW03aGNSeGZOSW5ZRDBZdUtYWDNJcG9GWDIxZjFfSWtUVFlHYzduQnpQd1VDZ184NFBIVjJHTE5jRy1qUU9oakND?oc=5",
-   "date": "Sat, 26 Dec 2026 06:09:28 GMT",
-   "vu_le": "2026-12-27T02:20:41.332139+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnhkRGNpTVJZbWZ1QU9CNHVmT1JkZmdRZ0NMU29GYlYxd3JVYk5EOWdhU2U3LWprTHkxUG9PSWN3cVBHdWgtWjE4UDQ0MlRwNVZtTWVubjZaNFA3LVIwaW1JTzJ4QUI0YWlxTFpSZlNVR2E3WlRSTk1VRG80VnJCVXdxRlJ6VzRoQW5rQlNMTGJlOTRVUVQtNzduTVhXS0JfcElHN2Nzc3lTU1gzWjl0VGp4OTNuTmYtSkNJbHVmcTU?oc=5",
-   "date": "Sun, 27 Dec 2026 02:00:00 GMT",
-   "vu_le": "2026-12-27T02:10:37.976169+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Can Hong Kong’s drone shows scale new heights with end of ‘Symphony of Lights’? - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRGRQZkpOY3RZcDk1MkpkWnJScFpJdWF4aFhJNjhxbDhxTW5aNmxzRjBkbWV4RHAyeDB3SjhKam1NMnV0YkMtdTAzUm1WNnY1ZVM2eVNxNmxSTlVZMTVRVVVEMzdBY25WejF0dWN3TGR6MlMxMHlZbU4tNnR2d200cy1jRDJobTBFeDdrUXRyWDk1aDVnaGlsd2dUbXpScDBlWWItWXNsVkxwUjN3UFUyV1JoTTFvalFIMjk1YzZmV0VDZFByLW9oa1RDb2ptLUXSAc8BQVVfeXFMTURkUGZKTmN0WXA5NTJKZFpyUnBaSXVheGhYSTY4cWw4cU1uWjZsc0YwZG1leERwMngwd0o4SmptTTJ1dGJDLXUwM1JtVjZ2NWVTNnlTcTZsUk5VWTE1UVVVRDM3QWNuVnoxdHVjd0xkejJTMTB5WW1OLTZ0dndtNHMtY0QyaG0wRXg3a1F0clg5NWg1Z2hpbHdnVG16UnAwZVliLVlzbFZMcFIzd1BVMldSaE0xb2pRSDI5NWM2ZldFQ2RQci1vaGtUQ29qbS1F?oc=5",
-   "date": "Sun, 27 Dec 2026 01:00:11 GMT",
-   "vu_le": "2026-12-27T02:10:37.976169+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Northern Small Cap Value Fund Q3 2026 Commentary (NOSGX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMFVyYTJaRTR5dFJyWU1rWmZYN0hjLWdLR0ZndGg0MmlIR0k2cW9RVnY1RFRfRGMySDRBTGdQNnFOZnhfcnQyTHJ0cGRLRG1VSmEtV3NiNzc2ZENTNUEwMTdvLV9KMnkweHdFcUpjZlpCR0d4RnBXMk1KU2I2MFNKU1pwSUV3Zy1DYmVkWFE2SHU0RHlfRkRucXlwX0JqRXpFLTIyTEVrREM5UVg5?oc=5",
-   "date": "Sun, 27 Dec 2026 01:55:00 GMT",
-   "vu_le": "2026-12-27T02:10:37.976169+00:00"
   }
  ],
  "erreurs": []

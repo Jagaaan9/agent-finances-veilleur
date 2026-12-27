@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46628.16 EUR, jour 1.18 %, mois -15.5 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46629.05 EUR, jour 1.18 %, mois -15.49 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Cisco’s Next Big Move Could Catch Wall Street Off Guard - 24/7 Wall St.
+- [Banques centrales et taux] Le WSJ alerte sur une nouvelle menace d'inflation, prix en hausse - Bitcoin News
+- [Chine et Asie] HK ready to anchor a new era of global bay area cooperation - chinadailyhk
+- [Pays émergents] PERNOD RICARD SA (RI.VI) H2 FY2026 earnings call transcript - Yahoo Finance
+- [Défense, énergie, matières premières] Want $10,200 In Passive Income? Invest $100,000 In Each of These 3 Canadian Bank Stocks - 24/7 Wall St.
+- [Crypto] HYPE price on Dec 27, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Crypto] US Strategic Bitcoin Reserve Sparks Market Shock - Briefs Finance
 - [Crypto] ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP - Yahoo Finance
 - [Anthropic] Should You Bet Against Anthropic Stock At $157? - Yahoo Finance
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead - KED Global
 - [Pays émergents] Indian Stock Market 2026: A Year of Volatility, Resilience and Reality Checks – What Lies Ahead in 2027? - JK News Today
 - [Anthropic (FR)] Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy? - TIKR.com
-- [Bourse de Paris et Europe] Bourse : l’Europe a raté l’IA, mais elle a battu Wall Street... deux années de suite - Le Revenu
-- [Chine et Asie] AI-powered hackers hit Chinese enterprise payment systems: report - South China Morning Post
-- [Rachats et fusions] Saudi stc’s $575m Umniah deal includes fibre and a digital wallet - https://houseofsaud.com/
-- [Petites valeurs en croissance] Insiders In Rent the Runway Left Out From 22% Price Rise After Disposing Stock - Simply Wall St
-- [Banques centrales et taux] Bourse : en 2026, les Sept Magnifiques ont disparu - Le Revenu
-- [Intelligence artificielle] Cathie Wood on AI Chip Shortages, Elon Musk on SpaceX Shares for Trump Accounts and More: This Week in
