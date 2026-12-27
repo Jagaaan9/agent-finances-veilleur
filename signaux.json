@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T19:40:40.504629+00:00",
+ "mis_a_jour": "2026-12-27T19:50:39.814441+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46861.8,
+   "prix": 46874.95,
    "devise": "EUR",
-   "jour_pct": 1.69,
-   "mois_pct": -15.07,
-   "volume": 70.40356275,
+   "jour_pct": 1.72,
+   "mois_pct": -15.05,
+   "volume": 70.64551784,
    "volume_relatif": 0.44,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,62 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "L’accord de 120,5 milliards de dollars qui lie SpaceX et Anthropic, et ce qu’il pourrait signifier pour les deux actions d’ici à la fin de 2027 - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdUstXzZ0N3M1b2hLWmFTV0E1RWRNcTJhLXhPbFZfdGVyVHRyZ2VNcGF1eGNYbWxpak9lMGhsb2RRT2FROHFoY2lMMW9SWExfOWdnTGUwZ0VxQUo1SVVOS2RRSDlUMzZZeDBFZ2pCVTdLeXFsODlRVWJ5Smxsc1NZb1JqVHlMdy1pNmV2blR1ZWdyanNXY2hOM3dGUXcxUmZxY29QRnNldWRwaWdxemIxMnpxckJaaS12bFM1LVE5TEV4REF1d1NTaWdIQ24zc1ZHdTljdlNnUHh0UUhwenZXQzZOVlpDbzNvLUxLZnJid01XaDhOcXFzUXI5NA?oc=5",
+   "date": "Sat, 26 Dec 2026 21:20:02 GMT",
+   "vu_le": "2026-12-27T19:50:39.814441+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "If the Stock Market Crashes, History Says How Much Worse It Usually Gets After Wall Street Calls It a Bear Market - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMUNjaGhmNXlSUzc2NU85dUdCSDMxV3M2T2N1Z1NZTVV1dEdlbmgza1hPSkZNYmtPTlc1bEwwTUhvZXZjQmVibUJiVlhkeURoazlZN3M5QXZfN05LU0t6NUFKYl9WSzNqLW03bzlqeDVoWExBaHNvZUdnczAyRktBQ0d0bEVuNlI0M2FHNjlSZUliMVVVb0NxR3BTOWV4N2dxOVdCam94UHhUd24wMXE1Y2ZiUkZ4TDM5TFlqTUxyb2tzNUliWmZQZW9YRHRMVVdDU2Vwa0d4TjllQWFXNmg3VjdQZy16SWJYRmRB?oc=5",
+   "date": "Sun, 27 Dec 2026 15:53:02 GMT",
+   "vu_le": "2026-12-27T19:50:39.814441+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Menaces russes en Finlande : Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Poutine - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPdFZ3N1hmM0RRVlk1ZWQwY0tnRThIOUtCNjhfNmdtUUJ6bEpNeDV0dU03RWF4NE1TZ3I5OXNhM19BaEZWS0tjTF9jeW13SE1mSEZaaHBoWk1zZXBtOXFBd2IwcXprQlRYT3JLa000SXVLNU82NUVGdl9YMFh1QzhFcFN3MjI0d0tZc2JZX0dTTndLYV9SSFdmU3F3Tm9PajBRQWVVdlBvTGVHcEwyUUZZNG9UTGZRSXRfVUQ2RFZsQjMtbWtfSW8ta1EzSVptYmdVVF9RWWNMTDN2NWZZZGNjUktJa0NydXZwa3ZJRFVxR1JubWVtVDRianZVWWs1aHpPWXBqWHktRmd0S0ozX3p3SGppZnNrSVZqTnpxd2lDNU41eWQwY1k5dC1TQmhRdm1sd3RrTGk3MGM?oc=5",
+   "date": "Sun, 27 Dec 2026 14:29:48 GMT",
+   "vu_le": "2026-12-27T19:50:39.814441+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "HK ready to anchor a new era of global bay area cooperation - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSeG9sMFIxUlJoNzg2WFRKZm9FVjl1V0k1ZWVUb1E4ZWhRRU5XNEpCZGQtclJhdTNET0xnM3E2bUpHQkx6dmhDZkZid0h0WFBPeXBaRFVB?oc=5",
+   "date": "Sun, 27 Dec 2026 00:52:00 GMT",
+   "vu_le": "2026-12-27T19:50:39.814441+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Nick Baltas says 2026's real story was under the index, and AI's bill comes due in 2028 - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMUTRDb3J3MnBaQUUzZEtPMmFiNUlSWmlwSHlNV0ZlNFBlLXJoaFVYejV5cXpZamNEYmxlSGZHODVDUEZ0X0pWMFZuWU5EQ1Z6MDZ2Q0l5R2s2ZlU?oc=5",
+   "date": "Sun, 27 Dec 2026 18:08:00 GMT",
+   "vu_le": "2026-12-27T19:50:39.814441+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why Performance Food Group Company (PFGC) Could Be a Smart Buy in an Uncertain Market - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdEZZQ0l3em45ZS1nUV9BQnVZbjFWSHltNmxrWGE5ZXRjbVZ0RWNjeUlDWWZwdmIwLTZzYzRXY1REWFAwUUxNaU9lb2YyNEtqeUxvdm90dzVPNFlMOWt5UFhnbm0ySi1QMWdqYjhIUWRWYmJKcldKeFY1SnJuT2ZGeFlYbkY4SE9Zb1BMc1A1cGdkdTVCcWNYTVpMaVNJY2Nw?oc=5",
+   "date": "Sun, 27 Dec 2026 19:15:38 GMT",
+   "vu_le": "2026-12-27T19:50:39.814441+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Space Stocks To Follow Now - December 27th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR1dGMDR3S0RPZWFVQW5IN1BlWkE2ejBtV1RSXzJkanlGMnBRSGpkOWRzZm9pWkgzQ3FBMXkzWHpKM2htTUMtSVMzUkhfSUZMQWwwWVVzbzctci1FMFN2S2dSREJlMXVCd3Vyb291NWpUbzB1OEdWb2RUMTBHTDJlZm5EZjUxN3F5aENsYmE4eWhhaFZvRmRvQTBkRUc4ajNK?oc=5",
+   "date": "Sun, 27 Dec 2026 19:12:09 GMT",
+   "vu_le": "2026-12-27T19:50:39.814441+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? - www.stonex.com",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUpSeTZEYzUtQ3dzODY3bXVtNnNPMkRfXzR3azlJVGlWRkhoS0lNNFZCdDQ1M25CMGhaZmJjc1VUZEdzTUl0bnZ6MWJwYTFTVkRWQzRJRGV1bFRBMlV0eW5OQkEzMHNLYmxZbzRUWnF5ZVhSLTZuWjVLekJUY2dzdERjOTRvanpLeENWMDJ0cFJLa19jMHhCY0NfcUczdVgwVi1zdzdFZFYzcVJmdy1XcGI0YlRnaGJj?oc=5",
+   "date": "Sun, 27 Dec 2026 17:19:55 GMT",
+   "vu_le": "2026-12-27T19:50:39.814441+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com",
    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa0xWUWFuQnVVb0gtU3hDRW5WdldSSGQ2T1YwdE9IcW1fcUxVVEJLWGhIRzdMb3NxUUIxbUltdkVOUnR0YUhJTENIWGVLZmIwcW9Ib0dyM1dhVFB0Y1Y0SEJmRi10YnpZS21jNjE1U01NWGVacEpkMWZ6M2VnM3NEQmpLcHhvTmRsRlhyNWViNlJaMU9VYlRZS2x2eUpBR2hFX1ppZ2N2ZVAxT0NNZnBYc0NfZlA0WDVRR0E2Y19nTEQtNnU3ejdPTGk2X1poeFRSX3p3dmFmaTY?oc=5",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR1h2cFhyaHE1TTh3T2FFYmc3eEkyQV9BRHdOeFZFNVRfVEdnVHg3OGc2QzhOa1NOcWlTTWtySkI3dE5sYkt1V2VHRWRyR3g3c1pEei1MbWlybzVRUm54ZFpRVnBpTDNVMnB5UzlJWFF0R1pYZnRNeS11YlhXOS1oRjZyZXhPaTJvT21vVWVkbGhUOHdCQ1BCZmJuQVVkTTh1STJ5Ung4U250ampqOEE?oc=5",
    "date": "Sun, 27 Dec 2026 05:00:00 GMT",
    "vu_le": "2026-12-27T05:10:51.893271+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "OpenAI Reportedly Asks Employees To Target Revenue Over User Base Ahead Of IPO - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVnM5V2xKQVlyV1U0Qktab0ZMS2drTUM5dU1IcTY4Ym96NWZzRVIwaW1hbXVsaHhhQkg1T2szelkzdjd6OUNDdkpxYVA4RFN6ei0tZG5mZHZPMnZxZ3pkekl0V3p2dDNabmFwNEppeWt1eGtKSkhBZU00YTJkeEJ1R1JDUDY3enZ1X0RjeEpJLTFmT3psQkhQNkR4TTdpMDl0S0dZZ1VuTzJKenVIT1hyMkVFTk54V05jekc4dk9vWkhtZVhHb0ZYVy1ZOExITFZlUllPOURyT3BsUXc?oc=5",
-   "date": "Sat, 26 Dec 2026 17:21:10 GMT",
-   "vu_le": "2026-12-27T05:10:51.893271+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 27, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdWJGaHBQNjd3b0hoaFdFa2xiWldFUWJuNnBSdzB0ZE0wWF9EZzM3WktPTG1uWVFZeUhDM2lVT3RHdUtONkQxVnI0UzNvYUd4MzRMbEsteE5PR3NBX3FqRURlNUdJNlppSDJYNEJ6dk90b0w1UExONUpvUHRhVVUyQXF0UGV0TzBMVWJIdkR0bnB4RExqc3BKMDNGQWNQMERCbmszd0JFWWM5M3E1VGc?oc=5",
-   "date": "Sun, 27 Dec 2026 05:05:06 GMT",
-   "vu_le": "2026-12-27T05:10:51.893271+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 27, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSllyWWpzeU1SSTl4YU5YNXpQY0NGNW5FaUpRTGk3ZWIya3o2TFBWUmE3ZlJZTUwxdTVTYWlGNUk3Sk5vU0IzbFpqN3FKN0VPdnJMZmlBTG5IQXhrby1fSkFzNVRNWWNHQm5LY2w4RmdzZW92cEJlb0dzVHltQVA2cm9GSEZiQXlhTTZnYjJDYTVFT0w3RG1VNFJQbWV0dUtWeUExMDVtdzNQQjRlTWM3ZDBzZUk?oc=5",
-   "date": "Sun, 27 Dec 2026 05:05:08 GMT",
-   "vu_le": "2026-12-27T05:10:51.893271+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "COLGATE-PALMOLIVE (1CL.MI) Q2 FY2026 earnings call transcript - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXh1MG5WdkcwLUFOMTJ0OVEtdG9EM1Y3RnZBbnV6R1BwWHQ0TFUxMVRGcFdLTVBXMHN5Ukw0VlhaSzJlaGd5dnl2OF80SDg4RnFjVkhqeWJqX3N2RWhHeml2NzNxMWVFcldob1h2RWgtWldHOXBvNXg4bWZVWDZRbk1YTTNOUzZCOVRrd3Z1SkM1dw?oc=5",
-   "date": "Sun, 27 Dec 2026 01:48:45 GMT",
-   "vu_le": "2026-12-27T05:00:41.046574+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin's First Two Red Years in a Row. Is a Bounce Due? for BITSTAMP:BTCUSD by realtrademaster - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcWdGbWg5TlZSSF9Cck13VUVvTW5Gd1pGa3pvWDlSSmVGQXdtUHBHUEJaX0JnRnBzTm1pM2JRUlZxMThud3RQYUloRlpaX01nYlFkR0V3M2Q0Y2o5dndscXBPd3c2eTE5MEJkUGtVOTlsZ0VybWczNFN6QmNodGRNZW5KcmRvcGtjNF8zMkdZM3NySThQajU5RGoydFlub3Nyc3R3Q3ZtZW4?oc=5",
-   "date": "Sun, 27 Dec 2026 04:01:40 GMT",
-   "vu_le": "2026-12-27T05:00:41.046574+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "BE Stock Extends Selloff After Q3 Print, But Morgan Stanley Sees A Production Ramp Ahead - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM3hzN1Z1MWtiTWV6Zm8yVVZsYVRjenh4ZEFjLWZXUE5xTl80NEdvWGx5MW5DN3lsMlJ5c1VGaTNCSm1vWThWQUk0YVNqbnJLenIzLUtQNWdLeW9DdlZpM013dF94aGx3YjRSbFhYSGh2OHJBM0wxU19JWm9zc2J2V21sQ3ptSFhfSUR1c1ZiTWpRZ1BVaE04UWFjNGs1SHBvT3hZOVlqTWo0VTJqMXJCVXBPZTY3Q3NuQkZVRG9NU1ByZ3BJTXhoalYzSG02U0NmVHJULUdMX3pGU2hxMkNPa25fbktwZw?oc=5",
-   "date": "Sat, 26 Dec 2026 17:01:34 GMT",
-   "vu_le": "2026-12-27T04:50:40.179898+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "\"Buy the Future\" With This Trio of Tech ETFs - Barchart.com",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTjliN0g1b1IxQXI0YTZHZkNfcFpId3B0VzhVNGZxY3N0SGt1U2RrVFAyY0VwN25WZ3dXeWdwNEYxNlh4TVVZenI0MGM4QnRmQXlnaVFUcDJ4TzNOUUxPQjcxWEwwOEg2T3BINnNvczdPdWlxeUlheExvaE51Q0Jnemx4cU1wN3I5anBzUHUxbw?oc=5",
-   "date": "Sun, 27 Dec 2026 01:00:03 GMT",
-   "vu_le": "2026-12-27T04:50:40.179898+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Watch Former NSA hacker talks Trump’s AI chip export bill, security risks - FNC - FOX One",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0JQeC1IT0tuOUN0NUQ1R3JYS0JQWlZWanIzeFNudVJBMHJpLS1tQzNKOEg0d05EcnV0UDkyZFFFUmZjWDZHS1Y0bmhhVE9TYkJtcGpLTTN5NmhBTWRDTkNfbUlYSVVJMk9IT1F4a09WcUhfS0pIUGtJazNtc2RwRDhESmhvLTJIU0xXSi1IaGFYWGxRcGFSNTNXMzA1aTZYVTJoaUFUZVRpTm1hSF9nVA?oc=5",
-   "date": "Sun, 27 Dec 2026 00:01:47 GMT",
-   "vu_le": "2026-12-27T04:50:40.179898+00:00"
   }
  ],
  "erreurs": []

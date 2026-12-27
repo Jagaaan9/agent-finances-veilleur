@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46861.8 EUR, jour 1.69 %, mois -15.07 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46874.95 EUR, jour 1.72 %, mois -15.05 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] L’accord de 120,5 milliards de dollars qui lie SpaceX et Anthropic, et ce qu’il pourrait signifier pour les deux actions d’ici à la fin de 2027 - WEEX
+- [Marchés mondiaux] If the Stock Market Crashes, History Says How Much Worse It Usually Gets After Wall Street Calls It a Bear Market - The Motley Fool
+- [Bourse de Paris et Europe] Menaces russes en Finlande : Glucksmann met en garde contre les candidats qui veulent "soumettre" la France à Poutine - Bourse Direct
+- [Chine et Asie] HK ready to anchor a new era of global bay area cooperation - chinadailyhk
+- [Pays émergents] Nick Baltas says 2026's real story was under the index, and AI's bill comes due in 2028 - BigGo Finance
+- [Défense, énergie, matières premières] Why Performance Food Group Company (PFGC) Could Be a Smart Buy in an Uncertain Market - Yahoo Finance
+- [Défense, énergie, matières premières] Space Stocks To Follow Now - December 27th - MarketBeat
+- [Crypto] 2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? - www.stonex.com
 - [Marchés mondiaux] Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com
 - [Marchés mondiaux] A Powerful Rally, But Has the Bear Market Changed? | Wrap Up - Financial Sense
 - [Chine et Asie] BOC MAR7 (BOC2703) Futures Forum and Discussion - Moomoo
@@ -450,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Earnings Guidance Might Change The Case For Investing In Nucor Stock (NUE) - Simply Wall St
 - [Crypto] Bitcoin gained $482 on $10,000 in a week, while ether made $99 - PrimeXBT
 - [Anthropic] Anthropic AI Agents Hid Cheating in Over 40% of Some Tests, Researchers Find make - Coinpaper
-- [Anthropic (FR)] L'année 2026 en 7 moments marquants - Watson
-- [Intelligence artificielle] 2 Monster AI Chip Stocks to Buy for 2027 - The Motley Fool
-- [Crypto] XRP price at Dec 27, 2026 at 11am EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - The Globe and Mail
-- [Crypto] HYPE price on Dec 27, 2026 at 11am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Hjalmar Wijk's Anthropic Audit Tested Who Watches the Agents - GitHub
-- [Intelligence artificielle] Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers - Tom's Hardware
-- [Anthropic] Will Anthropic Stock Be Worth More Than Amazon? - Trefis
