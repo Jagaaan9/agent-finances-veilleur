@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T02:50:41.018542+00:00",
+ "mis_a_jour": "2026-12-27T03:00:40.293578+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45985.62,
+   "prix": 45959.43,
    "devise": "EUR",
-   "jour_pct": -0.21,
-   "mois_pct": -16.66,
-   "volume": 3.38875867,
+   "jour_pct": -0.27,
+   "mois_pct": -16.71,
+   "volume": 3.4125835,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,20 @@
  "actualites": [
   {
    "sujet": "Marchés mondiaux",
+   "titre": "Palo Alto Stock is Soaring. Here’s How High It Can Go in 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb1V3R2FESS1RTFJyX2Q2LWZ2OVNiRnNUSDFHR192V01IdjNDdi0xWkhfVFk2emN2bHNuZGlLSDVFWVhpcV9VcHRVQUpPOGlTZWNwZXFGbjBYNmVoWFpETmx3eWtJNjhRTWxmRERYUzNMR3JZTVFpX0owc1FGU2o3RzZiZUdNeGs2NmRiNmdLeUhkU2lnNWdscQ?oc=5",
+   "date": "Sat, 26 Dec 2026 20:46:38 GMT",
+   "vu_le": "2026-12-27T03:00:40.293578+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "JPMB ETF Holdings List — BIVA:JPMB - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yb1JoV0RUZGxpTGk3eVJSNjNjRFRiSC1pVzE0SVpBVng1R3dOQVE1Z2VrOFJnODMzWHNOcGVXOWNFVUdhbFoxTE5SRXRqUjBoLTZ1WEx1VklBaW1KZ05ObG8tbExXQQ?oc=5",
+   "date": "Sat, 26 Dec 2026 07:01:57 GMT",
+   "vu_le": "2026-12-27T03:00:40.293578+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
    "titre": "S&P 500’s Narrow Rally Faces Fresh Tests From CPI, Bank Earnings: 3 Charts To Watch This Week - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMXFmYXBHcHJSZ1U1UmE3U1dSUjhqUjJsd19sdzVvdm5UWHdKZDQxQWdvdElnX2JvTUx1dEFZcXVqV29mQmxfTkFHZmpVcEdVUWtHQUo1ZW81MDc3NGpjbVNwMllMSzFDTG40OElZZ3FvZ2VCQmxYSnBHZ1Z0WGlRN2hqVlJjU05VV0RjZGRaR01RUFp6bmoxM3pXS1RrRGJRSnB5LUZJRVVMMWh0Um43NXhGYnplT05PZE4wWG5QdXY5X3hrZVhQbl9qTmxGUENZSEhENEY1QzM5cjdSVU5oSXNYanltMDc1Z29GY1Bn?oc=5",
    "date": "Sat, 26 Dec 2026 15:32:33 GMT",
@@ -6410,20 +6424,6 @@
    "titre": "Fidelity Stock Selector Small Cap Fund Q3 2026 Commentary (FDSCX) - Seeking Alpha",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2o3dG9nREFxeGoxM2RJZFZWQUZVVDhjZ1dyaDNXcXpsQ3B6MlF4clNvVDg2MWZRQTVUMGZJdXl1Y1dXNXJFdE5wM0J1cUNwdnQyZ2h6Y1BOVS0xQ09MTnhkSGFBckRBNEk0NWREUy02R3dCUERhaDNKbVQ2YlFqSkJiX2VkaUlETU9USlpMY0tJU0IzZHVXU0FpY3l6VmM?oc=5",
    "date": "Sat, 26 Dec 2026 02:30:00 GMT",
-   "vu_le": "2026-12-26T11:00:40.682264+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "3 ETFs I'm Buying in 2027 and Holding for the Next 20 Years - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONGRWSGNUbC1YNndUQnV0VzNDVTlzNnIyeHNCVVc4V2RTZVhiVlYxT0h1cHl5MF8tQ1lPTGtWUk9XODlhQUJfZEZDUDdwT2gyUThlVnB2TGVhZERESjZKMWY3ZTdkWlh3UnNVSjhsbDV5X1hNNHZvNEJ2ZmtOeG82QVcxTmhqSnRSM0hWSjBYVEJMY00xcDBaVjFPaWUxV3ZOWE9jQVRSLXdBbGpJbkxmdkJWak1XOUlaZFpUdE5uZDM3RkVJWXRXVERmNnJBSGQwWXVYLVR3Mk1xMTFKVEE?oc=5",
-   "date": "Fri, 25 Dec 2026 21:11:37 GMT",
-   "vu_le": "2026-12-26T11:00:40.682264+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Gabelli Closed-End Funds: Q3 2026 Insights From Value Portfolio Managers - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY3BGRjdzU0dSYUlVUmVyVUI4OXJTNml1clM2ai10ekg5aDNSN0hOWTJOQXhWWE9aTEtSbkRlSkhGOXV5azVXSEpZVnFDOEctOXR0YTZCZmQzM2h0SVVLUkN3QkRiQnFhUDFEVHZzcTlwbGhfNVBNUGI4cThvWGU1R0hkYmN4bWNkQ3BFVkQ4SXdRa0hYdnJleHRVTm1IS0FJb1BBTTA1dHIyNDJCa0xxNzhR?oc=5",
-   "date": "Sat, 26 Dec 2026 03:50:00 GMT",
    "vu_le": "2026-12-26T11:00:40.682264+00:00"
   }
  ],
