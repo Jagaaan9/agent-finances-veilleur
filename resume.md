@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46855.29 EUR, jour 1.67 %, mois -15.08 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46899.63 EUR, jour 1.77 %, mois -15.0 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] The Santa Rally Reclaims The 200-Day - Seeking Alpha
+- [Bourse de Paris et Europe] Lecornu en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal - Bourse Direct
+- [Chine et Asie] Cathay Pacific London-bound flight diverts to Chengdu over technical issue - Longbridge
 - [Crypto] XRP price at Dec 27, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Is Anthropic Stock a Buy Before 2027? - The Motley Fool
 - [Anthropic] Nvidia Or Anthropic? Own Both, But Not Equally - Yahoo Finance
@@ -455,6 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns - Yahoo Finance Singapore
 - [Anthropic] Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy? - TIKR.com
 - [Intelligence artificielle] Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs - Tom's Hardware
-- [Intelligence artificielle] Should You Buy Nvidia Stock Right Now? - The Globe and Mail
-- [Intelligence artificielle] Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - The Globe and Mail
-- [Résultats d'entreprises] “Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - The Globe and Mail
+
+Sources indisponibles ce passage : 1 (exemple : actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests)
