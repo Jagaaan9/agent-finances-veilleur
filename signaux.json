@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T23:30:39.207127+00:00",
+ "mis_a_jour": "2026-12-27T23:40:41.122001+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3630.07,
+   "prix": 3624.79,
    "devise": "USD",
-   "jour_pct": -0.18,
-   "mois_pct": 1.79,
+   "jour_pct": -0.32,
+   "mois_pct": 1.64,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 87.63,
+   "prix": 87.62,
    "devise": "USD",
-   "jour_pct": -0.43,
-   "mois_pct": -4.58,
+   "jour_pct": -0.44,
+   "mois_pct": -4.59,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06976,
+   "prix": 1.06998,
    "devise": "USD",
-   "jour_pct": -0.11,
-   "mois_pct": -2.47,
-   "volume": 1297,
+   "jour_pct": -0.09,
+   "mois_pct": -2.45,
+   "volume": 1771,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45924.38,
+   "prix": 45985.77,
    "devise": "EUR",
-   "jour_pct": -0.35,
-   "mois_pct": -16.77,
-   "volume": 107.61310119,
-   "volume_relatif": 0.67,
+   "jour_pct": -0.21,
+   "mois_pct": -16.66,
+   "volume": 109.4397406,
+   "volume_relatif": 0.68,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Who is the richest self-made woman in America? It's not Diane Hendricks, Gwynne Shotwell, or Beyoncé - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdU5HQS1PM19DRU4yamU3LTNtNGxpcFNvWDVXbkZnN25GeWI4WmZTQlkwdFY4YUd3N3ZLaGVJZlk1QV9SZmVmaFRBUXJIdl9hMU5GZk1SVWxXbGk5OGN3RmxqMlFWVi1Lbm5NdHdYeFFXMURaNEJaeGlsNS03VGdCN1NnLWhfZV9uNU5henc4RlNSMzdHVlV4bDlTVm5DTzU4SVc2ZlFFR1pHRF9Remp6ZFN3VjNYMUNKQVQ4S2M3TzJ4R2ZCQjhOcU8xbXNyTGdRNndVMTRJRDJtTVB6eGcwZHZ6RDh2QkZaSTY3WnhnN0VzT2ZldkHSAfsBQVVfeXFMUGpBT0VrTGFzV1o0UktKbEROcXFsellobUlQbnFLUjdTZnFrR2E0OEhJYm9sTElJY0g1UzBVdzNfb0U0M0hsMXR5T3FXd29md3hMWHc0c25SaVhjZmNKQmRDWFY5YXJZeTFOLVFIRWEwWTFkU21SMWpwdENiNnJ2alpiMDBUcEtscWlFT183QV9QSEE3QUdlZEM1Qk5UdWZOeWM5cEU4WDlfQWtUMXN3TnNaRWt0XzIybzdBdU0zbjlHZ3RObGl3NlNlV3RqcXhZbkFUenJROWpkTElBY0pvY3cxb016UEdBd0YwZHRCM2ljYW1sMml2LUFyeG8?oc=5",
+   "date": "Sun, 27 Dec 2026 22:01:14 GMT",
+   "vu_le": "2026-12-27T23:40:41.122001+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Mainland Chinese firms seeking US IPO falls to multi-year low amid uncertainty - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU0p4akxkSjF6ZWdzSDdFaW84WHM0Q1hnZTN5WEJrM1h4cmU1N25nTHYyWGl6eTlpZ2QzaEEyNVNYekpkVk1zMkFTR1J5Ui1hUnpGY194OE9DNkNRbm1rQWs2c29za2FoNmFEaHVYdkhabzFreTc1dXdkbldqbGxSaWZoSEtfTVA5dzU0OWJ1OEpPa1hRMEdhMWNqaEZmN1lQamQ2eFJlajMtR002U3ZGVEJvN0RKSEcwaTRRZDJTYWg2ZkItRjF0bVg4aHRsNVYyV29UR2pB?oc=5",
+   "date": "Sun, 27 Dec 2026 23:00:11 GMT",
+   "vu_le": "2026-12-27T23:40:41.122001+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nvidia's China Exit Math: $11 Billion Revenue Hole, but $130 Billion Guidance Unscathed - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRMkRBTG95NThtSUZPYXZMX3JYRVpCLUZ3N3hjZ3Z4ay13MzFwUEtUZXp0UFl5YzBPaTRGRzRlRkVuakt1UzZ2UHBoSy1rX2l3WWJvbldCR28wS2hlZ2pDT3pnMUFaYWpGTzdSQWtYWjNYMkVBX0E?oc=5",
+   "date": "Sun, 27 Dec 2026 13:35:18 GMT",
+   "vu_le": "2026-12-27T23:40:41.122001+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 US Defense Stocks With Federal Revenue That Could Hold Up Better - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1RwdWRyZmFMeW1sR2dfc1BLdDVaRkJ3cnN0d1lNY0dXSk5rSjVTY3hiMmJTbWp5c016UkFCczBsUDFvU3BYRWZ1cHA0ODlhYTJDdUhNSkR6S3haRnJXVmsyOFk4RmJhZUl1YkZvb2drMUEyMlRUV1FISDUzLUI5a0RlLWF3bGo5TlEzRGdqa01vU2hTMHdV?oc=5",
+   "date": "Sun, 27 Dec 2026 23:13:14 GMT",
+   "vu_le": "2026-12-27T23:40:41.122001+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "L’action Anthropic est-elle à acheter avant 2027 ? - WEEX",
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQmp4eVNoNGFBZzd0aGt0U1k4T2oxVnRGUC1VNFB0ZDdtMmFkTkV0SjFvS1VpVjlVdW0weTJOWjVxdWxnN2ljOGNnUG9wSkw1Um5IYVhGOWM1ZmpKeEF6QUktWHhOV0pUNWhPZHRfRmxEZlZSbDdyUGhUVzMyT3NoUFg0eXl6UGFJN3BwS3puZWNHNUdkV0wwWUtPVlU3Zw?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNemVnQkRaS1pXUFZJSDF6ZVM0V2NpLTU1WjQxMGZXU0syMjEtUm5Dd2JHa2k3N0YzWHNpVFUtZU9uMi1BTnFLbzFOYlUzWjB6V1RVcUZqSHhONmV4ZDYxZ194M3duTkp2S19yZk9UcjFXdjZ3M3hpYVRYLXJMRllkTnBB?oc=5",
    "date": "Sun, 27 Dec 2026 08:54:56 GMT",
    "vu_le": "2026-12-27T09:00:38.409608+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "COIN Stock To Face First Trading Test Since Christmas Exploit — Investigator Says Funds Linked To Attack Frozen On Bybit - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSnFaSVczTHBUbmdncDU2dWNFQUwxLW9MTUU1T2FMS1pMLTN4Y19CQlhjLW5TS2d1RmNjUGF4SURoMEVxOE5JZ2g2RjRHUkhoVWRRa2plTmdFTDNJSVo3cUY0Yk9QcE84S3lHQ25pNUJ0MXRXdW5kdFpDOTlRNmdRMUF0OVQzX21BRmQwSjdTdnhac3NfejZVVGpB?oc=5",
-   "date": "Sun, 27 Dec 2026 07:10:00 GMT",
-   "vu_le": "2026-12-27T09:00:38.409608+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "What Archer Daniels Midland Stock's 2026 EPS Outlook Means For Shareholders - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOE4wY1RBLVhQLTg3amJFd3poRklKTVFMNTBWeUNJMU4zMU53d29jd3lIM3loUVFZelNUOXRVTlNFN1EwVmgtc3MtbmpFaUNocEo3LWhkUDlNeWdEUkowemRsSWRsOThTMmozd0NoamVtMGdGZWdDN184RkVqVnhLakEwa09UcjVsc1REWGZGQkdILXR5bXl4MXZnT3A1Mjdh?oc=5",
-   "date": "Sun, 27 Dec 2026 08:07:57 GMT",
-   "vu_le": "2026-12-27T08:50:41.664355+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Daily Voice: This CEO sees rare opportunity in banking stocks, names top bets for 2027 - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbmUyNDdfb3ZiN3F5cHZwalFsaHRTQy13c01YX0tfck9vc0ppMFJlTnlCbG9TdFlvYTJDNzFaQzU4RTlWSFNMazQyZDNuY3R6UDFsZWJtYkZqZTdjaVdtYVIwcGtPVEFnYlpkNC1sU1FjSDUxRFFPWXVnSWNLM2tJSVdqRVlXY29PVzEtc2R2dG1WbWoyNTJHUS1fUTFQdlFGeEZFN2hxbDlLSnZkTURHZHdLdlozeDVYV3dodEJmbnFTT2laZnVNN1pTTUFmN2g0SEhJUkh0bnhXX2NtXzVuY3FWd9IB6AFBVV95cUxOdjYzMVNFU01fZXlpM0FhdkNmMG1Bek9jR2FrUElZQlhQdUhidkJkR3l3a25oNWVNNFBwb1dKM2dzdWFJQ1Jta19LX0xjZXljTXRwcFdEMDJReUhNMGp5ZFF1clJDY05qMFE4X01ZdjRJU0lkd3Rjay1uTk5RR0N1alFYdUUxcXktTXBRb0dmODVxYl9iUXhPOTdVQjNFWWo2U29aYk8xUlhXa0RBdEI5R2tXakhxSm9aTF9ZNWFRRk1VMk40ZUdvXzhMMlB4dWJTUVlCZnh5bXRxUlRiT1RjdnZqaDlxYXh5?oc=5",
-   "date": "Sun, 27 Dec 2026 08:04:11 GMT",
-   "vu_le": "2026-12-27T08:50:41.664355+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Three Big Questions for the Cross-Year Week: Fed Minutes, China PMI, and Trump's Chip Bill Signing Deadline - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94WXgyaGlsWEZCWjJtMHRmSG1zN0MzRjdYMWtKd2lRUnEwOFJBcE9OeF9mX2N5M29sdVJpOFZydW1KZHJFa2VEdFR2cHQwYmlfOEVVSG5CNmZNZTl1YUx0eW1xU3VNdGdVdHBVTS1HWVpMYlBwT0E?oc=5",
-   "date": "Sun, 27 Dec 2026 08:35:00 GMT",
-   "vu_le": "2026-12-27T08:40:38.936441+00:00"
   }
  ],
  "erreurs": []

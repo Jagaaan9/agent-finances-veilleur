@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3630.07 USD, jour -0.18 %, mois 1.79 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.63 USD, jour -0.43 %, mois -4.58 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06976 USD, jour -0.11 %, mois -2.47 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45924.38 EUR, jour -0.35 %, mois -16.77 %
+- Gold (TVC:GOLD) : 3624.79 USD, jour -0.32 %, mois 1.64 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.62 USD, jour -0.44 %, mois -4.59 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06998 USD, jour -0.09 %, mois -2.45 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45985.77 EUR, jour -0.21 %, mois -16.66 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Who is the richest self-made woman in America? It's not Diane Hendricks, Gwynne Shotwell, or Beyoncé - The Economic Times
+- [Chine et Asie] Mainland Chinese firms seeking US IPO falls to multi-year low amid uncertainty - South China Morning Post
+- [Chine et Asie] Nvidia's China Exit Math: $11 Billion Revenue Hole, but $130 Billion Guidance Unscathed - BigGo Finance
+- [Défense, énergie, matières premières] 3 US Defense Stocks With Federal Revenue That Could Hold Up Better - Yahoo Finance
 - [Anthropic (FR)] L’action Anthropic est-elle à acheter avant 2027 ? - WEEX
 - [Chine et Asie] Hong Kong Stocks Stage Defiant Rebound: Hang Seng Index Closes Up 1.63%, Led by Internet and AI Application Shares, Oil Stocks Also Strengthen - BigGo Finance
 - [Intelligence artificielle] South Korea's LG invests in U.S. AI chip startup SiMa.ai - upi
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] $200M Nvidia chip heist reveals vulnerability in AI supply chain - The Arkansas Democrat-Gazette
 - [Défense, énergie, matières premières] IQM Quantum Computers: Quantum And Europe's Tech Sovereignty Strategy (IQMX) - Seeking Alpha
 - [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
-- [Pays émergents] Invest long term in equities; let specialists do the job: Anand Rathi - Business Standard
-- [Défense, énergie, matières premières] Lockheed Martin Stock Leads Defense Picks As Geopolitical Risk Returns - Yahoo Finance
-- [Banques centrales et taux] Pourquoi l’or baisse-t-il de 16 % en 2026 ? Hausses des taux de la Fed et dollar fort - FinanceFeeds
-- [Intelligence artificielle] Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip. - The Motley Fool
