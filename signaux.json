@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T09:40:41.271416+00:00",
+ "mis_a_jour": "2026-12-27T09:50:39.863693+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46520.54,
+   "prix": 46490.1,
    "devise": "EUR",
-   "jour_pct": 0.95,
-   "mois_pct": -15.69,
-   "volume": 15.37554242,
+   "jour_pct": 0.88,
+   "mois_pct": -15.75,
+   "volume": 15.45764167,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what’s next in 2027? - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNlA1d2o4Ym9kb2RZMEdLT0VZWFAzSzlKc05VTWZ4SFB0UUkyOU1ZMFJHS1k5cGhqbzdPQ2N1NWlQMTRyTHhWaDgtZnp2YjZRVVlad19GakFVcHVoVk81RWVvUngwOF9LbHNMbUlHYU11TjZPZHhsSmdibVd4YkNRUk11Q1RQallwNTQwd3F4WVNYY1hZMVNHZDZSMUJjOThrZDZ3dzhtRkJDQW5Bc3IxRW9DX0I1SnRDVGtlUUZyd1NFSlUwYjN1clQxc0hLNnFLNXhiT2htdm10LUFXdTdWdWRFY3RFaVp1TURCckQ2VXdUaEJlaVZFYm1ZbV92dXpYWE5JTGJQNEZHU2FWMHNaOTBn0gGXAkFVX3lxTE91Rmx3ZEtLLTZ0Wi02Z3Q4eGV2OTVQNFgzaEpiem1VV19ZUWNMRld0U19UV2hiYXRLMTQxclk5OTJPVkVOYTRjYXBrMzkwRERHOURFejhJempjdlRRQUstRjV5R1BvSlBDbU1IbWxwaDUyXzIzWU0wLXZJcXY0OVhnakZpSTNsQnZDSl9fczBhb3BqTzNDclJnN2lVQU9rRUhwNkJKUGZ6amp6ejVIWU1iVTBQOEliaV9DQmZBbnNKRjJYOUt3OVJtajdOSzZRRHpWQWlDaE1sNGQ3TVBVUlNVRmRzUU94TEFkeHUzQzZmNG1KanFwd1pKeDdwUXNWOElWT1MtbERZa3NMcHZHeFdTbjByWW5wZw?oc=5",
+   "date": "Sun, 27 Dec 2026 09:25:14 GMT",
+   "vu_le": "2026-12-27T09:50:39.863693+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Big Tech Hires Persuasion Experts to Overcome Resident Opposition to Data Centers - 조선일보",
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXJqbldmR0laUWdSZkhraHVPV0doV3pLMWtxZlNQbGlTNHJGYnhDc05MR2xtVXdidnI2VGx0NzdfSnN6SG9IQ2JPbjRtTS00UTlYUHRRbWZZbGhTRGFwcHRSMmtZQ2MxcnNTRVJyb3ZBUHpVUXhHSk8yQy02WDNWakJyMVlWaTFh?oc=5",
@@ -6418,14 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1Q3lhQ3lGZjRWT3B0aGlxVVJJRl9GblJEU05Wckc1RHo5N045OXBvV1pfRGlVcUxQOHJ0alV3UnBxRjZrQzdEeWNUY01LNndJS0o0ZGNkMFNXTTBjZFZMb3d0dlo4T3k5WGNROUxzd1RYNWZ1azZsOE84OTFzOGM?oc=5",
    "date": "Sat, 26 Dec 2026 08:46:47 GMT",
    "vu_le": "2026-12-26T16:20:40.064245+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOX3pxTlRVRWlvVDhadkJBeHRzSnp2eXYwTVQzalRnaEVSdGR6TW12dlhuLUlYNGhwVnhLdTdZNmVMMlVRVVVJNDd2Q0t5TGhkcnZERkRtRTRsRVZCRDRtRGlIVVBBRndwRk9CZFA2b1Z5LVJXV1oyRjJndkpVOGdJN2h6d2tKNnE4bGhXUUVISHFrLWdDSHA4WmpUeUs1clRDWkNEMU13RzFyVHU4TGs3cHU1ZUZMTzhjVFZYLXQ3SjRiZTllWjB4TUZiQ05VbG1SdTF3eGdySFIySHFaY0o3ZHBVeFdxV1lNZElOVjdPb1o3VHNCZXA3NVA2LV9YQThEblZldEx3?oc=5",
-   "date": "Fri, 25 Dec 2026 16:50:37 GMT",
-   "vu_le": "2026-12-26T16:20:40.064245+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
+ ]
 }
