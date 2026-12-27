@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46237.86 EUR, jour 0.33 %, mois -16.2 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46345.36 EUR, jour 0.57 %, mois -16.01 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -457,4 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] China Galaxy Securities: Hong Kong stocks should focus on physical AI and robotics, AI applications, and computing hardware - WEEX
 - [Rachats et fusions] Saudi Arabia's stc acquires Umniah in $575 million deal - Ammon News
 - [Pays émergents] Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes (NFLX) - Seeking Alpha
-- [Anthropic] Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. He
+- [Anthropic] Predictio
