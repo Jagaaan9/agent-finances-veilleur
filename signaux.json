@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T17:50:38.694932+00:00",
+ "mis_a_jour": "2026-12-27T18:00:41.445447+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46698.24,
+   "prix": 46864.87,
    "devise": "EUR",
-   "jour_pct": 1.33,
-   "mois_pct": -15.37,
-   "volume": 49.49776596,
-   "volume_relatif": 0.31,
+   "jour_pct": 1.69,
+   "mois_pct": -15.07,
+   "volume": 60.71767473,
+   "volume_relatif": 0.38,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "HK ready to anchor a new era of global bay area cooperation - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wLUJMVmZVbkdTM0NtUUt3bHNGZi1TcGNKNTBWbnFfYi1ZeG5HZVljMFhjMUpmU0tEZWljZDlDYzdXQUtfTXFMbHJuRGVhT1NNNkZmQTMtRmc4dw?oc=5",
+   "date": "Sun, 27 Dec 2026 00:52:00 GMT",
+   "vu_le": "2026-12-27T18:00:41.445447+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "$200M Nvidia chip heist reveals vulnerability in AI supply chain - The Arkansas Democrat-Gazette",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmZlQzNyOXVoa2FJWWZGMGNuOUE3R2l6M1ZGV05uZnJLYXRoMEVob1pSbVhvZjRib2V6SEpmUkZwNXN1Vml3djVLeWtuX3JEWUhJeTJpWEdlN1l2eGI1VVhnZWtrSmIyVGRMWk81NzdhTnNtTFloMGE2b1RiVjYtZzFFeFNUQlVTY2pJc1kwNFZqa2liYWVWSVlBMHg?oc=5",
+   "date": "Sun, 27 Dec 2026 09:10:00 GMT",
+   "vu_le": "2026-12-27T18:00:41.445447+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "IQM Quantum Computers: Quantum And Europe's Tech Sovereignty Strategy (IQMX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV0ptY0lvekVjRDBySFBOdEl4TjZuNFoza2ZsMElUc2tFc2dqWFM0S2o3N3FiSVhjWVF5QUJDYUhDRUNfZGxxX3ppLUNNSUVrSmxaYXFONWdiQXhHVkVmQVozeDRhRTI4Z3RJT1BqN19faVBIZUduU2hZc0QzTWtMM2poOWt4OEdqemJrVXpSdFpoMkhEMnJIT2EyMm02RGRaTEdHWTZ6Z21vTjdB?oc=5",
+   "date": "Sun, 27 Dec 2026 14:37:20 GMT",
+   "vu_le": "2026-12-27T18:00:41.445447+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMlFUYnBsRFRRM1U5SkNVeDJMZlZnUGxvQUJYRUpSSFVxQVB3Y2plenUwVVZPaTI1bDJMSTE0Z0ZnVWhrRlZyMzhvYWhhQ2NydFFxZmtBb2ZjajBtU2sxY05iMmFLZnRZUWZBZmxkM2J4cEhnUWQ3dy1HSTFKTHh5UVdfSE92TXBMTXJWMXhPT3JLM0VLVmhhWi02WWJRaDhYVzR6QW51RWFGOExGQzNZUUFhMkxKV0ZWQVpoUnY0MFZwaXp6Vkt6V2hlM0d1NWZ2MmVnQ2tJUFBIUVJpQkJTYQ?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYWk5dHBjeTVicEVWS2d1T2tjQTVOZEU4RFhkVnRqeWNmRWJocGdsV1FSR2ZvRGlEbkt6LXZRT0Y1elExUzNkb1FjbFQwdm1UVS1ER1U5dTZzcFZ1NFBYMUhSd182cmdwVG1tdVYyYlhfY2lrM1BObjNxNVFBVnh1dlY0TkhjRGI1dmVwLVFRc2VZbzJpWjFPLWxUNC1LSk1VNXBRM0RONWZDQS0zeUo4MU90R3hMbVM1NFE?oc=5",
    "date": "Sat, 26 Dec 2026 16:24:32 GMT",
    "vu_le": "2026-12-27T02:50:41.018542+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "China threatens retaliation over US AI chip export bill | NewsNation Live - NewsNation",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ1NaUExnRl9sTHd4dERtMW1pTVJsdHhWbWw3LXR0czdxVWNHZUFZMzRIWXdhWjRhVkJhQTJpeXdNXzF4em84clFCMEhBdFhvLURSSWx6QlA4elU1QXppMlhRZ3V5UDVKTWRvaVo1eThTcjhRcGNwTWN2a2hCZlVOOWpuTWNPRnN2Zk4zNXZsak1ndEdTR1U0dldCakpKQXRtSkxwRGpYN1F0ZnI4UExlMThSaGU0MUlpQUxWZW9STmY1NXoxcnfSAcsBQVVfeXFMTmgwdU9zSE1oYkZ1dlExamVYUDdONmVRRnZ4dXVGVk5lbjY1VVBybEY1U1lLQUtlOHNONDc2QlNJT0JVOTkydThTN0ZDcGdZdmdMRmN4TDdQM29abW94bzUtYTVoWmtCZFRkdmptcE13dE10NkxET3FqM0d4UHN1blRSYmVCOThSOEhsRFJaeWRTb29qdEVSTEU5VmV2aGM0Sk1wQWtzcXdqS0ItWG1tZG9MVkNTQ1MxRTdneHFNdDVnNXB0UllkVmxFU1U?oc=5",
-   "date": "Sat, 26 Dec 2026 21:45:57 GMT",
-   "vu_le": "2026-12-27T02:50:41.018542+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOblBRRnZ5MGtSUGFEUVphVUJnczd5eVNnV1NSWTNSWXFYSURPWnRhLUZTMzZrbGkwQnFHWi1RLXNHbHAzaDdxcDdvY2RVdVAtNTBSdndIZnVleFJvNVFka2tGa2dCUkdwMTA5cWJHMmR4eHhObWJzSzdacUJkRTBPWTVrTjVZVkVOT2dpeHdWYzVVbEwxMVdYQjY0bmxEV3dibGV0N1NXRDVNSmlLUUlpV1JaZThfdlZxUzBXbk1BS2lNeHNrdjBiQ0ZkSU5IUFBISHFpZERrT1NVUm4wT0trZGMyLUhob1Vwb2dpSndUNUp6NmM1RmNpU3k4RjdXYjdPdGN5Ykg5amlUM3F6WFdpUThmcUM?oc=5",
-   "date": "Sun, 27 Dec 2026 00:07:26 GMT",
-   "vu_le": "2026-12-27T02:40:39.456204+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Why USA Rare Earth Stock Surged 19.7% This Week - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVzZGUUZrWnExNE1kN2ZfeWdaLVR2R09uNmZueDNWU29FUjMtUUJxakVJVlFmNGVSODdpdndNQUs5QTAtTmdCTFZIWlM2NTU1V0FzYkVGUVhfZ1R3Umw1cjdfTWZDdEZnRXlUWFlOVFNKRmpaSUNxUkRTQmFGdmVZWjNLSTMzOHNMY3U3T3lGUmIta2lKa3NBTVVUMm8tTFdNcE8xcw?oc=5",
-   "date": "Sat, 26 Dec 2026 19:08:39 GMT",
-   "vu_le": "2026-12-27T02:40:39.456204+00:00"
   }
  ],
  "erreurs": []

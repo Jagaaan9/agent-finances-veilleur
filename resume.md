@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46698.24 EUR, jour 1.33 %, mois -15.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46864.87 EUR, jour 1.69 %, mois -15.07 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] HK ready to anchor a new era of global bay area cooperation - chinadailyhk
+- [Intelligence artificielle] $200M Nvidia chip heist reveals vulnerability in AI supply chain - The Arkansas Democrat-Gazette
+- [Défense, énergie, matières premières] IQM Quantum Computers: Quantum And Europe's Tech Sovereignty Strategy (IQMX) - Seeking Alpha
 - [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
 - [Pays émergents] Invest long term in equities; let specialists do the job: Anand Rathi - Business Standard
 - [Défense, énergie, matières premières] Lockheed Martin Stock Leads Defense Picks As Geopolitical Risk Returns - Yahoo Finance
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] ‘Very difficult’: young Chinese find FIRE dreams out of reach as markets dip - South China Morning Post
 - [Intelligence artificielle] AI's Cybersecurity Fears, Rogue Agents and US-China Chip Tensions: This Week in Tech - Benzinga
 - [Défense, énergie, matières premières] Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - Nasdaq
-- [Crypto] SOL price on Dec 27, 2026 at 9am EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin near $49,000 draws late-2022 comparison from analyst Chris Burniske - PrimeXBT
-- [Crypto] XRP price at Dec 27, 2026 at 9am EST Crypto Prediction Market - Robinhood
