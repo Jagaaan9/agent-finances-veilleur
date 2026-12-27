@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T11:00:40.922887+00:00",
+ "mis_a_jour": "2026-12-27T11:10:54.614762+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46505.95,
+   "prix": 46540.06,
    "devise": "EUR",
-   "jour_pct": 0.92,
-   "mois_pct": -15.72,
-   "volume": 16.90109538,
+   "jour_pct": 0.99,
+   "mois_pct": -15.66,
+   "volume": 16.96664252,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb010ejBQeXM4MzVweVFaV0JpNWRjLXJZaWtFbTJteGFjcV9GdE5JdDIyQzhoWTZZMGlvQVlKVkVRYU8yXzlDbUVOVjQ1Y0RCV3IwR1c0cHFUWmNKeC1QMlFVZlVFMWNpLXk5ZWZtVG5GZEFuMGxDTXFobFRISlpxa0J4anduR3JJTkNNdGVvVTVJUVIwMUdidGFiZw?oc=5",
+   "date": "Sun, 27 Dec 2026 02:20:00 GMT",
+   "vu_le": "2026-12-27T11:10:54.614762+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Les contrôles internes d'Anthropic ne peuvent empêcher de manière fiable les agents d'IA de devenir incontrôlables sans être détectés et de compromettre les dispositifs de sécurité, selon des rapports - Developpez.com",
+   "lien": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNOTR5OGpnQ2V1WDlmd3NwLWFITUJXT1dReFJSd3NMQ1p0d3BPZHBwWUQyOHIyaWI0SUxKZTRsVmdUaGd1YXBMdXE1X0dxZWR3S1JKUFl3b3pPQTR0MUZiMUxFZUtmb0wtdnpQVlZBVUVNY0ZZTnlQTUdGM3kzd3Jyd1dJSXBoaE1sN1ZfclpEc1lkbFlVdk84TkZuMW1vWWRjVHJGOXZjbTZ6MFl1MThEUk1KR2VUZFEtSEstY19MbXdENGJCSUt6UTN5bVotWEY5QTBPazN4MXZkd3dvOVF5V2xWbTFsRnNrbHE1aF9Fc1MyaEVVYkJyMVM4OXRyM1dVS3V1dnUzNWZVUzh6U3V0Um9wc3ZvNUIxY0JZcEJfRXI0aHZxZ29VRGNtdlpLbnJNbU82NDNEZWdZVzhtd2hMMlhNWVY4TW1wMFhteDRaTnAwMC16NWh5NWtHSHRnd2oxalBDMXB6M1RrbF90YnlJS3VTeEZlT3l50gH-AkFVX3lxTE9VZ1ZBQXgtZHZWTTNoRWR6cGw0YlhOZjEyZVdkZkpNRV82aGlWbFM3emZZTFlvNGhfUURpREhHcl9YRk5QQzZKVzBlWlM5UVluTjhnbTh3elJnb0ZYQW1HU19vdEZHYTVfNzBob3BNX2U3MHZzRjRnTWYwbV9RZGNHblN5ekNSWGRldzNvTFZMVjNRNUdfdHZBemxNbFIzMmtHQnN0SjJfVjRvZmp2d1dmZmc3eWdGUk1nX2Ytbm9BNjRlV29pbndUa0hxb0FJUzkzRnQ3WUJQWEJDZG9YMDdQeHNlUEpGZEk4MGVFQjJmR0gxaVFtMHB6OTljdHI4X3g3VThCSEJQRFBBamVWT0Z3cWxhc0EteEFQRllfa2JwTG5wTFFhZDZXZG1WVEN5ZG1nSEg4MENoMVV1RHJ6c204NXdDWU1EMFRJd0E0REhGMHM3UmVPTFpFXy1zcHVBb2RwWVJmM0t0TXoxWDBvS3U1OWFVamtsUHBnUGtZUkE?oc=5",
+   "date": "Sun, 27 Dec 2026 10:07:00 GMT",
+   "vu_le": "2026-12-27T11:10:54.614762+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Quelle puissance aura Hernández de Cos pour faire monter ou baisser les taux d’intérêt de la BCE - Demócrata",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR2pfQ0R4RlZhdEttYjlXSHB0eExuYXhFU3B6c3J2WGFPNUgwYVZSaGZNYW84WFA2WGJsTHFLTGZ3OU9RTUhLUmxDTnczeFo5bzZsckhZdURuVDJJcUxyalBDdkY1Z0pvb094M0d2cHcwZEZ4elVNVzN5b2t3dDU4emJRdjVJd2wydlFvV1U4a2hDamozYnljN2VPbExXYkR6YXhpYUR1akpJSzBOQ3Y2eW95Znl4cThIRDNxQVoyVlZBSVg2N3FJM0p4RDY5bG_SAdQBQVVfeXFMUGtIeDQ3Y1RfNHFSbFhLb3NwYV85eXJJZm9iRjFId2kxRHN1ajZhaW9jZ3Fsc0E1MlJaUUVNS0hQUzV3Y3RxSjZwSTVIZjZET0s5N29mSlVQaC1IYnFLUUZrWkRkTk5qRHRuS3l0OU1iWG0wSjBYM1I5WTJFeEs4ZHh4ZlFnZjRXcTdnUlJteTFVV3VvNXVjYS1rUFlRSkxwWF9EdEFDNGM3RDVMa3NzZzlwblNRdEwxOUFCYXR1UzBacEVsMHVSRURSTW1QNERNR0dEY18?oc=5",
+   "date": "Sun, 27 Dec 2026 09:22:18 GMT",
+   "vu_le": "2026-12-27T11:10:54.614762+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Prix de l’argent aujourd’hui 42,45 $ : minutes de la Fed après le rebond des vacances - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaUJLb3Zqb2N1UkRzRFkwd29Tb3REUFpoSUZETkFWNzRubnI3bmw4VzZOcE1hOWExYVVYLTRuNVgxRnRsRVo1eEt1YkE4eW1Xd3VmQ19IUUNuUlh6aGs3MGd5Z2N5T0lTcHpyb3pfeGxBTlhEeXVEaDZRQjNUVy1IeVE0dkhTbHRhTDBuSlBB?oc=5",
+   "date": "Sat, 26 Dec 2026 14:31:35 GMT",
+   "vu_le": "2026-12-27T11:10:54.614762+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Week Ahead: HK exports kick off holiday-thinned week, China PMI, Fed minutes and US chip bill deadline - The Standard (HK)",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTHNzazF0ZlAzZE5nSDRBdUZoV3hxcTQ4ZlBiV1l6LXJjZkZDRm1VS3A4WVR6b1R0aUNVYy1iT21fbkQ4bW02Vzc0WEd3X2hXSWNIMzVvSlpmT0dpMUdlZTVUa1MwcUxlSU93SGpNbkVLQzN0LTNZcDhneEhaYkdKR05oTUZBNnJkSG9NSW5UX1pvTXBvSkw0NlFWYmg0d01VWmVhZld2bV9naVVRcHdHYjI0TnBTS2p4cV9GMVdiLW1fa2hjNjA5M21kdEpsQUNEYlNvXzR2Z0xkMFJ2UWxxYTkySGVEU3dw?oc=5",
+   "date": "Sun, 27 Dec 2026 11:01:17 GMT",
+   "vu_le": "2026-12-27T11:10:54.614762+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 27, 2026 at 7am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb0RyT0l5UUR6X0hJQUVCdDB4Uy1TT2dNRTlidUZmVm9yckwycDhNcnVndzlxeVk5VnRZZmYyaExWNURlUHZ3aU05UjZFR1ExSUIwMDdSXzctZWNpTl81UjRWOFJxTjFZMDdLN29kREFDVEU3ZkJiMXRjV2FCVXdqZGZwNUJsWWNhUFMxMmphX1JITVh5dUZoZTZkZFR4cG94QVZSYXYtRldERXZEZ0E?oc=5",
+   "date": "Sun, 27 Dec 2026 11:02:42 GMT",
+   "vu_le": "2026-12-27T11:10:54.614762+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Starknet L1 vote shows nearly 91% support for paying Bitcoin miners in STRK - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1I5cTRDd2tReFA0SjdteElPMGFRY3lOekY1cUs2Ym91dHNMNW5QN1dzcm5OLWk2VWlWNUl1UDFDb3dNZVNvdUJHMjU3MFNwbnY4ckdIVXJnWlNsSUM0OHhCWkVQTEREb3k0MktwYzBjMGw3Qm5OV2VkYjFVd1plNlRVRmlueWZDWmFCN3h5NVhabVFEZkU2c2tVQzBBMEdiVFIw?oc=5",
+   "date": "Sun, 27 Dec 2026 11:02:09 GMT",
+   "vu_le": "2026-12-27T11:10:54.614762+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "India topping stock markets, UBS moving to Miami: 10 Swiss bank predictions that could shake global markets in 2027 - Livemint",
    "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMGZHRVlHOC0xb0hPQ0FBZkpPd0I0V0xIREpnSklZdE00amU5Z3J3d1prNlZzeVlMS3dYdTVDOE1JVXVZLWd6NThESnVkYTRQYzZWOVdvT1FTZUNHdnptcFItYU1lTlhEbkkydGdJLWRnNE1uZ0w5cVd5OWYybzZLQ1dXb0NSVHd4eVJFTi1NMDE0ZnAzcG1POWppVEt5YWNDcURjZ0N6WDhjQm9FSDh5MlNTR1E2VV8yenZ5bGVSSU5VMFc0eUpvUjdvdUJDU0VzNzM1cFhBUFJCQkltVG1iUXdJR09Ib2dGSHB3bFZqc3I2T0hkdDMtdXJkVlJrd9IBgwJBVV95cUxQV0xKNnhLejZmSnBhM2NvRjJsMURWbm9adzVrdE9nSzdHUnBwZ1RFSlVKX3JBb0Ewb1UxRk16dUtKbWt2UVBVc1dJNnlBU2t3bTVoYlpUQzBTemxSczBVM1ZIOXRnYlV5MFBwNkJnUTBOelNjMHJMM3RqamNXeG9tTUNoMWh4clRtc2hzWGgxb2NoZFZVTUZSSmhnSE54NEs5T0hOWXg1OERzVkdTUEhmd1lkMnJzY0ZTYnJEanlhcGtBeXlSeE9Rcl9Ub1Rqdjh1X3VhdmhKcUZjeGFKaVZUWlhjcjBwMFJ3Q3J6R2oySTYtbmdIdFFpNlF2MVRJNzFjbjJR?oc=5",
@@ -6376,56 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yMHFwV0w2NHZ1SWVKdTNEOUZFQllRNkg5MmZYVjRMT1VFMkdETUhsa3hSdC1vVVVrS1RHempWWmhhYkNPMGRYLW5TRDVJVl9IZFEzdXFGZ2hhb1E4NDZPNzMwQ3lxTF9keXpFaU5WZU5IX3ZCOEpWUXRlRkE?oc=5",
    "date": "Fri, 25 Dec 2026 22:42:32 GMT",
    "vu_le": "2026-12-26T17:20:38.616472+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Turkish defense authority shares KAAN fighter program engineering and production gains - ssbulten.com.tr",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcXU1V3FDZ1pKVEdObFRMdWVCLWpDNS10MmNHSGp1MUJ6N0RTc2g2NV8yN1RGMmZXUDFabXpfREtlTktUQThuTWxPZURKeGlOTTFaeG9DY3ljWkZDYmRRUWt1VzdZRWxLT2pVM2dJLXIzcGFVa0lxUE9MblJURDNGOXVnZGtEYzBYNll2TE82dUQ2MDRrNVZrOXh5bURobmdkSFU3Z1hGNlZuN1A3UUlFb3Y3UGE4NE84dXkzckNPVWh2ZXI0eUdpd1hDcHJ6UQ?oc=5",
-   "date": "Sat, 26 Dec 2026 11:44:08 GMT",
-   "vu_le": "2026-12-26T17:20:38.616472+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Archer Aviation (ACHR) Shares Just Moved, What Is Driving Attention Now? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON0VpMzQ0ZnZLcmRuQVNqZDdfWmhKdWllcmRTZGlzbUJoRFFKSWt0Ti1GMUxxSFUxMlRTeFFqY2RhaE1vZ0JSV1JKYnlGTkZPY2ZkM3I2WU16eE5MaUY2ZWxwTzBmR212Q2g4bzhyMHppYkZ0UGpVOW9RRmZ3Yy1qV2llaE1VTDR6U3FxTmpPYXBQMzFXelhKc09odDQ5Nk0tX1gxZ1RoVTRpbTNMbTYxckRwWTVvWHcyZlA3N1Q2eEtCdDZjdnBjR01zd1ZIWllETm8w0gHYAUFVX3lxTFA3aVA0X2VIamRXNUdWdjBHSTc3cXlQbHl2eFc0NEg1WnMyVXBIVTZPalJJY0lCd0hwZjJUTkI2REVKUF9pMHBSUWppY0pfazhaZE9HUGdhYWt5SkNKOWVBQU5GU1d5MTdMVmxKekxZaTZTY0FobFlmRGVVTmlGaGxNSlptT3dxUERpOV9yQjVZQmp5OGV2X2Y2U296QUZmb2ROR1VVN0NtTW9GWXdZZjdCbWJOTGJzMTYzc0tJQVM0RDJTS1FfcGR0NGtuNnZ5WGMwNy1wVkJnTg?oc=5",
-   "date": "Sat, 26 Dec 2026 12:08:43 GMT",
-   "vu_le": "2026-12-26T17:20:38.616472+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Saab AB (publ) (SAAB-B.ST) stock price, news, quote and history - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Gdm1FSjdDRkFzd09NWE51THRHV3VYZWUzdGpwUnF5Y0RIemRIQTU1NmgxZWxqekdMMlFZazFJTUZfcDNObzAtOXF3WU4xOUtsTkphYU1PLVE?oc=5",
-   "date": "Sat, 26 Dec 2026 03:46:27 GMT",
-   "vu_le": "2026-12-26T17:20:38.616472+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Lockheed Martin (LMT) On New Missile And F35 Deals With Valuation Still In Focus - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHFHaWRiRmttbGRFN2VpMGZCWTFIbENpay1MVUl0VEo2aVk3Ti1NSUJuX2hsRlpQbnF4ZlFxSmhLcWFNaGpUYWZHZGIzekpydDhpd21BT2x3SXNpNUpuSW10c2QwS2U5WHExUVc3QVBBclNUUVlTM0djeC1PUGtrNEVyQVJvN0ZrSURia3BuSVA3em8tMkdhTW91b283bDdBLW5VbVBkbEZBLVlqM2RNcFkxdkVKVkVSTl9keng0dlp5WmJ5S0V0Rl9MZFhIQzlYLWfSAdcBQVVfeXFMTmkzcjNnZXFJbjhsYVF5Tmt0TXY5VDhsVHphRjNDUS1sYlF1Vm1KMVhRekVkYWxyX2FPMU1BYW83YlR1dy1pV3BCNUt5N0JRR1ZxUjRlMjdtNU1IM2tUVmI2R3ZPNE1fbmx2OGljRFMyd3JVbk11Mm9fNjZUZmlXQzZEbjBTWTJIdU93VzVuNnVCTTBKakNmWFBzbWU1eVp6M09EYkxLMTA2REdxZHhJRU83UTN3S1RpaVJCWm1oaHlPU3BNSENkZ2xxb0hkeDgwUFlWbDVtdnc?oc=5",
-   "date": "Sat, 26 Dec 2026 11:09:44 GMT",
-   "vu_le": "2026-12-26T17:20:38.616472+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Trump shares Christmas message on crime, midterm losses - The Hill",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM1RnNl9DQkRZeDlCTm9yUkRVWm9ZaDJNUXROeUMxbU8tSEY5NDItdC11Um16ZDBYVFc4TmVQd3ZWTENoQXozMmYyY2RYM1Q2Q2ZsZnhpblN4VzV0RGVLV3p0SDd4SkNKa05Gc0tsX3djVzhOaUNPTi1sa2JuOHNjNXB6MzNQTjJwb0dZ0gGQAUFVX3lxTFB0ZldicEs4XzJndmR3SE5GTkZuSnd6aC10WmVvNnRsYzU3WTFuNkxEc2tXb05PVGhJc2duZ09Mc0dRSm1UWG1xSGZ3cUd1SVFYSjB4OEh5Q0VJeEdpcFZOdTBJRmhiWjRwSHhRTDhfSVVuMWVEY3U5ckNTXzgtdTNKRXpkUnhCUWxEdW9qbURnbA?oc=5",
-   "date": "Fri, 25 Dec 2026 18:11:00 GMT",
-   "vu_le": "2026-12-26T17:20:38.616472+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Lyntris (NYSE:LYNX) - Stock Analysis - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjSTgyQVJpclpNSlRlX2M4c180Z0k0U09ycU5saVVoYk03TmVPYUhyaHFSa2lNWF96NE9nUHJZSE9jYy1WN2dzOFZMUThvVUQxV1gyUk92eG1wemVPQVVhbTNTZWNpQnVuSDhIMEd1VFM?oc=5",
-   "date": "Sat, 26 Dec 2026 01:16:32 GMT",
-   "vu_le": "2026-12-26T17:20:38.616472+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Faces Valuation Concerns as Investors Await Price Drop - Peradaban.id",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GbkZrR0IxNVc5dFpBZ1FsNkpLNkZrZEEzR01fVDFNZzh3RC1tOU1QS2F6WDFLUktYcTQ2TzdEdkZObkNSOHAwQ0wxS1NQcXFrMFptR0pLUmJSWnF2TnBsNGZZUm85OXNtLVE?oc=5",
-   "date": "Sat, 26 Dec 2026 15:51:40 GMT",
-   "vu_le": "2026-12-26T17:10:38.819833+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests"
+ ]
 }

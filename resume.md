@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46505.95 EUR, jour 0.92 %, mois -15.72 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46540.06 EUR, jour 0.99 %, mois -15.66 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - Nasdaq
+- [Anthropic (FR)] Les contrôles internes d'Anthropic ne peuvent empêcher de manière fiable les agents d'IA de devenir incontrôlables sans être détectés et de compromettre les dispositifs de sécurité, selon des rapports - Developpez.com
+- [Banques centrales et taux] Quelle puissance aura Hernández de Cos pour faire monter ou baisser les taux d’intérêt de la BCE - Demócrata
+- [Banques centrales et taux] Prix de l’argent aujourd’hui 42,45 $ : minutes de la Fed après le rebond des vacances - FinanceFeeds
+- [Chine et Asie] Week Ahead: HK exports kick off holiday-thinned week, China PMI, Fed minutes and US chip bill deadline - The Standard (HK)
+- [Crypto] SOL price on Dec 27, 2026 at 7am EST Crypto Prediction Market - Robinhood
+- [Crypto] Starknet L1 vote shows nearly 91% support for paying Bitcoin miners in STRK - PrimeXBT
 - [Pays émergents] India topping stock markets, UBS moving to Miami: 10 Swiss bank predictions that could shake global markets in 2027 - Livemint
 - [Crypto] Bitcoin price eyes $50K, Ethereum approaches $1,600 as Pieverse rallies: Market watch - Crypto News
 - [Anthropic] Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - The Motley Fool
@@ -448,12 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Shakespeare’s Juliet meets Chinese heroine Zhu Yingtai in explorative play - South China Morning Post
 - [Intelligence artificielle] Trump’s latest crackdown is a body blow to China’s AI campaign - AFR
 - [Introductions en bourse] OpenAI Reportedly Asks Employees To Target Revenue Over User Base Ahead Of IPO - Stocktwits
-- [Crypto] SOL price on Dec 27, 2026 at 1am EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 27, 2026 at 1am EST Crypto Prediction Market - Robinhood
-- [Pays émergents] COLGATE-PALMOLIVE (1CL.MI) Q2 FY2026 earnings call transcript - Yahoo Finance
-- [Crypto] Bitcoin's First Two Red Years in a Row. Is a Bounce Due? for BITSTAMP:BTCUSD by realtrademaster - TradingView
-- [Marchés mondiaux] BE Stock Extends Selloff After Q3 Print, But Morgan Stanley Sees A Production Ramp Ahead - Stocktwits
-- [Chine et Asie] "Buy the Future" With This Trio of Tech ETFs - Barchart.com
-- [Intelligence artificielle] Watch Former NSA hacker talks Trump’s AI chip export bill, security risks - FNC - FOX One
-- [Pays émergents] Indian Real Estate's 7-Year Boom Has More Room To Run, Jefferies' Abhinav Sinha On 8th Pay Commission Opportunity | Exclusive - NDTV Profit
-- [Chine et Asie] Luxury complexes leverage Shanghai’s history, heritage as affluent buyers flock - South China Morning Po
+- [Crypto] SOL price on Dec 27, 2026 at 1am EST Crypto Predict
