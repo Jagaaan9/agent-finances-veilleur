@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46727.84 EUR, jour 1.4 %, mois -15.31 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46697.39 EUR, jour 1.33 %, mois -15.37 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Chinese podcast host WavPub blocks Claude after 11,857 crawler requests - MLQ.ai
+- [Anthropic (FR)] Stripe et Kraken : ce nouveau contrat crypto sur Hyperliquid qui permet de parier sur leur valorisation avant l'IPO - Bourse Inside
+- [Marchés mondiaux] The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally - Yahoo Finance
+- [Marchés mondiaux] ‘Santa Claus’ Rally Adds N7.8tn To NGX Market Value In Four Days - The Whistler Newspaper
+- [Bourse de Paris et Europe] CAC 40 : cette série haussière inattendue du réveillon de Noël qui rebat les cartes pour votre portefeuille avant 2027 - Bourse Inside
+- [Intelligence artificielle] What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps? - The Motley Fool
+- [Crypto] XRP price at Dec 27, 2026 at 8am EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin ETF expense sales can create taxable gains for holders who sell no shares - PrimeXBT
 - [Petites valeurs en croissance] ITG (Nasdaq:ITG) - Stock Analysis - Simply Wall St
 - [Crypto] Former Huobi VP builds open-source crypto exchange using 22 billion AI tokens - Crypto News
 - [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - WEEX
@@ -449,11 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] China Stock Markets Falter on Concerns About Tighter US Chip-Export Controls - www.citynewsservice.cn
 - [Intelligence artificielle] New US chip bill threatens to widen tech war pain to suppliers, allies - Jamaica Gleaner
 - [Pays émergents] 3 Energy Stocks for India US Trade Exposure Investors Should Watch - Simply Wall St
-- [Pays émergents] Rs 13,805 crore selloff in 4 days, 1.1 lakh short contracts: Why FIIs are turning bearish on India again - The Economic Times
-- [Pays émergents] Generics & innovation: Indian pharma eyes high-value leap in 2027 despite global headwinds - The Economic Times
-- [Anthropic (FR)] [Chronique des marchés 2026] Édition internationale de novembre | Jensen Huang est revenu au bout de 11 jours… mais le rallye de l’IA, lui, n’est pas revenu - www.theconnectmoney.com
-- [Marchés mondiaux] Wall Street’s value stocks beat growth by widest margin in decades - Financial Times
-- [Chine et Asie] Will China’s investment-themed AI microdramas educate or confuse? - South China Morning Post
-- [Crypto] XRP price at Dec 27, 2026 at 2am EST Crypto Prediction Market - Robinhood
-- [Crypto] Bittensor’s TAO Ignites On Supply Cuts And Musk’s AI Shoutout — Is A 200% Rally Against Bitcoin Next? - Yahoo Finance
-- [Anthropic (FR)] L'autorité américaine de surveillance des marchés boursiers a demandé à Anthropic d'inclure le terme p
+- [Pays émergents] Rs 13,805 crore selloff in 4 days, 1.1
