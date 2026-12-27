@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T00:00:38.623276+00:00",
+ "mis_a_jour": "2026-12-27T00:10:42.527496+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46083.93,
+   "prix": 46087.9,
    "devise": "EUR",
-   "jour_pct": -1.13,
-   "mois_pct": -16.48,
-   "volume": 56.88570037,
-   "volume_relatif": 0.31,
+   "jour_pct": 0.01,
+   "mois_pct": -16.47,
+   "volume": 0.03837755,
+   "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "AI Week in Review 26.12.26 - Substack",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZkUxYUpjMEtBdlYxdGZiQnhqZlF2TF9ibzFlUXRBSG9faElMRXA2MXV1UlBOTHhuYXBlaWswaFppTFNKeE5tamJyWG9TbWNJcHJySmZaWWRwZ0NuMVBIQV9MNWJuWW9LeG1zRmRKbFhMRDhwRDZTOFJOeGFQNkh2ZklzLThxb3JOd04wU3dmdWlzZGpQaEl1RXBqb29VdkZlakZEcHhQeGRkaUxycjNWZ0Q1aURBZk9WYkljNTdkRjNJLUFGR3ExSg?oc=5",
+   "date": "Sat, 26 Dec 2026 23:59:03 GMT",
+   "vu_le": "2026-12-27T00:10:42.527496+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Review 2026: what comes next for AI stocks after the capex reckoning - Invezz",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYjNtZVFlTmlXWkt2bjR6NEhJMGlSUC1yUjBweDdUekZYOHlYQURlMm02eUl4YUdUM2s2alBZa3dYZkhqMWxRTkRuY2QzMzVOazlNZk5fQkExT055bjU4aUFNd0JGN3BGZ2VuNzdtblpJNzNldTk5blpSSlJYdmh4b3NWUVFFaFB5WGh6cVJ6bEMxazZHQ3FpWUU5OWJHM1AyZ1Rz?oc=5",
+   "date": "Sat, 26 Dec 2026 06:36:32 GMT",
+   "vu_le": "2026-12-27T00:10:42.527496+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Watch President Trump to sign bill keeping advanced AI chips from China - The Big Weekend Show - FOX One",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaklORFR3bGJxRXRpMkRUSmUyVXViV3FxbTdUejZ1bW1lUUJYQTUwM0lmVm80ZkxHVmJFc0xVTFkwVTN3SXJLNHoxM0pNSlA3eFVwbDdYWnAzVk1XZ3ZoM2ZsMVZ2SWE0eEVzUzRVbzdjVkQzSWFRaXNwMUItbkZLYk9lRS0wZ19ndGFqYnFrWm5hZ1RMaW9WY3Q4OWhDelNnZm0wRjJSVkViRGFleUR2cnB6Ql84UWVG?oc=5",
+   "date": "Sat, 26 Dec 2026 23:51:22 GMT",
+   "vu_le": "2026-12-27T00:10:42.527496+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGRBdndrSnJ4SW9nLWhLUWRabUR4enNmZXdYSUVncThhbm5rbUJKOER6YUVSVURxNHVobkRYamsxUmkxcFFjRE9tcFhENmlObDlkYVVLeTZfa2VSRlNGMVJyUmFaQnVHV2tjWXFfQ2RheFY4a1NWZkFqQXJUeVYwTGZYSHJiUjdXeEhJMWI3bWY4NEhxZlUzWERObGpUemZzdjd6bw?oc=5",
+   "date": "Sat, 26 Dec 2026 17:50:02 GMT",
+   "vu_le": "2026-12-27T00:10:42.527496+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 26, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFZUVmFsb1R1aFVkNWRWZ3ZvN3cxdUt6WXNBaWVxX2hFVEZNU3ZhanNMS1c4TGpJOFNiLXhBaWxfLXRzUUctMmktTHlSeFEtOW1xR2U5XzA4SzZaUlRDLThKUUZITnY1clRJYTVWU1ctTXlJbGFCOFcwTy1hOUxVV1FWMDlab3RzTEdIWWVZY0o1dDB1X1pOWE1yNVJwVU5pOWRza0p2RHV5clFLUG5j?oc=5",
+   "date": "Sun, 27 Dec 2026 00:08:08 GMT",
+   "vu_le": "2026-12-27T00:10:42.527496+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Hong Kong 50 CFD Trading - ThinkMarkets",
    "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YZHRhcVNpc1JwZGdRQnhFTnZhcHBQODI5Wl9IeTAwT3JRQWlOWEY5SGhoUUh6azM3Qm5OM0lRRkcyOVJZX19DWUVKb2UyWGYydGxqbXF0SVRXdEpRMTh6QWZsVWNraFE1a1dFSUVrcUhUVFB2cFA0?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc25wTUFSd21JOTNaUENmcG1iTThqckVORzlnaUdsUDd2Zm04bkdXUkptc0RHSXd0dmpob1hLaGs0RnVSVmlXZ2IydDFLdGJEX2FjaE5fZEdudnRFZFc4SkJZaEluYXFLbk9rbUZ0ZktfQ2dyWjR5YWRwZGhXQU9yTVkwZ1ZCOHdZT1dSMlZpUGljTFlWYUpiQW9RZmZsdw?oc=5",
    "date": "Sat, 26 Dec 2026 06:00:00 GMT",
    "vu_le": "2026-12-26T09:20:39.929802+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Crude Price Swings Could Be A Game Changer For Canadian Natural Resources Stock - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUU1yY0VKNXhMcmFoX1k0eDllV1RKUEhnMnBZT1JaU1BxVDRHN1l5VGZtS0o4bVpNcnJib0VwQ2VKc0pyTVNtZ3lZeVlvZjhKOU5MRDFiXzNlczlsZHpBWDYwNVpoVHplNXFxNFF3S3VkYmFfUDQ0TUstNWhScElHMXNVdG42eW1mYWFWSU5pQXI1ekZDLTd4YUdwZVhWaVJDcVVtZ3pYWE81d3l1ZUUxR19aVzNFUUFONWtqdzlkeVFNUnFUZ0tvLTkwRDZHdFJFbVY1VmEwSjJCNzI0djZ30gHkAUFVX3lxTE81TkJkTV9ldkhCM19XX0o0SUVoLWRGaTZuamEyb0tJYW9DLXRhNndHMWhmVmlLYUJtaEtpeDZGSUR4Sk5lWTl1QjU3ZjZTZ3JrbzVzOVJvR0RLVTVmVmd3aUxjd3dMbHdYTWd6bVBDb1gyR1pDQmlwbkI0SEs4VHBHcTZJZWpPa1ZsU0VkdTFuRVd4MHhoTDhTMy01ZjYwNnZ0QTlpdkhldG0wb1dzVkZYQXJnbmlBSmRsT1l5blRfNnY4eXR3Zm5SRVRSdXNMVVFnMGVrdGJxdUFUWkxYSnhaVm14cw?oc=5",
-   "date": "Sat, 26 Dec 2026 08:10:20 GMT",
-   "vu_le": "2026-12-26T09:20:39.929802+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Turkey Moves to Offload Russian S-400 Defense Systems to Indonesia as Trump's F-35 Deal With Erdogan Gain - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPajA3b1JNdVRWMHU4cmVHUzZReVlEcWVzWVBVS0xJZ0huN0VjNThBYXZPSjI2b0NzaEJQYjNJbHhXYUhWaGZyVmRIZHh0X1lORFdTbktPd0pBV2U1YlFBSlZuVEd6ZEJxZFNxa0dLU2R1Vi1ZbWNvQTZQeGR5Qm83VDgwQ3hjMUxSTEU4WmszYw?oc=5",
-   "date": "Sat, 26 Dec 2026 04:12:07 GMT",
-   "vu_le": "2026-12-26T09:20:39.929802+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026 - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSzFRM0MxcWE5UUo2RnpzNUlkWnNGcXlXV2xUR2ZZa1M3cVZhMEE3ZkxBVExlMlVnd3hhUldRemNtMWRGanBDd1owcS1QYzRsSWdyUnU5RlRYUmFnR1R1Y3JjRHBnM2ZOWnhtbXBSekJlVjRLTWFMQ2YxaEFZWFBvYkxlRUY2VFpOU1Q3dFdlSkJLcTV5aHRTeWNURGRETlUzUnhXM2tBdUFRZ1hhRDNKc05OMTRZS0toNWhhT0ZIeFVQZlNMSm9aWksyZDlObThOdmdMMm95a1BrTVB6TGd0dHBXYmlKSzZjLTJDM2c5Yw?oc=5",
-   "date": "Sat, 26 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-26T09:20:39.929802+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite ETF outflows - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVVNhMXRVaWVuWDhSNDNtbmhIempBeC03MHlSOFdpeHZsZVQteG1SN0dxSVIyLWZ1UDNRRllMVklQRlZNYkdNUDJjV01zbFhyRk1sejVLUDRQMnJyY09CWWpNbHdiNHVKYWVCczBSeWp0clBqN0x0QmZWUmFnLThKMjl5dzFMQ0hINTkzdW04OE41X2JSR3FxOGptMXZMeVlmQUhvT0QtR29MRTBWcWk2akFrdzVpZ0xwOFNXeGxCQVdkUF9QWXI2d3NLMmY2bmM5V2toQS1hRDI2QjVrRGJTbDYyZFMwT3VsNFZHRE90Ny01XzJ6WWdsX3NubjByQVhrejF6U1FNUjUzVDjSAZACQVVfeXFMTVNVZE5HR2JaUWREVVJ3aFo0NzN6S1hmckg5TkFoQk9Hby02U3hjSWoyLXFhMGNYOHdOVUg2OWM3SW52Z2tWM2QtYUxha0ZBZ3hhMTB1Q25ZeklNaU5GVkY3bGNWUklyb2dRSHdYR3FQdU9nMEtuOXhPM0J5UVg0SVNENXRSOVFwRk05YnN1R1lXcjZPME95R0xqam9qeVNxN3gzQjNXUnJOVUZLZUZjcXYxM2hsVVpiYl9TQUhpQWVMbUszNE0wNzl5ZEw0aFV2OHJNUWJKVUN6MGdRc0dYalV4OWRKSzlOR0lGYkc0S2dlZEl2UzdiSWk4aFBJOWxpbEtBRzdFWm4zTzhtWDlRdG4?oc=5",
-   "date": "Sat, 26 Dec 2026 09:06:45 GMT",
-   "vu_le": "2026-12-26T09:20:39.929802+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Comment l’Europe a accueilli plus d’IPO que Wall Street en 2026... pour 16 fois moins d’argent - L'Echo",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPenNEZlcybGFSWlB4N2d0ejRiQWFIdi0tb3VDeE5mbng2eU4yOUVrMVRWUldsTkFZNS05MVJVRDNMNWE5anhVRFdtYTM5NWlRbjdQV3VYUjB5SFltVEFlSExxZkZyWGpzN0lzUGZKZjVQQUFlLWNGZjRNcTBaNTBUVXhaLUVhMkl1bjBWU2tqUDIwSDItYW85amR6Q1U3a19wSGcwN2ViWVJmYXIweXA0bzZNcnJiVXZOeTN4aFNlMGFmcDE4bkVyY1gxdkRCaHlrWXcyMHFSaGl5dHVveU00?oc=5",
-   "date": "Sat, 26 Dec 2026 04:05:21 GMT",
-   "vu_le": "2026-12-26T09:10:41.602029+00:00"
   }
  ],
  "erreurs": []
