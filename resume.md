@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46025.79 EUR, jour -1.26 %, mois -16.45 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46083.93 EUR, jour -1.13 %, mois -16.48 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Hong Kong 50 CFD Trading - ThinkMarkets
+- [Chine et Asie] Flutterwave Expands Into Hong Kong Through Partnership With Nuvion to Strengthen Africa-China Payments - Tekedia
+- [Crypto] SOL price on Dec 26, 2026 at 7pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 26, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] China Drafts Rules to Extend Crypto Mining Ban Across Rig and Pool Supply Chain - PrimeXBT
 - [Anthropic] Anthropic IPO - How to Invest in Anthropic - Forex.com
 - [Anthropic] Meta Platforms (META) Stock Price, Quote, News & History - Benzinga
 - [Pays émergents] Sensex jumps over 400 points, Nifty crosses 22,500 as markets snap 8-day losing streak - cfo.economictimes.indiatimes.com
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic Stock Faces Valuation Concerns as Investors Await Price Drop - Peradaban.id
 - [Intelligence artificielle] How Trump Eased G42’s Access to Nvidia AI Chips After the $500 Million UAE Crypto Deal - fish4news.co.uk
 - [Résultats d'entreprises] Oracle Is Down 38% This Year While Michael Burry Issues a ‘Could Fail’ Warning. What Would It Take to Get ORCL Stock Back to $150? - The Globe and Mail
-- [Pays émergents] Three stocks could take 57% of Oman’s FTSE inflows - Oman Observer
-- [Défense, énergie, matières premières] Columbia Small Cap Growth Fund Q3 2026 Commentary (CSGYX) - Seeking Alpha
-- [Crypto] SOL price on Dec 26, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half - CryptoSlate
-- [Crypto] Circle’s USDC falls below half of Solana’s stablecoin market - PrimeXBT
