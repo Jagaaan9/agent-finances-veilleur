@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T10:00:54.872255+00:00",
+ "mis_a_jour": "2026-12-27T10:10:41.106626+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46454.05,
+   "prix": 46392.28,
    "devise": "EUR",
-   "jour_pct": 0.8,
-   "mois_pct": -15.81,
-   "volume": 15.5488179,
+   "jour_pct": 0.67,
+   "mois_pct": -15.92,
+   "volume": 15.7042943,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Immobilier en Île-de-France : 26 % des ménages vivent dans des logements trop grands - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaE11Qm9iTHFWSDNHeS1JVlYzcUZoTGY1MFZ2ZkhzTXdERjF2NnFBbDRuOGxVODVrb3o2UGtkMjM0X2dteXJvVjh6NGlkaUFTV2VQd2pFSFNoUTk2S1ZlQ0ZBR2dYSjVBdHBKcU5BZEtKUXhZVk9PZWQzVWdlWWJiMG90dFRsWVA3TkY4YjZDNTJfQzBPUEo4dVlkX1VYV3NXeUtSZ043RTNDNXFRaVdWMC1KWS05dTZ3bEFMTi1oSXhyX19yLTlJT3hUaWw5UUZ5bTd6SklEWEc2dkdpeFo4?oc=5",
+   "date": "Sun, 27 Dec 2026 10:00:00 GMT",
+   "vu_le": "2026-12-27T10:10:41.106626+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "U.S. Blocks China's AI Training Data After Chip Controls - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNXZkZUI2UnJ1QUh2bGtCMUxrYWRRLTg1b1NiYXpGQjFDTmdXa184VE5ud1lpalh6RUQzVjVjRzdZNWNlN3hFenFobnBoTFZhT3ZhRERyUTNpQi0xQWFmVVhZRzh5NzM1ZWNLZTVUVXdXb0ROVGUtVWhROHhRS0FUX1FySENqSWda?oc=5",
+   "date": "Sun, 27 Dec 2026 09:03:00 GMT",
+   "vu_le": "2026-12-27T10:10:41.106626+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Adani beats Tata and Reliance in 2026 stock market race with Rs 1.4 lakh crore wealth surge - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOXh1ZnF0TmIzcVNDdHMxbHdTNlBGNEFRLXJNM2dXUEh2Ulkzc19lcEdtMHZVNnBDRkxiNDdxQnpiSWFib0VMMUF0dXFLaU5zNDVXSGc1VWlRYWdBanhWSFhpLWszSmxtdEZXRE81Rko5NmdSLVFmdGJXWDRfN21wSTZiWjE4NHV2NHM2eUcwcHUwOHpKMDVtUUMzZXBoX3pRb2NuLV9mX3cxc2lnMXdzRFdLcFZaTXE0RUwydHZacU5XUFBya0pNLXQxeWgtZzR5MWxBenlrLWttdWtHTk1yTFhnYXpNSUd5ME9DdUQ5cDR3VURXUWg2OdIB_gFBVV95cUxPZTNiOC1KVGphOXJZcFhmQ0IyYWdyeURWUWJDS1VrRjFfQkwweXczU1JMNU0yOHZNZ2FFc19YVXZFYnNuY1ExY1BTbldrQi1rUU5iTkJYTmkwWUYyUE1saFNvTjcwSE9iTllERFVDWU1vaFRuWW1BUHAzMXhZZWNHYzJVSjJSaU5jN2JmT0ZsOUt4SmRDaExtLXlqQ1YtTVNiN0plQ2FXdDd0WG9sdENlUXU0SWlPLXN6VlI3LWh4ZWt6ek5BZXZzakRZOFdnN2hsNDFQN2FyN2ZBQWhqOFphbHhMUUFwMlg0a2tNdG54b1B3cmdhcEp6ZmNzQmQxQQ?oc=5",
+   "date": "Sun, 27 Dec 2026 09:14:30 GMT",
+   "vu_le": "2026-12-27T10:10:41.106626+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 27, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOakhDMXNuWUh3M1lEcS1yVHVkYW0xNGhJbTJJMkcyYXNRbjgzalFOeDVraVlObHFlc1I3MGJFZ3Fuclk3WTYzeVNNVXhSUk51T0Frdm5zcVRkZHd6by04dnZ5QjhiT0RWVWlCaWFERzRqYWtaT1d5NHZncGJSaFRGeHJqdlpjWEpzVTNRWWVLcHp0cEtNRjU4NngxZ2JOcmh5NEVUYW5YV0VRdzZTTFE?oc=5",
+   "date": "Sun, 27 Dec 2026 10:02:29 GMT",
+   "vu_le": "2026-12-27T10:10:41.106626+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 27, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb2UzRHd3Q2xVdjEtOWJhQ2lydW1ITWxhNUZGS2J2Y3FHdjZxMkxVQkVKYU9yR1FObU9kNTVqa3dnWmxqcXJBb2JtZWpDZlpUMk5iaEJqZm9zU2otZEFTWmF4WWJjRGF5VGo4d1Q3cDJOLUV1M0dEQ19wcXFjbEdZVlJ2OHBCRFpieVlZQmhzR213V1JaSEttWUhSUVM0endQN3Y0LTN2c2NtemVIWUE?oc=5",
+   "date": "Sun, 27 Dec 2026 10:02:29 GMT",
+   "vu_le": "2026-12-27T10:10:41.106626+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Hong Kong to unveil medium-to-long-term new industrialisation plan, says minister - China Labour Bulletin",
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSkROTDZwZGJiSFBmdXEtclRKWVF3bXhWMHk4NVlWZVhWeEpXbHU4OXJnR19BM3BmMU1ONjFLd0Rub3JYVHlidXdsbUc0emQ4ZERHMk1NNmYxdXFxYWE2TENaWmllbEYzSjZTbnlyUTdYSnBpc2llY1FRcjNZc09WcV9ILVpkRGZMY28xTFI3T05ZelNYOFcwV0phQ2RtZERx?oc=5",
@@ -6390,46 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVXJ6R1VCT2dvLWt5OVM4UFZBTnZaSGVfZXdWcFc2WVctbFJ3N3hEUEdMcllKMGFLQXo0Z0d4dy1IbmNQLUVpSlNiTUlqYWxPMGZEWnVNVVVGRFdid2szQUpNYzNtYmVpZTRsMXhHSkIwOUVwclB2RzJaUUwxeDFDbE1VZFZGMnhfdXBZQks4cUFtdnhTLUVDaFlsVnVodDlJcHVXRmtR?oc=5",
    "date": "Sat, 26 Dec 2026 04:21:54 GMT",
    "vu_le": "2026-12-26T16:40:40.748520+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "2026 In Review: It Really Was The Year Of Agents!｜Big Technology Podcast - finance.biggo.com",
-   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Rdy1WdWI3ZUlLenl6VGVRR2EyRmdic013QnhfNU5xZGozOHhKeFlUbHcxeHpLejFQVTJ5ZWxvNGM4el9YZmxkNGxkdVFHS3B2ZmxXWHFiTkJJckFIRWcw?oc=5",
-   "date": "Fri, 25 Dec 2026 17:30:09 GMT",
-   "vu_le": "2026-12-26T16:30:41.924537+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Économie et marché de l'IA - ActuIA",
-   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5",
-   "date": "Sat, 26 Dec 2026 05:22:39 GMT",
-   "vu_le": "2026-12-26T16:30:41.924537+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Huawei employee in China, 22, found dead after alleged workplace bullying - Mothership",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PelJEd2ZiTURHLWxzOV84S3VLdHBjQlplVUxhS1ZWak1KMjVNb01XZVNPdE9pczdSRVRrSDIyVVROVVBpRHZPWjdWV0l2aVAtYzY3aGNWRDdRWUFlU2RUMjViWHh3U3VXdXdQaEE4MUhfd055R2p3SXhn?oc=5",
-   "date": "Sat, 26 Dec 2026 02:56:56 GMT",
-   "vu_le": "2026-12-26T16:30:41.924537+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU2c4dE8zS0VzNlhySUQtSFBHSVluTkhBT0Eza19kb3JEZlpiX2YyV194NTVscldLendGTS15ZWRBd1RQVjVNbmUyWC1abTZPY2wyeVFDV3B6ZEV2ZVNmZDJFbWFqSmtWUUh3bW5WdHRHX00xYS1ZT2ZiWDNTTGR5Y1VndGkyTVV6ZE1GR29Kb3c4RWJwN2V5VGxfQTMwZnBtbGNiWXBZRC14ZkcwZElDbEZKcDlYUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 16:27:00 GMT",
-   "vu_le": "2026-12-26T16:30:41.924537+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Last-mile delivery company UniUni placed into receivership after stranding packages over holidays - BetaKit",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWkJzcHJVcGZIVGxuNVhob1pCMjB2T1dHSUhwd09BV0l6SGlESjE0MWo3WkI3Qy1QelB2dDlUWk81VDM4d1JocUxCR2ZIbC1YOVZpOXp4aXAtQWc0ZDU2QzVzbWk5SFlqVEJWdXVsd1pyOTVvWW13blZhYTVRekxFblRXTzRhOWVFeVJfWFVOaEF3MFZaNFUtUmxQbTJpUElMVE9EU2FRelVzR1EtakotNm1UQWhHUW0tNGc?oc=5",
-   "date": "Sat, 26 Dec 2026 16:21:55 GMT",
-   "vu_le": "2026-12-26T16:30:41.924537+00:00"
   }
  ],
- "erreurs": [
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
