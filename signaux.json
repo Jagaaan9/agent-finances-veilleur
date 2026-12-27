@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T20:50:40.949420+00:00",
+ "mis_a_jour": "2026-12-27T21:00:39.811722+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46613.78,
+   "prix": 46509.96,
    "devise": "EUR",
-   "jour_pct": 1.15,
-   "mois_pct": -15.52,
-   "volume": 72.96442046,
-   "volume_relatif": 0.45,
+   "jour_pct": 0.92,
+   "mois_pct": -15.76,
+   "volume": 73.16515015,
+   "volume_relatif": 0.46,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "Can Shiba Inu Still Reward Long-Term Holders Who Missed Its 2021 Rally? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU1Z4Y0NjOWFYX3dTcGJJNHU3Mi15LVpPQXdtcEUzSlZzYkJVRjV2ZE5JUzBZckduTmpCX292ZG00VkJWdk51U2ZRUkZaS0Exekw5OTJBa1lxa1RUQ0dPSjRhVEJwc0UzcGx6LVNpMmFCa2ZDREdHUXdRVGJBQmVHSHZVajdPX0tfek8zWmxQS0s5bzJIdjJQdFA2TVFpNEtPSVEtVHlDREJvZUNFazJJdGFhb1NFanZlUjJkOGRsZW9xdFNIR3ZIRQ?oc=5",
+   "date": "Sun, 27 Dec 2026 20:51:00 GMT",
+   "vu_le": "2026-12-27T21:00:39.811722+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "New York Stocks Rally as U.S.-China Trade Truce Extended 6 Months… Nvidia Surges 4.4%, Dow Up 325 Points - BigGo Finance",
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GS09jaHk5aDVxOHZDVG9xSG1LcHRtTi1hcHZsclJqU3VWbmpUc1Y2YXR2NXdnV3ZBRnFIRUhibFBCYW51VnVkVnVEV1VJRVJrQnNUVjVlSk5YNkVhRW52MS1PUzFUU1hpSEJKeFpqYTdPLVlUWGc?oc=5",
@@ -6417,13 +6424,6 @@
    "titre": "L'autorité américaine de surveillance des marchés boursiers a demandé à Anthropic d'inclure le terme préféré de Trump, « superintelligence », dans ses documents boursiers - Business AM",
    "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNX1BYR0x4TjNFX2ZPQUs4dC1nNFAxTUJCRlItYWw4YnJCZ2pjZlBIdW1kb09UNlF1emJOcExfLV9tQ2lua2ZiR1RNQXBVZnhlOE5vZXpFTncxMTF4cGJjUW50TjZfWnpZWUttT3ZSZVFWMDBaUGltMElzQXB5T2FjR3dRbmtFOEY4UENDUW1rMEhnVmJWVkUxdnY1VGFGV3VRQUN4dF9aQUJWeDRwZGY3NmFCSks3b1BCTUJYaFN0TndzVzZiQUFCZnFYRHZPdEs1ZXBGZDB4MXoxb1VBWjdhdjZHYlVpeHJqMmNmVVdqSnp3NXpuUlRFYmZmVk9QNFVrUGJtN3lEWGVGNUo4V202RHNVeDNyWjg?oc=5",
    "date": "Sat, 26 Dec 2026 20:44:00 GMT",
-   "vu_le": "2026-12-27T06:00:40.171774+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SK Hynix starts making next-generation AI memory chips as Samsung closes in - The Business Times",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcE13eFY5WlF4UUdzVF84Y3hCTnVyMnVsTzZiRUVOckRkZ2JRRldYZ2hDanludFNPWmNqS3lOX1FtR3RBSEVlZlE2VERMUHBNSlJqQ2dCZnhwRnhxMHN1U1NpMmVKWFY5MEZFLUxrUUxjLTR1c09aX2YzYnZIYmRUSEc0ZC1lUmNoQm1oZktSdVJIRlVDLWRIdHNuWUUxY2J6NjNWYWNjaFNPaGtnc2N6ZS1JbUtZOEUzaGZvRUxfQ0J0cjhmSDhrLTRGaGFvbjhub1k3bw?oc=5",
-   "date": "Sun, 27 Dec 2026 03:02:00 GMT",
    "vu_le": "2026-12-27T06:00:40.171774+00:00"
   }
  ],
