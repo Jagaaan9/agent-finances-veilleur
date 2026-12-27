@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46604.38 EUR, jour 1.13 %, mois -15.54 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46621.83 EUR, jour 1.17 %, mois -15.51 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Google Owns $279 Billion Of Anthropic. Buy Google Instead? - Yahoo Finance
+- [Anthropic (FR)] La nouvelle IA d'Anthropic est-elle trop sûre pour son propre bien ? Les utilisateurs et le personnel affirment que la prudence excessive nuit à la productivité - Technews.fr
+- [Bourse de Paris et Europe] Réseaux sociaux, Constitution, Europe : les derniers chantiers de Macron - Bourse Direct
+- [Intelligence artificielle] What is the best AI segment to invest in for 2027: chips, cloud computing, AI models, or AI apps? - MSN
+- [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
+- [Crypto] Bitcoin’s Bear Market Became the Longest in Asset’s History - Incrypted
+- [Crypto] Solana Price Climbs To $60.65 As Broad Crypto Market Rally - MarketForces Africa
+- [Crypto] Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’ - Forbes
 - [Intelligence artificielle] China threatens retaliation over US AI chip export bill - NewsNation
 - [Intelligence artificielle] China threatens retaliation over US AI chip export bill - NewsNation
 - [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
@@ -448,12 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Horizon Robotics to raise up to HK$780m from BYD unit in AI tie-up - clb.org.hk
 - [Crypto] Matchengine Raft: Ex-Huobi VP 22B-Token Exchange - shattered.io
 - [Crypto] Almost $300 Million in BTC in 24 Hours: Mysterious Bitcoin Whale Goes All-In on Ethereum (ETH) - TradingView
-- [Anthropic] Chinese podcast host WavPub blocks Claude after 11,857 crawler requests - MLQ.ai
-- [Anthropic (FR)] Stripe et Kraken : ce nouveau contrat crypto sur Hyperliquid qui permet de parier sur leur valorisation avant l'IPO - Bourse Inside
-- [Marchés mondiaux] The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally - Yahoo Finance
-- [Marchés mondiaux] ‘Santa Claus’ Rally Adds N7.8tn To NGX Market Value In Four Days - The Whistler Newspaper
-- [Bourse de Paris et Europe] CAC 40 : cette série haussière inattendue du réveillon de Noël qui rebat les cartes pour votre portefeuille avant 2027 - Bourse Inside
-- [Intelligence artificielle] What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps? - The Motley Fool
-- [Crypto] XRP price at Dec 27, 2026 at 8am EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin ETF expense sales can create taxable gains for holders who sell no shares - PrimeXBT
-- [Petites valeurs en croissance] ITG (Nasdaq:ITG) - S
+- [Anthropic] Chinese podcast host WavPub blocks Claude after 11,857 crawler requests - ML

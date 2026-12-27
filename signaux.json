@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T16:50:47.903987+00:00",
+ "mis_a_jour": "2026-12-27T17:00:46.701884+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46604.38,
+   "prix": 46621.83,
    "devise": "EUR",
-   "jour_pct": 1.13,
-   "mois_pct": -15.54,
-   "volume": 47.553697,
+   "jour_pct": 1.17,
+   "mois_pct": -15.51,
+   "volume": 48.17563691,
    "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,62 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Google Owns $279 Billion Of Anthropic. Buy Google Instead? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdVpQeGZxWnNyNURGSUpOMDc2WGdheVZrNFZrUFpCZ29LU0RUMnc2TVVXTUxQMmJnck4yTDNNMTRLd08wSk1ZVnlZWXh6bExXalZMSm5mZWIzOWZXSDZFam5rYXFSanlSWllSd09FNkJtbFFKRC1XNTBOOFBaT0pINkpaT3ZpV3c2eEk0RlBNU1BCWklRcjJIdmFyT2hDenc?oc=5",
+   "date": "Sun, 27 Dec 2026 16:30:04 GMT",
+   "vu_le": "2026-12-27T17:00:46.701884+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "La nouvelle IA d'Anthropic est-elle trop sûre pour son propre bien ? Les utilisateurs et le personnel affirment que la prudence excessive nuit à la productivité - Technews.fr",
+   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbVE3WER4cEVoMFpRZmhEOW1VdFFOQTZTNFdYQ3ozU05vN0h3VUxtR2RjUERkcmtDZ3JJRzlMUXJ4TEdULWVpVVJOWUVrQ2VOd0hxM1ZVSlZwUjBSTUpjVmlKcndEWTM3X3JROHlRaHA0Q0gxWWhBaTdLWnJZc0xkODhXRWR1dV9FSjVjTFA0eUJtbmNfeG9yN0JVYnRVSWYxanpGUkM0d05tVXQ0UkZTOFVhWVNyZWlDMDZiMHV3RG8xbjlaWUEyRzF1WkhmaWlMbTB6UmJFeE1SLVk4UDNTclVWWXZrOF8yMkwzUkFnYWFNOTE3SjV6TnNDbG5lWFBXZEJNdFQ2YXc5dzVocldmeWlta2syOS1pREE?oc=5",
+   "date": "Sun, 27 Dec 2026 16:57:23 GMT",
+   "vu_le": "2026-12-27T17:00:46.701884+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Réseaux sociaux, Constitution, Europe : les derniers chantiers de Macron - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSDVadWcxOXZEenRLdnlLRXlhOHJ0Tk5kbE9yOWV6R09JZW1jNDk3NkRMVTl4RVl0bVY3VTVnTVNsX2xLUnR1LXZoNU1VTmJSWlVvanhpSWpaSUowTTVwMHJGekd1bEhQaEhkYXdER1VteloydEFGYk1URTBMY05ZeXFWeU1ET2ZxV3FRZWhsa2JFdE80cTJLU1ZYT190dHRuamxwbzRMYXItVC1xVzRhUjNqdG5OUGptNGhsMk9XRFRITVAyaHc2eW80UkpvNEFIWnJKTHc4Q2p4RGdkSUdQWjl4cVJlbDB4cnVQUUloMmhVbjd5WVhfa2NlUF8?oc=5",
+   "date": "Sun, 27 Dec 2026 13:20:00 GMT",
+   "vu_le": "2026-12-27T17:00:46.701884+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "What is the best AI segment to invest in for 2027: chips, cloud computing, AI models, or AI apps? - MSN",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQX3VFN3BPVHNEbG96a2pUZDNjdHEzdlA3dzNIY1g0Q0RWaDJsYzFicTlxUGhBcGs0S0VKWFc0N1BfVWZHWlJINEc5UlVFM3Qwb0xBcWlFZHUzWC1QVnVTOVdOSzJzSEIxYUdDekMzNWRQOE5zV25yU01wR292VGNvM0ZieG1UYzhtaGVzd1FZZ3NpOW5aSDdCMGVWRHJMOC1jQWl0TU5IYm5jWVA0VkljOHVocWZhVm96ZmRDQXktb3o0eE1rRkR4V21qMzBhTThoU1E4YWJxRllXYTJ2?oc=5",
+   "date": "Sun, 27 Dec 2026 14:15:10 GMT",
+   "vu_le": "2026-12-27T17:00:46.701884+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVVBRUzAtbEFLZEZBeXFVRjQwb1ZmRXpCVFNhSWZCQ3JuMzc1c3FGTnFzZ2hnVVgxNVZHTi1RNk1EZklQZmxjZTg3czlYajNVS09YWDZ6UG5DTkFjWWRNTXFkUHhDX3JSNXZuSnFwQTNaZEJnbExUamVrTE53Y1J6UkxER3lTTWNXTnU2VXBScXJJQjJORl9zX01aLUt5QUc2bDJEdEwxSzlHTi1YcGRLZGhHOEdMX2ZWV3g3azBPdWtKWl9ld181MTR1VTJOUWJxQy1qWVh3?oc=5",
+   "date": "Sun, 27 Dec 2026 16:54:34 GMT",
+   "vu_le": "2026-12-27T17:00:46.701884+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s Bear Market Became the Longest in Asset’s History - Incrypted",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY3d5R3R2U0tGT1lWNVVxU3MwTGt0OTFQdWxiZ1ZVeFZBaDZKSkxJTlJsN3dLX2F0Rkl5aWdIT3I4Z29mMnI3cXR2cWNmQXhKRldDUElxOXJEYXFxcEpWNFVBY1o3MFk4d2cxdmZaN291WkR5SkY0dnc3bUFMSUkzb1FrZjlIUnhCVEcw?oc=5",
+   "date": "Sun, 27 Dec 2026 14:15:00 GMT",
+   "vu_le": "2026-12-27T17:00:46.701884+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Solana Price Climbs To $60.65 As Broad Crypto Market Rally - MarketForces Africa",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMEdQOG5tX3ZYdkxhZUgwMzBYQjM3Q1VUOWwxbzMzQWJ6c0liYUJiUXZPVE1HOHdrUkxXTk1zTlNmbllsU3FzOE82UHlSYWpOeTlJcDVCRXZ6NnMzVjdkTHVDaU5qZDA2TjBIYU1wVS1tYVBWOGx2WjBFOGZteDVWampKaE9TTHhTZzIxQQ?oc=5",
+   "date": "Sun, 27 Dec 2026 16:46:51 GMT",
+   "vu_le": "2026-12-27T17:00:46.701884+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’ - Forbes",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMFQyT1hLNG05UEU4dU1SdDlSYkluNnd5TFNFaW92akF0WDRoeWhkVW5GbTNDZE1vUjQxeE5wY0VxWFEyRWJoS05Lc2ktamllNDM0ZnNiRy03cWotZE1Fbm1faEE2NF9ETFNDeWNEeHN6ejZXZVVLSmpsLS1XY05qanVhdFhZYkdtNEVYUDJxeGJHWGhnMHNLMzB5ZXpkRnoxMG45Um10YTREYlJKOHhNdmZIcjRNejZEMFpYUWNLUUFjYzVFeFluTUpmdVQ4RzB1YUljUGJRN2RxUjVJ?oc=5",
+   "date": "Sun, 27 Dec 2026 12:35:19 GMT",
+   "vu_le": "2026-12-27T17:00:46.701884+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "China threatens retaliation over US AI chip export bill - NewsNation",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDg?oc=5",
@@ -6369,65 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRUlCN3N0UTVjbXIyQml2Qy1SZGtNNVBteE84ZTA3N3hvMXZRM3RzTkY3OV9RMFQwSGMtVFFsYjhkVmNyM1hKNy1SNHFTTF9MQlZoQkQ2M2VBSC1CZGFSNFFrcVN1cjlCQWFGa0taTlZTLUZwVTN6Y2hycjNmVHN0b1gzSVB2RHJkQ3piTnFJbGpmVkJrWkU5cFhhUEVwVXRPTVg4YXo5anBiWFR3aGt1ZVhYVG4yVzVxVjFLa0RoaUdnTVJSX3lWRklIbjkxdnh5aVI4OVNTRmxOeF9wX3ZHNW1EVlfSAeoBQVVfeXFMTmcwTC1FZGhfVXFWVWtqRjZTWHNPLXMzN3liQnByZ3dHdjJxSDItYVM4bzdBZW04blNTTUxCM2ZUaDBnRlFZMExCQngySVk2a2ZoZkJjOHJwb2FwNWF2ZHlhRnZlZVBQOHdGMUxyTmhjV3lLV3ZVWXB3OXhHOS1tcTY3QkdSZEdyTVNVR3RockM4YWZBbUxueV9JbTYyWXRMd0g2MmpjekZwLVh0TlJEdlh1T1U2aVd1X2F5dVpmLUtPRjZkWERWTzZnMDl5R1hLS29ZMGNqekV3WXJuRTg3RUpvOWtFdEg5UHVn?oc=5",
    "date": "Sat, 26 Dec 2026 19:09:05 GMT",
    "vu_le": "2026-12-27T01:58:59.025057+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Agencies Accelerated U.S. Crypto Rules in 2026 - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdkN4X0lGbGxBeUJldkZXMXYwaFVYS2JadS0zek1oRHc5WnlVNWhqUkMzVnpPN2FjTm55RTFMUjdxOURBSE9pX0ZuRFFpZE5fdU1XMm5EVThlYi1iT256THg4TkFaSXF5ZE1XWkhobUVVQ2FQTWVOcFVBOS1UUGhjU2RnaGtNYzhuOGptLTNnbDE5UQ?oc=5",
-   "date": "Sun, 27 Dec 2026 01:38:00 GMT",
-   "vu_le": "2026-12-27T01:58:59.025057+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Is Anthropic stock in your 401(k)? How to find out fast - Rolling Out",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MWWlwaUNqcWNEb0gwSzQzX3YzTndzb3htZzFSdVhOM2NvRXB4ZXdVU1N2eUhmVmdpbzBGcTV6b0dodk9OanJCZklkR2l2djlzbkNUY1NuZWxxOUptdENfd3dDUV9ZU0lUVjhOd2dhUFZKR3ha?oc=5",
-   "date": "Sat, 26 Dec 2026 15:16:22 GMT",
-   "vu_le": "2026-12-27T01:40:41.408807+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Liddell Gains 89 Percent on Anthropic IPO Investment - Limapagi",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56U2VnQjlOX1FXSXRtaFFwZUpreU05bGdzcDVPWUNLQ0JJNFZrSy1UX0d6RGxkMXppMHJteEdPTGI4TlpmLWw2emhzMk1oR2hZVlg2ZklUbkpDWHNxSWdSYWVOOU4zX2lJWDE4MG55MVBMa0E?oc=5",
-   "date": "Sat, 26 Dec 2026 14:44:56 GMT",
-   "vu_le": "2026-12-27T01:40:41.408807+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Cerebras Systems (CBRS) Hit With IPO Class Action Over AI Chip Claims - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQak95Y1g5UHhZWlJTMDRtZHBaeWpZMlhjVHplS2pVZ1AxTWVaT08tdVNIOFlKdnRlTVhMYjMtX2toVjM1cWp5RW1MTHZRQXBCTW5lZGVkN1pnSTJLbjkwRmZxaGZxTkJQdmdpVFg2bGZjU1VEYmFyZTQ0TWJUV2xkTGF0RmxpYU1uMWV5dnJtVlRzZUhUYUFHTA?oc=5",
-   "date": "Sun, 27 Dec 2026 01:05:00 GMT",
-   "vu_le": "2026-12-27T01:40:41.408807+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "China’s push to build its own AI chip supply chain faces a critical test in 2028 - The Business Times",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEJPbVQ2Q1hUSllXcXpzbnZNbGlXVHlrVU5CRHJSNWd3TDlSSUFVSnZoZXdSTDBHckdsZzlnOTloNUdaUXpwOGIyTEw1YkpjNlppWnZ5WnhKbGNNQ0xrTHNueDVrVFZnMzhKWW1lOVgxbUdEMUQzTG1xZTVjUklkbnNiU3ZlUVRvNm9Uc3I0a29JdklhSjNhdlBBT0lwOG96U0xJb18ycWJjTjRGREs3VGxNRW9fSHl0Z3BaTG16UERvbzg?oc=5",
-   "date": "Sun, 27 Dec 2026 01:27:00 GMT",
-   "vu_le": "2026-12-27T01:40:41.408807+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "China threatens retaliation over US AI chip export bill - NewsNation",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeEpTYXk5eFNCOEs3M1QzUFpvdnYzb0VnQVNKblBoS3BJRERpSEpFSzJDR0hsS2YzU0lqTzdnaXVJX19mdW0zZUNLS3FUZF9ybDF0QUhRUUllZjZUUmtiTDFKbVdkbWltOXpUdDgzZkMzVms3aDlqODREcEROeHQ4cXhmekRQcWs1NHBQQWFiSVJXQWQ4QjEtZ18zcE1MWUlfaHNsUDVCRFpuTS14VDh6NU92cmh0eExw?oc=5",
-   "date": "Sat, 26 Dec 2026 21:47:24 GMT",
-   "vu_le": "2026-12-27T01:30:37.688395+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "3 Indian Export Stocks To Watch As New FTAs Reshape Manufacturing - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWnpUN1RraEVwcDVDUENNNENQVGtCWlNiN0x5RzlhbXIwczVFcG5NRXJHWHN1dXJsZkxvWUEzcUhjXzVEOXJNWlNhcmlfUGZwbWxRTl9TVWJNUmN2Ulk2Y3h5Uy1GemVxT1h4WFhqVUlqN3laekNnQXdLOFM4ZEloejVPMkR6ckJtZnYxZmx5eGN4a3JHdU8xQ2s0cG0tTzdPUDB3aTdIWFpPVkRkSGV5bVRlNU9hWWFENkpNRl9xaWg3SEV2Q0ROZnUzNi1PR0ZYcElYRFZuNzYtRHJJX25NSmt4dmF5YkVoLTZfNmlPSEdtOWVRUmfSAfsBQVVfeXFMT01RdFIwZ3hGYTNYOTdwQ1N3YjlEVlhJYktTekd3eE92S0NDc0dCaTVVZjNVdUpRTVV3eVp0M2NNZ2xvQi1vaHB3dkNJQ2NCWU04dVVQUVJvV19teXNxbmdBWlBiRTBBNnNKb2hCTGpnbTZSdnpWWVNMSXdDUW1Wem9GQndzQ19QdGVCa3RtdUFDcm1TTWY3RVdZeHNfYlYxZkdZS0ZPNFQ0S3lXRlNEa1BabHUwTkdybW9DYi0xNzA2ckRIcld5UG9JUjVNckx0YV9oXzFjTDFmVTcyNUs2dFByQWRiS0d1QnhKdHhjN0ViOFoyTTBHN2U0VDA?oc=5",
-   "date": "Sun, 27 Dec 2026 01:10:10 GMT",
-   "vu_le": "2026-12-27T01:20:39.253638+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Ends Holiday-Shortened Week On A High Note - BusinessToday Malaysia",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkMwRTFGUVNubllLeEN3bGJpYU5iak5sVTZLd0R3MjVyVVRsZ2YtTXQybUlKZzl0WlYxakpndnlWcWs5V1plMVkxbmN0ZndZUHhKOTllcnlSN0hyX2NkbnF3U2MzX3Z5bTJ1ejJMeno5aEJpeXdvUnBCbjBNOFExdmgxeW12M2xjMWNDc0pIQnJPOHhyelhleEFqYXRTSU1u?oc=5",
-   "date": "Sun, 27 Dec 2026 01:00:38 GMT",
-   "vu_le": "2026-12-27T01:10:40.530007+00:00"
   }
  ],
- "erreurs": [
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
