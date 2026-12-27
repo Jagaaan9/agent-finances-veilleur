@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.3 USD, jour -0.01 %, mois 1.96 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 88.18 USD, jour 0.19 %, mois -3.99 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06935 USD, jour -0.15 %, mois -2.51 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46343.01 EUR, jour 0.56 %, mois -16.01 %
+- Gold (TVC:GOLD) : 3634.39 USD, jour -0.06 %, mois 1.91 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.82 USD, jour -0.22 %, mois -4.38 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07012 USD, jour -0.08 %, mois -2.44 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46089.56 EUR, jour 0.01 %, mois -16.47 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008 - BeInCrypto
+- [Marchés mondiaux] Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - 24/7 Wall St.
+- [Intelligence artificielle] In a reversal, Trump says he will not sign export control bill but will allow it to become law - NBC News
+- [Intelligence artificielle] Trump says he won’t sign chip export bill, but will allow it to take effect - CNN
+- [Défense, énergie, matières premières] Innoviz Lowers 2026 Revenue Guidance - Nasdaq
+- [Défense, énergie, matières premières] Bank of America Now Spends “$200 Million per Quarter Higher” on Cyber Defense. That’s a Cost Banks Can’t Skip - Yahoo Finance
 - [Intelligence artificielle] Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations - Yahoo Finance
 - [Pays émergents] Top emerging-market trades for 2027 - Moneyweb
 - [Pays émergents] 6 Best Metaverse Stocks To Buy In India December 2026 - Samco
@@ -452,9 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP - Yahoo Finance
 - [Anthropic] Should You Bet Against Anthropic Stock At $157? - Yahoo Finance
 - [Bourse de Paris et Europe] Les grandes dates du BHV, des débuts à la fermeture définitive - Bourse Direct
-- [Chine et Asie] Book Review| Chinese tech in Nairobi I: Who taught cheap phones to see African faces? - Ahram Online
-- [Intelligence artificielle] Meta Eyes 375 MW of Google TPUs as Nvidia Faces Rival - shattered.io
-- [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
-- [Crypto] SOL price on Dec 27, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Google Owns $279 Billion Of Anthropic. Buy Google Instead? - Yahoo Finance
-- [Anthropic (FR)] La nouvelle IA d'Anthropic est-elle trop sûre pour son propre bien ? Les utilisateurs et le personnel affirment que la prudence excessive nuit à la productivité - Technews.fr
+
+Sources indisponibles ce passage : 4 (exemple : actu Anthropic (FR): HTTP Error 429: Too Many Requests)

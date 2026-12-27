@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T23:00:38.914826+00:00",
+ "mis_a_jour": "2026-12-27T23:10:50.034126+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.3,
+   "prix": 3634.39,
    "devise": "USD",
-   "jour_pct": -0.01,
-   "mois_pct": 1.96,
+   "jour_pct": -0.06,
+   "mois_pct": 1.91,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 88.18,
+   "prix": 87.82,
    "devise": "USD",
-   "jour_pct": 0.19,
-   "mois_pct": -3.99,
+   "jour_pct": -0.22,
+   "mois_pct": -4.38,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06935,
+   "prix": 1.07012,
    "devise": "USD",
-   "jour_pct": -0.15,
-   "mois_pct": -2.51,
-   "volume": 126,
+   "jour_pct": -0.08,
+   "mois_pct": -2.44,
+   "volume": 603,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46343.01,
+   "prix": 46089.56,
    "devise": "EUR",
-   "jour_pct": 0.56,
-   "mois_pct": -16.01,
-   "volume": 86.54960645,
-   "volume_relatif": 0.54,
+   "jour_pct": 0.01,
+   "mois_pct": -16.47,
+   "volume": 97.26055644,
+   "volume_relatif": 0.61,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008 - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LWlByY0NaN3RFZVo4VFB1QnFFZ3ZlRk56VV83UVZlRnlZT2E5ODJFX05qR3ozcEFkQ0FEb0wtX3QtZVFsNUk5X1dlRGN2ZGxaNVNTdXFNU1VydXJ6MHprbG5TR01mQjlM?oc=5",
+   "date": "Sun, 27 Dec 2026 22:00:00 GMT",
+   "vu_le": "2026-12-27T23:10:50.034126+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0FhcXZJMS1NOEJjVHpvZ2JlSldEd1YzdmhQNFBfUEZENUt1NzdhYkZERk56aVc4OWZvVWltSy1tUWZ4N3RjZ1AtSjdCUGhnY1NZd3RTMjNLTzZ1U2lwUmxKNko5QUlmeWpaT0ZGZU8wdUplS3JmNkdUV0dfY0Npczh2RzBmX083WkgtS3FxU0JxdFJ2bUxyd0d5ejRMZnQ5T1o4UUNxWU4?oc=5",
+   "date": "Sun, 27 Dec 2026 16:33:00 GMT",
+   "vu_le": "2026-12-27T23:10:50.034126+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "In a reversal, Trump says he will not sign export control bill but will allow it to become law - NBC News",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN2JSOS1sOFlmMDJwaG80cmtZWWJueHZZc3BDX3Z0VS1VQjQ4WTQ2Wm1Pdjd1ZGJodGQ2QXl4aUpEcWpJZkNTYmZ4STJPQVpYd1d6S3RrTzRXdlRxRFkzQktncjdRemxfWkdESXBJQ0xEWHEta2p0Y1IzYWtnYjJLYlViWVlmVExMUEtJTlpaUElpYjQ2ZDVvVm11RmM1Skl5SVZuVWMtb2FmZDdqQlRfZXlnMU1Wdw?oc=5",
+   "date": "Sun, 27 Dec 2026 22:03:34 GMT",
+   "vu_le": "2026-12-27T23:10:50.034126+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump says he won’t sign chip export bill, but will allow it to take effect - CNN",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DR3czR25odHhxcWpNRXZqVktHZ25kWmZtaWlQZzRsc3JOVGl1aDlXSGZPLXVoN2ZuX2JJRTNfR1Rjek9CemhqS3pyS1VCT0s2LVhDalNNRmh3cS13elgxTDRLdnhyRHlEZ1E?oc=5",
+   "date": "Sun, 27 Dec 2026 21:39:02 GMT",
+   "vu_le": "2026-12-27T23:10:50.034126+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Innoviz Lowers 2026 Revenue Guidance - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mQjYwSXFtaEZad2VwT1hZVm1MVlFkM1VkYzd6MGthMnhtdllWVnVtWFVHSEpneFo4Tk0xLXp3RGswanNJVHN6TTRoS2pXakVIbWZpQVZUbHRVc3VPRG9VdDM1ZENGWWZBYXFwRXRfSkhjUFM0ZHpV?oc=5",
+   "date": "Sun, 27 Dec 2026 21:14:00 GMT",
+   "vu_le": "2026-12-27T23:10:50.034126+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Bank of America Now Spends “$200 Million per Quarter Higher” on Cyber Defense. That’s a Cost Banks Can’t Skip - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUUY2M2lTU0szRWdCQXUzMDM4LW1IVEdwVDZEakpvRlVWUzFBQVFzTURDSC1sOWg4YnE1bzlCNnVfd284U1U2UjB5YUNmZmZRWmg3OWxzQ1JnSlRPRVlkU3lmUmxmV01makkwSm9xT0JqenNxTVdIT1NmUzJDQjJCWVYzT0xGM2xfaUliQ0tnUjNFS0NRWklB?oc=5",
+   "date": "Sun, 27 Dec 2026 22:06:25 GMT",
+   "vu_le": "2026-12-27T23:10:50.034126+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVFsZzlUeHd5b2VsSlVtNC1ITE4zTU94U2xQODVWbEtUek9IWTFCUU9kaF9ScU9YbnVQVktoaEdvcFluZVZWdlhmWVpHQVliVVFQUzAzcXhmbFh5WHVxNTJfNHFnNG8zcXgycTRBNHZpZGxVcDVGam9PZzJSX0R3QUlVcW9iLUtCUEV4OW5zNXlLWmJzdWhyTnJPQkxHblN4LXYwLWktN0dXamtlWC1nQW9oN0dkQVJGV0ZqVEN3QUFjeUVYYXlJdU9OQ3p2TFJQZnk4Z01WaUxlVTVZYl9XbmduOA?oc=5",
@@ -6383,49 +6425,12 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT1QtdWRIWXh2RUMwUzRIMXZ5STdwYVVSdC1iSHVwMWFrZG54NkpYZVZZejFNQ214bDRlNXZlZHNmTUpZNElkUDlkSDBMb2EyQ0dWN3I1Ymo2R1luZmxDdnl2SFNDTmpkclJ0RUNnUEt1NWVEOGs4ZFFnckVrLWtFVFFEOWw0RTFCbjdIdEFhVDB4N2d0bHV0TVc4QzZSZDR1cHJLSjl3T0dubFJlcnc?oc=5",
    "date": "Sun, 27 Dec 2026 08:05:35 GMT",
    "vu_le": "2026-12-27T08:10:40.948248+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "[2026 Stock Market Year in Review] November International Edition | Jensen Huang Returned After 11 Days, but the AI Rally Did Not - www.theconnectmoney.com",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmODNSN00yQTNLVk9hV3VHMmIwM09lM0RETzJaanlBalJvdXJCb1ZvTkMxS2tFOFRCc0pUQXR4cVJNSG1PMlVZbGhFa3BFOVNsREVHd0JWR0RwYmZUNFE1Tw?oc=5",
-   "date": "Sun, 27 Dec 2026 05:17:00 GMT",
-   "vu_le": "2026-12-27T08:00:40.999366+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les dirigeants d'instituts de recherche économique prévoient un taux de change won-dollar autour de 1 300 wons pour 2027 - 재경일보",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PQmFvUWpDZ3EzTGxTRmIycjhxeXM5dWlRSm9GRUp1YXgwcllPSHJVQktBRlN0a3JjaUdQTzBNVDVIMkJhU0lTbTV3WWJIOWdPcWtmSnNXX0N0RGkyS2lfZg?oc=5",
-   "date": "Sun, 27 Dec 2026 06:10:14 GMT",
-   "vu_le": "2026-12-27T08:00:40.999366+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Galaxy Securities: Hong Kong stocks should focus on physical AI and robotics, AI applications, and computing hardware - WEEX",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNbGMxRTNod1kwTk9tVXg2YS1qN1lvcWpoajhSZEdtV29YUnY0NWk4ZENLTHJOel8yLW94c0hvUnhWbHJfOE1aUEpUZW5IWGEyZnNsLXRfMVo0RndLRGhURGV4cFotSGVsZUM5ay1ZLWk5aDVBNVZYNDB0SGZHVm1CellKR19naG90MkJ1XzRkVmltTXJaMmEyWXBxaHZpQW1Uc3hsT2o4RFpXUWE2eEtPWlZ2QnBNd3RZMkdUQ0NBVlpNWFMyY2ItM0FzWFhuZlROX19JU004TTNuT3lkOG1La1YtVHVSMklBVGktMTNDdWU1RlN4NjAwRHdSalhMcTF2VXoxd0hRbjlCUQ?oc=5",
-   "date": "Sun, 27 Dec 2026 07:52:19 GMT",
-   "vu_le": "2026-12-27T08:00:40.999366+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Saudi Arabia's stc acquires Umniah in $575 million deal - Ammon News",
-   "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53TnJidUhxTnU5VzZpRnc1djIyellIOUg5VzdRN2RHM2czb2FWdlV2ZlBoNUdmQVVXalZzNWdvZ2t1aDBqLVhCempyc3BJdw?oc=5",
-   "date": "Sun, 27 Dec 2026 07:54:11 GMT",
-   "vu_le": "2026-12-27T08:00:40.999366+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes (NFLX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFEwMW9HdWs0RGFxY1JUVE5jVjROMjFDaXFMVmpQbWJZRlpRNzA5ZUFzWW55M0FtSGZnRDFJYzVJQkh2NmFKblVLLWhkYk85MklXLWtxRmk0d2toTVBxLWY2ZzJJMGo3b0FnYzBpc001LTFDOEt3dDVRY0RoRDFGQlI1YnJXaVZyNl8zWFhWSWg4c0VRbS1rQndYMWFDVU9Bd3hzdHFtbXAwcGstT25feFJETl8?oc=5",
-   "date": "Sun, 27 Dec 2026 07:43:56 GMT",
-   "vu_le": "2026-12-27T08:00:40.999366+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - AOL.co.uk",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUHBvYURKUWVjVEMwWVB1ZVdudm4yUWRVckhOZlN2TEhjR054Mm1yNG9rUXB5NjBLUFRPZXJRem1QRS1lZU80LVdWWHZmSlhQNnp5S19hMHFRNzRWQ0ktcjJtSlRjNkFuUFFVbTczYjFNMGZFUjNfQ0d0ZmdKTmFucTlnNUFzQW5jblgxOXV4ajM?oc=5",
-   "date": "Sun, 27 Dec 2026 00:53:00 GMT",
-   "vu_le": "2026-12-27T07:50:38.662315+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
+  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
