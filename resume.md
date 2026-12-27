@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46681.71 EUR, jour 1.3 %, mois -15.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46614.83 EUR, jour 1.15 %, mois -15.52 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Broadcom Stock and 2 AI Chip Picks Riding The Next Hardware Buildout - Yahoo Finance
+- [Intelligence artificielle] The Best-Performing AI Stocks of 2026 Were Memory Stocks. Are They Buys for 2027? - Yahoo Finance
+- [Pays émergents] US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect? - Livemint
+- [Crypto] Could Stellar’s Growing Adoption Push XLM to $1? Gemini AI Examines the Possibility - 24/7 Wall St.
+- [Crypto] XRP could post worst-ever Q4 loss - Yahoo Finance
 - [Anthropic] Quanqiugou Daily Briefing - 2026-12-27 - Buttondown
 - [Bourse de Paris et Europe] Comment les appellations d'origine protégée (AOP) sont visées par une loi américaine - Bourse Direct
 - [Intelligence artificielle] SpaceX $74B AI Data Center Plan: Texas and Arizona - shattered.io
@@ -451,9 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Real REMAX Group (Nasdaq:REAX) - Stock Analysis - Simply Wall St
 - [Crypto] 'Exactly What Satoshi Designed': Scaramucci Explains Bitcoin's Built-In Shock Absorber - TradingView
 - [Banques centrales et taux] Immobilier en Île-de-France : 26 % des ménages vivent dans des logements trop grands - Le Revenu
-- [Intelligence artificielle] U.S. Blocks China's AI Training Data After Chip Controls - 조선일보
-- [Pays émergents] Adani beats Tata and Reliance in 2026 stock market race with Rs 1.4 lakh crore wealth surge - The Economic Times
-- [Crypto] XRP price at Dec 27, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 27, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Hong Kong to unveil medium-to-long-term new industrialisation plan, says minister - China Labour Bulletin
-- [Intelligence artificielle] Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It W
+- [Intelligence artificielle] U.S. Blocks China's 

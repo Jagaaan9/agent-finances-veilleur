@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T15:30:41.025075+00:00",
+ "mis_a_jour": "2026-12-27T15:39:15.281505+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46681.71,
+   "prix": 46614.83,
    "devise": "EUR",
-   "jour_pct": 1.3,
-   "mois_pct": -15.4,
-   "volume": 43.42176023,
+   "jour_pct": 1.15,
+   "mois_pct": -15.52,
+   "volume": 43.77050105,
    "volume_relatif": 0.27,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom Stock and 2 AI Chip Picks Riding The Next Hardware Buildout - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeXR5Y0phbmpYQmlHUWFJRE5ORFhRck5vRWFrZG14RUFkT0tLajhxNjg5ZzZZRnkxNC1FUkh0Y2tHcFdtWkFSNkZHazZfSzdHR290QXlYanpDVlMxaXVRQkdsRlpoR2NlVFBhbk9zZUV2MWR3dUlhYVY4QXdYM053eTlqRllLQWtua25fa1ZCcVN1Zw?oc=5",
+   "date": "Sun, 27 Dec 2026 15:08:37 GMT",
+   "vu_le": "2026-12-27T15:39:15.281505+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The Best-Performing AI Stocks of 2026 Were Memory Stocks. Are They Buys for 2027? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUVvZU1pVm50bWlfUGZMbE9SSC1kallKOHhwdW1uMHF1dzExWnVYNDhId0EwWndtWHluOS0zb250ZThwQU1hZnBYTkRRd18wcGlHVEhMcFdkQkpjMHhSQkdGWmxSdVdQNkJLWUU2b1FlS3FZOTgtU2VDQmc0R1RlaERYeG9TaUwyb2lodXg0QVZTd0JFZjVuSEZYOA?oc=5",
+   "date": "Sun, 27 Dec 2026 15:20:02 GMT",
+   "vu_le": "2026-12-27T15:39:15.281505+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect? - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVFNmUFlWWWk2WWl2S1pSQmJJZ0h5UmtmWFFlUWxJbXotQncxTVA5NzlYa1djMWlzaWJTc2trTDVRcmRrLW0yNjZwaFI5cDA2eUlMdmZ0cTUyZmRJWWlsTTQzdUZMeXpYMTNYampVMjY3MVVQRXQ3SWc4WmR5QTJRU1Q1cmQtNzJwUm9hdHJaT2VxdDNBUXZZdEtHZ1NfbnMyMUJKYThkNF83QzlXMzA1SjhUamxNd1pUVnlhY2FPRGFxNU1LNTQ4SUpVSmZEUUVFQmF6VW1RVmd1MFRFTHF1UktFdnU0dFlJTlFkWEVfTlhrY1FkenFGQk9MYWJQUUNNVnhQVWJvclIyT0lxb1AxWTRySlFMZ9IBmwJBVV95cUxNemZrenRLV3ZDVXcyX3ZTNmJybmsyaklzd0p6SzVBSzZrUDZQLUdDRmtBTlRvWGlVaXZXaWREQk1Wc0wtekxFT1E3bnZQRzUtSnJlY3NMR0RNenJvaE1TRDB0LVNDWWhobXpqR3BYc1RJdFlFYkVGQWJwb1ExLXRITVlpUkdUY2hybndVbF82TVM5d3QteGFVdGx5Zkxwc0VpVGRjeGVsSUphV2stUkVOeXI0YkJTM0I5cTZYXzBXUGJRU0R1bDJiQ1pEaVhGb2VOZ096VHAyd0xNM0lpVUNLczhxek93ZXZhS19jM2VVQlNqRC0xNE1TLUFMYnpxenlMZTQ2bDA4OHJ1a1NuSEhVOHVNM3hLdEVfemxB?oc=5",
+   "date": "Sun, 27 Dec 2026 15:26:17 GMT",
+   "vu_le": "2026-12-27T15:39:15.281505+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Could Stellar’s Growing Adoption Push XLM to $1? Gemini AI Examines the Possibility - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObGh5QVFUZmh5dUNZdzlhWGZyWEoyczN0UE1hSXNWbXVQd09RYXlESDktRHBUeDhNa2FySDREX3VnaTQ3TnJ6YVFjYV9vOWQ2dGxMbHdfcFV1c2J2UmJSSmNLTXVKLWdLMGlLQVBOVzhRdnRxZTZ5OC0wSVIxNlUtOGEwSzNpR21vVHgxeVl2ajJhWW16OVZ6NjZBTDNyZkZRdHc5a25kTHI5MDV4Mm9DMW03M2JoYUI0TTFzMUR0QlMzUTVTYW51bWVmQWtlTVVFN1JoeHlB?oc=5",
+   "date": "Sun, 27 Dec 2026 15:33:00 GMT",
+   "vu_le": "2026-12-27T15:39:15.281505+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP could post worst-ever Q4 loss - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONjUyWjlHcUg2NWdkckJyaktZcENRemNrUnJEbUJ5T0t6ejNNUG5kVzBYY3BqYnFBMnI2WGdpb1QzeHR4NGdybFotUks3d1JuZ1U5d01lMW9BV1JXSWlDdkJMVEo0SENDTVkwRXUyRkRzb0MxaXJTWVk2N0lSY1RwZHFXdkE0WUpJbVBqYk5MbmZjclFF?oc=5",
+   "date": "Sun, 27 Dec 2026 15:19:37 GMT",
+   "vu_le": "2026-12-27T15:39:15.281505+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Quanqiugou Daily Briefing - 2026-12-27 - Buttondown",
    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUExLeUIzNHpYRnRVM1o1bUIwdmlhWS1wZ0hLeUJFNkEtUldKWDRYbG1zMnBJNzNVM1F1dFJHSm9ybzRDb2xjdTEtWmlOU1R6UEJQMTRzLVBmb2xPTEM3MzdMMEpYNUJ4enZDR3BJcHRIYXRJNmxiN1RYZWhqVC1icVA2amgxQQ?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTTJGUzZVSV9yMWo2YXBwa2U4QWlYeWlJam81VzdEN0V5YTV2cEpCNEVwSXQ3XzhYV2hGSmRDWDBLanV6bGRpaTBZSEJwdmJHcWFqVTdOelQxMlpkaWRqQVJHN2tqRU5NMFk1eHdqT1gwcmNGTWxOdEt6OVpObVRiWk50bnh3NE1MSVIxQzYyamUyZDFLVnNRaUJYSXNfWkxiZ3Z3WjF2ZGxDMnpUdDRscXhFV096LVlab293NFU5LVZ3UGJnOGJLM3N2ZmtOY2lBa0hFX19iTHZzV0IxUUY5X2pqN0VtQUhDTWVhY1NiYjBmZw?oc=5",
    "date": "Sat, 26 Dec 2026 21:33:00 GMT",
    "vu_le": "2026-12-26T22:45:18.023270+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeEl1TlR0WEVWSFMzWThGOEJrbl9OUE1ZcEsta252bzJLeUxiOFdCckJOMFRLaGxwMktRTmFsQVZpdkI3ZHliUl9oQ0w1TUZ3anhtd0tlN0VFb2tHRG9mbC14eFVjMHZhcmFiTl9JSVN4RVZ4WUpOdmZ1N2JaeDM1M29mSzNxWmd1aldST2FvdnhBY2VuSkZGVnFoT1ZPWUVZbzFWTGt0VUNvMjNuMnp1V2xnb29zSER4cU5ZY3dwNGtRazV4dVFBNlNkWDY1LVQ4cEFuVVY0ZWFYcWtoSUJ5QlU4NDZ5Zw?oc=5",
-   "date": "Sat, 26 Dec 2026 21:53:26 GMT",
-   "vu_le": "2026-12-26T22:40:39.455572+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 26, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMUc2UGFReUFoUUdvTGdVZHdkcmI1REtsVFRFTEFSdGdGamVaVm5lVWdBTHg4OFVhMk1ubmNTcVJ1NE5iNnJPZV80Q1hodm1lTjh5S1Y3d2pkalktTUhyMDNnVXQtLWZiQ08wZjdyV2c1dUZnVF96bzF0S2FPT3FXSGZ6VEFYUFlyeGJZVU5MbXdZZm5tZWZvMmM5WDFXSnd2bVFoZkZVTWJyeTJIZ2RCMw?oc=5",
-   "date": "Sat, 26 Dec 2026 16:02:24 GMT",
-   "vu_le": "2026-12-26T22:40:39.455572+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Market Cap Tops $2 Trillion After IPO: What Lessons for OpenAI? - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHRlYjc2YzhBQ3R3YVpRX0FxaFBNVXpndEJSMC1HS3pIamM0SkVKTGxTTXVoekJSLWtFU0RibE82TjIxemVEVlVFb281U1lKUlFuajZzRGtiNzNIQ2pYRHJFYlNrT0VBNUdJVXBTdEd3XzdRalZiZGNRVjRKSDFTUmZlNElDTXk2R2paUnpRTHczUW0wdS1SYktjeEZrTFBmUXRQWHhXaUxkVDJoTG56YmZqZXRubzhKQjh3MkpER3N4ZU1yX2VXdjZNZw?oc=5",
-   "date": "Sat, 26 Dec 2026 22:00:26 GMT",
-   "vu_le": "2026-12-26T22:30:37.477563+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Santa Claus Rally As 2026 Comes To A Close - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWTNmMS1QdEZWZExURG1IOE1OdVh3dS1BOWZwdUU3dk95bEx1dE1Mb2pSYmZuQWJ6N21UbkhteFBvZ0Fvc2tESE9lQ01LcXM5UUh6WWFRcGVxSHhTY2I2OVlOcVFCYTJCS0N3dzV3SG9zZnNzOG93X0dDYlUzaEFScnJ0eXFYcXZC?oc=5",
-   "date": "Sat, 26 Dec 2026 03:55:00 GMT",
-   "vu_le": "2026-12-26T22:30:37.477563+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is the Stock Market Overvalued? 5 Cheap Stocks According to Hedge Funds - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1Z2ODk0dE1FWFN3R1VrOWpOYjFNbS1FSWh3ZmxoSV9QOTZNNU5iV3dHd2E4azNMcDk1YVMzMS1EZUJUNXE2emNZbjdsRWVsY1VCeUM5aHBScGoyU2tCYUdSRk9zY19GUlQxSHA5Q1VZV0taR2NUOVFMVlBURHJ2OTJhZ3A2MklvTFdFeU52aWxja3JNVVA1dV82WXQ?oc=5",
-   "date": "Sat, 26 Dec 2026 21:30:21 GMT",
-   "vu_le": "2026-12-26T22:30:37.477563+00:00"
   }
  ],
  "erreurs": []
