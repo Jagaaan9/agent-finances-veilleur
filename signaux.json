@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T16:10:38.588293+00:00",
+ "mis_a_jour": "2026-12-27T16:20:40.146465+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46680.57,
+   "prix": 46649.13,
    "devise": "EUR",
-   "jour_pct": 1.29,
-   "mois_pct": -15.4,
-   "volume": 45.6030589,
-   "volume_relatif": 0.28,
+   "jour_pct": 1.23,
+   "mois_pct": -15.46,
+   "volume": 45.8581259,
+   "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Santa Rally Hopes Lift SPY, QQQ, DIA In Christmas Week, But One Asian Market Is Missing The Party - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRFpaenVzQ21wUm05VGt0Zm51UFhkd3V5N3hHcDM0RG1vdEdtc2Y5VzB0TUY3SXRhdGtNQnJ1R01OYUE0M0ZmNnhtYW0yVm9pTklCaHJYY3ZnU1gxWHYtd2hpZGFzVEpaU2RvdkJ0RURBRDduM0VSMHQ3dl8zNDVLMWxPbE5kSmdDeWctRnBhbjI3TkRWUVpPcThnQ0c0QWd3V0NPVDFMZXkxRmJrSXZjNFpyUUdtT1BZb19aQ1hFbDZ4WldSLTFpbEV6Ui0?oc=5",
+   "date": "Sun, 27 Dec 2026 13:15:05 GMT",
+   "vu_le": "2026-12-27T16:20:40.146465+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Southbound Funds Post HK$5.5 Billion Weekly Net Sell; MiniMax-W Defies Trend With HK$1.311 Billion Inflow to Top List - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDaVExbWl4VzlPOFU3cmY1cjlQVlU5Z2FuRGtybW1vVTlYRWw2b2ZObkRKOVRfVTIwTlluY0xUOXA2MFJfMGdSLWdzQXdJM18xblpsb0RXTlhNcFowVXhQbjN5dzFLYV9SSWdmNWt1T0phSkdKRVE?oc=5",
+   "date": "Sun, 27 Dec 2026 16:05:00 GMT",
+   "vu_le": "2026-12-27T16:20:40.146465+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "3 Defense Stocks Retail Investors Are Researching As Geopolitical Risk Returns - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdzNWZDV1MlZ4dUxPSFU4QVVkazRrNi1TUklBMElkU0FBV2pXZXl6cFpGSnJwMkk5QXdTcEI1ekFGSHk4dmx0a0ZxanBnaVVVendKb2VqTlVyMXpvWExyUW1FcmszaFBnNkNnUnlMMUdxM1E2VjRvNnN0UTR0R1NmZkI4a3VRU05QcEtmaG5icGJTNTFNTHVUcXQ1S0Q3b3JjQlJVcVUwTUpaUjRmSzNFT2M2UlBDS1hjMDdEbHRQck15djhkcWwwZ1p4UERwVGZTdHNFZjQybUFsZw?oc=5",
+   "date": "Sun, 27 Dec 2026 16:10:55 GMT",
+   "vu_le": "2026-12-27T16:20:40.146465+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Moderna's 745% Surge, Kioxia Tops Japan's Market Cap Rankings: The Winners and Losers That Shook Global Stocks in 2026 - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12d2k0UkJvRVdCMmlwM193QkRNMW9lcDhKSFBLT1dwdzRDLTRDR3I1M1hlaU9QRlZYQVRGMGl4Ykpyb1k4UXB4NkV4WDZpRkhfVnZZdnM2TGZERWRpSVFfX1VLbzNLdVFucWY0SThwYk1YY1k0WlE?oc=5",
+   "date": "Sun, 27 Dec 2026 16:05:00 GMT",
+   "vu_le": "2026-12-27T16:20:40.146465+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Zoom: Deep Value, With Or Without Unlocking That Anthropic Treasure Trove (ZM) - Seeking Alpha",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0JXN3RoLUs4RUlrLXBkbTh1Z0lFd09OazVObXNDaFhfRkpuSlpLaWhfejBRYU9BU3d4MVlQLUVOcG9WUjRBMi1OUWxfMXlQYlVLaGxPWUVVdTVMS1k4ZVp1M2NQOF91TzZoeDZTdXc5TWtpWEhxd0JzTG54YjlJbjJYNnR4MlgxUzBQUEFCeXFHektLZFFDR0x4SGRyMHBSd2Jnb3BIR3VQRkxHUEtmU2h3?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdFpWaVFIeURETXpBNDlsbzZmZlZsUkJ4RERMQlRCT0hXcDA5Ql9TdFhiTnlIUDNpMG9MdDcyb0JsZnVQblFLS2JxUnA0c1BuSy1hY0JxdFQ1aC1oa2Eyb1QzU3N1cTZndGNWNWF1YTZkaUFvQkRkYkR3TWc2OU1sN2Z0bjJmNDVIQVB0ZjBITkYyZzJQNTNPNkVYTFFiUQ?oc=5",
    "date": "Sun, 27 Dec 2026 00:05:00 GMT",
    "vu_le": "2026-12-27T00:20:45.085482+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 26, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWTJqc3c4LTN4SXFQYjNJV0xwcWJfanowVk9qY2VxNTEta0RGRmYzWjNoZjlHZktRQVNxTmJVSUgxRzFvTUhkQWozZVFMeTFJTldxMU5iZ1VETXlEMjJZUkg5cFRtQ1JwaHR2ZnA4em92U0xVek1lMjBUa0ZLSS1WRFdtcENBM2V5M1pEb2wzTG9yZmdlekZsQjBFdS1VNGdPNXg2bjlNY1F0TTFkeVE?oc=5",
-   "date": "Sun, 27 Dec 2026 00:10:05 GMT",
-   "vu_le": "2026-12-27T00:20:45.085482+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI Week in Review 26.12.26 - Substack",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZkUxYUpjMEtBdlYxdGZiQnhqZlF2TF9ibzFlUXRBSG9faElMRXA2MXV1UlBOTHhuYXBlaWswaFppTFNKeE5tamJyWG9TbWNJcHJySmZaWWRwZ0NuMVBIQV9MNWJuWW9LeG1zRmRKbFhMRDhwRDZTOFJOeGFQNkh2ZklzLThxb3JOd04wU3dmdWlzZGpQaEl1RXBqb29VdkZlakZEcHhQeGRkaUxycjNWZ0Q1aURBZk9WYkljNTdkRjNJLUFGR3ExSg?oc=5",
-   "date": "Sat, 26 Dec 2026 23:59:03 GMT",
-   "vu_le": "2026-12-27T00:10:42.527496+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Review 2026: what comes next for AI stocks after the capex reckoning - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYjNtZVFlTmlXWkt2bjR6NEhJMGlSUC1yUjBweDdUekZYOHlYQURlMm02eUl4YUdUM2s2alBZa3dYZkhqMWxRTkRuY2QzMzVOazlNZk5fQkExT055bjU4aUFNd0JGN3BGZ2VuNzdtblpJNzNldTk5blpSSlJYdmh4b3NWUVFFaFB5WGh6cVJ6bEMxazZHQ3FpWUU5OWJHM1AyZ1Rz?oc=5",
-   "date": "Sat, 26 Dec 2026 06:36:32 GMT",
-   "vu_le": "2026-12-27T00:10:42.527496+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Watch President Trump to sign bill keeping advanced AI chips from China - The Big Weekend Show - FOX One",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaklORFR3bGJxRXRpMkRUSmUyVXViV3FxbTdUejZ1bW1lUUJYQTUwM0lmVm80ZkxHVmJFc0xVTFkwVTN3SXJLNHoxM0pNSlA3eFVwbDdYWnAzVk1XZ3ZoM2ZsMVZ2SWE0eEVzUzRVbzdjVkQzSWFRaXNwMUItbkZLYk9lRS0wZ19ndGFqYnFrWm5hZ1RMaW9WY3Q4OWhDelNnZm0wRjJSVkViRGFleUR2cnB6Ql84UWVG?oc=5",
-   "date": "Sat, 26 Dec 2026 23:51:22 GMT",
-   "vu_le": "2026-12-27T00:10:42.527496+00:00"
   }
  ],
  "erreurs": []
