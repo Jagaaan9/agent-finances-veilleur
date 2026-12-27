@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46779.09 EUR, jour 1.51 %, mois -15.22 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46674.26 EUR, jour 1.28 %, mois -15.41 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Will Anthropic Stock Be Worth More Than Amazon? - Trefis
+- [Anthropic] Should You Bet Against Anthropic Stock At $157? - Trefis
+- [Chine et Asie] ‘Very difficult’: young Chinese find FIRE dreams out of reach as markets dip - South China Morning Post
+- [Chine et Asie] Hong Kong Market Quick Look | All three major indices rose by more than 1%, with the Hang Seng Index up 1.63%; tech stocks advanced, with NetEase gaining over 5%, Tencent up nearly 5%, and Meituan rising nearly 4%; AI large-model stocks showed mixe - 富途牛牛
 - [Chine et Asie] Year-End Nighttime Filings Flood In: Buybacks and Stake Increases Surge; ST Chenming Wins CNY 1.586 Billion Debt Forgiveness - BigGo Finance
 - [Anthropic] As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns - Yahoo Finance Singapore
 - [Anthropic] Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy? - TIKR.com
@@ -450,9 +454,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Elmet Group (Nasdaq:ELMT) - Stock Analysis - Simply Wall St
 - [Banques centrales et taux] Immobilier à Wissembourg : les prix progressent en décembre 2026 - Le Revenu
 - [Intelligence artificielle] Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - The Globe and Mail
-- [Défense, énergie, matières premières] Zen Technologies - D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026 - The Economic Times
-- [Crypto] XRP price at Dec 27, 2026 at 5am EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 27, 2026 at 5am EST Crypto Prediction Market - Robinhood
-- [Banques centrales et taux] Cours de l’or aujourd’hui 3639 $ : quatre séances restantes dans une année en baisse - FinanceFeeds
-- [Intelligence artificielle] Trump agrees to sign strict bill against AI chip smuggling to China despite Beijing’s threats - UkrMedia News
-- [Crypto] COIN Stock To Face First Tra
+- [Défense, énergie, matières premières] Zen Technologies - D-Street's defence darlings! These 8 stocks 
