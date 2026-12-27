@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46509.96 EUR, jour 0.92 %, mois -15.76 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46531.54 EUR, jour 0.97 %, mois -15.67 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Capital B en bourse : 3 571 bitcoins, la dilution et la question du PEA - CryptoTicker.io
+- [Pays émergents] Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027 - Nikkei Asia
+- [Défense, énergie, matières premières] Here's How Much Phillips 66 Stock You'd Need to Own to Collect $2,000 a Month in Passive Income - 24/7 Wall St.
+- [Crypto] Bitcoin’s 9.09% Christmas-week rally beat all but two of the 10 largest altcoins - PrimeXBT
+- [Crypto] 5 Events That Could Move Bitcoin, Gold and Stocks in the Final Week of 2026 - Yahoo Finance
+- [Crypto] Dogecoin price on Dec 27, 2026 at 11am EST Crypto Prediction Market - Robinhood
 - [Crypto] Can Shiba Inu Still Reward Long-Term Holders Who Missed Its 2021 Rally? - 24/7 Wall St.
 - [Marchés mondiaux] New York Stocks Rally as U.S.-China Trade Truce Extended 6 Months… Nvidia Surges 4.4%, Dow Up 325 Points - BigGo Finance
 - [Intelligence artificielle] Berkshire Rose on 39 of the Chip Stock Index's 59 Worst Days in 2026 - Startup Fortune
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Invesco Income Allocation Fund Q3 2026 Commentary - Seeking Alpha
 - [Petites valeurs en croissance] The Gabelli Global Small and Mid Cap Value Trust (NYSE:GGZ) Stock Short Interest Report for December - MarketBeat
 - [Petites valeurs en croissance] Top 15 Low-Price Stocks In India To Buy In December 2026 - Samco
-- [Défense, énergie, matières premières] DrJaguar8 | BREAKING NEWS: America's Three-Front Geopolitical Risk: China, the Middle East and Cuba Threaten Wall Street's Year-End Optimism 122626 - Moomoo
-- [Marchés mondiaux] Arm Holdings jumps 11.5% as data center royalties drive semiconductor rally - scanx.trade
-- [Chine et Asie] Key Schedule for Next Week: Fed Minutes, China PMI, Deadline for Trump to Sign Chips Act - Longbridge
-- [Défense, énergie, matières premières] Moderna Surges 745% as Kioxia Overtakes Toyota in Japan - 조선일보
-- [Intelligence artificielle] Broadcom Stock and 2 AI Chip Picks Riding The Next Hardware Buildout - Yahoo Finance
-- [Intelligence artificielle] The Best-Performing AI Stocks of 2026 Were Memory Stocks. Are They Buys for 2027? - Yahoo Finance
