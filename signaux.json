@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T01:10:40.530007+00:00",
+ "mis_a_jour": "2026-12-27T01:20:39.253638+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45955.29,
+   "prix": 45987.67,
    "devise": "EUR",
-   "jour_pct": -0.28,
-   "mois_pct": -16.71,
-   "volume": 2.50231511,
+   "jour_pct": -0.21,
+   "mois_pct": -16.66,
+   "volume": 2.54631799,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "3 Indian Export Stocks To Watch As New FTAs Reshape Manufacturing - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWnpUN1RraEVwcDVDUENNNENQVGtCWlNiN0x5RzlhbXIwczVFcG5NRXJHWHN1dXJsZkxvWUEzcUhjXzVEOXJNWlNhcmlfUGZwbWxRTl9TVWJNUmN2Ulk2Y3h5Uy1GemVxT1h4WFhqVUlqN3laekNnQXdLOFM4ZEloejVPMkR6ckJtZnYxZmx5eGN4a3JHdU8xQ2s0cG0tTzdPUDB3aTdIWFpPVkRkSGV5bVRlNU9hWWFENkpNRl9xaWg3SEV2Q0ROZnUzNi1PR0ZYcElYRFZuNzYtRHJJX25NSmt4dmF5YkVoLTZfNmlPSEdtOWVRUmfSAfsBQVVfeXFMT01RdFIwZ3hGYTNYOTdwQ1N3YjlEVlhJYktTekd3eE92S0NDc0dCaTVVZjNVdUpRTVV3eVp0M2NNZ2xvQi1vaHB3dkNJQ2NCWU04dVVQUVJvV19teXNxbmdBWlBiRTBBNnNKb2hCTGpnbTZSdnpWWVNMSXdDUW1Wem9GQndzQ19QdGVCa3RtdUFDcm1TTWY3RVdZeHNfYlYxZkdZS0ZPNFQ0S3lXRlNEa1BabHUwTkdybW9DYi0xNzA2ckRIcld5UG9JUjVNckx0YV9oXzFjTDFmVTcyNUs2dFByQWRiS0d1QnhKdHhjN0ViOFoyTTBHN2U0VDA?oc=5",
+   "date": "Sun, 27 Dec 2026 01:10:10 GMT",
+   "vu_le": "2026-12-27T01:20:39.253638+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Ends Holiday-Shortened Week On A High Note - BusinessToday Malaysia",
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkMwRTFGUVNubllLeEN3bGJpYU5iak5sVTZLd0R3MjVyVVRsZ2YtTXQybUlKZzl0WlYxakpndnlWcWs5V1plMVkxbmN0ZndZUHhKOTllcnlSN0hyX2NkbnF3U2MzX3Z5bTJ1ejJMeno5aEJpeXdvUnBCbjBNOFExdmgxeW12M2xjMWNDc0pIQnJPOHhyelhleEFqYXRTSU1u?oc=5",
@@ -6418,14 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPekhyRnVRN0Z0V0RxbDZMTnh0SVdSVEdqVEFXMHRqLWxHV2JtRTdOX2N3RGpIbDFmQ252UDZFcEZJdVQ3dl9nQzViSkJCME1NUUdqQW1NM3lwVXFWbFVkR21xWHY2TnliRVg5cmF1RHVNV3dVNktXWDVkakhnSHJabTQwVmE5Yl9YMENTdXE5UDdSOUVJUGhiLXMxRmVZZ1J4dXQ4NTl2VVRKX3lDSG9NNkZra3JXZGdkcnp4NDJkNUpzMEdwZ0liNERHaDY3QmF6Yzh6RFFTNHpmMGw4clFTODZ0OFlEVjROYmRFU1l3UzUwUGZXVmdObERQckZlMlRQdkFLa016OU14UQ?oc=5",
    "date": "Sat, 26 Dec 2026 09:47:48 GMT",
    "vu_le": "2026-12-26T10:00:38.626395+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "The changing face of the FTSE 100 after a decade of deals - This is Money",
-   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNVUFiV1VSYm9LZVExeEtlQTBrUGNRUGRnd3hKajU3WXdrY19KRlI4ZWJURFZJTjRlUFJjU2ZZYnFIRS0xMlN5U1IxOTgtNGRZZThiYWlXbmdsbTFZWkZ6eDNibDh4QV9nSldIZ3l1bVo2ekcyMFkxTVZiT0VPUTR5TmFCOFZ1N3JqRTlZZVJPY1Q0V09Tcl9FaWlTcXVnN3JSc0NJcDhMUkNSUGlXQXIxUTZOVjUtMFlpT2FKVzZkRnVyTnVKSmV1Q2RXbkpYS1VIQ3RKdENxYkhYYnM4ZnFtSkkxUy03bEI3eWJFcHZmQU1YTVNFVENpcGg3bkpObFN1MzR3Y2JEQkVNLV9OYzdJ?oc=5",
-   "date": "Sat, 26 Dec 2026 09:54:39 GMT",
-   "vu_le": "2026-12-26T10:00:38.626395+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests"
+ ]
 }
