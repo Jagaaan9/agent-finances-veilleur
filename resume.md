@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46439.11 EUR, jour 0.77 %, mois -15.84 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46524.77 EUR, jour 0.96 %, mois -15.68 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Résultats d'entreprises] What Archer Daniels Midland Stock's 2026 EPS Outlook Means For Shareholders - Yahoo Finance
+- [Pays émergents] Daily Voice: This CEO sees rare opportunity in banking stocks, names top bets for 2027 - Moneycontrol.com
 - [Chine et Asie] Three Big Questions for the Cross-Year Week: Fed Minutes, China PMI, and Trump's Chip Bill Signing Deadline - BigGo Finance
 - [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - Nasdaq
 - [Chine et Asie] Nvidia’s $115.8B Quarter Meets Export-Control Scrutiny - shattered.io
@@ -457,6 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Globe and Mail
 - [Défense, énergie, matières premières] Why USA Rare Earth Stock Surged 19.7% This Week - The Motley Fool
 - [Anthropic] Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - Yahoo Finance
-- [Chine et Asie] China's Profit Growth Slows Sharply as AI Hardware Makers Double Earnings - Startup Fortune
-- [Résultats d'entreprises] NVIDIA Q1 FY2027: Revenue $81.6B Beat, Data Center +92%, but August 26 Guidance Test Will Prove Sustainability - TradingKey
-- [Petites valeurs en croissance] How Share Buybacks At XP (XP) 
+- [Chine et Asie] China's Profit Growth Slows Sharply as AI Hardware Makers Doubl
