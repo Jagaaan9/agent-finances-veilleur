@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45907.69 EUR, jour -0.38 %, mois -16.8 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45985.62 EUR, jour -0.21 %, mois -16.66 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] S&P 500’s Narrow Rally Faces Fresh Tests From CPI, Bank Earnings: 3 Charts To Watch This Week - Stocktwits
+- [Chine et Asie] A $1.5 Billion Hedge Fund’s Stock Portfolio Is 51% in 3 Stocks. Alibaba Is Down 21% Since Sept. 30 - TIKR.com
+- [Intelligence artificielle] China threatens retaliation over US AI chip export bill | NewsNation Live - NewsNation
 - [Intelligence artificielle] Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Globe and Mail
 - [Défense, énergie, matières premières] Why USA Rare Earth Stock Surged 19.7% This Week - The Motley Fool
 - [Anthropic] Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - Yahoo Finance
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Hyderabad tussle: IPL and PSL owners battle to acquire Melbourne Renegades - CricTracker
 - [Rachats et fusions] InDrive Group Acquires Majority Stake in Krave, CCP Grants Approval - TechJuice
 - [Rachats et fusions] EssilorLuxottica stock: New Look Vision deal broadens North America - AD HOC NEWS
-- [Marchés mondiaux] Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha
-- [Intelligence artificielle] Why AWS CEO Matt Garman Saves Room for Startups as A.I. Labs Snap Up Chips - Observer
-- [Pays émergents] Iran suspends Jam Petrochemical shares over missing audited accounts - IntelliNews

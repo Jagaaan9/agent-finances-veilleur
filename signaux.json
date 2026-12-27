@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T02:40:39.456204+00:00",
+ "mis_a_jour": "2026-12-27T02:50:41.018542+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45907.69,
+   "prix": 45985.62,
    "devise": "EUR",
-   "jour_pct": -0.38,
-   "mois_pct": -16.8,
-   "volume": 3.34825016,
+   "jour_pct": -0.21,
+   "mois_pct": -16.66,
+   "volume": 3.38875867,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "S&P 500’s Narrow Rally Faces Fresh Tests From CPI, Bank Earnings: 3 Charts To Watch This Week - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMXFmYXBHcHJSZ1U1UmE3U1dSUjhqUjJsd19sdzVvdm5UWHdKZDQxQWdvdElnX2JvTUx1dEFZcXVqV29mQmxfTkFHZmpVcEdVUWtHQUo1ZW81MDc3NGpjbVNwMllMSzFDTG40OElZZ3FvZ2VCQmxYSnBHZ1Z0WGlRN2hqVlJjU05VV0RjZGRaR01RUFp6bmoxM3pXS1RrRGJRSnB5LUZJRVVMMWh0Um43NXhGYnplT05PZE4wWG5QdXY5X3hrZVhQbl9qTmxGUENZSEhENEY1QzM5cjdSVU5oSXNYanltMDc1Z29GY1Bn?oc=5",
+   "date": "Sat, 26 Dec 2026 15:32:33 GMT",
+   "vu_le": "2026-12-27T02:50:41.018542+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "A $1.5 Billion Hedge Fund’s Stock Portfolio Is 51% in 3 Stocks. Alibaba Is Down 21% Since Sept. 30 - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYWk5dHBjeTVicEVWS2d1T2tjQTVOZEU4RFhkVnRqeWNmRWJocGdsV1FSR2ZvRGlEbkt6LXZRT0Y1elExUzNkb1FjbFQwdm1UVS1ER1U5dTZzcFZ1NFBYMUhSd182cmdwVG1tdVYyYlhfY2lrM1BObjNxNVFBVnh1dlY0TkhjRGI1dmVwLVFRc2VZbzJpWjFPLWxUNC1LSk1VNXBRM0RONWZDQS0zeUo4MU90R3hMbVM1NFE?oc=5",
+   "date": "Sat, 26 Dec 2026 16:24:32 GMT",
+   "vu_le": "2026-12-27T02:50:41.018542+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "China threatens retaliation over US AI chip export bill | NewsNation Live - NewsNation",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ1NaUExnRl9sTHd4dERtMW1pTVJsdHhWbWw3LXR0czdxVWNHZUFZMzRIWXdhWjRhVkJhQTJpeXdNXzF4em84clFCMEhBdFhvLURSSWx6QlA4elU1QXppMlhRZ3V5UDVKTWRvaVo1eThTcjhRcGNwTWN2a2hCZlVOOWpuTWNPRnN2Zk4zNXZsak1ndEdTR1U0dldCakpKQXRtSkxwRGpYN1F0ZnI4UExlMThSaGU0MUlpQUxWZW9STmY1NXoxcnfSAcsBQVVfeXFMTmgwdU9zSE1oYkZ1dlExamVYUDdONmVRRnZ4dXVGVk5lbjY1VVBybEY1U1lLQUtlOHNONDc2QlNJT0JVOTkydThTN0ZDcGdZdmdMRmN4TDdQM29abW94bzUtYTVoWmtCZFRkdmptcE13dE10NkxET3FqM0d4UHN1blRSYmVCOThSOEhsRFJaeWRTb29qdEVSTEU5VmV2aGM0Sk1wQWtzcXdqS0ItWG1tZG9MVkNTQ1MxRTdneHFNdDVnNXB0UllkVmxFU1U?oc=5",
+   "date": "Sat, 26 Dec 2026 21:45:57 GMT",
+   "vu_le": "2026-12-27T02:50:41.018542+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOblBRRnZ5MGtSUGFEUVphVUJnczd5eVNnV1NSWTNSWXFYSURPWnRhLUZTMzZrbGkwQnFHWi1RLXNHbHAzaDdxcDdvY2RVdVAtNTBSdndIZnVleFJvNVFka2tGa2dCUkdwMTA5cWJHMmR4eHhObWJzSzdacUJkRTBPWTVrTjVZVkVOT2dpeHdWYzVVbEwxMVdYQjY0bmxEV3dibGV0N1NXRDVNSmlLUUlpV1JaZThfdlZxUzBXbk1BS2lNeHNrdjBiQ0ZkSU5IUFBISHFpZERrT1NVUm4wT0trZGMyLUhob1Vwb2dpSndUNUp6NmM1RmNpU3k4RjdXYjdPdGN5Ykg5amlUM3F6WFdpUThmcUM?oc=5",
@@ -6403,27 +6424,6 @@
    "titre": "Gabelli Closed-End Funds: Q3 2026 Insights From Value Portfolio Managers - Seeking Alpha",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY3BGRjdzU0dSYUlVUmVyVUI4OXJTNml1clM2ai10ekg5aDNSN0hOWTJOQXhWWE9aTEtSbkRlSkhGOXV5azVXSEpZVnFDOEctOXR0YTZCZmQzM2h0SVVLUkN3QkRiQnFhUDFEVHZzcTlwbGhfNVBNUGI4cThvWGU1R0hkYmN4bWNkQ3BFVkQ4SXdRa0hYdnJleHRVTm1IS0FJb1BBTTA1dHIyNDJCa0xxNzhR?oc=5",
    "date": "Sat, 26 Dec 2026 03:50:00 GMT",
-   "vu_le": "2026-12-26T11:00:40.682264+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Stock Market Today: Russell 2000 Outperforms the S&P 500 and Nasdaq in 2026 - Coinpaper",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPampSM1pZaXFCa3luT1JlZmRRWkNSOU1uSmdJZTRLMmJtWUplWVRNOHpEdjdUVVpsc25qUFNZczZSbXo4X1FHblVuWDNTeUxvWVZndm8tbnZUQkp5UjdtMC1hLUppSmE5XzZKR3RCdnd0ZXB3aDMyVWxDdjdFSGc1U3Zic284Q190TUlvM2J2TkJYOGZxY09Fa1c4NnVHZVhYLWFhanJueTVJdw?oc=5",
-   "date": "Fri, 25 Dec 2026 15:28:35 GMT",
-   "vu_le": "2026-12-26T11:00:40.682264+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Equity mutual fund AUM surge by 15% in 2026, smallcap funds lead the growth - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY1BsRndnMlZzeFI2VXpiNDJuN2lTM0xvYXhhTklGX1g5dG9hZEItV0dwd3E3SGtWWTRLQUNPYVJ2QmktczlQcVEtQmtYOXZ6WXM2T2wzRWZHTnQ2NFowWlB2U1FDb2NONklIeVNoME80WWFQTFprcVZHcUg0MXU2XzZyTW1TaFdfeFJzNWpxNFd6VkpNbDRZVElyUFVVQTFwcFlEWkF0Y2hmTDBVTWJRUWctNUZhQ0hWeDh6UzdrRzBEczQydUIwdWd2VExuV1pDT3BPVWJB0gHbAUFVX3lxTE9QSXdyc3ZqVHJUcUZpcDhhV05QYnhhay1Ic2pSTGh1azdibndIRGk0ZVNYTjM5a3BmVk9fNS12aUp6MUFKZEpYVFBZajU2SHc4bFJ3SUNCR3VmTFo4S2g1NjUtWlJLMFdEUEpFU0RvaDlDczNfTXRKZXZkeUtGbWJlM2Vfa1FfUndjMWlTUFQtOUZGUG1aWHBXMzE1RXFWMGVkS1pTMjlyRTVlb3FRREV2eTM1X2tXczhKaHF4YnJOTEV1bGptM0kwQWhmUndoSnN0MTJMdjluRUxVYw?oc=5",
-   "date": "Sat, 26 Dec 2026 06:42:00 GMT",
-   "vu_le": "2026-12-26T11:00:40.682264+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Voya MidCap Opportunities Fund Q3 2026 Commentary (NMCIX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTc4QWsyTW1pb3dTc1NDU2lvS2daTGs2RzUtZ2hhYjFaLXhwUVZiOW82NnpDbnUzYjNDY3M2LThiR2JyT3owX1ZkUHFubUtxUzl6cHFrbWJYTzV2MEg3MVF6d1QtMjVDTmVFc0F6RnltUDZvMl9oVktWQlI2RmFjZXdrRVlrQlM4M1I1a3hUZ2xCaVNv?oc=5",
-   "date": "Fri, 25 Dec 2026 16:20:00 GMT",
    "vu_le": "2026-12-26T11:00:40.682264+00:00"
   }
  ],
