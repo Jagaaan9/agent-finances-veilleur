@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T18:10:41.089532+00:00",
+ "mis_a_jour": "2026-12-27T18:20:40.665566+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46892.53,
+   "prix": 46972.97,
    "devise": "EUR",
-   "jour_pct": 1.75,
-   "mois_pct": -15.02,
-   "volume": 61.97584209,
-   "volume_relatif": 0.39,
+   "jour_pct": 1.93,
+   "mois_pct": -14.87,
+   "volume": 64.73376113,
+   "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Israël : le gouverneur de la Banque centrale démissionne - Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSmRSZnF5Y0lJTW01eGtpXzBuT2xUTkswY3FRWFJBbGpQal9BNlZqVTRyQXZLZExybWFsWldNZC14NF9tYnFCSHlTMWVOQzRmYjkxT2E3cVFudjlzSUt1ak9SLXRKMVJyUUJoVkpfR3dDbHNkT2owcVBhakQ4cVo3WVFoWXhzcWU1Rk9SMTk0TWxxU3RSd3ZaWk9UWlRSczVBMzI1ZkU2dkFKUlZQLWw1enV3VjFNMjF4TWJDUE1n?oc=5",
+   "date": "Sun, 27 Dec 2026 18:15:28 GMT",
+   "vu_le": "2026-12-27T18:20:40.665566+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "How a Roth IRA Could Save Retirees Nearly $5,000 a Year in Taxes on These 2 REIT Dividend Stocks - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUG9lN2lzWENFV0dGRXBXZm1wM0lnU1NxMUNROVRoRXhPRk4za2FLWWhlbTZ2clNhYktNQktabXlHM01qT1c5MzZYRE1zdTNRMDlZUUhsNmZnSTBHYnk2aFMzNzBjbE42ZFhtUkNRLVlDUHpJcTdlMTE2ZUREcWdRNnlJNFF0VkVneWZlMERscENNYnJ4WXdYM3FyaXlPbWlFVTFPLTZhN0xaeHdWTEZ3UnhmUEtGOF8wQkhuNzVkNV9BRkMzbjBKNG9tN19HVnBvNEFwNA?oc=5",
+   "date": "Sun, 27 Dec 2026 18:07:00 GMT",
+   "vu_le": "2026-12-27T18:20:40.665566+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 27, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOckZLOUx4cGFRRjdXR1E4ZFpWUnlsM2ZmT19QZ25FV0dLMld3WDBtNFVickl2UHZRMnZKTFM5SVJGYWZuYnNRTW5rUGlmVXZ3eTh5QjJ1Y3BFTGZFakUxaDhKREZjZktOSVdMM2hMWktDZEtiUEpyeUxpNVhscnhBUzZiMU1NQ0VUM1pQZHdkdnJ0aVJGcEF2azIxY2w3SWZJNktSU19yc3A1dmRBN0E?oc=5",
+   "date": "Sun, 27 Dec 2026 18:14:21 GMT",
+   "vu_le": "2026-12-27T18:20:40.665566+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 27, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRUtnWVUzSHhFbHRWZExfcVpxZmtiNE12VDJkWWZ2UE9GT1k0czFka1dNNjhNTkh0WVJka09HVFZYUzdBZGxqMzhmcHhfVFVIY01xV1NkMjdmeXRtSTRma1VvcVBhV0w0NjIzMThoQ2JaTWluM0psMXlLQ0kzMEY0dVJhUWZoNDlyb2QwNm5sTTl0a3RwODVNSEtET05sWnVLamtYS0tGUlZtRmtjemtxaEtqWWE?oc=5",
+   "date": "Sun, 27 Dec 2026 18:14:20 GMT",
+   "vu_le": "2026-12-27T18:20:40.665566+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Crans-Montana, chaleur, IA: 2026 était une année improbablement épuisante - Watson",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa01EUjBzTWZkMExZa3pqeE9MQTJjVFVsSV9meEJoNzRUeW9XaXBLM2EtTEZ0N3VzV25iUTBWUWFsTHhvdXNvSHFfZmxoSGFoRWpOc1pKQXBTdV9qNHF5Z1k4T2ZPcHBabnB1VnVsQi1XWm5BUjZ2azNEcmV4aXJtS2Y1RkR0elhjNlRUNTVENHlLRXlnLUZsWjdCR1dTU0lEU2d0ZVV3TXpKYi1UUFUxUS11ZGc?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVG9ScDNBVGNldU8ySnE4dUdjNHg5Q1BLZklxOG5RbTZqUWkyX2NiRjdBRndhRWE4MVM4akpVR0hUajQxMG5lY09Pa1BJU1N3a1Nsc0lwSDNyY2szNGFWLUs0TFh5WnQzVnBpYzFSUGFKUkV5QlUtOHM3Nk9USXl5eUQ1TGhCeW9LNWNGcDJVN0RiTE8waVBMQ1ZNa3VEc0h1Ync1eVFEdzdaYXBsOTE5aTFiMjdqMWU2SXhNRGV3Q2dlb1I4NXBWR2VMdmVWWE1aZGR3WUJPUG9DYjl4SWtSSmdTMmVzUHk5amRZZdIB8gFBVV95cUxPZHJpY001RnRsTEZkQ2V3QkVaaTlvWEhnQ09yQVZIYTR5NElscEV4NzFlRFpMaFIzTERoMC1qRjZZTHV0SE44dWJBT1JWRWVMd2Y5VHkwZm41eTNCSHJLS1hua3pJVFNyZ2NEaFprVjlIaXVoTnU0WC00b3l0TElyNUptMUFyTkNVd210bGwzT3FqWmxueWJPQ1NaWFJzWWN4WndoQW1FdDRLZlhTbTNEVC1CV3BvWS1FN1JUSV9qNDJyR25WakpQeUpRa2h0YWx4b0JWSzJsQXBqcTFmdGhCakJTNlhOVlBURzB2WlR4YTZidw?oc=5",
    "date": "Sun, 27 Dec 2026 03:12:00 GMT",
    "vu_le": "2026-12-27T03:30:54.714070+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Catherine Pollard’s Historic UN Appointment Leaves Africa With Unfinished Business - Proshare",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYm8tYWlMUnZ5MWNxMkFxRDJkc0dCLTBRSmFGRm5RZEtaNnU0cjVLMFNNcWc3VHVCRy12MEF4TXRWQUR1TVhKRjZEOU1MX0tCLUF1Z1RFTy1rdjk4azliLVhfWGxiWVhRLTNaOVRMXzA2aFJTM19INkRJRXUtcTZnck9xUThoa2c3bERSdHVuWUZnWEhWVjNKZmNWZHV5ZC10NUtseTdTaG5vbDl4THJqeVp1MUhWQQ?oc=5",
-   "date": "Sun, 27 Dec 2026 00:15:59 GMT",
-   "vu_le": "2026-12-27T03:30:54.714070+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "BrandywineGLOBAL - Flexible Bond Fund Q3 2026 Commentary (LFLIX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSDBRZm1IMlkwLWlBN0FWY2Joa2pWU2NvSnNQWXU1RVVkMVVmTWhuU0NkdVhXdUZ0UDFJRkN4ZmtheFFEbzRFa3dyb3pkVDVPczVSZ2VSX18tY2lGNWNwZ3VqY1k4bUp0b2xXNkpSNGJ1U0wtZXNzWGJFVUlHbUVDLUYxazZiSEVFSVZZNks5bF9VRkZzU3VLMTkycw?oc=5",
-   "date": "Sun, 27 Dec 2026 03:05:00 GMT",
-   "vu_le": "2026-12-27T03:20:40.750745+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic may see about 14 billion shares becom... - Pluang",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ1NOenNHeUsxWWM2aC1CM0pJbEFmRmdoNXVqTkVlMXVhdzN1UjJod2ZqaEhOcDJJY0VzUWtvWllqR0JObDAteVAxenJ0Zmxhal84dUxIUmNwS1hjTTNzUjZWcnNhbzM4RXpybXItSVVsUVJ3OHhoakJaYUxBUU9uclh1ci1JRmJmT0ZKVUVIdw?oc=5",
-   "date": "Sun, 27 Dec 2026 00:55:00 GMT",
-   "vu_le": "2026-12-27T03:10:40.894065+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Analysts are divided on whether the seasonal \"Santa rally\" will boost the stock market amid inflation and AI concerns. See link below ⬇️\n\n📸 Brendan McDermid, Reuters - Facebook",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVWhEZm53S0Q4M0hud1dMaF9ZeG9aLWtyYUROemFWSXBaVEMtcnR6cGJQRUI4dmZtb3c5SnhUTWFiZ3dtX3hDWTVORXcycHFfeGZQd3lkMkIxV1NJVl9lcWdyTlpEdGNVZzk3ZG5QRFhFc0loeC1YbVYtUjRqRXlqYlBFZkpnRjd4bDB3VzlVeDRNbVJEeTJ3b1JoeGt4cTZ0Q3ZSckFSOTBsMjhOQUNMOFd2UnpXWE9xVEJlMjBSVUZFU3VONHNEc21PUXZ6Z1NpWmIyVURJc1ZZZjEwREJEeA?oc=5",
-   "date": "Sun, 27 Dec 2026 03:00:05 GMT",
-   "vu_le": "2026-12-27T03:10:40.894065+00:00"
   }
  ],
  "erreurs": []
