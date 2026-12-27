@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T20:20:48.228934+00:00",
+ "mis_a_jour": "2026-12-27T20:30:41.232097+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46838.25,
+   "prix": 46951.32,
    "devise": "EUR",
-   "jour_pct": 1.64,
-   "mois_pct": -15.11,
-   "volume": 71.45306894,
-   "volume_relatif": 0.44,
+   "jour_pct": 1.88,
+   "mois_pct": -14.91,
+   "volume": 71.95780993,
+   "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "AI-powered hack hits over 50 Chinese payment firms: report - The Business Times",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNY0xjamhpa3haR1RxM1paTWtTTFk5Q2dmZGxnUUVfbjI5UkJmam1YanhObDI3M0NmT3JwSm85RW5JY1RqaWYtZXg0WVFwZ3RkTFlaQWZNWHBGWGxxUHpyMi1Kbkl6dXdXaDVfakt6VnBsRUI4UVJVT2dEMVBCdVJMZGVOcXM1bkpSMXRIUEVfcl9sdXY4Q0VkdjNjcjF3aUNiTXpzeUZ6VzJ4d3dyTURKbDZhS0RLMnlvSGNZMktndlZVdw?oc=5",
+   "date": "Sun, 27 Dec 2026 04:51:00 GMT",
+   "vu_le": "2026-12-27T20:30:41.232097+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "5 Altcoins That Could Deliver Significant Gains Despite Bitcoin’s Market Dominance - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOalJQRXRJdThiOFNpLTQxREFtNk1UQ0lub2RZd2RnUjJ6NFloeVJLVXU5VDAwV3VUSll0S1BZS3Axal85SFplV0FkZElvSHpGTVcyRHEzcnNNMFdFX3NiekxTTENobFNLRS04a2JhWHhNRzdwQVNRdEdwYWpGdHlBTGhsYl9laXdmU3hBWWVoR04wYXQtbUpEdGZMa1RQRHEwSkFLekwwQjRRUHNpSG1hMjRYVmdTdEtMSkxDMy0wenJvcFR4cnNoWHU1VHlyd3pPNk9OR2Nrcw?oc=5",
+   "date": "Sun, 27 Dec 2026 20:22:00 GMT",
+   "vu_le": "2026-12-27T20:30:41.232097+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Trade Crypto CFDs Online 24/7 | Tight Spreads - ThinkMarkets",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10Rkl3Y3JYRjVXNjFtS1lXaDItaTNqR3liRU5naEl3cThURnBJelYwZExlMDB5R2w3X0lvSmJQN3MyY2Y4Z0VTX2Jpc05yXzBKaFZCWXpqMk5mSHJsOG9qa0JhbC1UbjlOOGFSbk03X1U?oc=5",
+   "date": "Sun, 27 Dec 2026 19:15:39 GMT",
+   "vu_le": "2026-12-27T20:30:41.232097+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Is Anthropic Stock a Buy Before 2027? - Nasdaq",
    "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GVkpJWEgyQ1NxWDg0akM2WXd2TDY1U2FCVGQ3Q0kxMUdxZC1qYzl2OC1TWV94WUdlZUhveVNTRHdoeDlIMnRtdXZabjh4SXF5NTZTYXRraDV2WWZXbl95QlE2YkF5OG8?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZVdPNmlESTZnV3g0azEwblVQU2tfM0Q2bDNDakZ1a2xELThIVGJfSzhQNlM4c2EyNjRKNVNrMjc1T1FkX0Y0YWdfYXF2UEZ2MmRDZk4yNmwxUnUyNWxvdnBtMmhqV25RQkMycW15QzBXdHpDQjAyZHJVNklhRmVtcnZqYjJJS2xKLUNDWERadFpZM3MxS2llYXlrbGRzMm1pd3RCVEpzMWRwSm1hdi1EUENBYXptOFVJYlRBbG9wcV8tOWFFbmRBRHdwQl9BRnpHWklHSDF30gHjAUFVX3lxTFBVRnVGTW04ZHJYNzJESzNZYXh2X01EMmdWY243MF9ROE1uSWdscDFFQlNZNmtGaFkwZDZaRVMyZnFDWlRzWVVkT1lYR1h2NTBKc2RkaUVFc193dDlSUlVYS24zUjJYLXNfZU1ubmlkVDdlSkp1Rnd5UnJYZDVRUF9tVmVqT2ZXWFRzX3BrTmROTXlZSG1ka09PeDItWG5CdTEyV1VfUmowX0hUU21MeDFKUS1uNjVhQ0JrUlJoX2lYT1FkTG5Od3hVSnFJajZFT0hJajRLRnpicTZYcjRuSE1Cb3Rz?oc=5",
    "date": "Sun, 27 Dec 2026 05:30:00 GMT",
    "vu_le": "2026-12-27T05:40:45.239116+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Why Are Nasdaq Futures Falling As Democrats Close In On Congress? - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQclUtSFBHODhxN2ZNZGFMNVhvSklzZ2d4OW9ObFRnTUxhYzlWTFNPUzgwSGxuWFJybWZmdHhBblJKM1EyVlJGcFhha3pBTEFtcEVVSGhkaUZRRS04VHgtUDcwam1la2p5MTBxTWhORloyWWhJQWx2QWdNREEyUTBESC1kMXlwS3hyTnFzbFJtNk5EVHh2RmU1NzFTVGY1VHJ0c1lSazI2UEp6d0NEb1pDSXhmcXBkREpFNVFvNklKakV1LTZwZlU5Y3NtZ1hhT2ZOYmxpTzFLeFRtU1RBOV94MVpDT0hpYjYtelRmc0VwQUVaRVdiTlJ3MGNYMHlad01DRG0xYnB2QUFEdmp4ZF9BbE1n?oc=5",
-   "date": "Sat, 26 Dec 2026 15:26:59 GMT",
-   "vu_le": "2026-12-27T05:30:40.651269+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVVLMDg1bHJSeHZvM1BQa0h6Y1B4cDFDaExtNk1pZUtKTnlPNVllMmNhcEVkMUstMk1yR3JhcGs2WVpETTJGSTgwaVFUOFBkWlBFVzdKUkNVbFhnNG9aZ0ticWNOQ2tSU0FSYmRGQW14RzJnVzJnQktORmxZdHY1X3JzQWJ5aDI3YTliUDVGX0VBem5KVDM1VEJkdzI0TFlnd19ELVQ0SHZSeW9EeE02MzhVd2NEUW96?oc=5",
-   "date": "Sat, 26 Dec 2026 20:50:00 GMT",
-   "vu_le": "2026-12-27T05:30:40.651269+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Ionis Pharmaceuticals (IONS) Ended Its Wainua Collaboration With A Partner - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQXE4ZkkwdUl1YmVIVmpSV2F2NUtkZmt5eTRKdHZxUXhqY1ZLYnBydFZGZ09DcjNBMEJMOWsxWUJHc1p3a0txS2hjVkN5MklKN09JcTRxd0ZGU2t3ZzlFcUl1WjhJdG5hLS1YMUdESkc0TVg5T19vMGJWazFqVk1MSlk1NDBNYkx4bkRKaWdyTXVPYTlrb0RpaFZUTVI2WTJjTE94Z2ZUdk1sbWZhVm0xTVk2NEtBLVkxYkxBeUJxdGVZTVpENnhRbXNGb0pjVnJmQlpWYkFMZHd0THZKcXpWMm1tY3pxbEw0S1U00gHwAUFVX3lxTE9QejhDWE9hRGpaS1hzcWVvTGF3YkJTVGxxUHA3MzZGTmViN2hrc1N3TjZCWmtXajVOXzhvT21mUGdmUmgtdk15TVdCYjFVUmowQ2hWaVAxdnJ0NV9XX2hVbkZYM3IyZFl4c2t2N2hhNTI1N0wyRmdheWJzdjZVQmlBdHlfNkp1ai1fOHNYaXdVeDBJaVZaUWwyX2V6bnctdkFPNU1NR29qWVY0TnVzY3dPQkV0UDdSYmNrUEpLcTlZZGU5bkZFN2twUDRiQkJaMUJvNjk0OElCVlF0RExsaW5YY1A2cHRQbzZISl9uX1RMYg?oc=5",
-   "date": "Sun, 27 Dec 2026 05:13:40 GMT",
-   "vu_le": "2026-12-27T05:30:40.651269+00:00"
   }
  ],
  "erreurs": []
