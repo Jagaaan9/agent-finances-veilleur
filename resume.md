@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46485.15 EUR, jour 0.87 %, mois -15.75 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46521.67 EUR, jour 0.95 %, mois -15.69 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy? - TIKR.com
+- [Bourse de Paris et Europe] Bourse : l’Europe a raté l’IA, mais elle a battu Wall Street... deux années de suite - Le Revenu
+- [Chine et Asie] AI-powered hackers hit Chinese enterprise payment systems: report - South China Morning Post
+- [Rachats et fusions] Saudi stc’s $575m Umniah deal includes fibre and a digital wallet - https://houseofsaud.com/
+- [Petites valeurs en croissance] Insiders In Rent the Runway Left Out From 22% Price Rise After Disposing Stock - Simply Wall St
 - [Banques centrales et taux] Bourse : en 2026, les Sept Magnifiques ont disparu - Le Revenu
 - [Intelligence artificielle] Cathie Wood on AI Chip Shortages, Elon Musk on SpaceX Shares for Trump Accounts and More: This Week in Economics - TradingView
 - [Crypto] Crypto Casino in USA 2027 Announced by JACK Highlights New Crypto Payment Features for Christmas Specials. - Business Insider
@@ -451,10 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Nvidia in 2026: A year in review and what lies ahead - Euronews.com
 - [Pays émergents] A new rival for KFC? Canada's Mary Brown's bets Rs 300 crore on India's love for fried... - Moneycontrol.com
 - [Défense, énergie, matières premières] Defence stocks remain Dalal Street's winning trade for 4 years. Will 2027 be any different? - The Economic Times
-- [Crypto] SOL price on Dec 27, 2026 at 3am EST Crypto Prediction Market - Robinhood
-- [Pays émergents] FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027 - Business Standard
-- [Petites valeurs en croissance] Is Lenovo Group (SEHK:992) A Bargain After Its Vectara AI Deal? - Simply Wall St
-- [Crypto] Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh - Yahoo Finance
-- [Crypto] HYPE price on Dec 27, 2026 at 2am EST Crypto Prediction Market - Robinhood
-- [Crypto] Hackers exploit Coinbase platform bug to steal 'small amount' of corporate cash, exchange says - Yahoo Finance
-- [Anthropic] Chinese firms block Anthropic from using their work amid g
+- [Crypto] SOL price on Dec 27, 2026 at 3am EST Crypto Prediction Marke
