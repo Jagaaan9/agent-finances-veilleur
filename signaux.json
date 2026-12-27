@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T05:10:51.893271+00:00",
+ "mis_a_jour": "2026-12-27T05:20:38.017939+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45989.22,
+   "prix": 45956.64,
    "devise": "EUR",
-   "jour_pct": -0.21,
-   "mois_pct": -16.65,
-   "volume": 3.96160047,
-   "volume_relatif": 0.02,
+   "jour_pct": -0.28,
+   "mois_pct": -16.71,
+   "volume": 4.03785617,
+   "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "NYT Reports on China’s Hunt for Taiwan’s Chip Know-How - The Defiant",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUNtSEdFRHVvZ0FSZnNRamhlZllqWmdpMjJlVHlLUVA0RUFMS0hUbmVEQzQ3TGs3SWJoYkJzRTI5SXkySXAyMm02a3VIWkg1cVdQUlBHLTdPbW9zR0NWMlZJQWlPb3NWXzZIRld3UVdCaHdVdTFLTmlQbExTSEZ5bmhjSjVuVEpOeFNqUF9DZHpsNHRRcHZ2Q2p4NW8?oc=5",
+   "date": "Sun, 27 Dec 2026 05:16:02 GMT",
+   "vu_le": "2026-12-27T05:20:38.017939+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Budget 2027: You Pay STT Even When You Lose, And LTCG When You Win. Is The Govt About To Change Both? - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX2lHa1AyS2RfQ0ZCSG1QNGlJRDVrNEIteXNFSTF1TGR0cXltRUNxV21LWmNQbXNUdUIzMV94SFZfYUwwQzlqUzVHMmJLeUt1Z09xX1BqZDFLakVKTUZSZWVFdWlSTjI4MGVGOFNleTRjX1hMYndtaWd2WWxEOHdaWTdNeGpSeFowS3A5NmpRenI0UUNnVFNXU2VGZ190WWJvei1kZ0FidHN1UGZ3UXROMXV5TGtBZFlXejZaby10MEMyUzZ0U3dXTVVvbDRGN2RqWHE4ZW80cEM4Z9IB4gFBVV95cUxPck5NSmcyLTlmV1JMb29OOFlYTGh0RWJ3cVNCeHoyaDFxM09kN1RSODQtNTljZGJlelMwM0RHSTE1R0N1cDdodzUwaFI5cmZSWFNMN0k3aDlnNlpMbVBCYS1yYlFwSGVuZ0U5TWxydG1iOXFJNjBPcVdSYXRWRTJ2UnFvcWUyOUZLdl9nVWdLVTNsazluQXR2dmhuUVJvemtTcldGYm52eGlJN2dXTUhjYVBCNU8wOV80ZS0ycWZqRTJja0xtbXMzNHpCNXVnZk85OGtjUFNYRVhfYWVYUFRyVGhR?oc=5",
+   "date": "Sun, 27 Dec 2026 05:09:24 GMT",
+   "vu_le": "2026-12-27T05:20:38.017939+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "SpaceX CFO Questions Anthropic’s Data Center Ambitions Ahead Of IPO – Says There’s No ‘Magic Wand’ For Compute - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ0s5V0N1dS1qR2hOV0NpZXlzaFUwTFRGYjAyQ1ZVaEw5em1ELU1Ud0hnWWJ1VG94M2RJOUNiblFhbXZJREhUZ1JHcDNnTjFOU2JnNUVqN1Iwajczd21Kd1o4OThoM1pNaUFvVnVtbUtLWVNRTTdTdGpKUTZ2NmNUbmhQSVNlZWhiOHBhYTdLelV5WktsMEtWN3U1dFNPQVVPMlZ5VElfZ2k4YVBQZnNuTnM3Yl8xeTRFSWVhOXBmZmliSGRVQ1JhRWtNZEtsSnBROVpPNGh3?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "Why Hong Kong-based expats are looking to build up overseas property portfolios - South China Morning Post",
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWmZnZFZfTm5sbC1JUVd0WDliZTE3cFEtaDNJNkRlOWl1cVViS0NEQVdHdExyTGxqSkk1d0hzTjFHbHMyTVFJbm5uTWRjT1JadTVZSEhLa0FtSUxNUTB2Vmt2S0p1RU9RcFBYTW9BdEN3Z0J5bDFJWHdZeWRqekdPYktGekV1UXhHZ2NkOW03cllyRlpPNERRZjJhb2dlNFVWLUJBbGNLOEVJU1RaeWgwNU1PZmZUakhVQnJj0gG7AUFVX3lxTE9VREdXRktKcGZ4YVFUUVlwcXhVY2QxNHJqTnc2cWdXWm1rS3NsT3gwMENzVU90SzdTVHJ5c0FIMlF4V1AyLXRFejFlUDhLbkwteHhSdURlRi1sNE9TSHA4QTBKaE51TXRmV3pPN2F2OVBzVDVXbldqeUgtaDRQQ3RjRFBxWTNZUmRFY1hQMVVNaURCdjdZR0I0NklHUzdEcmo2dFgzSWhfeEpHZzhicVBmLVh6emt1VzJDZG8?oc=5",
    "date": "Sat, 26 Dec 2026 02:00:11 GMT",
-   "vu_le": "2026-12-26T13:00:39.808412+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access - Forbes Middle East",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORVpBQ3RrVGtFSmoyaXdTT3lzQ1hXd0poZlEtY3hrY3gyU0g5anNrU3JLQnZVLVFGT1NGX1M2Ym1UNUJUaFZkUWN0bHlSd2ROZjFGSGZJSDIxTUx1NC1nLXdxSG90T3BkMVB3NFQtQ0c4QzRjMHkzTkdYMi10MlNrOWxLbS1tUHJuYkNrV2UwV0I1R2xrSFpuTXI3YkJpblgzRGxjdmtESzZVLVYybVRUay0taHBqRzNZVHl5Yw?oc=5",
-   "date": "Sat, 26 Dec 2026 12:56:32 GMT",
-   "vu_le": "2026-12-26T13:00:39.808412+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Cowan: Window for Bitcoin’s Historical Low Closes on January 14 - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTmJROV9RUjJHbTVtVm15WEx0VmhxSDYwZHJYNC1oOWE1MktLT1hPVkp1OUlQanUwNVJlcmJEZU5hMFUtZ0NsVzVKc2t1QmNMdU1uQ3ViZGpwNkhFWlNRaHAtci0xWmtCdWd6bGJUUjdOMHBkMlY0RlN2Ym05UXdXNk00TVBJaWloSUtqeEVmeWFyWURJNmdiOVp0QzE5dlhic0NVejBR?oc=5",
-   "date": "Sat, 26 Dec 2026 11:26:14 GMT",
    "vu_le": "2026-12-26T13:00:39.808412+00:00"
   }
  ],
