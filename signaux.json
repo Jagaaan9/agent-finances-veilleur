@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T14:50:38.739227+00:00",
+ "mis_a_jour": "2026-12-27T15:00:40.186127+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46674.26,
+   "prix": 46573.04,
    "devise": "EUR",
-   "jour_pct": 1.28,
-   "mois_pct": -15.41,
-   "volume": 42.42922091,
-   "volume_relatif": 0.26,
+   "jour_pct": 1.06,
+   "mois_pct": -15.6,
+   "volume": 42.7423584,
+   "volume_relatif": 0.27,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3628,6 +3628,20 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Hjalmar Wijk's Anthropic Audit Tested Who Watches the Agents - GitHub",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTHI1bVAyV0o5NlNuZ3QyczFJbGtqRkNPdEZadEJ5bl9WVDZaZnExaW9TX0ZkaVhoV1RTTi1rNzlsYjNiVmduVkhNVkM3U1E0OVg5WkNzaUZaWldEcEc0b01XU0VMQVNLX2c1UHhQTkpRRFFKS25RTE4xc01ueFVXcVRla1VRR1U?oc=5",
+   "date": "Sun, 27 Dec 2026 14:12:20 GMT",
+   "vu_le": "2026-12-27T15:00:40.186127+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers - Tom's Hardware",
+   "lien": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5?oc=5",
+   "date": "Sun, 27 Dec 2026 14:00:00 GMT",
+   "vu_le": "2026-12-27T15:00:40.186127+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Will Anthropic Stock Be Worth More Than Amazon? - Trefis",
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWWNWVkFMbXpiM29jWXNiSzZ4VGl4UWt5a3JxbnZvUHBpRFNkX2MyUnk0REtUeFBaSjVaM19JMGpkeFVKNkNlNlprTlB4OTZoUmRfWkd3MFpCWVpUUFI5bndLSUgtTXR0SEE5eS1hOUF4VGh3aXhrYmI4emJJSUJlcHlGalZSN1J4VzM2RkQzU2FXMHNqS2VMQUxCUTdidkUwamlocEpGdHFLR00?oc=5",
    "date": "Sun, 27 Dec 2026 14:34:40 GMT",
@@ -6410,20 +6424,6 @@
    "titre": "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next. - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2lOeUdTeWxQc3BRd0YyTXhKUnozUlUzN3AtUG84M2VvV3FVVkpzckR0S3hWREFzYldvSjZBSjBGcWNaYmJhZGVtMVlBQTczNFAyYmhxelQtSmNpWmRPYlcxaEFMU0lHLU43N3BrUEFxdVlPMmIxRXRUc2dXRDhsTlEzelZBdkk1RGs0RkpLN2I3Vzc4aXdzUzB6QW5ydw?oc=5",
    "date": "Sat, 26 Dec 2026 10:22:01 GMT",
-   "vu_le": "2026-12-26T22:00:40.713180+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "China threatens retaliation over US AI chip export bill - NewsNation",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDjSAaQBQVVfeXFMUFRGdHJCSk5KdlJ4TC1rTXc3NVNleG9VamJ4MGhNanRMc1lMUjN6QklqdUtoS0Jqc25VNVpqZGNEN0NZdm1kY1Z4NlBBZDhlTHpmU1FPaGFWT2VDODdrXzMxcGtyeFhaVTlvRVFpVUFHdkVwVWJfMkxxbFRLd2xKQzdxWkY3LWo5T0d3a0UyX1dvb2l4eWNmdkt4TEpRMXZwNFJjbkE?oc=5",
-   "date": "Sat, 26 Dec 2026 21:47:43 GMT",
-   "vu_le": "2026-12-26T22:00:40.713180+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indonesia’s Stock Market Warning: What Emerging Economies Must Learn -By Kresna Kusumawijaya and Rif’an Hanum - Opinion Nigeria",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaGtyRnRSZ1RyOWdhZmlTdGQzNmNyZHhoNDQ0cVh0Z1pUUUdmcW0wOG4yb00tMWNRWjFzVVVUS0NwZzRDTlUyTUxrQlhUUE1fZzR5eUZXdjBIbzgwQWxJd3ZLbk1ab1lxME5TczlQbXQxQXpIRUZYdUpDcmQ1NlJpa2RTZWszV3lqZWpWR2Z1U2FSV2RqS1lLZkk3TXRXVGE3Z2JLNkRVYWdUbFpjcUxFdDVKU2lxQUlSNFdMa1VCNlhlZi1KYzNoTWVWNWlLQ1FTbXRj?oc=5",
-   "date": "Sat, 26 Dec 2026 21:50:21 GMT",
    "vu_le": "2026-12-26T22:00:40.713180+00:00"
   }
  ],

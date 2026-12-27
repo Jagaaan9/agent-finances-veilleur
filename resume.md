@@ -1,4 +1,4 @@
-PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46674.26 EUR, jour 1.28 %, mois -15.41 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46573.04 EUR, jour 1.06 %, mois -15.6 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Hjalmar Wijk's Anthropic Audit Tested Who Watches the Agents - GitHub
+- [Intelligence artificielle] Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers - Tom's Hardware
 - [Anthropic] Will Anthropic Stock Be Worth More Than Amazon? - Trefis
 - [Anthropic] Should You Bet Against Anthropic Stock At $157? - Trefis
 - [Chine et Asie] ‘Very difficult’: young Chinese find FIRE dreams out of reach as markets dip - South China Morning Post
@@ -452,6 +454,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] SSIF considers buying stake in Umniah acquisition deal - Ammon News
 - [Défense, énergie, matières premières] Why Energy Fuels Stock Rocketed 14.2% Higher This Week - The Globe and Mail
 - [Défense, énergie, matières premières] Elmet Group (Nasdaq:ELMT) - Stock Analysis - Simply Wall St
-- [Banques centrales et taux] Immobilier à Wissembourg : les prix progressent en décembre 2026 - Le Revenu
-- [Intelligence artificielle] Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - The Globe and Mail
-- [Défense, énergie, matières premières] Zen Technologies - D-Street's defence darlings! These 8 stocks 
+- [Banques centrales et taux] Immobilier à Wissembourg : les prix progressent en décembre 2026 - L
