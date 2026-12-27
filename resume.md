@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06908 USD, jour -0.17 %, mois -2.53 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46261.22 EUR, jour 0.38 %, mois -16.16 %
+- Gold (TVC:GOLD) : 3636.3 USD, jour -0.01 %, mois 1.96 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 88.18 USD, jour 0.19 %, mois -3.99 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06935 USD, jour -0.15 %, mois -2.51 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46343.01 EUR, jour 0.56 %, mois -16.01 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations - Yahoo Finance
+- [Pays émergents] Top emerging-market trades for 2027 - Moneyweb
 - [Pays émergents] 6 Best Metaverse Stocks To Buy In India December 2026 - Samco
 - [Bourse de Paris et Europe] Mélenchon dénonce la préparation d'une "invasion violente et destructrice" à Cuba par les États-Unis - Bourse Direct
 - [Intelligence artificielle] Trump says he will not sign bill tightening AI chip export restrictions - France 24
@@ -456,5 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 27, 2026 at 1pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Google Owns $279 Billion Of Anthropic. Buy Google Instead? - Yahoo Finance
 - [Anthropic (FR)] La nouvelle IA d'Anthropic est-elle trop sûre pour son propre bien ? Les utilisateurs et le personnel affirment que la prudence excessive nuit à la productivité - Technews.fr
-- [Bourse de Paris et Europe] Réseaux sociaux, Constitution, Europe : les derniers chantiers de Macron - Bourse Direct
-- [Intelligence artificielle] What is the best AI segment to invest in for 2027: chips, cloud computing, AI models, or AI apps? - MSN

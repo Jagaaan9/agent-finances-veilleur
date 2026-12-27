@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T22:50:38.560200+00:00",
+ "mis_a_jour": "2026-12-27T23:00:38.914826+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.3,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": -0.01,
+   "mois_pct": 1.96,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 88.01,
+   "prix": 88.18,
    "devise": "USD",
-   "jour_pct": -0.27,
-   "mois_pct": 1.3,
+   "jour_pct": 0.19,
+   "mois_pct": -3.99,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06908,
+   "prix": 1.06935,
    "devise": "USD",
-   "jour_pct": -0.17,
-   "mois_pct": -2.53,
-   "volume": 56,
+   "jour_pct": -0.15,
+   "mois_pct": -2.51,
+   "volume": 126,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46261.22,
+   "prix": 46343.01,
    "devise": "EUR",
-   "jour_pct": 0.38,
-   "mois_pct": -16.16,
-   "volume": 86.1683273,
+   "jour_pct": 0.56,
+   "mois_pct": -16.01,
+   "volume": 86.54960645,
    "volume_relatif": 0.54,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVFsZzlUeHd5b2VsSlVtNC1ITE4zTU94U2xQODVWbEtUek9IWTFCUU9kaF9ScU9YbnVQVktoaEdvcFluZVZWdlhmWVpHQVliVVFQUzAzcXhmbFh5WHVxNTJfNHFnNG8zcXgycTRBNHZpZGxVcDVGam9PZzJSX0R3QUlVcW9iLUtCUEV4OW5zNXlLWmJzdWhyTnJPQkxHblN4LXYwLWktN0dXamtlWC1nQW9oN0dkQVJGV0ZqVEN3QUFjeUVYYXlJdU9OQ3p2TFJQZnk4Z01WaUxlVTVZYl9XbmduOA?oc=5",
+   "date": "Sun, 27 Dec 2026 22:15:12 GMT",
+   "vu_le": "2026-12-27T23:00:38.914826+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top emerging-market trades for 2027 - Moneyweb",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV3NqcHRWWUN6eXNTYVNQRnVqTkhNdUM0MUkybmhadE1fRk1xZi13WTNpRC1wb0l0WVFrTEZQbkM1MGFvR2JIVUJSTWt3RlVZaktvMWh2aHFodl9WVEdjWlBxeHVGLXlERVNaa2JfcjEzTmt2WFkzdmlJQ1BVQVNHaWlB?oc=5",
+   "date": "Sun, 27 Dec 2026 22:05:26 GMT",
+   "vu_le": "2026-12-27T23:00:38.914826+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "6 Best Metaverse Stocks To Buy In India December 2026 - Samco",
    "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XNFBZY0hxZFAyZzNBcGgwYThQbTZyNG1hZ0pvajRLZmJOajE4YV8tS2ZZVUZyMVkyTnhrWk44MXpTLTRoMjY5VXB3R1VFUHRzdWN0a0RiV25pc0I4amxHM0lYdTNiVjFxVUxnR211b3cxUQ?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - AOL.co.uk",
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUHBvYURKUWVjVEMwWVB1ZVdudm4yUWRVckhOZlN2TEhjR054Mm1yNG9rUXB5NjBLUFRPZXJRem1QRS1lZU80LVdWWHZmSlhQNnp5S19hMHFRNzRWQ0ktcjJtSlRjNkFuUFFVbTczYjFNMGZFUjNfQ0d0ZmdKTmFucTlnNUFzQW5jblgxOXV4ajM?oc=5",
    "date": "Sun, 27 Dec 2026 00:53:00 GMT",
-   "vu_le": "2026-12-27T07:50:38.662315+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nvidia and Micron Stocks: 70%+ Earnings Growth in 2027? - Stocks Down Under",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNa0lQZi1IRGJTckg2c0JoMUNKZmlsQm42N3p6NndwMkFQV0RxVUVwOHppdXh0Qm81N1hRUW5mTzQtREZrYUhZQVJhXzljVEw1T1ZyT2hxMHd4RjB1b1hqUTJNUlJ6MFdfak5na1FwS1JBbW1CWnhLZ3Z4SGl2dw?oc=5",
-   "date": "Sun, 27 Dec 2026 07:38:13 GMT",
-   "vu_le": "2026-12-27T07:50:38.662315+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Prévision Bitcoin décembre 2026 : cours du BTC et objectifs - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12YjBNLS1FX3k0NTFPSjZmTm5BcnB0S2RXMTJIWVpLMmJQblJiQl83OUJqN1RDZkdDd0thUG9kOVdHd2FNb2xxQV9hc0JSX01GYkJnYjdKYjdhVjZEUnVxQ1VsWU9DM1BzdnJYcGtsOA?oc=5",
-   "date": "Sat, 26 Dec 2026 19:39:03 GMT",
    "vu_le": "2026-12-27T07:50:38.662315+00:00"
   }
  ],
