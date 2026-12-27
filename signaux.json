@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T18:20:40.665566+00:00",
+ "mis_a_jour": "2026-12-27T18:30:41.883060+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46972.97,
+   "prix": 46837.41,
    "devise": "EUR",
-   "jour_pct": 1.93,
-   "mois_pct": -14.87,
-   "volume": 64.73376113,
-   "volume_relatif": 0.4,
+   "jour_pct": 1.64,
+   "mois_pct": -15.12,
+   "volume": 67.09976319,
+   "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,62 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Charles Schwab Warns Stock Market Investors to Expect Less in 2027 - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9scV91MUF4XzFLZ0NMVFVmdGZJQzNjWVRQNHQ4cVhKQkhFbmo3eEh4Yko5bHgycUJoRWZlQUxCNkc5RVlXUGJQMWUybUh0bEJiaHRqVHB1V1dZeFRQa2dnbGhmVFVjMXg0?oc=5",
+   "date": "Sun, 27 Dec 2026 13:46:52 GMT",
+   "vu_le": "2026-12-27T18:30:41.883060+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "AEVEX Raises Its 2026 Revenue Outlook - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMZ2R2RXE4bTJORWMydURXUVR0UnF0aW0tZmQwaVk1SkE0UkpGNWJUZFgtMW1PMzlrd1NpYjZhcUVNSm9WenZqNzdWRG1OZlZ2Q2hSM0JYT2tHdEEwQnJOSVYyVG5uQ2hia1ZCQ3RxUWpBLTV3V0NoSw?oc=5",
+   "date": "Sun, 27 Dec 2026 15:59:00 GMT",
+   "vu_le": "2026-12-27T18:30:41.883060+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeWNfOFRrVVUzVDhaYlZ1U2RuYlVEQTFqc3VaNXVTQ2NSaHJGX3BGcXRxM3k0cFdiQ1ZNcUt2V3F0WGNZVW0zVmJZdmVtaWcwVGpvenhlRXFZNEZDYUVkLUo3TzIxRVRKS0JMLVNOcjB4YWtoN2hXSU8tZ0podXVQY1hqak56TllvVlFWWXRWY0gycUhBTW9GYnN6YUIycml5SkFQUWhfT2E3WmpPdWZEaDNreExPVThoMXRTWVZTY1paUDctc241bXlRLXpaUENJWGFCdmtCcnA?oc=5",
+   "date": "Sun, 27 Dec 2026 10:48:40 GMT",
+   "vu_le": "2026-12-27T18:30:41.883060+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "What Lockheed Martin (LMT) Buyers Were Betting On - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYTNRT2lCVUpjTHVlQmhsc3BFeWFiVng0Qm5EVUFEUzJOc0NLOTNrYXpLQ0w3Z21sUVFkdUhhRmUtUlAzdC1uMHlVbUt0X25CV1p1M0plaXdTZVgyaGstMmxCR0Ixc3ZIY2hGQVpHa2lPLVlQWjhDb3piYVVZOEZSNEU5S3dNOVR5MEV0YTlBWlRIODFyckVEODBRSkotQzFVN1kyRTFOb0pyaDBjSllmU3RiVnZZNG5VUzltSEtlVS3SAcYBQVVfeXFMTm1iQlA3T1NPOThmLWNFQTU4aERyTmJ0S2ZTT0JJSnpRQ1hSUWp5U1JOZkpaT1J2OTAtZUZ4RHJiNGJMdHNHaU5uNGVwT1VBNUl3Q1FvQ1dCQzJ6OXJ2S3VvNGhsZklmZ1Q2V3dfVEg5VkJRdFRJY2FSb2tIUTB1a3dmUXRtMHNQUF81Z015TVlmdXNYZk5NTnhoSDMtUnRhdEZaRXBXWDNPTDAwcE9jMFB3eDV0R2JpNGRFUEYwT1NndWhKQkFn?oc=5",
+   "date": "Sun, 27 Dec 2026 18:08:47 GMT",
+   "vu_le": "2026-12-27T18:30:41.883060+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Rocket Lab (RKLB) Set A New Annual Electron Launch Record With 26 Missions - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObC1HeWVfOTFLMVR1RVpmNDJBdS1icEl5czlzVVhrZWFXRnVndDNudnpDa3VfOGQ0Vy0tVEU2YThmV2VzSzh4YUxtT1FlZTh4QmY2dnJzc0dFTmdCNXVLeE54Vmc3c0w2OFNzQ1VWZldFUF9PSkNqSkF1bjE3TkpOYTdTeVNJTWprb3NIRVRmOU1IMW8xTU80ay12ZzBvbkhjRWJXd1NfT2lJSFZWUTAtQUdES1RlVkJKNkpuckhxZ09kMC1SRlJRb1dDY1k4VUXSAdQBQVVfeXFMTW9FV25uYzZpN1R2TTd0U0gwZ2JzSDRuTGpZc01rSWNmeDY2MnQ5cFdUMjRDZUd4U2xLaXBVU2hpMnAwZko2ZWJmS2NlWm1kbW1Xc1JYcU1nSGJpS2U4R0xLeWtFRWRJVHVycFJmbGR2U3FwT0F2VXRrTEJVeFh5MFRDaU5vYkpqdk9HdWFTaGlOOVpiRkFJQXlwc2pfTTZXOUU3VDRfSzdRcTZHODlCbGw0NW5XNWZzUjh6Ul8xOTFqZlZhVll6cEZjVlg2cG1pM3ltNks?oc=5",
+   "date": "Sun, 27 Dec 2026 18:07:57 GMT",
+   "vu_le": "2026-12-27T18:30:41.883060+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Capstone Copper (TSX:CS) Stock Still Looks Cheap Following Its 61% Five Year Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT0pySzV3VmFyV0hGMlE2ZDhQZVlwSS1mblpHY3lNMzYtLTVDN3R3M3RxZWk0ZFF2VTk4RlhhLTJCbGE0dE96RjhGZWxoaUhqUUd1aW1kTFZaanVoMUVYZFREUzByNDJ3QXo4T1Q2X185LWtsTWhfZ2xZQVgtZF8zS2lic0VjUHNKU3hJTmJCWFZHTWphWnJuVVo2TU91NFVWMDd2SGJhQmRJSXhoWFNlOUV4V3QzMkxoYnQwdjlHSUktOU1VQmRXQ0pEaTlKaFVIbXfSAdcBQVVfeXFMUEI3d1FPNy1OQWEteXROelFOMy1LQUNXOG5RQ0lMWWxDa2NKQTlvZmw2bkJ5Q3BNdDNYdkdVVnB5VUJ5a0d4cHZ5RzZ6N1Awc1R2NVZNVFJsaWg4aUtRRkw1d0t4d1M3TkNKdkxITFpVTkZGX0thYUhnUmtpcGlIdndsd3B0M3BpMk1sSURKR1RWazRta2tGbjZ2SmNVVjlLWWFCTlplZEF1dHpvMmloQ2FydDF3cmU3UW9UcWQ1dVZlaTB4X2ZUd3N6YnczZnFNaVJsSnBsRlE?oc=5",
+   "date": "Sun, 27 Dec 2026 18:08:54 GMT",
+   "vu_le": "2026-12-27T18:30:41.883060+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Anthony Weaver SHUTS DOWN questions on Baltimore Ravens defense, shares INJURY DISAPPOINTMENT - firstcoastnews.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOenRXck9valZiZ0tCSHRCQV9uN1llczVZaEl0UkJnNTluNUJ4MURmdWdnVXhMNE1OVG8xMHRaR1d4Y0Y4Zm9OM0ZWeTJVSlpXaFE0cjJfZlhEcldoZ3hBaFpoU291OURPeDh6bDRLSDY5UHpWay1PN1Q3dG1EQ28yRTRPX1VUOTlOcVpmc3hnUHhpc09SaXRhMmJvMnM1dlZFNGRHZ1JoZUdvR1RjMGhnWnAyTHhyMFdwNjM0WW55cG16dGhsMW1DSXRDY3pFc1FIUnVCeWlxT21tdjA0R1RSY09RTE85b1liSl81Mm0yTnVPc1NvS2pZSkR2cWVDdTc4ZEVyQjlHWFVqWFNOUGR6RHhUWmlwM19FS2lrWXI5NFRkUTVkUXRjX0VJZnVoeFdGRU5wYUFMUzdzY3hTMThmc0VQOA?oc=5",
+   "date": "Sun, 27 Dec 2026 15:30:00 GMT",
+   "vu_le": "2026-12-27T18:30:41.883060+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Anthony Weaver SHUTS DOWN questions on Baltimore Ravens defense, shares INJURY DISAPPOINTMENT - kare11.com",
+   "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQNUR5MlRXTFZnaTVYcVNRelpPV3BWVTdwY3pCdGxzd0FZb01yc1dZTHlXODFJVmtnYjB0UG5tcnJyaHJ1ajk2UE92WnZJLWtvMktWWGJDZGdXa01RVEp5NzlPQlpPV3UwcDR2QWdORXRqVFB0NlllbDI3R2I2ekxRTzlhQW5wb19DSWdxN042MUJBdmlncEJETWlWV2Y5eExDMklvR1cwV3FsZi1lQWtkVURfbzNfRXBqZVRlRUVXbEtkdHVUZEJCSjEzNno1cEE1Q0M3dE1BWTNsemdqR1Vwd1VGN3NGUHRfTDVYbWV5TURQRm0xRDhqQTRVRFJqMUtDdnhrNkFXY3luQkhkMW9WS2hBbVIweUo3UnZXWEZDQjRZenZ6YzlGNUdQcTJzaXFUWFNBbTdqMGE?oc=5",
+   "date": "Sun, 27 Dec 2026 15:34:36 GMT",
+   "vu_le": "2026-12-27T18:30:41.883060+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Israël : le gouverneur de la Banque centrale démissionne - Les Echos",
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSmRSZnF5Y0lJTW01eGtpXzBuT2xUTkswY3FRWFJBbGpQal9BNlZqVTRyQXZLZExybWFsWldNZC14NF9tYnFCSHlTMWVOQzRmYjkxT2E3cVFudjlzSUt1ak9SLXRKMVJyUUJoVkpfR3dDbHNkT2owcVBhakQ4cVo3WVFoWXhzcWU1Rk9SMTk0TWxxU3RSd3ZaWk9UWlRSczVBMzI1ZkU2dkFKUlZQLWw1enV3VjFNMjF4TWJDUE1n?oc=5",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNenlnTTJ3dzd5MTRacFU4MFlhc21qc0FHMWxhdW1PTzlGXzhzMjFOaWthWXg3NjdXVEFlLUFtUUZ6QkVPSC04dGJhVlQ4dGdZQmVndURSajhpUmtLblRhWVpqZ0tndmFjWTZadDVyOVdabHJISThCZmI4bEJDX0Y1QjV4NDFnYVR4WVViVE5hWk01czVFamthX2NWZFhKbTV5Qmc1UVVha0duWEItdUZQTjJYb0tjNHU3bDlpQlllcDBBQnZCSmlmR24tVWtvdkVOdVdj?oc=5",
    "date": "Sun, 27 Dec 2026 03:18:20 GMT",
    "vu_le": "2026-12-27T03:40:39.537826+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Automaker CVCs are quietly taking their seats at the investment table, who is churning out IPOs in batches? - 36Kr",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RTUdPU3RJQURWam1WckxFMm5JTFY4SjJaZDUtazFzQ2FYd3pPd0hoWlM2OXMzbDVpamNoUUs2djlncS1pWnN1TERLREpqbkNfVG5B?oc=5",
-   "date": "Sun, 27 Dec 2026 02:44:50 GMT",
-   "vu_le": "2026-12-27T03:40:39.537826+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "EYLD: Emerging Shareholder Yield Should Keep Working In 2027 - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1U5WE1oUWdiNzhCNFdfZVFtQ2pfUy1vc2xMc1VDZ05wT0RDTFFlNGdRQnhmdU5hYWk0T0tPRkwwTHNlZ201NEhaeUJZV0VHX2NBV2JSek41aWR3bkxrOWstMlBDbEdkamJJSk1vdWdXZzVULXNFWFBwVVI0YU83bmVXNHdFWl80R1NZRFJOeE1Na3RmZmQ0NVZMUkthUmFqMmc?oc=5",
-   "date": "Sun, 27 Dec 2026 03:27:48 GMT",
-   "vu_le": "2026-12-27T03:40:39.537826+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Best and Worst Defense Stocks 2026: Saab +41%, Kratos -56% - Howl.link",
-   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBIRTVQMnN2Z0FEbVByLWY2YmY5NUVIbHhTMElZd3FKcS1ZZV9meGs3M2VlR09kbGg0ZUhv?oc=5",
-   "date": "Sun, 27 Dec 2026 03:31:24 GMT",
-   "vu_le": "2026-12-27T03:40:39.537826+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX0gxSjgtWlJvU0lPcXI3SzVQUlpmb3gwc0tDbkhjUzR6SkpLREVSbVRhcDZXVV9WYXV3emtPeG9lLTJvWUNEdXhOZ1o3aFRaWDJvRjB1YWN0NkdvdXF2el9RSmtKcnNnbVdKU25RaHFIWGlfNUJJcDdYQTRRakJpSzNyaTdUajJqWk5McnpuSWs?oc=5",
-   "date": "Sun, 27 Dec 2026 00:05:00 GMT",
-   "vu_le": "2026-12-27T03:30:54.714070+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRHVoU1MwYTFnNy1kTlJQN3pVeU9Db1lCZE5mRkQ4UlFYWjlZaHRBQlZMcHVCcEtpNExqNmFNM0FnOGc0VVo2WndTYW5RTFc1NFltM01JTmkySEVQZkRhdUpfc3Zwck9IQjl4YjNlMkc0eVdFdWtWZl96dUNncEZoME9JYUVoX0x6S2psV0VDYWNiZw?oc=5",
-   "date": "Sat, 26 Dec 2026 19:20:29 GMT",
-   "vu_le": "2026-12-27T03:30:54.714070+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Goldman Sachs: The Santa Rally and the Price of Complacency - The Dark Side Of The Boom",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZHVnSm43N3NPY0ZsTzdxY3c2a2ZRWjVTamhkZTVJTjN1bXVkdlk3RVZTWm5QdVQ0RWpBVDJQOXZTR1ZxZHlqRmM4T1FScDZiUlA0WjJacFZoRGtBRHUtWm1mQkF3SnlvVGlhaTBscWNtLWxNQURmclpQVXR5cjZkY29XUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 04:00:50 GMT",
-   "vu_le": "2026-12-27T03:30:54.714070+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Why Xylem (XYL) Fell Even As Profit Rose - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ0tnb2lYaVJZbFJocGZRbXdlZ3dPN1N5RDlQLV9idTBfendpejM5NmM2bi04X0Nwdnl3UGRVWWZSQXdtN25JbUlGNmVFNDBpb0s0OENJQkg2QXhtM21CMW5HME1Raks1UTN0S0RMdUstQTZjSUt3eUE0d0F1bGUwNk9sTGRoNlNnZzhoMzFvMXFmaFdHVFJQNWFSM0hoNzZJc0ZMOGd2NNIBrAFBVV95cUxQaHVXSC1Wd0h5dkgyTkFvcGR4V3NhdmNqWGtTM0RpQlZjVVUtTnJkNkUwOUVTeV85RnZIZnN3SHNVWnp0SGJOZjM1S050enBiTDhidVJlUDc4cjNJd015QUNsaVo3NWk2bjhfRXVlMzNDVk5WQVlYak1YUWRGYkNQdkNlMG9lVXJGRUdQM09oR2JrMzhIejBFTFdvRGhRb1JUR0RlUzl0emNoWDdM?oc=5",
-   "date": "Sun, 27 Dec 2026 03:12:10 GMT",
-   "vu_le": "2026-12-27T03:30:54.714070+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Inovio Pharmaceuticals (INO) Stock Looks Hard To Judge On Its 98% Slump - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVG9ScDNBVGNldU8ySnE4dUdjNHg5Q1BLZklxOG5RbTZqUWkyX2NiRjdBRndhRWE4MVM4akpVR0hUajQxMG5lY09Pa1BJU1N3a1Nsc0lwSDNyY2szNGFWLUs0TFh5WnQzVnBpYzFSUGFKUkV5QlUtOHM3Nk9USXl5eUQ1TGhCeW9LNWNGcDJVN0RiTE8waVBMQ1ZNa3VEc0h1Ync1eVFEdzdaYXBsOTE5aTFiMjdqMWU2SXhNRGV3Q2dlb1I4NXBWR2VMdmVWWE1aZGR3WUJPUG9DYjl4SWtSSmdTMmVzUHk5amRZZdIB8gFBVV95cUxPZHJpY001RnRsTEZkQ2V3QkVaaTlvWEhnQ09yQVZIYTR5NElscEV4NzFlRFpMaFIzTERoMC1qRjZZTHV0SE44dWJBT1JWRWVMd2Y5VHkwZm41eTNCSHJLS1hua3pJVFNyZ2NEaFprVjlIaXVoTnU0WC00b3l0TElyNUptMUFyTkNVd210bGwzT3FqWmxueWJPQ1NaWFJzWWN4WndoQW1FdDRLZlhTbTNEVC1CV3BvWS1FN1JUSV9qNDJyR25WakpQeUpRa2h0YWx4b0JWSzJsQXBqcTFmdGhCakJTNlhOVlBURzB2WlR4YTZidw?oc=5",
-   "date": "Sun, 27 Dec 2026 03:12:00 GMT",
-   "vu_le": "2026-12-27T03:30:54.714070+00:00"
   }
  ],
  "erreurs": []

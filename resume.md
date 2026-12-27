@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46972.97 EUR, jour 1.93 %, mois -14.87 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46837.41 EUR, jour 1.64 %, mois -15.12 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Charles Schwab Warns Stock Market Investors to Expect Less in 2027 - BeInCrypto
+- [Résultats d'entreprises] AEVEX Raises Its 2026 Revenue Outlook - Nasdaq
+- [Résultats d'entreprises] Prediction: These 3 Stocks Will Beat the S&P 500 in 2027 - The Globe and Mail
+- [Petites valeurs en croissance] What Lockheed Martin (LMT) Buyers Were Betting On - Simply Wall St
+- [Petites valeurs en croissance] Rocket Lab (RKLB) Set A New Annual Electron Launch Record With 26 Missions - Simply Wall St
+- [Petites valeurs en croissance] Capstone Copper (TSX:CS) Stock Still Looks Cheap Following Its 61% Five Year Run - Simply Wall St
+- [Défense, énergie, matières premières] Anthony Weaver SHUTS DOWN questions on Baltimore Ravens defense, shares INJURY DISAPPOINTMENT - firstcoastnews.com
+- [Défense, énergie, matières premières] Anthony Weaver SHUTS DOWN questions on Baltimore Ravens defense, shares INJURY DISAPPOINTMENT - kare11.com
 - [Banques centrales et taux] Israël : le gouverneur de la Banque centrale démissionne - Les Echos
 - [Défense, énergie, matières premières] How a Roth IRA Could Save Retirees Nearly $5,000 a Year in Taxes on These 2 REIT Dividend Stocks - 24/7 Wall St.
 - [Crypto] SOL price on Dec 27, 2026 at 2pm EST Crypto Prediction Market - Robinhood
@@ -450,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Réseaux sociaux, Constitution, Europe : les derniers chantiers de Macron - Bourse Direct
 - [Chine et Asie] House Moves to Block Advanced Chip Exports; NVIDIA Shares Plunge 4.5%, Analyst Still Sees 65% Upside Next Year - BigGo Finance
 - [Crypto] Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - Yahoo Finance
-- [Banques centrales et taux] La Fed face à un nouveau test sur le marché du travail américain - Antigua News
-- [Chine et Asie] Weekly Outlook | Fed minutes focus on分歧 over rate hikes—can the "Santa Claus rally" return? The deadline for Trump to sign the CHIPS Act is approaching. - 富途牛牛
-- [Intelligence artificielle] What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps? - Nasdaq
-- [Intelligence artificielle] Nvidia stock price prediction: China, Donald Trump hold key for Jensen Huang-led company - The Economic Times
-- [Rachats et fusions] DoorDash’s Instacart deal comes with a $1.25 billion catch - TheStreet
-- [Résultats d'entreprises] Microsoft's Azure Turbo: Beat on Revenue and Earnings, Raised Growth Guidance, Stock Jumped 15% - TradingKey
-- [Petites valeurs en croissance] Markel: An Undervalued Compounder With A Capital Allocation Advantage (NYSE:MKL) - Seeking Alpha
-- [Petites valeurs en croissance] International Seaways (INSW) Lifts Its Payout Plan, Is The Stock Still Undervalued? - Simply Wall St
