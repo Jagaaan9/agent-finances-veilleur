@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46558.6 EUR, jour 1.03 %, mois -15.62 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46526 EUR, jour 0.96 %, mois -15.68 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - The Globe and Mail
+- [Intelligence artificielle] Nvidia Vera Rubin: Up to 10x Cheaper Tokens, Rivals Close In - shattered.io
+- [Introductions en bourse] SpaceX Stock Jumps 19% on Day One — What Happens Next After the Historic IPO? - TradingKey
 - [Banques centrales et taux] 2027 : Un double défi pour la politique monétaire de la Fed. - Vietnam.vn
 - [Intelligence artificielle] $200M Nvidia chip heist reveals vulnerability in AI supply chain - Northwest Arkansas Democrat-Gazette
 - [Résultats d'entreprises] Arm Q1 FY2027 Earnings: Record Revenue and a Guidance Beat, but the Stock Sold Off - TradingKey
@@ -453,6 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] FDLO: More Defensive AI Exposure (NYSEARCA:FDLO) - Seeking Alpha
 - [Pays émergents] Still waiting for Santa! Will Sensex, Nifty enter 2027 in the green? 5 factors to drive market action this - The Economic Times
 - [Pays émergents] Taiwan’s Taiex forecast to reach 50,000 points in 2027 - IntelliNews
-- [Anthropic] Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - TradingKey
-- [Pays émergents] Nifty's 25,000 battle: Why the last week of 2026 could be crucial for stock market bulls - The Economic Times
-- [Pays émergents] India's MSMEs face Rs 29.2 lakh crore credit gap despite growing digital and technological capabilities: SID.. - cfo.economictimes.in
+- [Anthropic] Can Anthropic Shares Surge Further After Topping $150? A Breakdow
