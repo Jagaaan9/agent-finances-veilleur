@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T05:00:41.046574+00:00",
+ "mis_a_jour": "2026-12-27T05:10:51.893271+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45955.7,
+   "prix": 45989.22,
    "devise": "EUR",
-   "jour_pct": -0.28,
-   "mois_pct": -16.71,
-   "volume": 3.92961564,
+   "jour_pct": -0.21,
+   "mois_pct": -16.65,
+   "volume": 3.96160047,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "SpaceX CFO Questions Anthropic’s Data Center Ambitions Ahead Of IPO – Says There’s No ‘Magic Wand’ For Compute - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ0s5V0N1dS1qR2hOV0NpZXlzaFUwTFRGYjAyQ1ZVaEw5em1ELU1Ud0hnWWJ1VG94M2RJOUNiblFhbXZJREhUZ1JHcDNnTjFOU2JnNUVqN1Iwajczd21Kd1o4OThoM1pNaUFvVnVtbUtLWVNRTTdTdGpKUTZ2NmNUbmhQSVNlZWhiOHBhYTdLelV5WktsMEtWN3U1dFNPQVVPMlZ5VElfZ2k4YVBQZnNuTnM3Yl8xeTRFSWVhOXBmZmliSGRVQ1JhRWtNZEtsSnBROVpPNGh3?oc=5",
+   "date": "Sat, 26 Dec 2026 15:00:45 GMT",
+   "vu_le": "2026-12-27T05:10:51.893271+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Shakespeare’s Juliet meets Chinese heroine Zhu Yingtai in explorative play - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZm9DVy1UOGVXSnBqSHZhMWJPZ0JNRVpENHlYUXVlOXZab3UyNUhfckVSSWJVQzhEeVljUzlqbXA1VnFvTlpaX05tSzVvN1BITHZEM1BnQTJSbWVMaFdKOVVPMkVGcXB4WF9TbmowMGk5MUxYby03aG9Cb2JTNldBdmVBbjV0Nm5GcEhzZ3J4aGFxUmsyU3ZJS1JpNWxjYVpkM1RsM0JTYlMtbDF4SVU2R1ZuMEpVekRWWmtLN1BLZ9IBvwFBVV95cUxPNHRqaG9HekRjcExfbVM0QmlBNjFwMndKMGFOZTV4OXhaVXhNOFd2TnZNMm5CUnNwOVBBQV9XSlRIelRSbTByejJUZkRySDVCNlRCa2ZLeFg0OHpCeUQ2VVl5M0hHcnlsV3dnWE1jd3AtbHhTUldlWjBLa3MyUHQxeU95dFhQSENvbDNuVWF1cURBWEVqZjR6NnJVa2hWNGt4b3ZacmFnem14Mm85TGdYZzFoSk01Zk0zZlRRUHNiTQ?oc=5",
+   "date": "Sun, 27 Dec 2026 04:15:09 GMT",
+   "vu_le": "2026-12-27T05:10:51.893271+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump’s latest crackdown is a body blow to China’s AI campaign - AFR",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR1h2cFhyaHE1TTh3T2FFYmc3eEkyQV9BRHdOeFZFNVRfVEdnVHg3OGc2QzhOa1NOcWlTTWtySkI3dE5sYkt1V2VHRWRyR3g3c1pEei1MbWlybzVRUm54ZFpRVnBpTDNVMnB5UzlJWFF0R1pYZnRNeS11YlhXOS1oRjZyZXhPaTJvT21vVWVkbGhUOHdCQ1BCZmJuQVVkTTh1STJ5Ung4U250ampqOEE?oc=5",
+   "date": "Sun, 27 Dec 2026 05:00:00 GMT",
+   "vu_le": "2026-12-27T05:10:51.893271+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "OpenAI Reportedly Asks Employees To Target Revenue Over User Base Ahead Of IPO - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVnM5V2xKQVlyV1U0Qktab0ZMS2drTUM5dU1IcTY4Ym96NWZzRVIwaW1hbXVsaHhhQkg1T2szelkzdjd6OUNDdkpxYVA4RFN6ei0tZG5mZHZPMnZxZ3pkekl0V3p2dDNabmFwNEppeWt1eGtKSkhBZU00YTJkeEJ1R1JDUDY3enZ1X0RjeEpJLTFmT3psQkhQNkR4TTdpMDl0S0dZZ1VuTzJKenVIT1hyMkVFTk54V05jekc4dk9vWkhtZVhHb0ZYVy1ZOExITFZlUllPOURyT3BsUXc?oc=5",
+   "date": "Sat, 26 Dec 2026 17:21:10 GMT",
+   "vu_le": "2026-12-27T05:10:51.893271+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 27, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdWJGaHBQNjd3b0hoaFdFa2xiWldFUWJuNnBSdzB0ZE0wWF9EZzM3WktPTG1uWVFZeUhDM2lVT3RHdUtONkQxVnI0UzNvYUd4MzRMbEsteE5PR3NBX3FqRURlNUdJNlppSDJYNEJ6dk90b0w1UExONUpvUHRhVVUyQXF0UGV0TzBMVWJIdkR0bnB4RExqc3BKMDNGQWNQMERCbmszd0JFWWM5M3E1VGc?oc=5",
+   "date": "Sun, 27 Dec 2026 05:05:06 GMT",
+   "vu_le": "2026-12-27T05:10:51.893271+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 27, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSllyWWpzeU1SSTl4YU5YNXpQY0NGNW5FaUpRTGk3ZWIya3o2TFBWUmE3ZlJZTUwxdTVTYWlGNUk3Sk5vU0IzbFpqN3FKN0VPdnJMZmlBTG5IQXhrby1fSkFzNVRNWWNHQm5LY2w4RmdzZW92cEJlb0dzVHltQVA2cm9GSEZiQXlhTTZnYjJDYTVFT0w3RG1VNFJQbWV0dUtWeUExMDVtdzNQQjRlTWM3ZDBzZUk?oc=5",
+   "date": "Sun, 27 Dec 2026 05:05:08 GMT",
+   "vu_le": "2026-12-27T05:10:51.893271+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "COLGATE-PALMOLIVE (1CL.MI) Q2 FY2026 earnings call transcript - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXh1MG5WdkcwLUFOMTJ0OVEtdG9EM1Y3RnZBbnV6R1BwWHQ0TFUxMVRGcFdLTVBXMHN5Ukw0VlhaSzJlaGd5dnl2OF80SDg4RnFjVkhqeWJqX3N2RWhHeml2NzNxMWVFcldob1h2RWgtWldHOXBvNXg4bWZVWDZRbk1YTTNOUzZCOVRrd3Z1SkM1dw?oc=5",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTmJROV9RUjJHbTVtVm15WEx0VmhxSDYwZHJYNC1oOWE1MktLT1hPVkp1OUlQanUwNVJlcmJEZU5hMFUtZ0NsVzVKc2t1QmNMdU1uQ3ViZGpwNkhFWlNRaHAtci0xWmtCdWd6bGJUUjdOMHBkMlY0RlN2Ym05UXdXNk00TVBJaWloSUtqeEVmeWFyWURJNmdiOVp0QzE5dlhic0NVejBR?oc=5",
    "date": "Sat, 26 Dec 2026 11:26:14 GMT",
    "vu_le": "2026-12-26T13:00:39.808412+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - www.stonex.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzNxYzdHaTVCdUVxcTk2UGZIbThjSk1EYkV5alJ6M0hhMGdValFUOEFEQlhDUERVMFY5QUxvaTFfM1pnUjV1ejUtY2hPTEdLcURxVmZrQ2RUZHlnQlQ3OXotM3ptd25jRXRtY2JhUHJySU1BSE9sTlhpSjAyek41Y2pfcFREZzV6bXBXZ3BYREZpaWZFT1ltVG9EWFozdmo0Y1V6NVJCa1l0V2xwUGs2d0VpWmtjdw?oc=5",
-   "date": "Sat, 26 Dec 2026 05:26:50 GMT",
-   "vu_le": "2026-12-26T12:50:40.250418+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "USD Coin Price (USDC - USD) price chart - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FWk05VDg5QW1NY3VsQmNucE1OVUZPMDJlc1dHRERqVzk1VFhqNkNXOEhaWWdUNk1VcTA2QmpnOUM2ejJmZF9XcWNnLTVoZU83X2ptcGJUTkdvWDFUdWdqS1EzZmphZw?oc=5",
-   "date": "Sat, 26 Dec 2026 08:50:50 GMT",
-   "vu_le": "2026-12-26T12:50:40.250418+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Price Prediction: Options Markets Eye $62,000 by June 2027 - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY1N1bHJEMVR6RG94ZzBlRmRTZnNJSi11SWJQTE8yV3dDaENEaC1Td181MTJHYVpOMGw3NFJGM3kxS2pPalhqcF91QlV6NWVfWHZMakNqbkU4cXdCamRMNGhxVUYwMWtlTHdXM05HbTlGWFE3WTZLWHNZbXNkeFduODFGZjNYTE1lZUdfTmxBZ1RtYkx6ZGNTM3MyMzBjWnNycVJ3aA?oc=5",
-   "date": "Sat, 26 Dec 2026 11:44:36 GMT",
-   "vu_le": "2026-12-26T12:50:40.250418+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian shares are mixed after chip stocks sank on Wall Street - 朝日新聞",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DZDN4QllyNjRZVGJtVHFMUFpOeDJCc1NTVW9IZk1OTmVNTFlOeEgzYldFNWhmWHlKWTJXcVRSOElXSjdIOTgzRE5LMU0wN3lac0MwampUUmVMQzJkUFE?oc=5",
-   "date": "Sat, 26 Dec 2026 11:44:44 GMT",
-   "vu_le": "2026-12-26T12:40:55.603403+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Vietnam's single-exchange shake-up leaves most Hanoi stocks in the second tier - IntelliNews Lambda - IntelliNews",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZjUxbllDaFp5aU81LXdKWE4xZXB0SF9USmNQX0U2R2Jkam5iTG80WDUzOXZHcERUNGprSUdVUXZCX3JTOFVSMmVXNS03RTNYWDVZcC1kQnRSYnRJXzdGQ000QjZnRno2T1VaZ2ZkSUJNOTNnek5DNFg0UU1qMU80eFZjR3ViZ3IwcVM1bFZnOUhOUnR3OHk5R2VEcEp2OTdEdlhfTk9wRHdRbEFOSEtfX255dzVneG9hTTktSk45bzZ2S3c?oc=5",
-   "date": "Sat, 26 Dec 2026 12:28:54 GMT",
-   "vu_le": "2026-12-26T12:40:55.603403+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Ukraine's business lending boom fades as 50% bank tax and war risks point to 2027 slowdown - IntelliNews",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSkR6emZGcWtTT2F4RkZqdklnb2stR3g1NWFRbkJwUlAzV0pVT3NhNkZWZXhzWFlobDJlR0J0YWlDWEdfZV9fanJTekI2WEUwZEVQOFlmR3RJU0JlanVxTE1WODAtTUsyTTB3Nl9QWWpUaDF5SkprZjFpTlB2aHRaOGd2eVJ3OFFoZkVtMkR2MGRzOF9qM3lZbHJjSTZKTnpuM0ZOVUhmV0E2ekV0U0lwb0xTNmt0SEV0?oc=5",
-   "date": "Sat, 26 Dec 2026 12:30:53 GMT",
-   "vu_le": "2026-12-26T12:40:55.603403+00:00"
   }
  ],
  "erreurs": []
