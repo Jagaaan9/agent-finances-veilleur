@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T06:30:43.664853+00:00",
+ "mis_a_jour": "2026-12-27T06:40:38.129977+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46011.11,
+   "prix": 46100.81,
    "devise": "EUR",
-   "jour_pct": -0.16,
-   "mois_pct": -16.61,
-   "volume": 4.47127158,
+   "jour_pct": 0.04,
+   "mois_pct": -16.45,
+   "volume": 4.83115494,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is Lenovo Group (SEHK:992) A Bargain After Its Vectara AI Deal? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeVVlV3dXTm5LektJWVNqVEE1MkRaaGdRcG53aG9IbGgxd084S3Z3ZHpQM0ZPTGw2WW81RGktRFlPdnc5RUd3ZTdXdTJGSXJhTW8xUTRic01vNUNyc0hBei12NU13bGNfUUQ5cHljZ0pETnhleVJiYkN0VWltcjNCaURrU21rWFlfY2xlRFF1bzBObEZIWXNjOVNQdy10TUxUSEF0Y0lobmV0SjBLR3hZNm5nN3N0T2hueHRZY2Q0SjZyazZtVF9uVtIBzgFBVV95cUxNQVZsRHRpWTd5OGVGTHFINEo5d2VlWWh5WF9lMDVFTFF4TXMzTl9kempuUnl6dTA1bUlqUy0tZXh0S2t2aTJraHU5WDNHUHdHX1JZMVdqN2pVeVBUeENEUmRqTTlZcnJSSm1FVE1mQ2RWWmVKNTJiX2o4Vm9RNGFlWnBnaDlRV1BjV1F4TTh2dlhVSi1WM0tramc0bDgwUW1rbDVvWWczeWJyeHM2aXZ1NHBPOWsyTV9DLW5Hb0FYM2N2OEg2ZDBJcmNuSHdQQQ?oc=5",
+   "date": "Sun, 27 Dec 2026 06:09:13 GMT",
+   "vu_le": "2026-12-27T06:40:38.129977+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc084bFRBWmptd04wNjdjZHp6RFNWZ19IUENEUGt2cDhfaWNpVkhzQW9fMHBhaTFuSnkxR0M1eVVUOUVoM3RvSkhOYUd2ZGp3cTl6NnBDRG1HanhqVnA2VG1ncDEtR01oZkZ4a3RwVXRnaFlQNDVJVS1SYnFhWVFlZDE1dU42VnFBTmx3Nk5xdVA5N2M2?oc=5",
+   "date": "Sun, 27 Dec 2026 04:12:00 GMT",
+   "vu_le": "2026-12-27T06:40:38.129977+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 27, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTG5lZ01zZUozeVF5S2lvX3BfUjlrVE1TT1dIdm5LMHR6MjR6UzgwOHB0UzFuMGl6QkZIU3kyMzJpY1FDcUo0dERLQVFMRU9nS3RJbThmd2tGNVlEUzlYYk92eE1XMkdpRUFnTjk2WmpVeC1UTVI4TENFMlB4S1p0WXdXMnZLaHphWHNKN0dmOVNTbFF5cVJLSl9OdTYyY1FCbkktcFNjOVpLMnNycFdF?oc=5",
+   "date": "Sun, 27 Dec 2026 06:03:14 GMT",
+   "vu_le": "2026-12-27T06:40:38.129977+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Hackers exploit Coinbase platform bug to steal 'small amount' of corporate cash, exchange says - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdFdsblVsbXBVenpEVEZVbDhaN2FTODJSUUZKUlRmOXo4eW1RQngzTl8tNHF1XzZZQUN4Z3lyeHNOUXdpLVZILURjQ3RRcWE1OUxlSEVmWm5NRFhUTFFrNmlhcmNCeTVGYmZiYXBXbElOczUzMk81bklDUTVIVGk1cUxCVzJMSldqX0VXd1pQakEyRWhvSnBxS2o1N0ktRDVOa2VYcg?oc=5",
+   "date": "Sun, 27 Dec 2026 04:15:00 GMT",
+   "vu_le": "2026-12-27T06:40:38.129977+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Chinese firms block Anthropic from using their work amid global outcry over book destruction, AI ‘double standard’ - Global Times",
    "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjRU1Wd0JFdGVOWnZidlNwNk9MVm5ZdG9ZMHBmRWI5Q1lOZnZyOXUxbjhIb2prRUNGUG9Cb2NhdlgzNklOaUJ4VVpLYXU3djFTTERQaTlFeGluVlA4d3NkYVNn?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXdhV0FROVdVQjBGTFo4VTdOTVpSalRVaFhXOGlKcm04MWc0OGtmekc4TnN4dUFmZEQ4VzhXeW55dktoS0ZaeU1EVGh1ZGgzQ2xITEZMZDcxNmo4cEdxdl9lNW9EZEdvLUctVzhRMTBPZHprQXROZTNhOVBvRlhKcTU2VzFaVVZtRU9ZM19McFFIY1ZwNUlyRDhFWVdPUjlpalh1Z2JLQ3Zfand0OElCNlhXdUFScTlsRExRUTVqY2dzZXhi?oc=5",
    "date": "Sat, 26 Dec 2026 13:52:00 GMT",
    "vu_le": "2026-12-26T14:00:55.246424+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin’s Recovery Toward $50,000 Lacks Spot Demand as Futures Positions Grow - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMUNYYUJ4VTg2bkNRMlFiLXE4Tlh2LVU1OXRoaUVvbWQxMFctVTQyZzhPY0Q2UE5SeWtmZ1EtZlJVYTRpbzlhaS1DMFkwRTBDM1BaSUs0RWQ3MGxPN1BCd3YyNTU2cTJsSnFHYWt2NEphNFJnUXE4SnhtRUh0VV9wekd6b1dZNS0wSXBqMTRWRHF3NVRKLXpNVFFpMWVSelN5aE1Z?oc=5",
-   "date": "Sat, 26 Dec 2026 13:05:22 GMT",
-   "vu_le": "2026-12-26T14:00:55.246424+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNTNrU1FkUE5OTVR4YWtBZmQtdEsyb1EzUzhPXzZQckZVWTM4NnBLUGtTT1hxVlhHdVNub0FTVU5oRE81dFJtNTVXLVFxZUQyX0ZNSkpCNnNzSjlvNUtISmkxZVlCMWQ3UVQ5VGhYNjZTRnQ1Mjk3YnhFWlV4akdQUHdmZDk4dC1ZMlkyUEhIRFJGbXdkVS1fN1A4OTIyNjROaVpnMmZta0ZROUdTc1hseXpkdlFWOGtzZmJ6XzdZZTdHVWpFV0JVNFlqUEh2SDB2VnFNYmYzMkJTUWpnaG1wSlFFdTNLcjlGX3NSM3Z1TElVZG9sQm1Xc0M0VE9SREduQTdrN2NTZDJic253WTNpVTVB?oc=5",
-   "date": "Sat, 26 Dec 2026 13:33:50 GMT",
-   "vu_le": "2026-12-26T13:50:37.873930+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Xphor nearly triples in Shanghai debut as China's other chip stocks sink - Startup Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRTY5S3FNd2F3c0RzWTJIeGM0WHhESHgzcTJNTVVKY1Z1RWwwT3VBTG9BMFNtb2JYMFUzWGt6UVgzZjB6ZUppZ0VadW1UdjBEX2daeloyX3BRbFlQd3FZVzlyR2gtVkVxSkxGbjdwdmNNcHhGVDJPM19fS2c2alZyMHN0bVVjZ1pIRzJOdFUxM0lHdmZ1cDlvZ3pzV2MtRWhV?oc=5",
-   "date": "Sat, 26 Dec 2026 13:40:51 GMT",
-   "vu_le": "2026-12-26T13:50:37.873930+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Beijing Warns Of Supply Chain Disruption As US Targets China’s AI Chip Access - Forbes Middle East",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlVUWDVhV2RVMHRQYWVzYmdQWnNTc1JxQXBVU0NEX0JxTG5rLTNzLWsyU2oxcTBaazhDVEVUV29pdDZ6eTR2RjVwT2FlclpndEs3RkVJcHdtYkdtQlh0OUpBX1g3TVh5YUZQNVRYZ1Z3aTVzRGVkcUlpNkFxWWV4cW5iYVRybk1EZTVjWEpzUzgxRzUtUUtpMTNBZGJPQXhiQThRT01ZaUZLUWxpR0FmUkotVzFfUjdOakhtOThRZzQ0Zw?oc=5",
-   "date": "Sat, 26 Dec 2026 12:52:28 GMT",
-   "vu_le": "2026-12-26T13:50:37.873930+00:00"
   }
  ],
  "erreurs": []
