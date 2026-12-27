@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T20:00:38.699612+00:00",
+ "mis_a_jour": "2026-12-27T20:02:40.204389+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46822.95,
+   "prix": 46775.7,
    "devise": "EUR",
-   "jour_pct": 1.6,
-   "mois_pct": -15.14,
-   "volume": 70.98473962,
+   "jour_pct": 1.5,
+   "mois_pct": -15.23,
+   "volume": 71.2401007,
    "volume_relatif": 0.44,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "AMD Stock $481: Even the Lowest Analyst Target Is Higher - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTXVyM1pxR2hBYUNfUktVTmRudjdLM3FrLTl0N0Ryc09JUm1VWHNuWHFiWlFlM2FBbTExTlRLNFR0ZVk5SE5sWVhMeVVCUmpVX0dQeW14Ql96dnRLTzBrZWdXY1ZibVZmd2RXYktNOWd1NzFxQkNicGtGZHZxNVRyQWJkUWkxaVlWX081LXFrd0lRc0U4ZExEVG02Y3BvaUE?oc=5",
+   "date": "Sun, 27 Dec 2026 19:33:34 GMT",
+   "vu_le": "2026-12-27T20:02:40.204389+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Sandisk Q4 FY2026 Earnings Preview: $8B Revenue, 80% Margins, and a Raised Bar - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNWxvMVg5Qkhla0hrXzBUN0FTemVGTUtic0ZrLVBWRlZNLXBWQkV4NThNLVp0N0trTVVLeHBrYWhHbm5pS0FjRGlFTmIta1pZZUk2SDlCNHBMSEZOa1NZT2M2T25mTGxnRXNfQ0E3QjQ2cWpRR1RIc253SnptTmJfb1hrZGdwME5IcmVfMnhIcWZTa0JwRnU0aWlXa2pwdE5ZaXpSR0k1LUV4ckFaNlc4T2Rodw?oc=5",
+   "date": "Sat, 26 Dec 2026 21:12:51 GMT",
+   "vu_le": "2026-12-27T20:02:40.204389+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "L’accord de 120,5 milliards de dollars qui lie SpaceX et Anthropic, et ce qu’il pourrait signifier pour les deux actions d’ici à la fin de 2027 - WEEX",
    "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNdUstXzZ0N3M1b2hLWmFTV0E1RWRNcTJhLXhPbFZfdGVyVHRyZ2VNcGF1eGNYbWxpak9lMGhsb2RRT2FROHFoY2lMMW9SWExfOWdnTGUwZ0VxQUo1SVVOS2RRSDlUMzZZeDBFZ2pCVTdLeXFsODlRVWJ5Smxsc1NZb1JqVHlMdy1pNmV2blR1ZWdyanNXY2hOM3dGUXcxUmZxY29QRnNldWRwaWdxemIxMnpxckJaaS12bFM1LVE5TEV4REF1d1NTaWdIQ24zc1ZHdTljdlNnUHh0UUhwenZXQzZOVlpDbzNvLUxLZnJid01XaDhOcXFzUXI5NA?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "SpaceX CFO Questions Anthropic’s Data Center Ambitions Ahead Of IPO – Says There’s No ‘Magic Wand’ For Compute - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ0s5V0N1dS1qR2hOV0NpZXlzaFUwTFRGYjAyQ1ZVaEw5em1ELU1Ud0hnWWJ1VG94M2RJOUNiblFhbXZJREhUZ1JHcDNnTjFOU2JnNUVqN1Iwajczd21Kd1o4OThoM1pNaUFvVnVtbUtLWVNRTTdTdGpKUTZ2NmNUbmhQSVNlZWhiOHBhYTdLelV5WktsMEtWN3U1dFNPQVVPMlZ5VElfZ2k4YVBQZnNuTnM3Yl8xeTRFSWVhOXBmZmliSGRVQ1JhRWtNZEtsSnBROVpPNGh3?oc=5",
    "date": "Sat, 26 Dec 2026 15:00:45 GMT",
-   "vu_le": "2026-12-27T05:10:51.893271+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Shakespeare’s Juliet meets Chinese heroine Zhu Yingtai in explorative play - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZm9DVy1UOGVXSnBqSHZhMWJPZ0JNRVpENHlYUXVlOXZab3UyNUhfckVSSWJVQzhEeVljUzlqbXA1VnFvTlpaX05tSzVvN1BITHZEM1BnQTJSbWVMaFdKOVVPMkVGcXB4WF9TbmowMGk5MUxYby03aG9Cb2JTNldBdmVBbjV0Nm5GcEhzZ3J4aGFxUmsyU3ZJS1JpNWxjYVpkM1RsM0JTYlMtbDF4SVU2R1ZuMEpVekRWWmtLN1BLZ9IBvwFBVV95cUxPNHRqaG9HekRjcExfbVM0QmlBNjFwMndKMGFOZTV4OXhaVXhNOFd2TnZNMm5CUnNwOVBBQV9XSlRIelRSbTByejJUZkRySDVCNlRCa2ZLeFg0OHpCeUQ2VVl5M0hHcnlsV3dnWE1jd3AtbHhTUldlWjBLa3MyUHQxeU95dFhQSENvbDNuVWF1cURBWEVqZjR6NnJVa2hWNGt4b3ZacmFnem14Mm85TGdYZzFoSk01Zk0zZlRRUHNiTQ?oc=5",
-   "date": "Sun, 27 Dec 2026 04:15:09 GMT",
-   "vu_le": "2026-12-27T05:10:51.893271+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump’s latest crackdown is a body blow to China’s AI campaign - AFR",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR1h2cFhyaHE1TTh3T2FFYmc3eEkyQV9BRHdOeFZFNVRfVEdnVHg3OGc2QzhOa1NOcWlTTWtySkI3dE5sYkt1V2VHRWRyR3g3c1pEei1MbWlybzVRUm54ZFpRVnBpTDNVMnB5UzlJWFF0R1pYZnRNeS11YlhXOS1oRjZyZXhPaTJvT21vVWVkbGhUOHdCQ1BCZmJuQVVkTTh1STJ5Ung4U250ampqOEE?oc=5",
-   "date": "Sun, 27 Dec 2026 05:00:00 GMT",
    "vu_le": "2026-12-27T05:10:51.893271+00:00"
   }
  ],
