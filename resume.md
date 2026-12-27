@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46500.88 EUR, jour 0.9 %, mois -15.73 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46519.1 EUR, jour 0.94 %, mois -15.69 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns - Yahoo Finance Singapore
+- [Anthropic] Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy? - TIKR.com
+- [Intelligence artificielle] Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs - Tom's Hardware
+- [Intelligence artificielle] Should You Buy Nvidia Stock Right Now? - The Globe and Mail
+- [Intelligence artificielle] Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - The Globe and Mail
 - [Résultats d'entreprises] “Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - The Globe and Mail
 - [Petites valeurs en croissance] Canadian Pacific Kansas City Stock And 2 Trade Corridor Plays To Watch - Simply Wall St
 - [Pays émergents] Vanguard Emerging Markets Select Stock Fund's Delta Electronics Inc(TPE:2308) Holding History - GuruFocus
@@ -450,11 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Cours de l’or aujourd’hui 3639 $ : quatre séances restantes dans une année en baisse - FinanceFeeds
 - [Intelligence artificielle] Trump agrees to sign strict bill against AI chip smuggling to China despite Beijing’s threats - UkrMedia News
 - [Crypto] COIN Stock To Face First Trading Test Since Christmas Exploit — Investigator Says Funds Linked To Attack Frozen On Bybit - Yahoo Finance
-- [Résultats d'entreprises] What Archer Daniels Midland Stock's 2026 EPS Outlook Means For Shareholders - Yahoo Finance
-- [Pays émergents] Daily Voice: This CEO sees rare opportunity in banking stocks, names top bets for 2027 - Moneycontrol.com
-- [Chine et Asie] Three Big Questions for the Cross-Year Week: Fed Minutes, China PMI, and Trump's Chip Bill Signing Deadline - BigGo Finance
-- [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - Nasdaq
-- [Chine et Asie] Nvidia’s $115.8B Quarter Meets Export-Control Scrutiny - shattered.io
-- [Intelligence artificielle] Jalisco Chip Cluster Pushes Mexico Server Exports Past Cars - AI Weekly
-- [Intelligence artificielle] SK hynix begins HBM4E mass production - Korea JoongAng Daily
-- [Petites valeurs en croissance] Capital One Fi
+- [Résultats d'entreprises] What Archer Daniels Mid

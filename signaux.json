@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T14:20:41.183049+00:00",
+ "mis_a_jour": "2026-12-27T14:30:39.775031+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46500.88,
+   "prix": 46519.1,
    "devise": "EUR",
-   "jour_pct": 0.9,
-   "mois_pct": -15.73,
-   "volume": 40.98956686,
+   "jour_pct": 0.94,
+   "mois_pct": -15.69,
+   "volume": 41.79428803,
    "volume_relatif": 0.26,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmUtZkJsMzhUaVpPTVdKT1FXU0NGOVhuRVd4U2NFRUhBU0w1STEzQ1BQd3dkMVJWTnppNEt6d0x6TlJOdmZmTmRZR2MtMlZFMm1ZSVBoM0tWQ1JzbkZsd2tvQ0h6dVZqMGVkMzVxOUM1TnBzRE13WFY4a1BhNE83SkRZUUJrc3V5c0E?oc=5",
+   "date": "Sun, 27 Dec 2026 13:59:40 GMT",
+   "vu_le": "2026-12-27T14:30:39.775031+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSXJVWTc4VmoxME5jcG9hSVRTajMtR2J6ZjlqYTV5VjVGT1BEaExkc3lOS0piNXlQdGRlMEtIYUY5ZThXRW45VFpzb3piZFlPVVpEd3BnSGVDR0VmUlhIX3FKNGZpbWI4eHd0bEpGNVJYbjFsYlNyaWRaeGdBYWxHNzItLXBiUExXSHhPWlRjWTVCRGlXRVgzN1RDci12SFl0ZDFqbkM4bGlzV1Axc19DNks1NnliYkNfLVV4d19lejNCZw?oc=5",
+   "date": "Sun, 27 Dec 2026 12:23:10 GMT",
+   "vu_le": "2026-12-27T14:30:39.775031+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs - Tom's Hardware",
+   "lien": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNMm5KRHdNUUJRRFc4N3ZUSnVOLTgtczd6Z3dHYklFVUptYy14WTFfVW5sc3dNNzRzZEI1RlBiYlRTWUgxa041VklaZDhjY2pGTVhCNTBfSm5zQ0FhM01KZDcyM25UWWtGYkdkaHp3NU9ES3o1MFl0MkxSTWV2dExlX2E4ODJFUzM5eEZQU3otVTVHWXRxTkdPalpxN3dLMFJtTVJWeG5ObjctV1ExeUp4WlNzdUxvVERPSDhtWmRoeDJ5c29tLS1NZkV6bFZQMjY1M1hMcXl0b3V5LXp6ZExleWdWdHN5cXhQUThTRGk5QmdrdWZmTXJPMFlfR0pKc3EtWWxsR2ZLVWlmTjZEVThyVUphNEZodTJIcEFRUEFnS0xoVV96ckJEZUVKTVBnek1zamJ2TEZkdU5kZTRMQUNjcTQwVkw3UnVRdnExc3lEVUx4UENGenBMN1piWTVZdUF0NVh3?oc=5",
+   "date": "Sun, 27 Dec 2026 12:40:00 GMT",
+   "vu_le": "2026-12-27T14:30:39.775031+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Should You Buy Nvidia Stock Right Now? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOemNOZW9QQ3djOU04ZHJBMEwyMnJ5RnNxdl9Mdjl1bFNOYUUya1AzdFotdGxrelBkZGlJS01pZk9uSnExeS1fTHFkRWdOckVnSkhBamZ5X3RRdHpGNHJ0UE9pYV9GWlNOT3RNcjdQbjR0bkp0ZjBqS0ZmazBSSXg1UGstYWhwYUFMYWpiR1dMTC1rRHAtN25ab2lfVkU1V0ZhMDQybDBJbXhRc0xOVlNJZW1TR2VDY0phTXEteWNxZ3FFZw?oc=5",
+   "date": "Sun, 27 Dec 2026 11:47:51 GMT",
+   "vu_le": "2026-12-27T14:30:39.775031+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNbnRMNHE4LUFiVjFtMTZVOEFhRzVXcG9nN1dWenBLN2dCbDU2dFpGQXdmZXc2MktTSTNHaGRCTUVFR01uelZwNmJFbzVSa1NkNURVSVpiNm1meFJPbGN4dkFOUVgzS25vdUFFakl1NXZ2VnJYNVNmVEV5Tk9FNUViOWdpNWZoUm9pTlZpSGhFcjhuVW1qbXVtcmRDekk3cDJ5UVFlbnJhaXZIQUpBOVRGQlFLTXlEZlpKVEJ2RFBITzBnRm5lV1dDTzBvUDY1eWtBRDZlVkJXWGtLSWFnbEIyNmRJOUtEZ2xJSlFudlhjY3JVYVl0Y3p3THdYRmR2dnlwUXV5ZlJB?oc=5",
+   "date": "Sun, 27 Dec 2026 11:03:46 GMT",
+   "vu_le": "2026-12-27T14:30:39.775031+00:00"
+  },
+  {
    "sujet": "Résultats d'entreprises",
    "titre": "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOT1p2OUo0RHFkOEJyWFVtVU9xcDlRQ1pUZEszdmtFazVtbjVkUV8wT19XUFZTaWxTVGJfMmFzSUw3NTRVanVXMllHc2FLSmk4NDBxY3lza0pDbmY3VVJ2RzF2STNvZkhtY0ZLWnFIYmNYRlJjdGJFd3lSTGRnRHBaOVdUSHUzR2ZXMjAtNmZZNVhkTjA5cnNUM2tPUU10dDRrV0Jpc093UE5sUi02UkpXLUxoSG1keHEtNkMwaTRncGdqc0RqdUkzNk1uLXZTb201VFZLUmdOd1FvTUdkV2pZNU5RRTN5MTNCelMyZGFRdkIwcmxMejd4dEZMOA?oc=5",
@@ -6390,44 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEtzVlhtaEx1M3d5U0daNnpDMEI5T0ZGRndtUzdXWS1Mcm1nZ3ozMGNSTTZRc3E0SGZKTjMtbHFQcDZuT3M2clFQMHlPakhFQ2ZDaWxtV3BNZTZyVGZvajZjcU0zRmIzSnFSU0lXMU9uRXlsUEpQbTRlOVlYWE5IbGFqa1JrNDJwc1R5Tw?oc=5",
    "date": "Sat, 26 Dec 2026 15:23:42 GMT",
    "vu_le": "2026-12-26T21:50:40.014508+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 26, 2026 at 8am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0xkQkFFMG0wMWhSWGZNUm1vd2hUTnpUVTd4aUFHZnVUaGJFenhSZ3A2NHNJeGlhbGJvV0hEcVkxbWc0MFpRa1lTeks0bnB0TlRyV243VXBBSC1MUXpnZkl0NHZZb2tBTFhzYzNrVHB1YkJqbDlLblNocDNWNDJUT2JxLTBwckpNVUE3eUJOa0QzZ1Z5Qml6b3BRcjhJQmN6QlE5NXZXN1FwZ2IycG1z?oc=5",
-   "date": "Sat, 26 Dec 2026 12:09:30 GMT",
-   "vu_le": "2026-12-26T21:50:40.014508+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Why Energy Fuels Stock Rocketed 14.2% Higher This Week - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcXNIQmxjSjJJRmxWZUl0TlRvb3Q1ZkxXNE5SRm84TVpDSmhTX0hwSXBDaVRMVHBDLUNGaHNnQXdqR1ZRdTlmM1JPUGdYbVU3OHBPb2pkNHRjbGFVbVhHLTdpdjJJQ0tCRVhXeTRUQWlDcVNPYzVucnMxTFlIa0N6YjJ2ZkdNMUJKdDh5Ui1fU1daWXMyemFjMVhOUEs?oc=5",
-   "date": "Sat, 26 Dec 2026 21:05:24 GMT",
-   "vu_le": "2026-12-26T21:40:39.521610+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXlWUnRwMHhIeXhGbGpVT2JDZ3dueVJEcTZ2TEV6emlKejYweVlOdDMzd2xhanFMZ2w0SEJBYWxmWU5haE9ZWnJyWWo1MGJiUjdUWGpOX2lDaWU0RnVZUk5fbEtuS0MtdmVJa0k2ZE9GOXQxRU9iZDBYOW12MlpfODBjTzNBWl9UYnNCZ3cxOGxhanpUY3VfZ2pPZmZkUVlGRXZmRXlkTXVDamZXUmY5a3BsQ2hMVjRfQXJ3eFBDbzQ4Vkk?oc=5",
-   "date": "Sat, 26 Dec 2026 21:33:00 GMT",
-   "vu_le": "2026-12-26T21:40:39.521610+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LLTRHc3pIZWN6QzJNb19udzAwVjl3SC1LWUlSNVJMc2V0QktzN3lSMzc3aDRrRDdzZE8xdUgwZ1VmOEdxMDcxQ3hRRUVMaFVXYVB0dXVDWlZTa1NTUFBxeWJSZWx3V0FWRkotMlhXRk54S0tNcmxOb3dfWQ?oc=5",
-   "date": "Sat, 26 Dec 2026 19:02:09 GMT",
-   "vu_le": "2026-12-26T21:40:39.521610+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPY25QN0pSMlIzMDlkYzJ6Q0IzMXpvcmJpRjBuaGdjMk9mdEVabi14RXJMUm4wMkFmU2RnVFJ0NkNJaXBabDVxUEhJN1lsNGtUczltNUlrVVJPejJxMEtEdWRVRmFNczJiaG13TjdiSzE0VHI0Mkp5cHYxZU14dzVRc1ZVUUhZdS1zeThxd3RMUExvejRCNV92TlhFc2RJZDVPbkpNVHRaQzFkLXVpelBWRm9sLXdpWUZXdVBpUDB3SElBMFA1ZW1xZWZlOF9TdkI2RXc0ZkYtQTIycFA2VEhGQ0pCOEhHVkNpbVdHd2RqN0VLNENoVUx2dXRSTUpJNkk1YWt2RlcxQWVXOWVFTlVSRA?oc=5",
-   "date": "Fri, 25 Dec 2026 21:42:02 GMT",
-   "vu_le": "2026-12-26T21:30:39.854495+00:00"
   }
  ],
- "erreurs": [
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
