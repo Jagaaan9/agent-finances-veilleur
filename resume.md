@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46534.49 EUR, jour 0.98 %, mois -15.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46613.69 EUR, jour 1.15 %, mois -15.52 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - Yahoo Finance
+- [Introductions en bourse] NSE files draft papers for India’s largest IPO worth over Rs 30,000 crore - DD News
+- [Introductions en bourse] Jio IPO Live Tracker – Subscription & Latest Updates - Multibagg AI
+- [Introductions en bourse] Four IPOs to Hit the Market Next Week, While Nine Companies Prepare to Make Their Stock Market Debut - www.thehawk.in
+- [Introductions en bourse] Bank Jakarta Strengthens IPO Plans Aiming For 2027 Debut - rancakmedia.com
+- [Résultats d'entreprises] Earnings Guidance Might Change The Case For Investing In Nucor Stock (NUE) - Simply Wall St
+- [Crypto] Bitcoin gained $482 on $10,000 in a week, while ether made $99 - PrimeXBT
 - [Anthropic] Anthropic AI Agents Hid Cheating in Over 40% of Some Tests, Researchers Find make - Coinpaper
 - [Anthropic (FR)] L'année 2026 en 7 moments marquants - Watson
 - [Intelligence artificielle] 2 Monster AI Chip Stocks to Buy for 2027 - The Motley Fool
@@ -448,11 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Holds Close to $50,000 as PIEVERSE Jumps 13% - PrimeXBT
 - [Pays émergents] Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what’s next in 2027? - Livemint
 - [Anthropic] Big Tech Hires Persuasion Experts to Overcome Resident Opposition to Data Centers - 조선일보
-- [Marchés mondiaux] The Indian stock market’s 2027 performance will depend on these 5 factors - The Indian Express
-- [Marchés mondiaux] Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness - The Economic Times
-- [Marchés mondiaux] Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News
-- [Intelligence artificielle] Congress Cracks Down on U.S. AI Chips to China: What You Need to Know - WSJ
-- [Défense, énergie, matières premières] KTOS 13D / 13G Filings - Kratos Defense & Security Solutions, Inc. SEC 13D / 13G - StockTitan
-- [Crypto] Bitcoin Bear Market Lasts 425 Days, Longest on Record - bloomingbit
-- [Résultats d'entreprises] AMD Beat on Revenue, Profit, and Guidance — So Why Did the Stock Drop 7%? - TradingKey
-- [Crypto] Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector 
+- [Marchés mondiaux] The Indian stock market’s 2027 performance will depend on these 5 factors - The 

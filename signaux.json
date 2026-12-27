@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T15:10:37.670856+00:00",
+ "mis_a_jour": "2026-12-27T15:20:40.817212+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46534.49,
+   "prix": 46613.69,
    "devise": "EUR",
-   "jour_pct": 0.98,
-   "mois_pct": -15.67,
-   "volume": 42.85366221,
+   "jour_pct": 1.15,
+   "mois_pct": -15.52,
+   "volume": 43.08406805,
    "volume_relatif": 0.27,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,55 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb0otNEFYZnZvWnRlVVFycjFIX203UDFpeU5ma1U3VjZkNGVIWXhYRHNrS080UjFmT3duLVBrdzdpOGg4N0kwRWJ1cTZZbzYxUG5uakY2Z1BrRFV1YkttVTI4YmI1MWdVZGdFeTlPSDM3UHV5R2EtZWFER0l0Nk5KWEczMFFtWFNoOFQxblhmSUgwM0YwWmxja3g2bGV3OC1BbTdrUnVfUlZRQ0R2SkE?oc=5",
+   "date": "Sun, 27 Dec 2026 00:05:00 GMT",
+   "vu_le": "2026-12-27T15:20:40.817212+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "NSE files draft papers for India’s largest IPO worth over Rs 30,000 crore - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRGdXQVBQcHZMd010bEJVWUpQdlB2VXJ4MVFaSWU5a2VGNmZycDRxQ1ZVNTBpU2NBLWt5MHhyR2JxWkc4cEtmazJoYjJja1dWYldfWXFrZjVaR3FqQ0VsajRHbnp2UGhQSUhETW9HbDZJX2NZTVRielJZWXZLZmJoRUJBOHlJa2k1YWJ1WGZQY3M2aGs0bVdMb2VFajNDUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 19:20:23 GMT",
+   "vu_le": "2026-12-27T15:20:40.817212+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Jio IPO Live Tracker – Subscription & Latest Updates - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wUGJHUTdGMmpRZFZQSU5xaGE0Y0NKZUlicU9tQXFJMm5ENWVPYmpIQkFUSTVWMTJ0enoyTWdCU0lOMXlSMmxFOEFTUk5ycEd3Y1plOFA0WXg5c2xIdXRtbk9ucjBNNk9Oc1Q1WVBR?oc=5",
+   "date": "Sun, 27 Dec 2026 02:09:01 GMT",
+   "vu_le": "2026-12-27T15:20:40.817212+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Four IPOs to Hit the Market Next Week, While Nine Companies Prepare to Make Their Stock Market Debut - www.thehawk.in",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOWhuai1pYzdDdUN1a2JlaFFzWGdza2FnWUtJalpoZjF1NGNEallqTFQ4Y0lSYi1nWlhjLWxHNG1OcHhpbDZzV2RMNHhyeF9ZTzZ2X1NHRDMyTDdyQlZ6Rm0tYXdwS0MtRDNYRF9sT0U0SWhDckRzTmxLaWJkdEowc3JidzllZWswSmR2enNjUnFsakJjVEo0RG1JdHhreVVaOVJ2OFFIZWUwLUNOTnAwU3ROWEpJcjEyTlpxUVR4N0NLNmNscjFDV25lWFBxSS1XTC1DYW0yWnJhbXZjT2ZmQzBwLXJZZ3JlN1VR?oc=5",
+   "date": "Sun, 27 Dec 2026 13:36:07 GMT",
+   "vu_le": "2026-12-27T15:20:40.817212+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Bank Jakarta Strengthens IPO Plans Aiming For 2027 Debut - rancakmedia.com",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0F5Vy05R2ZhaXNxQnF4SDhPcW0zbkVNaktnRzNJNURqdThOYnpTbl9aRy1SdjdDeHpfamxVS2NQeHhYV0VmbWxVZ0NXdFk3Y2V1V1Y3cllOMThKNXRNV0hma2dmcmpEd0J4RXgwYVhnbV9hT29PTlRlRzcybkJGVnUzVFdVbkNWOVoyLWlmMHZDZTNqazVScl93WlBFU3phMUE?oc=5",
+   "date": "Sun, 27 Dec 2026 12:49:48 GMT",
+   "vu_le": "2026-12-27T15:20:40.817212+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Earnings Guidance Might Change The Case For Investing In Nucor Stock (NUE) - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUWt2Tklrd1dDczJodlpfcElKdXRoWE5mNG9mbGVuSzFhS2pqNEgwOXRrY1Bod3lzTWFtVExJd1JzMXpUUjZoQWo5ODVMek96Qmw2SU00ZmZxbHA2YXJiTmtOQ1dqX1VuTjdNcGxESmUxVGt2RFdfTGt1WHhSNTVZN003VWJSWkxseHNOZndiSExCb1JwZS1OMGRmaklpejBvUkRhVS1tU2s3NnVBdkNPc185TnlfcXVnZGgwdVo5MNIBxAFBVV95cUxQYjlKdm9PWk51dnhqWUtxaURKS3Q5cnV6aTFFM0ZwTXJnbXlwY2tiWmRyS3VhcUtJQnQ4UThTcVdaMnNCY1RFdU5UMkJIdVVWZzFnMThEVWd1WXJYa2I0bS1RS2FsV1FLMXR6RUZ1d2NIUE5URTNjVDVBbWZFMjFfdmpVSXAwbFgwLTB6NlJMY1BtWVJIa1owV1pNQlVDM3pPUlhiSW4wWmhzcFZ6TFRlaGNnRHVEaFFzU0lINUJVRV9UdVQ4?oc=5",
+   "date": "Sun, 27 Dec 2026 15:10:03 GMT",
+   "vu_le": "2026-12-27T15:20:40.817212+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin gained $482 on $10,000 in a week, while ether made $99 - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMHJkVFBOajRzeWp5NU1aTHMxQlNKMzIxZklZYkd6ZXAwTi1xLUJ5eTYycDdjekNSRlFCUEY3UjN0ZlVMN201WVZpazRiOFFhcmFHanRPcG5UcjRYMDJKTHNWemRzd2EwaWJybFFnc3hTM0FfM3hjeEZ2WlNPRmxTeWJHVk53REhFaTY5Rw?oc=5",
+   "date": "Sun, 27 Dec 2026 15:02:10 GMT",
+   "vu_le": "2026-12-27T15:20:40.817212+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic AI Agents Hid Cheating in Over 40% of Some Tests, Researchers Find make - Coinpaper",
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSzd5ekEyekVSWmxuUXZpVW5FOWZHTFJPbjE0QkY0dnFBRkR1X2U3MEdlMlpjVXpFZjhoTHJjZnJaWlhxM2hQQTJsMlhLOVA5R3JFNG9DSmt0YUpNWGZ6V1phMm9wdzlxUElFYjV5ZU1KZUM2cVFld1hOakJ3cE5iWE9EeDBsZUFXTUtrdnlaOHlSNnRCQTNDVWNxZG96THJJQXVwR3ZrNzBsWUU?oc=5",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVFR6cHRfWGIycEZEVmtrNEFBSjJJR3ZySHRrdnl6ZTUwZTJSUERsZmhZWkZZSmJDNGlOdEE2OEFfV2QwSUROY0RYYWdpT21nQlp3T3VvVmdlUjVBVnlxLXpzRTNTeExQNlFReExUcC11TWp4ZmZ2NWh3Z0lxaFp4X19DWnNVQnhNUmdlVU40NjNrdGRpQzVjTjJTNzZkWlB2QnRtMVc5OE9vMks0Nk0xdnRaQUM?oc=5",
    "date": "Sat, 26 Dec 2026 19:11:09 GMT",
    "vu_le": "2026-12-26T22:20:40.038780+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Faces Rising Risks From Debt and Inflation in 2027 - BeritaJejaring.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WeW55MUpudDRpOU1CY3J1LVdaZ3lkS0xFcmd4bW01ck1FUVRFU1prcTFPX0g4MmtOc2NTNGllX3YyUkZvZlhQSzMwRklXVVBqbDAzVVVSV0F6SVVZc082NlA5aHNWU2kxMXU2ano4OW9SUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 20:47:00 GMT",
-   "vu_le": "2026-12-26T22:20:40.038780+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "M&G Extends Rally to Six Sessions, but Thin Volume Limits Conviction - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVVk4MkZWUHpGeGFVd08yRGZMNkd1cGJUc1FnR2hwVW1aY1NlME83ZnItRnBvUmc0MEMyQS1IUnp1RkFvT0M2OVN5bmtaaTNvb2ZKUjRTbmpCdGhvZ2NuZWk3TGFkdzFyNExxVGpZVk96U3pLYVcyTEdIRnZZRnBnaUtOT0NIcVU3REFXbkM3ZG5BWkdLQlJpMlhQVl9fSkNLZVZLUTk2ZXg?oc=5",
-   "date": "Sat, 26 Dec 2026 20:06:42 GMT",
-   "vu_le": "2026-12-26T22:20:40.038780+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Livret A, LEP, compte à terme : hausse attendue des taux en 2027 - Dosya Haber",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV3BqbThpZUpQN0t3Z29DWXljdXRzU3lBMFdrWDljal85RWRDMC0zYU1qVjV2OFItTUJILVlKTEpMWjFfTlFKVkJNeUFfZ1AxQ3p5UGt1RmhiTkM3b2NtSC1RQVVraFM2aXEtTi1oVFBaZDBtU3FXeDJLT1JZR0dkQmhQZ2tUczJ6MEtwMzZ0b3BnbWZpR2VKMGNNZmVacGxMN2t2a053?oc=5",
-   "date": "Sat, 26 Dec 2026 19:16:00 GMT",
-   "vu_le": "2026-12-26T22:20:40.038780+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Figure Technology Solutions (FIGR) Stock Looks Fully Valued on Current Earnings - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWTNIeGxzVW00UVhqVXg4VHdpcEhXRnA4cm5uNkxtMEo4MFduVExrOE9FRGVNWms0bmxfVUswVm1HdW9jczhfN0pCRk5JbHJFSnRXR1AxYTVpTUNOakFZTy1YelVsazVyTjhTNzZyMFAzQmtVUHRjREMzdmFkZUxuTVhJX2JSdGpnaC1ZT2ktQmdfRm1pTlJMdi0xTC1CU3lGSU9ldGRpUkFOQUE5bXJWdHU0MjB0eGZQMndKX25Kb2ZsODBEWFY1UEZwM1BJRVl2YUp1SWZjR3VCbjI5WXJqVHN0WVppdTNDM1dCZEx1V0VrZw?oc=5",
-   "date": "Sat, 26 Dec 2026 22:09:09 GMT",
-   "vu_le": "2026-12-26T22:20:40.038780+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitmax Plans to Sell Its Entire Bitcoin Treasury at a Loss of Just Over 50% - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPczZkQWFPLUI1X2dyUjgtOEZpTzE4UE1QYTJkd0lXVU0td011aS1VVWw1WEl5clhrSzluOURGSDl0THJsSFpXejh2UTJHOGxNZ3dQN19JZDZ5WW00WWt1YUFVRDNESXV0OVp0VTRLUEV0X1BqOUFFUThZeTdkczlKazB6N21Zb0Z2YVBqLVJ2WDVqcGc1Uk9PMkNrN3F1QWxvbi00?oc=5",
-   "date": "Sat, 26 Dec 2026 21:01:43 GMT",
-   "vu_le": "2026-12-26T22:20:40.038780+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "China threatens retaliation over US AI chip export bill | NewsNation Live - Yahoo",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQzg4bGowZnI1bGtnczM1enU1RWw0ekhGdlRHOGp5MkFJUnRlQnNSaUhCbTgzOEdPZzBBVDR2Q0laOW5PSFZ1TlZCSzRRa0xVQ25BcEJheHFSdVJOVlpQUlpvTFE5Q3hVa0NYaXRxclBWMVBTSVhKS3c0T19abHQtYzgyOW9UZVNvQk83bw?oc=5",
-   "date": "Sat, 26 Dec 2026 21:47:24 GMT",
-   "vu_le": "2026-12-26T22:10:37.919842+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "How Kassel Site Deal Will Impact Rheinmetall Stock Investors - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa3Zyc2lXREo1Qi1NLWc4U05nemlrV05QMXJ4eEI1M1JueFRLbGdha1dwd2RKNmZTZmJSU2VmeWpnS3Bvbmh2ZkZHSUhKdlNGbS13eFhSdEhLS0N5bHNJODF3OU1FSFF4RWVydUFabUtGb244M0JERXZlM0R0VmRiemJ4dENSZ1FjNHF3TllqVENjVDU5bWl4S016UXlCMkVObFgyeXV2TTd3cDQ5VVcwbWpwZFktTGN1X0NuTU1VWjY0V1FOc1JiOWliZncwWHp6X0xiTtIB2gFBVV95cUxPUzlWM0ZBcy1taDNaaTZaRDF2a1RERjcwaVZrQnllTFBLMkk0bFdVQlcxcVR5MG9pc3o2R2hzNVBtbjhkdWdpOVNRWXpRMnFGbzhZZlNCbXoyaWxvSElMTThQYnVseTNFUlNZek9aMm9jdFRVVHEybzVtbEdDejEzTGxWZlEzeVFMYm5POFRrZ2hlWHBHV0FRclRkczNnNk92OGZjc2ppZThjM1V5UGJOUmNtWTB4R1ZHRThVbTA2QUMzT1hlOTNZaDBLMm1zSFRCUENFTkUwbkVydw?oc=5",
-   "date": "Sat, 26 Dec 2026 19:09:39 GMT",
-   "vu_le": "2026-12-26T22:10:37.919842+00:00"
   }
  ],
  "erreurs": []
