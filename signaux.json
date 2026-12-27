@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T16:40:38.760443+00:00",
+ "mis_a_jour": "2026-12-27T16:50:47.903987+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46601.92,
+   "prix": 46604.38,
    "devise": "EUR",
-   "jour_pct": 1.12,
+   "jour_pct": 1.13,
    "mois_pct": -15.54,
-   "volume": 47.07652888,
-   "volume_relatif": 0.29,
+   "volume": 47.553697,
+   "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,90 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "China threatens retaliation over US AI chip export bill - NewsNation",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa1hNaDUwYzFCaWg5cXR1LXhEdGNmLWxWcnRJYWNZNUx2a2pKbUxnMFNsUVNEVFZSWFlaajVmLThmYXg4RUhnWm1xZmh2MkNpSmlyX0N4SThabURvbGRkTUlyajdNTEFsOXBfa004WjQwWEIyWUc1WGs4dXFkZlZUMkw1Qzl0SEd5LTRWeDdrM3ZqMnhRZG9UYTJkX01TTDg?oc=5",
+   "date": "Sun, 27 Dec 2026 15:36:18 GMT",
+   "vu_le": "2026-12-27T16:50:47.903987+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "China threatens retaliation over US AI chip export bill - NewsNation",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTnowQW9sbFNtQUFQQUlfcnBwczhrYW5YV2NDbGhUaGpDeV91Y0tUNi04X1VfQkN0MGpBdFNKLW5Ba0oxajFCMlhHanU0N01UVlhmeXdVbzlWU3hxRTNTQUk2R2RQMkZZSTBWUjVQZWQ0eVZFM3l3cWJQNUZGRjdmd0hMbGVEaTJDVWJYYjIzNFlzUUZn0gGaAUFVX3lxTE9sRnpVdFpVNFRLRTRhdmJLWS1XcDBHRFFlVzRMYjhTamQxSjdXdXdaR0NSZ1c3ZlQtN3hGbXVQX2xiUHNONzBZcVBOVzI2M2czYUx6VDdCN3dCMzBocVZFSmp0dU1HMTE1X1RHTG1RZXB5WlRIb2p2UkpOdVFZQ0s4OTZBeURibzFYX2NISGhzUTFrc3F6R1BRVHc?oc=5",
+   "date": "Sun, 27 Dec 2026 14:57:40 GMT",
+   "vu_le": "2026-12-27T16:50:47.903987+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX2pianRTYnlGLVMwYWxFcU5pZXo4U2ZIV0xzUlRJTzRIZWhVRjV4eFlfTXBNVDc0bTNVSUljeFVxOXBPYjlSMjNzcTc1V0FpRHZFUWxndFdYYmtUcGQ1THE5bjljOFlZaHBWZC1JUlVod0JLWEc1T3BfZXBFMmFMVm8xUkk3TGVjdG13Wl94RjF1T1U0LWtxb2RjalNFeHhjVm1na1oxOTE3ZVVPalFCQ1hrclpWY0tQX0NLUTVtNks4TzR0M3U2MU1nY3JKN0F6R3FRZXJLREFJeUlK?oc=5",
+   "date": "Sun, 27 Dec 2026 16:43:33 GMT",
+   "vu_le": "2026-12-27T16:50:47.903987+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Larry Ellison's $86 Billion Net Worth Wipeout in 2026: The Complete Untold Full Story - 36Kr",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51R2hHLXlMWEtjVWQ5TUJ0UUR2N2xDR0hnR05tM3hSMURCeUVIX2pnaXYtVTdhSXJTY19MQ1pBbEVMQ0Y0c3VNb1BuZ1g5UjAta1gw?oc=5",
+   "date": "Sun, 27 Dec 2026 07:40:19 GMT",
+   "vu_le": "2026-12-27T16:50:47.903987+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Citizens JMP - Middle Market Investment Banking - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pNlluQ0RRYVJCSldmUnpKcXpidi1yZEZPaS04Qm5DRkUxb3g2VDhMSTYxdzVyV1JZQW5RN1JvLVlHV0JsWGg0?oc=5",
+   "date": "Sun, 27 Dec 2026 05:05:53 GMT",
+   "vu_le": "2026-12-27T16:50:47.903987+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Japan's SMFG eyes 51% stake in Yes Bank in a deal worth over $8 billion - The Times of India",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRUx4NmFJMlZLVDFxbEIyVnNHS2kyVG50MFBIdTNlQ0NHbWJoU1dHZVZKTVl0VXBTQmpnRXJsSDZjenItVDJ2NnRZQ05UTWx2VVJjWENNMUI1UFpoRlozV25iSmd2LTJJcXdZTG9DTjhhUVZpVkZiRlpwdmExMWVyVG1JTnBhSTZyYUJpYV9oMXgyeUZsZ1d4VGJ0S0hqSjkwVEUyX09TNmJkdS1kVlRTbzF0ZFo4al90LW9SbW9SNGVKTUY2RW9POE1RVjJnMHNja0h5c1lzMXNaVUlpM3NHRjV6cGFVd2RZU3fSAe8BQVVfeXFMTXoyRVJ6NHUyZXNCcm1GeHJUNFBPcXM3aXd3bmROQlEyWWtVcTkxNFVhMDVyRlRid1ptOUNPUlJjMmhuV2lqcndlYXRyN3hlZEh2SjBXWkNrOW1KR2Iya0ZtVnJNRUlrSmZNVFNyUVM2WjhoeUl4QWlzN1I3ZjF6TUNPRm0zb1hwQVR2eFZQV2tObkF3VExxMDBBN0VKRDBid3RKVnhFX1c0NU9NMllQR0pzV3dpaHZSb2g0RFUzNXM2RlJGaUhvOE5HWEJYLUlxWFBEMFNheWJHaURfTVVHb2JhRG9HNmVVZU4yTXdVVmc?oc=5",
+   "date": "Sun, 27 Dec 2026 15:21:00 GMT",
+   "vu_le": "2026-12-27T16:50:47.903987+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Saudi Telecom Agrees To Buy Jordan’s Umniah In $575M Deal - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR0xGNTNNQWtubTVKTUE2MDVKSDhEQjU4X3ZYOUlGVVZEemVRZnFrRHBEeHpTSTRZMEhnU19xZnhyOXAxQTNjVnhsYXVVOVl5bTI3VzhFVkZWLVA4bVZQc3ozTDVWazc3blBuVzhIZTQzV0xYa0JYMmdOVzl4T0szc2lwWDBTT0ZqVDU3NWFTeVVlUVpGd3JQVkFWZzRFUFJaS0hES3NlUi05THc4NmhKdGk2QQ?oc=5",
+   "date": "Sun, 27 Dec 2026 09:37:08 GMT",
+   "vu_le": "2026-12-27T16:50:47.903987+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Global Funds Sweep Trillion-Won Deals as Korean PEFs Focus on Exits - Seoul Economic Daily",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV25fYXpWWkd0ME9LSEtQVFA2WVRtaWkyejQ2UkgzcmRkdVJFM2Z0eXJhZXNHWkVRZHRLaGhlRzZRUC00a3pycDl2VmVJT0k1M3FsVjJaOGVsbUw1Vi1JOTB5NmlSbnliOGMxeVV1eUpyVTZkakd1RFZfbW1ZVXpyV1lEMnpjaTFPQkd2NWhFWmFmbHI3NE4wNnRVTkh5OGM?oc=5",
+   "date": "Sun, 27 Dec 2026 05:41:50 GMT",
+   "vu_le": "2026-12-27T16:50:47.903987+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "ARDCO, Al Akaria explore potential merger or acquisition - Argaam",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyT2thbEFUTV9CWFpuYWFMYmlMNnRPVXlDanFPTU9qSWJmTEtyRk1za3lSWGJTeVp1MXNlYnhscUdCRk1FRXNZeDJUaVB3c3M5VHlzRDk1Y01UOHgyTlY2M0ZlQ0cxYlVuclE?oc=5",
+   "date": "Sun, 27 Dec 2026 09:12:33 GMT",
+   "vu_le": "2026-12-27T16:50:47.903987+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Nine deals of Christmas: 12 days of mining - Mining.com.au",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSYXZuR2JrazBfUzNQYzUyb2tDdHQxZU9hNFItWlJzWGxaRV9aclduVmFmNTI2b1Bkai0tRU51RExTalNyUENkUkZMT1kyUW9Ga0tQa0ZsaEZBcFhxR2VKTTFHS2pxM2d1cEM0bXg3Zktrdw?oc=5",
+   "date": "Sun, 27 Dec 2026 01:04:40 GMT",
+   "vu_le": "2026-12-27T16:50:47.903987+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Imperial Brands board reportedly warms to £40-a-share proposal—but it’s not a deal yet - Digg",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyNVlGdXJnc3VkSER3NWhiQ0JodmM5WDNsTEdzY0hyUU9QYTZManBCTmgyVFhoNE9JbGJETkJFLV9EN0xNMEgyRUREQlcyb0hyUEE?oc=5",
+   "date": "Sun, 27 Dec 2026 09:36:20 GMT",
+   "vu_le": "2026-12-27T16:50:47.903987+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "RHI Magnesita sets Vesuvius India open offer at ₹392.44 per share - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE1KSUxfN3BKejhDR3NodE8xYU03XzJNZnUzeHAtVzVta2FRS2x6UU9SWWI2QjJObFlQYUh1TXYxUUVyb0N2OVhScVVvNjBZNWxMd0FFV05SRzdNdnpKaGVXbzRLLWt5cENKRGUzWFVKLWVLMU4zajhmVU1xdEd6WUpiS01WbXhJX29RU196TndkQWhlMzVRQ29peVpNc2pEZHo4ZGg2Q3FZQTR3TThxWlFWS3ZTQQ?oc=5",
+   "date": "Sun, 27 Dec 2026 08:03:58 GMT",
+   "vu_le": "2026-12-27T16:50:47.903987+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Nvidia, Anthropic, MSTR, Coinbase, Generac, and More Stocks That Explain Today’s Market - Barron's",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSXo3VkE3a2tPQ18yYWFVNnc2TnlleUNlOGVvZXNvUW9sVVFUeHBOWmRJb2Zwbkh2QXgwSGMzTDZUME9aRkFBWGFOc3NhQnR2Z3FHOVR5Uy1qc01xSkJ4VVIzLVBJV0l1MERYeWk1djBwWUlKSk9mc1N5TFBRbTRrUElMdUg3TC1kSmdZVWVDelJpQkRyXzJUZl91d1FIWXZzRmJqSVpJT3dhQ01GcExibWZPbXU?oc=5",
@@ -6341,91 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkMwRTFGUVNubllLeEN3bGJpYU5iak5sVTZLd0R3MjVyVVRsZ2YtTXQybUlKZzl0WlYxakpndnlWcWs5V1plMVkxbmN0ZndZUHhKOTllcnlSN0hyX2NkbnF3U2MzX3Z5bTJ1ejJMeno5aEJpeXdvUnBCbjBNOFExdmgxeW12M2xjMWNDc0pIQnJPOHhyelhleEFqYXRTSU1u?oc=5",
    "date": "Sun, 27 Dec 2026 01:00:38 GMT",
    "vu_le": "2026-12-27T01:10:40.530007+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The Santa Rally Reclaims The 200-Day - Real Investment Advice",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTy1SQVFCNjJsU1FLZDc5c29NVlNkT3o4QWRobDNTNUZObTdEMGIzQThhaEVldk1JU0MtY3NUOUVFMVBkbFZLS2pYRHR5T0diR3NwSFNlRFV4V3FSb3NMMC1mc0V0WUd5UFcyZWhLNmMzZzNJNHJhZjc5RGg3WklYVHFETWJUVkJuMGRrTXdR?oc=5",
-   "date": "Sat, 26 Dec 2026 13:05:41 GMT",
-   "vu_le": "2026-12-27T01:10:40.530007+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOdjBVMXJtbmEyQUg0ZlMxTVAweHZCZnM5M1ZTdWphUUhEM2xlUFB0alFRdUZ0MkdHbkc5STFiOUFYS0pFVjBmZGdVNkxrbjB3VDhHMG5FNGhZdXNDeGxrQlNJSDVERmkwdjZNSmx6bF9sWkhnT3JOWnBsUllKQmQ5a3FqZXEtU2N0bU9jek9ZTFp4Mm9iVkp0X0k0N1ZOb2RVaFlocEo5V096aXdVUHZia1FIS2dHTUpncVhDYThZWVRiLTJ3VG40by0zX2ZhSlRpZnN3Q1pTTjNzeVFaanZjaEg5a2pTRnRXQ0pZNW84c0tBWGRrd0RvTE5DUi1BMDhFSDNPWVluVDBaYlQwcTZXbjVn?oc=5",
-   "date": "Sun, 27 Dec 2026 00:08:01 GMT",
-   "vu_le": "2026-12-27T01:10:40.530007+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 26, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV1dyYl9JcXRNYTdXci0xYUI4QzVKQ2FEekZ0dzRBRC1ETmo4M3hZcW01NzRaRWJ4QzNYT2hWa3JrR1JKWlVJdVUtQmZEQmJ4SXVSTVRUZ0ZSby1ESzItLTJiODVBM1pJZ2NjdWRWRkxtSGs0YnJaMW1CTF9JYXRza0RmU0lwbjA5My1Uc3NBSWxjcG96OHpId0RjTjJWd2dqeE1oT3V0M2t3UmxPWUE?oc=5",
-   "date": "Sun, 27 Dec 2026 01:06:19 GMT",
-   "vu_le": "2026-12-27T01:10:40.530007+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 26, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMGotMWhEcFlhaUltVS1SWldpaEMyUlhCNEEtbkR4cmlXQTBpT2R1VnptRjZ4X1lVRWFiejdGT3JJZUdXWlUzZFo3VGVyemZFUFR2YUxOTUF5TlkzdXYtZ1l0dFcwc1dlQldfaHFveTJrekFJRnhtREJDbXhrS2trZHgtWGpuVDhsOVlpaGZFYXNueVhkV1NvdXd5M19WWEFGbnlBb1lCeVhOeEVMOWc?oc=5",
-   "date": "Sun, 27 Dec 2026 01:06:20 GMT",
-   "vu_le": "2026-12-27T01:10:40.530007+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY3hXZS1xTGtoUklpR3FkaWt6VUFhUUlJVGZ3Qk5FanhLTzhfdmxiNlBIQTdCRE9QRnlucndibml6WWN5MnpaNGg3ZjVOYjVuSEtNazM2dVRvWU1aVjFPb3BhdHdwNTctbXZraGQ5dlY3aHlZUVF4Q0VGMkIyMHpubXBmMlliYW5vd3JxSkRR?oc=5",
-   "date": "Sun, 27 Dec 2026 00:53:00 GMT",
-   "vu_le": "2026-12-27T01:00:41.511047+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock markets fall in early trade after two-day rally - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMC1hYjlmUGFzeUphNkYyOEhoNENDZXU1eFBqd1JVU0hLQ3JRaWdTbkU5RjJzVjIzRzVOWWtEQmx2NWpTc1gzNHdvcGdpUWRXSk5VRTAydXVzcUhfVm8tcEh4TmRxYWpYemVONkQwaTlCckZLVjhRTm8wdi0tNkVSZFhLc2VwZw?oc=5",
-   "date": "Sat, 26 Dec 2026 19:15:38 GMT",
-   "vu_le": "2026-12-27T00:50:38.697762+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Deal of the Year 2026: Mastercard's $1.8B BVNK Acquisition Takes the Crown - Cryptonews.net",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vcTJhTm1UaHV4OGQ5OTRJUVVkTlZDSW50T1dDZmtoZ3R2QzJYd1h4dG1ZSHBlekVzOXNmZk1wN2Njbm5aX1c0MjNXUHl0bzBnanpseWxB?oc=5",
-   "date": "Sat, 26 Dec 2026 20:50:04 GMT",
-   "vu_le": "2026-12-27T00:50:38.697762+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Trump's deal for government to sell historic Red Cross HQ to his library foundation for $25M sparks backlash - ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLWt5YXZ5Z0Mxb19UY19na0xIXzFGMU1mSUNzb2w5NVIwRV85b2tDaElwUlVRLXVKVWF2Tlg0Tzd1cFBWQkZLbldWQURCRHMwV2VzZ0NyTVFZOFlUNmU4VUZSYzdtRHJCLUR6ZEl3V0YyWnZ6RmJGU2N5QTFuOFNETGhsZE5qazlMOTVOdTdweFJLYTZpSnpDQ3pDT2tOYzJ1VC1QMjNXQWU?oc=5",
-   "date": "Sat, 26 Dec 2026 10:11:39 GMT",
-   "vu_le": "2026-12-27T00:50:38.697762+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Alpha Modus Holdings Inc. (AMOD) Stock: Eyes Global RWA Market With $20M Acquisition Deal - Blockonomi",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUF9xUk9HUmpOYzI5VDJtYzFwNmItZzA5RlE5X3gyOXJDY1lLVEpNQ2htUGNrSXh6ZzdYZHNRcmRVS3c1a1p3ZWw5b0sxQ3JaN1VZSzh1VDNaSlFXbHNoQnEwNnpuR2FENmRZcXg5YzVyMDRDV1I5WmQwbVdzQ2Z2dEh4WXR2bldndnJCM0Y5SHVSbWZzTWVuWFBGT3RLbDdiS1RDOGs0bUhjcEUt?oc=5",
-   "date": "Sat, 26 Dec 2026 16:45:43 GMT",
-   "vu_le": "2026-12-27T00:50:38.697762+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdzZYVGFfalFpU3VrVGI5S0txNmNVTmdiVVVUZ3FjOWtCS0NVYWVEdzNZNjQ0OTJXRE5uQ19kR2lsZmF6UldHM0EwZl8tYzZQZUtPbTFYTzNULS13ekZoMWRKVzNUOG1ic3hjYXpyZ1VESXIxVGFzRmRQdXM2WEhFUlZXbXBaT3RjZUhlUVhicmNlNjlWWGZrZW5RYlhRbjFTUXFITERWUk1SYk53QWhkVDhTc1dFMWQyeHNmaHRDMA?oc=5",
-   "date": "Sun, 27 Dec 2026 00:33:00 GMT",
-   "vu_le": "2026-12-27T00:40:44.317076+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Is Wall Street too bullish for 2027? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1VOTEx3bHhjTWdFWWtSWTRrX05iWnRwVlNVWDRpYk95djQ2ZmFZM1ViRFZpUzBiZkJRQ01EMThlNzJjV1dLeW1GLWRFR3dMTDVObEl4RllvZ3JiSXR0V0JpYzZybEVUSnNhQzRKNWtHTU1tTnpWZmc4cm5uS1k1UjVVcXBiRGZaNXRHdWRHYWppZzJCMVZ4bw?oc=5",
-   "date": "Sat, 26 Dec 2026 16:21:21 GMT",
-   "vu_le": "2026-12-27T00:30:40.270447+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Can AI topple live-action? China leads as microdramas captivate global audiences - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVUd5ZXY1WjNyRld2ZXJYSHNiMkdkX3YtSWdJZWlnOU85V3E1ektxckRMUnJWTURHYjlWYTJRU2RzSVlaU0FUaWN2LWM3WEU4Vjl4dFpDLUxSNHRKRlNkd3RPYTQ0aklTTmNNREpOU3NrY01fdEhCTGhuM3RVcldzcDdiNVhFVzdBa2swN0pQRl9ScFNDcnN5emVhNWh1bmRha1JtQTdnalZKSVJTaDBtQkVlOXpuajRmV3paRXpLbVlBNGJRZFQzUktOOGNiQ1dudmgyR2hERHXSAdgBQVVfeXFMT1VHeWV2NVozckZXdmVyWEhzYjJHZF92LUlnSWVpZzlPOVdxNXpLcXJETFJyVk1ER2I5VmEyUVNkc0lZWlNBVGljdi1jN1hFOFY5eHRaQy1MUjR0SkZTZHd0T2E0NGpJU05jTURKTlNza2NNX3RIQkxobjN0VXJXc3A3YjVYRVc3QWtrMDdKUEZfUnBTQ3JzeXplYTVodW5kYWtSbUE3Z2pWSklSU2gwbUJFZTl6bmo0Zld6WkV6S21ZQTRiUWRUM1JLTjhjYkNXbnZoMkdoRER1?oc=5",
-   "date": "Sat, 26 Dec 2026 22:00:10 GMT",
-   "vu_le": "2026-12-27T00:30:40.270447+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }

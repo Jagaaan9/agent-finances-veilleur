@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46601.92 EUR, jour 1.12 %, mois -15.54 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46604.38 EUR, jour 1.13 %, mois -15.54 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,18 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] China threatens retaliation over US AI chip export bill - NewsNation
+- [Intelligence artificielle] China threatens retaliation over US AI chip export bill - NewsNation
+- [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
+- [Rachats et fusions] Larry Ellison's $86 Billion Net Worth Wipeout in 2026: The Complete Untold Full Story - 36Kr
+- [Rachats et fusions] Citizens JMP - Middle Market Investment Banking - yespress.io
+- [Rachats et fusions] Japan's SMFG eyes 51% stake in Yes Bank in a deal worth over $8 billion - The Times of India
+- [Rachats et fusions] Saudi Telecom Agrees To Buy Jordan’s Umniah In $575M Deal - Forbes Middle East
+- [Rachats et fusions] Global Funds Sweep Trillion-Won Deals as Korean PEFs Focus on Exits - Seoul Economic Daily
+- [Rachats et fusions] ARDCO, Al Akaria explore potential merger or acquisition - Argaam
+- [Rachats et fusions] Nine deals of Christmas: 12 days of mining - Mining.com.au
+- [Rachats et fusions] Imperial Brands board reportedly warms to £40-a-share proposal—but it’s not a deal yet - Digg
+- [Rachats et fusions] RHI Magnesita sets Vesuvius India open offer at ₹392.44 per share - scanx.trade
 - [Chine et Asie] Nvidia, Anthropic, MSTR, Coinbase, Generac, and More Stocks That Explain Today’s Market - Barron's
 - [Intelligence artificielle] AI Coding Agents Spend “Very Different Machine Time” on Intel and AMD Chips, per SemiAnalysis. That’s Bad News for Intel - Yahoo Finance
 - [Crypto] The longest bear market in Bitcoin's history. - CryptoQuant
@@ -444,15 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps? - The Motley Fool
 - [Crypto] XRP price at Dec 27, 2026 at 8am EST Crypto Prediction Market - Robinhood
 - [Crypto] Bitcoin ETF expense sales can create taxable gains for holders who sell no shares - PrimeXBT
-- [Petites valeurs en croissance] ITG (Nasdaq:ITG) - Stock Analysis - Simply Wall St
-- [Crypto] Former Huobi VP builds open-source crypto exchange using 22 billion AI tokens - Crypto News
-- [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - WEEX
-- [Anthropic (FR)] Action Anthropic 157 $ : vaut plus que Meta avec 15 % des ventes - FinanceFeeds
-- [Pays émergents] The Asian equity investor's New Year's resolution? Cut concentration risk - Awani International
-- [Défense, énergie, matières premières] Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - The Globe and Mail
-- [Anthropic] The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027 - The Motley Fool
-- [Marchés mondiaux] Ahead of Market: 10 things that will decide D-Street action on Monday - The Economic Times
-- [Intelligence artificielle] U.S. Senate rushes through AI chip export restrictions in wake of Nvidia scandal - Mashable
-- [Défense, énergie, matières premières] Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - The Globe and Mail
-- [Crypto] US M2 Money Supply Hits Record $23.6 Trillion. Will It Move Bitcoin? - Yahoo Finance
-- [Anthropic] Here's the Price at Which Anthropic Stock Becom
+- [Petites valeurs en croissance] ITG (Nasdaq:ITG) - S
