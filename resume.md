@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46613.69 EUR, jour 1.15 %, mois -15.52 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46681.71 EUR, jour 1.3 %, mois -15.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Quanqiugou Daily Briefing - 2026-12-27 - Buttondown
+- [Bourse de Paris et Europe] Comment les appellations d'origine protégée (AOP) sont visées par une loi américaine - Bourse Direct
+- [Intelligence artificielle] SpaceX $74B AI Data Center Plan: Texas and Arizona - shattered.io
+- [Résultats d'entreprises] Micron Stock Looks Dirt Cheap—So What's the Catch? - MarketBeat
+- [Crypto] SOL price on Dec 27, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - Yahoo Finance
 - [Introductions en bourse] NSE files draft papers for India’s largest IPO worth over Rs 30,000 crore - DD News
 - [Introductions en bourse] Jio IPO Live Tracker – Subscription & Latest Updates - Multibagg AI
@@ -451,8 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 27, 2026 at 6am EST Crypto Prediction Market - Robinhood
 - [Crypto] SOL price on Dec 27, 2026 at 6am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Hong Kong to unveil medium-to-long-term new industrialisation plan, says minister - China Labour Bulletin
-- [Intelligence artificielle] Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - The Globe and Mail
-- [Crypto] Bitcoin Holds Close to $50,000 as PIEVERSE Jumps 13% - PrimeXBT
-- [Pays émergents] Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what’s next in 2027? - Livemint
-- [Anthropic] Big Tech Hires Persuasion Experts to Overcome Resident Opposition to Data Centers - 조선일보
-- [Marchés mondiaux] The Indian stock market’s 2027 performance will depend on these 5 factors - The 
+- [Intelligence artificielle] Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It W

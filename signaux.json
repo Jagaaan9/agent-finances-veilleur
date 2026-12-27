@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T15:20:40.817212+00:00",
+ "mis_a_jour": "2026-12-27T15:30:41.025075+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46613.69,
+   "prix": 46681.71,
    "devise": "EUR",
-   "jour_pct": 1.15,
-   "mois_pct": -15.52,
-   "volume": 43.08406805,
+   "jour_pct": 1.3,
+   "mois_pct": -15.4,
+   "volume": 43.42176023,
    "volume_relatif": 0.27,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Quanqiugou Daily Briefing - 2026-12-27 - Buttondown",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUExLeUIzNHpYRnRVM1o1bUIwdmlhWS1wZ0hLeUJFNkEtUldKWDRYbG1zMnBJNzNVM1F1dFJHSm9ybzRDb2xjdTEtWmlOU1R6UEJQMTRzLVBmb2xPTEM3MzdMMEpYNUJ4enZDR3BJcHRIYXRJNmxiN1RYZWhqVC1icVA2amgxQQ?oc=5",
+   "date": "Sun, 27 Dec 2026 14:39:22 GMT",
+   "vu_le": "2026-12-27T15:30:41.025075+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Comment les appellations d'origine protégée (AOP) sont visées par une loi américaine - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQaExBRVVvZTFYeTU0ZFU0LXRzVE5GNFc3UDkwd0t3dzM3U1VFLXNNbTFzUDdweFR3N1c2U3NfcmxwdTA1dWV0NTUzYW9uRWViUWhlVFVHel9LdHpaRENSVFFWQl93RzdJaGJrN1o3STVnWldxWWVBUk51aEJWbXljRV9STWs1RmFoQWMzaHZtY2tKSDZ6dG9CdFBxZlFxOVpjel9YN21RVjhWaVA5TEo2aldzTkRZV0FvbmpkOWpTSFFZa1NzUW5QZV96Qy1id2FySE1UcmFoZjNSbzdMOFJxZndDUEpodmtoRGNwSy1BNWQwbDZEV0lmMHRQeWJYVGpJTEd6ZEdqVEpFVFYxN0E?oc=5",
+   "date": "Sun, 27 Dec 2026 11:52:00 GMT",
+   "vu_le": "2026-12-27T15:30:41.025075+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SpaceX $74B AI Data Center Plan: Texas and Arizona - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1NWdWhsS0VzTm1rWVh2N0dscDIxLXhHUGxWUDVXZjgxMTVVc2lFdDJsR3hCZ2RGYk8wcHcxYnhnUlJ4Yk82dFBuQVVlczhDbzRVVkpwTk1lRlVfWExIQnhfaktZcDVqVi1oQ2FUYVg3cjdCVFNPWlZlRllDWDRjSHAtT2stQWNWR1RGUEJDTW1KX01IYUE?oc=5",
+   "date": "Sun, 27 Dec 2026 13:17:52 GMT",
+   "vu_le": "2026-12-27T15:30:41.025075+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Micron Stock Looks Dirt Cheap—So What's the Catch? - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeTVJN3V2UmJiUmFtbzdzWU0wSWw5LWUyNlV6am1BbWhXUkxhdmVmQzJrRDFlNXFuamZTVzlPZjBseFRHMnhDaHdWRl9vbGx3ajR6X0lCb0FwYUQwMUh3ZTYxYTBERkl5OTJQSEVudUVFV0x5STlmamxUX1hSUGJ0T01STTJNNVNPRWNXaA?oc=5",
+   "date": "Sun, 27 Dec 2026 15:26:03 GMT",
+   "vu_le": "2026-12-27T15:30:41.025075+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 27, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUGZGaHlLYjVUMnFIYUJ5dF9KQWVPUnB5dThjQW5FVlJ3M09mOG9tNm9pTEw3UHk2cTFGekptUklxbnBpaTh5bHdPempsMnNhOEtCSEpFTUdfblJQWHE0TlFMcFRfXzg4MzZsZll5LVA4UFZMd0JBYmRuTnJfMDV3TzYwTVlmWUdPMkEwM0Q1Q2FpYzdSOEluNWdZTFlKRUgwWHdoZjJYemFUZ2RZTWs4?oc=5",
+   "date": "Sun, 27 Dec 2026 14:03:19 GMT",
+   "vu_le": "2026-12-27T15:30:41.025075+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb0otNEFYZnZvWnRlVVFycjFIX203UDFpeU5ma1U3VjZkNGVIWXhYRHNrS080UjFmT3duLVBrdzdpOGg4N0kwRWJ1cTZZbzYxUG5uakY2Z1BrRFV1YkttVTI4YmI1MWdVZGdFeTlPSDM3UHV5R2EtZWFER0l0Nk5KWEczMFFtWFNoOFQxblhmSUgwM0YwWmxja3g2bGV3OC1BbTdrUnVfUlZRQ0R2SkE?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT1Z2ODk0dE1FWFN3R1VrOWpOYjFNbS1FSWh3ZmxoSV9QOTZNNU5iV3dHd2E4azNMcDk1YVMzMS1EZUJUNXE2emNZbjdsRWVsY1VCeUM5aHBScGoyU2tCYUdSRk9zY19GUlQxSHA5Q1VZV0taR2NUOVFMVlBURHJ2OTJhZ3A2MklvTFdFeU52aWxja3JNVVA1dV82WXQ?oc=5",
    "date": "Sat, 26 Dec 2026 21:30:21 GMT",
    "vu_le": "2026-12-26T22:30:37.477563+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Northern Small Cap Index Fund Q3 2026 Commentary (NSIDX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMzJqV2ktaXQwNnJRYmtyZWFMZ19nLVJVTDVhcWRTZXlVTl96Z1BBaTVkb3V5bVBhY0d5NVVVU1Q0NUZZTmNTN2MxdWw2aVcxVEk2alBZWFM0RThvcTF3NUpBb3J1dHNnRnd2T1lmZWNYU3hFalZWRlBiTUQ3a0VMNEpUSlVwbnpLenpBZlpkMlhrYmc?oc=5",
-   "date": "Sat, 26 Dec 2026 15:30:00 GMT",
-   "vu_le": "2026-12-26T22:30:37.477563+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "ClearBridge Small Cap Fund Q3 2026 Commentary (LMASX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXJFR0tnSTBjRkpuWHptVjI5SmZodTFteXlhekVCV3AwdktjN3g4QTZ2dEdlaFZTR1ZwbUpfb0pLdVFxTi1oQ1pZb2VNbVYwcVdxSFNIRmxLZ1dOMGRCbGt1emhLeXBwbHlreVBYTWktOTVLdGVhSXEwRXlacER2OUpIY3BMaUZ5R3RQRklzRQ?oc=5",
-   "date": "Sat, 26 Dec 2026 16:00:00 GMT",
-   "vu_le": "2026-12-26T22:30:37.477563+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzVvX0luOUl3QlBZVnBzazhPUWVRMDUyRTN0anFLYzBnX1RjQzZaWVN2Q1RfM0pHWjBnQmtTZFBUU1Btci1aS2c2ZXFmejlvb0xadTYzcm05TXhqd3ZMc1ZpUzRkSy12NF9aQW5yRmpWSGM3UVh2TFNpUWhJR1NOTktIX2tmb0xiWHhNb295dzktMDF5YVE?oc=5",
-   "date": "Sat, 26 Dec 2026 22:16:03 GMT",
-   "vu_le": "2026-12-26T22:30:37.477563+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdnNZSHdGMnV5TEx3M2xhSDNEYXcxSkRMZXNyZ21Eai04UGdBSWpwRThnWVBRdTJhWkNfT3h2c0NiODN3aDM4NHJVLXJRd3h4UXVvUURlak41Nl9NWC1hQWx0eG9HYmNOTWNodmptTEM2Mld0cGRjSGNBbHlNemFWZVE2ZlBvczdaNk1zLWloVUZZaXNWT19RRWJsUGMxMG9C?oc=5",
-   "date": "Sat, 26 Dec 2026 16:03:43 GMT",
-   "vu_le": "2026-12-26T22:30:37.477563+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Rolls Royce Stock Gains for Sixth Session, Up 15.88% in a Month - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVFR6cHRfWGIycEZEVmtrNEFBSjJJR3ZySHRrdnl6ZTUwZTJSUERsZmhZWkZZSmJDNGlOdEE2OEFfV2QwSUROY0RYYWdpT21nQlp3T3VvVmdlUjVBVnlxLXpzRTNTeExQNlFReExUcC11TWp4ZmZ2NWh3Z0lxaFp4X19DWnNVQnhNUmdlVU40NjNrdGRpQzVjTjJTNzZkWlB2QnRtMVc5OE9vMks0Nk0xdnRaQUM?oc=5",
-   "date": "Sat, 26 Dec 2026 19:11:09 GMT",
-   "vu_le": "2026-12-26T22:20:40.038780+00:00"
   }
  ],
  "erreurs": []
