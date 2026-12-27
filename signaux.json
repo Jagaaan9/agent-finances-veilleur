@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T11:50:39.888662+00:00",
+ "mis_a_jour": "2026-12-27T12:00:43.275331+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46667.37,
+   "prix": 46727.84,
    "devise": "EUR",
-   "jour_pct": 1.27,
-   "mois_pct": -15.42,
-   "volume": 17.60411053,
-   "volume_relatif": 0.11,
+   "jour_pct": 1.4,
+   "mois_pct": -15.31,
+   "volume": 25.31047624,
+   "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "ITG (Nasdaq:ITG) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBUTNDLU9LS2lkZW9TSlplX09fUjYyd2t4VmI2bEhVSGxYVFRRbnduNDNMSFJhZUZ2eUJ3Unh4bkx4YzQtQm5fN3dJaTJyallrbXhRMy1IdEZVSVhLdVdkSE1GbTFTbU10eU5saw?oc=5",
+   "date": "Sun, 27 Dec 2026 04:39:35 GMT",
+   "vu_le": "2026-12-27T12:00:43.275331+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Former Huobi VP builds open-source crypto exchange using 22 billion AI tokens - Crypto News",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRF9wSjBxWGptSm11WjJXWE9xdWJDVjdYZFhUQ0hyenp5Tl9GWjMzUEN1eXd5RGNUOGZCTEU2Z2hqSVRwejdoUEduX0dWTFBsYTNnbXNsbDVzOWVlYkJqb0RIMnozYVZQaEMycVcyS29BNWk3WFQ0OVNEdkVQOTg0c1B1YlQ?oc=5",
+   "date": "Sun, 27 Dec 2026 11:19:09 GMT",
+   "vu_le": "2026-12-27T12:00:43.275331+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - WEEX",
    "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaUJGVklGOF8tYWZXbHIyS3dSTk9JakRSODJIUTdMR0V1V0dhc0V5R0dBR2tnMGY4cG40TTMtTFhWWk42aXE5VVZ5dzhUODlZTy1IUFVMekVMUklEVW9WWnNXaGJDcE11NTQzNHk4UnJfREY0Q0YwZ3RlUVpmRVRWSHJWOU1jbGhhVW80N2t5WWtZVVpyajJPY3YzclZrOW55WGh4ZnVzMVBEMC1WalJyeHVXazhJaDgzdEhCNlY0SmlfRUE3b2FwVkFR?oc=5",
@@ -6411,21 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPX3hDU3VlTDdfYUZvSjVpOU8wRlNDX3Jvd1FGLXd4OGo3YjRSankxTnMxY3dGRHpFak9qUS1QVDBjUXVNN2FCQXVpOFFCT2hma3U2YTk0LWR4MVVOSlozcmt4ZkoxMFROdWR1ZGhPdU92dlhJNmxPR3FDcXBVRUNDTDA1Y183SVdfbHJsYmRNanE5NzlqLVNad21nOHM0UFpNblVYWm42eTk0bk92S0xaczFPd2RNSmRHNnNCcVE0QnNseUVPbGtjZGRUN3J0ZWFybVFrS29hWFlQYkJQMjJSOUhCY3M0V3FpanpycVhleHB6TzJtdGN6eFNaTlF4eUgxUXJCaW1ZMjdyT0pDeVliZFplQ1U?oc=5",
    "date": "Sat, 26 Dec 2026 17:44:00 GMT",
    "vu_le": "2026-12-26T18:00:40.748897+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Above $45,000? Manifold Traders Say 92% as Quantum Scare Fades - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa183SE50TmtFVFRsZlVpX3EyMmt3akZNdkhkZnB6c04ydUdXS1VES1NfQVpJUnRuZHY1N2xmWGVhQmtybDI5N3Y3Q3RlRTBXd00xWnl5dXpPbjB3OUszY0F5cXk1LUF4RjdHVDNsQ3lPVjEwSWxNc1hXcWNRSnkzcFFkM2EtVlVz?oc=5",
-   "date": "Sat, 26 Dec 2026 16:33:42 GMT",
-   "vu_le": "2026-12-26T18:00:40.748897+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Should You Forget Micron and Buy This Other AI Memory Stock Instead? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZFJzZUZNZjhzcWtlMHdxQlVqUUZQMjktMWJwMlVUMnduVVM5LWNncVl2S01WbGVJMUExZFV3X01LVmVMSG9HVExJWVV0b2NFZXBPSk5IX1U2eTQ2NGxoSV9VUzVRSWVSTWpyOTFNOFUzWWg4eC1KRHlZMjV5Q09lZV9vZV9meWJ1LXlJZUw1bFdmSG1p?oc=5",
-   "date": "Sat, 26 Dec 2026 17:35:02 GMT",
-   "vu_le": "2026-12-26T17:50:41.096640+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests"
+ ]
 }
