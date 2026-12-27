@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T07:30:40.955949+00:00",
+ "mis_a_jour": "2026-12-27T07:40:38.141689+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46253.17,
+   "prix": 46293.87,
    "devise": "EUR",
-   "jour_pct": 0.37,
-   "mois_pct": -16.18,
-   "volume": 10.65515147,
+   "jour_pct": 0.46,
+   "mois_pct": -16.1,
+   "volume": 10.73954873,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Says AI Rally's Second Act Belongs to Hyperscalers: $1.4 Trillion in 2027 Capex, but a $930 Billion Cash Flow Hole - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DUnB2TTB5Nm4xTXRHV0JMbHJIcGxoYjRZYlc1WjlMR2t0YTM5UDNscmNCeG5Wb3dPeTZ0N1U1UUhhUVFtX0JmOW54MnBrZ3NyalhwNWhrQkRaWTNtNG1say1XLU1INXFHUFQ4Z0JtWnZrYTY3a1E?oc=5",
+   "date": "Sun, 27 Dec 2026 07:25:00 GMT",
+   "vu_le": "2026-12-27T07:40:38.141689+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "CXMT Corporation (688825.SS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EanNDeVRRT2VGSG9zWkc5ZzBhRWZud1Z0SkN5MmZpalJNWHYyN2l0WjdBOWlVbEp3ZmRLZDM5VlU3dHI1UHpndWw1V3JkQXZoZ19xOWpqdVo?oc=5",
+   "date": "Sat, 26 Dec 2026 10:28:06 GMT",
+   "vu_le": "2026-12-27T07:40:38.141689+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Don’t rely too much on AI, says entrepreneur who rebuilt Webb-site database - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNm80Q3B5dW96UlBaZGZCSlc1dGt2UWR2X2dTclBIYzliY1dKendjVDJBV2ZZeHhvLXVQZTNJa2FhY3JmbWl1ZVN1a2Y1WkFZUUZMQlUxYXRYc0pic2pabENZd0ZWV3MyeDlad0pyUHktbEwwcG54bHprYTFibnJNSHBUOE9DWjRJNlZIcHJKcEtCNGR5ZExfdjJwbjZnUkgyUEZBZ2ZJcWFvdXh5UzZRdFU3MGZ1c2FDbHdtQ293VTZIaVhrdWtiakdJTkotbGFSNktrNE9nTdIB1wFBVV95cUxPNm80Q3B5dW96UlBaZGZCSlc1dGt2UWR2X2dTclBIYzliY1dKendjVDJBV2ZZeHhvLXVQZTNJa2FhY3JmbWl1ZVN1a2Y1WkFZUUZMQlUxYXRYc0pic2pabENZd0ZWV3MyeDlad0pyUHktbEwwcG54bHprYTFibnJNSHBUOE9DWjRJNlZIcHJKcEtCNGR5ZExfdjJwbjZnUkgyUEZBZ2ZJcWFvdXh5UzZRdFU3MGZ1c2FDbHdtQ293VTZIaVhrdWtiakdJTkotbGFSNktrNE9nTQ?oc=5",
+   "date": "Sun, 27 Dec 2026 06:18:23 GMT",
+   "vu_le": "2026-12-27T07:40:38.141689+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5",
+   "date": "Sun, 27 Dec 2026 05:58:48 GMT",
+   "vu_le": "2026-12-27T07:40:38.141689+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dragonfly partner admits $150K Bitcoin blunder despite 75% prediction hit rate - Crypto News",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zOGxtZ0Z0N1JjVXJKdXRadkYzWXk5S3RlbVFMQlV1M2g2TGJOYTExbG80MlpYUHZXM0NYZ214OThpaUdnZHozXzUtMUhZbHZJY2lCUVlrdV9Ra05zZEt6aFFMbzZwMjBZSTJwa1hHNFZRMVd2UmVxOWZoYWdTc2s?oc=5",
+   "date": "Sun, 27 Dec 2026 06:38:00 GMT",
+   "vu_le": "2026-12-27T07:40:38.141689+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "[Perspectives du marché 2027③] L’IA aussi devient cliente du marché des actifs numériques - WEEX",
    "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY1ROdjZMbEtDUDJmc3RoVDJ4WFZSY1hYMTNlYzlmRnl4SzM2Um5VaWdZQmNqbDFkUW51ZFJvTG51TU16N3FveEpzRGR2elJuUDBzRm1UNlhnUE5wVE1MWTZLVzhkOVFaNmx0dnZxWXBBcnNwa2lrbHBnTmQ5eFpmMkFBUW9VSHRBQ1Nta1k4eWZBTUx0UkxZRWRYMFoyUnV3UEZMSGh4U2w1Nm9yMEM0M3Rhek1Za1l6T21tX0pRd3VhWFFHVUtLcDZn?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NY0pMcHl5eFhMWmlTYXlwcmduakNJa0M0ZXVQMnFDc2VmZ3ZiS21FekQ2NG9jMUtvMEhjcURaYXpnQWxBVGNiaEJicVJBN2gtYXZlQk9uRFhYMkdIUXU1Vk9abHNEcUl1QWNncmoxb2lNTWhPVGN0dzNUc2ZMUQ?oc=5",
    "date": "Sat, 26 Dec 2026 12:20:00 GMT",
    "vu_le": "2026-12-26T15:00:39.975225+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZkdlWjROWGhPMGZOS3hmT1pxZ0djc2tSbXFLaEUtZ09qc3QyXzM4VndCTks2Z0FkQW16aFFwd3NvTnhSSEVDT1g5Z3lST3ZIZVVtNjQtZldaRVRtdEdZNFhtTjlIWllnX2oxUTgwZFRaYXJUN2QteVZLS2xfUW14eG5ob2NHcTdmalFGbEVUMWNRVnZRc2phZUFQZHhaRGpZc1E?oc=5",
-   "date": "Sat, 26 Dec 2026 11:28:02 GMT",
-   "vu_le": "2026-12-26T14:50:37.862689+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Artificial Intelligence, Real Consequences - MillenniumPost",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaXNOVDU0LW9DLUZzRlppemhVYXRaS0tNWHVlOWhIS0NIampZX1FGVFR3dDU4TmtzYkhEN2JVSHp6eE01N3JPRzZWMlVqVE1PM3hjN25hSjdCbmE4a0tCOFoyNUYwc1BOaEc3NllEMGhZZVZvb0NLWnVLWTZlV2Itb0w0NkZhUFc5OFh0bWRtSWdid3FhaHpCcnQ2RDVlQdIBowFBVV95cUxQUGZzV0N5RDI4WUdUSlQybkwyZWdUcWlSeEh2LWdaREJKSnZzQ3lmMmJCVHZMaWg2WnV4REFNaTNnQ1BSWlN6YXJoYjkyaXlUZUFyZm5QVXQxRG94Zm0wNS1EeHRtbUZrWXNmWWFlc0s5Qk5reGs0V3JVb05qRnpualdiY0pNWG1TN2JuQTFSRXdWSVAzMVdqaHZFNzR1RUlROW1z?oc=5",
-   "date": "Sat, 26 Dec 2026 14:39:32 GMT",
-   "vu_le": "2026-12-26T14:50:37.862689+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Bayer's CEO on AI: Empowering people, accelerating discovery - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJMzVld21PclRyTVZMWFN3b3Q1MUdPTmtpMHpEalZwai1naXBKcHRfbGF4STdtMXNXcUl2VU9pMGdfSk43b09HV3k5TGxkUFFpZDUwV2pfQlRqNkZJcnZwcXd5bVc4eFE?oc=5",
-   "date": "Sat, 26 Dec 2026 14:42:14 GMT",
-   "vu_le": "2026-12-26T14:50:37.862689+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Is Deere (DE) A Bargain Following Weak Earnings And Cautious 2027 Guidance? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0FSa1MtM3JmcVdIZkg2SXFlR1BIUVp3Tlo1Q25WSXM2bHJSN0xSMEVDd3JkQUpLd3hEd3poMWJRcm9lZ1BJTmxHT3FOeVFYUVQ5X19NcnFqOEl6ZWs0anVjVWFHa2k0OTR1dng3emVVY3Z5QU1vQnd5a0pIbTNaNXRaZl9ST1VCYWtOblVQWlYxbE9zenNiWFM4bW1odHE4d0d5eQ?oc=5",
-   "date": "Sat, 26 Dec 2026 14:07:02 GMT",
-   "vu_le": "2026-12-26T14:50:37.862689+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Forecast: Is Fear Returning to the Market? - Forex.com",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGVhbzhhbktqMVY3SUZXWjlhOHpaOHQ0YUhhOXFmZm9COEZfdURsSHBqR2tMTTRCaV9WY2pEMC13NVhseTAyWlFVUExTZEhkaW5fMXFOUm1QYUFkTEV2Q1p2X2NOX3paRU80UlFKdzF1cUs3UnlpNFhjcFJYd0Z5b3JVcUI4RndKWWdocGl4eXFKcjFJb3Q4?oc=5",
-   "date": "Sat, 26 Dec 2026 04:58:00 GMT",
-   "vu_le": "2026-12-26T14:50:37.862689+00:00"
   }
  ],
  "erreurs": []

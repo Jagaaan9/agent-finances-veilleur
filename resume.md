@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46253.17 EUR, jour 0.37 %, mois -16.18 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46293.87 EUR, jour 0.46 %, mois -16.1 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street Says AI Rally's Second Act Belongs to Hyperscalers: $1.4 Trillion in 2027 Capex, but a $930 Billion Cash Flow Hole - BigGo Finance
+- [Chine et Asie] CXMT Corporation (688825.SS) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Chine et Asie] Don’t rely too much on AI, says entrepreneur who rebuilt Webb-site database - South China Morning Post
+- [Chine et Asie] Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security
+- [Crypto] Dragonfly partner admits $150K Bitcoin blunder despite 75% prediction hit rate - Crypto News
 - [Banques centrales et taux] [Perspectives du marché 2027③] L’IA aussi devient cliente du marché des actifs numériques - WEEX
 - [Bourse de Paris et Europe] Agenda Bourse de la semaine du 28 décembre 2026 - EduBourse
 - [Banques centrales et taux] Prévisions USD/JPY de Citi pour 2027 : taux et objectifs de change - Investing.com France
@@ -453,10 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Is Anthropic stock in your 401(k)? How to find out fast - Rolling Out
 - [Anthropic] Liddell Gains 89 Percent on Anthropic IPO Investment - Limapagi
 - [Intelligence artificielle] Cerebras Systems (CBRS) Hit With IPO Class Action Over AI Chip Claims - Yahoo Finance
-- [Intelligence artificielle] China’s push to build its own AI chip supply chain faces a critical test in 2028 - The Business Times
-- [Intelligence artificielle] China threatens retaliation over US AI chip export bill - NewsNation
-- [Pays émergents] 3 Indian Export Stocks To Watch As New FTAs Reshape Manufacturing - Simply Wall St
-- [Marchés mondiaux] Wall Street Ends Holiday-Shortened Week On A High Note - BusinessToday Malaysia
-- [Marchés mondiaux] The Santa Rally Reclaims The 200-Day - Real Investment Advice
-- [Chine et Asie] Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Globe and Mail
-- [Crypto] XRP price at Dec 26, 2026 at 9pm EST Crypto 
+- [Intelligence artificielle] China’s push to build its own AI chip supply chain face
