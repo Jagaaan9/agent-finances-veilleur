@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46186.67 EUR, jour 0.22 %, mois -16.3 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46237.86 EUR, jour 0.33 %, mois -16.2 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Musk explique le retard de Grok par l'âge de xAI, plus jeune qu'Anthropic - Gagadget.com
+- [Marchés mondiaux] US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week? - Livemint
+- [Bourse de Paris et Europe] Réseaux sociaux, Constitution, Europe : les derniers chantiers de Macron - Bourse Direct
+- [Chine et Asie] House Moves to Block Advanced Chip Exports; NVIDIA Shares Plunge 4.5%, Analyst Still Sees 65% Upside Next Year - BigGo Finance
+- [Crypto] Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - Yahoo Finance
 - [Banques centrales et taux] La Fed face à un nouveau test sur le marché du travail américain - Antigua News
 - [Chine et Asie] Weekly Outlook | Fed minutes focus on分歧 over rate hikes—can the "Santa Claus rally" return? The deadline for Trump to sign the CHIPS Act is approaching. - 富途牛牛
 - [Intelligence artificielle] What Is the Best AI Segment to Invest in for 2027: Chips, Cloud Computing, AI Models, or AI Apps? - Nasdaq
@@ -452,9 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] China Galaxy Securities: Hong Kong stocks should focus on physical AI and robotics, AI applications, and computing hardware - WEEX
 - [Rachats et fusions] Saudi Arabia's stc acquires Umniah in $575 million deal - Ammon News
 - [Pays émergents] Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes (NFLX) - Seeking Alpha
-- [Anthropic] Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - AOL.co.uk
-- [Marchés mondiaux] Nvidia and Micron Stocks: 70%+ Earnings Growth in 2027? - Stocks Down Under
-- [Banques centrales et taux] Prévision Bitcoin décembre 2026 : cours du BTC et objectifs - CryptoTicker.io
-- [Pays émergents] FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026? - Livemint
-- [Crypto] The Dominance of Stablecoins Declines in the Crypto Market, True Signal or Mirage Before 2027? - Cointribune
-- [Marchés mondiaux] Wall Street Says AI Rally's Second Act Belongs to Hyperscalers: $1.4 Trillion in 2027 Capex, but a $930 Billion Cash Flow Hole - BigGo Fi
+- [Anthropic] Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. He

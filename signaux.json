@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T13:40:39.292287+00:00",
+ "mis_a_jour": "2026-12-27T13:50:40.962735+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46186.67,
+   "prix": 46237.86,
    "devise": "EUR",
-   "jour_pct": 0.22,
-   "mois_pct": -16.3,
-   "volume": 37.05913451,
+   "jour_pct": 0.33,
+   "mois_pct": -16.2,
+   "volume": 37.50730896,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Musk explique le retard de Grok par l'âge de xAI, plus jeune qu'Anthropic - Gagadget.com",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmJhR1BsNGlmTWg1QTA5Z0p2VjFPUmRMaE9Ia3pGMm5iSTdLd1FTLXBNQ2ZqOXJOSDVxbDY2VWlzRUk5eGU1YjFwblVBeTdZNmJWWUppV3hDeDBfZHhVWjJzWkRlRklsVmtFOS1hUzAxR2RVdXV4aTNDOUF3X0xJSHBuM29FcTdTM0Q3NlJ3eDZOd3ZaSmgxclVPV3dqTkpjYi16NdIBqgFBVV95cUxQN1d2RlFDVHE5dWR4bHpGRVkzbEF5T0RIZjVHWXpWeFd4M2VRYnNmV0c0M3NnaW1wNUFWSjdUMmZzenlaeVA1N1NMZDVXYzR3RThVQXRybjIzRDZnWUJaQm9WY3I2SmdYQ3o2czVjWTdUTld1WF95SXF3X1F6MFd2UnFTR29kTF9XN2JHMEdIY2NndEMtclNxOEozdXhidmlhV1VxNm1OZndOdw?oc=5",
+   "date": "Sun, 27 Dec 2026 13:32:13 GMT",
+   "vu_le": "2026-12-27T13:50:40.962735+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week? - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5",
+   "date": "Sun, 27 Dec 2026 13:40:50 GMT",
+   "vu_le": "2026-12-27T13:50:40.962735+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Réseaux sociaux, Constitution, Europe : les derniers chantiers de Macron - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQckhqU3pORmdXYkZubjU4SEZNVHJhSU1YVFdaY3R5bVUwemRyZXNiLXA2YTVrM2RlQlR6dE9EU0FaYV9hN2h5WnM2V3lIb01JbjRfc3Frd2FtUW1MNEtZSHhneG9NSVJ4bzEzY1FXcTVXOUw5SnhSSTJIYXljUGM5X0ZzVXM2OE1mbHlkQUd4TTU1aWtoWEZ3X1JubTF6bUg2blV1UzRtbld1WXZhRHRxQ0E4bE1vRmt6NC1MeUpWZmlPRUVGTC0xQzZXVUY4LS1FQ3dBLXI2WkEtREpYZkdLTk5FdXR1S1lzWGZPLXZCR0VYNDlOSUtab3plYTdIcTJvaFZFU3VR?oc=5",
+   "date": "Sun, 27 Dec 2026 13:04:00 GMT",
+   "vu_le": "2026-12-27T13:50:40.962735+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "House Moves to Block Advanced Chip Exports; NVIDIA Shares Plunge 4.5%, Analyst Still Sees 65% Upside Next Year - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xajFyQW9IOGFEd2xpVC1TZThFcGhQc2dXY2Z3R0pDaW5lTmh3LTZQYUh0MDFRa1B5dHN3LXFUd3M5SHdhNjA1NmxyOEVBd1VkU09aNWM5YlU3dWlTZy11Qk1RNmw3dktvOTd1M1R2eFcxTGsxeGc?oc=5",
+   "date": "Sun, 27 Dec 2026 13:35:00 GMT",
+   "vu_le": "2026-12-27T13:50:40.962735+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcXNmemlJWkVrN3BRaU5YUkNjUXpiUk9qamxlVE8tRzBGblB2elh2RjVhTnJwbXFRM0tFbnhGQllsQm43Mm5leVd4M1NTU0FaM1hoRndsUl9pMl9mV0VoSkRqcm9TM3RVeEVhVkpaRk9SS2c4UUtPVk4wX3BnZWJYTmpXZkJ4TDlFZmdEOGtydDEza0ZkdDQxMw?oc=5",
+   "date": "Sun, 27 Dec 2026 13:01:05 GMT",
+   "vu_le": "2026-12-27T13:50:40.962735+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "La Fed face à un nouveau test sur le marché du travail américain - Antigua News",
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXo0OFMyZnZjSjdIajUzVExKcWtTVzhHa1NEa0NQaTE3WEl2bFRKMVdrWlRDX1pQYU9KY19BZHE5dHZ3SXdKY2MwS3JQQS1WbHNzVG1IS3lDXzc0UVc2czd3eVRPOUxISUNwWTlETi15R2hXMUZyd3o5cmZyMWJyTUszUGFpdnNzRk81eHpna05XcEFqWVhDemc3dVltSmpMWFE?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHJfSGhrWUY1X0wzWmNtdms1aHZRWU5xbVBYdE12MUZnSENJU1FSaWVLX2VjMWFVZ3lGMnVtUTVUWm5kb0NzUndfQ2NIdldfUFJSRHNmWlVYR014WjZSdlVWYWlDQW9CTHJOTUZJeV9wY1loVndCYlhGZ1g4RkdRZjBtZlpockM0THdfZ0F4TEFmU3VBYlo5OFNZOHBBZFYtWGRWWDRFLUZsUkxhWVRJ?oc=5",
    "date": "Sat, 26 Dec 2026 13:08:15 GMT",
    "vu_le": "2026-12-26T20:50:38.591322+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQdDFwOGxGSXM4eDJ6bExxbmp6b09kbjduNXhRMy13TDc0OGtObS1TUUZxSlQ4ZVFHNzh4NGNVRUxnVWlrdk5XTFlEVDVFYTRGVHlCVmJDYlhxOUtSQ29DVnpVRnB5X0d6XzlPakJmTUNxR0xKT01lYXhuTlZjbklHak8xV3JmaUpvclhjbTJNVWpDZTRWTXFOWHVMZUJuQ05Ibk1MOHVTSFJSbW1xSkFfanU0UzZ2UHdLLWg0dHctenlnX0p5cWN0N0lpV3ZTd1ZxMnpMcWlmLWQ2aFB1OFF3RTBVUkZaMnNFN3BBOEVyVC1DQ2VNOTFoWGtxd0F5bDE2MEhuZ09zZ1kzU0FJODBobF9B?oc=5",
-   "date": "Fri, 25 Dec 2026 21:01:58 GMT",
-   "vu_le": "2026-12-26T20:40:39.172445+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "CALB: China's Battery Challenger Takes Aim at a Global Industry - EVWORLD.COM",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUHUtSnBiaU9nM1N6RHFITGp2Ym1FU2Z6VjRwV2dub2xVV2hVV1hMeENDTmVZNzZacjcyb190cTQ1Ukt6QVlmY3AzSGhYVlhMOFRTWmV3UFR1Y1ZGU2puRnVFUHFGY3N5MDR1R1BqUGNsZk5MaEM1cnd4a0g1d1d4TDFwa1Boc2k2UHJ5NVFQbzEtdHM1NjdYNWtFZDh0Vk9PU1RUNmplM3dSZkk3UXc?oc=5",
-   "date": "Sat, 26 Dec 2026 17:29:21 GMT",
-   "vu_le": "2026-12-26T20:40:39.172445+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Taiwan to remove Chinese drones and components from government supply chains by 2028 - ANI News",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMlVFYk0wU2dJVEhJUXAwRTJJRkpDd0VsUW55cnhZMjltcWhXRmY0emRPVDZzQjZ1cUFRNTVjeGlNM0pDdjg2aDZJbHhDUHhnMVJoNkhibEZvS0tVcTFpdnBhVEE4aFU3WVV6NWFULUVZNkNKZE12eVRLTE1tOVJBN19CLXRIRnpZeFMxdFBBMGpoTE1KWWVveUtDSVFHZ2hCVkl4aU9rNURGNTVLZ1BGa2M0bGRDZnZhMXVsTTM0NXVBZHNlM2ptWURnNlp6bmo5MGs0WA?oc=5",
-   "date": "Sat, 26 Dec 2026 09:36:00 GMT",
-   "vu_le": "2026-12-26T20:40:39.172445+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian Markets Deliver Mixed Weekly Performance Despite Wall Street Rally; Hang Seng Advances While Nikkei Retreats - Hindusthan Samachar English",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR3ZSNWRXcVR4WHBWaE1pUHkwdlEwVVF1SDZockg2Z3dGVHlBS1pnU3dSTW1OWXkxWmZBRk5fUHBIb2xfQVlzRVJMTl9Nb1h0WjB4a09vRnBRd3RGZDhPbU42UlBmdVZnM05Zc2RZZ2laZmgwQ1JDVzZPMG5XQVZ1Tm1TQVJTYnZQQXNCZUlB?oc=5",
-   "date": "Sat, 26 Dec 2026 10:49:01 GMT",
-   "vu_le": "2026-12-26T20:40:39.172445+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSEJfQW9XeEpIbTJseHlBMVp0ZW9fWHNqX1VNRENGMHdfSkx3UXYzTjA2Y2NXcWV1c2dlVzJVallnVHBOMlJ1WFVXS25kQ1hjczJ0cFRqRVNKUlRFeDM3b2QxbTN4ODE5WlhMVk9TNzB3M2VZQnFoRzI5cjUxYkxwZzFCYkJad1huc1VfMl9ZcV9vSG9iRC1KZmVaTlJOaldNa2dNQW93SV8wY1UzVE9namdVOTBCQUEyRGQzc3NQQWk1elU3UTNLemt6cWM2MWtWYUFjaUV6VDdWbTZWbkE?oc=5",
-   "date": "Sat, 26 Dec 2026 20:30:02 GMT",
-   "vu_le": "2026-12-26T20:40:39.172445+00:00"
   }
  ],
  "erreurs": []
