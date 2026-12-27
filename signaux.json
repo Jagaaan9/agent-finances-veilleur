@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T03:40:39.537826+00:00",
+ "mis_a_jour": "2026-12-27T03:50:38.580112+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46045.62,
+   "prix": 46055.93,
    "devise": "EUR",
-   "jour_pct": -0.08,
-   "mois_pct": -16.55,
-   "volume": 3.5702722,
+   "jour_pct": -0.06,
+   "mois_pct": -16.53,
+   "volume": 3.58597419,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGtMTlNSQ1lUOGcxRzV1YVhFLXJhMlVHNTdzeGtYZ3hSVGpWbU95SC1KTTY0Mm0ybjQzcDlVbHVYOHgyTDJ4Vm5PRTdlcVEwYkR0aWEzUmlDUHlFMVYxZ2gtU3NQVDhmZDhSaXRGcDJQSnNuQ3NnX2VWZ2Q1OTNHdjI1WDVIRGxIQ2JMSi1DVlVDV1NFUFRIMEQ1ZVhzSXBFbEhUTl9wQ2kzbTdITmw4U0IxNUI?oc=5",
+   "date": "Sun, 27 Dec 2026 02:53:00 GMT",
+   "vu_le": "2026-12-27T03:50:38.580112+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Take-Two Stock Prediction: Can GTA 6 Push TTWO Above $250 Again? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMjdQQVlhSDFpeHlCdjJvUXhYaklxeW5ISVhVbGdtZ1drZnJUcEJFQ3RHWWt6bkd1V25GMnY3T1FYNDBPMTlleVJac0FvTHd1TTNaeENkeVZ1elhDbzBwa2gwRWMwRUxJUnVDZFBtYTNuYkNBT0tuck1SQlVBc0RpT292TEpicUF6dDJmOWp2azRNaHlvaFFYR1h5VXhYdkd0WHhoLWllMTJTRkpYUGk1aWZ2UEU5SUhXcGR5aWFHc0diRE1WTndtQjM0NWttSWoyUmdhVkF4eDJxbkNIQnlQSWRzcGtfSmxRSnlqbW9GYTNJOUVibTVqOVJmMDdvaE90ai01anpobEdFZw?oc=5",
+   "date": "Sat, 26 Dec 2026 14:08:38 GMT",
+   "vu_le": "2026-12-27T03:50:38.580112+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Oil and gas GCCs in India moving beyond back-office work to high-value engineering and AI: Report - www.indiagazette.com",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTHRGU0wzSDN0aE1VQnNPcElydXAtU3N0YlpBLTQwbS1WamgtMUJ0RmU2ZGEta1Z5ZVc2LXM4aWZZVEN3U0VpVEZVTWI4d2R0bkk2cjR2Q2dzM3ZzVHFMenNIbzU3Z0dUYnNTU2JHZmpVYXVUU2stSHpEbW5pVTI4aFNfQmNzb1k4NWE0N1JsUDRRR0F4UGtrcVluWlo5YkNJbGlYUkx2UFh4WWJxbnJXaEVOSThteWtibEhCM2oyRXpGcUhrQ2hlb0xOR1l2YkU0X0JwOVNoNA?oc=5",
+   "date": "Sat, 26 Dec 2026 07:40:00 GMT",
+   "vu_le": "2026-12-27T03:50:38.580112+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2h5eTRIQVdvUTdxVF90UXlnSkR1dlItX0t1bU90Vk4tOTFtaVJIbDVEdUZOUnktTlpENmswWWFwVzJ4QjJsZk9fQllWdVFMek1Lbi1HbVFaS0dURHNBYjdzeGRPWmRPWFh3d2MxTlF6WEpyM2h2djJHMHpoMzNCSlgwSThVcGV3UGpCWFczaEl6SW5WaTdial9aYUQ?oc=5",
+   "date": "Sun, 27 Dec 2026 03:28:00 GMT",
+   "vu_le": "2026-12-27T03:50:38.580112+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "La Fed devrait connaître un renouvellement des électeurs en 2027 dans un contexte d’attentes plutôt dovish - PortalCripto",
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNenlnTTJ3dzd5MTRacFU4MFlhc21qc0FHMWxhdW1PTzlGXzhzMjFOaWthWXg3NjdXVEFlLUFtUUZ6QkVPSC04dGJhVlQ4dGdZQmVndURSajhpUmtLblRhWVpqZ0tndmFjWTZadDVyOVdabHJISThCZmI4bEJDX0Y1QjV4NDFnYVR4WVViVE5hWk01czVFamthX2NWZFhKbTV5Qmc1UVVha0duWEItdUZQTjJYb0tjNHU3bDlpQlllcDBBQnZCSmlmR24tVWtvdkVOdVdj?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oY2JUMktWSE1rU2pEb0JNUG9zWlVIa3dCaFMzU2hnaFFENFRRbklfY19zdno1OG9BY0I5QXJTQnZBZmliY2Y3al90NFdFMTVORXp6ekFic0U1eWVVckJWb1N4SW9VQ1d6MTZ0aUpWSm9BdTQyWkJFUHo1SmY?oc=5",
    "date": "Sat, 26 Dec 2026 05:00:00 GMT",
    "vu_le": "2026-12-26T12:00:39.524638+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOU1Ec0pZaGZKWlBqZHZ6SHhnd1cwNG5LLVk2VzhhdFdZYVlySGNDcGYxcXhRNTVwZEdMOW40UTFDeTFJTmpOSUlBRW9VLXdteFhLSUNTbXlkYWdXWmxaTzRIR1ZfQjJHZVEtNm9udlBodXFYdnNnVzZzaEFYZWU1R05wd0tEUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 11:28:02 GMT",
-   "vu_le": "2026-12-26T11:50:40.217108+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNazJqOS02RjRPR3FtMzFKMzVxaGotQ1lZX2FiMFdZOHVXNzBpTVdiajhJV045YU45TmltbDFBQlN2MVNacVd1UDY4VHQyX2ZBZWdzdFJIX3A0bF9ULTloV0xzM0VYcUNkMjBjcEE4U2ZzMGVtd1Q2N3YwX1RXRzB6LUkyeXhyV01iOUljdkV5R2hwRzRvWGJpY2lKRWltSmFQTlhHZ1hKVHpESlFqOXNtaHhKREE2RDhMbzU0OElZNC14NHhoTDhVX3hFdUJuaVNvbnBuczNUZnFBRTU4VEJCbFRmSnp6Q3hlSWJjdkdsaE1iUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 11:31:14 GMT",
-   "vu_le": "2026-12-26T11:40:40.549011+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzdHc3l4WElYY01fZTgzenlPV2puTnlmX2lESWtkRTJrSWszVUZDQjBDcUh3RzgzYTJGdzVBYW84LXNWOE9PUzBWUm1RUzN0aVJnc1A2enVlV1dLY2Zqb0tBWHN5UDg0NnNJWFgteEpvbDJSdHlRaUdNN18xMjJxNkNjYmd0Ty1LWWZ2ZVhWYVgzZUktcWRuYjU0REMtVGd2Q0tlNUIzQ3BQLS1ENW9HOU15aTU?oc=5",
-   "date": "Sat, 26 Dec 2026 10:46:36 GMT",
-   "vu_le": "2026-12-26T11:40:40.549011+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "United States dollar - USD Coin (USD - USDC) price chart - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yZXB4bllRdHVRM0Z6TjhUM203XzZ2VDZoaDk0MS1NYWszb3g1dXVYVzEydjRLeWw1R29ReEVaMzdTSXVScWRvZVJQOW1COWIyZmlLbVVvU0lGSjhqelI5eWhRLUZPZw?oc=5",
-   "date": "Sat, 26 Dec 2026 08:44:11 GMT",
-   "vu_le": "2026-12-26T11:40:40.549011+00:00"
   }
  ],
  "erreurs": []

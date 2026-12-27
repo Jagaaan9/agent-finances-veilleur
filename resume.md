@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46045.62 EUR, jour -0.08 %, mois -16.55 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46055.93 EUR, jour -0.06 %, mois -16.53 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] China Payment Accounts Hit in Christmas Eve Cyberattacks: Caixin - Bloomberg.com
+- [Résultats d'entreprises] Take-Two Stock Prediction: Can GTA 6 Push TTWO Above $250 Again? - TradingKey
+- [Pays émergents] Oil and gas GCCs in India moving beyond back-office work to high-value engineering and AI: Report - www.indiagazette.com
+- [Crypto] Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns - Yahoo Finance
 - [Banques centrales et taux] La Fed devrait connaître un renouvellement des électeurs en 2027 dans un contexte d’attentes plutôt dovish - PortalCripto
 - [Chine et Asie] Automaker CVCs are quietly taking their seats at the investment table, who is churning out IPOs in batches? - 36Kr
 - [Pays émergents] EYLD: Emerging Shareholder Yield Should Keep Working In 2027 - Seeking Alpha
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail
 - [Intelligence artificielle] Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - Yahoo Finance
 - [Pays émergents] Russia’s brokers cut 2027 MOEX targets to about 2,700 after missing 2026 by a third - IntelliNews
-- [Anthropic] Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail
-- [Chine et Asie] CALB: China's Battery Challenger Takes Aim at a Global Industry - EVWORLD.COM
-- [Chine et Asie] Taiwan to remove Chinese drones and components from government supply chains by 2028 - ANI News
-- [Chine et Asie] Asian Markets Deliver Mixed Weekly Performance Despite Wall Street Rally; Hang Seng Advances While Nikkei Retreats - Hindusthan Samachar English
