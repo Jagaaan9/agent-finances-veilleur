@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T01:40:41.408807+00:00",
+ "mis_a_jour": "2026-12-27T01:50:49.954945+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46014.07,
+   "prix": 46053.39,
    "devise": "EUR",
-   "jour_pct": -0.15,
-   "mois_pct": -16.61,
-   "volume": 2.70631422,
+   "jour_pct": -0.07,
+   "mois_pct": -16.54,
+   "volume": 2.77662901,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -6428,6 +6428,7 @@
   }
  ],
  "erreurs": [
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
+  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
  ]
 }
