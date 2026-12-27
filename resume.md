@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06908 USD, jour -0.17 %, mois -2.53 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46646.67 EUR, jour 1.22 %, mois -15.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46377.28 EUR, jour 0.64 %, mois -15.95 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,16 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Trump Says He Will Not Sign A.I. Chip Bills - The New York Times
+- [Intelligence artificielle] Trump to allow AI chip export bill to become law without signing - Yahoo
+- [Petites valeurs en croissance] Is Carnival (CCL) Fully Valued Following Earnings, A Dividend, And Leadership Changes? - Simply Wall St
+- [Petites valeurs en croissance] Citigroup (C), Why Is Its Latest Update Drawing Attention? - Simply Wall St
+- [Petites valeurs en croissance] 3 US Rate Sensitive Stocks Facing a Shift in Fed Rate Expectations - Simply Wall St
+- [Petites valeurs en croissance] Caterpillar (CAT) Could Be 10% Undervalued Following Class Action And AI Demand Questions - Simply Wall St
+- [Petites valeurs en croissance] Rivian (RIVN) Stock Looks Expensive Given Its Cash Flow Outlook - Simply Wall St
+- [Crypto] Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027 - Nasdaq
+- [Crypto] What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? - Yahoo Finance
+- [Crypto] HYPE price on Dec 27, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] Trump says he won’t sign AI chips export control bill but it can become law without him - PBS
 - [Intelligence artificielle] Trump Walks Back Support For AI Chip Control Bill—Says He Will Not Sign It - Forbes
 - [Intelligence artificielle] Trump reverses course, says he will not sign chip export bill - Axios
@@ -448,13 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
 - [Crypto] Bitcoin’s Bear Market Became the Longest in Asset’s History - Incrypted
 - [Crypto] Solana Price Climbs To $60.65 As Broad Crypto Market Rally - MarketForces Africa
-- [Crypto] Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’ - Forbes
-- [Intelligence artificielle] China threatens retaliation over US AI chip export bill - NewsNation
-- [Intelligence artificielle] China threatens retaliation over US AI chip export bill - NewsNation
-- [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
-- [Rachats et fusions] Larry Ellison's $86 Billion Net Worth Wipeout in 2026: The Complete Untold Full Story - 36Kr
-- [Rachats et fusions] Citizens JMP - Middle Market Investment Banking - yespress.io
-- [Rachats et fusions] Japan's SMFG eyes 51% stake in Yes Bank in a deal worth over $8 billion - The Times of India
-- [Rachats et fusions] Saudi Telecom Agrees To Buy Jordan’s Umniah In $575M Deal - Forbes Middle East
-- [Rachats et fusions] Global Funds Sweep Trillion-Won Deals as Korean PEFs Focus on Exits - Seoul Economic Daily
-- [Rachats et fusions] ARDCO, Al Akaria explore potential merger or acquisition - Argaam

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T22:20:40.344624+00:00",
+ "mis_a_jour": "2026-12-27T22:30:40.857797+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46646.67,
+   "prix": 46377.28,
    "devise": "EUR",
-   "jour_pct": 1.22,
-   "mois_pct": -15.46,
-   "volume": 82.71148267,
-   "volume_relatif": 0.51,
+   "jour_pct": 0.64,
+   "mois_pct": -15.95,
+   "volume": 83.13038136,
+   "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3628,6 +3628,76 @@
  "actualites": [
   {
    "sujet": "Intelligence artificielle",
+   "titre": "Trump Says He Will Not Sign A.I. Chip Bills - The New York Times",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzBnZDVRRnQzV1A2U2Q5V0NkcW14NUZLX2ktY1pyekxXclpYMk16dkxDOFJGMzY2RWdNaXBYMjNFdU52WExWMmdOeXAzY3dUNUJpSWJVN0tMbWRrWHNLdmNRNy1tZlFwVjFTUmhXZ3pfRklwYUg0TkFrbXFDZ1Y0OXUyS29FSWZDUm5YR2V6OFVZaElnVlMtTA?oc=5",
+   "date": "Sun, 27 Dec 2026 22:19:55 GMT",
+   "vu_le": "2026-12-27T22:30:40.857797+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump to allow AI chip export bill to become law without signing - Yahoo",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMGpJeDJSdkt2WF9zNF9ha2pDUFFzX1dtQkY3QktucGZUWDdWZGdYeC1pd3dQUTBtRW1Bd05rS2dpRTNGMmxnY1J4V21uRU5yTzUyWHViNE54YUhGaTJZcEl6TmFpV1JfZy1WU0VRV3RhOEVaRHBaUTA0YlQ2SFZodFo5cmpRVmxmbDlMS241bw?oc=5",
+   "date": "Sun, 27 Dec 2026 22:08:48 GMT",
+   "vu_le": "2026-12-27T22:30:40.857797+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is Carnival (CCL) Fully Valued Following Earnings, A Dividend, And Leadership Changes? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX29oSk9VWEhwV0JfOWl6YTJ5QzIxaWxGRjZPUmtyRkJ4ckFNVjV6NjZJZFZrVXREU3h0bmhYalRDV21tZ1ZIbWVFcWhrdmJZWFJHX1NCb0lub0FXMU5NdGFqUXBkM2pBODlxLTVLUFRaTk1FOFh3NXk0TFVqN3BVTnU3bHgzM0NINnJ6NE1hd3ZLMFNRLWtQV3Fnd2ktWVJxR3VXYXZxVXZTRlNiekJjdWtoQkVQbmhQUU44a3ZVV256RDBxTmZuNzJlOWM1Z9IB0wFBVV95cUxNLVhjUkxQOU5DMHE3aHRoWUJjVEtyMU9BMnBkRTVCMjFQZE5zZzNETUoxZGRSNmE3cG5NeTlTNzVEQW9qOXNTeXl4eEZBRng1cTN4QXBSSGhvVDMxd0lBUF92NVRkRHMtMkIyY1Bfb2xDWmxQOERLeXVpZUJpN3k1LTZtampETmJNbWpRdTVaWjh0d1A0a29FZXByUkpjeGgwSlVobFNSSjdLWUEtdTVaMnFOT25oMEFwejlWcUhtcFpid0wtSmN2d1d3bzFRQndYc1lF?oc=5",
+   "date": "Sun, 27 Dec 2026 17:08:30 GMT",
+   "vu_le": "2026-12-27T22:30:40.857797+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Citigroup (C), Why Is Its Latest Update Drawing Attention? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS2I2XzVJWU5GMDgxQkJONndzS3RpQzl5eW9TZzNJa3paVTQ4aDNFaVhTbDN0bjZIdG1iZDNaNlMtRXQzY2FCVXZ1aE1pRnBseUd6UGpkNnJRdkw1dHVPdy1HbHZqN0I2X3pFb1MyLUhnWWxQY1R0M3EybVJndHRPVTBFR2xjNzVrbDFLOHg3cURKX0lKekpUblF6V2FQMVMtdVlzbjVrU3liWk9sY2tGRGNpYmLSAboBQVVfeXFMTjlNcXQ4bFFhNTF2MHdKQmpDZkRoV21Hd2t2Ym9URzdGY2NxRTd2MzBoV2ZHVFRDaHJibUFQbTZraEVJMTBISUpPQUp6R0NUYWNLbEVJTFFLbVhoSDlZNkJRQTFEQjE5aURSX1Z4ODljaDhvdVV1M2NHekxzOG9OcUtzeDNLVUN1dzhnMWJXRU01MXl1WUIxaGk4dVpuXzh6cUhoNFBHNFFHb3RMT1kybFNzQ19DcVN3U2t3?oc=5",
+   "date": "Sun, 27 Dec 2026 16:09:52 GMT",
+   "vu_le": "2026-12-27T22:30:40.857797+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "3 US Rate Sensitive Stocks Facing a Shift in Fed Rate Expectations - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWldzQkJ4c2JVbjhGb3RsT1loMUpuR3M0UDRraXVZdDNwdGtvS3dna3NfWWpnMWhXVjRnYVllT0pxaTJZaEx4eVN1Ym1LRndfb0ttRnJHbGxJZHY5cUs0ZTdlb2gwMWJjMk90UnRMb05wMWxOVDdYcEpXWTV5Vkh5Wnl1b0ptV21NaXlNcjg4NU5KUjNqMl9YMXpsblMzQ3BzMHdRb2NtV2xpeTZMaTlDQnpoUHR3VGIzdWdIZWtYemxrdDdIQ2t3UHJlQ3ZFVzVrYWFVMG5ndVdIMzTSAeABQVVfeXFMUFpGSUtCSjZUeHNyX0ZQNEpXNHA3emkyTTR3S1pJdldhbE53N2gzQTNGWDh1OFNkSVRydXgybGJCU05tOHRHY2s5OERId29nZ1l4SFd3YWhNSlNITmZ6eE1VV0o0NGxZZlBSbHlQUnJsdG52TVNJYl84ZV9mek1rcjA2WEdMMmNrRlhpWmpKY0hvZnF1UGVwMVN1U1FhbXN3U1MzOGMzcjVOTnVQclFId0s1TF9iZGFXM3RpaDNlNHFyandPc1JrVnI3QnRtTkNjX0N0TzJtZzBvSzVqRl9xWDA?oc=5",
+   "date": "Sun, 27 Dec 2026 19:11:14 GMT",
+   "vu_le": "2026-12-27T22:30:40.857797+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Caterpillar (CAT) Could Be 10% Undervalued Following Class Action And AI Demand Questions - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZElfUXVYUWpTSldwWm84NGoyMWxHZDRDMWdBa1BZWE5mWDhmUXZOT1lCcVEtcmV1UFc4LUVLcHhVd1VVRWYtLVdXaXZrS0hrcVV3WEhKUzlPN1BFMDNkaFdCOUFLUXNRV19WVkhXRDZvZnB3QkZUaGR2WkxXMmNoX1l6NlJvNDRBVmlSWEtEaE1wN2hTVmV0YkxfUlc5eGJFNDlLQ3BQcU9kTWQ5Y3JpckphX05oTG81bmFWWV9LMVhrRHdCWGJUb09ySU7SAdIBQVVfeXFMT01LYVoxNDJEUjlqSnpmM3hMaTcwbE1EeGV4RDA2SGl5S0loaHNQTkFtQWMxQ3ZNNk40RURaMXU2ank1VTl2SWFzWndjVXRVNF9BRW9KNXhMeGZMbHdNbXNTWVRndkdHNHQzYlRHak45bnJ4Umd0NGJuWGtqNXdQeHl4ZDR6bUp1ZXhldFZ2TXRTZFB5aHdGN2FncElMR0FWS2NXeUUxQU92dmcxV2ZERTVId0w1QmxTdnctWmFTb1kzTi14R2cwS3dJVDdPMkJDdFdR?oc=5",
+   "date": "Sun, 27 Dec 2026 06:10:07 GMT",
+   "vu_le": "2026-12-27T22:30:40.857797+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Rivian (RIVN) Stock Looks Expensive Given Its Cash Flow Outlook - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdDVSbk5CbmRiTWIxeTB2N2FJMzRCQm1QalIxSTNNNjBtbjF3S183bGRSY2hING9xSVlKYVJCU0JKMGE3RVRZbWs1QVNWRkl1X1BkWktfMXdJMDQ5ZWkxaXZXVVZ0NHZxYjQ1eU84NVhGdElsczEtcVJJSXNpSk02dXJMNkwzRUVHQTZlNDFUTHpCZVItWjNEMUY4eDZzMVpGNUEwbEcwbGlxZ19WMFZlYndJUFhaaV9pdjVFdldHeklOMEM2WnRHYWc5bW5tSFVvdkhaaGd30gHbAUFVX3lxTE9IZ2xCeVkwZEloUWc3S3ZoTjhuX2doU3Zoci1JWDlZTWt4ZW1mY1JweXdMVW5HY0pERTFiU3dLZkFNSnpvZ2FoUmJKNTlKVC1wOFR3My1lUkIteXdpTkhkMHd0MXZKZVE5M2tNdGg3Y0FlODQyMFJ0bUV0cEFHU05sbHltRWQ5dDVpcEFKbi1hbUltSkRIM2k2SjhLRkZDZkVvVzRNWXFCLXAyRWREaTZuV1d2NzR2bzFoTVlZVEFfTURxNi11Q2dFQ1hacmw2eGp5QjcwMy1vTnB1cw?oc=5",
+   "date": "Sun, 27 Dec 2026 09:13:13 GMT",
+   "vu_le": "2026-12-27T22:30:40.857797+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027 - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlJIdlNrV21iRDBNZEVXVmpWZlRwMVBtWGlfNXBRdm5lTFc5a3FHaXpJN2VsUElHSUo5SHM3OE51ekVQV1VhNVVUdjYtaTdHZmlUUGZpUmZnRE9zWGdOLUQ2RXQ2bHlSdlJqZ1NfU3J5ZGxiMUNxZ0o2dklHZ2Q0bmlTRnYyTVROOVlzRjlvUF9GMmFsaEdpb2NGVC1rOE13N2w5cmFpek5zY21wdlR5SHJDTUx2UWhJaEJyaXhR?oc=5",
+   "date": "Sun, 27 Dec 2026 22:07:00 GMT",
+   "vu_le": "2026-12-27T22:30:40.857797+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNkx2VUF1U1Y1bGs5U1ZwSGY4WC1SWnRVdEh5VHo2eXdwRURGclZKTEUtaHZ0VFdRNFNZVGkzRlFSX1VYWVIwbzdYSXVtQlh6bWxZSWk2N1doNDdmZVhkN3JQdDRVQ25KVldoanRRR1QySVNEMHJjR1lReHlrNnBrLTFlM2U0RUJvSEdPeU5oU2txLXctTkNjSENMRnlhQQ?oc=5",
+   "date": "Sun, 27 Dec 2026 21:57:03 GMT",
+   "vu_le": "2026-12-27T22:30:40.857797+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 27, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFJqNi1Ba0N1Vi0wWG9GZ0tpdnMweHVMdGdpMWtvNmdReVRBaDlBdEZYMm1kWk5sTDJ0WXY5MmFJYVBZSGI3S2xsaGdSVkZHbzN4T2pWa0V5cXp1U1ZQbWdlSklWallFcFhSNlEwRnRGT0pnMVEzdmR6Tm5zTUpHbFpnRmdVeklXd2g1T1F5UDNPU21wcjExeFZRS3Z4Q0ZxUnMtSnpJXzdRYzVkWkQ0?oc=5",
+   "date": "Sun, 27 Dec 2026 18:14:21 GMT",
+   "vu_le": "2026-12-27T22:30:40.857797+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
    "titre": "Trump says he won’t sign AI chips export control bill but it can become law without him - PBS",
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5",
    "date": "Sun, 27 Dec 2026 22:11:32 GMT",
@@ -6355,76 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DUnB2TTB5Nm4xTXRHV0JMbHJIcGxoYjRZYlc1WjlMR2t0YTM5UDNscmNCeG5Wb3dPeTZ0N1U1UUhhUVFtX0JmOW54MnBrZ3NyalhwNWhrQkRaWTNtNG1say1XLU1INXFHUFQ4Z0JtWnZrYTY3a1E?oc=5",
    "date": "Sun, 27 Dec 2026 07:25:00 GMT",
    "vu_le": "2026-12-27T07:40:38.141689+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "CXMT Corporation (688825.SS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EanNDeVRRT2VGSG9zWkc5ZzBhRWZud1Z0SkN5MmZpalJNWHYyN2l0WjdBOWlVbEp3ZmRLZDM5VlU3dHI1UHpndWw1V3JkQXZoZ19xOWpqdVo?oc=5",
-   "date": "Sat, 26 Dec 2026 10:28:06 GMT",
-   "vu_le": "2026-12-27T07:40:38.141689+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Don’t rely too much on AI, says entrepreneur who rebuilt Webb-site database - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNm80Q3B5dW96UlBaZGZCSlc1dGt2UWR2X2dTclBIYzliY1dKendjVDJBV2ZZeHhvLXVQZTNJa2FhY3JmbWl1ZVN1a2Y1WkFZUUZMQlUxYXRYc0pic2pabENZd0ZWV3MyeDlad0pyUHktbEwwcG54bHprYTFibnJNSHBUOE9DWjRJNlZIcHJKcEtCNGR5ZExfdjJwbjZnUkgyUEZBZ2ZJcWFvdXh5UzZRdFU3MGZ1c2FDbHdtQ293VTZIaVhrdWtiakdJTkotbGFSNktrNE9nTdIB1wFBVV95cUxPNm80Q3B5dW96UlBaZGZCSlc1dGt2UWR2X2dTclBIYzliY1dKendjVDJBV2ZZeHhvLXVQZTNJa2FhY3JmbWl1ZVN1a2Y1WkFZUUZMQlUxYXRYc0pic2pabENZd0ZWV3MyeDlad0pyUHktbEwwcG54bHprYTFibnJNSHBUOE9DWjRJNlZIcHJKcEtCNGR5ZExfdjJwbjZnUkgyUEZBZ2ZJcWFvdXh5UzZRdFU3MGZ1c2FDbHdtQ293VTZIaVhrdWtiakdJTkotbGFSNktrNE9nTQ?oc=5",
-   "date": "Sun, 27 Dec 2026 06:18:23 GMT",
-   "vu_le": "2026-12-27T07:40:38.141689+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5",
-   "date": "Sun, 27 Dec 2026 05:58:48 GMT",
-   "vu_le": "2026-12-27T07:40:38.141689+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dragonfly partner admits $150K Bitcoin blunder despite 75% prediction hit rate - Crypto News",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zOGxtZ0Z0N1JjVXJKdXRadkYzWXk5S3RlbVFMQlV1M2g2TGJOYTExbG80MlpYUHZXM0NYZ214OThpaUdnZHozXzUtMUhZbHZJY2lCUVlrdV9Ra05zZEt6aFFMbzZwMjBZSTJwa1hHNFZRMVd2UmVxOWZoYWdTc2s?oc=5",
-   "date": "Sun, 27 Dec 2026 06:38:00 GMT",
-   "vu_le": "2026-12-27T07:40:38.141689+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "[Perspectives du marché 2027③] L’IA aussi devient cliente du marché des actifs numériques - WEEX",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY1ROdjZMbEtDUDJmc3RoVDJ4WFZSY1hYMTNlYzlmRnl4SzM2Um5VaWdZQmNqbDFkUW51ZFJvTG51TU16N3FveEpzRGR2elJuUDBzRm1UNlhnUE5wVE1MWTZLVzhkOVFaNmx0dnZxWXBBcnNwa2lrbHBnTmQ5eFpmMkFBUW9VSHRBQ1Nta1k4eWZBTUx0UkxZRWRYMFoyUnV3UEZMSGh4U2w1Nm9yMEM0M3Rhek1Za1l6T21tX0pRd3VhWFFHVUtLcDZn?oc=5",
-   "date": "Sat, 26 Dec 2026 16:45:00 GMT",
-   "vu_le": "2026-12-27T07:30:40.955949+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Agenda Bourse de la semaine du 28 décembre 2026 - EduBourse",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tNUw3U0Z3YjV1MG1HQnJ5Vy1IaXlOOEZzeVNSTlNVR2FsREtqNi1Sa2ptTThrNW41MVJfa2hjUmx5VkxLUVRheUdjRG1nM2hGRmR6UUZyOEJSbU1rOG02X1RjWTVXMVlIYk04Yy13?oc=5",
-   "date": "Sun, 27 Dec 2026 06:56:55 GMT",
-   "vu_le": "2026-12-27T07:20:44.693892+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Prévisions USD/JPY de Citi pour 2027 : taux et objectifs de change - Investing.com France",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPXzhRajNKNGNrb3ZWbW9LWlB1LUNRSzZaeTZrQlMxc3RVSXo2U0w2UEFZclBreFRwODZpeWVjU0xOaWx5QUNqU1JpSTJhZFhJLW43OFg1U2thTWpXVmcxLVVuYWR3V3JNckxVc0dFMVV2bGstQnBUaElZeVl6OVlFRjM5ejd6X1MwYk1NT2JibG94aERSaEpQbjU5V0JxRkR3WDdwYlc4bjJlbUo1SGtZblgtYw?oc=5",
-   "date": "Sat, 26 Dec 2026 07:33:00 GMT",
-   "vu_le": "2026-12-27T07:20:44.693892+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Virements bancaires de Noël : certains paiements attendront lundi - business-times.fr",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ySkJQamRqU3RORDY3a0xhZUQybklmU0hUcXNDM25hc3VnemR3dkZqMjd3TkItNEtLME44NnN6MkxfSEhydkVjNjJ3UTZ2RmltWVotZWVXR2Uza0xqSnRMV3I1algzOHBzTDI3ejJjYnJ5aFN1M3c?oc=5",
-   "date": "Sat, 26 Dec 2026 08:41:00 GMT",
-   "vu_le": "2026-12-27T07:20:44.693892+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "McGlone : bitcoin sous 10 fois le cours de l'or d'ici 2027 - Bitcoin News",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFZEZUd6azZoa2pTM1Vtc0FNem95cWtsWHh5dE4xOTExcUZBM0toclliVzZSVkxkT2ZLclFMOXlrNkRFZ3JxZWVHZWZiZlhQZlctOGctWU5YZkNtNkh2SWQzSGFzZnRqUXdlODRzS1pPSUdkZzBnUU9xVWNwVzBJWGJOQkRETkp5RHlTZDI0STJvZlE2RlB0QnVEeWRCRkc3ZDNsMDhn?oc=5",
-   "date": "Sat, 26 Dec 2026 18:16:25 GMT",
-   "vu_le": "2026-12-27T07:20:44.693892+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Prix ​​de l'or durant la dernière semaine de 2026 : Le Comité fédéral américain de l'Open Market (FOMC) pourrait créer de la volatilité dans un contexte de diminution des liquidités. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWw1UlU0OUhLSXYxa2FpQWFYWTh0RXpIVm5uNDBleXEwTVRnS2JyYmwtQmJoZjZIVndjTFptWHdjeGlfNVhNb1hXaUNtN0tvTGNIVDUtMDdBYzE0emxPQl9qOFRiSmFQTnZmZDI0MEVrcGQ5R05qWDUxWVI3b25Uai00YlVHYjdPZFJPellPMWlpSDF3U2s2b2lOQUNqejkwakctUEZmMk1TQXRac04ydlVkSktHRDhrYWFXN2w4djBFMjhySlV3Z05xRnNESVU?oc=5",
-   "date": "Sun, 27 Dec 2026 07:10:58 GMT",
-   "vu_le": "2026-12-27T07:20:44.693892+00:00"
   }
  ],
  "erreurs": []
