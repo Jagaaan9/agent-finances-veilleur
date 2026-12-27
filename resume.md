@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46028.77 EUR, jour -0.12 %, mois -16.58 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45979.83 EUR, jour -0.23 %, mois -16.67 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Luxury complexes leverage Shanghai’s history, heritage as affluent buyers flock - South China Morning Post
 - [Anthropic] A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - The Globe and Mail
 - [Anthropic] Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - NewsBreak: Local News & Alerts
 - [Marchés mondiaux] Singapore stocks lead gains as markets rally over Christmas: Weekly Market Recap - Beansprout
@@ -459,4 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Indonesia’s Stock Market Warning: What Emerging Economies Must Learn -By Kresna Kusumawijaya and Rif’an Hanum - Opinion Nigeria
 - [Défense, énergie, matières premières] Stock up, stock down for Northwestern’s Pinstripe Bowl victory - Inside NU
 - [Défense, énergie, matières premières] Xerox jumped 42% as cyberattack fears push firms back to paper - TechRadar
-- [Défense, énergie, matières premières] Honeywell Aerospace (Nasdaq:HONA) - Stock Analysis - Simply Wall St

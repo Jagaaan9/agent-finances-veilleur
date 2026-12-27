@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T04:30:40.937795+00:00",
+ "mis_a_jour": "2026-12-27T04:40:39.686160+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46028.77,
+   "prix": 45979.83,
    "devise": "EUR",
-   "jour_pct": -0.12,
-   "mois_pct": -16.58,
-   "volume": 3.75304548,
+   "jour_pct": -0.23,
+   "mois_pct": -16.67,
+   "volume": 3.77633179,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Luxury complexes leverage Shanghai’s history, heritage as affluent buyers flock - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVXVUUzdVLWlBR29nQmdtU09TSDZ1TTdiaklyV3JUdm81S25GWUg0N3pFX3dQTjhVZk1PUjFqV1lFODBiZTYxOXh3MnNNNWJjaUREc3V1dHotT2E3cnZXem5pOU5wYVpRMFJYSHlmR0YweDNaTlo3R3Q2U0M3ZlU2ZVhfNDZKUmtOZHNuMWM2eUVaNUZxTU9CbGVJWFcySTh0RVpXQ2N6NlZnVm9aakxqMjFyUExxZmdTbjRtbNIBvAFBVV95cUxPS2VOZGczU3c1NU92bTd0RmsxZ1NGUEl6TkcyRVhpb21GU1BRVE5WcGdHS2Q3RTZOZ0YySC1uSklCak9QVUE2UC1Hcm1UV291ZnpyQ2dDT0o1T1k1Yldra04wR3l1YU4wQm9zOXUyVWhRNkdLVC1iRFkzek5TZXAwNGV4U2ZaQkQ1UkNRUXRCSmQ2Ry1GbkUtbE1FX1gzY1FJRVVUTHZqSS0zdlU3bWV2YWVkTGJ1Q2JWcnhJUg?oc=5",
+   "date": "Sun, 27 Dec 2026 03:00:07 GMT",
+   "vu_le": "2026-12-27T04:40:39.686160+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMVJuMUZCQ2F5dlFpRzFzeElYYm9RcEwzdXFaVXJpajMxWjI4TTNSMXY1WmF0YTNCanRJYk9mdHhnMUdLWmF6VmlhRVpxZHBoX2d3UF9nTW01cUlvbUJFUDlOUGlFRFZESTFlWDJoRkNMakFQSmY1YmJyekpNd2tYY3lUMjhFZGtCd3NEUV9mLXJTYTVlQVZLdVMyd0RDX19OdnNmb01vZUNXdFZqNlRxS3BwUGk0SjA2SXpyZVRoZkF5R2VTRVdqSDdka2xOLWRndXhBSjQwWFIweGRIMXFGVFY0ZkV1bnFSOXJ1cmQ5SG1sMXpaUl9CS2RVZ0ZTMk9uV0lR?oc=5",
@@ -6417,13 +6424,6 @@
    "titre": "Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTjFyb3hRRWhWWUotNE5BYUpxaUhENkZfdkRWaGJvX1V5QnF6bXVuT0phZ1M5RVJEZHV1Y2dROENKN1NHMnZxSkxMa2lpeFpTUV9nOUtvcjNhRXFSZU1kWWtlZzN1aXY5a0FhNF80WmQ0Y1lVNDlJSVZkMFZDMFBtZldPX1V3aXF6R2hTVjIxOWxsV2RMLWhCZjNXYVgwcFNONjczRGJwZ0dscEJtR2FqakZ6dkp5VzcwS2pEYXMtVzFzbVVf?oc=5",
    "date": "Sat, 26 Dec 2026 09:39:43 GMT",
-   "vu_le": "2026-12-26T12:20:40.176410+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - AOL.co.uk",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdE9OUTdHQmZuUHdOTW5oWGlmZGtKU3ZybGFHTHgxRUtJTko3YUdzNU1oWGZrV0lNUVlzbmpSY2h6cWx4eGhKbEZBanZta21nRXpKcG9lR0JDLUZaTXZueFNTZzBKX2pJNWgtTkdCR3BtMm9EcUJhV1E1eWV0M0J0OQ?oc=5",
-   "date": "Sat, 26 Dec 2026 10:48:01 GMT",
    "vu_le": "2026-12-26T12:20:40.176410+00:00"
   }
  ],
