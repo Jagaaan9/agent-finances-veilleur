@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T08:20:39.745249+00:00",
+ "mis_a_jour": "2026-12-27T08:30:40.563292+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46379.76,
+   "prix": 46458.17,
    "devise": "EUR",
-   "jour_pct": 0.64,
-   "mois_pct": -15.95,
-   "volume": 11.46035216,
+   "jour_pct": 0.81,
+   "mois_pct": -15.8,
+   "volume": 11.75203159,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,41 @@
  "actualites": [
   {
    "sujet": "Chine et Asie",
+   "titre": "Nvidia’s $115.8B Quarter Meets Export-Control Scrutiny - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRktjZjZrSjlPR0xmZ3R0Y3ZsYy1UYUt3RG5xbWxHYU11ZndCRjhVQlZlMFY0QkdDVE83aFNaRDc2NHBUcmxMMTZBNDlvVVZjZnIyVDBVcXBDU1VQWGxObW5jcHFPemxPUVVpZFpmR05JLUdCay12WHpDVWZlS3JVc3lQaW5NbDlDWENoSnNkSU5iaFkz?oc=5",
+   "date": "Sun, 27 Dec 2026 08:22:51 GMT",
+   "vu_le": "2026-12-27T08:30:40.563292+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Jalisco Chip Cluster Pushes Mexico Server Exports Past Cars - AI Weekly",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbldTZXBSYjdOUGNxdmpWWUpOaHptRTAwWnY1S1lQWGx1UjdSTVVtZks5NG91bFdKTW5QaGNrQnFaYlFLTTRRTzE4ZUlUNml3SGJKa1doVFpkTC1STDhBTW1lUHVHRW0wbWw5LS1vQmhBbGN2a3BqUGdMMFVmY1V2WXpVeUcybk9YUk9vU3lLcw?oc=5",
+   "date": "Sun, 27 Dec 2026 02:01:53 GMT",
+   "vu_le": "2026-12-27T08:30:40.563292+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SK hynix begins HBM4E mass production - Korea JoongAng Daily",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2xGcGZwdW1qMDgwQW9hYzlJSDMyYzM0amZaWUluX3Q3Y1ZkSFVSakdHZVlNb2NnUEl3YkNkS0x4OXEtZTlfYW9LNDlpeFFpaWdPbGhzTHViNThZRzVTMXNKcGgwdkVSMjYzS1RYVWxJVU8wQld6b0ZySzE2djBJV0tNQjZmVGRhVlpsTlJOZmJVbEFaT1RZenJR?oc=5",
+   "date": "Sun, 27 Dec 2026 06:56:41 GMT",
+   "vu_le": "2026-12-27T08:30:40.563292+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Capital One Financial (COF), What Is Catching Investors' Attention? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcHFXWEk0R2llSWtsbEo5SGF2elE1RmZTU3ZnYzgxN01MQl9yZThRUWF6TU5LQkpMZlZkVUdMZGpmOERkcVBjREU0TzRKY2hfN3RQdG9PMzFKTVNidkwxRHFkS0pubTlFV2g2TUxLYlVUNjVGbTloeXRKUHNHd21iWkpHR1Q1aFhPRFF1VXR5VVl2Tnc0OTYySzdDeC00bjNhYXVvNWxiSDZXbXpIWDllN3dFT0lPeDlKdnNoNDEyRVlBalR3YkZOYlZPWVRnZ21kTmx0ZVdNRFZhTmJJOHUxNjJhb1lJd9IB6wFBVV95cUxNdDBRMnN1dDZvd0ptamZDOG9LQkV4d25MTXdTV1RvdmJYVWZZRUtjbG1KVndoZU1ibTY4ZS1xRXFNRzNablZ2aHE1bmxONDlnU1N1VDNLUFJwejB1MkJ1RnRVVnpOV3Fjc3pWSjhFLVhLZi1mNEhuN3Fsb3JuWDk1eVVTVWctLVNVR1VIeDE3QkFmdWp2aE1uTHA2b1NGaFVyOW1sd256WWdEQUdWcWhJQ3UyMXVSd2ZvUEZ1UUQ2dmtMaGJlU1haS0N4M2hCeWVQTUJjWTdJSWs5REt3UGZ4ODZLWVl5c2dVdHdB?oc=5",
+   "date": "Sun, 27 Dec 2026 08:11:17 GMT",
+   "vu_le": "2026-12-27T08:30:40.563292+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Defensive Stocks for Sticky Inflation Including Costco Stock - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTN0WmhSVWx1UV90RUpmcFAyQ19HZTJNcC1Sck9KS3VpbWd4ZUdYM0lwelBFMlRjRE9tMFVZNDk4WXJEbk9lYzF4TjFva2IwcGdQekUtdnlmVFp4Vk5mb01TTEoxbWx6SXNyYXN0YWZpaV9LdjdfdzhIU0UwMjE1R1ZQenFzVlBjTHQ2UWIyU3JNMERzc1lEVFVtUGF2NUpyR3c?oc=5",
+   "date": "Sun, 27 Dec 2026 07:07:00 GMT",
+   "vu_le": "2026-12-27T08:30:40.563292+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
    "titre": "AI-powered hackers breach over 50 Chinese payment firms - China Labour Bulletin",
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelZESDl2SlpqNVplejgyTmZicG5JWWEtczBLc2Etb1AwaEx2emNHSUVTazVoU0NaWXJZYkxkVndxSldQMnZwckg2MUFlRzJiRDFLZW90bG5KbEFrQWozUTlBWGF0bGpZZmZwc3BPSFFpQVprblJoOTNaT3FSTHBraVhwM05fakJZd1hmRlplUFJQcWpRQ29kdjBVUkRPMWpiZWxKYlJMMDlmd0pW?oc=5",
    "date": "Sun, 27 Dec 2026 06:39:00 GMT",
@@ -6389,41 +6424,6 @@
    "titre": "Kenrik Industries Limited open offer receives no tenders - Multibagg AI",
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWWxaR3p1ZmpIY0ZEdndLNUs2WTZMNkRpNU1kOU9HUkNpUXZCaXFkd0pJSW5FY3gzU0VDZlpLYU4wNm5xYzFtR1FvZVhDSnRtZFZvbGdNTnhvRm84WmlMUVlmdlg2X2pJTDVUXzhGLUVZQlVQMXotWEZqdDl3RVc0UlRlSXpDMEpPbmthLWFmNEJpd0lWVlV1WGY1UlM?oc=5",
    "date": "Sat, 26 Dec 2026 06:39:00 GMT",
-   "vu_le": "2026-12-26T16:00:40.697836+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Technojet Consultants Limited backs Rs 48 per-share offer - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1RtZTAwdTk3SjRrUmk0RjlCcnVIN2JoaHFPMEk2bDh4N1hmQkt5Nkt4ZmN2UFhPZzQtcVVUOUhScnpjcDZoZF82N1psOGx5cFJaOXBtZXRIZlliV01fLUpkaWlZOXdzdzF6SmFJUkRoQk5adnB0d3kwY1Z2bjRMT1RVejhRVHZDenJGQ1BDa3RraUtiOTR5b01sVFVmRk0?oc=5",
-   "date": "Sat, 26 Dec 2026 05:58:41 GMT",
-   "vu_le": "2026-12-26T16:00:40.697836+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Oseaspre Consultants Limited Open Offer Found Fair at Rs 48 - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0c1OE45Y015NTRDSW04X0lqcEhtejFjOWRMVkMtN2pfYXAxaDlHSkYzTzh1eVBTbE1EbFZUWjVMWHdJcnF1aHF4eHFxalVQUG0wXzUxR1ZRRTg2X2pfbXBVRElnU04wWGpRSkxCU2l2MTJuZUt0Qno2c1JheWtyQw?oc=5",
-   "date": "Sat, 26 Dec 2026 05:19:37 GMT",
-   "vu_le": "2026-12-26T16:00:40.697836+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Oseaspre Consultants Limited independent directors back Rs 48 offer - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWtpc0FFczlSZG96Nmpad1hmdzd5Y2tTYkhsYy1GdElVNm51LWJsNVZ1WDllRXpSTXJOU1ppWDluajZONVpxdkVuSUNmbEFtTmpOcDc4a0ZDc0MyMTJLMWZyZEtEdno3a1dDWkNqUkRQMEUzUUE1VGxUQXppaXUyN2hva09YVmlEN1dULVl1am9HXzhKc1BHMjYzUkdrMklI?oc=5",
-   "date": "Sat, 26 Dec 2026 06:01:44 GMT",
-   "vu_le": "2026-12-26T16:00:40.697836+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Altria Group stock: Altria sets GBP 40 final Imperial offer - AD HOC NEWS",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZEgyNG40OXVYc0JXVENKUXRISEdjcngtZi1XZkpRWjNCalJ2NmEtSjlrYjJZRExRR1dfU2ZJdzVpSVNrQkxGN0J6MGpGWGxMdDNGREIzT3pNM2JxcWFwTnFhTFZ4Mjh3aHVaZmVvRzROckFSTUxpOUtiTWttNUhST29YaVNhb3FmQUxEVWVtQ1FfVUpNRVBUSGRVb2tBY2dMVVA2cnk1X2lnV2V5cmRZLUtXWTluRzlhNkREb1JR?oc=5",
-   "date": "Sat, 26 Dec 2026 10:06:29 GMT",
-   "vu_le": "2026-12-26T16:00:40.697836+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indonesia’s Danantara puts 0.5% toll on coal, palm oil and ferroalloy exports - IntelliNews",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUUZNVHA1V0U1NWtGRTBoSDVrUVVvX2E1UTFlOFlpVVlrUFZlVkNUUDF6bU8xVHRSNEo2VEtvV3hqS1VYaXNzc3VGdW5lMzItem1rTks3bWdVTi1rZW8wMEFNN2dtTmEzc0RzV2FLY0J0UEoyNlBsMm11dnB2UnBONFpyLTdQdGF6VHR4TUZJSmwzWk1GVDMyMVR1Rm5IS3FQcDJaWWZB?oc=5",
-   "date": "Sat, 26 Dec 2026 06:21:45 GMT",
    "vu_le": "2026-12-26T16:00:40.697836+00:00"
   }
  ],
