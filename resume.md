@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46629.05 EUR, jour 1.18 %, mois -15.49 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46658.31 EUR, jour 1.25 %, mois -15.44 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Pourquoi l’or baisse-t-il de 16 % en 2026 ? Hausses des taux de la Fed et dollar fort - FinanceFeeds
+- [Intelligence artificielle] Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip. - The Motley Fool
+- [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
+- [Défense, énergie, matières premières] Defense Stocks To Watch Today - December 27th - MarketBeat
+- [Défense, énergie, matières premières] Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - Yahoo Finance
 - [Marchés mondiaux] Cisco’s Next Big Move Could Catch Wall Street Off Guard - 24/7 Wall St.
 - [Banques centrales et taux] Le WSJ alerte sur une nouvelle menace d'inflation, prix en hausse - Bitcoin News
 - [Chine et Asie] HK ready to anchor a new era of global bay area cooperation - chinadailyhk
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027 - Yahoo Finance
 - [Bourse de Paris et Europe] Comment les appellations d'origine protégée (AOP) sont visées par une loi américaine - Bourse Direct
 - [Chine et Asie] Hong Kong export data kicks off holiday-shortened week - China Labour Bulletin
-- [Chine et Asie] Russian court fines Chinese tourist for ‘inciting hatred’ in Vladivostok video - South China Morning Post
-- [Banques centrales et taux] La veille de Noël, 100 dollars coûtaient 8 euros de plus que fin 2025 - www.crypto-insiders.fr
-- [Intelligence artificielle] SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead - KED Global
-- [Pays émergents] Indian Stock Market 2026: A Year of Volatility, Resilience and Reality Checks – What Lies Ahead in 2027? - JK News Today
-- [Anthropic (FR)] Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy? - TIKR.com

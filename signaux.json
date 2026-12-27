@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T17:30:38.526303+00:00",
+ "mis_a_jour": "2026-12-27T17:40:41.355039+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46629.05,
+   "prix": 46658.31,
    "devise": "EUR",
-   "jour_pct": 1.18,
-   "mois_pct": -15.49,
-   "volume": 49.16420215,
+   "jour_pct": 1.25,
+   "mois_pct": -15.44,
+   "volume": 49.24281222,
    "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Pourquoi l’or baisse-t-il de 16 % en 2026 ? Hausses des taux de la Fed et dollar fort - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aTmg3eFNxUUZOeG14NjdqNXlkZ0ZxNnh1Z3diQkFBN3RwQXRrLUx6Sk16Q3NDTVBBNWs2NlVkRUxIT1YxOHJvaU5jYlNHQ2tQc2lrU3RER2w3dEtFQWc5Tm1DZDkyUk1tb2hEVk85dw?oc=5",
+   "date": "Sun, 27 Dec 2026 15:30:03 GMT",
+   "vu_le": "2026-12-27T17:40:41.355039+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMTJaY1Vqc2tUdFNKQlJlOV9vQ0h1WXFtbDVRZWY5MnZ0cE1iZF8zWmpyOU1vLUtKYVJQT0N0a0d3ZGdzWml3LTZlNkZPRGY5eWJDWnJyZkIwTEdLSXU4cy10NkNLX0p3cmx5VHB6eXJWaXZ3NTluVUpXME9nZU94dXNnZUx2UUhvX1Y3S25ZYTBaOFh3SzIzS1FXbzR3eWRBaFNRSnBRdEZubjdNUHZQV0NtaUFjYlM5eG0xMnM1TklWc094MmhkWW1Mcw?oc=5",
+   "date": "Sun, 27 Dec 2026 17:30:02 GMT",
+   "vu_le": "2026-12-27T17:40:41.355039+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYlpSbzFRUzVRdTZDbmtYX1BVZUs3azFJa05fQ0NSTjZnamIxQUpLRFpmV3lKU1ZhcGZLSzk1ZnkxZzZLZjFBYnJ5cEZGVGZWcmFsOGp1SFZVOVBRSVRzeHFwWWt5T2w4TTZwMnRCelF4VTlVc2V0UndTTFJXM09VYXdGMG9zZjNrRE41NWgtbzFqSkFBaVV3MzUybXV1dGdVWURSTmhNWnNmbS1qX0licFNvYjJMZm1CX2JSTXJ0SHJ4MTBJYUxtUWhQRkQtYjFOUWlWZHF4Q0FXQ043?oc=5",
+   "date": "Sun, 27 Dec 2026 16:38:19 GMT",
+   "vu_le": "2026-12-27T17:40:41.355039+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Defense Stocks To Watch Today - December 27th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcEI4djk4UUh5elNXS082WnZlUWlmRi1BR1RVbEhkWW9kdXJOMnZOYWl2MmhzV2Q3cks3UHRkQ2E5RFplc2NWM0dDb2Y2dnhZbGRQQkwwWEMtY2VyZnA0YlBBVlEzUWNKTG9CcEF1Q2lmQkhzdHBIcnFMUGtZaDFqWkd6ZmVIT2tQUXIwZDB3X2JORExLLXlQQXI1VVJMeU1veTZTaw?oc=5",
+   "date": "Sun, 27 Dec 2026 17:30:51 GMT",
+   "vu_le": "2026-12-27T17:40:41.355039+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3lZQ0xENGJUOUhaYUtkeDE5ZXgyekIyNWJ2cG91dmZCNmU3cmJaRjl4TklNRHBRTG1YbU9SZllsQkdBRzhULXlHSzNoMm1nRFl1OEt2TWVQenk4WmtkVmkzM2s2MWpZYjViWFU1dUNzZ3VvVVhZOWtycmN3bEZUMWVxT0J4bVZSVGlrT3Z0c3dBdGxWMmN1SldaaVgwcFMt?oc=5",
+   "date": "Sun, 27 Dec 2026 11:23:01 GMT",
+   "vu_le": "2026-12-27T17:40:41.355039+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Cisco’s Next Big Move Could Catch Wall Street Off Guard - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaExLUWlsWEZpZkNBRnFJYzluZk9vMGpWeWtxWjNCVWxLMnpjTUY5S2NQZm1vWnV4R3JpUzR2UEg0TXdIczJoZXU3b29jbXV2ZjRjaWpFZmFjSWY1eVlYemZjc3RTRHdDWTc0OExIWGdrdzFqaDlJbkRvdUhmVmxKMGFGM2pjRm5OTDhBVWlpbGp6Mzl6R1ZTbDJPVEFoYkE?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOSmppUFVTbFJ6dEtndmF2WUUxekw4NWQxMG1NU09JSFV3bVpvVEs1VnZaU1ZucDlSSHJScHA5clJwM1RUcEUta24xVW5tZHNSN0dScTItRkViakl5UTk3NlgzRlFvM0JPTU1DRG5ybVdPdjI3VDZEeVVMN1Zjc2dCTVM2Z055UHcxZTliZ3J0aVRPeGFycG15MTFRam5BazM3aVpVeGpDRXlPSjBYUXhlRENpd1BscVF1SWViM01FYW9vdXg0ZjB5OUNIU2pOSXV2VnBfS1puSzE0aEhhZlk0N2xMRDB4eDJEV2o2UmZtangyWWVNa05vbU5ld3ctUGQ2cG9UYnlDdWxlWGhUa3J5c3Rvd1pKZHp3Ym80?oc=5",
    "date": "Sat, 26 Dec 2026 13:27:30 GMT",
    "vu_le": "2026-12-27T02:30:40.832195+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "How Share Buybacks At XP (XP) Have Changed Its Investment Story - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN21LUjdoalBuLXVQaVhCdkUtWDRya1RUekNMV1ZGaXVjQUdKMlFLMy1fc05VY3I5YnlTQkhkMjV4LXl5VDhjT2hCOXJUNlZpQmFHLXF4WmdtZDJKRWQ1bkF5MlhpclcyYkoyb2RsbVZ1T3QyallXMWNIQk9nZGlIRm91T0N5NVV4bkoyd3FRaWZPQ2picGhwWG83UVIzOFBETzlhS1FJX19Cc0pzeUFEVW52NUh2bDNQaUJZWGJZVGxIU1dXbFZ5NkRyNWNoUdIB0wFBVV95cUxPaWRkcVRDYWQ4YmFaWHA3Vm5qRzllZXhMbDc3a3U5Y3oyZS1lemRLS1JXaW1mYTg2VWdOZnp0Rk4yaU1BY2dUM0RJU2pTZ2xRQkdlTnZQMzAzdGZWdGhoaWRZRjMwWWRLTzAwZGk1d1hON3Nmc2xyaExrUEtUb0RzR1k3UmxXd3NsYWJMZ2N1N0Jsb3dOaklDczdrRFZRcmJzQXQ0anJ4cFpNUW40enI4cHViV0hOeFV3WnU0WUJvMGVqTVJFZkdTRmZCVDFxWGJLbllR?oc=5",
-   "date": "Sun, 27 Dec 2026 02:11:01 GMT",
-   "vu_le": "2026-12-27T02:30:40.832195+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Stellantis Stock: Contrarian Value, Large Upside, Not For The Risk-Averse (NYSE:STLA) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUTdMMHZ3X00yNGJ3ZzRFVXZLX3d1Nng1Y1NfdFFsTHFkWTZVTW1teUt6SENja1otNVRjU0VkcEtseEt2NlJ4b1JiQWl4Z2pGMkYwb3lDQ3QtUW5paGVxVUFHVmhNa0JOcERrS0pGbi1aRDhCcEhOdzN1RVVyTEl0WTVpVi1oLVNZY29ReEZ0MkJuUWotYTZBX2JUY2tDSzRqQ25UQnhGbGowZ1dFZGJJMlRrdHFVTzB6TW9oaHVUaWdjd0FTdGhOX2wteVRSdw?oc=5",
-   "date": "Sat, 26 Dec 2026 04:27:00 GMT",
-   "vu_le": "2026-12-27T02:30:40.832195+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Defense Stocks With Long Term Revenue Backing In Uncertain Markets - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWmdMaDVESi1NZmgxYl85cmRQUUEydFY2MkZYM1dTVVM4SzNNODI2bWZuVXRhRzR3U1dRRWZCdXh2MFkxNElVcUNoSEFZZjF6MkVTX2tDOG5FVGxzQkQyN2k1ZUF6MGdRRl9oWU9xVDdNcmpqUThWYVIzcUtKUVlldnZWWGEwckVOcG5PWWVIZmxiQzZEZEtpYkFmZjRwOXk2d3F3dWdzZTE3SkJfY3lUb29uS0RaUkh2Ty1kcEdYODhmVGtxQzFNMXl6cjFvMlM1MlHSAdcBQVVfeXFMTXBvdm11b0ZCY3lMQmg3WTR3LUdVdk4ydEstVW5qdWZ6VFFpS2JIcVNJUHhuX1ZVOC1DaFM2ZHhTU1NLeHJNLW5NZFRQazlCX3VPWlcyMldmQjR2QWNVZVBlaHRRVGRFU0UweVF2ODNXSDRYSTFrbTJzcWdQYVVvcG1zNWxpb1p6LXVtMF9wN0RIYWd2UUdtVnRQbExSeTMtU3ljNnRoQWkwcktLVzVXQWZ2ZGNybC1ocWl3TmdmcTVIanFMbWJtT1Nnc2FyejBJT0paX21jM00?oc=5",
-   "date": "Sun, 27 Dec 2026 02:10:26 GMT",
-   "vu_le": "2026-12-27T02:30:40.832195+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar américain est en voie de réaliser sa plus forte hausse annuelle depuis 2022, sur fond d'anticipations de hausse des taux d'intérêt de la Fed. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0xNUEFvOTVGaUIzcVM1bnQzX29fb3J4VjROa0o1cnBESC14Q1l0eEFDVTYyakU0TlFUTFNoY0ZPN21DWldmWmZSUjFGcHVTdEZ4VlhBMDdVam1Vb0ttVEtEeFBkZjBYOUwwdnJDakg0bWNUSmxFdUFUdnZ1RG02QW9GWktOV0JOV1VjWnhZNS1HYWgyN2RjRkZmVXlVWHdPLTFzYlV2aw?oc=5",
-   "date": "Sun, 27 Dec 2026 02:12:45 GMT",
-   "vu_le": "2026-12-27T02:20:41.332139+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le prix de l'or mondial se redresse de manière inattendue, les attentes de taux d'intérêt inversés - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOenc4UmlFVVlpTTE2eVZ3cVVxNmowOGE4X1NvM3I5aVRmbXJaX3VkeXptV0xaVTFoeVJtbXI2Q3Q3MGNlZ0NUcHNYS2tCQkkxODJVM3dkbHpCNE85ME1HdkFVbzAxa3lVS0doamdqdFEtcEYzb25FSllYelpENjcyR0YwcXh2bU9HdFlFZjZsZF9zNVFNUVZXaTJ6NU5sb1FtRlpqS0I4QXFSNVhTU2dF?oc=5",
-   "date": "Sat, 26 Dec 2026 06:08:30 GMT",
-   "vu_le": "2026-12-27T02:20:41.332139+00:00"
   }
  ],
  "erreurs": []
