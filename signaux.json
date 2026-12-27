@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T00:30:40.270447+00:00",
+ "mis_a_jour": "2026-12-27T00:40:44.317076+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46155.96,
+   "prix": 46121.4,
    "devise": "EUR",
-   "jour_pct": 0.16,
-   "mois_pct": -16.35,
-   "volume": 0.15165249,
+   "jour_pct": 0.08,
+   "mois_pct": -16.41,
+   "volume": 0.41732946,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdzZYVGFfalFpU3VrVGI5S0txNmNVTmdiVVVUZ3FjOWtCS0NVYWVEdzNZNjQ0OTJXRE5uQ19kR2lsZmF6UldHM0EwZl8tYzZQZUtPbTFYTzNULS13ekZoMWRKVzNUOG1ic3hjYXpyZ1VESXIxVGFzRmRQdXM2WEhFUlZXbXBaT3RjZUhlUVhicmNlNjlWWGZrZW5RYlhRbjFTUXFITERWUk1SYk53QWhkVDhTc1dFMWQyeHNmaHRDMA?oc=5",
+   "date": "Sun, 27 Dec 2026 00:33:00 GMT",
+   "vu_le": "2026-12-27T00:40:44.317076+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Is Wall Street too bullish for 2027? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1VOTEx3bHhjTWdFWWtSWTRrX05iWnRwVlNVWDRpYk95djQ2ZmFZM1ViRFZpUzBiZkJRQ01EMThlNzJjV1dLeW1GLWRFR3dMTDVObEl4RllvZ3JiSXR0V0JpYzZybEVUSnNhQzRKNWtHTU1tTnpWZmc4cm5uS1k1UjVVcXBiRGZaNXRHdWRHYWppZzJCMVZ4bw?oc=5",
@@ -6417,13 +6424,6 @@
    "titre": "A Historic Deal Between Apple and Amazon to Boost Satellite Services on the iPhone - آي-فون إسلام",
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUzdzUUZnMVYzSEk1QzFncGt5ck1QQkR5aDFWanAzVk5DVWE1bUdrYUFGVFhiRlpWUUs4WXcwNkV1Vk5jZmVVZURES29YVzNGVFVsMll3T0FPUzdwV0xKYkJwNnlrd2lQd052d1hyUFROZGdNS2RoRTd4SThiOGpoOEw4VmlGZFU0dE5EcnR4RE0zdG14RjRQYWNncHpvcFp0blhjckVySDlPdWVRcElGYTMxbFBEc0hyNHZUZkt1MVE1WFM0YnpvVENiaVFqdw?oc=5",
    "date": "Fri, 25 Dec 2026 17:02:07 GMT",
-   "vu_le": "2026-12-26T09:40:37.809095+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Rs 11,400 crore in 3 years! How India's IPO boom minted a billion dollar fortune for investment bankers - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZkpjU3hGd0hsQ01MT0FoQU9uZjd0eEU0by1fc1BENVdtZzkxOXdjWlRtNndQaGJnZ3gxbzdsdkpEaEhNVFBnT19BWVlCQy1qWjAwWG0xU2o2Z1VvdVJfRXJaZFhaUGlYd3JLRDFnaFUzR3ZzemFJS2xJOEFXNmc0TnVuR2prMzZrYml4eWN5azN4OVZLOTVvbkVPVDlGNkJPWWwwUmpzYVVRRk8yMWdGaU9lM2xQYy14NXlHU0hVVVNXVlNsTlF0eHBrNldFTlJYLU4tSEg0MXNDOV9UeTF4YUVMSl93M01OaXc2WDdacXZkYXNfUmE1QmNGRVVXOENXQnfSAYcCQVVfeXFMTlFkX3NtdXNOWjBFSVNDQV80Yl96RnRYcnNwQzI1dURWMmVKdXJYUmxXYzRUZGNkZFdLQ2ZRY2M3bHd3bHB5TS1uckhNaUFWZmpJZmgtd0V4WERTak0wYVB1M0UzTzBNelUwYlhqT1FicHo1a0lWYVRTejI1VFB6RF9LSm91bW5sVzNMVFFhSmwyOElnc01PaG91ODBQbWMyZHk0ODMxVkhqR1pQLWN0Q2ZMTU5RSXN1MTBFY1dhU2ZYbE81SGJzdFFJanM5MXYwNmZDakJxMWg0bzJRUGtCZ2dkRU9xNUdGWXJxQXB5YjFPT01YeG1PM1RWYlpjd0VqbG5YUnBQOE0?oc=5",
-   "date": "Sat, 26 Dec 2026 04:18:42 GMT",
    "vu_le": "2026-12-26T09:40:37.809095+00:00"
   }
  ],

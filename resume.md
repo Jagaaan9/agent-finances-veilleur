@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46155.96 EUR, jour 0.16 %, mois -16.35 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46121.4 EUR, jour 0.08 %, mois -16.41 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - The Motley Fool
 - [Marchés mondiaux] Is Wall Street too bullish for 2027? - Yahoo Finance
 - [Chine et Asie] Can AI topple live-action? China leads as microdramas captivate global audiences - South China Morning Post
 - [Chine et Asie] Asian Stocks 2027: What Goldman Sachs is really betting on - AktienCheck.de
@@ -457,4 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - The Motley Fool
 - [Défense, énergie, matières premières] Top Defense Stocks To Research - December 26th - MarketBeat
 - [Défense, énergie, matières premières] Columbia Small Cap Growth Fund Q3 2026 Commentary (CSGYX) - Seeking Alpha
-- [Crypto] XRP price at Dec 26, 2026 at 12pm EST Crypto Prediction Market - Robinhood
