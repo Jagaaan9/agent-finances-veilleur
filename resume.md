@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46368.31 EUR, jour 0.62 %, mois -15.97 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06926 USD, jour -0.16 %, mois -2.52 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46404.5 EUR, jour 0.7 %, mois -15.9 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Gets a New Claude Story to Watch - Barchart.com
+- [Crypto] Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027 - The Motley Fool
+- [Crypto] What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? - 24/7 Wall St.
 - [Anthropic] Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - AOL.co.uk
 - [Chine et Asie] China Renaissance 华兴资本 - yespress.io
 - [Rachats et fusions] FACT-CHECK: Michelle Alozie Not Buying Rivers United for ₦530 Million – Club Is Government-Owned - Howl.link
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] 3 Defense Stocks Retail Investors Are Researching As Geopolitical Risk Returns - Simply Wall St
 - [Défense, énergie, matières premières] Moderna's 745% Surge, Kioxia Tops Japan's Market Cap Rankings: The Winners and Losers That Shook Global Stocks in 2026 - BigGo Finance
 - [Anthropic] Zoom: Deep Value, With Or Without Unlocking That Anthropic Treasure Trove (ZM) - Seeking Alpha
-- [Anthropic (FR)] Quel est le meilleur segment de l’IA où investir en 2027 : les puces, le cloud computing, les modèles d’IA ou les applications d’IA ? - WEEX
-- [Banques centrales et taux] Les cours de l'or ont continué de baisser aujourd'hui, le 28 décembre 2026, la Fed limitant leur potentiel de hausse, ce qui laisse penser que le précieux métal va augmenter. - Vietnam.vn
-- [Intelligence artificielle] SK Hynix launches next-gen chip mass production - Taipei Times

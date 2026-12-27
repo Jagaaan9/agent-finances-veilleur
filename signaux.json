@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T21:50:56.026561+00:00",
+ "mis_a_jour": "2026-12-27T22:00:40.764764+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.07093,
+   "prix": 1.06926,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": -2.33,
-   "volume": 104463,
-   "volume_relatif": 0.51,
+   "jour_pct": -0.16,
+   "mois_pct": -2.52,
+   "volume": 31,
+   "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46368.31,
+   "prix": 46404.5,
    "devise": "EUR",
-   "jour_pct": 0.62,
-   "mois_pct": -15.97,
-   "volume": 79.93589256,
+   "jour_pct": 0.7,
+   "mois_pct": -15.9,
+   "volume": 80.04583429,
    "volume_relatif": 0.5,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,27 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic Stock Gets a New Claude Story to Watch - Barchart.com",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmx6blRERGg3dkZIdjRkc01UQjM5WkI2UzM5OUhhNEhYUXNnNE1PR2ZhRnF4VzFlV044eUVhVFpkSmk4MGdUVGZoZ3BYM3R4M3dxb0pYdGl5VFhvSXZaNFRfMnJEckNKOG53VHRvSVZqOFVkeWdFbVl5N3FtVHhabldEcXRyQ0poaS1XaFFiM29GMlljajFv?oc=5",
+   "date": "Sun, 27 Dec 2026 21:51:20 GMT",
+   "vu_le": "2026-12-27T22:00:40.764764+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN1BBNVNyajFCZ3J1TDFmT3BGdjZqYjN6OWcxZnpwSnJVaXM4OHFVUkxhN194OF95T3NJZHFLS1FPTjd5MEllNXlrc2t4Wm5VeUlVM0xOVXBtTFZsbVNRdFJTd21UTEM1SUVSbmlkQTh0M0JWRDJISi1MYnhzSWNqRDlGbFB6RE1zWlQ4R1EzTHNQTDluNXB1Ulk0Sy1nbDBxN1pPQTNqaG5rOXB4WGZGLUp6MnhxOEFIOG5aRXdhREdMekxwS2h1RFRmOVpzYWpOLXY4WDluSXNIbEkzNjJCTjg2VHdkTlVqQXBlVFJ1NFp3aWlBRW01TzQwUEZuQQ?oc=5",
+   "date": "Sun, 27 Dec 2026 21:47:44 GMT",
+   "vu_le": "2026-12-27T22:00:40.764764+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObkRiRVhyY0tIVXY4V2pYQXNKTDhYaVV0LXFQc3NPcnpKd3ROME1KbkVwYk43d0JNblJXaFdHbFl5STVMT04xaWpmTFVOUFRkMkpmNjI5ZUdDUVRkeFNIWTBpc1F2SVh6YUxtdUFNSTVNcTdIcEdhMmJVR0FDV1pUT0NjYUZaeXNEaDVZVlNiUHBKWGFwXzJPOXliUFdWWDBmbVcxQXhadVhoempFemVLV0d0U2hKb3kwLVJ6SFdpMmpHclhkSHZRaWJR?oc=5",
+   "date": "Sun, 27 Dec 2026 21:57:00 GMT",
+   "vu_le": "2026-12-27T22:00:40.764764+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - AOL.co.uk",
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczdPeWFJSHRWRko3LXd5Tm1TN3hGeTFNN2ZyV0x4dHFpUjIydk1vRHdfbDFkVko3enF1dy1la0ZMVjhsQ1BvbG80TC1PNkN0a2xOakxwSm5rNnBsUFQwMzlGQzZsaDJZaWZrTjJHNVd3cmpCdHZhZTBjRjRJX211YUM2SGVvNU0?oc=5",
    "date": "Sun, 27 Dec 2026 02:20:00 GMT",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNX2REUU5TSVA2VzMtX1JWTW1jNFFKc3EyV2FqREh5c0dkSHE5TFoteXhOcjhuOXI5a0NZWTZNaXpXUEMtem8xcXNGN1BmZmVEMmxNSVExN2VYNE11M2xhM3Z1enZQN1IwRzdOc2pJNWNNZEpzMFVtQ29PVk00cWljektaeVc2bDdnUVlrUndVajBrSW1vclYwM2lSdEJDeUdnVHFKa0V6d0ZmTGtZeVYwMUNwTkxoVlNNOFEzbmxFRmFjcFRiQk9BR29hUUVPa1JvQjE1RGpSbTdGZVRiMjlGZGlWTG1SWHpUd3dkdVhYOGpWVnJt0gH6AUFVX3lxTFBqZTNHeGpudHRySnhNbVNCQ2c1LVQwaFJZUnFlUmlPRWlQdmpVeDJqNFhVNlMtb2I3YzRiUFRtYVRpVFl4cU15d21uMU9pWF82ZDYxeEVBbnhOUWxaT09XOFZFRFNVZTJNNVpTLS1NaWl3SVhnMGhSX2pHSEFSdlRfWld5RllEdEhlbDNfQlVJbDdoU2xibUpIOFpfVnVDRXpOeG1UdElUa0x3TjRxUDJPdXlIRXA4YktCSWNlbjVzSzY1TER2SGZ6d056eENJTDlZRlFDUlNobnAwOEJyWVc1NUVBbUk1aGlPMy1RWVRIcDlOVUVHelF2VXc?oc=5",
    "date": "Sun, 27 Dec 2026 06:56:26 GMT",
    "vu_le": "2026-12-27T07:10:39.650550+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 27, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc2xFZ2tVWkZvWkhFVzNsb1JJS1JkTDhJcmo2LTRBWXdCYTNEMFdROGlPa0Nwa25oU29QMXAwS3RPWXR5Y2JSMXBtSk9TYzFLdTZVSnphTFhLX0RHZVN5bURfVEp0cVpCWGNxVGhKYm1LN3RicnY2QldQWlVSVXozMDBoNDRuU1Y0WTZkOE10aFQ0NVRiZkpORlpDeGJzVG9TVnB2S09hTjlFeDJKSHc?oc=5",
-   "date": "Sun, 27 Dec 2026 07:07:26 GMT",
-   "vu_le": "2026-12-27T07:10:39.650550+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027 - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONnk0Zm1MYVlwWGl6NWlSeFFVWnk1Xzh0dHNRWUhLYkdvZXNuTTFSN3lSUjI0RnkwUGJ0Vm1Wb25PeEdrcHA5T016UkxGaFZGN0laRnJSTEpYLXd0Tk1EMzNTd1E0Q0NIcGh0bmNGcGVRbmx0d2hKSktjN3VKSmRyaWtGUzlpWUw1bWlyb0MwYTlfRGlsODRESVlsQXlTZFBRMktWTUFYc3NuMWJnc2dKRDVpWkR6R0NMWEZ6RVBuQUN3MEFCMGVVWEJGT0FyQjVYSkg0XzZR0gHbAUFVX3lxTFBJWmhKQm1HM19uOFYzZTJaRDhSU0RtVmJ5WmV1SjV2V2hGOGFyNHoxZDk4TTkyYzYxMTZZeHp5NFJ5RkE1U2wzYmp1Q3dfcnIxYk9kVUhqMXduQXF2VGEwT01FVFFRV0pUQWhsVkZ6dk9RVnlJUEkyS3RmYVNhaVdWMDhqLXg4cFYwalZ0aVpuS1dvT2R2aWwzYW42c1JqUW8xa1lXSzNoeFBVekNrZUZFQXZ2YnRSVWpJdTVFX1EzR0V6b2RfQzl1eXZkcmptdlhyNzFIZ0M1MEwyTQ?oc=5",
-   "date": "Sun, 27 Dec 2026 06:37:40 GMT",
-   "vu_le": "2026-12-27T06:50:39.626334+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Lenovo Group (SEHK:992) A Bargain After Its Vectara AI Deal? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeVVlV3dXTm5LektJWVNqVEE1MkRaaGdRcG53aG9IbGgxd084S3Z3ZHpQM0ZPTGw2WW81RGktRFlPdnc5RUd3ZTdXdTJGSXJhTW8xUTRic01vNUNyc0hBei12NU13bGNfUUQ5cHljZ0pETnhleVJiYkN0VWltcjNCaURrU21rWFlfY2xlRFF1bzBObEZIWXNjOVNQdy10TUxUSEF0Y0lobmV0SjBLR3hZNm5nN3N0T2hueHRZY2Q0SjZyazZtVF9uVtIBzgFBVV95cUxNQVZsRHRpWTd5OGVGTHFINEo5d2VlWWh5WF9lMDVFTFF4TXMzTl9kempuUnl6dTA1bUlqUy0tZXh0S2t2aTJraHU5WDNHUHdHX1JZMVdqN2pVeVBUeENEUmRqTTlZcnJSSm1FVE1mQ2RWWmVKNTJiX2o4Vm9RNGFlWnBnaDlRV1BjV1F4TTh2dlhVSi1WM0tramc0bDgwUW1rbDVvWWczeWJyeHM2aXZ1NHBPOWsyTV9DLW5Hb0FYM2N2OEg2ZDBJcmNuSHdQQQ?oc=5",
-   "date": "Sun, 27 Dec 2026 06:09:13 GMT",
-   "vu_le": "2026-12-27T06:40:38.129977+00:00"
   }
  ],
  "erreurs": []
