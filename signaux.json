@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T14:10:45.766493+00:00",
+ "mis_a_jour": "2026-12-27T14:20:41.183049+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46464.4,
+   "prix": 46500.88,
    "devise": "EUR",
-   "jour_pct": 0.83,
-   "mois_pct": -15.79,
-   "volume": 38.93857001,
-   "volume_relatif": 0.24,
+   "jour_pct": 0.9,
+   "mois_pct": -15.73,
+   "volume": 40.98956686,
+   "volume_relatif": 0.26,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Résultats d'entreprises",
+   "titre": "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOT1p2OUo0RHFkOEJyWFVtVU9xcDlRQ1pUZEszdmtFazVtbjVkUV8wT19XUFZTaWxTVGJfMmFzSUw3NTRVanVXMllHc2FLSmk4NDBxY3lza0pDbmY3VVJ2RzF2STNvZkhtY0ZLWnFIYmNYRlJjdGJFd3lSTGRnRHBaOVdUSHUzR2ZXMjAtNmZZNVhkTjA5cnNUM2tPUU10dDRrV0Jpc093UE5sUi02UkpXLUxoSG1keHEtNkMwaTRncGdqc0RqdUkzNk1uLXZTb201VFZLUmdOd1FvTUdkV2pZNU5RRTN5MTNCelMyZGFRdkIwcmxMejd4dEZMOA?oc=5",
+   "date": "Sat, 26 Dec 2026 14:28:57 GMT",
+   "vu_le": "2026-12-27T14:20:41.183049+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Canadian Pacific Kansas City Stock And 2 Trade Corridor Plays To Watch - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGZ4MWtBUXFfUjNqR2ltUzB6cVk3bGxtd3NkV0xtLW9NLVNrWVNLQnZxNzA4UEJLOWpkcWl3bEVlSVF1dWZ2eWpqa3pES2pXU0MyQ09HZWlSa2o4Qm1YS1kxX2hveTZoM0N1ZkFCal9wbHRLRmdFTWpueXRBZXdSa1drLXFJN3BXcEhocUtNRHRtZ3F4Mmx5a29HeU5nSko2Z3RhZ09QMzRpVUxDOFdKYWxjNFFiWnNVZjFJTTJTRVJFbkphYnFZMWRMLVpVUW54NXg2ZnJMZ3dMcl9ValNHWkVoTzdzZ1ZKR0Q00gHwAUFVX3lxTE9xN0NoMC1XVFRoY01EWlp4NlcyQmpWTkdQOEVMbjhxRjN3UDRMaUVMT3hOSW15cWJzU2tuSFAzX1ZBSlptQkw3Tl9zbUU4VjZxUTNNQlhaVWRSRTBKbUl3VW0xLURrX0FyU1ByLTdma2JrdFl4azhka2E4MXQ4eS03YkREc0JxaEh6NkJJTjk1M0NBUUdPWWFldkF3TGNWUW5hT3dmMkVRTHMwRURFY3M2ZFBwcXhVNUdIU2lxY0MxLXQxTThCUlhwajZ6c00ybU1Ka1NSX1lEeDlIS3BuV2pBZGVhTVlNUUpCREVjaTFyMw?oc=5",
+   "date": "Sun, 27 Dec 2026 14:09:02 GMT",
+   "vu_le": "2026-12-27T14:20:41.183049+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Vanguard Emerging Markets Select Stock Fund's Delta Electronics Inc(TPE:2308) Holding History - GuruFocus",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY0V4ZmdIT3VyQ2p0R3M1RDNOQUFRRDE3Y0hFcXdmYXFUVmtYZ0xyWnQzQW9lMkFtUU1DaHpUVTFlUDlrT1Nhbl91eUxnQVhEd2hDMHB1X2VrZlU4OFFBdkF1ZmFuOURCRXlaempkS004b01paGUwX2pFNU9Ldk01alhRYUFJNmQyckYxZkRiQVRDNGNaRWxudGFoZTIzdTI3QzVUNmZR?oc=5",
+   "date": "Sun, 27 Dec 2026 11:54:23 GMT",
+   "vu_le": "2026-12-27T14:20:41.183049+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Grayscale Bitcoin ETFs closed over 2% above NAV on Christmas Eve, but timing could explain most of it - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjV1d1JPQmMtX29ocEtGUXhyaEpyRnFXNjJtWTFaUnJSRkVDZmRlS2V5by1vMDVfVmtIS2E0aFFoMThjQWxDMzRFOElDcVZZNmZvTXVxRDBMeGlzRU5tNzNLOGptcXZ2Vk03dWdQTU1WQlA2MF9WLU5nTGlvallpMW9jS0JGLTJiQnotM2FEYm9ETjBKaVk5eTZVYzNwd2o3LUQ4TnVwSzM5UWs?oc=5",
+   "date": "Sun, 27 Dec 2026 14:02:16 GMT",
+   "vu_le": "2026-12-27T14:20:41.183049+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Miners Collected 912 BTC in Fees by Mid-November, vs 1,720 in All of 2025 - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM29QVmtZS2VHeTVLelNuWEg2STJrdnBvUlBRaEJoOHd0VFFCYVd6WEM4TmhFODFfdHBJNEJFWWZ4bjdjb0FhQ3h6MXlHVkgzbWNfeENLV3FyZDdXVTJHZFNOVS1VZ3NtVFpGN2QtSUNOTWRHLXQxV08ySXpGb2hhMmlNUjdoWXNOa3p1bS1qRVlLNEZsMUU4UlJqTmxUZzRZUmNpQjJaQnRVZw?oc=5",
+   "date": "Sun, 27 Dec 2026 14:02:16 GMT",
+   "vu_le": "2026-12-27T14:20:41.183049+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row? - MarketWatch",
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZXB3M1RCMlNoR0JGZ29CbF9kYzdnSlhUTFc1THFDclNONEcwbGNTc2NjSnVVWUMxVDVyUTczaTh2eFF0UmNTOEdzRDJfTGdMODA1YU03dF9TSGJ5MHZHVDZqd2RFT3dHTktvVlhZNWhFRWQxVjJEVjhzYTRSUXJaQVhldlhCRlRpQUhwZ2xOam5kOE10dEsxX29oTVZVNUdKSUJkY2w5ay03ZlNFRkJQWW0zSXdDX3pIVS01T3dR?oc=5",
@@ -6390,42 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPY25QN0pSMlIzMDlkYzJ6Q0IzMXpvcmJpRjBuaGdjMk9mdEVabi14RXJMUm4wMkFmU2RnVFJ0NkNJaXBabDVxUEhJN1lsNGtUczltNUlrVVJPejJxMEtEdWRVRmFNczJiaG13TjdiSzE0VHI0Mkp5cHYxZU14dzVRc1ZVUUhZdS1zeThxd3RMUExvejRCNV92TlhFc2RJZDVPbkpNVHRaQzFkLXVpelBWRm9sLXdpWUZXdVBpUDB3SElBMFA1ZW1xZWZlOF9TdkI2RXc0ZkYtQTIycFA2VEhGQ0pCOEhHVkNpbVdHd2RqN0VLNENoVUx2dXRSTUpJNkk1YWt2RlcxQWVXOWVFTlVSRA?oc=5",
    "date": "Fri, 25 Dec 2026 21:42:02 GMT",
    "vu_le": "2026-12-26T21:30:39.854495+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "‘Hamilton’ Says It’s Not Being Allowed to Tour China - The New York Times",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQenNzNFV6d0RwU2ZtUUZWMzktcy1vZmkxOVpHZEVmaFlzZkpGdUk0QVBFa3ZyeTRRUDJNTzB5UkctVml2emJJaFhzMWRuR0c1aUVqZjJldFFwYWczOFZrb3NKenl4SW9aNFdsSnAwbFJLQ20xRE9UcUNpRTMzRWlQSGJ6NA?oc=5",
-   "date": "Sat, 26 Dec 2026 14:00:06 GMT",
-   "vu_le": "2026-12-26T21:20:38.743408+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Moderna and memory chips lead gains as global stocks diverge - Chosunbiz",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTZKM1ZSRFVEbE1Mck82ZHdkaFVNN1hjQi1LaXZXRklOVjY1aGlkb0tjX09ySFpkVHFnLVVuRWNWZkRGRy1ESnhocXBfT2Z6eEtyZjJPUEpwLXZCdEFaNTNybTE3bm5nMk94dllMcUFVOEZwbnVqcGhCTjdOOXBfbk8wRkZoZ2JJ0gGcAUFVX3lxTE1mY0lqYlBXbEFnR0FWYk9pQWdUa3JmYzZPbkZaWDc2VkhXdUxidVpINEEtYkp2NEdIZnozUmlucUhfOV92UVQ4Wnp2RXlraDczaFVyYUZ4TVJOOUpueENzU0xQbmdmXzlmNUlYcWFra0FYNGZlVHJmWHBXSlFMOEQyTE9iVVVPTDdIN2lMM1pIM0t1S1FCRmVyRnpCSQ?oc=5",
-   "date": "Sat, 26 Dec 2026 21:00:00 GMT",
-   "vu_le": "2026-12-26T21:20:38.743408+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "In the final 2 years of Xi-Trump, what can they do for each other? - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcm1zaDRkYnZoa1cxNURSRzQ2ZVFad2V6S3BDM1VUaDBxbjR3ZDBRT3l6VEhaaUk1Nks0bDYxZDZzdHB0a3M4WWdIdm1XWW05bTFnVTBCSnl6ZnFRcmZtdjMxRWxpMndfSDdKeTNHU2FIbHllUnk1eXU3QlFGTGtMTzhmWEpfNkdnZGdQQm8xUWpKRjJzMHpTaWVoem91UF9MQlhyaDd1YTlpdUctb3Nr0gGvAUFVX3lxTE9ybXNoNGRidmhrVzE1RFJHNDZlUVp3ZXpLcEMzVVRoMHFuNHdkMFFPeXpUSFppSTU2SzRsNjFkNnN0cHRrczhZZ0h2bVdZbTltMWdVMEJKeXpmcVFyZm12MzFFbGkyd19IN0p5M0dTYUhseWVSeTV5dTdCUUZMa0xPOGZYSl82R2dkZ1BCbzFRakpGMnMwelNpZWh6b3VQX0xCWHJoN3VhOWl1Ry1vc2s?oc=5",
-   "date": "Sat, 26 Dec 2026 14:00:08 GMT",
-   "vu_le": "2026-12-26T21:20:38.743408+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "How AI Concerns And Mailchimp Questions Will Impact Intuit Stock - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFpMd2xzZzFlQ1ZlQWVjdk5sdGxhNEx0TEJMazhyRUVDMU92dF8zbHZPTW9PTDJtS2laWWU1SkJMR1p6WURBTEpnQXFZeHZQeWY3cWY3VElGRnBEU0ViQTZCdlNfZzJqbjZLMzAzRmI3czV6YWdQU0k2enVvNEptOGd5a2drYnNIejVObVlfaXNPZGFZMGlVcnlaWVVBTTgwMnFvemNCTWljNjB0NlpsRTFNbDYtT3ZJdFI2ZnZCM0xjMGvSAcgBQVVfeXFMUGNhRzR3czZYNnhSbVNwZ1NKSUc3bmYtSXpTLW5fcGhZVzFQaXZPUHlxZEk1M3k4V1dIbDV2SDR6MjB3MGZGQ3kwWjF3djVXQ1lET0tvR1E2cmFmdDdETHdvX0ppOHU5VTNnVU1KdmxHNjRSWnJRX1dJTTRmYlAzejB3d3k4bXZ5ODYwUG9LUjJfSHNDTVhGanFfT2hKYVN4Q19RNkNnakFJOUNidlNiQ0dSSUJ3eTI0UHlmLThtMGhtc0VIMjFKaUI?oc=5",
-   "date": "Sat, 26 Dec 2026 21:09:50 GMT",
-   "vu_le": "2026-12-26T21:20:38.743408+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market 2026 Scoreboard: Bitcoin Down 43%, Ether 47%, XRP 56% With Five Days Left - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVZ4cF9Xci04UnFoLXZsRE9yRVBSSkdIY2ZqNGFMeDYzU1VaTnphWWNhVHNZeHl0QzdiZDhKLVRaTVNidlRZRk9PaHNKdjc5b0dPZDR4eVRYQ19BQ0dNS3Y4QmRiZE1mSkhWSUNMWUhvNFdmaHlkWjhCOVdUMnFtbkhKYTJTOENTbWhTRE16WkpPS0c4eXdPejhaZ2Mxejc3dHZheGVONmp0TEU?oc=5",
-   "date": "Sat, 26 Dec 2026 21:08:15 GMT",
-   "vu_le": "2026-12-26T21:20:38.743408+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests"
+ ]
 }

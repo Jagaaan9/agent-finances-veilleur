@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46464.4 EUR, jour 0.83 %, mois -15.79 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46500.88 EUR, jour 0.9 %, mois -15.73 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Résultats d'entreprises] “Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - The Globe and Mail
+- [Petites valeurs en croissance] Canadian Pacific Kansas City Stock And 2 Trade Corridor Plays To Watch - Simply Wall St
+- [Pays émergents] Vanguard Emerging Markets Select Stock Fund's Delta Electronics Inc(TPE:2308) Holding History - GuruFocus
+- [Crypto] Grayscale Bitcoin ETFs closed over 2% above NAV on Christmas Eve, but timing could explain most of it - PrimeXBT
+- [Crypto] Bitcoin Miners Collected 912 BTC in Fees by Mid-November, vs 1,720 in All of 2025 - PrimeXBT
 - [Marchés mondiaux] Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row? - MarketWatch
 - [Marchés mondiaux] Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies. - The Globe and Mail
 - [Banques centrales et taux] La semaine à venir à Wall Street-Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année - Boursorama
@@ -452,9 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Nvidia’s $115.8B Quarter Meets Export-Control Scrutiny - shattered.io
 - [Intelligence artificielle] Jalisco Chip Cluster Pushes Mexico Server Exports Past Cars - AI Weekly
 - [Intelligence artificielle] SK hynix begins HBM4E mass production - Korea JoongAng Daily
-- [Petites valeurs en croissance] Capital One Financial (COF), What Is Catching Investors' Attention? - Simply Wall St
-- [Défense, énergie, matières premières] 3 Defensive Stocks for Sticky Inflation Including Costco Stock - Yahoo Finance
-- [Chine et Asie] AI-powered hackers breach over 50 Chinese payment firms - China Labour Bulletin
-- [Rachats et fusions] Riyadh Development and Al Akaria sign 360-day agreement to explore a merger - houseofsaud.com
-- [Rachats et fusions] The deals reshaping Cyprus in 2026: From multimillion-dollar energy acquisitions to fintech and defence - Philenews
-- [Chine et Asie] China's industrial profit growth slows to 3-mont
+- [Petites valeurs en croissance] Capital One Fi
