@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T18:00:41.445447+00:00",
+ "mis_a_jour": "2026-12-27T18:10:41.089532+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46864.87,
+   "prix": 46892.53,
    "devise": "EUR",
-   "jour_pct": 1.69,
-   "mois_pct": -15.07,
-   "volume": 60.71767473,
-   "volume_relatif": 0.38,
+   "jour_pct": 1.75,
+   "mois_pct": -15.02,
+   "volume": 61.97584209,
+   "volume_relatif": 0.39,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Crans-Montana, chaleur, IA: 2026 était une année improbablement épuisante - Watson",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa01EUjBzTWZkMExZa3pqeE9MQTJjVFVsSV9meEJoNzRUeW9XaXBLM2EtTEZ0N3VzV25iUTBWUWFsTHhvdXNvSHFfZmxoSGFoRWpOc1pKQXBTdV9qNHF5Z1k4T2ZPcHBabnB1VnVsQi1XWm5BUjZ2azNEcmV4aXJtS2Y1RkR0elhjNlRUNTVENHlLRXlnLUZsWjdCR1dTU0lEU2d0ZVV3TXpKYi1UUFUxUS11ZGc?oc=5",
+   "date": "Sun, 27 Dec 2026 17:59:15 GMT",
+   "vu_le": "2026-12-27T18:10:41.089532+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRmNnbzhZbWVCUEtKdjJrOThiY3A1RzNKck5SSkZqYmthZGFCakdPMXZETmRraEJaM25IUFpmWXVhVnpybDhtdzY2THM1a1B5UEgxeUpaQW5OSVB2QWEzMWt0MWdzRWJnQkZPT010dVppaXkwX3B5YXJwNUhZWnFMMGxSTm92VGZZZDVkc016TkRBNXhnazVJekVwTTNtSWJiR1ZpU3BWZXRhVm5KVFJfaTV0UW5iYVhRUEtnWE5UUVFiU3NXS1FEQ1FSZE9ZTEI4TGZQbjRfTUF3c2JBY2N1THU1N0UzaERPdXlGMQ?oc=5",
+   "date": "Sun, 27 Dec 2026 03:57:24 GMT",
+   "vu_le": "2026-12-27T18:10:41.089532+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORzl5T0ZXaXR1TXpoYmZPMmRsRVVIS051enZBeUVqTHZHdDFTOHpuaUdkTlh4QjlZM09hNnp6Rkx6TTY2VENSMUwxbzZUbEFFamotVXd1ZzV4a2N2Y2pxb19EeEtBNzFpRWNwTnJ3QmVic2JxUEhJdjMwX2NEYkNURU1Dc3FyVEo2SG0wcWpB?oc=5",
+   "date": "Sun, 27 Dec 2026 16:38:00 GMT",
+   "vu_le": "2026-12-27T18:10:41.089532+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjIyWHFVNXpqeFJQblo5eFd6QXp4UzB1ME1hRkZFZlBSWkVvRzZOd3EyRkZKbGFoUTBRbHIzSlE4Mm9XVlJmQTJsMlFTd0JjdUllVHRVSTdHMk81V0UzajdrbUw3SG1UU2dWbmpWUlNKc3k1bWpkbEJ0NldIRGZOdEk4d29FekRKU1VsRk1NX1p2SDdWc0JrU1ZvTVVuOC1rNnZET0JSVUZnRGM?oc=5",
+   "date": "Sun, 27 Dec 2026 17:01:33 GMT",
+   "vu_le": "2026-12-27T18:10:41.089532+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 27, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPakR0dUcwWDV3TFd0bTY4cUkzaERXM3F3a2Z0ZFR3cFlWdmNOd1ZBd1o4dkY4NkhDcmQ4S1NWRUFnN3lUVm1iZEtlbXNLWUlka3RGZTA4RjUwTU5YUVNYbmV0Z0hDUmFUUXZ3b0p2N2FyUmhSZnp6ZWJIc3R3MU1WeVBveTBoYjIzNy1XbmNLemFPSHZGV0VYZDdaWUxadDJyMkNtS1ZIMWFidy1SOGc?oc=5",
+   "date": "Sun, 27 Dec 2026 18:04:19 GMT",
+   "vu_le": "2026-12-27T18:10:41.089532+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s biggest nearby short cluster sat at $50,625, above $50,000 - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHY4SmFScHNMZ2Raem8tQ1FRTVJvTnBuYV9pcFc5aEpXX1p6c0FwYmtsZ3hqWXo5WHhMRV93czlyUS1TWl9rZDdHWTZKcEwyUzZwVW4tOUdzZU4zcDU1dW9XWkFtN1NQZjJjX21lMjFOajcyaDBBNUVvODRETVJmbDNhM0R6c09URVY0am9XMF9Qc1U?oc=5",
+   "date": "Sun, 27 Dec 2026 18:02:13 GMT",
+   "vu_le": "2026-12-27T18:10:41.089532+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "HK ready to anchor a new era of global bay area cooperation - chinadailyhk",
    "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wLUJMVmZVbkdTM0NtUUt3bHNGZi1TcGNKNTBWbnFfYi1ZeG5HZVljMFhjMUpmU0tEZWljZDlDYzdXQUtfTXFMbHJuRGVhT1NNNkZmQTMtRmc4dw?oc=5",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVWhEZm53S0Q4M0hud1dMaF9ZeG9aLWtyYUROemFWSXBaVEMtcnR6cGJQRUI4dmZtb3c5SnhUTWFiZ3dtX3hDWTVORXcycHFfeGZQd3lkMkIxV1NJVl9lcWdyTlpEdGNVZzk3ZG5QRFhFc0loeC1YbVYtUjRqRXlqYlBFZkpnRjd4bDB3VzlVeDRNbVJEeTJ3b1JoeGt4cTZ0Q3ZSckFSOTBsMjhOQUNMOFd2UnpXWE9xVEJlMjBSVUZFU3VONHNEc21PUXZ6Z1NpWmIyVURJc1ZZZjEwREJEeA?oc=5",
    "date": "Sun, 27 Dec 2026 03:00:05 GMT",
    "vu_le": "2026-12-27T03:10:40.894065+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Harbor International Equity ETF Q3 2026 Commentary (EPIN) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNVM2WWgwWVhLQzZ3YXFjdGFWbVZsMGdGU0RoUEl2ZHhfY0s0U3RIbDdLRkIwMF94NExSRFl6TGJGMTJxV3J6TXh4dlpQcktIOFVFV2dldHhqNEpfckdpNjNIakl6QU8wZnVyMHNnaFhETXdLWUdsVUdsQ2VWVHA3cTAxX0R2Wm5pWGVWYTZ1QjBNa1lHU0E?oc=5",
-   "date": "Sun, 27 Dec 2026 03:00:00 GMT",
-   "vu_le": "2026-12-27T03:10:40.894065+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 26, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPckRHRnpTR2dLOGxtcTI2TXpTdGVaTGllUTNPV29od2dmMThncmVaTG5QMG1hRzFTaDhxbHA4WUVJZkg2RVR6cFVDV3lPVmFCS0hyVFc5MF8zNUZvbXdCLU1CX1dXSUpfclFBTmVYd0QzUjNSUTBoazRyU2JjOHNvWlFxYkpQS05OVkh2Z0FXWm42c2dQSlBVNFpFdUplLWlBN0hLSnVWMUYzaWI5UHdwWQ?oc=5",
-   "date": "Sun, 27 Dec 2026 03:02:47 GMT",
-   "vu_le": "2026-12-27T03:10:40.894065+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Palo Alto Stock is Soaring. Here’s How High It Can Go in 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb1V3R2FESS1RTFJyX2Q2LWZ2OVNiRnNUSDFHR192V01IdjNDdi0xWkhfVFk2emN2bHNuZGlLSDVFWVhpcV9VcHRVQUpPOGlTZWNwZXFGbjBYNmVoWFpETmx3eWtJNjhRTWxmRERYUzNMR3JZTVFpX0owc1FGU2o3RzZiZUdNeGs2NmRiNmdLeUhkU2lnNWdscQ?oc=5",
-   "date": "Sat, 26 Dec 2026 20:46:38 GMT",
-   "vu_le": "2026-12-27T03:00:40.293578+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "JPMB ETF Holdings List — BIVA:JPMB - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yb1JoV0RUZGxpTGk3eVJSNjNjRFRiSC1pVzE0SVpBVng1R3dOQVE1Z2VrOFJnODMzWHNOcGVXOWNFVUdhbFoxTE5SRXRqUjBoLTZ1WEx1VklBaW1KZ05ObG8tbExXQQ?oc=5",
-   "date": "Sat, 26 Dec 2026 07:01:57 GMT",
-   "vu_le": "2026-12-27T03:00:40.293578+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "S&P 500’s Narrow Rally Faces Fresh Tests From CPI, Bank Earnings: 3 Charts To Watch This Week - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMXFmYXBHcHJSZ1U1UmE3U1dSUjhqUjJsd19sdzVvdm5UWHdKZDQxQWdvdElnX2JvTUx1dEFZcXVqV29mQmxfTkFHZmpVcEdVUWtHQUo1ZW81MDc3NGpjbVNwMllMSzFDTG40OElZZ3FvZ2VCQmxYSnBHZ1Z0WGlRN2hqVlJjU05VV0RjZGRaR01RUFp6bmoxM3pXS1RrRGJRSnB5LUZJRVVMMWh0Um43NXhGYnplT05PZE4wWG5QdXY5X3hrZVhQbl9qTmxGUENZSEhENEY1QzM5cjdSVU5oSXNYanltMDc1Z29GY1Bn?oc=5",
-   "date": "Sat, 26 Dec 2026 15:32:33 GMT",
-   "vu_le": "2026-12-27T02:50:41.018542+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "A $1.5 Billion Hedge Fund’s Stock Portfolio Is 51% in 3 Stocks. Alibaba Is Down 21% Since Sept. 30 - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYWk5dHBjeTVicEVWS2d1T2tjQTVOZEU4RFhkVnRqeWNmRWJocGdsV1FSR2ZvRGlEbkt6LXZRT0Y1elExUzNkb1FjbFQwdm1UVS1ER1U5dTZzcFZ1NFBYMUhSd182cmdwVG1tdVYyYlhfY2lrM1BObjNxNVFBVnh1dlY0TkhjRGI1dmVwLVFRc2VZbzJpWjFPLWxUNC1LSk1VNXBRM0RONWZDQS0zeUo4MU90R3hMbVM1NFE?oc=5",
-   "date": "Sat, 26 Dec 2026 16:24:32 GMT",
-   "vu_le": "2026-12-27T02:50:41.018542+00:00"
   }
  ],
  "erreurs": []
