@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46126.32 EUR, jour 0.09 %, mois -16.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46082.55 EUR, jour -0.0 %, mois -16.48 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] Still waiting for Santa! Will Sensex, Nifty enter 2027 in the green? 5 factors to drive market action this - The Economic Times
+- [Pays émergents] Taiwan’s Taiex forecast to reach 50,000 points in 2027 - IntelliNews
 - [Anthropic] Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - TradingKey
 - [Pays émergents] Nifty's 25,000 battle: Why the last week of 2026 could be crucial for stock market bulls - The Economic Times
 - [Pays émergents] India's MSMEs face Rs 29.2 lakh crore credit gap despite growing digital and technological capabilities: SID.. - cfo.economictimes.indiatimes.com
@@ -458,5 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Why Energy Fuels Stock Rocketed 14.2% Higher This Week - Yahoo Finance
 - [Crypto] Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - 24/7 Wall St.
 - [Crypto] Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash - BeInCrypto
-- [Anthropic] Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail
-- [Chine et Asie] ‘Hamilton’ Says It’s Not Being Allowed to Tour China - The New York Times

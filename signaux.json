@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T04:10:39.884006+00:00",
+ "mis_a_jour": "2026-12-27T04:20:39.716763+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46126.32,
+   "prix": 46082.55,
    "devise": "EUR",
-   "jour_pct": 0.09,
-   "mois_pct": -16.4,
-   "volume": 3.69055803,
+   "jour_pct": -0.0,
+   "mois_pct": -16.48,
+   "volume": 3.72877254,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "Still waiting for Santa! Will Sensex, Nifty enter 2027 in the green? 5 factors to drive market action this - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNMzBPZzdCTGVrYWwyTFRrV3NqdXNUQTA5MC14NUpzaWtMbmZqU0QyclA0NzJ0N3NmSDZtNDhqQUsyRUR2d25jVE9Jd3JFTHk4V0pIYmd2Smw3QS1iNDl1TTFtOGtaOHhSblM3Z0dZVFlhUkZ4aHF4WF9nWHhPUW9YWEZrR2hQZm91cTVZUkRWT2FJUW40M1Vpa3pIRzhxVjRzb1JfVk1pWW5JX1R4QUVTTl9GWUg5NXhJRVZyeGZQUFRlWEU1MkRCeHJJd1N3ZTliRldBTG00NXdObHZMaUZyOWJILVZmdHV0eWgyZ2N2bUFSaDlOTTNFamZGYUd0MUl5a3dpY2JEZU9Oa09rSUFr0gGUAkFVX3lxTFBhNmtFOEJaZEtldVJLOW02V2R6anBrb0hsQVdZd2kzMGtWNWw3UUtJeFc3NFpWN0VtdDlRUDRQbEpxWjhxNTJzbmNCS1ozQ3BXYmUtazZiWWYtazh0OUZzaU84a1lqcFcxZ2xpaHIxeTVYVG9PNmV3M05aVGdkekQ2WlE5UmVicnFNSkNRLXdvZ2xFY1BReS1OaUhkbkJFMlFrbHotZU82YXdvRTVJTlZ1Uzd1cWY1TWRPeENlaVJickFlRzMxeS1Eam5yb3dmZERidkVKbGlJTEJCdmFUT3VwZnBqNTJRci1nQVJ6SnBydDdCNmtCT1dXQjdwOUpFRG5zQll3WG1oRTJZMWc1X3NhUzdVdQ?oc=5",
+   "date": "Sun, 27 Dec 2026 03:59:09 GMT",
+   "vu_le": "2026-12-27T04:20:39.716763+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Taiwan’s Taiex forecast to reach 50,000 points in 2027 - IntelliNews",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQWhQc1FfOWlPQU0teVFPRVhFS3hGNGNJTC0xd0x3NGZfTDc5ZWVaQkR2eUFGV1A0MnF5OGxRZUZOcXZZSFBYWGxLSjlUS1pFeURIS1FRMkxQSEZnRDJfWHlqR0phcTlKekRMVVJwd1J3dTdBQ0hQLUxSVXkxYTh4bTh6SVhRd1JP?oc=5",
+   "date": "Sun, 27 Dec 2026 04:00:07 GMT",
+   "vu_le": "2026-12-27T04:20:39.716763+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - TradingKey",
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZklScFJsai1Vejh1SzBxOE1sQmNVZ2lwdEFGZUEwZ2JnSW03MEt3MmNzMHpEZ0FUdW81bG9YTjhzVlJtNk5uN1l5dV9DWEVObjNoa211NW1maTdKaFdkM3I4Ymw2Y1U0NDFtVWhCcDk3WHdiN242bnctWkpwbHY3SlJCcUF6MmZNUUZyWUtmcXYtTllJN01qdEtaV1BfNVRZVGdYVlRkUl80cGpldncyQlJNZjVuTjA4SGxJNWZjeFVreUZ4eWRVWU5rOWxPVjF6NUkw?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did. - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnZ0WG4zUnNkOU5BSHFzcG5FZm8yTENVSEU0UFhLNWljdkhqWjczM0pFckUtUThsaVFXZGROQW1TZ3JxMnNuZjk5ZmY4R0RaZ2IwMnVNa29JTUI1eG5HY0I0cTFxVnB5OERIOVZsWUZuWUNTcmJueUs2Y2V0MzlEN2N0ODk3dl8zZ21pVlZyMUpJV1BoMk04Z09OcGFONHpGdGFMRm83M2IydkZhZ285LXZGaFpCdklXQmtyNlFKdjZnaXE2MWc?oc=5",
    "date": "Sat, 26 Dec 2026 12:07:01 GMT",
-   "vu_le": "2026-12-26T12:20:40.176410+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 26, 2026 at 8am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdkxBUml3RnBGS1dhTFRPYnpNeGd3UzRTSnJBRkh0RkJWOW05aGNjc1FlXzJpekZ6NmZZYzVxU21NcGJESmpMOXRDdG5NYWo5dV9KN3I1R3l5OXg2YVllTHV4amxmXzRuRVdqallfbUxBTVkwaVVJR1B4cy05M3VRUjNiQ05LWEc1MWUxVjBTZE1pNVNhQjhYZjI2SXhiOE5Rdm8yckE2RGtQa0h5bnc?oc=5",
-   "date": "Sat, 26 Dec 2026 12:09:33 GMT",
-   "vu_le": "2026-12-26T12:20:40.176410+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Are Bitcoin & Ethereum Preparing For Another Crash? - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVY0NGt2Rm9zcVJCTEtjVHdZeW1rdWdpemxZN1BhV2xpUEJ0WHplYUFzNURNSHcwWk10MW9aajBaSUp2Skg2ZUpmSGdUazM4SlJwMEZac182QW44T0Q3cnpoWXNBVERMVWxvaFoxMkIyc3FsLVQyMVhwc3pzSlV5bEliUm5nelBfcUg1RzdPZXNuN1F3ME03VWFIOVRWN0d4S3ZZQnVZT3ZCQW8?oc=5",
-   "date": "Sat, 26 Dec 2026 11:06:38 GMT",
    "vu_le": "2026-12-26T12:20:40.176410+00:00"
   }
  ],
