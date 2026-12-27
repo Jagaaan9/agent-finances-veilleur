@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T11:10:54.614762+00:00",
+ "mis_a_jour": "2026-12-27T11:20:43.408622+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46540.06,
+   "prix": 46490.02,
    "devise": "EUR",
-   "jour_pct": 0.99,
-   "mois_pct": -15.66,
-   "volume": 16.96664252,
+   "jour_pct": 0.88,
+   "mois_pct": -15.75,
+   "volume": 17.01827489,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,41 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWZIMW9vTEF5U0lGUEJFY29XcjRWV2FyeDVSX0VXUFJLU1pCemw2ekpoVU5laDdudTQyZzRnWjg3eXE2WkRNU25lWXhZd1JWYXhWRFVFdmY4WlEweU9nOEhmNlZvbnV3aFh5Z01aRFlIR05Qc2tWeHhXLU5Fak9aMk1BSE9vYmtraDhkd1NBanlnbHZv?oc=5",
+   "date": "Sun, 27 Dec 2026 11:01:02 GMT",
+   "vu_le": "2026-12-27T11:20:43.408622+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La dette inquiète avant le changement à la tête de la BCE - Traders Union",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUmMxLUlxblZaLUxBejdsa0w4UWxzdFdBZDJkYjFnNFpoT3ZDa09NRlBNMWVlV1htaUxhWjRpYzdCYlBiTkw2NlFWZG9VR3NOTjVhVXZMZ2pSSG1pb2VWZERTdF9lTU03S3RfUGg1cWtKdnVvZWRLYTF1a29MZEE4R3B1WDNBVXQyM2VBeXJYR2w3R1JXdmVRWUUyZ0U?oc=5",
+   "date": "Sun, 27 Dec 2026 10:06:32 GMT",
+   "vu_le": "2026-12-27T11:20:43.408622+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Higher UK property taxes may erode returns for Hong Kong, mainland investors - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOekQ4alpuYnAyRENHdFdRZG9oNXd6bmJUSm9BbUVEYnhLU1ZmQmdyeDNpbnlEbnlMVkNrdG0tRGZnTzJGcFFwX2hfYm5kX1oyXzBlbVdneGV4Ty1ROVNQQ09fNFVDS3pXbnp6dE52N2dpTFlaVkplc2lvb081aWFMaHU1NHhRNTc1NXpTdG9EQTRrR294SjNIekJEREFtVEV5cTdwSUE1S1oxWUd6Z0hZVDYyZ3NjMEEwTHZKYzZPbVFrd9IBwgFBVV95cUxOTW52RTZscm9MYW41QjRIU1dlVmNJbG5rRTVlWHJfZnZjdFpqU3Ytcjk2blhMUWliRjY0aHcwWGpDaWpYTXJsak44WThCOVYzaUFsdGpoYV81UERFVWdtQ1p2SDZEeXpTcG9VMGdvZ3V1Q24yem03aVYtRmhSTmg1VkJDVnVrLUVvR2dnRzE0ejZRSV9KZThDR2ZwYzktcmtIZ1pNUGFfeVBJcDRuVk5KMXF3eFdmSnVwM3h5anF0eGlyUQ?oc=5",
+   "date": "Sun, 27 Dec 2026 09:00:06 GMT",
+   "vu_le": "2026-12-27T11:20:43.408622+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSUR0NnRLdDBSU0lhdVV0S0xoR0xZRVhidlhGbWVYdnQ4Nlh2RjRtaXR0eFV0c0l5VFFUNkpJaTlxc2k4Qm5wcHc5QkNqNFJJQ0NzYjdQcjVjejloU2gtRy1tYVJIS2Z5OE9CWEFtUGJHTURDX0g4enZyZFBEMzlpQWZCa3dQNE0ydzl4TXQ1dE1fdGxPbGRhMzJOX05kT1JyRzFfYnZHRm54TlRzcVBfME8wUGxRdFdHUXR1TjdpVmU3ZGdkdzY2WTB6NFBrV1prXzdDeUFDNHpabXpIdTZqVW1jSlZKdjRzdkRQWVRpUm5peE9GOVhvUEd3dmZGOURiUjdVaV9n0gGLAkFVX3lxTE5CczM2MU43cGRLclJZZHY2Nk5WY1FYVGxFOE9tQnFiYXp4NlR2bGQ1WFVpOUYzYnBCdllTaEVBSDRGak1BOEctZXU2cnFxT3NBM1l2Q1R2NU9KR25CRG9wZDFXZlJCS1kyZDFtMDYwa2FjblhnMm5Ib2EyUVN3LWh1Sk82NXNpYmFTVS1RdjNpY2FpU29odXgxVXN1YzdSMG9VS2x3dEdiOEZCTXQ0Q01UUDNoSm5fQXlhRHlITHV4eVphNC1nNVNqMVEtVzZsQ2I1b2FBNWJTQXJmcVZTR1g2RndLaEdWcFlTSVVWeDRNUUJjaEdoTGRZbk5YTzBSaHNNNHRwYVBHOS01Zw?oc=5",
+   "date": "Sun, 27 Dec 2026 11:09:56 GMT",
+   "vu_le": "2026-12-27T11:20:43.408622+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Eric Balchunas Says Bitcoin Survived Seven 50% Crashes In 17 Years — And ETFs Fixed Its Biggest Weakness - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRFlEQmhyd0dhM20yZkZOcl9TSzBtZzZNTTB1NEhNdEZydXRvLW9rWVdHMHhmb3ExU01FVFlWOUtzRXNFQnJoUHlPUkV0alVZWFFDTWtpajhZNHljc3RzNnRROEtPR19jQmVZSWhMSXVpYWtCRGhWNXdjWFFDVlF6WGNIMDBFOVk5N0ZGM1lqRWJiRXoyOXFxZUJfTnZOYzBqT2FF?oc=5",
+   "date": "Sun, 27 Dec 2026 10:56:39 GMT",
+   "vu_le": "2026-12-27T11:20:43.408622+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - Nasdaq",
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb010ejBQeXM4MzVweVFaV0JpNWRjLXJZaWtFbTJteGFjcV9GdE5JdDIyQzhoWTZZMGlvQVlKVkVRYU8yXzlDbUVOVjQ1Y0RCV3IwR1c0cHFUWmNKeC1QMlFVZlVFMWNpLXk5ZWZtVG5GZEFuMGxDTXFobFRISlpxa0J4anduR3JJTkNNdGVvVTVJUVIwMUdidGFiZw?oc=5",
    "date": "Sun, 27 Dec 2026 02:20:00 GMT",
@@ -6390,44 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd2YxdURXVlZnRVNlTDV0aEZ6aUxjaTRya0VIdkFJWlRVZ1RlZ1ZUelpmLUVBd3JPVWF5b0c3UkJ4OGY2OGFqVkJFZTlNQWt6VThWdzhuQ1hQQzMwdDc4RGFjXzBScWdlQjlabUladW1LazFaYTdfV2l1Y2l0bmRXNnpMcmoxeGY3UThkdlVDQkRfeUwwNFkxN2VRWWF6UFd4RktBNUF1NkFoYTJPYkFLUllBdWFEbmpTQTRKOWV2RDF0ZGUxSXZTSEVMbw?oc=5",
    "date": "Sat, 26 Dec 2026 16:04:00 GMT",
    "vu_le": "2026-12-26T17:30:46.881706+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Does First GAAP Profit Change The Bull Case For Unity Software (U)? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHBOb2FmZjNCaUdTc0RMdUlPOTB5dXQ4d2xVNFJmWER3N2RVZUxXRUJLSUhtbm1Ra3pLdFFxMWtSOC11dndZVmxiX3lNSXJJSEFFczdndWp1dHBkaGZkbEtpaFk3cVJKWUI1dEhMQ2g1S2lFdmU1UXFqVEU5ejdPdHNlLWNTVGc5YVFzLWVHQTFTYzd5b0dMZ1dB?oc=5",
-   "date": "Sat, 26 Dec 2026 17:08:24 GMT",
-   "vu_le": "2026-12-26T17:30:46.881706+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Fidelity Emerging Markets Fund Q3 2026 Commentary (FEMKX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ3h4Yll0RGZmTGhMRkJJa1FfQ3JyY0JxM0FaTGl2NDNoOTgyLUNnYWRSZU1oZXRNVEgwYTJadWRlLVRDLVRFOVptaHdOM2xEVlpQQXRkZGtydDJ4WUg2U0RUT19kS0dmbXVVaW1vZ0F1UGxzSVo2VnFyNEtLTExwb3Bkby04OHY1T1dlR2FZdzFUS1lQ?oc=5",
-   "date": "Sat, 26 Dec 2026 17:20:00 GMT",
-   "vu_le": "2026-12-26T17:30:46.881706+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Top 19 PSU Stocks In India To Buy In December 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14aGtfQTlCVjdRUHNUazZWXzBOU0xzZU5KNEpXTHRJTTMxbU9ueVVIWml1bmFFdktuQTNsZklJWFFkSGtGS2FqMzRxd2Q2TERKTjdqYklQWnhNV2I2dEs3eV9uOWh1bU1HV1JlMWRuaUowUjNZNGNxLUlR?oc=5",
-   "date": "Sat, 26 Dec 2026 06:50:57 GMT",
-   "vu_le": "2026-12-26T17:30:46.881706+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "DoorDash Needs $13 Billion in Cash for Instacart. It Has $6 Billion - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaGZWWmZGNVlvckRuLWhNeE9pVUdBZUNGZVlJamp4ZFVqQTBUUXphdEcxVUROWkdlaXE2cWhkSjdtdlBHeGJVWTJneWtTcHZoT08xXzJLc1dzYkNmbkZ2b0VxQTh1My04NVNsNUhRa21FVHFXeHFoZDdmdklTRWVyb3B4dWpRN2NWWlpPN3kzeW1pU2tqdEVnaklqb2g0dUY3ZGh1NkxLc3dHaWQ4SVRmbDdiVDIwRi1od0NCdENVUVVyLUlOcWVzTmlsbTFPTFZ3c25LOGJKekF5RGM?oc=5",
-   "date": "Sat, 26 Dec 2026 16:12:00 GMT",
-   "vu_le": "2026-12-26T17:20:38.616472+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Patriots stock watch: Who’s up, who’s down, and who to watch vs. the Jets - The Boston Globe",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yMHFwV0w2NHZ1SWVKdTNEOUZFQllRNkg5MmZYVjRMT1VFMkdETUhsa3hSdC1vVVVrS1RHempWWmhhYkNPMGRYLW5TRDVJVl9IZFEzdXFGZ2hhb1E4NDZPNzMwQ3lxTF9keXpFaU5WZU5IX3ZCOEpWUXRlRkE?oc=5",
-   "date": "Fri, 25 Dec 2026 22:42:32 GMT",
-   "vu_le": "2026-12-26T17:20:38.616472+00:00"
   }
  ],
- "erreurs": [
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

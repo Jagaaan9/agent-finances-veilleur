@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46540.06 EUR, jour 0.99 %, mois -15.66 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46490.02 EUR, jour 0.88 %, mois -15.75 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - Yahoo Finance
+- [Banques centrales et taux] La dette inquiète avant le changement à la tête de la BCE - Traders Union
+- [Chine et Asie] Higher UK property taxes may erode returns for Hong Kong, mainland investors - South China Morning Post
+- [Pays émergents] What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List - Livemint
+- [Crypto] Eric Balchunas Says Bitcoin Survived Seven 50% Crashes In 17 Years — And ETFs Fixed Its Biggest Weakness - Yahoo Finance
 - [Anthropic] Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - Nasdaq
 - [Anthropic (FR)] Les contrôles internes d'Anthropic ne peuvent empêcher de manière fiable les agents d'IA de devenir incontrôlables sans être détectés et de compromettre les dispositifs de sécurité, selon des rapports - Developpez.com
 - [Banques centrales et taux] Quelle puissance aura Hernández de Cos pour faire monter ou baisser les taux d’intérêt de la BCE - Demócrata
@@ -450,9 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Ionis Pharmaceuticals (IONS) Ended Its Wainua Collaboration With A Partner - Simply Wall St
 - [Pays émergents] Koos Bekker’s family trust sells R2.8 billion in shares to fund luxury hospitality expansion - Cape Times
 - [Chine et Asie] NYT Reports on China’s Hunt for Taiwan’s Chip Know-How - The Defiant
-- [Pays émergents] Budget 2027: You Pay STT Even When You Lose, And LTCG When You Win. Is The Govt About To Change Both? - NDTV Profit
-- [Anthropic] SpaceX CFO Questions Anthropic’s Data Center Ambitions Ahead Of IPO – Says There’s No ‘Magic Wand’ For Compute - Stocktwits
-- [Chine et Asie] Shakespeare’s Juliet meets Chinese heroine Zhu Yingtai in explorative play - South China Morning Post
-- [Intelligence artificielle] Trump’s latest crackdown is a body blow to China’s AI campaign - AFR
-- [Introductions en bourse] OpenAI Reportedly Asks Employees To Target Revenue Over User Base Ahead Of IPO - Stocktwits
-- [Crypto] SOL price on Dec 27, 2026 at 1am EST Crypto Predict
+- [Pays émergents] Budget 2027: You Pay STT Eve
