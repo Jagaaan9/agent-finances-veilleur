@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T22:40:38.274753+00:00",
+ "mis_a_jour": "2026-12-27T22:50:38.560200+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46270.98,
+   "prix": 46261.22,
    "devise": "EUR",
-   "jour_pct": 0.41,
-   "mois_pct": -16.14,
-   "volume": 86.09071372,
+   "jour_pct": 0.38,
+   "mois_pct": -16.16,
+   "volume": 86.1683273,
    "volume_relatif": 0.54,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "6 Best Metaverse Stocks To Buy In India December 2026 - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XNFBZY0hxZFAyZzNBcGgwYThQbTZyNG1hZ0pvajRLZmJOajE4YV8tS2ZZVUZyMVkyTnhrWk44MXpTLTRoMjY5VXB3R1VFUHRzdWN0a0RiV25pc0I4amxHM0lYdTNiVjFxVUxnR211b3cxUQ?oc=5",
+   "date": "Sun, 27 Dec 2026 06:51:14 GMT",
+   "vu_le": "2026-12-27T22:50:38.560200+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Mélenchon dénonce la préparation d'une \"invasion violente et destructrice\" à Cuba par les États-Unis - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQN2xKRkI2TkFwM01qMlloTnhvdlUzcms2dWF6YXNVZmYwVDBQdmVmSjVoaVVhQTVSdEVRMWtGRnZrRmpMU1RDX1QyU0NPT1dRcTFveDJFTWtzeXZ0djhDQjUzX1Z5b2V3dExISFA0eVpaMDVsLU1sSmZwN09scWJGeDZvSUJHSW0wVlZ5dVgxQXc1SWdwUXlDOVFpX1NNU3FkZ2J3VmhYdk9DZFRENVpjdGFTbDl5cVlSN2dSTFZ4X3UxMjNfMU9BXzZHeFAwRC1HTTNHLXZyVHNVamRsYU9hU0daQXowdVIzQUxkVWpYRG5sUlVYbWhpOUVRZzlKNjBQcnMzOEZ1czNXZDNrUVpwY25WLVRlcGJTSXRNdDZuaTFRN1U5?oc=5",
@@ -6417,13 +6424,6 @@
    "titre": "Prévision Bitcoin décembre 2026 : cours du BTC et objectifs - CryptoTicker.io",
    "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12YjBNLS1FX3k0NTFPSjZmTm5BcnB0S2RXMTJIWVpLMmJQblJiQl83OUJqN1RDZkdDd0thUG9kOVdHd2FNb2xxQV9hc0JSX01GYkJnYjdKYjdhVjZEUnVxQ1VsWU9DM1BzdnJYcGtsOA?oc=5",
    "date": "Sat, 26 Dec 2026 19:39:03 GMT",
-   "vu_le": "2026-12-27T07:50:38.662315+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026? - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObjZzaVd2UEhYYTFNUjQxeU0wbXJqYXp5Y0c5Wmd0Y1M2M2VhZ1hTdW5JRE4zZVFrOUN3aTJvSXlWaXBtOTJTeG1oOXlpY1pXN2hHZHpwaXAyY3FSS3JEeHlZVjY2S2gyNzNvbmJhQWJqaU5tUUhCMFliTi1zTlpOSi1LeFpGR2tYUjVWamdFelN2RXNyZDYySkxDNlQ5NlVYN04ySjFlYlhyd1lTQ3h6YTdzV0lPZTBBdjJCengteGkwNE56aUlEOWNJWnBqaDViWGNERS1pbUNsYy1lQlJIcWwtSTVNRWUxTGpaRXphUW1BSUFFTDZ4X3hzNXdqdHRs0gGGAkFVX3lxTE0zVFJIUF9WXzVORHJKODlvRzNKZ0MzQ2huQkJqOWw3alAzMVl0dWxtM1NBNVYxY25ZdXpUNHhZZ2NRQmphWFdPTXBtTXJYRmhLMmZsdUh1cjFKUU9ManduazBPQWVTM1FDRWVDWUpjV2xSNkFSbHBON09VbGdPV21YVVJiUkJEZ2ZPNW44SVpWcDJvRHdoT2dnajBNdjlLbDZnWWxPRVJBWFVlOFVISENuamhPZ0EwaTNyd2NvWGl2RkttaVFKbHBRLWFrVG5wLS1DYzI4bmlNRzktOXh2TkU5RmIwX21FODBlejVwZjB2WGtlV3k5aDRqTzEycVp5SlFPWGh6M0E?oc=5",
-   "date": "Sun, 27 Dec 2026 07:38:41 GMT",
    "vu_le": "2026-12-27T07:50:38.662315+00:00"
   }
  ],
