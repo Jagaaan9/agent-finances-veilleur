@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46605.5 EUR, jour 1.13 %, mois -15.54 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46601.92 EUR, jour 1.12 %, mois -15.54 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Nvidia, Anthropic, MSTR, Coinbase, Generac, and More Stocks That Explain Today’s Market - Barron's
+- [Intelligence artificielle] AI Coding Agents Spend “Very Different Machine Time” on Intel and AMD Chips, per SemiAnalysis. That’s Bad News for Intel - Yahoo Finance
+- [Crypto] The longest bear market in Bitcoin's history. - CryptoQuant
+- [Crypto] 5 Crypto Narratives of 2026: Stablecoins Fall to $285B - shattered.io
 - [Intelligence artificielle] China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance - Nikkei Asia
 - [Rachats et fusions] ITV faces £200m shortfall from Sky takeover - The Telegraph
 - [Défense, énergie, matières premières] These 3 Industrial Stocks Have Record Order Books and Keep Giving Dividend Investors a Raise - 24/7 Wall St.
@@ -451,8 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] U.S. Senate rushes through AI chip export restrictions in wake of Nvidia scandal - Mashable
 - [Défense, énergie, matières premières] Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - The Globe and Mail
 - [Crypto] US M2 Money Supply Hits Record $23.6 Trillion. Will It Move Bitcoin? - Yahoo Finance
-- [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Globe and Mail
-- [Chine et Asie] China concludes US trade barrier probes, delays findings release - clb.org.hk
-- [Défense, énergie, matières premières] Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - The Motley Fool
-- [Anthropic] Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - Yahoo Finance
-- [Banques centrales et taux] La dette inqu
+- [Anthropic] Here's the Price at Which Anthropic Stock Becom
