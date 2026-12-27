@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46087.9 EUR, jour 0.01 %, mois -16.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46167.39 EUR, jour 0.18 %, mois -16.33 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] [Chronique boursière 2026] Novembre, édition Corée | Le KOSPI passe sous les 5 000 points puis les reconquiert, et une option multipliée par 501… Un mois de novembre mouvementé - www.theconnectmoney.com
+- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui (27 décembre) : Le dollar américain conserve sa vigueur à l'approche de 2027. - Vietnam.vn
+- [Intelligence artificielle] Former NSA hacker talks Trump’s AI chip export bill, security risks - Fox News
+- [Pays émergents] India’s Rs 69,725 cr push to become a top 10 shipbuilder by 2030. Two PSU stocks to watch - The Financial Express
+- [Défense, énergie, matières premières] Invesco Balanced-Risk Allocation Fund Q3 2026 Commentary (ABRZX) - Seeking Alpha
+- [Crypto] XRP price at Dec 26, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] AI Week in Review 26.12.26 - Substack
 - [Marchés mondiaux] Review 2026: what comes next for AI stocks after the capex reckoning - Invezz
 - [Intelligence artificielle] Watch President Trump to sign bill keeping advanced AI chips from China - The Big Weekend Show - FOX One
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Does First GAAP Profit Change The Bull Case For Unity Software (U)? - Yahoo Finance
 - [Pays émergents] Fidelity Emerging Markets Fund Q3 2026 Commentary (FEMKX) - Seeking Alpha
 - [Défense, énergie, matières premières] Top 19 PSU Stocks In India To Buy In December 2026 - Samco
-- [Rachats et fusions] DoorDash Needs $13 Billion in Cash for Instacart. It Has $6 Billion - 24/7 Wall St.
-- [Défense, énergie, matières premières] Patriots stock watch: Who’s up, who’s down, and who to watch vs. the Jets - The Boston Globe
-- [Défense, énergie, matières premières] Turkish defense authority shares KAAN fighter program engineering and production gains - ssbulten.com.tr
-- [Défense, énergie, matières premières] Archer Aviation (ACHR) Shares Just Moved, What Is Driving Attention Now? - Simply Wall St
-- [Défense, énergie, matières premières] Saab AB (publ) (SAAB-B.ST) stock price, news, quote and history - Yahoo Finance Australia
-- [Défense, énergie, matières premières] Lockheed Martin (LMT) On New Missile And F35 Deals With Valuation Still In Focus - Simply Wall St

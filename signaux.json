@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T00:10:42.527496+00:00",
+ "mis_a_jour": "2026-12-27T00:20:45.085482+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46087.9,
+   "prix": 46167.39,
    "devise": "EUR",
-   "jour_pct": 0.01,
-   "mois_pct": -16.47,
-   "volume": 0.03837755,
+   "jour_pct": 0.18,
+   "mois_pct": -16.33,
+   "volume": 0.10093354,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "[Chronique boursière 2026] Novembre, édition Corée | Le KOSPI passe sous les 5 000 points puis les reconquiert, et une option multipliée par 501… Un mois de novembre mouvementé - www.theconnectmoney.com",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQlNaYmZZek80TGE3UzN4NmNBZTJvaG4xOWZINFFicFI0T19VQ3hReFlNenIyNnpmdFYyNklmZjhPLXNPQ01lMUN4eXhWRHlvcmpRQjBiTmMxQ1FLUXUxYQ?oc=5",
+   "date": "Sat, 26 Dec 2026 23:17:00 GMT",
+   "vu_le": "2026-12-27T00:20:45.085482+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain aujourd'hui (27 décembre) : Le dollar américain conserve sa vigueur à l'approche de 2027. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcVBYeGxhc2hRMFV1RTJUbEllWHF0RTBZbUhoSHdwTDIzdVRlQWp0TnU4a2RVU3lfeUg3NDRGWG4zanZJekJmMTQ5cGZka2xDOUF4VFFQNkplZ011WG9kdkFjVE8yelBOYWRxTnhqWmpoUHAydWF4ZkxvazJJVkpYbmpIRzhBMzgwQmJLWjlMMS1ObjA2OVhoeWVfeEo?oc=5",
+   "date": "Sun, 27 Dec 2026 00:16:55 GMT",
+   "vu_le": "2026-12-27T00:20:45.085482+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Former NSA hacker talks Trump’s AI chip export bill, security risks - Fox News",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RaW1Qa0xIdFZXWTY3NS1QNTQzY3RMYnRfR29EdzNDYmswM2hpMTJ1QjU2S3h2cTFPTkE2dWRRVGl3LW5HLXV6RHVWMVhZMFU3clJEUHlR?oc=5",
+   "date": "Sat, 26 Dec 2026 23:56:00 GMT",
+   "vu_le": "2026-12-27T00:20:45.085482+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India’s Rs 69,725 cr push to become a top 10 shipbuilder by 2030. Two PSU stocks to watch - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZmxvWjBZQmNBMG9BekF1N3R0Sk5ZaHBFOTJ6Ulh2VUFxdm9keHlBNGswR2tuWWlYSDdMaFIwazhOYWszbkdaeHVvYk13dHZZRnFpdUVvTldrQ1ZYd1htY19mUUNyQjc1WU1vdVhsUHhlcjVNR2kxSFJpSHhzUHpjY2FJaFY2MGlQdGNDMURxOEJHMF9HMGtJXzlhNlBLRVdYMGlVVHlyWkFEMGlNTjhwcEdJaUxCSkR5VG9tbFdNUmNic3I4NkI5S3VQd0dZRnB5ci1wZEVRZUVHNUt6YXNFWTd5RGTSAesBQVVfeXFMUFlZZG5qOU1SaHA2eEdrbFBhanZYa3JHUUJ0R1d6Zm1pcmRqMUtERXBqNjVYUXNnWjRWRVRWM290bXAzaGZBYllhcWN2TmtqbE5JRjZzb05fTkJmVFBkYWR6WFItdk9fZU90SjZ3WGxWRmMzLTduSlQwS3NIalg0UTBHWmx1WjlEVlY1b0VuaGxvM09LeHNxeWdMQ3ByOG9RTU95aWxaOFhkSEZUQ2dUb1dIdHJYaEVCc3Z2dUl3WVVrY2xNbHhKV0Q3VVlIT21JWnBQMjAxQWo3b3cxVjBrTXZlRG41bW9PLUI3QQ?oc=5",
+   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+   "vu_le": "2026-12-27T00:20:45.085482+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Invesco Balanced-Risk Allocation Fund Q3 2026 Commentary (ABRZX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdFpWaVFIeURETXpBNDlsbzZmZlZsUkJ4RERMQlRCT0hXcDA5Ql9TdFhiTnlIUDNpMG9MdDcyb0JsZnVQblFLS2JxUnA0c1BuSy1hY0JxdFQ1aC1oa2Eyb1QzU3N1cTZndGNWNWF1YTZkaUFvQkRkYkR3TWc2OU1sN2Z0bjJmNDVIQVB0ZjBITkYyZzJQNTNPNkVYTFFiUQ?oc=5",
+   "date": "Sun, 27 Dec 2026 00:05:00 GMT",
+   "vu_le": "2026-12-27T00:20:45.085482+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 26, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWTJqc3c4LTN4SXFQYjNJV0xwcWJfanowVk9qY2VxNTEta0RGRmYzWjNoZjlHZktRQVNxTmJVSUgxRzFvTUhkQWozZVFMeTFJTldxMU5iZ1VETXlEMjJZUkg5cFRtQ1JwaHR2ZnA4em92U0xVek1lMjBUa0ZLSS1WRFdtcENBM2V5M1pEb2wzTG9yZmdlekZsQjBFdS1VNGdPNXg2bjlNY1F0TTFkeVE?oc=5",
+   "date": "Sun, 27 Dec 2026 00:10:05 GMT",
+   "vu_le": "2026-12-27T00:20:45.085482+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "AI Week in Review 26.12.26 - Substack",
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZkUxYUpjMEtBdlYxdGZiQnhqZlF2TF9ibzFlUXRBSG9faElMRXA2MXV1UlBOTHhuYXBlaWswaFppTFNKeE5tamJyWG9TbWNJcHJySmZaWWRwZ0NuMVBIQV9MNWJuWW9LeG1zRmRKbFhMRDhwRDZTOFJOeGFQNkh2ZklzLThxb3JOd04wU3dmdWlzZGpQaEl1RXBqb29VdkZlakZEcHhQeGRkaUxycjNWZ0Q1aURBZk9WYkljNTdkRjNJLUFGR3ExSg?oc=5",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWNnMHZFZnJNeDRfOTlHMmFGdnNsZ1lISmp2NWQ5dlZUQlJmT3dTVklrSXdmQl9kcWp0VnVUTUpTc19KQThiN0VyVG1vMkpLckRVWDJjUTlaT2dTdXJ5RDFaR0dEMkVWd0ZUVWVPSzlKcXZINW5ESWVQZXRGdF92R3hKcWZlcmtfblMzRzdZY3NsdGdZR3VObXpEYzQ1TmQybHQ4UFJtR2hiR25SNWUxLTU4RVpxU1Ftbnlr0gHAAUFVX3lxTE45aXdUWUtRdU16aU9WS1o2ZnlsR21lVUVMdEE1eERqcGZ3bW50ZEw1NmFERldManhkYnl1ZHJUMmlMVnVobHlncG5reWs2M1U1N0ZPVW51Ulh5aGZNWXJRSWx3R2JySU84U2tld25mSFhQSWpMZTRaeTh2d19rRHhNVEJlU19Rc09LSkhlSjgza1JKeFZld1ByTjd6aWYxVWhMTHFZeU5oVTdqSUFReU1Ka09PMWFJaGUwZnBidy0xeA?oc=5",
    "date": "Sat, 26 Dec 2026 09:09:43 GMT",
    "vu_le": "2026-12-26T09:30:40.137567+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Saab AB (publ) (SAAB-B.ST) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vT0xuTVZMSjE1bXFLWFY3UzlRdmlLX2E2dDhDUGgxMXpBYWZ1N2IxRThxQnE0Uml3ZlprWWYwZnZ6SWw0ZUROZnlQaEREd1VYV3dVNTdYNFM?oc=5",
-   "date": "Sat, 26 Dec 2026 03:09:14 GMT",
-   "vu_le": "2026-12-26T09:30:40.137567+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Open-Source Community Strikes Back: Chinese AI Firm StartLux Adopts MITNC License, Refuses to Grant Anthropic Rights - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sVFgxYjZjQ29uZnhGYjdVSXFsVjJma0p3V2YzRW10aGhKQlA5Z1lEdkpYMUl3QmVVbmU0RGduWGVLUGYxbFNJNjJXd1JqTHB5bmE4UHJZR3NOczJ6R0E3VzFGZHB5UFlDZTItSGh0b0dsaWI2dlE?oc=5",
-   "date": "Fri, 25 Dec 2026 18:25:00 GMT",
-   "vu_le": "2026-12-26T09:20:39.929802+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "La Bourse de Paris a gagné 2,79 % en quatre séances avant Noël - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFJkb3RtV3k4UDFxV2wySFBmS2sxSjBzTU1lbUU3ZmlUbFVWbkhDa0lLd2ZmOUZfazU0aDJ5MGFPMDlIX0cydGQzaEdGYVE2Y3JCNzN3Y2Uydk9qek9KSm55aTJ5cXpVMzZRaHBNdTctX2hyRnNKUmdxeFhXV08yc3hCRGdteHRIbDdaSFY1T0ZheEJvZFRzaUhWZjlfNjI1T0E?oc=5",
-   "date": "Sat, 26 Dec 2026 09:00:36 GMT",
-   "vu_le": "2026-12-26T09:20:39.929802+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Predict a 25.9% Upside in Barnes & Noble Education (BNED): Here's What You Should Know - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVWNpLUUxZkktZ3p3N3QtaFMzdlpGcnhUU2RuOXp1WUJ3cGh1bl9mNGRCcndOaUFWejAySDRIMnpqZWJCVkZuQnIyM2k1SmRYV3U0bmowMFpiZHdOeXU0VUE5SWFsUktsYmY3U25WSV8xeDdhSDdmYjBIanp5UjRPMnZvZDZxWUNacFBVc0dRMkFfbUVxX2lPenh1c1BKeF9vMDZDLWNWemZiZw?oc=5",
-   "date": "Fri, 25 Dec 2026 13:55:02 GMT",
-   "vu_le": "2026-12-26T09:20:39.929802+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux de la Fed : Donald Trump fustige des hausses \"ridicules\", ce bras de fer qui menace d'ébranler les marchés financiers d'ici 2027 - Bourse Inside",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ3h5LUlwcTFITkFDOHgtZnpnVkFKdXlFTjhJcnF2RDI0YnNWS01WMlpuX0tIOUxUQk04d0FGMi1Uc1g5SHgwRllXdEFKQ1JFRXMtbDA2bVlHQjNKSnlWVDVMZ0Q0SzB2SmVFY01aN20zQnRrZm1lNDc0bWcxWEIzdEM3Wk9hVk43MUdUd0Z4S3JOakxuN09XUTJpeTctUy0wTTBGX05pbnVlQkxtalJSNVMxdGR6eWprcXhzak9rSmhPSWx1cXVPYWJ2ZFlXNktlMmdnZGY2d1pHXzhVVVhfZm1FYzI0Rnh3cHU0ejZGcw?oc=5",
-   "date": "Fri, 25 Dec 2026 22:09:29 GMT",
-   "vu_le": "2026-12-26T09:20:39.929802+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc25wTUFSd21JOTNaUENmcG1iTThqckVORzlnaUdsUDd2Zm04bkdXUkptc0RHSXd0dmpob1hLaGs0RnVSVmlXZ2IydDFLdGJEX2FjaE5fZEdudnRFZFc4SkJZaEluYXFLbk9rbUZ0ZktfQ2dyWjR5YWRwZGhXQU9yTVkwZ1ZCOHdZT1dSMlZpUGljTFlWYUpiQW9RZmZsdw?oc=5",
-   "date": "Sat, 26 Dec 2026 06:00:00 GMT",
-   "vu_le": "2026-12-26T09:20:39.929802+00:00"
   }
  ],
  "erreurs": []
