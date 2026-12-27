@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T11:20:43.408622+00:00",
+ "mis_a_jour": "2026-12-27T11:30:41.125447+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46490.02,
+   "prix": 46475.74,
    "devise": "EUR",
-   "jour_pct": 0.88,
-   "mois_pct": -15.75,
-   "volume": 17.01827489,
+   "jour_pct": 0.85,
+   "mois_pct": -15.77,
+   "volume": 17.19679516,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,27 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQnJITXI4MjFfcDBQVUhrSVhIbXFTX1pKZzlQVTM4c2FzVTZ1WTN0OE9MOXYzSnR1RUpPcjVGbFdVNk5vRXI4eXAyeHVRMnM0RW9xbGFscTdNVkJmQ095LW5CWXh5UmQzTzR5RXgxZWxLT0dIcXlkWjRQUVlkTnJCSE52OTBOdFNla09RTTRLNXUtWkRXU2NEZGZiLXVrZEFKNmZobDFaaWF0MEozVjNZRE5ValdKSkV6a3pJSDFDZUQxbjB6RjJsdDc5V2l6MFBJUnpCRV8wQnhGM0pzR2R2aDRtb1ppa2tXSl9kTw?oc=5",
+   "date": "Sat, 26 Dec 2026 11:50:23 GMT",
+   "vu_le": "2026-12-27T11:30:41.125447+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China concludes US trade barrier probes, delays findings release - clb.org.hk",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMWFEd05XaWpuandRUHpKb19UWmpFeTVRdzYyd0Z2U3lOZlZGVW5kTTJDaXEwRDBKVFlHSjg3ZG41dFJ1bXIzWnVQUzRoT0kxSVVtREM3a1JpdE9YWlZVLVczR1FuMWlCbWZRbE9lT2FPTkJJN2R5TjV4RlZvcDlxM2JGaHh2eWxhSVMyRUVvWFV1d3dlemFFaE5xMXZlMHM?oc=5",
+   "date": "Sun, 27 Dec 2026 10:34:42 GMT",
+   "vu_le": "2026-12-27T11:30:41.125447+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQalJMN3dUQmNrbEhET2lpc0FPc2dGUHNWWEVaU0pYbDl4RFJnYkczSGd2SmlUMExQanN0Q1lBbzFzcVdDZV9CQjYzb1A0c2YwSDhXa0txbUs1dW5jS2lBQnFkVHRKd3JRSWdtOGc2d1diWGFVTEo1WWlxV0N2RmRmZ3ZuYTRZejZBR0dBSjNOTEZHU2JUSTdCTGd6Y3lES09HdWtxUHdzcWZSRkhrd0E?oc=5",
+   "date": "Sun, 27 Dec 2026 11:03:01 GMT",
+   "vu_le": "2026-12-27T11:30:41.125447+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWZIMW9vTEF5U0lGUEJFY29XcjRWV2FyeDVSX0VXUFJLU1pCemw2ekpoVU5laDdudTQyZzRnWjg3eXE2WkRNU25lWXhZd1JWYXhWRFVFdmY4WlEweU9nOEhmNlZvbnV3aFh5Z01aRFlIR05Qc2tWeHhXLU5Fak9aMk1BSE9vYmtraDhkd1NBanlnbHZv?oc=5",
    "date": "Sun, 27 Dec 2026 11:01:02 GMT",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWTJwUktLVXQ4ZHhBRUNuX1RKNTVGNkJFb2Z1ZElaZXBXTTBNMVZHVF9sNUxiNnBUSk5ob0RnRUdaTG5CRmN4UlcyemRORnByRzM3WW91NG5uSWt5di1mSk9oOTJFWlRtdVpfX1B5RzAyNGl6YUk2RVQtekpTTTRmcUlvWG1TZm5IVHhSelpnR3ZUbFZy?oc=5",
    "date": "Sat, 26 Dec 2026 17:00:00 GMT",
    "vu_le": "2026-12-26T17:40:52.956555+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 26, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeG5QWjBnOHFmTEtGQ0FHc2tveEtvdXhGdmQwdkpSOUFtX25YYlJIVFliSkllOHdNa091OHNOMXRwS3ZmLW5zS2R5TWJ1cEZnM0ZQcF9pbmxiMjQwNWZBaHJscFFPeVVTVlpKdTBTQ3NVZERVNW9YS3VMR0pLWjVrSENiVGE3ekZjNzB4NzBNS3ZXRlBrZkpOVjdlYWdkTFp1OTNzMU5uSllaeTk0UHFJ?oc=5",
-   "date": "Sat, 26 Dec 2026 16:02:23 GMT",
-   "vu_le": "2026-12-26T17:40:52.956555+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic (ANT) Surpasses Meta (NASDAQ: META) In Market Value Despite Earning A Fraction Of Its Revenue - www.foreignpolicyjournal.com",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMVRuajZRWmJBRXJVYTFObGdnSF9EemR4bnlYVXZzb2xqeFNTV2J3Smx4dnY2NXgwTzNieW1CQ1ZYVmVheUVVR3ZRSHJBLWVPenVsT1c3TXowMzRqNEpYbnF4TmxjN0hVT0s5RE1zb0JDWFhQWDhMTndTb1dhTzBFeXhDU2YwU2YzYVkxWU9DcGZrdlBmc09RTHN3RzJHbFR0aFFQZ2FEZlN6ZmhMUEZKSDNFdC0yUzFNWUlCbkNSNS1jRkl5eEtiMzFqYnlLdGp0bVkwMVBxWTRQZ2VDdFFvcQ?oc=5",
-   "date": "Sat, 26 Dec 2026 17:27:00 GMT",
-   "vu_le": "2026-12-26T17:30:46.881706+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Is This the Most Undervalued Stock Heading Into 2027? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd2YxdURXVlZnRVNlTDV0aEZ6aUxjaTRya0VIdkFJWlRVZ1RlZ1ZUelpmLUVBd3JPVWF5b0c3UkJ4OGY2OGFqVkJFZTlNQWt6VThWdzhuQ1hQQzMwdDc4RGFjXzBScWdlQjlabUladW1LazFaYTdfV2l1Y2l0bmRXNnpMcmoxeGY3UThkdlVDQkRfeUwwNFkxN2VRWWF6UFd4RktBNUF1NkFoYTJPYkFLUllBdWFEbmpTQTRKOWV2RDF0ZGUxSXZTSEVMbw?oc=5",
-   "date": "Sat, 26 Dec 2026 16:04:00 GMT",
-   "vu_le": "2026-12-26T17:30:46.881706+00:00"
   }
  ],
  "erreurs": []
