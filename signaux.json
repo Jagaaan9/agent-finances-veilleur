@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T16:00:39.034818+00:00",
+ "mis_a_jour": "2026-12-27T16:10:38.588293+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46649.26,
+   "prix": 46680.57,
    "devise": "EUR",
-   "jour_pct": 1.23,
-   "mois_pct": -15.46,
-   "volume": 44.27046719,
+   "jour_pct": 1.29,
+   "mois_pct": -15.4,
+   "volume": 45.6030589,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Zoom: Deep Value, With Or Without Unlocking That Anthropic Treasure Trove (ZM) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0JXN3RoLUs4RUlrLXBkbTh1Z0lFd09OazVObXNDaFhfRkpuSlpLaWhfejBRYU9BU3d4MVlQLUVOcG9WUjRBMi1OUWxfMXlQYlVLaGxPWUVVdTVMS1k4ZVp1M2NQOF91TzZoeDZTdXc5TWtpWEhxd0JzTG54YjlJbjJYNnR4MlgxUzBQUEFCeXFHektLZFFDR0x4SGRyMHBSd2Jnb3BIR3VQRkxHUEtmU2h3?oc=5",
+   "date": "Sun, 27 Dec 2026 09:28:40 GMT",
+   "vu_le": "2026-12-27T16:10:38.588293+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Quel est le meilleur segment de l’IA où investir en 2027 : les puces, le cloud computing, les modèles d’IA ou les applications d’IA ? - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdEN1V2cyTHJnVkdzdjc4U3Zlc1drSTJlTWYtdGFFd05fOHZpQ3BIRm1JUHhnTGk2cnJQRENLcHFqMUdNazhpYmdwRks1UXFRTXAxRTBLSmVlaXdTM0dYd3BQN2pjeFVHbldjM3JRNDFBRW5hT1NRaFZhNGFfdGFNUW5icXFvZ2VMMjc4ZUpkZk45ZUI2ejEyRk4wRnN3NWVXTl9OZlNDUUJKMUU4dGduYVdpU0VHWkstSHFnV2hjNk9OYUJCOUJiRTFyQUU2WFRKR19IZlhVUjhnVUIyMk90aWwwVnZGejQx?oc=5",
+   "date": "Sun, 27 Dec 2026 03:00:02 GMT",
+   "vu_le": "2026-12-27T16:10:38.588293+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les cours de l'or ont continué de baisser aujourd'hui, le 28 décembre 2026, la Fed limitant leur potentiel de hausse, ce qui laisse penser que le précieux métal va augmenter. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeHZzT29UeXpGSHZUOXlWQXo3V3c1ZmpIaXRGYWZpdkI5TDlVLTFteFdybzZBMk9oclZPSlR3Z3BkUlJWX21wWW9NWWFEMTFCX3BWeWF3VWpDbEItenlMTDl6WU4wWmh6N3FvMnIyYkRYdmJvbDJwLTRnbVZkc3JwOFBvNENmY3FxZno2V1ZwVVBPU09DX25OY21MY2lGRWlGQ1BxVlczOWFWQl9hZURpSXNhczVjbW5UN3pnZVgxUjBueFZuTzQtX3dvNU9kUFNr?oc=5",
+   "date": "Sun, 27 Dec 2026 16:00:01 GMT",
+   "vu_le": "2026-12-27T16:10:38.588293+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SK Hynix launches next-gen chip mass production - Taipei Times",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94Xzlia3Z4Wi1IMWZCdEtEUm9UQkpQLUVfbjhNU24xWDlBYmtqZng0ZXRZNDJ1SlNKallJWm1oOFY5dElaSmZZMmxGQU5GNldLSzN2aFFrNTlpTkhUYXl6dkxEd240dnBlUTJKNHZDWXJ5a3BXNWc?oc=5",
+   "date": "Sun, 27 Dec 2026 16:00:00 GMT",
+   "vu_le": "2026-12-27T16:10:38.588293+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 27, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNHlQUjQwdlNaOEdGMGNsTW5OZmxFZzhYZi1kb2pUZFBQZ0lvcHRERTBOZkNQZUZyRS1CR0V4d1c0SzdkNW5WZ25GbVM0cjM1WjZMc1J2ZFczZDRtUDdtSGFydENvNURrNXNMMGVnU1d5MDZzU3oxaGVNOTYtcEFxeGl1TU1sckpFZ09LOFlwTXdCdzE4T3lwd1VRS3BjdUNrMWkxeHEyY2pQSjhOUGpr?oc=5",
+   "date": "Sun, 27 Dec 2026 16:03:41 GMT",
+   "vu_le": "2026-12-27T16:10:38.588293+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Narrative of the Year 2026: The Crypto Ideas That Grabbed Investors and Markets - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdGFsS09Ed25fTEtEaUJiSHhFMFFzQWJ0VFBUN2RNYkM2dE9IenhKZmFmQmwyeEdXTFpiTk9PMEJVUzRFZTNBM0x4RVMtOVh6dFBTSWFmWDU1b2pmQklLU2QxMFJQaGVMZU9YS0U5TjItd0lWQnBYMHVsUllfQlFiaGVqWkp1OW9jekFjbG9GWnhhR3paLUgxTGpTVkZZdlF0QUE?oc=5",
+   "date": "Sun, 27 Dec 2026 15:10:27 GMT",
+   "vu_le": "2026-12-27T16:10:38.588293+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 27, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTXFOSXBEaThKMzRxU2c2TmRCaG56ZG9BTHpPbmVySW9LbDdwdnRsQWhRN21ZaXBNOHVkamlQUmlxX1Jud0RRajVORGxsOEZSR0pzekxWVnRaZ2kyZHJtSHVockxnS2t6ZTlhT2d1SS1MV1FQbzhFel83aVkxM3NwUkNyN2VGQXBETTlqNF9hVEVSOHFpaUZrano5bllsQ0I0TVlwNkwtSGVUZC1iUkdR?oc=5",
+   "date": "Sun, 27 Dec 2026 16:03:45 GMT",
+   "vu_le": "2026-12-27T16:10:38.588293+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Stock markets rally for 2nd day on foreign fund inflows, moderate crude oil prices - DD News",
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQkx3SVVjclN2WldFNHFtekc4OU8tTi11UUhubXFtN3FJaVNFaDRGXzN2b1BpWUhucjE3ZDNaelJoRjN1VURpN01sd0Z1NjYzRXRyUlFJNXNEZWdNNlYxTjY2ZEtjbDA1QmZ1Tlg5SUlPbDh5a081OGV1REQ4czc3aHZBbmhXYW14OHR0OW92MFphZTlsb3R0eGZXM2dROWNNSmt4a2FPY0E0T1U?oc=5",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaklORFR3bGJxRXRpMkRUSmUyVXViV3FxbTdUejZ1bW1lUUJYQTUwM0lmVm80ZkxHVmJFc0xVTFkwVTN3SXJLNHoxM0pNSlA3eFVwbDdYWnAzVk1XZ3ZoM2ZsMVZ2SWE0eEVzUzRVbzdjVkQzSWFRaXNwMUItbkZLYk9lRS0wZ19ndGFqYnFrWm5hZ1RMaW9WY3Q4OWhDelNnZm0wRjJSVkViRGFleUR2cnB6Ql84UWVG?oc=5",
    "date": "Sat, 26 Dec 2026 23:51:22 GMT",
    "vu_le": "2026-12-27T00:10:42.527496+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGRBdndrSnJ4SW9nLWhLUWRabUR4enNmZXdYSUVncThhbm5rbUJKOER6YUVSVURxNHVobkRYamsxUmkxcFFjRE9tcFhENmlObDlkYVVLeTZfa2VSRlNGMVJyUmFaQnVHV2tjWXFfQ2RheFY4a1NWZkFqQXJUeVYwTGZYSHJiUjdXeEhJMWI3bWY4NEhxZlUzWERObGpUemZzdjd6bw?oc=5",
-   "date": "Sat, 26 Dec 2026 17:50:02 GMT",
-   "vu_le": "2026-12-27T00:10:42.527496+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 26, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFZUVmFsb1R1aFVkNWRWZ3ZvN3cxdUt6WXNBaWVxX2hFVEZNU3ZhanNMS1c4TGpJOFNiLXhBaWxfLXRzUUctMmktTHlSeFEtOW1xR2U5XzA4SzZaUlRDLThKUUZITnY1clRJYTVWU1ctTXlJbGFCOFcwTy1hOUxVV1FWMDlab3RzTEdIWWVZY0o1dDB1X1pOWE1yNVJwVU5pOWRza0p2RHV5clFLUG5j?oc=5",
-   "date": "Sun, 27 Dec 2026 00:08:08 GMT",
-   "vu_le": "2026-12-27T00:10:42.527496+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong 50 CFD Trading - ThinkMarkets",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YZHRhcVNpc1JwZGdRQnhFTnZhcHBQODI5Wl9IeTAwT3JRQWlOWEY5SGhoUUh6azM3Qm5OM0lRRkcyOVJZX19DWUVKb2UyWGYydGxqbXF0SVRXdEpRMTh6QWZsVWNraFE1a1dFSUVrcUhUVFB2cFA0?oc=5",
-   "date": "Sat, 26 Dec 2026 03:15:37 GMT",
-   "vu_le": "2026-12-27T00:00:38.623276+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Flutterwave Expands Into Hong Kong Through Partnership With Nuvion to Strengthen Africa-China Payments - Tekedia",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa1dfQzlWNGtvYklod1dyTjRwZ2ljWERpUlRzcWFZQjE1WVhYQ0FSS1h2elpJVEpkSS1DX2M5TnpNLWNnVGxfb3lIcS1VdFRKMjNIbUhNb2l0U3htR1RTVGwzQ2FacGJyZFBsbEZkNEpEWGxiSjlkOTUwUEFwcjdUZ2pDQUpsNHp5SjdmcmZyUW8yN2M2QUpJT3dqLXV1LVNwNkY4U1JCd1JDQkNMbWdibW83OUZaOU85S21UNWt5Z0Yyczd2aHc?oc=5",
-   "date": "Sat, 26 Dec 2026 17:26:11 GMT",
-   "vu_le": "2026-12-27T00:00:38.623276+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 26, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcHc1NmYwTUMzTjY0YXNveVJXUTVDdVhWNVNMejhKbHFoVTR3aVhpejF1RXlkNXU5R19iNFlLalYyanM0dDl5d1UwdlZUVkpsV25ZTVhWSlllUWx0NnFEbDN6cWVlaUp3Qm5Kd3ZMdkVYUTcyWVdVa0FGNTQ1c0RpS05hT2tBVG9WcEFOdDBpUVA3aWMxcXpDOGkzNkY1TEdIbjFPaFl6aUxrbDNJRkE?oc=5",
-   "date": "Sat, 26 Dec 2026 23:03:51 GMT",
-   "vu_le": "2026-12-27T00:00:38.623276+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 26, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNnpXMzU0UWNxTkg4amJna0V0aS1GZ2NoVFN0eWg1S3lPRVpBczFuUkZxMnhvSzlLVnkxQkhlQmluNUV0LWlQZ0lRRjFJRlNHbGs0T1NRX01tVFk4WXQ2b0k1MExkcFVFTUhON1NGU29qbHo0SmRpSXFmaG5ybGRzYzU3a3ktaWZwSVFlbGJQVzduUkJuZkpIV1JlMkwxREVIMzlhSllWMWt3aXVMR014bjJkLW8?oc=5",
-   "date": "Sat, 26 Dec 2026 22:03:19 GMT",
-   "vu_le": "2026-12-27T00:00:38.623276+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "China Drafts Rules to Extend Crypto Mining Ban Across Rig and Pool Supply Chain - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX2lOS1YwTWp5VmFDVzJLMTBsSUNUdy1fR1VycUcxQjJWQnhtQUk2TGRCdDhNMlNqeFNLckxES3U1U2FqZnc5U1JDaTA1WDBfYUlLbDBaVDFXc2lmY3V3cUhqU19IYXZLd2FWNEQ5a1BMODVmZHVJdTVaYlhxNnV1TjlZc3JISWxnTXVfSGMxRFNRN3BLMWNRNFhqbFp1d1Ewb2I2bEkweGxIZw?oc=5",
-   "date": "Sat, 26 Dec 2026 23:01:51 GMT",
-   "vu_le": "2026-12-27T00:00:38.623276+00:00"
   }
  ],
  "erreurs": []
