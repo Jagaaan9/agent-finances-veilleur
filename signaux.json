@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T09:10:40.374135+00:00",
+ "mis_a_jour": "2026-12-27T09:20:40.239574+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46484.74,
+   "prix": 46527.48,
    "devise": "EUR",
-   "jour_pct": 0.87,
-   "mois_pct": -15.76,
-   "volume": 13.77466229,
+   "jour_pct": 0.96,
+   "mois_pct": -15.68,
+   "volume": 14.20582527,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNHQ5ZDNINkNIWm9JcFd0X0lGZzgtODRsek55X2I0aFhKbWlnTlRtbUVFRUdaM1h6bVdIOTctcGhiRVRNd0t5Nm5xTU9ZWVVldVJnRGx2bjNOMzZyRXRIVG1qak1CdnZVZndEdDdCSDZrOEhMV0dTZ25nUF9NN2RFdnlYMUFSRkZHNHExRnVRaldjOEVmSVoySWJVa2IwTDV4WUJ1SGR0ZEQtVkVCTmRFcWUtVkNaSDdnNmlRQmQtTFAtdmdkTzVOdEJxRk9weGp2RUY5azNTNW5XemhqWmtvMGtzdlpPZW5xVW9DZ2pzUnNQZTJJdXJhMFZZMndRc1Fo?oc=5",
+   "date": "Sun, 27 Dec 2026 09:01:41 GMT",
+   "vu_le": "2026-12-27T09:20:40.239574+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "SSIF considers buying stake in Umniah acquisition deal - Ammon News",
+   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15UFFUVlctQ3dkajlkVkp2eEpEQ3hhdzRER3R5YmVxMUVBWUduNWUxOEdMYmtLWjIwNnNJWktoVmVYU3lDTTBOT1N2VnFTUlU?oc=5",
+   "date": "Sun, 27 Dec 2026 09:09:51 GMT",
+   "vu_le": "2026-12-27T09:20:40.239574+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why Energy Fuels Stock Rocketed 14.2% Higher This Week - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMlJCemRENTFuTkt4dDFzQjNlT1luUk1vcVRhcm1rVVQ4UVVlYVRYd0U5WUhHa3UtYXljajdYbmVLVHoxX2xiQmZlSzhTc3Z2eFhIbC13bEgybWZ5bnB1WXBxcHBaV2dKS20xZDE5NG95TnVnUDBOUEJmV0ozTnpMeGk0VnFyQ1dyZldmYVJKY1ZkVlBmcVE5dVBQZEgxXzNjSFlOdUlNX0lxWUNWTDZsUFJMTzZoeFpJREdETTBPMFdoZkhRSWRYRXp2V3hTNHlBMDV1OEJ3UQ?oc=5",
+   "date": "Sat, 26 Dec 2026 21:52:17 GMT",
+   "vu_le": "2026-12-27T09:20:40.239574+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Elmet Group (Nasdaq:ELMT) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HUWx5b0dmRmJnOUMxYlFKQWVMdGhORjhXbVRhN1hHTXhRamJpV0VoRDZ1ZGdKZ3dBX2xfcVJwTWY3bXI3dFhYOHNjcVVaMmswaTRyZmxseko0VEZhdU84bjZFdldNRkQ2cmtaQU4tU05lUkpGWG92Vw?oc=5",
+   "date": "Sun, 27 Dec 2026 02:32:59 GMT",
+   "vu_le": "2026-12-27T09:20:40.239574+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Immobilier à Wissembourg : les prix progressent en décembre 2026 - Le Revenu",
    "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOXBWZHNXVWdCbXlybHluZnlRdHFRcjlEVjFMTTQ1VHkyS2M4NjljRnZVT3Ric2ZaTGxNR1FoTzRXV2d3MmtLWjkzYUZsNUJkdVIxZzZKSnVIUXhDYVFmQVFmazVLa2xMU3R2TVJ3ZVYxSXZhWk9sRVg2WXA5Wlc2d3hWMEctREJnNEFCVXZMMGttbnV3eXRBUHl6MVVPdFlYTC1Tb1ZtcnZHVjR3Z1cwOTR5QmcxZEFPRGF0LVYtRk5UN3NyaXU1NHNTMHhJdDdtNlVKNUo5U0otdGpfaGM3SHRzTEg?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQOVAxajd0a2Ixa1ZCcUNPZTJLR0g4bWxYU3gzdHJpUHlMWnl3VzFWSTN1OTlBWVlMeWxtUkMtb21CRU5oUmlnWEYzN1YxV0REbnZXeUM5NlBTYWxScXlQSlFwVUUzX1JWcmhCZ3NOZmV2U1hsZndQbVVKNF80UTAzbXRnQWVQZXZTejI0T0phclh5ZHZzWkVaTVFmYm8zLXUwakl4U2w1d3RnOTViT2ttQjVoX0x6V3pLWjl3cWRNbFhUeWF2c2FtVkNFeGxjNXR3TzFiWlZ5UUtJbVJ5dWlBUVZmaHdfTVR1aUtNX2dtTWV4MVFzWHhIQ3k4bGFJcUJqaWxnZ0xCSXhyNjJtbTA2dGp5NHdiZFM1QkRodzVlYnJRU09hcWJZdWpnZVpKVXZURXZFbTdwMWRJQQ?oc=5",
    "date": "Sat, 26 Dec 2026 15:30:00 GMT",
    "vu_le": "2026-12-26T16:20:40.064245+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Six of crypto’s 10 biggest buyback tokens fell in 2026, though all beat Bitcoin - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOemg5NnppZE5ZLWhiN3FzX2ptOE5VcnVGNGJjUy1BNkkxSjRoRXlseW5TV3gzOVhOTUVrTElBaUQ5bzM0MG5GOXFzY2d5R3hQbHJuRUdoNDFEZ2EzX2xSS1FBY2FzdU4xOHdaVUpqWEUzZHo4YjJ5N0JpOUN1VHROT3hnYzNkZFdfZDY0eGxac0RLS3JMVDdnTlRIQ2tENS1TVW91dzM5UQ?oc=5",
-   "date": "Sat, 26 Dec 2026 16:02:06 GMT",
-   "vu_le": "2026-12-26T16:20:40.064245+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Enters Nasdaq 100 as CoreWeave Loses Index Spot - cwibc.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sdnR3ZVdlLWpiU01yMWVPSzlsaTRYckFlNGNHUE1GRWF5a2loUGNfQVAzeVMzUnk5aVk4XzhZdXplLUM4NGhkTVJySDZrVjRWNFY4UkdiZmlhNnM5Y0ZheDVwc1VDUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 14:57:01 GMT",
-   "vu_le": "2026-12-26T16:10:40.449533+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Amazon's Chip Business Is Becoming a Moat of Its Own - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWU1hbkhCMlZra0JjVnY0UUVDY2UxNmFHczlQLUE3b3RqaTVfTW5wdlBaQzhOemtNVVg3cFU2RmFINE8tTXdUSGFiX3hhNkg0cWU0WllnSFJmMWd5cEVTeDREYWRULXBFMDJnbU1aN1pfR1BMRkZ1RjNQbzNnUnFlbERlQ2NLczY1WGJTREdqMWNTT0pKSUd6MkVXMDRpWDBZLXRqUjQ2SFU1RmNidTB5bHViaUZWUGNOcE1Dc0RBNXhOSmJtTHl4bmIwUVhqVlNkLWp6WEt3?oc=5",
-   "date": "Sat, 26 Dec 2026 15:23:37 GMT",
-   "vu_le": "2026-12-26T16:10:40.449533+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "What's actually in the AI chip bill Trump is about to sign? Things it would change, from China sales to your stock - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rendPc1pHM2VSdWtONXVfN0o5MTY2aHVuZE1LUUMzWklDOW9nLUhaOEVwalZwS3o3WEV1Q1BpVXNWWjFmdGoyWHkza0poclhyMWZ3d3UtVUxKRFdMaG0wcUFnOTNlenU2ZC1ZeFhUTGZDQWx0NmlBUGlFNA?oc=5",
-   "date": "Sat, 26 Dec 2026 15:55:00 GMT",
-   "vu_le": "2026-12-26T16:10:40.449533+00:00"
   }
  ],
  "erreurs": []
