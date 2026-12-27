@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3624.79 USD, jour -0.32 %, mois 1.64 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.62 USD, jour -0.44 %, mois -4.59 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06998 USD, jour -0.09 %, mois -2.45 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45985.77 EUR, jour -0.21 %, mois -16.66 %
+- Gold (TVC:GOLD) : 3626.427 USD, jour -0.28 %, mois 1.69 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.55 USD, jour -0.52 %, mois -4.67 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07008 USD, jour -0.08 %, mois -2.44 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45903.37 EUR, jour -0.39 %, mois -16.81 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] What Would Happen to Bitcoin if the U.S. Entered a Recession? - 24/7 Wall St.
 - [Anthropic] Who is the richest self-made woman in America? It's not Diane Hendricks, Gwynne Shotwell, or Beyoncé - The Economic Times
 - [Chine et Asie] Mainland Chinese firms seeking US IPO falls to multi-year low amid uncertainty - South China Morning Post
 - [Chine et Asie] Nvidia's China Exit Math: $11 Billion Revenue Hole, but $130 Billion Guidance Unscathed - BigGo Finance
@@ -457,4 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] HK ready to anchor a new era of global bay area cooperation - chinadailyhk
 - [Intelligence artificielle] $200M Nvidia chip heist reveals vulnerability in AI supply chain - The Arkansas Democrat-Gazette
 - [Défense, énergie, matières premières] IQM Quantum Computers: Quantum And Europe's Tech Sovereignty Strategy (IQMX) - Seeking Alpha
-- [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
+
+Sources indisponibles ce passage : 1 (exemple : actu Marchés mondiaux: HTTP Error 429: Too Many Requests)

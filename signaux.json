@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T23:40:41.122001+00:00",
+ "mis_a_jour": "2026-12-27T23:45:50.752006+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3624.79,
+   "prix": 3626.427,
    "devise": "USD",
-   "jour_pct": -0.32,
-   "mois_pct": 1.64,
+   "jour_pct": -0.28,
+   "mois_pct": 1.69,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 87.62,
+   "prix": 87.55,
    "devise": "USD",
-   "jour_pct": -0.44,
-   "mois_pct": -4.59,
+   "jour_pct": -0.52,
+   "mois_pct": -4.67,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06998,
+   "prix": 1.07008,
    "devise": "USD",
-   "jour_pct": -0.09,
-   "mois_pct": -2.45,
-   "volume": 1771,
+   "jour_pct": -0.08,
+   "mois_pct": -2.44,
+   "volume": 1929,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45985.77,
+   "prix": 45903.37,
    "devise": "EUR",
-   "jour_pct": -0.21,
-   "mois_pct": -16.66,
-   "volume": 109.4397406,
-   "volume_relatif": 0.68,
+   "jour_pct": -0.39,
+   "mois_pct": -16.81,
+   "volume": 110.14141797,
+   "volume_relatif": 0.69,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "What Would Happen to Bitcoin if the U.S. Entered a Recession? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNU1Rdnl5Y3E4eTFBY3ZXY2lraHZTMy1HYWM5MjhLX0NueFgzRXRGb0hmZEZYTXNGNWdFa3NBS3pQRFY0RHRadGp6Z0ZndEgzQXVyd3N0a01aeWJaNk02Y2ZsaG1jbkFrY1FadWZKSlNYbUc4UGZialgxWXBWSGtJVVpRTC0tdjZ5MFB4R0M1WlVOeDZ1Q1QtSk93cWd3VVdfLXUwMDE0LTRfazNsVVdCUXdmNFBObHZxbEE?oc=5",
+   "date": "Sun, 27 Dec 2026 23:37:00 GMT",
+   "vu_le": "2026-12-27T23:45:50.752006+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Who is the richest self-made woman in America? It's not Diane Hendricks, Gwynne Shotwell, or Beyoncé - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdU5HQS1PM19DRU4yamU3LTNtNGxpcFNvWDVXbkZnN25GeWI4WmZTQlkwdFY4YUd3N3ZLaGVJZlk1QV9SZmVmaFRBUXJIdl9hMU5GZk1SVWxXbGk5OGN3RmxqMlFWVi1Lbm5NdHdYeFFXMURaNEJaeGlsNS03VGdCN1NnLWhfZV9uNU5henc4RlNSMzdHVlV4bDlTVm5DTzU4SVc2ZlFFR1pHRF9Remp6ZFN3VjNYMUNKQVQ4S2M3TzJ4R2ZCQjhOcU8xbXNyTGdRNndVMTRJRDJtTVB6eGcwZHZ6RDh2QkZaSTY3WnhnN0VzT2ZldkHSAfsBQVVfeXFMUGpBT0VrTGFzV1o0UktKbEROcXFsellobUlQbnFLUjdTZnFrR2E0OEhJYm9sTElJY0g1UzBVdzNfb0U0M0hsMXR5T3FXd29md3hMWHc0c25SaVhjZmNKQmRDWFY5YXJZeTFOLVFIRWEwWTFkU21SMWpwdENiNnJ2alpiMDBUcEtscWlFT183QV9QSEE3QUdlZEM1Qk5UdWZOeWM5cEU4WDlfQWtUMXN3TnNaRWt0XzIybzdBdU0zbjlHZ3RObGl3NlNlV3RqcXhZbkFUenJROWpkTElBY0pvY3cxb016UEdBd0YwZHRCM2ljYW1sMml2LUFyeG8?oc=5",
@@ -6418,14 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hR0tHby1XVXNLMXowYTNWXzNsQWhDYms3aElEZ0FLTlVMcFNkZi1uYUdZaFZDRmFwbVJxcUx1TFZfYjhCbGRBWFREMVVQNWoyWElZT3pUZFNVZE16Sm8tdXk1YmVDa2xtQTl4cmt1ZWRFYk5aandXaWR3?oc=5",
    "date": "Sat, 26 Dec 2026 10:25:54 GMT",
    "vu_le": "2026-12-27T09:00:38.409608+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump agrees to sign strict bill against AI chip smuggling to China despite Beijing’s threats - UkrMedia News",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNemVnQkRaS1pXUFZJSDF6ZVM0V2NpLTU1WjQxMGZXU0syMjEtUm5Dd2JHa2k3N0YzWHNpVFUtZU9uMi1BTnFLbzFOYlUzWjB6V1RVcUZqSHhONmV4ZDYxZ194M3duTkp2S19yZk9UcjFXdjZ3M3hpYVRYLXJMRllkTnBB?oc=5",
-   "date": "Sun, 27 Dec 2026 08:54:56 GMT",
-   "vu_le": "2026-12-27T09:00:38.409608+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests"
+ ]
 }
