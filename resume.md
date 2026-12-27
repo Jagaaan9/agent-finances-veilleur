@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46458.17 EUR, jour 0.81 %, mois -15.8 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46439.11 EUR, jour 0.77 %, mois -15.84 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - Nasdaq
 - [Chine et Asie] Nvidia’s $115.8B Quarter Meets Export-Control Scrutiny - shattered.io
 - [Intelligence artificielle] Jalisco Chip Cluster Pushes Mexico Server Exports Past Cars - AI Weekly
 - [Intelligence artificielle] SK hynix begins HBM4E mass production - Korea JoongAng Daily
@@ -458,5 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] China's Profit Growth Slows Sharply as AI Hardware Makers Double Earnings - Startup Fortune
 - [Résultats d'entreprises] NVIDIA Q1 FY2027: Revenue $81.6B Beat, Data Center +92%, but August 26 Guidance Test Will Prove Sustainability - TradingKey
 - [Petites valeurs en croissance] How Share Buybacks At XP (XP) Have Changed Its Investment Story - Simply Wall St
-- [Pays émergents] Stellantis Stock: Contrarian Value, Large Upside, Not For The Risk-Averse (NYSE:STLA) - Seeking Alpha
-- [Défense, énergie, matières premières] 3 Defense Stocks With Long 
+- [Pays émergents] Stellantis Stock: Contrarian Value, Large Upside, Not For The Risk-Avers
