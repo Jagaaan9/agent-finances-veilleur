@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46479.68 EUR, jour 0.86 %, mois -15.76 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46505.95 EUR, jour 0.92 %, mois -15.72 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] India topping stock markets, UBS moving to Miami: 10 Swiss bank predictions that could shake global markets in 2027 - Livemint
+- [Crypto] Bitcoin price eyes $50K, Ethereum approaches $1,600 as Pieverse rallies: Market watch - Crypto News
 - [Anthropic] Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - The Motley Fool
 - [Marchés mondiaux] NVAX, EBS, ARCT, MRNA Rally After Russia Plague Lab Worker's Death: Retail Traders Eye 'Contract Awards' - Stocktwits
 - [Chine et Asie] China Mobile Limited (0941.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
@@ -454,6 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] "Buy the Future" With This Trio of Tech ETFs - Barchart.com
 - [Intelligence artificielle] Watch Former NSA hacker talks Trump’s AI chip export bill, security risks - FNC - FOX One
 - [Pays émergents] Indian Real Estate's 7-Year Boom Has More Room To Run, Jefferies' Abhinav Sinha On 8th Pay Commission Opportunity | Exclusive - NDTV Profit
-- [Chine et Asie] Luxury complexes leverage Shanghai’s history, heritage as affluent buyers flock - South China Morning Post
-- [Anthropic] A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - The Globe and Mail
-- [Anthropic] Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - News
+- [Chine et Asie] Luxury complexes leverage Shanghai’s history, heritage as affluent buyers flock - South China Morning Po
