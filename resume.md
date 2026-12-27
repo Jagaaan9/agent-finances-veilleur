@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46082.55 EUR, jour -0.0 %, mois -16.48 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46028.77 EUR, jour -0.12 %, mois -16.58 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - The Globe and Mail
+- [Anthropic] Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - NewsBreak: Local News & Alerts
+- [Marchés mondiaux] Singapore stocks lead gains as markets rally over Christmas: Weekly Market Recap - Beansprout
+- [Chine et Asie] Shakespeare’s Juliet meets Chinese heroine Zhu Yingtai in explorative play - South China Morning Post
+- [Petites valeurs en croissance] RELX (LSE:REL) Stock Could Be Undervalued On Cash Flow Alone - Simply Wall St
+- [Défense, énergie, matières premières] FDLO: More Defensive AI Exposure (NYSEARCA:FDLO) - Seeking Alpha
 - [Pays émergents] Still waiting for Santa! Will Sensex, Nifty enter 2027 in the green? 5 factors to drive market action this - The Economic Times
 - [Pays émergents] Taiwan’s Taiex forecast to reach 50,000 points in 2027 - IntelliNews
 - [Anthropic] Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - TradingKey
@@ -454,9 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Stock up, stock down for Northwestern’s Pinstripe Bowl victory - Inside NU
 - [Défense, énergie, matières premières] Xerox jumped 42% as cyberattack fears push firms back to paper - TechRadar
 - [Défense, énergie, matières premières] Honeywell Aerospace (Nasdaq:HONA) - Stock Analysis - Simply Wall St
-- [Anthropic] 19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - 24/7 Wall St.
-- [Crypto] Manifold’s ‘Bitcoin Below $25K in 2026?’ Market Sits at 1% With Five Days Left - shattered.io
-- [Crypto] HYPE price on Dec 26, 2026 at 8am EST Crypto Prediction Market - Robinhood
-- [Défense, énergie, matières premières] Why Energy Fuels Stock Rocketed 14.2% Higher This Week - Yahoo Finance
-- [Crypto] Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - 24/7 Wall St.
-- [Crypto] Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash - BeInCrypto

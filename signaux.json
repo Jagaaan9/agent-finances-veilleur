@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T04:20:39.716763+00:00",
+ "mis_a_jour": "2026-12-27T04:30:40.937795+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46082.55,
+   "prix": 46028.77,
    "devise": "EUR",
-   "jour_pct": -0.0,
-   "mois_pct": -16.48,
-   "volume": 3.72877254,
+   "jour_pct": -0.12,
+   "mois_pct": -16.58,
+   "volume": 3.75304548,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "A Trump White House Veteran Bought Anthropic Stock at the IPO and Nearly Doubled His Money - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMVJuMUZCQ2F5dlFpRzFzeElYYm9RcEwzdXFaVXJpajMxWjI4TTNSMXY1WmF0YTNCanRJYk9mdHhnMUdLWmF6VmlhRVpxZHBoX2d3UF9nTW01cUlvbUJFUDlOUGlFRFZESTFlWDJoRkNMakFQSmY1YmJyekpNd2tYY3lUMjhFZGtCd3NEUV9mLXJTYTVlQVZLdVMyd0RDX19OdnNmb01vZUNXdFZqNlRxS3BwUGk0SjA2SXpyZVRoZkF5R2VTRVdqSDdka2xOLWRndXhBSjQwWFIweGRIMXFGVFY0ZkV1bnFSOXJ1cmQ5SG1sMXpaUl9CS2RVZ0ZTMk9uV0lR?oc=5",
+   "date": "Sun, 27 Dec 2026 02:12:04 GMT",
+   "vu_le": "2026-12-27T04:30:40.937795+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX3V1a3IzQ09oSmtDSXVPQXM5Ym9ZUDhYUTZSczA5QV9fMVQ2TmxqeWUxc2o3M2IyR0xydEkzeFZNdWUzWW9IN0lwa3VOcE9xYUpnLWtXcWlXN1BKQjZOSExEZEg3RUloMXRsT2QtYVpEa1B6LUdfcUUtRFVRWkVWRWotenlKSF9tcllKTkxKLVl2UDRHaVFHM1h0M0RHZVhlMUFTOGdSTjZGTmFYNEd6QWJyd25VRHdwMlRBTlc4VzdIczlSNGdQNFdPNklxc0tuV2hlWHFoRjRHRkZPX1BMT0ZUY0VvY1Uyd0pQZmFERk9fTGVGOGNibFJn?oc=5",
+   "date": "Sun, 27 Dec 2026 04:00:57 GMT",
+   "vu_le": "2026-12-27T04:30:40.937795+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Singapore stocks lead gains as markets rally over Christmas: Weekly Market Recap - Beansprout",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERHBldWhnVTNVODFVOV9KbFUwYnQ3ckJHbUl2cGZUd0x1UEUwcDItVFNtS3U4dFIzMVhpMXl5emxzZ0pXMGlaeTZkREFyVnc4NDJGazJ5UjBialk2alBGWVRB?oc=5",
+   "date": "Sun, 27 Dec 2026 04:25:11 GMT",
+   "vu_le": "2026-12-27T04:30:40.937795+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Shakespeare’s Juliet meets Chinese heroine Zhu Yingtai in explorative play - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZm9DVy1UOGVXSnBqSHZhMWJPZ0JNRVpENHlYUXVlOXZab3UyNUhfckVSSWJVQzhEeVljUzlqbXA1VnFvTlpaX05tSzVvN1BITHZEM1BnQTJSbWVMaFdKOVVPMkVGcXB4WF9TbmowMGk5MUxYby03aG9Cb2JTNldBdmVBbjV0Nm5GcEhzZ3J4aGFxUmsyU3ZJS1JpNWxjYVpkM1RsM0JTYlMtbDF4SVU2R1ZuMEpVekRWWmtLN1BLZw?oc=5",
+   "date": "Sun, 27 Dec 2026 04:15:09 GMT",
+   "vu_le": "2026-12-27T04:30:40.937795+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "RELX (LSE:REL) Stock Could Be Undervalued On Cash Flow Alone - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNk43TzdxVnEtcTB1ZDFiWWY4azNxX1BlRnp6WnFpRV9DdklZODhDc1JFSThyMjE5TXhiT21VeGJFRENVdHpPVmZZWWwxM3F0eU95ODIyUzI1NjlIVVM5LWxjalY5N01kQkJyU0t6eFMxRkI4MUVrMGVlWUp0aDdUMnYtN3BtSmpsMTR2ajNXMWNjMDdmMFQ4OEdJcXlSUzlZS1k2dHpnUzdNbndiaHB3a05weVQwUlJqTHFRSWxmV2pCVEt0cDhnS1NBN0UxdDg?oc=5",
+   "date": "Sun, 27 Dec 2026 04:12:23 GMT",
+   "vu_le": "2026-12-27T04:30:40.937795+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "FDLO: More Defensive AI Exposure (NYSEARCA:FDLO) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IMXlnSVAtUHF1MlNsZmN6OEREVzBPNDctYVdzQ0FaaDBSVmMtaVQwVWtPdWhfSF9IMXNXeFVoOTQ5TWZETThQcUxZMXd3ejVtVXhieTNPRUVTVFVVel9JX2FaLV9mSTE1S0F0SnplZk1nb0lyU0Zfb3ZpZDk?oc=5",
+   "date": "Sun, 27 Dec 2026 04:18:56 GMT",
+   "vu_le": "2026-12-27T04:30:40.937795+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "Still waiting for Santa! Will Sensex, Nifty enter 2027 in the green? 5 factors to drive market action this - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNMzBPZzdCTGVrYWwyTFRrV3NqdXNUQTA5MC14NUpzaWtMbmZqU0QyclA0NzJ0N3NmSDZtNDhqQUsyRUR2d25jVE9Jd3JFTHk4V0pIYmd2Smw3QS1iNDl1TTFtOGtaOHhSblM3Z0dZVFlhUkZ4aHF4WF9nWHhPUW9YWEZrR2hQZm91cTVZUkRWT2FJUW40M1Vpa3pIRzhxVjRzb1JfVk1pWW5JX1R4QUVTTl9GWUg5NXhJRVZyeGZQUFRlWEU1MkRCeHJJd1N3ZTliRldBTG00NXdObHZMaUZyOWJILVZmdHV0eWgyZ2N2bUFSaDlOTTNFamZGYUd0MUl5a3dpY2JEZU9Oa09rSUFr0gGUAkFVX3lxTFBhNmtFOEJaZEtldVJLOW02V2R6anBrb0hsQVdZd2kzMGtWNWw3UUtJeFc3NFpWN0VtdDlRUDRQbEpxWjhxNTJzbmNCS1ozQ3BXYmUtazZiWWYtazh0OUZzaU84a1lqcFcxZ2xpaHIxeTVYVG9PNmV3M05aVGdkekQ2WlE5UmVicnFNSkNRLXdvZ2xFY1BReS1OaUhkbkJFMlFrbHotZU82YXdvRTVJTlZ1Uzd1cWY1TWRPeENlaVJickFlRzMxeS1Eam5yb3dmZERidkVKbGlJTEJCdmFUT3VwZnBqNTJRci1nQVJ6SnBydDdCNmtCT1dXQjdwOUpFRG5zQll3WG1oRTJZMWc1X3NhUzdVdQ?oc=5",
@@ -6382,48 +6424,6 @@
    "titre": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - AOL.co.uk",
    "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdE9OUTdHQmZuUHdOTW5oWGlmZGtKU3ZybGFHTHgxRUtJTko3YUdzNU1oWGZrV0lNUVlzbmpSY2h6cWx4eGhKbEZBanZta21nRXpKcG9lR0JDLUZaTXZueFNTZzBKX2pJNWgtTkdCR3BtMm9EcUJhV1E1eWV0M0J0OQ?oc=5",
    "date": "Sat, 26 Dec 2026 10:48:01 GMT",
-   "vu_le": "2026-12-26T12:20:40.176410+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Skyrocketing bride prices in China deepen marriage woes for men - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSHlyRG1QeVp0SW5ha2d1NVZSLUR5RVRkTURUZW1DMnA0VF85SThfcl9GM2pabkJKbVd6ZkYwS05PMVZQMGhYdDl3YnJ0RG0taUEydnA1US13UGI2aHkwMHBOMkhGR240QWliSGR5bGx0TGJpR3RaQ1JnTlBkT1d4ZW5aeHRtRVZGZGRqamI3NTNkQ1lNZFhQTVhoNmYta0txcGFZX3VVbDBZN0I2aDEwZExKZTNFcUNLMmxvSVNkNHA0c2gtNjRtTktmVWlVSkV0LVZxa2VFTlNmTnBpV3R5RNIB5gFBVV95cUxQWnJyZm5fMmlHd3lGVWtsR3Bzc1p4VDFsU1ZJWHJkd216eUJrTFVaYkJxRE1xTXhSS3EzZzFCdXZUd0RrM0huRVFiSlZ3T2xXa1ZLZnJ4cmdvelBzbzByd28tME5pbHFfRjUzTVluckE0ODdxMzQ3WW1CMElSVDJBTmx2UC1oRVpMWHdaQ0NwMjZvbGdHQXNfakhVWkdMdkdrcFZ0VV85aDVKVkttaVRPci16RUNzZVZ1cWZ2emFvaWstX3FpNEhoZXZFeUhnUXdhX2puaDFGcE9SR1ltYnBxbUlLdjE3Zw?oc=5",
-   "date": "Sat, 26 Dec 2026 12:00:36 GMT",
-   "vu_le": "2026-12-26T12:20:40.176410+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China's cheap lab diamonds and fading demand squeeze the global diamond industry - AsiaOne.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGhBRWNheDE4cW1faVBNWml0Z19ETTBHa0xyWlo2ZXo3N3dYREItaVJJSVM5emtPT0RzSmZnMk1HWFB6SlhSNkFkVjZQd05KbzB5OUFXQkI0OFRNZXVZZWpUenpGZkFZWmRoMkZSSDR3UU9mQ2VZVjFfVGFVVmVVd1FUZlpaTzlraXVXQndBTzBDdDlSVXpwZE1LTDk1SnU3UHVFZkZjYUw?oc=5",
-   "date": "Sat, 26 Dec 2026 02:27:25 GMT",
-   "vu_le": "2026-12-26T12:20:40.176410+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese astronaut breaks his country's record for one space trip, with months to go - 3News",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mV05WOWl3ZUF2RGhUNzVaRjZQNUlDUDAtTnh1c1pDN2NMUmplbmQ2UDlfQU5PcXJWTS1HbGYzSnhhcjZlendsdmp6YzdFVU1RdnpCTTR5ZGFiazBSQWh2QVpBNVFRaUdBaEdxLVNRWQ?oc=5",
-   "date": "Sat, 26 Dec 2026 07:31:10 GMT",
-   "vu_le": "2026-12-26T12:20:40.176410+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Haidilao rewards nearly 10,000 employees with almost S$19 million in gold - 联合早报",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFBfMkxvandBZ0JGRjBzN0hZRXJqTzFXS05BYnlDOWFPbTJOU2FISFpTMUg2YkwzQ0k4bmJfWktEdEtUNGNGRVJFSElRaktUNFlQSmlJY1BDY191RUtoQTItZjc2ZGs0NWdVZHBRYjRuMnRwSjNoNWM1ZHdOMF9TS3k2Wm5QT2tmZGxGcjNDR2RKSG9QbldkTHhaSlQzYWxfc1RKOWthemRFUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 06:34:47 GMT",
-   "vu_le": "2026-12-26T12:20:40.176410+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Congress Clears AI Chip Curbs Barring Top Processors From Chinese Military Firms - The Defense Post",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYzJRYVpuV3dVSmJHVzdiMFQ4TWVnd3lfMjhCektPVlh3cm5vakVCbHNBYmZ2T1ZLSlkya1o4ZF9lVFJzQXBJMzNseDhFMEx1Q2Z5eDRWcUc5aVktRHhfY3VpTVZwRUdPR1hTY1lfTkpOOGtleXVDZ1VObHZPZVBiTmRDZ3l0MlVMR1VSNkRrcHQ3RVF1bDF0T1NWUUtEUFU4VkRJXzVuUjR2bEpwSjRoY3l5bGpUblg1WTFB?oc=5",
-   "date": "Sat, 26 Dec 2026 12:11:02 GMT",
-   "vu_le": "2026-12-26T12:20:40.176410+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnZ0WG4zUnNkOU5BSHFzcG5FZm8yTENVSEU0UFhLNWljdkhqWjczM0pFckUtUThsaVFXZGROQW1TZ3JxMnNuZjk5ZmY4R0RaZ2IwMnVNa29JTUI1eG5HY0I0cTFxVnB5OERIOVZsWUZuWUNTcmJueUs2Y2V0MzlEN2N0ODk3dl8zZ21pVlZyMUpJV1BoMk04Z09OcGFONHpGdGFMRm83M2IydkZhZ285LXZGaFpCdklXQmtyNlFKdjZnaXE2MWc?oc=5",
-   "date": "Sat, 26 Dec 2026 12:07:01 GMT",
    "vu_le": "2026-12-26T12:20:40.176410+00:00"
   }
  ],
