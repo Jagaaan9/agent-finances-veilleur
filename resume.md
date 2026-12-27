@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46345.36 EUR, jour 0.57 %, mois -16.01 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46464.4 EUR, jour 0.83 %, mois -15.79 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,15 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row? - MarketWatch
+- [Marchés mondiaux] Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies. - The Globe and Mail
+- [Banques centrales et taux] La semaine à venir à Wall Street-Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année - Boursorama
+- [Intelligence artificielle] How AI Affects Chip Supply Chains - IDN-InDepthNews
+- [Résultats d'entreprises] “Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - The Globe and Mail
+- [Défense, énergie, matières premières] Knowles: A Transition Turning Into A Growth Story (KN) - Seeking Alpha
+- [Défense, énergie, matières premières] PROGRESSIVE PLANET NEW (ASHXF) Stock Price and Data - Business Insider
+- [Crypto] Bitcoin’s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto - Benzinga
+- [Crypto] 2026 was a brutal year for crypto. 2027 is going to be even worse. - Yahoo Finance
 - [Anthropic (FR)] Musk explique le retard de Grok par l'âge de xAI, plus jeune qu'Anthropic - Gagadget.com
 - [Marchés mondiaux] US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week? - Livemint
 - [Bourse de Paris et Europe] Réseaux sociaux, Constitution, Europe : les derniers chantiers de Macron - Bourse Direct
@@ -448,13 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] AI-powered hackers breach over 50 Chinese payment firms - China Labour Bulletin
 - [Rachats et fusions] Riyadh Development and Al Akaria sign 360-day agreement to explore a merger - houseofsaud.com
 - [Rachats et fusions] The deals reshaping Cyprus in 2026: From multimillion-dollar energy acquisitions to fintech and defence - Philenews
-- [Chine et Asie] China's industrial profit growth slows to 3-month low in November as demand stays weak - AsiaOne.com
-- [Pays émergents] Daily Voice: This CEO sees rare opportunity in banking stocks, names top bets for 2027 - Moneycontrol.com
-- [Crypto] XRP price at Dec 27, 2026 at 4am EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 27, 2026 at 4am EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] [2026 Stock Market Year in Review] November International Edition | Jensen Huang Returned After 11 Days, but the AI Rally Did Not - www.theconnectmoney.com
-- [Banques centrales et taux] Les dirigeants d'instituts de recherche économique prévoient un taux de change won-dollar autour de 1 300 wons pour 2027 - 재경일보
-- [Chine et Asie] China Galaxy Securities: Hong Kong stocks should focus on physical AI and robotics, AI applications, and computing hardware - WEEX
-- [Rachats et fusions] Saudi Arabia's stc acquires Umniah in $575 million deal - Ammon News
-- [Pays émergents] Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes (NFLX) - Seeking Alpha
-- [Anthropic] Predictio
+- [Chine et Asie] China's industrial profit growth slows to 3-mont

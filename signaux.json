@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T14:00:39.937353+00:00",
+ "mis_a_jour": "2026-12-27T14:10:45.766493+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46345.36,
+   "prix": 46464.4,
    "devise": "EUR",
-   "jour_pct": 0.57,
-   "mois_pct": -16.01,
-   "volume": 38.41865893,
+   "jour_pct": 0.83,
+   "mois_pct": -15.79,
+   "volume": 38.93857001,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,69 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row? - MarketWatch",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZXB3M1RCMlNoR0JGZ29CbF9kYzdnSlhUTFc1THFDclNONEcwbGNTc2NjSnVVWUMxVDVyUTczaTh2eFF0UmNTOEdzRDJfTGdMODA1YU03dF9TSGJ5MHZHVDZqd2RFT3dHTktvVlhZNWhFRWQxVjJEVjhzYTRSUXJaQVhldlhCRlRpQUhwZ2xOam5kOE10dEsxX29oTVZVNUdKSUJkY2w5ay03ZlNFRkJQWW0zSXdDX3pIVS01T3dR?oc=5",
+   "date": "Sun, 27 Dec 2026 14:00:00 GMT",
+   "vu_le": "2026-12-27T14:10:45.766493+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS2ZEcUpkbHdpS2xfSy1EMHlBS2ZhRmtRTUNIWmJJWmVQNUk2OVNMRTE5OTlQSWhYazdvVlFBbkRuN01sR3AtSjZGYjdUVDJyZGZxMjhJYk5PZE5oRm1vdW5DMmhFSnQzZGRNY0xXZWYwcGF5U2ZVX0x6YmlqZXloV2ZSaFE0V2w5TlZCZGtCdjdMNXNMVHFIR2NLVkJVcjdjbFdTM2w1TjkxTzljTFQ5QWs2Wlp1UW5LMjZ1SnNTQmhjenBieF9xaExZLU04X01VbmNRb0d4MzV5bWR4cTdIS2dTTzFObHhWSDFocnZ0b0VYTzdsNEhDaXZ0cw?oc=5",
+   "date": "Sat, 26 Dec 2026 14:31:00 GMT",
+   "vu_le": "2026-12-27T14:10:45.766493+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La semaine à venir à Wall Street-Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNUHIyclJQNzZwb28tTkRmS25FdUxOcVhNal9nTUhvZ2hVYnlnazdYbnFfQkZZRUlxb1lhMEdWX25PUnpHb1NQTFRJdnNjd0hWM01RWjY2b1k3YU9WX1l1QjFoYXdRaVp3clJ0TkNhZFd2bFF0blR3a3g4VE94NVYyOHRDYlFEbURwc2xZZ1JFVV9ZajZwU3lvWEg2RlFUd3EtREYxMkJXMGI0X0FEbEpoZFlZS0JBc1l4Q0RiTnExYUZPMDNOMmNPd3kzd0l4WGp5NU91VTZfZktmRzZMejVDRlMycVBGZTI5RFpVZjlnUFN3UWtjQlRCWkJKZmlIWVBnU21BT3h5Njd1aVhyX08zcGI5aFdWQUxUNkhacXREU0JOdDZHaHlWS1lJdy1YVGZUXzRuc0JNeVBsVUgzR1FKWnBCMEhxc3VCTU1oZUJUSUlDNHdGbWZpZGhR0gHfAkFVX3lxTE5sWEE2dFpZTTR3ODlfUXdzVkhSRGp4MWdVMjM1VGRNZENTQ25abU5wdkQ2eTJUQXVOZlQ0eUpBanZMUkQyVmtTUWtWOG00Y0c1YkxwczNJTDQwbjVVM2NHNHJTVDljMnhDSXk5ZUtFSzlFend3N25CMHZhZmJ5RGJoem9wbk1vbTlHWUJwdEQtT0o2SG5GcDd4QUVTbUh2eGVwemJzbGRUcVhDRk9jRFBXX0VVNWFMNkUtX0FHMkQxZmozcS1SalRIeUswZ3RvMzMyWDZkTG5CMXNNaWNrNnNsU1B6N2JyMHNsSUdIN0ZqUlJ3cXRkVnJQcVRhLUhmdkNtTnM1dVlHRkc5NGF2ZzJYNEF2bFNuSGpzZko2M1Z6UjdGMThsMW5YTWVreXlpYUUwellTNlRlM3ZyeDBnUGd0S0xjVkRwREl1OGpVR2JkZERfcUNWaGZYVXlOR2Z6SQ?oc=5",
+   "date": "Sun, 27 Dec 2026 14:00:39 GMT",
+   "vu_le": "2026-12-27T14:10:45.766493+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "How AI Affects Chip Supply Chains - IDN-InDepthNews",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XZXlGTkdWVjBMemtnUDVqNXBFZTlKVUhmUnR4Z0E3bEJIRk05UFFxU1M3ZFpZZWxkMGQ3U0xOb0RxZl9FT1lzWjM1UzI3eGJFd3EtMkJYY0FxTWVUM2M4UEpLLUdrSmxXVnc?oc=5",
+   "date": "Sun, 27 Dec 2026 14:05:59 GMT",
+   "vu_le": "2026-12-27T14:10:45.766493+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "“Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZ1g5RV83TkVqcWlTMjVlZ3dKLVgwaXgtcElGei1ETXFQNVdId1Y3SkxyUVlCSm5LbU5tTVdSS01ENVZjTDQtUGhDVUFpVG8zbU5aUUszbkRQMVh1VGZaOXpmX3M0c3NHa0x5WVBkemg2MF83REZVNVhYQmg3VjhsUlVVVWJQNnpJenFzWE9JY0REYTVQc3NMb1hub09ZLWdxbC1GUmtza2I5OHMwVS04U0FVSU1PZUVVODd5RWNCcjZDNjFpeTV1YlAyYzU2dGtfTFltNDY4TEhsTV96aXo2ZDhkMktpWHJkb01EeWtzQkgyN00xTFJLMlJZRQ?oc=5",
+   "date": "Sat, 26 Dec 2026 14:17:01 GMT",
+   "vu_le": "2026-12-27T14:10:45.766493+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Knowles: A Transition Turning Into A Growth Story (KN) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1dRLVpXRkZtVzJSRS1DRi0yOV9RODkwUXE0RG8tQzd6OTRNVG1NaERPY0pDcGJMYUVGYVozelptSzRScnpSaG5DTUppQnpyTHhJdTNxZHkzRnQ0bmp3VG4yMU9UcE1sUlJOei1WNzRTU2duWi00aUVKY19VV1djMjNwQ1hrMld1R000Z2lyWW0xWTQ?oc=5",
+   "date": "Sun, 27 Dec 2026 13:42:55 GMT",
+   "vu_le": "2026-12-27T14:10:45.766493+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "PROGRESSIVE PLANET NEW (ASHXF) Stock Price and Data - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jSFZJRGF3MS1RaWp5cjhyNU1UcEMxTDc1WUN5cVBqamlQR204a3ZSOFYxeV9nMWFXLWJUaVhxMWY4VEpsZVVPNEdncHdnazlOUkZNZGtMOGdMbkVqTmRUWk10WHliWm1Wb1E?oc=5",
+   "date": "Sun, 27 Dec 2026 03:47:45 GMT",
+   "vu_le": "2026-12-27T14:10:45.766493+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUnRCeVBKUUptRE5YNmNIaVAxUm1ScndvaWdNbWxlYWNEaVpieUZNMnM3RC0tZmlfY21wS0Q3VHZ3ZWZBMnUtVEdTNGN6RlVLQ012dGliNFVaZEt3d2d2c2dLZ1NDN3FLVlZuSGQyWkFQNGw5ZkhUQlBmeWxMQWlnZEJ5cTFYV0p3b0t5Z0l0MDNUaW9ScXVDV0dlUkY?oc=5",
+   "date": "Sun, 27 Dec 2026 13:50:11 GMT",
+   "vu_le": "2026-12-27T14:10:45.766493+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "2026 was a brutal year for crypto. 2027 is going to be even worse. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYTBWVXNMNUlTV05mbjRRMmI3dENETG5TMWUtQnBvRXBpcW5jVHpnajdfN05mNEJxdHowUU5YRGNQZkp0YmIyak1FQmx0djlraFVjQnh6d1U4THdrWU5SbXJzMno3dGZiMV85a2N4SkJQdmdWZDc5VUFfUlNtekJvR05SR2lTWHYtLW0zSFZlcG8tYzBhQ2Y2Vkx3?oc=5",
+   "date": "Sun, 27 Dec 2026 11:00:00 GMT",
+   "vu_le": "2026-12-27T14:10:45.766493+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Musk explique le retard de Grok par l'âge de xAI, plus jeune qu'Anthropic - Gagadget.com",
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWmJhR1BsNGlmTWg1QTA5Z0p2VjFPUmRMaE9Ia3pGMm5iSTdLd1FTLXBNQ2ZqOXJOSDVxbDY2VWlzRUk5eGU1YjFwblVBeTdZNmJWWUppV3hDeDBfZHhVWjJzWkRlRklsVmtFOS1hUzAxR2RVdXV4aTNDOUF3X0xJSHBuM29FcTdTM0Q3NlJ3eDZOd3ZaSmgxclVPV3dqTkpjYi16NdIBqgFBVV95cUxQN1d2RlFDVHE5dWR4bHpGRVkzbEF5T0RIZjVHWXpWeFd4M2VRYnNmV0c0M3NnaW1wNUFWSjdUMmZzenlaeVA1N1NMZDVXYzR3RThVQXRybjIzRDZnWUJaQm9WY3I2SmdYQ3o2czVjWTdUTld1WF95SXF3X1F6MFd2UnFTR29kTF9XN2JHMEdIY2NndEMtclNxOEozdXhidmlhV1VxNm1OZndOdw?oc=5",
@@ -6362,85 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVZ4cF9Xci04UnFoLXZsRE9yRVBSSkdIY2ZqNGFMeDYzU1VaTnphWWNhVHNZeHl0QzdiZDhKLVRaTVNidlRZRk9PaHNKdjc5b0dPZDR4eVRYQ19BQ0dNS3Y4QmRiZE1mSkhWSUNMWUhvNFdmaHlkWjhCOVdUMnFtbkhKYTJTOENTbWhTRE16WkpPS0c4eXdPejhaZ2Mxejc3dHZheGVONmp0TEU?oc=5",
    "date": "Sat, 26 Dec 2026 21:08:15 GMT",
    "vu_le": "2026-12-26T21:20:38.743408+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "iShares Bitcoin Trust Tokenized bStocks price today, IBITB to USD chart, marketcap and volume - CryptoSlate",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qdXhOME9nMm40SDRIbG5Fb2E0Rmh4YTdiN2MtS0RsZWh0QWpVOE5QMUtnaGwxVlk4ZGVNY0toeHRSZFQ2aEVNXzJ3emxrZ19PelZULTNKTEtTWnh6bW41X0JHa2tDUnpRdmNwaWxvTng0QzZLNVl3UDN3?oc=5",
-   "date": "Sat, 26 Dec 2026 18:57:48 GMT",
-   "vu_le": "2026-12-26T21:20:38.743408+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOaklaWTBOZHNvN01ON1ZyRDMzUXZWQVFwZUJqamt0ajRScW5RWTBVX196bnFOeF9CRzVPZ0l3RWg4TkluSVh3ZlFwOGRuV1JsLVcycllNMl9xWFZhQnpQcVNRbHh6OUU3d0ZLZVhyYlhyTVhlbEVsU0xmdjExb0UyQS1MVU1tUXFYclJuV3dySmRuNnpQX2xubHhFbEhYd0E1cWxTTmVqcEhoX3huWUo4MDVZVHlzbnNtYUc5dk4zNnFjaHB1a2pBWXVoaW00Ni14a3lCZzZHSnJfOWZNd1phSG0zN1RYS0xsMGl2eDgwZ2hVNDc1b21oZXVkSjVER2dDSlJwblRsbw?oc=5",
-   "date": "Fri, 25 Dec 2026 21:28:34 GMT",
-   "vu_le": "2026-12-26T21:10:40.338753+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Is This the Most Undervalued Stock Heading Into 2027? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY19obnpfQ3JEWnVybVJCM0xXWTY5UkhRbGRpR09HU3hleV8tNjR6OFBVX3BqZnBRNWQxTjJFSm5jcHpNdDBjc2pfY3Bad3BHeUNTOGlXMlNHVlRQcFhSdlY4VEJKakJlNUxxMmNlaDhpS1Q3VEZ3WUktNWlEYUUzR2lYekVXMzRGRlFZNVNuMGxBWWQySHQ4dmxVbG8?oc=5",
-   "date": "Sat, 26 Dec 2026 16:04:00 GMT",
-   "vu_le": "2026-12-26T21:10:40.338753+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVBwWUZ6aWUzZ1F0OWRwWVhKOXZCVG8yenJkbk5DdXdoOFJHMF8wQXI3VXJhYWx6M09zSEVFLW9TRUdETkhoZE5RUURnOEFpTF9VaXV2YVRkbTJPOFMwU1MwRHZYeDh3NkF3MVp2ZXM2eWdwSzJTQURHdFEtSGxVRWlTU0dKUFpKNG1ZZzNoVlFYSGVqbTFBUVRNLUZISEk4ZU0w?oc=5",
-   "date": "Sat, 26 Dec 2026 10:22:00 GMT",
-   "vu_le": "2026-12-26T21:10:40.338753+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "How Much of XRP’s $51 Billion Market Value Could Holders Actually Cash Out? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYnJJeFhqbGtPVEM2cU13Rl9qRm9wb3pIVWQxQUNXTi1RUkVzcm5Kb1NER0xDUlFLRVlSQXBpZGNGbXJHellNcUUtSldiQ3UzV3pPVEJhaHVNckxwV3dyNUpsaWlZU2tpNUJ0c3NabUp3OXhiVUJ3aGpBZjhQQnpoTUxxUUJUUkFIbWZEc21xY1pjT2lhMzdZcXIyMnNrSmI5NVZ5dFFUdnNSYl85TWtpTlgzT3ppczgxVF90VGF4aGJIdk9NTm9PbnBBWQ?oc=5",
-   "date": "Sat, 26 Dec 2026 21:01:00 GMT",
-   "vu_le": "2026-12-26T21:10:40.338753+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI Safety Measures Workarounds Reported - App Developer Magazine",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HRVVRR0dVMWFxUXNlVzBYalk2S3VmM3FrenNsUHJXWXVCeEtGV1hHN01yeFRQNDh6dGJJZWtuTENTV0ttUU00Yll5YmNjX2JBT0RQLVR0b1UyVjdoSzU5V3p1WTJRUWp4WThjNjY2NU5ITkdpdk55cHRnYWFYZw?oc=5",
-   "date": "Sat, 26 Dec 2026 19:30:30 GMT",
-   "vu_le": "2026-12-26T21:00:54.637567+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRzN3cFE0N0tpcHA4N2tJZnBLd0JRb1RPVnhMdE1nM09BY2pVek9CMVUzYVhYZV9rbkhUZ19LcTJtQ0FQVXJBdDlPSEM1T2lyczIyM3o0Tmc5WXVjbC1GeDYwbS02Mk1GdVhTRlRHRVI0TkJ1M1cyRXFfc3VhbFp5bU1lNlFmZlpuNnFsdEJLcld2QnFMaHItTi1lWEh0bk1RZUlsNDQ1WDBITFB6dW5XbnMtcXNMQmFybmpWU29DZmc4NDd2elJmZEdvVmV3ejZaZ1dlRGNuZ2dKeUNvNDN0d09uZUtOXzVNaE84RW1tU2lRVjlWOFBvcGRWYm8zOXREbEtwaEo2RjRkSGkw?oc=5",
-   "date": "Fri, 25 Dec 2026 21:01:58 GMT",
-   "vu_le": "2026-12-26T21:00:54.637567+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTVMRlhvMDVlLU9fSUZKQjZ0Vm15NFd3OUcwZUkxdk85Qnd2ajhkY0JIdjVKX0NmOEFwTVB4UTJabDlYYXRfMUpwa1dMeHFPeWY2dWFBMS11Wkk1TTJwalBlLVMxbGJLRlBOUWljRTE1VW1RZk1mdS0yLWdxNWg5enlCRl8wblc2cnVIVGtMMDNxN2pPemdhM0J3bGpnc3M?oc=5",
-   "date": "Sat, 26 Dec 2026 20:35:02 GMT",
-   "vu_le": "2026-12-26T20:50:38.591322+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Russia’s brokers cut 2027 MOEX targets to about 2,700 after missing 2026 by a third - IntelliNews",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHJfSGhrWUY1X0wzWmNtdms1aHZRWU5xbVBYdE12MUZnSENJU1FSaWVLX2VjMWFVZ3lGMnVtUTVUWm5kb0NzUndfQ2NIdldfUFJSRHNmWlVYR014WjZSdlVWYWlDQW9CTHJOTUZJeV9wY1loVndCYlhGZ1g4RkdRZjBtZlpockM0THdfZ0F4TEFmU3VBYlo5OFNZOHBBZFYtWGRWWDRFLUZsUkxhWVRJ?oc=5",
-   "date": "Sat, 26 Dec 2026 13:08:15 GMT",
-   "vu_le": "2026-12-26T20:50:38.591322+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }
