@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T16:20:40.146465+00:00",
+ "mis_a_jour": "2026-12-27T16:30:40.679069+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46649.13,
+   "prix": 46605.5,
    "devise": "EUR",
-   "jour_pct": 1.23,
-   "mois_pct": -15.46,
-   "volume": 45.8581259,
+   "jour_pct": 1.13,
+   "mois_pct": -15.54,
+   "volume": 46.5371008,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance - Nikkei Asia",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOC1oUlhCUmI5TVlMbTFNZWNqSTF0aHVsc3JYbmpqVm4zUUJSanBKbTczakNlMkNmckFGRTAzVldXUWNzNTlPTDQ5a0pwVU8wR0JhNDlIa0JZOV9HbXhSNkpaRTY3ZXJydUREc0NhZVdzVnZtUTl4bnozZ09YZjctU09kUEdHeG5PMVJYWl96aUdLTGgwekpkUkJiMjlRbEdOQzhoaGpmc0ZiRGMxTElzTnprMDFsbWt5S0FhbHhRZDZJWGJYcGt4Q2lJVXk2UDRuVUhuLXd3?oc=5",
+   "date": "Sun, 27 Dec 2026 16:17:00 GMT",
+   "vu_le": "2026-12-27T16:30:40.679069+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "ITV faces £200m shortfall from Sky takeover - The Telegraph",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSGxaTFBiTEk0OVBaU25BLU40cGJSMDlhSHFMTUxFOTNXOEtfTDVqZlhnbGhfSkh6Q0c4SG1rZGZmWnpRQTlicWQ4enFDVFphVWVCREFvZjJQbmN3dm1DNjRoeHotMEFGRkNNWHRwUWlPeDZaRS1XUmw1YTFEa19iemRXYmdYUE5za29IeklqUGloNGU0M1E?oc=5",
+   "date": "Sun, 27 Dec 2026 07:00:00 GMT",
+   "vu_le": "2026-12-27T16:30:40.679069+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "These 3 Industrial Stocks Have Record Order Books and Keep Giving Dividend Investors a Raise - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLWVRaHNLNmJmeTcxVUhmN1UxYl9wVUlkWGZCb1BiVGV2SEM4T3Q3ZE1sdm5IUXgycHNWYzl0SmZpcjAya19jWmZwRFJ2Q0NSMXZ1TG45WFNubm1xYzdzd0ZIVnExVHh5UjdiM25NYXFUQktKV2s2UXdNQ0xvN2Nzc1V0Wkpjdzl0VjRXRmY1UU9WQkU2YUZuelVpbG1Oa1lvb1p0a1BESlpQb1dUd05nYk5VZHAzN2FVUE1Hc1pDMHk5OTNpTzhiMURWRXY4RV9CY2c?oc=5",
+   "date": "Sun, 27 Dec 2026 12:07:00 GMT",
+   "vu_le": "2026-12-27T16:30:40.679069+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 High-Yield Chemical Stocks for January Including One With 17 Straight Dividend Raises - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON2pjbnlDWlVzcWpDN3RJTlhrMVFmNmttd1FlaUVBWU5sbzVvWkJQR3NnMkNFenUtUk4tVy1RT3l2V0kwOFBPLXExZnBSdmROYTlUbWN0YXR3WVJLOXpRd1VxWjNScTk0bHVwLW9Bd1VQSFFvSkJqZGFSWGF4M0c2NVRDbjFiQTZ3WEh1NHExR3VyQ0h4bFU1V3FNS3VabFhfX3E4djlhQ0FMNlF2RVQyNDhTeFJ6aG53S0E5N3ZiUzBZVHBkZnRXSUdoaw?oc=5",
+   "date": "Sun, 27 Dec 2026 15:07:00 GMT",
+   "vu_le": "2026-12-27T16:30:40.679069+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Santa Rally Hopes Lift SPY, QQQ, DIA In Christmas Week, But One Asian Market Is Missing The Party - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRFpaenVzQ21wUm05VGt0Zm51UFhkd3V5N3hHcDM0RG1vdEdtc2Y5VzB0TUY3SXRhdGtNQnJ1R01OYUE0M0ZmNnhtYW0yVm9pTklCaHJYY3ZnU1gxWHYtd2hpZGFzVEpaU2RvdkJ0RURBRDduM0VSMHQ3dl8zNDVLMWxPbE5kSmdDeWctRnBhbjI3TkRWUVpPcThnQ0c0QWd3V0NPVDFMZXkxRmJrSXZjNFpyUUdtT1BZb19aQ1hFbDZ4WldSLTFpbEV6Ui0?oc=5",
@@ -6396,34 +6424,6 @@
    "titre": "[Chronique boursière 2026] Novembre, édition Corée | Le KOSPI passe sous les 5 000 points puis les reconquiert, et une option multipliée par 501… Un mois de novembre mouvementé - www.theconnectmoney.com",
    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQlNaYmZZek80TGE3UzN4NmNBZTJvaG4xOWZINFFicFI0T19VQ3hReFlNenIyNnpmdFYyNklmZjhPLXNPQ01lMUN4eXhWRHlvcmpRQjBiTmMxQ1FLUXUxYQ?oc=5",
    "date": "Sat, 26 Dec 2026 23:17:00 GMT",
-   "vu_le": "2026-12-27T00:20:45.085482+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux de change du dollar américain aujourd'hui (27 décembre) : Le dollar américain conserve sa vigueur à l'approche de 2027. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcVBYeGxhc2hRMFV1RTJUbEllWHF0RTBZbUhoSHdwTDIzdVRlQWp0TnU4a2RVU3lfeUg3NDRGWG4zanZJekJmMTQ5cGZka2xDOUF4VFFQNkplZ011WG9kdkFjVE8yelBOYWRxTnhqWmpoUHAydWF4ZkxvazJJVkpYbmpIRzhBMzgwQmJLWjlMMS1ObjA2OVhoeWVfeEo?oc=5",
-   "date": "Sun, 27 Dec 2026 00:16:55 GMT",
-   "vu_le": "2026-12-27T00:20:45.085482+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Former NSA hacker talks Trump’s AI chip export bill, security risks - Fox News",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RaW1Qa0xIdFZXWTY3NS1QNTQzY3RMYnRfR29EdzNDYmswM2hpMTJ1QjU2S3h2cTFPTkE2dWRRVGl3LW5HLXV6RHVWMVhZMFU3clJEUHlR?oc=5",
-   "date": "Sat, 26 Dec 2026 23:56:00 GMT",
-   "vu_le": "2026-12-27T00:20:45.085482+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India’s Rs 69,725 cr push to become a top 10 shipbuilder by 2030. Two PSU stocks to watch - The Financial Express",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZmxvWjBZQmNBMG9BekF1N3R0Sk5ZaHBFOTJ6Ulh2VUFxdm9keHlBNGswR2tuWWlYSDdMaFIwazhOYWszbkdaeHVvYk13dHZZRnFpdUVvTldrQ1ZYd1htY19mUUNyQjc1WU1vdVhsUHhlcjVNR2kxSFJpSHhzUHpjY2FJaFY2MGlQdGNDMURxOEJHMF9HMGtJXzlhNlBLRVdYMGlVVHlyWkFEMGlNTjhwcEdJaUxCSkR5VG9tbFdNUmNic3I4NkI5S3VQd0dZRnB5ci1wZEVRZUVHNUt6YXNFWTd5RGTSAesBQVVfeXFMUFlZZG5qOU1SaHA2eEdrbFBhanZYa3JHUUJ0R1d6Zm1pcmRqMUtERXBqNjVYUXNnWjRWRVRWM290bXAzaGZBYllhcWN2TmtqbE5JRjZzb05fTkJmVFBkYWR6WFItdk9fZU90SjZ3WGxWRmMzLTduSlQwS3NIalg0UTBHWmx1WjlEVlY1b0VuaGxvM09LeHNxeWdMQ3ByOG9RTU95aWxaOFhkSEZUQ2dUb1dIdHJYaEVCc3Z2dUl3WVVrY2xNbHhKV0Q3VVlIT21JWnBQMjAxQWo3b3cxVjBrTXZlRG41bW9PLUI3QQ?oc=5",
-   "date": "Sun, 27 Dec 2026 00:00:00 GMT",
-   "vu_le": "2026-12-27T00:20:45.085482+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Invesco Balanced-Risk Allocation Fund Q3 2026 Commentary (ABRZX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdFpWaVFIeURETXpBNDlsbzZmZlZsUkJ4RERMQlRCT0hXcDA5Ql9TdFhiTnlIUDNpMG9MdDcyb0JsZnVQblFLS2JxUnA0c1BuSy1hY0JxdFQ1aC1oa2Eyb1QzU3N1cTZndGNWNWF1YTZkaUFvQkRkYkR3TWc2OU1sN2Z0bjJmNDVIQVB0ZjBITkYyZzJQNTNPNkVYTFFiUQ?oc=5",
-   "date": "Sun, 27 Dec 2026 00:05:00 GMT",
    "vu_le": "2026-12-27T00:20:45.085482+00:00"
   }
  ],
