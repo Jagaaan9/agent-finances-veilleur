@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T15:40:37.563691+00:00",
+ "mis_a_jour": "2026-12-27T15:50:41.642002+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46605.05,
+   "prix": 46643.45,
    "devise": "EUR",
-   "jour_pct": 1.13,
-   "mois_pct": -15.54,
-   "volume": 43.77285805,
-   "volume_relatif": 0.27,
+   "jour_pct": 1.21,
+   "mois_pct": -15.47,
+   "volume": 44.2103191,
+   "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Arm Holdings jumps 11.5% as data center royalties drive semiconductor rally - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMnBlNVhWVXdaelp2T3FpNU9lUkFEQnRodXR2ME9DbTg4dFZtSWRpUGpkWE5saTF6SUp2VUk0ZUNuVnNKUHZVYkZhLXo3blpSeTczOVJqUHc2V3BPT1lBSVd3WkFNQ0dzUFdxUldOZmhYUXFrNVN1VWdyRXV3TG53VmN6RkduT1VLemlPY1U2ckY3T1BXTzNPNzFwVWVxMmdXQ3BNckFPSFVKcDFK?oc=5",
+   "date": "Sun, 27 Dec 2026 10:27:23 GMT",
+   "vu_le": "2026-12-27T15:50:41.642002+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Key Schedule for Next Week: Fed Minutes, China PMI, Deadline for Trump to Sign Chips Act - Longbridge",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wMmtNcFpMRHFrRnNUeFZMaWh3cXZTOUd4ZUVOTkxOU3pwX1p0cS1JM1JBWEttTU1waWEzTTFJLV8xTUk2MmRUZU52UTlDanM1cmc?oc=5",
+   "date": "Sun, 27 Dec 2026 02:44:31 GMT",
+   "vu_le": "2026-12-27T15:50:41.642002+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Moderna Surges 745% as Kioxia Overtakes Toyota in Japan - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLWdGa0NRTE50dkdycmg4a2pFaFBmMlNkLUVlRVpSRTV3b1MyNFc5blhpWmlrT25zZ19TRHkwaThOSnBVMzd1V0wxTWxQQ3ZxOVpkQ3JVaHpQLTB1LUI5OGdocThKT1BWMWV3UEhmVnJpd3A1Q09sYlpJcGNZNV83UmVzWmVmTGJWdWJqZDNR?oc=5",
+   "date": "Sun, 27 Dec 2026 15:41:12 GMT",
+   "vu_le": "2026-12-27T15:50:41.642002+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Broadcom Stock and 2 AI Chip Picks Riding The Next Hardware Buildout - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeXR5Y0phbmpYQmlHUWFJRE5ORFhRck5vRWFrZG14RUFkT0tLajhxNjg5ZzZZRnkxNC1FUkh0Y2tHcFdtWkFSNkZHazZfSzdHR290QXlYanpDVlMxaXVRQkdsRlpoR2NlVFBhbk9zZUV2MWR3dUlhYVY4QXdYM053eTlqRllLQWtua25fa1ZCcVN1Zw?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbnNKZ3Y2N3Z1RDBwcW5UQl9IVzNUV3FlbHczQkpxdFZMYjBSZFV6QVh2V0w4Z2VrU1ZuZEl0Rk9CeUpXOEVQMXAtRkgyMlIyTE5paC1wUjQyWThxVFh5RW1kR2FvdzRQa1hILVBtdFZoU3Z1SEZoTU5oeGFhcEZFQmtXU2ZTemoyY09mTUI0TnVJazBCWjRCdFFZY1QxTGlWR0E?oc=5",
    "date": "Sat, 26 Dec 2026 10:09:56 GMT",
    "vu_le": "2026-12-26T23:00:41.666601+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 26, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRjlYSW5RSjNIRzNza2IteEFaVkJUeXRlY3JoOTRjODZYZVBOLVNwZDh4cGRwbnNsTjBMU21RUGpHRk01MGlYcVFHYnp5UndxRlBkUnJvcTItem1YeVFLeXRuV2J4UzhWVE9ZTjF1WlNGTjBrd3dMSjBVcEh0Qlo0Y0kwQ3kyRkpZemgwZEw3YXk5akJiU3RQdHptcXpEQjgycGtoVU00clR4QTJ4ZE04?oc=5",
-   "date": "Sat, 26 Dec 2026 18:06:46 GMT",
-   "vu_le": "2026-12-26T23:00:41.666601+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "First it was EVs and solar panels. Now China is coming for diamonds — and your ring's value could take a hit - Investor Junkie",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa1plbXZqSTZzc0laVnN1WGtTOVo3NnZET3dMcW1ReVRjMUIyY1dWZ1pzdE92VDRDY0FSTF93NVJPRnNvRXJEVk4zbHJ3YzJlUGNOUVUzYjRSb2NKZTloTGNMWnZPOE5iRHBXWk1uRkFTQXFxbUtPQXdHRmljV19GN2VnbTFQclZ6NUx5aVlYSQ?oc=5",
-   "date": "Sat, 26 Dec 2026 17:22:00 GMT",
-   "vu_le": "2026-12-26T22:50:39.193096+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTTJGUzZVSV9yMWo2YXBwa2U4QWlYeWlJam81VzdEN0V5YTV2cEpCNEVwSXQ3XzhYV2hGSmRDWDBLanV6bGRpaTBZSEJwdmJHcWFqVTdOelQxMlpkaWRqQVJHN2tqRU5NMFk1eHdqT1gwcmNGTWxOdEt6OVpObVRiWk50bnh3NE1MSVIxQzYyamUyZDFLVnNRaUJYSXNfWkxiZ3Z3WjF2ZGxDMnpUdDRscXhFV096LVlab293NFU5LVZ3UGJnOGJLM3N2ZmtOY2lBa0hFX19iTHZzV0IxUUY5X2pqN0VtQUhDTWVhY1NiYjBmZw?oc=5",
-   "date": "Sat, 26 Dec 2026 21:33:00 GMT",
-   "vu_le": "2026-12-26T22:45:18.023270+00:00"
   }
  ],
  "erreurs": []

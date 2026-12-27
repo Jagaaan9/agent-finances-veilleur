@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46605.05 EUR, jour 1.13 %, mois -15.54 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46643.45 EUR, jour 1.21 %, mois -15.47 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Arm Holdings jumps 11.5% as data center royalties drive semiconductor rally - scanx.trade
+- [Chine et Asie] Key Schedule for Next Week: Fed Minutes, China PMI, Deadline for Trump to Sign Chips Act - Longbridge
+- [Défense, énergie, matières premières] Moderna Surges 745% as Kioxia Overtakes Toyota in Japan - 조선일보
 - [Intelligence artificielle] Broadcom Stock and 2 AI Chip Picks Riding The Next Hardware Buildout - Yahoo Finance
 - [Intelligence artificielle] The Best-Performing AI Stocks of 2026 Were Memory Stocks. Are They Buys for 2027? - Yahoo Finance
 - [Pays émergents] US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect? - Livemint
@@ -453,7 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] $200M Nvidia chip heist reveals vulnerability in AI supply chain - Northwest Arkansas Democrat-Gazette
 - [Résultats d'entreprises] Arm Q1 FY2027 Earnings: Record Revenue and a Guidance Beat, but the Stock Sold Off - TradingKey
 - [Intelligence artificielle] China threatens retaliation as Trump says he will sign AI chip bill - Jefferson City News Tribune
-- [Petites valeurs en croissance] Real REMAX Group (Nasdaq:REAX) - Stock Analysis - Simply Wall St
-- [Crypto] 'Exactly What Satoshi Designed': Scaramucci Explains Bitcoin's Built-In Shock Absorber - TradingView
-- [Banques centrales et taux] Immobilier en Île-de-France : 26 % des ménages vivent dans des logements trop grands - Le Revenu
-- [Intelligence artificielle] U.S. Blocks China's 
+- [Petites valeurs en croissance] Real REMAX Group (N
