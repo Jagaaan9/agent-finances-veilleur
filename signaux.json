@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T07:20:44.693892+00:00",
+ "mis_a_jour": "2026-12-27T07:30:40.955949+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46247.69,
+   "prix": 46253.17,
    "devise": "EUR",
-   "jour_pct": 0.36,
+   "jour_pct": 0.37,
    "mois_pct": -16.18,
-   "volume": 10.49189927,
+   "volume": 10.65515147,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "[Perspectives du marché 2027③] L’IA aussi devient cliente du marché des actifs numériques - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY1ROdjZMbEtDUDJmc3RoVDJ4WFZSY1hYMTNlYzlmRnl4SzM2Um5VaWdZQmNqbDFkUW51ZFJvTG51TU16N3FveEpzRGR2elJuUDBzRm1UNlhnUE5wVE1MWTZLVzhkOVFaNmx0dnZxWXBBcnNwa2lrbHBnTmQ5eFpmMkFBUW9VSHRBQ1Nta1k4eWZBTUx0UkxZRWRYMFoyUnV3UEZMSGh4U2w1Nm9yMEM0M3Rhek1Za1l6T21tX0pRd3VhWFFHVUtLcDZn?oc=5",
+   "date": "Sat, 26 Dec 2026 16:45:00 GMT",
+   "vu_le": "2026-12-27T07:30:40.955949+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Agenda Bourse de la semaine du 28 décembre 2026 - EduBourse",
    "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tNUw3U0Z3YjV1MG1HQnJ5Vy1IaXlOOEZzeVNSTlNVR2FsREtqNi1Sa2ptTThrNW41MVJfa2hjUmx5VkxLUVRheUdjRG1nM2hGRmR6UUZyOEJSbU1rOG02X1RjWTVXMVlIYk04Yy13?oc=5",
@@ -6417,13 +6424,6 @@
    "titre": "Bitcoin Forecast: Is Fear Returning to the Market? - Forex.com",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGVhbzhhbktqMVY3SUZXWjlhOHpaOHQ0YUhhOXFmZm9COEZfdURsSHBqR2tMTTRCaV9WY2pEMC13NVhseTAyWlFVUExTZEhkaW5fMXFOUm1QYUFkTEV2Q1p2X2NOX3paRU80UlFKdzF1cUs3UnlpNFhjcFJYd0Z5b3JVcUI4RndKWWdocGl4eXFKcjFJb3Q4?oc=5",
    "date": "Sat, 26 Dec 2026 04:58:00 GMT",
-   "vu_le": "2026-12-26T14:50:37.862689+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Linea Price Today | LINEA to USD Live Price & Chart - Bitcoin.com",
-   "lien": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aM1dzN2JHTGhrRzUxMlBtZGl6dkMzeHBKM2x2N3RtZ2RVMW9VRm4wUjQ3WWZDUjY0bjd2bWZCNk9MdC1SRlZ4V2F1UXA?oc=5",
-   "date": "Sat, 26 Dec 2026 10:17:00 GMT",
    "vu_le": "2026-12-26T14:50:37.862689+00:00"
   }
  ],
