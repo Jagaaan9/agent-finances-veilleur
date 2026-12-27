@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T21:30:41.005708+00:00",
+ "mis_a_jour": "2026-12-27T21:40:40.289105+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46427.45,
+   "prix": 46292.04,
    "devise": "EUR",
-   "jour_pct": 0.75,
-   "mois_pct": -15.86,
-   "volume": 78.18250815,
+   "jour_pct": 0.45,
+   "mois_pct": -16.1,
+   "volume": 78.24721099,
    "volume_relatif": 0.49,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Beijing's \"No rare earth's for you!\" option hangs over Trump's AI chip decision - investingLive",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRnFsdGtkTE1BTWxMVTFJdEhjb2R0T0xzZGdyTVRZTk9QYmFMR0kzYjdZVkczZlUyalROUzd2UDJXaHhsZm82U1p1TDlKY3hqMGZiSm1XVEZOeGFtSDNyMHVOTTJNQ3Y3UDNJTGZHRXR0OUpGekgxcHNDN1RHdkVhazYtUmU4bFR3TXluXzE4bmozcTRUUlBKUTdDc2N6NjUzdUQwOFd0andEcmFjVVdyUnlCckNTZw?oc=5",
+   "date": "Sun, 27 Dec 2026 21:20:45 GMT",
+   "vu_le": "2026-12-27T21:40:40.289105+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Cinq événements qui pourraient faire bouger Bitcoin, l’or et les actions lors de la dernière semaine de 2026 - BeInCrypto",
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDZCWl9RX0JLSmtOaFI3TEE5bjAzZEFWakh3ZlA1b3JGeHh0R2gyUXFlX1NCbi1hWXM2eHZ6MUM4TlZuenVJN3BXWUVTZzVDeVdHbWxZWFAxdi1haEQ4QzRUem9QcElGVGtvV1ZtcUZGNWFFal92eGxHQURCUmZmajNDSjNQc3M?oc=5",
@@ -6418,17 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcHNxQ2FDVWQyR044eGRqTVNFZFROSGo5V3dHSjgwNzZCQTFDTElMZTZNYV9kMXFSVDU5REI3Ujd0LUUtelNnYzVfX0htTXZkSG1PbjBLQlFqVVBwbGpvdTNlVUR1VlBiWVloRVE5T0poVVZjWVJlVkN3R0dxY044RHIyTWxGdG5iZTUxa0hUODhtY0oyX3BVLUVqblFnMThlS0Viek1hV29mdnlYMDlsb3BkYkswbmtwNUNtc2FtY19UUzJHazlWZjc1VkE1aTYtSjV2a0JNWnBlVzgydnBVVm9jaw?oc=5",
    "date": "Sat, 26 Dec 2026 18:59:58 GMT",
    "vu_le": "2026-12-27T06:20:39.155259+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaHpCTDlEOWlOVkJqbW9jTzE1SkJIdDNWWm9YWEE1N1BULWQ2MjBkamVuSkFad1g2NkVwQmJONnI5c01wZDE5V2JnajFhUGxhV1NLNHFDQXRJLW5ST3RaVWI0RmdnR1M3OWR6Ym0yY3lXd2tmQU42T3ZndmJPR25WTm00M1Y5RGd6c3NmSG1FbGJzN1F2RHFQQkJjSjIxX1c4VUVNWGh1MnNWRFhBNkRuS01NblhfbDE3MFZmYUZJOUswMXpmTXZtTkhtNVlSa1pYVTR2bVQxNFFCdw?oc=5",
-   "date": "Sat, 26 Dec 2026 23:45:02 GMT",
-   "vu_le": "2026-12-27T06:20:39.155259+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
