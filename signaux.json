@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T23:20:40.093089+00:00",
+ "mis_a_jour": "2026-12-27T23:30:39.207127+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,7 +146,7 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3630.08,
+   "prix": 3630.07,
    "devise": "USD",
    "jour_pct": -0.18,
    "mois_pct": 1.79,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 87.55,
+   "prix": 87.63,
    "devise": "USD",
-   "jour_pct": -0.52,
-   "mois_pct": -4.67,
+   "jour_pct": -0.43,
+   "mois_pct": -4.58,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06986,
+   "prix": 1.06976,
    "devise": "USD",
-   "jour_pct": -0.1,
-   "mois_pct": -2.46,
-   "volume": 948,
+   "jour_pct": -0.11,
+   "mois_pct": -2.47,
+   "volume": 1297,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45995.24,
+   "prix": 45924.38,
    "devise": "EUR",
-   "jour_pct": -0.19,
-   "mois_pct": -16.64,
-   "volume": 101.36251907,
-   "volume_relatif": 0.63,
+   "jour_pct": -0.35,
+   "mois_pct": -16.77,
+   "volume": 107.61310119,
+   "volume_relatif": 0.67,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "L’action Anthropic est-elle à acheter avant 2027 ? - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQmp4eVNoNGFBZzd0aGt0U1k4T2oxVnRGUC1VNFB0ZDdtMmFkTkV0SjFvS1VpVjlVdW0weTJOWjVxdWxnN2ljOGNnUG9wSkw1Um5IYVhGOWM1ZmpKeEF6QUktWHhOV0pUNWhPZHRfRmxEZlZSbDdyUGhUVzMyT3NoUFg0eXl6UGFJN3BwS3puZWNHNUdkV0wwWUtPVlU3Zw?oc=5",
+   "date": "Sun, 27 Dec 2026 10:07:02 GMT",
+   "vu_le": "2026-12-27T23:30:39.207127+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong Stocks Stage Defiant Rebound: Hang Seng Index Closes Up 1.63%, Led by Internet and AI Application Shares, Oil Stocks Also Strengthen - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11Sm9UYTdnSVJtOWhPd01wakc3OVVqcndSaHBmT3VTSWx6Y1RKbGRiRjJMZFhKRGxVVW1TRldXYVV1R1RMWEpHWTJYdVhlYWhQN1ZNbGRSWTZreDI5dGFIM2VZQXBRbGsteWVxTUdZaDVfaHFpWXc?oc=5",
+   "date": "Sun, 27 Dec 2026 05:08:16 GMT",
+   "vu_le": "2026-12-27T23:30:39.207127+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "South Korea's LG invests in U.S. AI chip startup SiMa.ai - upi",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaFRqWTNoRzlrVUZReW5sRG1QOGFXekdReWFDOEFLVHJOZ1ptUDFzNTNEMUNoREtNeTVtcUFzQmozdmRBVDVqQmt2X1FaR1FnNVpWcWNGWXpKWDFWXy11YXJPc3NaQ3Q0OFo2LWdoNmlBWndudDY3WmZjdXE2ZjItbHJGOFFCR2o0NkhYY2ZR0gGTAUFVX3lxTE9SOXZhYmpXa294aVVVT1RtdUNrTHV5WG1QcWdUa3VQSGxGQnQ3a3RrWUZ1TWd3NmRLSUVQMVl3ZHdqX0txcnpOWGdVemNGTzUzOG0xeWxLNU5xbHdPMUhLNENlNnllTXpUTHdyV2I5bExzVG1abmdyNXg0eW9naG16Q3RnZndRRnFWbjhGS21vYnVnVQ?oc=5",
+   "date": "Sun, 27 Dec 2026 23:20:20 GMT",
+   "vu_le": "2026-12-27T23:30:39.207127+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 27, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTd6S2RFRUlnMFQyY2NvZXBvcVFVY3NwbEJlS3ZpdVpjLVA4SlBZR1VCajN4UUVRVXdhd0dTaFRBQ0pPQTlpTHpFaVlvaWdBYm9aaEMxc2I5cElwZURIclN3ejhTTVNmNDlyQ0xKUjc3V2RpTHMyT1pjN3hyRzhWb1ozNDJjUUZXN2FNeV9GSTJYVUVOYnZBSHZFVmc4TmpySERyQllZQ3FsT2lWU2c?oc=5",
+   "date": "Sun, 27 Dec 2026 22:06:49 GMT",
+   "vu_le": "2026-12-27T23:30:39.207127+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008 - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGlyMFg4LWJKcVBXNmRBalZUOFZ1TUFrNHN1cVdrQmVmcVBZYk00Z1FFS3c3dzl4bl9WWFR1dV90OHNieUkyTnZiRFhNV3Q2RHU4NEFxS1VBbm9SckFIbDJlZ3FzeG1IaTMwdmR4TFhhUU9xVmhZblNIVGxfM3dMYnVsSVQzM1BhZGc3SGRPbzhLY0tqX0VZNlNB?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94WXgyaGlsWEZCWjJtMHRmSG1zN0MzRjdYMWtKd2lRUnEwOFJBcE9OeF9mX2N5M29sdVJpOFZydW1KZHJFa2VEdFR2cHQwYmlfOEVVSG5CNmZNZTl1YUx0eW1xU3VNdGdVdHBVTS1HWVpMYlBwT0E?oc=5",
    "date": "Sun, 27 Dec 2026 08:35:00 GMT",
    "vu_le": "2026-12-27T08:40:38.936441+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR2dFZ0M2UnBpN3N5d2d3cEFSOVk0RWJsdWNhbm5Pd0xpQmtPNTQ4TWVFdGg2X05uUWVlV0FTUmZjR1RRTEE4TTE4QV8zTzBZMlNsLVNUVG5FYmRkZVBkN0xXMFBfSVpoVGlFT2tOSjREclNURmxEc3hLeEVSc3BvdjlTajRmQjhzd1V3dFZSX1lyZWZYUWc?oc=5",
-   "date": "Sat, 26 Dec 2026 11:28:00 GMT",
-   "vu_le": "2026-12-27T08:38:15.192188+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia’s $115.8B Quarter Meets Export-Control Scrutiny - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRktjZjZrSjlPR0xmZ3R0Y3ZsYy1UYUt3RG5xbWxHYU11ZndCRjhVQlZlMFY0QkdDVE83aFNaRDc2NHBUcmxMMTZBNDlvVVZjZnIyVDBVcXBDU1VQWGxObW5jcHFPemxPUVVpZFpmR05JLUdCay12WHpDVWZlS3JVc3lQaW5NbDlDWENoSnNkSU5iaFkz?oc=5",
-   "date": "Sun, 27 Dec 2026 08:22:51 GMT",
-   "vu_le": "2026-12-27T08:30:40.563292+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Jalisco Chip Cluster Pushes Mexico Server Exports Past Cars - AI Weekly",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbldTZXBSYjdOUGNxdmpWWUpOaHptRTAwWnY1S1lQWGx1UjdSTVVtZks5NG91bFdKTW5QaGNrQnFaYlFLTTRRTzE4ZUlUNml3SGJKa1doVFpkTC1STDhBTW1lUHVHRW0wbWw5LS1vQmhBbGN2a3BqUGdMMFVmY1V2WXpVeUcybk9YUk9vU3lLcw?oc=5",
-   "date": "Sun, 27 Dec 2026 02:01:53 GMT",
-   "vu_le": "2026-12-27T08:30:40.563292+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SK hynix begins HBM4E mass production - Korea JoongAng Daily",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2xGcGZwdW1qMDgwQW9hYzlJSDMyYzM0amZaWUluX3Q3Y1ZkSFVSakdHZVlNb2NnUEl3YkNkS0x4OXEtZTlfYW9LNDlpeFFpaWdPbGhzTHViNThZRzVTMXNKcGgwdkVSMjYzS1RYVWxJVU8wQld6b0ZySzE2djBJV0tNQjZmVGRhVlpsTlJOZmJVbEFaT1RZenJR?oc=5",
-   "date": "Sun, 27 Dec 2026 06:56:41 GMT",
-   "vu_le": "2026-12-27T08:30:40.563292+00:00"
   }
  ],
  "erreurs": []

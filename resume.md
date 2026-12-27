@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3630.08 USD, jour -0.18 %, mois 1.79 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.55 USD, jour -0.52 %, mois -4.67 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06986 USD, jour -0.1 %, mois -2.46 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45995.24 EUR, jour -0.19 %, mois -16.64 %
+- Gold (TVC:GOLD) : 3630.07 USD, jour -0.18 %, mois 1.79 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.63 USD, jour -0.43 %, mois -4.58 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06976 USD, jour -0.11 %, mois -2.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45924.38 EUR, jour -0.35 %, mois -16.77 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] L’action Anthropic est-elle à acheter avant 2027 ? - WEEX
+- [Chine et Asie] Hong Kong Stocks Stage Defiant Rebound: Hang Seng Index Closes Up 1.63%, Led by Internet and AI Application Shares, Oil Stocks Also Strengthen - BigGo Finance
+- [Intelligence artificielle] South Korea's LG invests in U.S. AI chip startup SiMa.ai - upi
+- [Crypto] SOL price on Dec 27, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008 - Yahoo Finance
 - [Banques centrales et taux] Trump qualifie la Fed d’« ennemi », pire que la Russie ou la Chine - La Presse
 - [Banques centrales et taux] Taux de change du dollar américain aujourd'hui (28 décembre) : Le dollar américain devrait maintenir sa dynamique haussière au cours de la dernière semaine de négociation de l'année. - Vietnam.vn
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Lockheed Martin Stock Leads Defense Picks As Geopolitical Risk Returns - Yahoo Finance
 - [Banques centrales et taux] Pourquoi l’or baisse-t-il de 16 % en 2026 ? Hausses des taux de la Fed et dollar fort - FinanceFeeds
 - [Intelligence artificielle] Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip. - The Motley Fool
-- [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
-- [Défense, énergie, matières premières] Defense Stocks To Watch Today - December 27th - MarketBeat
-- [Défense, énergie, matières premières] Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - Yahoo Finance
-- [Marchés mondiaux] Cisco’s Next Big Move Could Catch Wall Street Off Guard - 24/7 Wall St.
