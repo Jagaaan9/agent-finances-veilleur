@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46293.87 EUR, jour 0.46 %, mois -16.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46289.34 EUR, jour 0.45 %, mois -16.11 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - AOL.co.uk
+- [Marchés mondiaux] Nvidia and Micron Stocks: 70%+ Earnings Growth in 2027? - Stocks Down Under
+- [Banques centrales et taux] Prévision Bitcoin décembre 2026 : cours du BTC et objectifs - CryptoTicker.io
+- [Pays émergents] FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026? - Livemint
+- [Crypto] The Dominance of Stablecoins Declines in the Crypto Market, True Signal or Mirage Before 2027? - Cointribune
 - [Marchés mondiaux] Wall Street Says AI Rally's Second Act Belongs to Hyperscalers: $1.4 Trillion in 2027 Capex, but a $930 Billion Cash Flow Hole - BigGo Finance
 - [Chine et Asie] CXMT Corporation (688825.SS) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Chine et Asie] Don’t rely too much on AI, says entrepreneur who rebuilt Webb-site database - South China Morning Post
@@ -452,10 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Une preuve assistée par l’IA pourrait résoudre un grand problème de mathématiques, mais personne ne la comprend encore - www.dukagjini.com
 - [Marchés mondiaux] US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish? - Livemint
 - [Banques centrales et taux] Une série de nouvelles données économiques publiées pourraient dominer le prix de l'or au cours de la dernière semaine de l'année - Laodong.vn
-- [Intelligence artificielle] Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.” - Yahoo Finance
-- [Petites valeurs en croissance] Roche (SWX:ROP) Stock May Be Below Fair Value After Polivy Data - Simply Wall St
-- [Crypto] Agencies Accelerated U.S. Crypto Rules in 2026 - Briefs Finance
-- [Anthropic] Is Anthropic stock in your 401(k)? How to find out fast - Rolling Out
-- [Anthropic] Liddell Gains 89 Percent on Anthropic IPO Investment - Limapagi
-- [Intelligence artificielle] Cerebras Systems (CBRS) Hit With IPO Class Action Over AI Chip Claims - Yahoo Finance
-- [Intelligence artificielle] China’s push to build its own AI chip supply chain face
+- [Intelligence artificielle] Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.” - Y
