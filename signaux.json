@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T23:10:50.034126+00:00",
+ "mis_a_jour": "2026-12-27T23:20:40.093089+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3634.39,
+   "prix": 3630.08,
    "devise": "USD",
-   "jour_pct": -0.06,
-   "mois_pct": 1.91,
+   "jour_pct": -0.18,
+   "mois_pct": 1.79,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 87.82,
+   "prix": 87.55,
    "devise": "USD",
-   "jour_pct": -0.22,
-   "mois_pct": -4.38,
+   "jour_pct": -0.52,
+   "mois_pct": -4.67,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.07012,
+   "prix": 1.06986,
    "devise": "USD",
-   "jour_pct": -0.08,
-   "mois_pct": -2.44,
-   "volume": 603,
-   "volume_relatif": 0.0,
+   "jour_pct": -0.1,
+   "mois_pct": -2.46,
+   "volume": 948,
+   "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46089.56,
+   "prix": 45995.24,
    "devise": "EUR",
-   "jour_pct": 0.01,
-   "mois_pct": -16.47,
-   "volume": 97.26055644,
-   "volume_relatif": 0.61,
+   "jour_pct": -0.19,
+   "mois_pct": -16.64,
+   "volume": 101.36251907,
+   "volume_relatif": 0.63,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3628,6 +3628,69 @@
  "actualites": [
   {
    "sujet": "Marchés mondiaux",
+   "titre": "S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGlyMFg4LWJKcVBXNmRBalZUOFZ1TUFrNHN1cVdrQmVmcVBZYk00Z1FFS3c3dzl4bl9WWFR1dV90OHNieUkyTnZiRFhNV3Q2RHU4NEFxS1VBbm9SckFIbDJlZ3FzeG1IaTMwdmR4TFhhUU9xVmhZblNIVGxfM3dMYnVsSVQzM1BhZGc3SGRPbzhLY0tqX0VZNlNB?oc=5",
+   "date": "Sun, 27 Dec 2026 23:00:00 GMT",
+   "vu_le": "2026-12-27T23:20:40.093089+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Trump qualifie la Fed d’« ennemi », pire que la Russie ou la Chine - La Presse",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNajBXZko5YnVBbEoxckZoc2toX1BKR0h1dGh0a3JYQ2VzYUZPcmlub01aekdBYWV0OFVjbnpVcmlIcHNfclhwMXNaTmNHTEw3U0wzSGk3c1FqQ3kzOHFfWjhXOHdjTFpMQzZxd2dBcm50YnZhUkctVktKSmlkSHlpbGpxNUhkOTQ3TWxZWXVscXBLb2hQWmxtMXgzXzdRSmQxRUhMN2pCNC1kRjVabVE?oc=5",
+   "date": "Sun, 27 Dec 2026 23:03:07 GMT",
+   "vu_le": "2026-12-27T23:20:40.093089+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain aujourd'hui (28 décembre) : Le dollar américain devrait maintenir sa dynamique haussière au cours de la dernière semaine de négociation de l'année. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUkxbGcwUm1ncXdLT0xhWjJ1LWo1VllpLXhHYk1JUGNFdWx0T0NDZEIwWGRqZHU2ZFd0UUZpbUtJWXFncjI5cUpDM0JBTkNBdGV0Z3BtbFdGTnlhOHJ2amVrdi1nMmNZYndaRlV0Vmpxc3ZIYnN5akJMVUM4MmduTDdCd1pGRXVaQldDYU1Vc2wyU2ZsU1drM25WRm5lZWg0anBIZW12alkybDA0allmb25leTZtelBu?oc=5",
+   "date": "Sun, 27 Dec 2026 23:02:41 GMT",
+   "vu_le": "2026-12-27T23:20:40.093089+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Mainland Chinese firms seeking US IPO falls to multi-year low amid uncertainty - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU0p4akxkSjF6ZWdzSDdFaW84WHM0Q1hnZTN5WEJrM1h4cmU1N25nTHYyWGl6eTlpZ2QzaEEyNVNYekpkVk1zMkFTR1J5Ui1hUnpGY194OE9DNkNRbm1rQWs2c29za2FoNmFEaHVYdkhabzFreTc1dXdkbldqbGxSaWZoSEtfTVA5dzU0OWJ1OEpPa1hRMEdhMWNqaEZmN1lQamQ2eFJlajMtR002U3ZGVEJvN0RKSEcwaTRRZDJTYWg2ZkItRjF0bVg4aHRsNVYyV29UR2pB0gHWAUFVX3lxTE1PTWt0dmRGQmFIdXZWdXdxbFRfbnZkQ0N5RWJ5dlpxNTdkTmVrSnFCS0ppNzItb1Q0dVNGOGozMjR6VE0tNnZVYm1YdlNoRzhyaGJuY2VlWnBlNnFCbUc3UDJobTh0VmFyaFRzOS1rY2hSWnRfYU9mdTlNMVp2MWttOWlHTTdMLWNmZUo4bUdyQk9zZWotaXNDWUZvUm9qeTFGU2REZE5zdHVWWFVXUFUwTmhuYkIteDE3QjU3VVNTcE5JWGxMTVRXVTJlbHRkdm04eVpRbGc?oc=5",
+   "date": "Sun, 27 Dec 2026 23:00:11 GMT",
+   "vu_le": "2026-12-27T23:20:40.093089+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Economy on mark for steady run into 2027 - China Daily",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sUWxfZzBJeEh3MXpXbHVsMVFPeGlSS0laUXFOMTN2TWZYU3BJNzNhV003bDlLQXYzWm1KY3MtZnJXQ01TeVE3R040WkZaNnpYM2dJQVp0OXprTGNhczd0U21nbUVlcVktLWVSdE9SNzZTSTVjZk1laWZPY1c3Zw?oc=5",
+   "date": "Sun, 27 Dec 2026 23:13:08 GMT",
+   "vu_le": "2026-12-27T23:20:40.093089+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump won't sign China AI chip bill but will let it become law - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+   "date": "Sun, 27 Dec 2026 23:01:55 GMT",
+   "vu_le": "2026-12-27T23:20:40.093089+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Coinbase Confirms Hack Amid Reports of $80 Million Theft - PYMNTS.com",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR19rRmUzRm1leTluMzFOSWRyWDhUejFValo5bHBuZG5SLTEydDdKc3RFemxpMlFVeGRxNngwemE2VW9IVDlUdi10eDBvWWlDWUdNa3FSRC1uOGE3YktkSGExaGJPTFYtTGZPd2RMak4xMHNuU0tZRXFPTXgzR09aMl8xWEZFVU1Fd0xvdDRZdzBRQjV1WHlhZHB3?oc=5",
+   "date": "Sun, 27 Dec 2026 23:19:58 GMT",
+   "vu_le": "2026-12-27T23:20:40.093089+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 27, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTWtHZjdPSGgtT2pfZlYxTHlCcThYSkM0QmdDOGNTLWxjZk1KaFRibHhjYlE1TFh6Z3VFMUlpR1dKWHJvQlp5RDlhTDF5OG1YVzRuUGVNaHNNcl9nZE9YWHFzTk1JUHpuWkRVWEdmc3llaWZRaGN3dXcwT1VCV3NFVVZIUmltckFWWHNJUUpXLWNXa0pGZ29nbk1SVDItUHNOczFVM1VaVnhnaWRaMmc?oc=5",
+   "date": "Sun, 27 Dec 2026 23:04:56 GMT",
+   "vu_le": "2026-12-27T23:20:40.093089+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPal85bjFXaC13aVBCMzIwS3FmeF9tRzk2WS1GeEl0M2ZhTkwxTHVCUTZmUHlKQmplNFRCWnZjaTNnOWRFYmx2a1FHQWRXZTdXVTZMM2VfamdWN3VCbWhBQkh0bjRTOGtwRVdLeDRhbGp4TnpQTW1WYzBqUDFqMG5JUHBuMmJnQjcySkk4VkdxQXpMZHZvejQtR0luejAzb2hRaGw3UG9WMUxZbmJjTTQzZjZkZWtoRUJsaU51WEQtWVliOUZ6ZDdmU1YtQmw0aTFjNm4zeXJ3aWpNb3hsTGhsVFVPa0dCMHVCZVdZ?oc=5",
+   "date": "Sun, 27 Dec 2026 22:08:58 GMT",
+   "vu_le": "2026-12-27T23:20:40.093089+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
    "titre": "S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008 - BeInCrypto",
    "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LWlByY0NaN3RFZVo4VFB1QnFFZ3ZlRk56VV83UVZlRnlZT2E5ODJFX05qR3ozcEFkQ0FEb0wtX3QtZVFsNUk5X1dlRGN2ZGxaNVNTdXFNU1VydXJ6MHprbG5TR01mQjlM?oc=5",
    "date": "Sun, 27 Dec 2026 22:00:00 GMT",
@@ -6362,75 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2xGcGZwdW1qMDgwQW9hYzlJSDMyYzM0amZaWUluX3Q3Y1ZkSFVSakdHZVlNb2NnUEl3YkNkS0x4OXEtZTlfYW9LNDlpeFFpaWdPbGhzTHViNThZRzVTMXNKcGgwdkVSMjYzS1RYVWxJVU8wQld6b0ZySzE2djBJV0tNQjZmVGRhVlpsTlJOZmJVbEFaT1RZenJR?oc=5",
    "date": "Sun, 27 Dec 2026 06:56:41 GMT",
    "vu_le": "2026-12-27T08:30:40.563292+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Capital One Financial (COF), What Is Catching Investors' Attention? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcHFXWEk0R2llSWtsbEo5SGF2elE1RmZTU3ZnYzgxN01MQl9yZThRUWF6TU5LQkpMZlZkVUdMZGpmOERkcVBjREU0TzRKY2hfN3RQdG9PMzFKTVNidkwxRHFkS0pubTlFV2g2TUxLYlVUNjVGbTloeXRKUHNHd21iWkpHR1Q1aFhPRFF1VXR5VVl2Tnc0OTYySzdDeC00bjNhYXVvNWxiSDZXbXpIWDllN3dFT0lPeDlKdnNoNDEyRVlBalR3YkZOYlZPWVRnZ21kTmx0ZVdNRFZhTmJJOHUxNjJhb1lJd9IB6wFBVV95cUxNdDBRMnN1dDZvd0ptamZDOG9LQkV4d25MTXdTV1RvdmJYVWZZRUtjbG1KVndoZU1ibTY4ZS1xRXFNRzNablZ2aHE1bmxONDlnU1N1VDNLUFJwejB1MkJ1RnRVVnpOV3Fjc3pWSjhFLVhLZi1mNEhuN3Fsb3JuWDk1eVVTVWctLVNVR1VIeDE3QkFmdWp2aE1uTHA2b1NGaFVyOW1sd256WWdEQUdWcWhJQ3UyMXVSd2ZvUEZ1UUQ2dmtMaGJlU1haS0N4M2hCeWVQTUJjWTdJSWs5REt3UGZ4ODZLWVl5c2dVdHdB?oc=5",
-   "date": "Sun, 27 Dec 2026 08:11:17 GMT",
-   "vu_le": "2026-12-27T08:30:40.563292+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Defensive Stocks for Sticky Inflation Including Costco Stock - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTN0WmhSVWx1UV90RUpmcFAyQ19HZTJNcC1Sck9KS3VpbWd4ZUdYM0lwelBFMlRjRE9tMFVZNDk4WXJEbk9lYzF4TjFva2IwcGdQekUtdnlmVFp4Vk5mb01TTEoxbWx6SXNyYXN0YWZpaV9LdjdfdzhIU0UwMjE1R1ZQenFzVlBjTHQ2UWIyU3JNMERzc1lEVFVtUGF2NUpyR3c?oc=5",
-   "date": "Sun, 27 Dec 2026 07:07:00 GMT",
-   "vu_le": "2026-12-27T08:30:40.563292+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "AI-powered hackers breach over 50 Chinese payment firms - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelZESDl2SlpqNVplejgyTmZicG5JWWEtczBLc2Etb1AwaEx2emNHSUVTazVoU0NaWXJZYkxkVndxSldQMnZwckg2MUFlRzJiRDFLZW90bG5KbEFrQWozUTlBWGF0bGpZZmZwc3BPSFFpQVprblJoOTNaT3FSTHBraVhwM05fakJZd1hmRlplUFJQcWpRQ29kdjBVUkRPMWpiZWxKYlJMMDlmd0pW?oc=5",
-   "date": "Sun, 27 Dec 2026 06:39:00 GMT",
-   "vu_le": "2026-12-27T08:20:39.745249+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Riyadh Development and Al Akaria sign 360-day agreement to explore a merger - houseofsaud.com",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTW9fVm1mc0wyZnZ5Wm8wb2ZIaVRIakItV3Y4TDZFdGUtbzREWmJPdGJpRmpTYktrLVdtX0ZSUGNmU0RiZHZPQzVkZVFEcmZob2l1TTd6T2NjTHhQWVl3VTlmUEZKUGh3allmMGVnajZwQlJsNDh5NWFJUXNBaGhUa1QxNVRHZw?oc=5",
-   "date": "Sun, 27 Dec 2026 08:16:15 GMT",
-   "vu_le": "2026-12-27T08:20:39.745249+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "The deals reshaping Cyprus in 2026: From multimillion-dollar energy acquisitions to fintech and defence - Philenews",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTlllZnh0d1FGTVdCbUVvRVE1MUFMeklWQ05EZWNTNk9LMWU2eTBWWFp2WHFob1JiT2J4cHh2TG90V0F3RUx4Vldicm5NU21kYWw5XzVpMl91YzJxVmZ3clZiVUtRZE1CVEx3bjBaZTFDVXhwUHVINnJLRU5FZHc3dnVsNHhPcUFHUC1Vc1Z0cXBXdFE?oc=5",
-   "date": "Sun, 27 Dec 2026 08:08:44 GMT",
-   "vu_le": "2026-12-27T08:20:39.745249+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China's industrial profit growth slows to 3-month low in November as demand stays weak - AsiaOne.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNenBlQktWWEs0RFlqVFlyeHRnd2lsYlRsdkxZcEtjMXA1WE40aExKRlZrVHpGc0xqQ1lmY3FRenE3Y3FjaTZMNEJpSHQ0ZE5PM3plYi1XRi1VaDNxMXp4VmY4ei1QcmEtbnhLMXAwYXprNUM1OW5yS0hGZnJHaFpiLWF1N1BMdkJHckd5N2ZGUHR6WE9UQkpaVnNNSkFhbkt5Ulg3U0NNTXEydw?oc=5",
-   "date": "Sun, 27 Dec 2026 03:30:34 GMT",
-   "vu_le": "2026-12-27T08:10:40.948248+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Daily Voice: This CEO sees rare opportunity in banking stocks, names top bets for 2027 - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdjYzMVNFU01fZXlpM0FhdkNmMG1Bek9jR2FrUElZQlhQdUhidkJkR3l3a25oNWVNNFBwb1dKM2dzdWFJQ1Jta19LX0xjZXljTXRwcFdEMDJReUhNMGp5ZFF1clJDY05qMFE4X01ZdjRJU0lkd3Rjay1uTk5RR0N1alFYdUUxcXktTXBRb0dmODVxYl9iUXhPOTdVQjNFWWo2U29aYk8xUlhXa0RBdEI5R2tXakhxSm9aTF9ZNWFRRk1VMk40ZUdvXzhMMlB4dWJTUVlCZnh5bXRxUlRiT1RjdnZqaDlxYXh50gHoAUFVX3lxTE52NjMxU0VTTV9leWkzQWF2Q2YwbUF6T2NHYWtQSVlCWFB1SGJ2QmRHeXdrbmg1ZU00UHBvV0ozZ3N1YUlDUm1rX0tfTGNleWNNdHBwV0QwMlF5SE0wanlkUXVyUkNjTmowUThfTVl2NElTSWR3dGNrLW5OTlFHQ3VqUVh1RTFxeS1NcFFvR2Y4NXFiX2JReE85N1VCM0VZajZTb1piTzFSWFdrREF0QjlHa1dqSHFKb1pMX1k1YVFGTVUyTjRlR29fOEwyUHh1YlNRWUJmeHltdHFSVGJPVGN2dmpoOXFheHk?oc=5",
-   "date": "Sun, 27 Dec 2026 08:04:11 GMT",
-   "vu_le": "2026-12-27T08:10:40.948248+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 27, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb2xFRTVQelUxOXRLeTJQRmJyekhNWUhpWjZhY0Y0RFVqUlFELVFiMlpuOHBVUXBOdDJIaVpBcW00V3hyOFBTMXNkRmhDVl82RVhZQjdqbFhRX2JEYS1KcWV3SllYWkZLNE4yN0NqOHEyMkY1Y2FkSmlfaXVQdy1Ja09zQWx2Ym9faHhmTWQ2NFRqbGNwSHNtMFU4b0V5MmMxVkdwcVBRMlV2UnJmbWc?oc=5",
-   "date": "Sun, 27 Dec 2026 08:05:37 GMT",
-   "vu_le": "2026-12-27T08:10:40.948248+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 27, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT1QtdWRIWXh2RUMwUzRIMXZ5STdwYVVSdC1iSHVwMWFrZG54NkpYZVZZejFNQ214bDRlNXZlZHNmTUpZNElkUDlkSDBMb2EyQ0dWN3I1Ymo2R1luZmxDdnl2SFNDTmpkclJ0RUNnUEt1NWVEOGs4ZFFnckVrLWtFVFFEOWw0RTFCbjdIdEFhVDB4N2d0bHV0TVc4QzZSZDR1cHJLSjl3T0dubFJlcnc?oc=5",
-   "date": "Sun, 27 Dec 2026 08:05:35 GMT",
-   "vu_le": "2026-12-27T08:10:40.948248+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
-  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

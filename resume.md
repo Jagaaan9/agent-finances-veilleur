@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3634.39 USD, jour -0.06 %, mois 1.91 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.82 USD, jour -0.22 %, mois -4.38 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07012 USD, jour -0.08 %, mois -2.44 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46089.56 EUR, jour 0.01 %, mois -16.47 %
+- Gold (TVC:GOLD) : 3630.08 USD, jour -0.18 %, mois 1.79 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.55 USD, jour -0.52 %, mois -4.67 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06986 USD, jour -0.1 %, mois -2.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45995.24 EUR, jour -0.19 %, mois -16.64 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,15 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008 - Yahoo Finance
+- [Banques centrales et taux] Trump qualifie la Fed d’« ennemi », pire que la Russie ou la Chine - La Presse
+- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui (28 décembre) : Le dollar américain devrait maintenir sa dynamique haussière au cours de la dernière semaine de négociation de l'année. - Vietnam.vn
+- [Chine et Asie] Mainland Chinese firms seeking US IPO falls to multi-year low amid uncertainty - South China Morning Post
+- [Chine et Asie] Economy on mark for steady run into 2027 - China Daily
+- [Intelligence artificielle] Trump won't sign China AI chip bill but will let it become law - Reuters
+- [Crypto] Coinbase Confirms Hack Amid Reports of $80 Million Theft - PYMNTS.com
+- [Crypto] XRP price at Dec 27, 2026 at 7pm EST Crypto Prediction Market - Robinhood
+- [Crypto] What Would Bitcoin Have to Reach to Make 1 Million Satoshis Worth $10,000? - The Globe and Mail
 - [Marchés mondiaux] S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008 - BeInCrypto
 - [Marchés mondiaux] Not Apple. Not Nvidia. This Could Be 2027’s Biggest Stock Winner - 24/7 Wall St.
 - [Intelligence artificielle] In a reversal, Trump says he will not sign export control bill but will allow it to become law - NBC News
@@ -449,14 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Defense Stocks To Watch Today - December 27th - MarketBeat
 - [Défense, énergie, matières premières] Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - Yahoo Finance
 - [Marchés mondiaux] Cisco’s Next Big Move Could Catch Wall Street Off Guard - 24/7 Wall St.
-- [Banques centrales et taux] Le WSJ alerte sur une nouvelle menace d'inflation, prix en hausse - Bitcoin News
-- [Chine et Asie] HK ready to anchor a new era of global bay area cooperation - chinadailyhk
-- [Pays émergents] PERNOD RICARD SA (RI.VI) H2 FY2026 earnings call transcript - Yahoo Finance
-- [Défense, énergie, matières premières] Want $10,200 In Passive Income? Invest $100,000 In Each of These 3 Canadian Bank Stocks - 24/7 Wall St.
-- [Crypto] HYPE price on Dec 27, 2026 at 10am EST Crypto Prediction Market - Robinhood
-- [Crypto] US Strategic Bitcoin Reserve Sparks Market Shock - Briefs Finance
-- [Crypto] ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP - Yahoo Finance
-- [Anthropic] Should You Bet Against Anthropic Stock At $157? - Yahoo Finance
-- [Bourse de Paris et Europe] Les grandes dates du BHV, des débuts à la fermeture définitive - Bourse Direct
-
-Sources indisponibles ce passage : 4 (exemple : actu Anthropic (FR): HTTP Error 429: Too Many Requests)
