@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T20:10:38.380908+00:00",
+ "mis_a_jour": "2026-12-27T20:20:48.228934+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46778.79,
+   "prix": 46838.25,
    "devise": "EUR",
-   "jour_pct": 1.51,
-   "mois_pct": -15.22,
-   "volume": 71.27838342,
+   "jour_pct": 1.64,
+   "mois_pct": -15.11,
+   "volume": 71.45306894,
    "volume_relatif": 0.44,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Is Anthropic Stock a Buy Before 2027? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GVkpJWEgyQ1NxWDg0akM2WXd2TDY1U2FCVGQ3Q0kxMUdxZC1qYzl2OC1TWV94WUdlZUhveVNTRHdoeDlIMnRtdXZabjh4SXF5NTZTYXRraDV2WWZXbl95QlE2YkF5OG8?oc=5",
+   "date": "Sun, 27 Dec 2026 19:27:00 GMT",
+   "vu_le": "2026-12-27T20:20:48.228934+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "17 stock tips from top fundies – and their big market trends for 2027 - AFR",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUGkwcU82TUJfc19uUURCYk5tUTNfWmIzY3RUT1lFMFdlMGxZNC1DRFdsTnZaRzBMem5oamdjdFBCbzByWXRLMTZoamNPQUpGeExTYUxnLVY2azc4NDh2VGRmYlBPbkRIVlZyRHVXMUVWdmNNZW8zU2NsNFp1b0RmV3dFemt6V0xTRUZydzJhVlFIOXZ6dUJPd0xPQVQxcHZSOHRoSlYxWWY3TU1MQS0zcjlHX3Z1QQ?oc=5",
+   "date": "Sun, 27 Dec 2026 18:00:00 GMT",
+   "vu_le": "2026-12-27T20:20:48.228934+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 27, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaW96NkgzbjhqeGF3WVk4YVRPYkJUemtsVkR6NDNQV21jR3NRSF94akExeUJLT3BKRDg5Q0hRckp2WTY3WUNfeV9JSURBNmh2ckJhazcxdnVlcDRKeEhTV1NHck55MmRPUVBOY29zX0FkbkxxV1N2OVB4MGx4Q2Y0VG1YeFZ0SHZuVG5HOGRva3YzTE5NVHdfVjhnSVRTUFFDMXlCQW5YNFFPLXNjc2c?oc=5",
+   "date": "Sun, 27 Dec 2026 20:12:36 GMT",
+   "vu_le": "2026-12-27T20:20:48.228934+00:00"
+  },
+  {
    "sujet": "Crypto",
    "titre": "Venice Token: Why This Crypto Surged 2,215% in 2026 as Bitcoin Slumped - Grayscale Bitcoin Mini Trust (BT - Benzinga",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOczFkOVNVVkxTWjBvVzM0cVlOUlFSUU51c2tNM0FfVFRndlFfNkEtWW94ckthVnhZc0hiNVY2Y1RmTVEwdVJXNGdPNmtjQmk1RFBnWFlLU21lQW9iMWhyMFFLVVBCOG13SUJuNElqZFZWSklrNWJCSmlRMnFMbUZZbjJzV3JISENqZTFRRVRoZGVHTFUxX1p3RlJRNzBTaXR5X0kzWjBRSDlTMG1JT0UydW1JYTY?oc=5",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQXE4ZkkwdUl1YmVIVmpSV2F2NUtkZmt5eTRKdHZxUXhqY1ZLYnBydFZGZ09DcjNBMEJMOWsxWUJHc1p3a0txS2hjVkN5MklKN09JcTRxd0ZGU2t3ZzlFcUl1WjhJdG5hLS1YMUdESkc0TVg5T19vMGJWazFqVk1MSlk1NDBNYkx4bkRKaWdyTXVPYTlrb0RpaFZUTVI2WTJjTE94Z2ZUdk1sbWZhVm0xTVk2NEtBLVkxYkxBeUJxdGVZTVpENnhRbXNGb0pjVnJmQlpWYkFMZHd0THZKcXpWMm1tY3pxbEw0S1U00gHwAUFVX3lxTE9QejhDWE9hRGpaS1hzcWVvTGF3YkJTVGxxUHA3MzZGTmViN2hrc1N3TjZCWmtXajVOXzhvT21mUGdmUmgtdk15TVdCYjFVUmowQ2hWaVAxdnJ0NV9XX2hVbkZYM3IyZFl4c2t2N2hhNTI1N0wyRmdheWJzdjZVQmlBdHlfNkp1ai1fOHNYaXdVeDBJaVZaUWwyX2V6bnctdkFPNU1NR29qWVY0TnVzY3dPQkV0UDdSYmNrUEpLcTlZZGU5bkZFN2twUDRiQkJaMUJvNjk0OElCVlF0RExsaW5YY1A2cHRQbzZISl9uX1RMYg?oc=5",
    "date": "Sun, 27 Dec 2026 05:13:40 GMT",
    "vu_le": "2026-12-27T05:30:40.651269+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Koos Bekker’s family trust sells R2.8 billion in shares to fund luxury hospitality expansion - Cape Times",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc3NwSS1acXV6ZDB5UjVucmZhMEN6UmtuSlFYdXh5V1Bad0RDOXJYM2JSY0hDN0ZtOFZVRmxiMkRKUEpNd1QyV180NmtUSzFIU1huVGVjeG11YXFyUWJJbFF3THFiRTZqd3NzOEQ1VzNyeHFoeUlWclprZWxZYTB5VkR5LXNNY18tQjdreGoxdUh1TThnWUtLQjVMMnhNS2lvdk82N0tKU1FqRHUwOThEMG9OSXlGREtLWWxUVmlxejBGN2JNMjVUTWQ5TmdZcGtqVkpaVWFCdTBVNmlIYVl6Wk8xMnY?oc=5",
-   "date": "Sat, 26 Dec 2026 13:08:12 GMT",
-   "vu_le": "2026-12-27T05:30:40.651269+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "NYT Reports on China’s Hunt for Taiwan’s Chip Know-How - The Defiant",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMUNtSEdFRHVvZ0FSZnNRamhlZllqWmdpMjJlVHlLUVA0RUFMS0hUbmVEQzQ3TGs3SWJoYkJzRTI5SXkySXAyMm02a3VIWkg1cVdQUlBHLTdPbW9zR0NWMlZJQWlPb3NWXzZIRld3UVdCaHdVdTFLTmlQbExTSEZ5bmhjSjVuVEpOeFNqUF9DZHpsNHRRcHZ2Q2p4NW8?oc=5",
-   "date": "Sun, 27 Dec 2026 05:16:02 GMT",
-   "vu_le": "2026-12-27T05:20:38.017939+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Budget 2027: You Pay STT Even When You Lose, And LTCG When You Win. Is The Govt About To Change Both? - NDTV Profit",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX2lHa1AyS2RfQ0ZCSG1QNGlJRDVrNEIteXNFSTF1TGR0cXltRUNxV21LWmNQbXNUdUIzMV94SFZfYUwwQzlqUzVHMmJLeUt1Z09xX1BqZDFLakVKTUZSZWVFdWlSTjI4MGVGOFNleTRjX1hMYndtaWd2WWxEOHdaWTdNeGpSeFowS3A5NmpRenI0UUNnVFNXU2VGZ190WWJvei1kZ0FidHN1UGZ3UXROMXV5TGtBZFlXejZaby10MEMyUzZ0U3dXTVVvbDRGN2RqWHE4ZW80cEM4Z9IB4gFBVV95cUxPck5NSmcyLTlmV1JMb29OOFlYTGh0RWJ3cVNCeHoyaDFxM09kN1RSODQtNTljZGJlelMwM0RHSTE1R0N1cDdodzUwaFI5cmZSWFNMN0k3aDlnNlpMbVBCYS1yYlFwSGVuZ0U5TWxydG1iOXFJNjBPcVdSYXRWRTJ2UnFvcWUyOUZLdl9nVWdLVTNsazluQXR2dmhuUVJvemtTcldGYm52eGlJN2dXTUhjYVBCNU8wOV80ZS0ycWZqRTJja0xtbXMzNHpCNXVnZk85OGtjUFNYRVhfYWVYUFRyVGhR?oc=5",
-   "date": "Sun, 27 Dec 2026 05:09:24 GMT",
-   "vu_le": "2026-12-27T05:20:38.017939+00:00"
   }
  ],
  "erreurs": []

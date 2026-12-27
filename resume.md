@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46778.79 EUR, jour 1.51 %, mois -15.22 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46838.25 EUR, jour 1.64 %, mois -15.11 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Is Anthropic Stock a Buy Before 2027? - Nasdaq
+- [Pays émergents] 17 stock tips from top fundies – and their big market trends for 2027 - AFR
+- [Crypto] XRP price at Dec 27, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Venice Token: Why This Crypto Surged 2,215% in 2026 as Bitcoin Slumped - Grayscale Bitcoin Mini Trust (BT - Benzinga
 - [Marchés mondiaux] AMD Stock $481: Even the Lowest Analyst Target Is Higher - FinanceFeeds
 - [Résultats d'entreprises] Sandisk Q4 FY2026 Earnings Preview: $8B Revenue, 80% Margins, and a Raised Bar - TradingKey
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 27, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - Yahoo Finance
 - [Introductions en bourse] NSE files draft papers for India’s largest IPO worth over Rs 30,000 crore - DD News
-- [Introductions en bourse] Jio IPO Live Tracker – Subscription & Latest Updates - Multibagg AI
-- [Introductions en bourse] Four IPOs to Hit the Market Next Week, While Nine Companies Prepare to Make Their Stock Market Debut - www.thehawk.in
-- [Introductions en bourse] Bank Jakarta Strengthens IPO Plans Aiming For 2027 Debut - rancakmedia.com
