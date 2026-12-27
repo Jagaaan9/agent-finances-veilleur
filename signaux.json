@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T18:50:39.221841+00:00",
+ "mis_a_jour": "2026-12-27T19:00:41.779717+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46853.01,
+   "prix": 46878.31,
    "devise": "EUR",
-   "jour_pct": 1.67,
-   "mois_pct": -15.09,
-   "volume": 67.92559229,
+   "jour_pct": 1.72,
+   "mois_pct": -15.04,
+   "volume": 68.00419892,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "New York City eyes $7.5 billion tax windfall as Anthropic IPO brings in $60 million in a single day | Hindustan Times - Hindustan Times",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUzIzNjhyQ3YyOUlnTFdZckloREpkRF9hZUFpZUphN0hjbzZlZE5JTHNMNkJ0N29CZlBSeVhVYk1id1JwNU1sOWY2aVVWTXM2cTI4X0MxNUEySXVJa3JnM05GMlRTQlBrMV9aX1laUFZzRU4xSXM0b2ljS1dXRmVOd2c1NTZPU3YtbFVYNG9pMEcwSU1hVVRwY2N2LWpvQWtvenpZZVBHcnJpRzdzU0F5M1BWc212YWptUEdLWnFURlhaa045cjBVaEVTSEl4YXN5T1lPcEV4eVRhWkhsQ09HZzVPR3dHSnhrQm9oVTVESGZFTTFvbWdiZjV5X2fSAYICQVVfeXFMTVVWY1hqT0RsZEpFc1J5TGVqLTdtcHBRdC1YVDk2Nmp1NmJoTFozRld1SVlmSDBYR0ljdHRmV1lxVHh5MmhEWlI0RzZqT1E3VmREZjZEVEdjMmJUNnhGV3J0YnNfTlpTMUlIb1lSU0JvUjBQbk5TVl9jYktGX0ZnSXVlSFo5aHg5cmpqSmdtWDRqV2U0WlVFcEdhNjNCMlh2ZjJMT3FrMS1XYmdUZU1zVlBoaGVLeUsyYm91cUdDQlZESVBDTFFoSUFwalJ0VTRidy1TdUk0UVM0SUNFSXVFdTRvdEJsS05JU3EzZnA1NWpaZ25DcW5iYVg0RE96MzFEcDdR?oc=5",
+   "date": "Sun, 27 Dec 2026 18:50:46 GMT",
+   "vu_le": "2026-12-27T19:00:41.779717+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQjFZVTJXaTJVZkJMTmY2aE5QcEhmOHVrNWM4Nm9WWllXTXppOFNHeVZaU2Q1Y0JqY1paN2xZZndyckFrY3ZHZHNWeUZjTlVSeDZaaHZtOXp1TEZCMDliNkxTQlhjQVVmNjRuRlBobUlLMVhBRXZmdHNwazVHMTYzMkxwVkstbDRhaExQbXVMVTFQTlVzSmRsQWJXUWpCOHpsY0ZIYXJ4bUZWVTBENkZPZkMxYzh3aFFxeTk5cC1XSmR0czhqNXFoTmgzWWFmd0NzQ25xZzBEVUJEODZaZlpYSw?oc=5",
+   "date": "Sun, 27 Dec 2026 16:44:22 GMT",
+   "vu_le": "2026-12-27T19:00:41.779717+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Les grandes dates du BHV, des débuts à la fermeture définitive - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNLTVrSzI1MDhlT0dMQ2lIbkZqRHJ0MVp3OEoyOG04RFFRMmpZRThkZEpnOE9FaHFJY2QtVGtKM2NfTGZLN2pENDdWU0V6MnlRNlBXb2h5ZDBuMnFUYXBTallMVzVUOVNqS1VPMXJMWVcwM1BLaUJGU2Y1YTlRaTlUWXA3Q1VtemU3WHItT1VKWXAxdDhxb2JmZUxXV3dXREw4emc1VklMM3RzMlZFeDY2TV92ZnMtTFNsS1RwZ0dJbzh0M25sYVZIMEhKNTRoVVJOZXQzM0JNUVJuczhqQ0lVaEhhT2tVMW50LU9WX0h6dmFfUTMxMHhoZ0NvU1ExR0REX3c?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "XRP price at Dec 26, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHk2aHc4dFJYdzYwMlBSQVNpN3RmUHRZN29wQ0o3VkVmak12U3NaNFJ2c1pUWEN5OHNtVC1zX2RmNGxaaFRmVUZNLVJ1YWl6MUc0N2hKNDVCbXpMUUNEVUFpZVJwQ0k2S2puMEk4eVVUcnk1blpzcFZGNDNvTzZYS3ZFMUUtRDdlSl9aR0dmVU5HSnppUHpSRlcwdk5fdW5UVDE2U2hucHRZM016LVJz?oc=5",
    "date": "Sun, 27 Dec 2026 03:04:46 GMT",
-   "vu_le": "2026-12-27T04:10:39.884006+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 27, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa08tSDd1RG5XMk1wekMzS2NYX0NHcy02c0JvVlRPZlA3dGk4TXdQSlhqV3N6QURiZnlSM1FGZUFEbmFubEdmejdIN3pKNTZKZHM3Q0lSdWVlNzZ2emkzSGF3cW5Za3FoWFhSc1cyTHR2QUptWWxLMFhzeVJWdGxjMzNVOVctY3ZHXzkwbDlVSGFVUlN5REF5QlFfRnlRaHV4eGJ3VGdJTzk4bnlCTHd5Q240ZnNHQQ?oc=5",
-   "date": "Sun, 27 Dec 2026 04:02:58 GMT",
-   "vu_le": "2026-12-27T04:10:39.884006+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 27, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMmVpZHoybWNUajYtUll3Y1ZDajNSQUx5VUFMbkZxRnd0cTVGTjNhT2FHVVZNUEV6T2ZiT3lyZ0pFc1dfSEZiN2ZwOEF5bUFMMENxb0dEZkxLZF9JOURYLWswY293TVVKekFVb2R2eUd2cEdyWjFiOWxhWUx2cHhYRXZ0X0FzQ2tLeXJLSWw5OFZmaHhDZ2RGQ09Td1pKN25XTFpDekpFZHBFMjVHV3Nn?oc=5",
-   "date": "Sun, 27 Dec 2026 04:02:58 GMT",
    "vu_le": "2026-12-27T04:10:39.884006+00:00"
   }
  ],
