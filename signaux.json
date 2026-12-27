@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T04:50:40.179898+00:00",
+ "mis_a_jour": "2026-12-27T05:00:41.046574+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45967.59,
+   "prix": 45955.7,
    "devise": "EUR",
-   "jour_pct": -0.25,
-   "mois_pct": -16.69,
-   "volume": 3.87148433,
+   "jour_pct": -0.28,
+   "mois_pct": -16.71,
+   "volume": 3.92961564,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "COLGATE-PALMOLIVE (1CL.MI) Q2 FY2026 earnings call transcript - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXh1MG5WdkcwLUFOMTJ0OVEtdG9EM1Y3RnZBbnV6R1BwWHQ0TFUxMVRGcFdLTVBXMHN5Ukw0VlhaSzJlaGd5dnl2OF80SDg4RnFjVkhqeWJqX3N2RWhHeml2NzNxMWVFcldob1h2RWgtWldHOXBvNXg4bWZVWDZRbk1YTTNOUzZCOVRrd3Z1SkM1dw?oc=5",
+   "date": "Sun, 27 Dec 2026 01:48:45 GMT",
+   "vu_le": "2026-12-27T05:00:41.046574+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin's First Two Red Years in a Row. Is a Bounce Due? for BITSTAMP:BTCUSD by realtrademaster - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcWdGbWg5TlZSSF9Cck13VUVvTW5Gd1pGa3pvWDlSSmVGQXdtUHBHUEJaX0JnRnBzTm1pM2JRUlZxMThud3RQYUloRlpaX01nYlFkR0V3M2Q0Y2o5dndscXBPd3c2eTE5MEJkUGtVOTlsZ0VybWczNFN6QmNodGRNZW5KcmRvcGtjNF8zMkdZM3NySThQajU5RGoydFlub3Nyc3R3Q3ZtZW4?oc=5",
+   "date": "Sun, 27 Dec 2026 04:01:40 GMT",
+   "vu_le": "2026-12-27T05:00:41.046574+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "BE Stock Extends Selloff After Q3 Print, But Morgan Stanley Sees A Production Ramp Ahead - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM3hzN1Z1MWtiTWV6Zm8yVVZsYVRjenh4ZEFjLWZXUE5xTl80NEdvWGx5MW5DN3lsMlJ5c1VGaTNCSm1vWThWQUk0YVNqbnJLenIzLUtQNWdLeW9DdlZpM013dF94aGx3YjRSbFhYSGh2OHJBM0wxU19JWm9zc2J2V21sQ3ptSFhfSUR1c1ZiTWpRZ1BVaE04UWFjNGs1SHBvT3hZOVlqTWo0VTJqMXJCVXBPZTY3Q3NuQkZVRG9NU1ByZ3BJTXhoalYzSG02U0NmVHJULUdMX3pGU2hxMkNPa25fbktwZw?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "Ukraine's business lending boom fades as 50% bank tax and war risks point to 2027 slowdown - IntelliNews",
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSkR6emZGcWtTT2F4RkZqdklnb2stR3g1NWFRbkJwUlAzV0pVT3NhNkZWZXhzWFlobDJlR0J0YWlDWEdfZV9fanJTekI2WEUwZEVQOFlmR3RJU0JlanVxTE1WODAtTUsyTTB3Nl9QWWpUaDF5SkprZjFpTlB2aHRaOGd2eVJ3OFFoZkVtMkR2MGRzOF9qM3lZbHJjSTZKTnpuM0ZOVUhmV0E2ekV0U0lwb0xTNmt0SEV0?oc=5",
    "date": "Sat, 26 Dec 2026 12:30:53 GMT",
-   "vu_le": "2026-12-26T12:40:55.603403+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Bangladesh sends central bank observers into 15 lenders as bad-loan exit scheme falls flat - IntelliNews Lambda - IntelliNews",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa0YxS29hR0xabENlOGQzX29UOFAxZVM3TjVVWkhZWHREUzBmY0tHdzNHUF9MSjdWdUpvZUhsYnhxRDhrR1Nya0JRcnlhVFdGQXVkWXlPMzczUFllLWJNSHZJcVlaU19uU0ZNUXk2ZjEyMm1COGFudTExcmVQZERwMWJoVU5VYUE1VWs5aHJKQjFNZjNiLTJUTXJ3UVkwLWJmYmpNRzNjTk9hajhYUms2X0NiQmZITVBsQW4yUldiTVYyZmJCVE9YNkhuOW5ubk5NWHBXTA?oc=5",
-   "date": "Sat, 26 Dec 2026 12:30:26 GMT",
-   "vu_le": "2026-12-26T12:40:55.603403+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Would You Pay 9X Sales for a Defense Stock? Because This Private Equity Firm Just Did. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPbTR4dXdXSkFQMFlEenp4Ykk5ckVCYTJGMHN6T01veUw4MEltZmtzSjZlZG1rLTFjaUV2b0g1XzUtMGx1eFliWThGc1JLWDNaQWFjWkpPUDJMRkoyU0ZfZE9SVVY4dTM3Rk51bVJFRGtCSnJnOGdOajZYWk5vMTBIWFhTTVNUNjNNVURtNkx5XzBxc3NtcmRjeE5sejFpRXk2dmRiVFJCQlRlamtTS0tVZkllQnhVSUttYVE4QS1iVWdxN3BHejhuTnBiZzltdlpPZjJCcWlQZl9BQXJwVUVHZHYzdS1xSGFVRTZWUl9PS09hNE9BQ3ViZC02eEZvcWVU?oc=5",
-   "date": "Sat, 26 Dec 2026 12:30:29 GMT",
    "vu_le": "2026-12-26T12:40:55.603403+00:00"
   }
  ],

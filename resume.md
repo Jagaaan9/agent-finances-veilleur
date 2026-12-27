@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45967.59 EUR, jour -0.25 %, mois -16.69 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45955.7 EUR, jour -0.28 %, mois -16.71 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] COLGATE-PALMOLIVE (1CL.MI) Q2 FY2026 earnings call transcript - Yahoo Finance
+- [Crypto] Bitcoin's First Two Red Years in a Row. Is a Bounce Due? for BITSTAMP:BTCUSD by realtrademaster - TradingView
 - [Marchés mondiaux] BE Stock Extends Selloff After Q3 Print, But Morgan Stanley Sees A Production Ramp Ahead - Stocktwits
 - [Chine et Asie] "Buy the Future" With This Trio of Tech ETFs - Barchart.com
 - [Intelligence artificielle] Watch Former NSA hacker talks Trump’s AI chip export bill, security risks - FNC - FOX One
@@ -458,5 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Why Energy Fuels Stock Rocketed 14.2% Higher This Week - The Motley Fool
 - [Crypto] Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027 - The Motley Fool
 - [Crypto] XRP price at Dec 26, 2026 at 6pm EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 26, 2026 at 6pm EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next. - Yahoo Finance
