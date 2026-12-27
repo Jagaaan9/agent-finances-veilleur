@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T19:10:40.417902+00:00",
+ "mis_a_jour": "2026-12-27T19:20:40.731011+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46845.98,
+   "prix": 46855.29,
    "devise": "EUR",
-   "jour_pct": 1.65,
-   "mois_pct": -15.1,
-   "volume": 68.01727525,
+   "jour_pct": 1.67,
+   "mois_pct": -15.08,
+   "volume": 68.19852971,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 27, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVk1VMVBtU015OW1LbHB2Q3dPcXZkU3VibTZ6M0ZFMWxiMk1fOVBoRTJsZUpJM0JhV2JmQ0RaUVR1bU44UUJtMXdiUl9SX1o1anhOSzViZ09OT1JlT1l1NFZCemZrLVNKM19jUy1LS0JQSXBTekRvRVhUeVdwcWZUVmF6SEJZSkVrbjhmV0NDRVA0NTItS0ZLM19XTE1lcVBfdmJvSUtVVWtHVWUySlE?oc=5",
+   "date": "Sun, 27 Dec 2026 19:12:26 GMT",
+   "vu_le": "2026-12-27T19:20:40.731011+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Is Anthropic Stock a Buy Before 2027? - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVUIxMzRjOW8yY1AyWWViZFFvdWpJUC04LTFXY3gwdFI5U1BUWUczUnZIaXRXLTgtanpVRndrdkFjYnFyemtRVDRwVTQ1QVJ6aS04TXk3M2RXV0k2VGlmSDRlSThfazZ4Y2JQMXQxcXRzVXBVMXozTFBSYm5PV3hNT2JxWnJ5UQ?oc=5",
@@ -6418,13 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQWhQc1FfOWlPQU0teVFPRVhFS3hGNGNJTC0xd0x3NGZfTDc5ZWVaQkR2eUFGV1A0MnF5OGxRZUZOcXZZSFBYWGxLSjlUS1pFeURIS1FRMkxQSEZnRDJfWHlqR0phcTlKekRMVVJwd1J3dTdBQ0hQLUxSVXkxYTh4bTh6SVhRd1JP?oc=5",
    "date": "Sun, 27 Dec 2026 04:00:07 GMT",
    "vu_le": "2026-12-27T04:20:39.716763+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZklScFJsai1Vejh1SzBxOE1sQmNVZ2lwdEFGZUEwZ2JnSW03MEt3MmNzMHpEZ0FUdW81bG9YTjhzVlJtNk5uN1l5dV9DWEVObjNoa211NW1maTdKaFdkM3I4Ymw2Y1U0NDFtVWhCcDk3WHdiN242bnctWkpwbHY3SlJCcUF6MmZNUUZyWUtmcXYtTllJN01qdEtaV1BfNVRZVGdYVlRkUl80cGpldncyQlJNZjVuTjA4SGxJNWZjeFVreUZ4eWRVWU5rOWxPVjF6NUkw?oc=5",
-   "date": "Sun, 27 Dec 2026 04:05:47 GMT",
-   "vu_le": "2026-12-27T04:10:39.884006+00:00"
   }
  ],
  "erreurs": []
