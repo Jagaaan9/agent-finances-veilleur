@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T02:30:40.832195+00:00",
+ "mis_a_jour": "2026-12-27T02:40:39.456204+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45942.77,
+   "prix": 45907.69,
    "devise": "EUR",
-   "jour_pct": -0.31,
-   "mois_pct": -16.74,
-   "volume": 3.33763533,
+   "jour_pct": -0.38,
+   "mois_pct": -16.8,
+   "volume": 3.34825016,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOblBRRnZ5MGtSUGFEUVphVUJnczd5eVNnV1NSWTNSWXFYSURPWnRhLUZTMzZrbGkwQnFHWi1RLXNHbHAzaDdxcDdvY2RVdVAtNTBSdndIZnVleFJvNVFka2tGa2dCUkdwMTA5cWJHMmR4eHhObWJzSzdacUJkRTBPWTVrTjVZVkVOT2dpeHdWYzVVbEwxMVdYQjY0bmxEV3dibGV0N1NXRDVNSmlLUUlpV1JaZThfdlZxUzBXbk1BS2lNeHNrdjBiQ0ZkSU5IUFBISHFpZERrT1NVUm4wT0trZGMyLUhob1Vwb2dpSndUNUp6NmM1RmNpU3k4RjdXYjdPdGN5Ykg5amlUM3F6WFdpUThmcUM?oc=5",
+   "date": "Sun, 27 Dec 2026 00:07:26 GMT",
+   "vu_le": "2026-12-27T02:40:39.456204+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why USA Rare Earth Stock Surged 19.7% This Week - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVzZGUUZrWnExNE1kN2ZfeWdaLVR2R09uNmZueDNWU29FUjMtUUJxakVJVlFmNGVSODdpdndNQUs5QTAtTmdCTFZIWlM2NTU1V0FzYkVGUVhfZ1R3Umw1cjdfTWZDdEZnRXlUWFlOVFNKRmpaSUNxUkRTQmFGdmVZWjNLSTMzOHNMY3U3T3lGUmIta2lKa3NBTVVUMm8tTFdNcE8xcw?oc=5",
+   "date": "Sat, 26 Dec 2026 19:08:39 GMT",
+   "vu_le": "2026-12-27T02:40:39.456204+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZUg0d3l3eFBTdExXdTYyVVBYMWxZQWZKTFlHYm5wd0w2OHVTOXRINWhNSHQyVjFKMk5RTk9XblJrMkJWTHlxQkpSRWZJS1VZZVYtZUNMM05uTkVYWTRKNHNLeVRiRVNyT0pVN0hJR3RfNGE2eUp5aFBOeEEweHRmQUV1UkExMDVwRWdRSHQzWjQzQkxud290Z3c0aGtwMGM?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "Voya MidCap Opportunities Fund Q3 2026 Commentary (NMCIX) - Seeking Alpha",
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTc4QWsyTW1pb3dTc1NDU2lvS2daTGs2RzUtZ2hhYjFaLXhwUVZiOW82NnpDbnUzYjNDY3M2LThiR2JyT3owX1ZkUHFubUtxUzl6cHFrbWJYTzV2MEg3MVF6d1QtMjVDTmVFc0F6RnltUDZvMl9oVktWQlI2RmFjZXdrRVlrQlM4M1I1a3hUZ2xCaVNv?oc=5",
    "date": "Fri, 25 Dec 2026 16:20:00 GMT",
-   "vu_le": "2026-12-26T11:00:40.682264+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "POET Technologies Stock Could Still Surge in 2026, but the Bar for a Breakout Is Higher Now - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZUoybjJOZ2ZwZS1pMmNmM1hveUVCcFdtMm5PZ2NKUUJWeVZ0UmV2NE1nYUd4RjN4S3NtTDBkTUJsODFoSHkzcU1TZjQtakxSck1iV2tZYnRHQW1jU1pzMk0wV2k4LV8zSklaZHhyN21td1RuWFNVTUM0UGJabkNfUVJGSXlSVTdUX05BRFNCbUV4SEtqdXo3OGpKN0Z0UVRyMUNObzdfTzFOeHNabnVucHJLbHBXaEF6?oc=5",
-   "date": "Fri, 25 Dec 2026 20:51:02 GMT",
-   "vu_le": "2026-12-26T11:00:40.682264+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "3 Fidelity ETFs We Love for 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVB2a3pDN1RyZWcySmhWQUlDSFRWLUd1OXYxZFBzM3d3TTZGUjlrNFRTbFJyeURROG1HclJFakV6aUVXZXNDRDdaaENLN1BOaVFLaUUxaVRyR3JPNXhBYzNwUDFHSEpIN1BQZC1QZzRBRHpsb1JNaXd1d1BtYjBVX3BsYzhGRmhxU0EwTzlGal9URm9qcG1vRXBtUTVSMmNkX1NtdjVyaXdfYW9xTmxRbmZDeWpaX1Nq?oc=5",
-   "date": "Fri, 25 Dec 2026 13:55:37 GMT",
    "vu_le": "2026-12-26T11:00:40.682264+00:00"
   }
  ],
