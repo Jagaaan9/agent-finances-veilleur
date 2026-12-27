@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T11:30:41.125447+00:00",
+ "mis_a_jour": "2026-12-27T11:40:39.432386+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46475.74,
+   "prix": 46534.23,
    "devise": "EUR",
-   "jour_pct": 0.85,
-   "mois_pct": -15.77,
-   "volume": 17.19679516,
+   "jour_pct": 0.98,
+   "mois_pct": -15.67,
+   "volume": 17.41179309,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,41 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOTJBZzYxMlFydnJJVXVTZml2bGFZNG9QYzZoQUtTUmwxaGlEYXlxQWRFeDBvbTB4TDMtVVppZ29tV0R2NWJZTEdQQTdzc1FPMlNoQVBuWEdaVWpSMjRqNW5lMElLXzdTMlJ4b2tLYlZfZUxLcGlwYVBXaUx0eHhjazVtQ2pKOWtSaUxfQzRtLTFGOW5haU1VUFV1VDBGVHFSclpTalgxWjJ1VUJPZkNSdFR1RGtVd29SaF9XQXVYR2c4ZUQ4Mi1LSFM0N3B0RTh2QkwwWVJTRzV3S01KRVMxRTNpWnc1aHlH?oc=5",
+   "date": "Sun, 27 Dec 2026 06:20:02 GMT",
+   "vu_le": "2026-12-27T11:40:39.432386+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Ahead of Market: 10 things that will decide D-Street action on Monday - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOHI4ZHVmUVZxLUI4M1VyaU4yRHZWMy12UEFXRDJrSTFIWnpVaElrbnVLTm5TRW9fdjBXN3I4cDhXYVE0OVdlcFY2cFBVS0lrdUNLS0VuZTlKVVVBbzlnS3ZUQkMyT2ZDZjVPdGU2TUszZGFyVDlqdHZHRHNSNGdHVkVOR2NmaTE4SFU4WENhRG9DZFBMdEI5WFhoWERteHVBZGlBRWV0X3VDZEFoendhdjh2MWNPR3J6S2E3bjY4Y1lLa01paTU3aWJQNU9wWUJ0WG5OTUl1VFBUQdIB3wFBVV95cUxORHQwaGRKZWNFMXVUemRQQXFscVNqRHpqYXo2WThEeFNvYS1fbFJyaFhZNDJkbVlUdG5FY2h0SWtNZklIWW5CZ05jNmhIcno5RFlxUUV0SXd2NWdKeUYzanY4dXVLeHB5SS00aHJfd0NUUy14R3pvUUdWY3IzcVFqNjVUQW5Lb1RhcXNZalFNenZhRVdKMXp0eFM1WF9ZWUJwb084VVB4Njg0WlAxMmN5Zk9iZ1BmRW9QR0xLTHZRTmNreGJGd2puS3AzeWZCRVRJSFJkWTNmTExKQXJaVHFR?oc=5",
+   "date": "Sun, 27 Dec 2026 11:31:01 GMT",
+   "vu_le": "2026-12-27T11:40:39.432386+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "U.S. Senate rushes through AI chip export restrictions in wake of Nvidia scandal - Mashable",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdExIU0VmanlPa2lNbkJrSExlRFFFei1wOTFSNTlvQUx3Q1Q3NHp4dXdXWVhOYzFpZ2phbmFLSld0R1hQUlotT2M2cjBYZFlBQTB0d1JTUENTaTBEVjFBMGRyQVpmY2RNMG0xNWxLQTdKcm5LZVN6OGVXdzdUN05VdzF5c1F5ZGcxY3dlaDlCR0lMdw?oc=5",
+   "date": "Sun, 27 Dec 2026 10:57:47 GMT",
+   "vu_le": "2026-12-27T11:40:39.432386+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN1BHX1ZFN1NFTk9DWTExa2tLd2ozelpVbWtDNmpLUzktMS1JYU93S1pLSlpCZnhDcmNZZ2VzdWlsMGRsV3lMdkpueFo2cWlNVVdTaVlDQ3RjNlVkNlpDeTBtczhYOHROOEk0VDRPLUktZDF2MzNfTXJWYWdOdXVJUHpUOHlCQnlNTUF0VDA5bTNlTVVzNlJUUU1yX2IxQlQtc1BLSFFZUzVtc0NqQ0gwVzlhcUd1VlpISmNrM29NTlZ4MVlBRFY1dm0yaW44WmFGOVU4UUh2ODd3T3NpR3FWNklkbHhMZmFi?oc=5",
+   "date": "Sun, 27 Dec 2026 11:29:53 GMT",
+   "vu_le": "2026-12-27T11:40:39.432386+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "US M2 Money Supply Hits Record $23.6 Trillion. Will It Move Bitcoin? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY2tuZEd1N2F1dkQ4Y2gtYzlvWllVYmdBbVF3eGF6dTVKX1hNS2Z4eTZ5TXVOM0dMSkFqUUk3SWNpNHl6SEFNdlI3bkthdC11QnlYX04tMWVGNmt1UndBVmt1NFloSzlVTkljbzRZdjB4N010VWpUZ0lNT05fcE5rUG95b0oxU2drZDBuRGFYMEVOZw?oc=5",
+   "date": "Sun, 27 Dec 2026 11:09:17 GMT",
+   "vu_le": "2026-12-27T11:40:39.432386+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQnJITXI4MjFfcDBQVUhrSVhIbXFTX1pKZzlQVTM4c2FzVTZ1WTN0OE9MOXYzSnR1RUpPcjVGbFdVNk5vRXI4eXAyeHVRMnM0RW9xbGFscTdNVkJmQ095LW5CWXh5UmQzTzR5RXgxZWxLT0dIcXlkWjRQUVlkTnJCSE52OTBOdFNla09RTTRLNXUtWkRXU2NEZGZiLXVrZEFKNmZobDFaaWF0MEozVjNZRE5ValdKSkV6a3pJSDFDZUQxbjB6RjJsdDc5V2l6MFBJUnpCRV8wQnhGM0pzR2R2aDRtb1ppa2tXSl9kTw?oc=5",
    "date": "Sat, 26 Dec 2026 11:50:23 GMT",
@@ -6389,41 +6424,6 @@
    "titre": "Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue? - Benzinga",
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYUVBd3FFMW5FZHlzVjFWZWNiY3ZYUWNXbGNoZEdSMW1qY2xPZk9EWVVNaER6blhpOVFUS1JoS2IxQWFsNFlLUFduWk1iYVAwMHIwQWVqV1E1MnZlVmVMRzhPRWg4VUhmRWdtZDNDZmNfWmpvT18zY0dXMnNmMkRxTDUyX1hoUk15SktXb1B4LUdEZFlUa0Z1QnJrbjR2aWRPWGstVnJNMEZCOGxGRW1RWWYzUkdZdEptODY5U1c3OE1sc2dWUS1zZHZXdGt4Q2p6VEd3?oc=5",
    "date": "Sat, 26 Dec 2026 17:30:05 GMT",
-   "vu_le": "2026-12-26T17:40:52.956555+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "\"The Bulk Power Overhang Is Over\": Why Generac Stock Keeps Surging - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVkwUVY2SW1jQmFIOXM3eEx4ZnlHSVREV1kxSXpDOS1qTVVDWG1MMkJVNzYyWkd0b1UybnlNVFkyVkJLQnpNekx6VWw1UjY4NWdMUXRHOXNfQUIxenlOZEk3aEcwVlhDNVU4aDloaVNIQ2pla29LcVlTdHJXMjRJbVppSWVsTWdLYkFhdkdabWJsbkFIcXlLbkp1bzc1SjkzMFpCUEM3eUxEVUU?oc=5",
-   "date": "Fri, 25 Dec 2026 18:02:00 GMT",
-   "vu_le": "2026-12-26T17:40:52.956555+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "S&P 500 rises 1.8% as chip stocks fall 4.4% despite US–China truce - Antigua News",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeVhMZVJYUTRDLU5TM2RfOVZjNGtUS0E2bl9BS2xudFZrbjVwOVJiNDNYcmc3WE9Id3k4M21QLUZnZklzZ1llU1RlYlpLMFBrbTZMX3NZSUhYTDJOSzJFRmZ5QjFNdDBwWlRUSThRVEZKLWx1a0xrZ3FPbkZwbXh4bHlaaXR1VXdUQzY5SjFn?oc=5",
-   "date": "Sat, 26 Dec 2026 14:20:40 GMT",
-   "vu_le": "2026-12-26T17:40:52.956555+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSC10THp2cWJhMkxQcDB1ZXRYWEpxcm0zQnQzVmFTMGtUQ3RmMjgtVHg0a1hBTl9pSC0wUktLUm9aeGFzaHQ3dlFiUGh2WHc3RmUyek5TeERRc2RpV2I4NnNhZmtXbmZ0R3hyXzRvUUQ4ckZxMkZFcXhLckhiVEFXOW9VQkxGc2h2aWwyb1dHajJ2emtQa3p6M0UwQmxNX3pySG1kNVo0STRwaXdOUWY1aTVUak05ekprdVE?oc=5",
-   "date": "Sat, 26 Dec 2026 10:02:01 GMT",
-   "vu_le": "2026-12-26T17:40:52.956555+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Top Defense Stocks To Research - December 26th - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcWdPdzdvV3ZiM2Z6MzE4S29JNGd5SUh0TFBrUlB0SGpZMEw0cTA0SmNqV3RKQy1JMFRHTTVDR05jOE1QS0hLTFI3ZlByandaNVpUaWdZMWV4Q1J2YlNNZkpqdnlEbDFjMGpUeFlkd3NnRjVIN2dEaDhUelpUMTE0S3RWcUJBWWYtLWdTSUlhZUhKbzlqbUk2Mm5ZQUNiZzdnNkxJOXl3?oc=5",
-   "date": "Sat, 26 Dec 2026 17:31:14 GMT",
-   "vu_le": "2026-12-26T17:40:52.956555+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Columbia Small Cap Growth Fund Q3 2026 Commentary (CSGYX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWTJwUktLVXQ4ZHhBRUNuX1RKNTVGNkJFb2Z1ZElaZXBXTTBNMVZHVF9sNUxiNnBUSk5ob0RnRUdaTG5CRmN4UlcyemRORnByRzM3WW91NG5uSWt5di1mSk9oOTJFWlRtdVpfX1B5RzAyNGl6YUk2RVQtekpTTTRmcUlvWG1TZm5IVHhSelpnR3ZUbFZy?oc=5",
-   "date": "Sat, 26 Dec 2026 17:00:00 GMT",
    "vu_le": "2026-12-26T17:40:52.956555+00:00"
   }
  ],

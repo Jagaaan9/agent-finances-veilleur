@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46475.74 EUR, jour 0.85 %, mois -15.77 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46534.23 EUR, jour 0.98 %, mois -15.67 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027 - The Motley Fool
+- [Marchés mondiaux] Ahead of Market: 10 things that will decide D-Street action on Monday - The Economic Times
+- [Intelligence artificielle] U.S. Senate rushes through AI chip export restrictions in wake of Nvidia scandal - Mashable
+- [Défense, énergie, matières premières] Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - The Globe and Mail
+- [Crypto] US M2 Money Supply Hits Record $23.6 Trillion. Will It Move Bitcoin? - Yahoo Finance
 - [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Globe and Mail
 - [Chine et Asie] China concludes US trade barrier probes, delays findings release - clb.org.hk
 - [Défense, énergie, matières premières] Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - The Motley Fool
@@ -450,9 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Rs 13,805 crore selloff in 4 days, 1.1 lakh short contracts: Why FIIs are turning bearish on India again - The Economic Times
 - [Pays émergents] Oil prices, foreign investors' trading activity may drive markets this week - Business Standard
 - [Crypto] Bitcoin Futures Outtrade Spot 11 to 1 on Binance, the Widest Gap in 14 Months - TradingView
-- [Chine et Asie] Tesla Stock And 2 China Exposed Shares Worth A Closer Look - Yahoo Finance
-- [Petites valeurs en croissance] Cohu (COHU) Reworks Leadership As Fair Value Narrative Still Points Higher - Simply Wall St
-- [Pays émergents] Yearender 2026: India's real estate market shifts towards premium housing, flexible workspaces - Fortune India
-- [Marchés mondiaux] Why Are Nasdaq Futures Falling As Democrats Close In On Congress? - Stocktwits
-- [Intelligence artificielle] Michael Burry Sold His Nvidia Stake Within a Week, and He’s Building a New Position in This AI Chip Stock Instead - Nasdaq
-- [Petites valeurs en croissance] Ionis Pharmaceutica
+- [Chine et Asie] Tesla Stock And 2 China Exposed Sha
