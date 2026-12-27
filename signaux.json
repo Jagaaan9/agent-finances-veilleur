@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T02:10:37.976169+00:00",
+ "mis_a_jour": "2026-12-27T02:20:41.332139+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46028.81,
+   "prix": 45919.71,
    "devise": "EUR",
-   "jour_pct": -0.12,
-   "mois_pct": -16.58,
-   "volume": 2.9555252,
+   "jour_pct": -0.36,
+   "mois_pct": -16.78,
+   "volume": 3.32039656,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le dollar américain est en voie de réaliser sa plus forte hausse annuelle depuis 2022, sur fond d'anticipations de hausse des taux d'intérêt de la Fed. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0xNUEFvOTVGaUIzcVM1bnQzX29fb3J4VjROa0o1cnBESC14Q1l0eEFDVTYyakU0TlFUTFNoY0ZPN21DWldmWmZSUjFGcHVTdEZ4VlhBMDdVam1Vb0ttVEtEeFBkZjBYOUwwdnJDakg0bWNUSmxFdUFUdnZ1RG02QW9GWktOV0JOV1VjWnhZNS1HYWgyN2RjRkZmVXlVWHdPLTFzYlV2aw?oc=5",
+   "date": "Sun, 27 Dec 2026 02:12:45 GMT",
+   "vu_le": "2026-12-27T02:20:41.332139+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le prix de l'or mondial se redresse de manière inattendue, les attentes de taux d'intérêt inversés - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOenc4UmlFVVlpTTE2eVZ3cVVxNmowOGE4X1NvM3I5aVRmbXJaX3VkeXptV0xaVTFoeVJtbXI2Q3Q3MGNlZ0NUcHNYS2tCQkkxODJVM3dkbHpCNE85ME1HdkFVbzAxa3lVS0doamdqdFEtcEYzb25FSllYelpENjcyR0YwcXh2bU9HdFlFZjZsZF9zNVFNUVZXaTJ6NU5sb1FtRlpqS0I4QXFSNVhTU2dF?oc=5",
+   "date": "Sat, 26 Dec 2026 06:08:30 GMT",
+   "vu_le": "2026-12-27T02:20:41.332139+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Thai prime minister visits Hong Kong’s Che Kung Temple on private Christmas trip - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdEptSTBjaC1KUTlFOFRMNWlCOWl6LUxLcm9sQkRtcXV5djJ5TlhzbENIM0VScG15TkVFemJHakg5Zm1uQUtTMU9lRjVMblR2LVljeHg4UDlhbTdXOGsyY3VOV2FRRmI5ZmNPOHh6TWFqeDJxOXlCUDRVYnFIWjNGdWZLTHFJVzJqVUp6ZFhKeVZfWUQ2MlNtTW9kUjUtOFczSkFwV0xEWXJpeUYySUpwTkhBQU93cGUyQUxBeGNQdXpTb2_SAcMBQVVfeXFMTXRKbUkwY2gtSlE5RThUTDVpQjlpei1MS3JvbEJEbXF1eXYyeU5Yc2xDSDNFUnBteU5FRXpiR2pIOWZtbkFLUzFPZUY1TG5Udi1ZY3h4OFA5YW03VzhrMmN1TldhUUZiOWZjTzh4ek1hangycTl5QlA0VWJxSFozRnVmS0xxSVcyalVKemRYSnlWX1lENjJTbU1vZFI1LThXM0pBcFdMRFlyaXlGMklKcE5IQUFPd3BlMkFMQXhjUHV6U29v?oc=5",
+   "date": "Sat, 26 Dec 2026 14:42:32 GMT",
+   "vu_le": "2026-12-27T02:20:41.332139+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Northern Small Cap Value Fund Q3 2026 Commentary (NOSGX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGh0WTBFN0Rja0x3U1BidVk3MVpjaHY5cEVYV2JkcEtCNnNkdWdBX1VQRnh3YzUwLThVa3cxVEsza0dJUEJyNUtqd2tBLTd3NWk5bER0YjNpX2REX2RpZGkwWV9RUlZ3VVFtWDEyd29lcGw1V1ptX3Bmcm1jeGxvQ09MUmUzUVBrd3c4T3BrM2VLaEE?oc=5",
+   "date": "Sun, 27 Dec 2026 01:55:00 GMT",
+   "vu_le": "2026-12-27T02:20:41.332139+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "What Constellation Brands (STZ) Non Alcoholic Push Means For Shareholders - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX0ROejF0NHVNd1A0VG9icUtXLU9mY2dWYlBrdG1DMGQ3cU1RLV9ULUVzQWxFU1JxYk5lcC04VkVDZXk0Tmc1UmdFdmQ1bmx0Y1NqcEtDNlVaMzd6bWVvMjkzOFAyb3ZzeGQ3cnEyV3FPTDRrUklvTDRNZjUtaGNmNjlZYWZSNDNpU3QtUFBndG45R2xHNl9NcjdtZGtJQ1Fud2xpYnUtUXZ3d2xtc2dTQURSSWhYRS1GNndhTG5PRnB2WTBxb0pIYzV6WEhTa3ZCdF9WUjNxcjBSeS0tYkhnU0JjSdIB6AFBVV95cUxPQmplcU55MGtISFRvX2NWbkRpZjQ0TnV2NDg3ajJ4WENGMFJTZ0czenpoS2hLeEVKZWxtb2hfV0UxbnpwRXFpeUl0aUJtcEI0R0MtdC1EX01hUzU4amNPN2l0QVV3OUtrcmxlWG9teWtOOUhWNkhoN2kzY3ZNY2h2RUFBcmZqRzFoa2dyNTJ4SncwM0s1RUtpYUlZRXJoT0ZBUFVUMGxvWW03aGNSeGZOSW5ZRDBZdUtYWDNJcG9GWDIxZjFfSWtUVFlHYzduQnpQd1VDZ184NFBIVjJHTE5jRy1qUU9oakND?oc=5",
+   "date": "Sat, 26 Dec 2026 06:09:28 GMT",
+   "vu_le": "2026-12-27T02:20:41.332139+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnhkRGNpTVJZbWZ1QU9CNHVmT1JkZmdRZ0NMU29GYlYxd3JVYk5EOWdhU2U3LWprTHkxUG9PSWN3cVBHdWgtWjE4UDQ0MlRwNVZtTWVubjZaNFA3LVIwaW1JTzJ4QUI0YWlxTFpSZlNVR2E3WlRSTk1VRG80VnJCVXdxRlJ6VzRoQW5rQlNMTGJlOTRVUVQtNzduTVhXS0JfcElHN2Nzc3lTU1gzWjl0VGp4OTNuTmYtSkNJbHVmcTU?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaVU3UlVMekNha0g0OXAyc1JpSWg3NnJ3QXgyWUF4bzJXeEtteFFZbG5Ealg1czNXUDRDaGxzZzBjNzBwRmFqS3ZKNVZIZTVtQTdjdkh1ZUdzc0JhZF9Ibk1yVHBncm1YUFhfRktxNU9OanZjaHhfU3VxVjBUMGpVZEFHMEM?oc=5",
    "date": "Sat, 26 Dec 2026 10:37:46 GMT",
    "vu_le": "2026-12-26T10:40:39.975055+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNalJGeXNHYXktcnJjaUdOT0t0VWNTUW93SjdRSVVhaWp0LVlmaUtQN1FIeXFqRkxuaXJHSVJueW5sSVpoVEcxX3UxdmxSUmVOYkc4cXh1SGVXRUJyVW9PR1kzdGJpVjNPMlYwRnhPS3JxRk03c1JuUlJxekEwWmVXRWZPXzlNdGxBWTZHSDBwQ0FyYmF1Z1d6UHhQQTBoSHp5ekVDcV8xT3RtbDJaUWRsOHlrVjRnRUR2U29VckY1bkRxUG5kTWlMZ1FRWTZjbUdRc3JsYVlnalB2bUpadkkwRFlnNE1PRjlkOTR2UTZ0bk8?oc=5",
-   "date": "Sat, 26 Dec 2026 10:28:01 GMT",
-   "vu_le": "2026-12-26T10:40:39.975055+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXd2eU00UGNyT0M0eEVGMGcyQkRwQWMyOWs4UGVWYUF1ZDN2aDRsU2gyT0VlNHl0amRVeGlRdkc1WmxNbGo0TGhYd2xRdjhkLUJxalY1WXV3WXk0Y1FIaUZSOUNEOHpvb3QwY2t3SFE4TGRXVmVpcVBya0F0SElscEVIV3lZYzkzRTBfSjN2c0tzLUFk?oc=5",
-   "date": "Sat, 26 Dec 2026 10:22:01 GMT",
-   "vu_le": "2026-12-26T10:40:39.975055+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSEVyckptNXg4dkNvZXhhOUdVWEVBaGRzbGwydkxlRDJIRTNSUE9rX0I4Z0pOTzRDSUdfc1hjT3VZZXRGdjRvVE8yeGlpaHNtZExiZG5iU1UxQXZJZU1NWDFPblFLd0hiemxuaTUtbEY3SzVNQ3hSVG9JeFdZYWRkWFUzMF9CbzQtSWdERzFPZ1pGN01tRW5wZ2Fua19RakRi?oc=5",
-   "date": "Sat, 26 Dec 2026 10:12:56 GMT",
-   "vu_le": "2026-12-26T10:40:39.975055+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic, PBC (ANT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012?oc=5",
-   "date": "Sat, 26 Dec 2026 09:42:49 GMT",
-   "vu_le": "2026-12-26T10:30:48.464238+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Options Monk Morning Brief｜China reiterates liquidity support; chip-export tensions persist; Christmas market closure - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNRHVNZUtRQV9adURGOXU5b0dlT3VUZnUwVW5wRnl1TWlBeVFBMDF1dFpEMUlMaUp2TXRDb3NlcGY5aFkxZGZCQTVrempCekFwMzRJSDdCOGFBRXY1Z2E2MUZOS0JvY1RiSFp1cXhFU3hTYzlvUnRvQjlXanl5QnNsdkxDVWkzcHBid3BmZmVoZDU1LVdiUnN1QkZtNTZzX3pYUm02ajFPWDVLMXF1OVFrVkdteHk1QURpVkNabERYWkJxN192UjRMWURGdzMxLWtFdDhHMmUzVzR2YlhqYnpKSkVRSTJTTnRUcW1aUUlEOTdyQWpkTkt4WnBLeXhPNk4wSHA0WVlPVTZuc1hlcjRhU2FtVmZzcmtXMmdPUTY2TEM1VjVKUnBNTUlJdU15eEZkeFlyRFZsU3pFMXd4LThrU2tIY1V0Z0Z0MlFubTVMMk1RdTFWbGF3RWl5UzZzM1FEMlppTXR3dXRxeDNjemFYUEt5M1FkeFhHZGJScU1ha1g3SjhuS1hSQ0NSZDJNNjhfNjhrQ1dOOA?oc=5",
-   "date": "Fri, 25 Dec 2026 13:02:23 GMT",
-   "vu_le": "2026-12-26T10:30:48.464238+00:00"
   }
  ],
  "erreurs": []
