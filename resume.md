@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46526.72 EUR, jour 0.96 %, mois -15.68 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46574.23 EUR, jour 1.06 %, mois -15.59 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Crédit immobilier : jusqu’à 6 800 euros de capacité d’emprunt en moins - Le Revenu
+- [Chine et Asie] ‘Very difficult’: young Chinese find FIRE dreams out of reach as markets dip - South China Morning Post
+- [Intelligence artificielle] AI's Cybersecurity Fears, Rogue Agents and US-China Chip Tensions: This Week in Tech - Benzinga
+- [Défense, énergie, matières premières] Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - Nasdaq
+- [Crypto] SOL price on Dec 27, 2026 at 9am EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin near $49,000 draws late-2022 comparison from analyst Chris Burniske - PrimeXBT
+- [Crypto] XRP price at Dec 27, 2026 at 9am EST Crypto Prediction Market - Robinhood
 - [Anthropic] The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027 - Yahoo Finance
 - [Bourse de Paris et Europe] Comment les appellations d'origine protégée (AOP) sont visées par une loi américaine - Bourse Direct
 - [Chine et Asie] Hong Kong export data kicks off holiday-shortened week - China Labour Bulletin
@@ -450,9 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Selon Ryan Fournier, une hausse des coûts d’emprunt est la dernière chose dont les familles américaines ont besoin à l’approche de 2027 - Traders Union
 - [Banques centrales et taux] Wall Street prévoit des perspectives positives pour les prix de l'or en 2027. - Vietnam.vn
 - [Banques centrales et taux] Wall Street prévoit une reprise du prix de l'or en 2027. - Vietnam.vn
-- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui, 27 décembre 2026 : Chute simultanée avec l'euro et la livre sterling. - Vietnam.vn
-- [Banques centrales et taux] Les cours de l'or sur le marché intérieur restent inchangés, tandis que les cours mondiaux de l'or baissent pour la troisième semaine consécutive. - Vietnam.vn
-- [Banques centrales et taux] Cours de l'or le 26 décembre : Les cours mondiaux de l'or sont restés stables autour de 3 637 $ l'once, tandis que les cours nationaux ont légèrement augmenté. - Vietnam.vn
-- [Banques centrales et taux] Cours de l'or aujourd'hui, 27 décembre : Clôturant la semaine en hausse, l'or SJC affiche peu de fluctuations. - Vietnam.vn
-- [Intelligence artificielle] New US chip bill threatens to widen tech war pain to suppliers, allies - Jamaica Gleaner
-- [Petites valeurs en croissance] Why IonQ (IONQ) Is Back In The Spotlight - 
+- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui, 27 décembre 2026 : Chute simultanée avec l'euro et la livre sterling. - Vietnam

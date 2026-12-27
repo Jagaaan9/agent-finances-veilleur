@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T13:00:40.673712+00:00",
+ "mis_a_jour": "2026-12-27T13:10:41.033592+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46526.72,
+   "prix": 46574.23,
    "devise": "EUR",
-   "jour_pct": 0.96,
-   "mois_pct": -15.68,
-   "volume": 32.71289842,
-   "volume_relatif": 0.2,
+   "jour_pct": 1.06,
+   "mois_pct": -15.59,
+   "volume": 33.1794678,
+   "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,55 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Crédit immobilier : jusqu’à 6 800 euros de capacité d’emprunt en moins - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNENZSC1sV0Z2eFRNclhqQkdpOTBZSmppOERQY3JWRlpZTWdNRmNUUUNUVWdCODliakJ4eldtZW5TLS0taUFzUTF6MW1NcGJDOW9GSEtMT3RaWU1VQjJjV2drMFVVSmNJU3I0SHdsVFhNcGVpOG1KZmhoQUVFSGo1UURGNzM4SGhEUEFIV3pYSFlMb3RDTlhvbEM5WHNtUF9GZS1aVXVMaE9vVVZxSEpHQkZQOWs0SGUwb3FoVlZ0OUFsSUtKX0pkbW4wOW1kVGdrZmdpdW82S2hvZ3dSRzJIcUtEQQ?oc=5",
+   "date": "Sun, 27 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-27T13:10:41.033592+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "‘Very difficult’: young Chinese find FIRE dreams out of reach as markets dip - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOb0kwaGJrUy1HLThyX1pCdkRGVmp2dXlERmtXcGUxbmRCNGNtSnZMdzVuVTNpRzVMMHpMN0ZvTndOUUZDbDJuQXJGdE1qODMtMmVrb2daMG11ZGtpLXQxVlJ1UGtTUF9TTnd5MGw4dnoza2FkQWttY1hjeFZWVVE2U1RPY1lFTDFvcENHU3oxYmxiekVBVkdvN1ZaOVhWSnF6Tzk1Yi1kX3NZTjdIXzZLWWhESmhZYnFyaHJPZGNnVnMyelNuWDdyUHZRX2RHS2wzalVlbS1EQ2s0MG5LZTJaTXBjMHh0U2IzMkxhTG1zNWhFSkRjTTQ5VHZ5N3NWdw?oc=5",
+   "date": "Sun, 27 Dec 2026 13:00:08 GMT",
+   "vu_le": "2026-12-27T13:10:41.033592+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI's Cybersecurity Fears, Rogue Agents and US-China Chip Tensions: This Week in Tech - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS3hrNTU1cnpFRFphc2JjaVlVWXYxeGtCNzVreUJlSkVtTTFhc3dkODdRb3lFSkR2NWJjWDNOWF9VbjFLNVhTaWR4M1VfNXVwZnZadFBYRnR2S2RmOTgtV18teDNUS2YzU0hoYlJPakZ5alRiZVpPMmNmN2NBNHdDemp0UUxFOTVDOXc?oc=5",
+   "date": "Sun, 27 Dec 2026 13:00:05 GMT",
+   "vu_le": "2026-12-27T13:10:41.033592+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Is It Too Late to Buy the Best-Performing Industrial Stock of 2026? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeTBpTkVodTBYd2JNU3BlcHBZTkZFMmV0SER0ZzBDMUprWjh3endjZWkwQ2xzWTliMzVVcjVWZ0M2NVZOYWp5c0NKSkxOT3FWNzJKajBWU0doaUppZzRSVEZaN0hudFZyTk5qWnhKOV9oNXYxWDZ1eldzUUpaa0gxQllQcFpXaTdkYkhCNDR3?oc=5",
+   "date": "Sun, 27 Dec 2026 11:23:00 GMT",
+   "vu_le": "2026-12-27T13:10:41.033592+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 27, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU1JhYjk4c0xKMnY1TzctbFpVamxCZFBOdHFjRm95eGVzVzZJY2JMZzh5S0VQX1g2alJKdFFzcTZRZWZsT2RaZlZlNE5vZW9zS0kzdGl2NlNuWnRVVlBYWE5QWlRlVGdQTWM2ak5xRlVLMGhMVlZMNHkzLTNfbGtJeG9MRFJDTW5lQ2lzdjdDcHBCQnh0a3RublJnbkdqUEJyemtTeVFCdTBwZVVnTEE?oc=5",
+   "date": "Sun, 27 Dec 2026 13:05:09 GMT",
+   "vu_le": "2026-12-27T13:10:41.033592+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin near $49,000 draws late-2022 comparison from analyst Chris Burniske - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPME9GOGctZjJockpNYWxKWWt2cmkzYnl0cUpjYXVlVmwtdGthWFhuRzlpTDNXTERGdURkMTZZSlVnVHBvUTE2NjBNRXhtZGVVRTQ3NlpsR2VCOU5udTJ4QTJvZFNIbGZJLU9TaXZacE5Xb00xRC1GSGQxamY1alVaRERLQTBpRlRaSS1tUlJfNFlFSUhHRUplc3Nicm5hQ2MzbGc?oc=5",
+   "date": "Sun, 27 Dec 2026 13:01:56 GMT",
+   "vu_le": "2026-12-27T13:10:41.033592+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 27, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlMyWnFzRHNJcXIwbG5SQ3FkVHlLcXVheW51RVdTbW9rMjFxdU51N0lDZ3l1a1k3TGpvYmRTSGFsLXZfQzJ0elRCX09sN1lzaU5CbWx4LVgyUGNrN2hNQUpqWTFzc0JQTzZQWFNCT0JWWkdMcEhSb3l2RlZYRmdRbWJXZmZOT2FKMzNsbGloa1lUMnZwUzFldG5hZklMNWNEZ2ZOc0pSY0NNLWZLckE?oc=5",
+   "date": "Sun, 27 Dec 2026 13:05:09 GMT",
+   "vu_le": "2026-12-27T13:10:41.033592+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "The $120.5 Billion Deal Linking SpaceX and Anthropic, and What It Could Mean for Both Stocks by Year-End 2027 - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWFE2TzRIRW1mbkIxWENwdTZlWmFsUi02ejdfbDJXVVN5REpCVUtmRTUzQU5vQnlqMU13SGlXN2d4TWVMelg4cFlpYTRYUTdFMEdVQ1NNcm1OZUU1TmZIZGsxeF9NeXphckNmX09PbC1rRHZKWWJvREJBQklWVmozZHFuY0FBR2s0VFE1d3VSbXpKY1dO?oc=5",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOanA4Tm43MGFWOHZlek41WXVzS0VLckVDMndzZS1TMkVUM2w2WURDXzlUb0NYbGtiTS1vbWhGVDhURlJQQUo0ZnMyRjluZGJmcXdSekdrVFd1b3ZKYVpMTm85Q1NwV0R5ZDJaQ3FsZV9zLW1uLWlIc2lwX2k5blJnSHU3d1hEaXd5VXJkYXcyWmp1NTNFeXNDU19GbTFOSDA2OTlkUldkMVFXUG9Ba09jV0pHZ0xtQdIBvgFBVV95cUxQRlNheWo2eVJmbGZyc293X0tDSERXLWQweFlZZ1BNYWxLZEFjYWpqRWNaaVJwNVhOaFd3cFU0dF90dHNvNW1QbkthNk5oOG8wNDctdWZmLTVPS2pKTXhIT0xFblhuQWhab1FpeDN4dzFWUUJFNEtqNDM4c2wtcjZBdE9HQjRaSHhYX01ObC11Z1BtdlJEM1VYakJFYWR4dmZlWFVHaDgyZmJoVEJqaWlGdWNyRU1oMWduTWU1SlpB?oc=5",
    "date": "Sat, 26 Dec 2026 16:50:00 GMT",
    "vu_le": "2026-12-26T19:50:40.474417+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "InDrive Group Acquires Majority Stake in Krave, CCP Grants Approval - TechJuice",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0hVelJEMWphTmhYNFlsZEotVGlmQjFkNElYb3dFbWtFZDlvMl80NUwxVkJCSzd6ZVE1RjNQaWcxOTNsRF9MUGNPTkY4MUN3RzlBamZfS1RwbFVvRTNxR3BWNk9vVGxDTHlmX2hWa25RcU85Z1RvcnVHaUV1Y0dCSk9teFVzWDA1SU5jVkpub3hpNHREaEVJ?oc=5",
-   "date": "Sat, 26 Dec 2026 11:17:17 GMT",
-   "vu_le": "2026-12-26T19:50:40.474417+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "EssilorLuxottica stock: New Look Vision deal broadens North America - AD HOC NEWS",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTXM3X2o3WEtJblZqNDJjT0R0N3JrbU9JWkswbmZUUkZhbFNPZkd6OEV3dG5qR3dRUEpOMDNDZno4ZTF4S09NdWlMX1pxMmVYbFdNTUVRSWZodm01MVFRclptT2RmRjZ1NVc0MzNfY1BuRWdPZVpUSmxORm5pTVBPZW1qQzF1R0RKY2lSMzV3V29LS0Rlai1zWDI5QW5CWUtnSnRqMm5uOFM4Mk5qMXp4RmlvNGtfOEJhVFhUR09lUkh1TU1FTm40Yg?oc=5",
-   "date": "Sat, 26 Dec 2026 10:37:51 GMT",
-   "vu_le": "2026-12-26T19:50:40.474417+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjY3LTVJTml3S3BrcmhEM0N2T1B2QUFvYmlTdTBoUkpUb0lnM3UxaGdWeU0zdTl5R3FianNCbGNNZy1YVV8yNGFjQjNfeUdlT0RvbG1Xek0zdDFyTG5UTW1Wa19KaUJMd1lBc3hydTd0RS1sNVhMMGZLem81MzE4a3BuMzFvMUZlM2V4NGdSQQ?oc=5",
-   "date": "Sat, 26 Dec 2026 19:25:10 GMT",
-   "vu_le": "2026-12-26T19:40:41.668678+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why AWS CEO Matt Garman Saves Room for Startups as A.I. Labs Snap Up Chips - Observer",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IdndrREhXSF9zLWJTem54bW0tVGROeUpqWkdqOTZkRDJsdlVUZDV1bVVhZFE5dEZLUXdHaXBvLUF6dkR3cVZiZUVMWWhEQjFLUHQ2MjdWMWk1M3ZxeG1TTmMzZWxIYnd4aFM2Z0Q5Y2k?oc=5",
-   "date": "Sat, 26 Dec 2026 19:20:33 GMT",
-   "vu_le": "2026-12-26T19:40:41.668678+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Iran suspends Jam Petrochemical shares over missing audited accounts - IntelliNews",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR0I2WHp2RUZKVjAwVm1pbFhQeXRDQTFNLTk0U1pLakdLZDNFYzBteG1CdURjODg1cGEzenpqcUZWTC13ZHZsZlRhM25aUk9SX1Jnc2lLbDBSRzAtQldBbS03eFRyMzhKSHVsVnA1ME1jbnJsYzROTURMVTRrZ0QtY1lXTWQ3RFVsT1JlVlF0dmFhVUh1SUdUOXFuNW54dw?oc=5",
-   "date": "Sat, 26 Dec 2026 15:52:47 GMT",
-   "vu_le": "2026-12-26T19:40:41.668678+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Stellantis: Contrarian Value, Large Upside, Not For The Risk-Averse - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORllVeV80OE5XdXNMeDBQQk5iSklEVzB3N3h6UmdNTGRybzYxUTFNSzQtelVGaWYzX0NnLTJKNmdtZnllUUJJSm5IcEZpbDhxQUU4Q09vOEJsMDI3a3VHdlhaQ1FrcTJvRlpmX0tDaHNtQkVWcFRpbVFuUkFHMkF3RC1BT1dSUlR3YTlrYkozNUc5OENKZEFyU3VFSEgzVTRGbWFpYWJGcC0?oc=5",
-   "date": "Sat, 26 Dec 2026 04:27:00 GMT",
-   "vu_le": "2026-12-26T19:40:41.668678+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "How Reliable Is Bitcoin Options Max Pain for Predicting BTC’s Price? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVVV5R25mcHRReDktZ0FuT3pYMU9RNGZmWGFkdEVac0Z6SXhwRWZWRzZ0c1lyVEFjLUJ5VU5naFNHMk9aenJwdW1pVUZRRzNFOVQ2aFRMRFEzMHlDVjU3V3phTVI2NUFpTy05T3RRVlhTazAxY2pDSUJiempmdkRsbDgyakNaTV9VcmdGNGtlSVEtcmJiQzZVUUYxWkxhR1hBbUtiSjFKaExZMU5Da2Z4WTVOM1otUVIwSmNSd21IX1NaSXhZcFExdFJxWVNkaVl3cEFiS1NQQ1BqTnJlNFhvZFNwcTRhUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 16:17:26 GMT",
-   "vu_le": "2026-12-26T19:40:41.668678+00:00"
   }
  ],
  "erreurs": []
