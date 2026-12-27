@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46051.14 EUR, jour -0.07 %, mois -16.54 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46014.07 EUR, jour -0.15 %, mois -16.61 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Is Anthropic stock in your 401(k)? How to find out fast - Rolling Out
+- [Anthropic] Liddell Gains 89 Percent on Anthropic IPO Investment - Limapagi
+- [Intelligence artificielle] Cerebras Systems (CBRS) Hit With IPO Class Action Over AI Chip Claims - Yahoo Finance
+- [Intelligence artificielle] China’s push to build its own AI chip supply chain faces a critical test in 2028 - The Business Times
 - [Intelligence artificielle] China threatens retaliation over US AI chip export bill - NewsNation
 - [Pays émergents] 3 Indian Export Stocks To Watch As New FTAs Reshape Manufacturing - Simply Wall St
 - [Marchés mondiaux] Wall Street Ends Holiday-Shortened Week On A High Note - BusinessToday Malaysia
@@ -454,7 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] China plans another drastic Bitcoin move after 5 years - Yahoo Finance
 - [Crypto] Bitcoin's 'Santa Rally' Reputation Is Mostly a Myth, an 11-year Review Finds - Moomoo
 - [Intelligence artificielle] Should You Forget Micron and Buy This Other AI Memory Stock Instead? - Nasdaq
-- [Défense, énergie, matières premières] Isaiah Hartenstein News: Records four defensive stocks - RotoWire
-- [Défense, énergie, matières premières] AI Hacking Sparks Analog Revival as Printer Stocks Surge 138% - 조선일보
-- [Crypto] Beyond Bitcoin: Why Wall Street Is Warming to Hyperliquid's HYPE in the Crypto Winter - Benzinga
-- [Crypto] Has Holding Ethereum Instead of Bitcoin Been Worth the Extra Risk? - 24/7 Wall St.
+
+Sources indisponibles ce passage : 1 (exemple : actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests)

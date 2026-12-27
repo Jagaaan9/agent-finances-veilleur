@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T01:30:37.688395+00:00",
+ "mis_a_jour": "2026-12-27T01:40:41.408807+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46051.14,
+   "prix": 46014.07,
    "devise": "EUR",
-   "jour_pct": -0.07,
-   "mois_pct": -16.54,
-   "volume": 2.65028625,
+   "jour_pct": -0.15,
+   "mois_pct": -16.61,
+   "volume": 2.70631422,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Is Anthropic stock in your 401(k)? How to find out fast - Rolling Out",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MWWlwaUNqcWNEb0gwSzQzX3YzTndzb3htZzFSdVhOM2NvRXB4ZXdVU1N2eUhmVmdpbzBGcTV6b0dodk9OanJCZklkR2l2djlzbkNUY1NuZWxxOUptdENfd3dDUV9ZU0lUVjhOd2dhUFZKR3ha?oc=5",
+   "date": "Sat, 26 Dec 2026 15:16:22 GMT",
+   "vu_le": "2026-12-27T01:40:41.408807+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Liddell Gains 89 Percent on Anthropic IPO Investment - Limapagi",
+   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56U2VnQjlOX1FXSXRtaFFwZUpreU05bGdzcDVPWUNLQ0JJNFZrSy1UX0d6RGxkMXppMHJteEdPTGI4TlpmLWw2emhzMk1oR2hZVlg2ZklUbkpDWHNxSWdSYWVOOU4zX2lJWDE4MG55MVBMa0E?oc=5",
+   "date": "Sat, 26 Dec 2026 14:44:56 GMT",
+   "vu_le": "2026-12-27T01:40:41.408807+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Cerebras Systems (CBRS) Hit With IPO Class Action Over AI Chip Claims - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQak95Y1g5UHhZWlJTMDRtZHBaeWpZMlhjVHplS2pVZ1AxTWVaT08tdVNIOFlKdnRlTVhMYjMtX2toVjM1cWp5RW1MTHZRQXBCTW5lZGVkN1pnSTJLbjkwRmZxaGZxTkJQdmdpVFg2bGZjU1VEYmFyZTQ0TWJUV2xkTGF0RmxpYU1uMWV5dnJtVlRzZUhUYUFHTA?oc=5",
+   "date": "Sun, 27 Dec 2026 01:05:00 GMT",
+   "vu_le": "2026-12-27T01:40:41.408807+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "China’s push to build its own AI chip supply chain faces a critical test in 2028 - The Business Times",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOEJPbVQ2Q1hUSllXcXpzbnZNbGlXVHlrVU5CRHJSNWd3TDlSSUFVSnZoZXdSTDBHckdsZzlnOTloNUdaUXpwOGIyTEw1YkpjNlppWnZ5WnhKbGNNQ0xrTHNueDVrVFZnMzhKWW1lOVgxbUdEMUQzTG1xZTVjUklkbnNiU3ZlUVRvNm9Uc3I0a29JdklhSjNhdlBBT0lwOG96U0xJb18ycWJjTjRGREs3VGxNRW9fSHl0Z3BaTG16UERvbzg?oc=5",
+   "date": "Sun, 27 Dec 2026 01:27:00 GMT",
+   "vu_le": "2026-12-27T01:40:41.408807+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "China threatens retaliation over US AI chip export bill - NewsNation",
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeEpTYXk5eFNCOEs3M1QzUFpvdnYzb0VnQVNKblBoS3BJRERpSEpFSzJDR0hsS2YzU0lqTzdnaXVJX19mdW0zZUNLS3FUZF9ybDF0QUhRUUllZjZUUmtiTDFKbVdkbWltOXpUdDgzZkMzVms3aDlqODREcEROeHQ4cXhmekRQcWs1NHBQQWFiSVJXQWQ4QjEtZ18zcE1MWUlfaHNsUDVCRFpuTS14VDh6NU92cmh0eExw?oc=5",
@@ -6397,35 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZTNGb1Jza1gydzF2cGxSSFptM200OTFFSmJlWW1RaElvM1dzMzZMdHo0cUFiX2w3aXVlbGRuLXNUUWg5VzEzNTVQbHRneEJLTHFFbWRmRnJZMXpBVEg2bmJTZEZBM0hSbUc5WUtOajB5XzQ0aUhUS3FKUGM0bGR2ek5UV2lPN0ctYkVDTGdDcXcwMTlPYnlvNEdMbGNjbEtGdnJMVzRhVFl3cGRZYlpJ?oc=5",
    "date": "Sat, 26 Dec 2026 10:03:18 GMT",
    "vu_le": "2026-12-26T10:10:38.037498+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFMzNXRnVMc1dNZm9PbEZ2dld5c2hRN1F6SWp5dXoyQUQtZVdfUm16UEIycUhnRUZUbHd6QnpSVy1scWJ0aEtsb01qQVBnekxhNkNRQU95QVRRSTUyVUY2aDk0Zl80UDFxZmY1MWpTMm9weFRRdHc0OW54d2x4UQ?oc=5",
-   "date": "Fri, 25 Dec 2026 14:03:47 GMT",
-   "vu_le": "2026-12-26T10:00:38.626395+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDI3ZktZNzdyRHgwRFZlYWxUQXhDUFc2ZmZxcTlPaEVRc0steXZvRU1Gc2JCdWlWclE5ZWJnZ3A0ejFLc3VEeWs0WkhRN3F4MTFhazJlc2NpMWxZNUZvZXFpTUFDcG5LUTBjdll4RVNDYUtSY2xDYWphekRfUGdIWnlNc2dxSHhXUlRaVA?oc=5",
-   "date": "Sat, 26 Dec 2026 09:22:02 GMT",
-   "vu_le": "2026-12-26T10:00:38.626395+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Fed : Le marché parie à 85 % sur une nouvelle hausse des taux en janvier - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IczNhQmpWOU84VC1xTl9FZ2xIWGZUakcwNnB0MG5Obzh0d0p0OFB0UjlYUV9qZmxvTFB4S3hqZ2hoVVZqRDNUTUxuZ28xcU03NWt5OXppSExaNk5tS1pKaVNiQ1BOaUU2aTRhVlhR?oc=5",
-   "date": "Sat, 26 Dec 2026 07:00:00 GMT",
-   "vu_le": "2026-12-26T10:00:38.626395+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Targets Taiwan’s Semiconductor Industry Through Three-Pronged Strategy; Hsinchu Prosecutors Investigate Over 60 Cases in Seven Years Amid Fears of \"Copy-Paste\" Industrial Espionage - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IQ1NaVnJ0ZFZqdUJqN1EtZzJHT2lyZUs5c01HRkIyeTl1ZUJWRDd4OWNjQWVjbkVkRVR0aEtkSzBQenpOcWhiZWVnektWS1FTb2lpbzIxRnZmRHFXbnI5dk1DMFN0b3NSN1duT3dleXFxRVZxYlE?oc=5",
-   "date": "Sat, 26 Dec 2026 03:05:00 GMT",
-   "vu_le": "2026-12-26T10:00:38.626395+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
+ ]
 }
