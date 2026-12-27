@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T03:20:40.750745+00:00",
+ "mis_a_jour": "2026-12-27T03:30:54.714070+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46007.56,
+   "prix": 45987.5,
    "devise": "EUR",
-   "jour_pct": -0.17,
-   "mois_pct": -16.62,
-   "volume": 3.53808836,
+   "jour_pct": -0.21,
+   "mois_pct": -16.66,
+   "volume": 3.56271431,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX0gxSjgtWlJvU0lPcXI3SzVQUlpmb3gwc0tDbkhjUzR6SkpLREVSbVRhcDZXVV9WYXV3emtPeG9lLTJvWUNEdXhOZ1o3aFRaWDJvRjB1YWN0NkdvdXF2el9RSmtKcnNnbVdKU25RaHFIWGlfNUJJcDdYQTRRakJpSzNyaTdUajJqWk5McnpuSWs?oc=5",
+   "date": "Sun, 27 Dec 2026 00:05:00 GMT",
+   "vu_le": "2026-12-27T03:30:54.714070+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRHVoU1MwYTFnNy1kTlJQN3pVeU9Db1lCZE5mRkQ4UlFYWjlZaHRBQlZMcHVCcEtpNExqNmFNM0FnOGc0VVo2WndTYW5RTFc1NFltM01JTmkySEVQZkRhdUpfc3Zwck9IQjl4YjNlMkc0eVdFdWtWZl96dUNncEZoME9JYUVoX0x6S2psV0VDYWNiZw?oc=5",
+   "date": "Sat, 26 Dec 2026 19:20:29 GMT",
+   "vu_le": "2026-12-27T03:30:54.714070+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Goldman Sachs: The Santa Rally and the Price of Complacency - The Dark Side Of The Boom",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZHVnSm43N3NPY0ZsTzdxY3c2a2ZRWjVTamhkZTVJTjN1bXVkdlk3RVZTWm5QdVQ0RWpBVDJQOXZTR1ZxZHlqRmM4T1FScDZiUlA0WjJacFZoRGtBRHUtWm1mQkF3SnlvVGlhaTBscWNtLWxNQURmclpQVXR5cjZkY29XUQ?oc=5",
+   "date": "Sat, 26 Dec 2026 04:00:50 GMT",
+   "vu_le": "2026-12-27T03:30:54.714070+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Why Xylem (XYL) Fell Even As Profit Rose - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ0tnb2lYaVJZbFJocGZRbXdlZ3dPN1N5RDlQLV9idTBfendpejM5NmM2bi04X0Nwdnl3UGRVWWZSQXdtN25JbUlGNmVFNDBpb0s0OENJQkg2QXhtM21CMW5HME1Raks1UTN0S0RMdUstQTZjSUt3eUE0d0F1bGUwNk9sTGRoNlNnZzhoMzFvMXFmaFdHVFJQNWFSM0hoNzZJc0ZMOGd2NNIBrAFBVV95cUxQaHVXSC1Wd0h5dkgyTkFvcGR4V3NhdmNqWGtTM0RpQlZjVVUtTnJkNkUwOUVTeV85RnZIZnN3SHNVWnp0SGJOZjM1S050enBiTDhidVJlUDc4cjNJd015QUNsaVo3NWk2bjhfRXVlMzNDVk5WQVlYak1YUWRGYkNQdkNlMG9lVXJGRUdQM09oR2JrMzhIejBFTFdvRGhRb1JUR0RlUzl0emNoWDdM?oc=5",
+   "date": "Sun, 27 Dec 2026 03:12:10 GMT",
+   "vu_le": "2026-12-27T03:30:54.714070+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Inovio Pharmaceuticals (INO) Stock Looks Hard To Judge On Its 98% Slump - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVG9ScDNBVGNldU8ySnE4dUdjNHg5Q1BLZklxOG5RbTZqUWkyX2NiRjdBRndhRWE4MVM4akpVR0hUajQxMG5lY09Pa1BJU1N3a1Nsc0lwSDNyY2szNGFWLUs0TFh5WnQzVnBpYzFSUGFKUkV5QlUtOHM3Nk9USXl5eUQ1TGhCeW9LNWNGcDJVN0RiTE8waVBMQ1ZNa3VEc0h1Ync1eVFEdzdaYXBsOTE5aTFiMjdqMWU2SXhNRGV3Q2dlb1I4NXBWR2VMdmVWWE1aZGR3WUJPUG9DYjl4SWtSSmdTMmVzUHk5amRZZdIB8gFBVV95cUxPZHJpY001RnRsTEZkQ2V3QkVaaTlvWEhnQ09yQVZIYTR5NElscEV4NzFlRFpMaFIzTERoMC1qRjZZTHV0SE44dWJBT1JWRWVMd2Y5VHkwZm41eTNCSHJLS1hua3pJVFNyZ2NEaFprVjlIaXVoTnU0WC00b3l0TElyNUptMUFyTkNVd210bGwzT3FqWmxueWJPQ1NaWFJzWWN4WndoQW1FdDRLZlhTbTNEVC1CV3BvWS1FN1JUSV9qNDJyR25WakpQeUpRa2h0YWx4b0JWSzJsQXBqcTFmdGhCakJTNlhOVlBURzB2WlR4YTZidw?oc=5",
+   "date": "Sun, 27 Dec 2026 03:12:00 GMT",
+   "vu_le": "2026-12-27T03:30:54.714070+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Catherine Pollard’s Historic UN Appointment Leaves Africa With Unfinished Business - Proshare",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYm8tYWlMUnZ5MWNxMkFxRDJkc0dCLTBRSmFGRm5RZEtaNnU0cjVLMFNNcWc3VHVCRy12MEF4TXRWQUR1TVhKRjZEOU1MX0tCLUF1Z1RFTy1rdjk4azliLVhfWGxiWVhRLTNaOVRMXzA2aFJTM19INkRJRXUtcTZnck9xUThoa2c3bERSdHVuWUZnWEhWVjNKZmNWZHV5ZC10NUtseTdTaG5vbDl4THJqeVp1MUhWQQ?oc=5",
+   "date": "Sun, 27 Dec 2026 00:15:59 GMT",
+   "vu_le": "2026-12-27T03:30:54.714070+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "BrandywineGLOBAL - Flexible Bond Fund Q3 2026 Commentary (LFLIX) - Seeking Alpha",
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSDBRZm1IMlkwLWlBN0FWY2Joa2pWU2NvSnNQWXU1RVVkMVVmTWhuU0NkdVhXdUZ0UDFJRkN4ZmtheFFEbzRFa3dyb3pkVDVPczVSZ2VSX18tY2lGNWNwZ3VqY1k4bUp0b2xXNkpSNGJ1U0wtZXNzWGJFVUlHbUVDLUYxazZiSEVFSVZZNks5bF9VRkZzU3VLMTkycw?oc=5",
@@ -6383,49 +6425,10 @@
    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZzNFdklJX1Y0dUNFRDZ1WTVzOW1YcUozLXFZdF8tQ3A4TF9UbGk2YmJsUlBGYlVlTnplYVRCMTFYcV9XX2pWUjJMdDhVNFhNbmRZWFhqb3dGbHJIREJsNXIwRndQbVBQWVNRNTM5SDlKSjVHbUtsZ0pLMHRxR3NjUVF1Vl92UnBfY2JMempmakhUSFhqYktaTEdlRF96OXF4NUlzUm9vY09iWlJkd1BPYTlEdzVuRWRnTnZLVlNPRThZTDdQN0QwdXZXWXdtWmZtT0d3Q1BKeVJHQdIB2gFBVV95cUxOZzNFdklJX1Y0dUNFRDZ1WTVzOW1YcUozLXFZdF8tQ3A4TF9UbGk2YmJsUlBGYlVlTnplYVRCMTFYcV9XX2pWUjJMdDhVNFhNbmRZWFhqb3dGbHJIREJsNXIwRndQbVBQWVNRNTM5SDlKSjVHbUtsZ0pLMHRxR3NjUVF1Vl92UnBfY2JMempmakhUSFhqYktaTEdlRF96OXF4NUlzUm9vY09iWlJkd1BPYTlEdzVuRWRnTnZLVlNPRThZTDdQN0QwdXZXWXdtWmZtT0d3Q1BKeVJHQQ?oc=5",
    "date": "Sat, 26 Dec 2026 10:00:08 GMT",
    "vu_le": "2026-12-26T11:30:40.152719+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "First Hawaiian (FHB) Stock May Be 24% Undervalued On Mainland Expansion Deal - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVTJDNXN3WHVvVXQ2eGRTMHJqOG45QTZ1WVM4Zi13enoyRFB2UFhOWlE0QW9zTER6ckFPUjhHZWJnUmZTbFhFbm44YU1FYzBNSVpIY0ZJM2hEVjhJRGtpWGljU09uVWtkYllFU1ctN3Fac3ItNnlRRjV1b3FvczhwV0NxN3VsT2FuV3QydGx2S2JJaW81Wms5bk42cDF5cVVfRUpPV28tcGlPMmtCaEJ5Y1M0MW1vcXlRbkE3dEMybENQenlnR09rRdIBzgFBVV95cUxQN3JtM09QUGJjU3lDU2d6NXVGYjd5MEVsUXVNSlg5MkZnU0xEZ3NkWm81NmVWRWRFbkhuUXJGRDFINGt3b3QwXzY5MTlodGlHRHlVY3ZNcm9JX1BEMGtmT2pXOWI0WWNST28zYzRSTzJ4cnNJV1ZuUER6NE12eWJFVHEzNmhNQTVxVzVCdUhYMDdHM3pBOVRfN1VUNU80ZnZlMnk4RWdSaEZKZDBpZlhLTkRNV0xaNXpCTGFaZU90NUR3bkU2TzhNSEVUWm8tQQ?oc=5",
-   "date": "Sat, 26 Dec 2026 11:09:51 GMT",
-   "vu_le": "2026-12-26T11:30:40.152719+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP Slides As Thin Trading Drags Broader Crypto Market Lower - MarketForces Africa",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVUFaVlREaV8wOUJwU1J0LXV6M3pJSTdlSnFZeWZzVzhHR0JBNVU0UkpuZ3RyZUJ6TjZmTk9rWlB0MjlScnd4VnpZcUwtSnpvUGVQNER6MlhOclZiTWxjanJ5RERhcjlGZFRjcG4xcUZFdU8wb2JSMkVfX0Nha3N4SmkxeU1IaXBPbWhkYmdlQzU?oc=5",
-   "date": "Sat, 26 Dec 2026 11:23:33 GMT",
-   "vu_le": "2026-12-26T11:30:40.152719+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUZ3TVptaW93eThwSmhWTEZXQV9fLW5sdjYxRTV1aXJqRHdJLVpyVjk0MDA3UlNlU2RGYWJubEtNLXBfOWg0YnB5eWRZdExWbnR6V2Y4clUtSXFYNHpuaUhreFNDdTRYNnZ4R2gtY3Rtd0xZbVFSTjhtZHNHZVhvUTN0VWxyTmd5OEw1RldNejhCV2ZUUE8wbndHLXI4Qnd4Q1dnd1lJTWxvVnhUUDN3bnd5VFA2dw?oc=5",
-   "date": "Sat, 26 Dec 2026 11:08:02 GMT",
-   "vu_le": "2026-12-26T11:20:57.272056+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 26, 2026 at 7am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc0JHQ3ctU1Zja1BhRVlSUkk3dzNQWmZTbk9sUldMYjBfTjBOcGcxQ0F0MENsLS05TFVIRUxfWHJqTnhRUTdZb3MwMGpMNUE4MUd1U1huR2NMU0pWS2lNbG9nNkhLTERCX0NOTTlpQktsdUgwTG1SY0Nhd0NlN0FfbXlFS0xpOWNQcktmX3dtUURLWFdmOG1HbGZhWjQ0cTNCX1N4b2xQVmpSTTRDMmc?oc=5",
-   "date": "Sat, 26 Dec 2026 11:11:23 GMT",
-   "vu_le": "2026-12-26T11:20:57.272056+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRHhHeXJJc1ZRYnNIakVCZjRSRjFEV0hhOEF1b3dpYlZhQjB2cU9ZS1hZTWpnOFBvbWVtVUpXU3VSNS1WZTE0UFJLZTZQYUZvUzBUVklUMWpYdGhnamF2ejlJbTVxWU0zNlB4Qm5CMFpSd0hENm9yZmxJTWxwai1TaWRoOUZ5TFBraXV6MmtmSU1CWXUtLVBWZ3Q1bnU5dHdYOEE?oc=5",
-   "date": "Sat, 26 Dec 2026 09:23:01 GMT",
-   "vu_le": "2026-12-26T11:20:57.272056+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "BlackRock’s IBIT took 87.8% of overnight Bitcoin ETF dollar volume through Dec. 23 - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHk1aWxzRFNTUzM4UzZDbUdibi01cUEyMEdLTkpsSFplQkhrZDVITXp3ajBob1U5TVVndkZ2T1FfT05RaUh2WFdmUUxqQ2E4U25mN2xMdnZqbWgxeUwtbnZKN05JQ0VSRkJsNENXV2tCN2lSajZFeXoyeUJ5NjFDWHY0ZzNXR1RZem5JYWRSendEN1pDQlBLUjVQNXJjMUh2QnNKTzZ2QVVtUQ?oc=5",
-   "date": "Sat, 26 Dec 2026 11:02:09 GMT",
-   "vu_le": "2026-12-26T11:20:57.272056+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
+ ]
 }

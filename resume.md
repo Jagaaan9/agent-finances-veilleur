@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46007.56 EUR, jour -0.17 %, mois -16.62 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45987.5 EUR, jour -0.21 %, mois -16.66 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm - Nasdaq
+- [Marchés mondiaux] Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q - DD News
+- [Marchés mondiaux] Goldman Sachs: The Santa Rally and the Price of Complacency - The Dark Side Of The Boom
+- [Petites valeurs en croissance] Why Xylem (XYL) Fell Even As Profit Rose - Simply Wall St
+- [Petites valeurs en croissance] Inovio Pharmaceuticals (INO) Stock Looks Hard To Judge On Its 98% Slump - Simply Wall St
+- [Pays émergents] Catherine Pollard’s Historic UN Appointment Leaves Africa With Unfinished Business - Proshare
 - [Pays émergents] BrandywineGLOBAL - Flexible Bond Fund Q3 2026 Commentary (LFLIX) - Seeking Alpha
 - [Anthropic] Anthropic may see about 14 billion shares becom... - Pluang
 - [Marchés mondiaux] Analysts are divided on whether the seasonal "Santa rally" will boost the stock market amid inflation and AI concerns. See link below ⬇️
@@ -454,9 +460,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - The Motley Fool
 - [Crypto] Coinbase CEO Brian Armstrong Takes On Stock Exchanges With Trades That Stay Open Overnight - Observer
 - [Banques centrales et taux] La controverse sur le déménagement de la Banque de Corée à Sejong soulève la question de l'indépendance de la banque centrale - 재경일보
-- [Rachats et fusions] Ares Management Corporation (ARES) Stock: Rises as XPLR Buyout Offers 100% Premium - Blockonomi
-- [Pays émergents] Yearender: Global economy presses ahead amid mounting strains, shifting dynamics - https://www.indiagazette.com/
-- [Défense, énergie, matières premières] Why USA Rare Earth Stock Surged 19.7% This Week - The Globe and Mail
-- [Crypto] Solana or Sui: Which Faces the Bigger Supply Challenge During a Recovery? - 24/7 Wall St.
-- [Défense, énergie, matières premières] Saab AB (publ) (SAAB-B.ST) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Défense, énergie, matières premières] Why USA Rare Earth Stock Surged 19.7% This Week - The Globe and Mail
+
+Sources indisponibles ce passage : 2 (exemple : actu Banques centrales et taux: HTTP Error 429: Too Many Requests)
