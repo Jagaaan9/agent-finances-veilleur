@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46042.04 EUR, jour -0.09 %, mois -16.56 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46126.32 EUR, jour 0.09 %, mois -16.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - TradingKey
+- [Pays émergents] Nifty's 25,000 battle: Why the last week of 2026 could be crucial for stock market bulls - The Economic Times
+- [Pays émergents] India's MSMEs face Rs 29.2 lakh crore credit gap despite growing digital and technological capabilities: SID.. - cfo.economictimes.indiatimes.com
+- [Pays émergents] DRDO conducts successful deep-dive trials of underwater autopilot vehicle HEAUV in Arabian Sea - The Economic Times
+- [Crypto] XRP price at Dec 27, 2026 at 12am EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 26, 2026 at 11pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 27, 2026 at 12am EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 27, 2026 at 12am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Stock Record High: $157.05 Close, $165 Target - shattered.io
 - [Marchés mondiaux] US Stock Market This Week: Are SPY, QQQ Beating Asian Equities? - Stocktwits
 - [Intelligence artificielle] Called 'Nvidia killer', AI chip company Cerebras has been sued by investors who claim that the company li - The Times of India
@@ -452,11 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash - BeInCrypto
 - [Anthropic] Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail
 - [Chine et Asie] ‘Hamilton’ Says It’s Not Being Allowed to Tour China - The New York Times
-- [Chine et Asie] Moderna and memory chips lead gains as global stocks diverge - Chosunbiz
-- [Chine et Asie] In the final 2 years of Xi-Trump, what can they do for each other? - South China Morning Post
-- [Petites valeurs en croissance] How AI Concerns And Mailchimp Questions Will Impact Intuit Stock - Simply Wall St
-- [Crypto] Crypto Market 2026 Scoreboard: Bitcoin Down 43%, Ether 47%, XRP 56% With Five Days Left - FinanceFeeds
-- [Crypto] iShares Bitcoin Trust Tokenized bStocks price today, IBITB to USD chart, marketcap and volume - CryptoSlate
-- [Anthropic] Anthropic Just Joined the Nasdaq-100 While CoreWeave Was Kicked Out. Here's the 1 I'd Buy for 2027. - The Globe and Mail
-- [Marchés mondiaux] Is This the Most Undervalued Stock Heading Into 2027? - 24/7 Wall St.
-- [Intelligence artificielle] Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Nasdaq

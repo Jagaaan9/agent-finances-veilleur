@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T04:00:41.098616+00:00",
+ "mis_a_jour": "2026-12-27T04:10:39.884006+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46042.04,
+   "prix": 46126.32,
    "devise": "EUR",
-   "jour_pct": -0.09,
-   "mois_pct": -16.56,
-   "volume": 3.6663399,
+   "jour_pct": 0.09,
+   "mois_pct": -16.4,
+   "volume": 3.69055803,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,62 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZklScFJsai1Vejh1SzBxOE1sQmNVZ2lwdEFGZUEwZ2JnSW03MEt3MmNzMHpEZ0FUdW81bG9YTjhzVlJtNk5uN1l5dV9DWEVObjNoa211NW1maTdKaFdkM3I4Ymw2Y1U0NDFtVWhCcDk3WHdiN242bnctWkpwbHY3SlJCcUF6MmZNUUZyWUtmcXYtTllJN01qdEtaV1BfNVRZVGdYVlRkUl80cGpldncyQlJNZjVuTjA4SGxJNWZjeFVreUZ4eWRVWU5rOWxPVjF6NUkw?oc=5",
+   "date": "Sun, 27 Dec 2026 04:05:47 GMT",
+   "vu_le": "2026-12-27T04:10:39.884006+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Nifty's 25,000 battle: Why the last week of 2026 could be crucial for stock market bulls - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMjgtZnZNX0pUSVN2aExHeTFHOWlOT2h6NFViV2hjYUNUaVJUcjdxdTd1dDdzQ3puUGVEVUJxMkNvdXNTMUFialg3ZUVKMzdkb0Z5YTVPWVlEeEpnVFJuN3M1eThkNlBlS2xXVGVHMkhweFlwQVVtclRsb0dhN3RfdDBISkdObVZMM2VtZDJQM2hxTHgzOWt1YV9zQzJWcXA3RVhENnh1RHYzRXEzRXhhbGlINEJxdzdOLVRyd3djal85cnBXMHl6aUpFeVlXWXNoMXJXZHJhNHN6N0JUVUlLLTI3SXdaVHZNb1lrWWtaR3fSAfYBQVVfeXFMUFREa0MwT3pRSHQ2M20tVXlFVW1Qdm4yRmxoWEcwTmVOSk9SZEMxNDJoeXNLaDNRVExXenZfaTd3Yzd2Z1BteFBzUDFrdlNPam53YXZGYko0dEp6Y0hib0ZFdWFhZDFHaGduOV9sWERQd2swdXdnNUNyWGZrYU14dEVYcEFDcWFPRUo2X2xuVTdMd2lGQllzSzJFTXBEakFadnMwbGF0RGFUcW5EQktwdUZmcHJwVXZJaWRfcC1KR3V1cWwzc3hNam1xUlRpaVM4VkhRemhzMm5xU2ZIMUlWSDJCTHlTSGx3X2pDTGtsWURVeHBYRVN3?oc=5",
+   "date": "Sun, 27 Dec 2026 04:05:11 GMT",
+   "vu_le": "2026-12-27T04:10:39.884006+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India's MSMEs face Rs 29.2 lakh crore credit gap despite growing digital and technological capabilities: SID.. - cfo.economictimes.indiatimes.com",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZDdmVTVVQ1hQR0M1bE1QenRuZkpVOUhlaEtSZTVQV2Y2VjVyS2s5a1pOb2hFbzFyNGJwYU5ZNXY5VE9WRFotZU5IdHh3TDlTWm0zRXpCQTZ4bTRRZ28tcDdhZm9Dc2RfWGRtbHRyN2F2SWtLYjdzSkVxOXBLdjJKVk45NE5RR0ZfRXItdTNFb0lTOFVMZm1ETTVXbkI1MGluZkRvb2lPSy1FNVU4MzJFeHY1VUYwY29SMEtkbko1MGNxcXFseEFSUEFyUnpjX3R0dFVBY19CNGx3SUE4S2I1eFc4WS1QdjRUR1Y3U1JNaXJjUXR5cVRHQlNzR1dOcVRzRDFVRmxzVVhMcnVKN1ZZYlNR0gGXAkFVX3lxTFBqVjJEOFhoMEZwVTJsNU9PcDNDWFhFUFh1eFZJZVUyVl9EeWVSUGZudXkzcjRTalE4XzgtVjNkdWNOS3FLUV8yUEVwd1VLSFNQZWRGSlA4Q1Rubk5rUDVXUWdlTm11Uzl2UUtkMzI4WnZySncwdnBmUF9XaG1HUHJ0eWxOSmM1WmtiVHVCX3hkUVRKdUdOcURtc2poRWIteElNbWxoOWVoWmJiRUwyY09xeE9WbDA2WUs5TkUzcWhGS2lQQjRIZXRZWUZjdmxWY3Y2MlB3RzVQcnB5NTk4dDVWUmdSYkF0NTlGdnUxOGtNaEJneVdRWkRYbVJpMTB3UGpYeVlCclVlN01IZktFUzNldFFFcXJCMA?oc=5",
+   "date": "Sat, 26 Dec 2026 04:47:56 GMT",
+   "vu_le": "2026-12-27T04:10:39.884006+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "DRDO conducts successful deep-dive trials of underwater autopilot vehicle HEAUV in Arabian Sea - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ3JYbDVRajNuWDI4UVVScGJXVk5BcUYyVUxOQnF0ZlF2MTVySXB1OUtUaUZfbXZxdnpaRkFMc2dUbmlkWTlWZ3FUQ2RYRXdzX0lEZmpuY3BST2VKT0gtdnVBa1BGTXkxX0g1RURKaXRZYmZNVjBBaEpkNmd5RTJ4VEpnbklLaFEwTVRyU2ZGejF0czR2OUVtSUx5QUpBa0twQTZqVlA4U2NiaVN2Rm1wVHhRMjY1UlRpbTlBNVlRcVBaUy0zUWRaTmtSd0dHMnc2a1FTZUM3eXFZbTlWM1ZFOC1USlYzREtmX3VNc2tiM0RHanRNU3fSAfYBQVVfeXFMUENyWGw1UWozblgyOFFVUnBiV1ZOQXFGMlVMTkJxdGZRdjE1cklwdTlLVGlGX212cXZ6WkZBTHNnVG5pZFk5VmdxVENkWEV3c19JRGZqbmNwUk9lSk9ILXZ1QWtQRk15MV9INUVESml0WWJmTVYwQWhKZDZneUUyeFRKZ25JS2hRME1UclNmRnoxdHM0djlFbUlMeUFKQWtLcEE2alZQOFNjYmlTdkZtcFR4UTI2NVJUaW05QTVZUXFQWlMtM1FkWk5rUndHRzJ3NmtRU2VDN3lxWW05VjNWRTgtVEpWM0RLZl91TXNrYjNER2p0TVN3?oc=5",
+   "date": "Sat, 26 Dec 2026 04:47:00 GMT",
+   "vu_le": "2026-12-27T04:10:39.884006+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 27, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX05wbTlWZFRPaFBDcm5KajdXRlQtbWY3WFZNSUZYaTVqc08wRXlTZVktNDhWaVhpLVNCWGlEU1IxZ0R5UVJRb09pZElSSmxiaXV6NFpYOGpiS0UtSW5MVlRpRlhJWmstRUhvbG12UzJUVF85REIyeHlnV3NkQ1BZYUhOTDQtUmZGa3dQQzdmWEhMS21vNVZ1Qjd5bTdPaVR3N0NoTC1uVFdMcW1pSE1J?oc=5",
+   "date": "Sun, 27 Dec 2026 04:02:59 GMT",
+   "vu_le": "2026-12-27T04:10:39.884006+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 26, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHk2aHc4dFJYdzYwMlBSQVNpN3RmUHRZN29wQ0o3VkVmak12U3NaNFJ2c1pUWEN5OHNtVC1zX2RmNGxaaFRmVUZNLVJ1YWl6MUc0N2hKNDVCbXpMUUNEVUFpZVJwQ0k2S2puMEk4eVVUcnk1blpzcFZGNDNvTzZYS3ZFMUUtRDdlSl9aR0dmVU5HSnppUHpSRlcwdk5fdW5UVDE2U2hucHRZM016LVJz?oc=5",
+   "date": "Sun, 27 Dec 2026 03:04:46 GMT",
+   "vu_le": "2026-12-27T04:10:39.884006+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 27, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa08tSDd1RG5XMk1wekMzS2NYX0NHcy02c0JvVlRPZlA3dGk4TXdQSlhqV3N6QURiZnlSM1FGZUFEbmFubEdmejdIN3pKNTZKZHM3Q0lSdWVlNzZ2emkzSGF3cW5Za3FoWFhSc1cyTHR2QUptWWxLMFhzeVJWdGxjMzNVOVctY3ZHXzkwbDlVSGFVUlN5REF5QlFfRnlRaHV4eGJ3VGdJTzk4bnlCTHd5Q240ZnNHQQ?oc=5",
+   "date": "Sun, 27 Dec 2026 04:02:58 GMT",
+   "vu_le": "2026-12-27T04:10:39.884006+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 27, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMmVpZHoybWNUajYtUll3Y1ZDajNSQUx5VUFMbkZxRnd0cTVGTjNhT2FHVVZNUEV6T2ZiT3lyZ0pFc1dfSEZiN2ZwOEF5bUFMMENxb0dEZkxLZF9JOURYLWswY293TVVKekFVb2R2eUd2cEdyWjFiOWxhWUx2cHhYRXZ0X0FzQ2tLeXJLSWw5OFZmaHhDZ2RGQ09Td1pKN25XTFpDekpFZHBFMjVHV3Nn?oc=5",
+   "date": "Sun, 27 Dec 2026 04:02:58 GMT",
+   "vu_le": "2026-12-27T04:10:39.884006+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic Stock Record High: $157.05 Close, $165 Target - shattered.io",
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRTM2MzJoVG1tZllnQ1hiSU45c19kS3MxWS1meElmQU9LMzhIUmVYOEUxdF9LQWhfNmJmcE1NSjQyUUx3TE9sTXJUQ3dwVGJqSnNhay1qUzBuRVp5VURVaVdSZEQ2UDdQd0JWLUpGUHlQSmZGUVkzRlNBM0hCa3UyRjU5R2p2SWVKdWktWURKYlNFQkIyZXlybFR4NA?oc=5",
    "date": "Sun, 27 Dec 2026 03:58:44 GMT",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLVY0NGt2Rm9zcVJCTEtjVHdZeW1rdWdpemxZN1BhV2xpUEJ0WHplYUFzNURNSHcwWk10MW9aajBaSUp2Skg2ZUpmSGdUazM4SlJwMEZac182QW44T0Q3cnpoWXNBVERMVWxvaFoxMkIyc3FsLVQyMVhwc3pzSlV5bEliUm5nelBfcUg1RzdPZXNuN1F3ME03VWFIOVRWN0d4S3ZZQnVZT3ZCQW8?oc=5",
    "date": "Sat, 26 Dec 2026 11:06:38 GMT",
    "vu_le": "2026-12-26T12:20:40.176410+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourse : le bilan de la semaine de Noël, CAC 40 +2,79 % et record pour Anthropic - EduBourse",
-   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KLXJUb2hweGxhRW5SUmJDblFpUktnYU1zU0NFenVaY1JOci13STZyS0gtdDBScmxObndITE9yYVZmZWU5WnJvZV9FQXBsWGlJbVFIWWZLYzZwOVE5N0dmYUQ2SQ?oc=5",
-   "date": "Sat, 26 Dec 2026 08:26:13 GMT",
-   "vu_le": "2026-12-26T12:10:39.717351+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Skyrocketing bride prices in China deepen marriage woes for men - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSHlyRG1QeVp0SW5ha2d1NVZSLUR5RVRkTURUZW1DMnA0VF85SThfcl9GM2pabkJKbVd6ZkYwS05PMVZQMGhYdDl3YnJ0RG0taUEydnA1US13UGI2aHkwMHBOMkhGR240QWliSGR5bGx0TGJpR3RaQ1JnTlBkT1d4ZW5aeHRtRVZGZGRqamI3NTNkQ1lNZFhQTVhoNmYta0txcGFZX3VVbDBZN0I2aDEwZExKZTNFcUNLMmxvSVNkNHA0c2gtNjRtTktmVWlVSkV0LVZxa2VFTlNmTnBpV3R5RA?oc=5",
-   "date": "Sat, 26 Dec 2026 12:00:36 GMT",
-   "vu_le": "2026-12-26T12:10:39.717351+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTE94bWV3NmVLMjZfMGJBY04tZEthZHM0Yi14Rzl6OEY1YWlndi02OFpBcko3cjRDOGFZMEo2dkRVUDZEV0xqQWJQVFlJQ3kwbWIyU2doaWVzbUlPblJJT1Vva1Z5VzdfZTdsN0V5Qk9xM3Zidjlfb29QR3hjWDdGTHM4emZRZndXU3hJd1NaQ3NCYXltMmV3cEpn?oc=5",
-   "date": "Sat, 26 Dec 2026 12:00:02 GMT",
-   "vu_le": "2026-12-26T12:10:39.717351+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "WHO KNEW BEFORE GQG SOLD? - BW Businessworld",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DQUQ0UzR4QTFiNVVXZ1l6OGxaU2JTeXdlYVN1TEZMeHg1a3B5cUIxczFsTjQwWTE0Sy16RWFsWjlYT1g5MTRxakF5XzBrTkMxVG1YR2FlWG9VQXpBUHEtOXk5dkZ4WngxZWdqaE1NQUVoTG56Sms4?oc=5",
-   "date": "Sat, 26 Dec 2026 10:59:46 GMT",
-   "vu_le": "2026-12-26T12:10:39.717351+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin price in 2027 and how much ground BTC could realistically recover - Crypto News",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjZzTUU3S25EV1d3bzc0b2EzaTZBVTFNWjJVdW1KUlhlRldSaTVCaTdfZ0tHTUdBaHVuckN4WlJNMU1YVjloa1FVM1NuNVpxNWxwQlZUelpfTzhJcDk3YV9GaGJ4Zk01S1FUUXZDbmYtYVg2dldvSTJOR1RZZ0VDeTBIbWhKUFljaVZJYWZhMC05Nm1MbnNaUkJn?oc=5",
-   "date": "Sat, 26 Dec 2026 11:55:00 GMT",
-   "vu_le": "2026-12-26T12:10:39.717351+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Kalshi Traders See $63,000 as Bitcoin’s Potential December Target - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSElEM0JCQWd4bUZnTXdOMGN2SFhlUFN5TXFlRzA5WWdtd2JuZEpLOGgtVTdySUx5c09saFNoZHlxSlhsWUZzODB1LUVNUVNQVTU0czZvcG9aMmJKUUlTcU4tOHpWcER3YmhBbVpzSmEzZ1lnWkdPNk5neWJvQmpLRjhTbWJ2UEpRTGQ1ekw3Q0wwNUU?oc=5",
-   "date": "Sat, 26 Dec 2026 12:02:08 GMT",
-   "vu_le": "2026-12-26T12:10:39.717351+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Ethereum Breaks Pennant Support as BitMine Pauses Buying at 5% of Supply - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLVdUUU5SQjgyZzdHV2NNRXc0Wjh0SFJVcGs1UjhzSkZWUnFmaWNndVhYNEd4cVhNZE12Y1htOHhTUlN1enUxVzZmLVVnc0VmMXR3dzI3Ty1DeHQyN0UxODhNb3VxYnBXSzZWYmFHX3lIT3ZNcHBHZjdtUXFlcXJQa3g4Wm40ZWpmVjF4Qnl3aWVJUlJZSWx2SE9QZTJaYk0?oc=5",
-   "date": "Sat, 26 Dec 2026 12:02:12 GMT",
-   "vu_le": "2026-12-26T12:10:39.717351+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Where Will Anthropic Stock Be in 5 Years? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV21nMXVXVTdVWHZFRGVFZXA5S0V3NVA1bFRUZ054Ny1KaWNqUzZlNWJIMzVWbTQ2ZDNwbnhoX2I0YVBuZW41bHAtUngzRlU1aWhhSF80YWM5VlRTUks0T3lCN2NkM0ZjUEhOb0loWGdOWl8yRGMwRFo2T0J2ZUNtZFhjb21ZTGd4Z0dwX3RVZFBPNlF6SVBNRWtKVVctVmc3TXpVYnlXaU5rMXlxTW1JMmFnc0REOFJNdHBpajlhZFBuWjA?oc=5",
-   "date": "Sat, 26 Dec 2026 09:43:29 GMT",
-   "vu_le": "2026-12-26T12:00:39.524638+00:00"
   }
  ],
  "erreurs": []
