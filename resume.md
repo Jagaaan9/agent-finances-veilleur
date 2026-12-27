@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DU MATIN (avant l'ouverture de Trade Republic à 7h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46021.87 EUR, jour -0.13 %, mois -16.59 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46004 EUR, jour -0.17 %, mois -16.63 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] L'autorité américaine de surveillance des marchés boursiers a demandé à Anthropic d'inclure le terme préféré de Trump, « superintelligence », dans ses documents boursiers - Business AM
+- [Intelligence artificielle] SK Hynix starts making next-generation AI memory chips as Samsung closes in - The Business Times
+- [Pays émergents] Rs 13,805 crore selloff in 4 days, 1.1 lakh short contracts: Why FIIs are turning bearish on India again - The Economic Times
 - [Pays émergents] Oil prices, foreign investors' trading activity may drive markets this week - Business Standard
 - [Crypto] Bitcoin Futures Outtrade Spot 11 to 1 on Binance, the Widest Gap in 14 Months - TradingView
 - [Chine et Asie] Tesla Stock And 2 China Exposed Shares Worth A Closer Look - Yahoo Finance
@@ -457,6 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] First it was EVs and solar panels. Now China is coming for diamonds — and your ring's value could take a hit - Investor Junkie
 - [Crypto] Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - 24/7 Wall St.
 - [Crypto] Has Litecoin Ever Kept Up With Bitcoin Over an Entire Market Cycle? - The Globe and Mail
-- [Crypto] HYPE price on Dec 26, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Market Cap Tops $2 Trillion After IPO: What Lessons for OpenAI? - NewsBreak: Local News & Alerts
-- [Marchés mondiaux] Santa Claus Rally As 2026 Comes To A Close - Seeking Alpha
