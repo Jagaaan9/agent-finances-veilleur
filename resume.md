@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46351.22 EUR, jour 0.58 %, mois -16.0 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46355.46 EUR, jour 0.59 %, mois -15.99 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] China's industrial profit growth slows to 3-month low in November as demand stays weak - AsiaOne.com
+- [Pays émergents] Daily Voice: This CEO sees rare opportunity in banking stocks, names top bets for 2027 - Moneycontrol.com
+- [Crypto] XRP price at Dec 27, 2026 at 4am EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 27, 2026 at 4am EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] [2026 Stock Market Year in Review] November International Edition | Jensen Huang Returned After 11 Days, but the AI Rally Did Not - www.theconnectmoney.com
 - [Banques centrales et taux] Les dirigeants d'instituts de recherche économique prévoient un taux de change won-dollar autour de 1 300 wons pour 2027 - 재경일보
 - [Chine et Asie] China Galaxy Securities: Hong Kong stocks should focus on physical AI and robotics, AI applications, and computing hardware - WEEX
@@ -454,7 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Northern Small Cap Value Fund Q3 2026 Commentary (NOSGX) - Seeking Alpha
 - [Petites valeurs en croissance] What Constellation Brands (STZ) Non Alcoholic Push Means For Shareholders - Simply Wall St
 - [Anthropic] Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - The Motley Fool
-- [Chine et Asie] Can Hong Kong’s drone shows scale new heights with end of ‘Symphony of Lights’? - South China Morning Post
-- [Petites valeurs en croissance] Northern Small Cap Value Fund Q3 2026 Commentary (NOSGX) - Seeking Alpha
-- [Pays émergents] 2 ‘Under-the-Radar’ stocks to watch in India’s Rs 2.65 lakh cr battery storage boom - The Financial Express
-- [Défense, énergie, matières premières] META_TITLE_SECTORS - Ya
+- [Chine

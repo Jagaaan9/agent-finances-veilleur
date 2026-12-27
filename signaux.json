@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T08:00:40.999366+00:00",
+ "mis_a_jour": "2026-12-27T08:10:40.948248+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46351.22,
+   "prix": 46355.46,
    "devise": "EUR",
-   "jour_pct": 0.58,
-   "mois_pct": -16.0,
-   "volume": 11.28395646,
+   "jour_pct": 0.59,
+   "mois_pct": -15.99,
+   "volume": 11.38844763,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "China's industrial profit growth slows to 3-month low in November as demand stays weak - AsiaOne.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNenBlQktWWEs0RFlqVFlyeHRnd2lsYlRsdkxZcEtjMXA1WE40aExKRlZrVHpGc0xqQ1lmY3FRenE3Y3FjaTZMNEJpSHQ0ZE5PM3plYi1XRi1VaDNxMXp4VmY4ei1QcmEtbnhLMXAwYXprNUM1OW5yS0hGZnJHaFpiLWF1N1BMdkJHckd5N2ZGUHR6WE9UQkpaVnNNSkFhbkt5Ulg3U0NNTXEydw?oc=5",
+   "date": "Sun, 27 Dec 2026 03:30:34 GMT",
+   "vu_le": "2026-12-27T08:10:40.948248+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Daily Voice: This CEO sees rare opportunity in banking stocks, names top bets for 2027 - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdjYzMVNFU01fZXlpM0FhdkNmMG1Bek9jR2FrUElZQlhQdUhidkJkR3l3a25oNWVNNFBwb1dKM2dzdWFJQ1Jta19LX0xjZXljTXRwcFdEMDJReUhNMGp5ZFF1clJDY05qMFE4X01ZdjRJU0lkd3Rjay1uTk5RR0N1alFYdUUxcXktTXBRb0dmODVxYl9iUXhPOTdVQjNFWWo2U29aYk8xUlhXa0RBdEI5R2tXakhxSm9aTF9ZNWFRRk1VMk40ZUdvXzhMMlB4dWJTUVlCZnh5bXRxUlRiT1RjdnZqaDlxYXh50gHoAUFVX3lxTE52NjMxU0VTTV9leWkzQWF2Q2YwbUF6T2NHYWtQSVlCWFB1SGJ2QmRHeXdrbmg1ZU00UHBvV0ozZ3N1YUlDUm1rX0tfTGNleWNNdHBwV0QwMlF5SE0wanlkUXVyUkNjTmowUThfTVl2NElTSWR3dGNrLW5OTlFHQ3VqUVh1RTFxeS1NcFFvR2Y4NXFiX2JReE85N1VCM0VZajZTb1piTzFSWFdrREF0QjlHa1dqSHFKb1pMX1k1YVFGTVUyTjRlR29fOEwyUHh1YlNRWUJmeHltdHFSVGJPVGN2dmpoOXFheHk?oc=5",
+   "date": "Sun, 27 Dec 2026 08:04:11 GMT",
+   "vu_le": "2026-12-27T08:10:40.948248+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 27, 2026 at 4am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb2xFRTVQelUxOXRLeTJQRmJyekhNWUhpWjZhY0Y0RFVqUlFELVFiMlpuOHBVUXBOdDJIaVpBcW00V3hyOFBTMXNkRmhDVl82RVhZQjdqbFhRX2JEYS1KcWV3SllYWkZLNE4yN0NqOHEyMkY1Y2FkSmlfaXVQdy1Ja09zQWx2Ym9faHhmTWQ2NFRqbGNwSHNtMFU4b0V5MmMxVkdwcVBRMlV2UnJmbWc?oc=5",
+   "date": "Sun, 27 Dec 2026 08:05:37 GMT",
+   "vu_le": "2026-12-27T08:10:40.948248+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 27, 2026 at 4am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT1QtdWRIWXh2RUMwUzRIMXZ5STdwYVVSdC1iSHVwMWFrZG54NkpYZVZZejFNQ214bDRlNXZlZHNmTUpZNElkUDlkSDBMb2EyQ0dWN3I1Ymo2R1luZmxDdnl2SFNDTmpkclJ0RUNnUEt1NWVEOGs4ZFFnckVrLWtFVFFEOWw0RTFCbjdIdEFhVDB4N2d0bHV0TVc4QzZSZDR1cHJLSjl3T0dubFJlcnc?oc=5",
+   "date": "Sun, 27 Dec 2026 08:05:35 GMT",
+   "vu_le": "2026-12-27T08:10:40.948248+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "[2026 Stock Market Year in Review] November International Edition | Jensen Huang Returned After 11 Days, but the AI Rally Did Not - www.theconnectmoney.com",
    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmODNSN00yQTNLVk9hV3VHMmIwM09lM0RETzJaanlBalJvdXJCb1ZvTkMxS2tFOFRCc0pUQXR4cVJNSG1PMlVZbGhFa3BFOVNsREVHd0JWR0RwYmZUNFE1Tw?oc=5",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbFhRUFFPaEwyQzNQX1FXbmt1Z0R6d1JlN1ZfY0tFWF9laUtpQ2stVF9yLWFWc0VSbXNhU1duSzBwWldnMlBiY3ZFUGJ2MEdNbVk1X2lKRnJjVE1MaGtMMGRGdWd3N01ycVZuYmMtUWNWWS1yWHA1eTNSUjBkS3dMNUhENV90cnk5VjZaMmhzcE1tWXlXR2RuTTRBbzJjMXVqYVhCUmhiZlI5eGdoemkybGJKUzRxc1JWbXNDMW0xZmlPNEZEcG0yaXBpWnYxQQ?oc=5",
    "date": "Sat, 26 Dec 2026 14:26:15 GMT",
    "vu_le": "2026-12-26T15:40:39.961124+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVTFsZDlsUWMwZ1F1dno0R05rRDNISm16WkJVYWxDWldvdjd2TW1PeE1Vd2FxcVVRVU1tbTVpOWZrcy1icWhrNXhBUGF6S0tsSXVZMEk4c3lXOGl0YU5ZVnFyTFZZLWhub0NFbnFXa0MxcTJQMWxMdTl4MnJGSFFseXdVZGx5aURFNVBNWm8xWnFITkhiX2JGMXB3N0NCR0U?oc=5",
-   "date": "Sat, 26 Dec 2026 15:23:00 GMT",
-   "vu_le": "2026-12-26T15:30:48.329196+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGo5SS1VSl9RNk5EQ1MtdlBlZTdkc0E3dXpIb2liNy1UUjExSkx4NlZKZHF5aVRqWEJRQWtRcnM0bldlaVp3Q0dIZWRmSUlORV9mbVM3eUs4V2NMSEhlSzh5RUxCRW9vc25LYmFXMkRDTGlaYzFnQUVxOEltRERyNGVSakZuMzdUOU5nVXVtMTZTbGd2STVzVG9mNHFBdw?oc=5",
-   "date": "Sat, 26 Dec 2026 15:13:49 GMT",
-   "vu_le": "2026-12-26T15:30:48.329196+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "What's in the AI chip bill Trump plans to sign: 5 key changes for China exports, Nvidia and your portfolio - moneywise.com",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTFRVFNGVWxZVHI1QjVtOVJFdjNZNm5LRnJ1SlFUNVcyRnJuQW1WcWI0SWJjam1zVVNrLXh2S0h0UWxzZ2dhV2RBc1gwWjVxSXFaN2swM0FZbENsZTRfY1J6N3FldlBVV2txUV9ud0R2bUU0a1VqNjh3VjBWN0Z6ME1OZTI?oc=5",
-   "date": "Sat, 26 Dec 2026 15:20:31 GMT",
-   "vu_le": "2026-12-26T15:30:48.329196+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGFnQ3NvbjM3b25nOVFsYnpIUGlQVFY0M2Y5LUZmajJleDgwUFJVVk0wazFLTm5GalR4T3ZVSW5BX2REcE9wNTctS2E2LU9tajNJRGZsem1KZTRzYUJPM0pwX2lCVkVkdEY0SUJENFZrXzg0bjl0WDQ2WXNYVk1EeGlGekNaSVRGOS1rNnQ0RVJOelcwaFdCYk5XZjlYN2x4Y3o5OVJVbURCZHcxbjloeFJEX0FGeXNsRXFOUHJ0aER2OGtFREp6em8xNzA?oc=5",
-   "date": "Sat, 26 Dec 2026 15:20:00 GMT",
-   "vu_le": "2026-12-26T15:30:48.329196+00:00"
   }
  ],
  "erreurs": []
