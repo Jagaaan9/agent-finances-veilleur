@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T01:50:49.954945+00:00",
+ "mis_a_jour": "2026-12-27T01:58:59.025057+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46053.39,
+   "prix": 46000.19,
    "devise": "EUR",
-   "jour_pct": -0.07,
-   "mois_pct": -16.54,
-   "volume": 2.77662901,
+   "jour_pct": -0.18,
+   "mois_pct": -16.63,
+   "volume": 2.81231226,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Une preuve assistée par l’IA pourrait résoudre un grand problème de mathématiques, mais personne ne la comprend encore - www.dukagjini.com",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOHpCc05HS0ozcGtXWTljVTRVVVNSb004Z0Qtekdwc2l3aGVBVVV5dmZjVzdZMy14VzY0Y1o4d0ppTlpOZ3BJZ2hORzNaQzQwYmcwTW8zRFNUVjNRZUFhWlVkckprV1dfZVBERzlHbllSTGlCaGZWZHFhVDlfZjVFcDNiMWpQeW54YURWOEl3aEVUZzI5eWlBYko2Y0t5RThFSjByNDFtbw?oc=5",
+   "date": "Sat, 26 Dec 2026 17:56:24 GMT",
+   "vu_le": "2026-12-27T01:58:59.025057+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish? - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNa0VJT1B3WEpqXzFPMGRhNmg1ZW5GWDVGaU94S2gwMmxQWDRPVDFSX1cwc1d4eVZQTEVScWxFZFZWbnJmemtXMkdINFRUcHNVVDJNWC1xSWxxU1FCLXhTQ0Y1aW9pSGNhTE9zdE1iWFJ4ZDdIR3lTbjZlaTAwQXZKdjRIbzVFLTlXTUlkLTNSclMzSzl6bkVDdHN1TWtWbUZfNW5IVnFvcjNmd0xHZnpBdmRHZ0hFUGFUWldCYkhtNmZJb05CZU82VmlFOGZ1WkM4N1pSaUEzbC1vTlVRdXlJaE1VMkNaTHVNR2hoc2FrSWwwZlU5d0J3eUUzZkJCZ3FfdzJkYWllTllTeE400gGSAkFVX3lxTE5SWEZwVkdvb2ZsQUpoaEZERjg0MWctMDRFTHJ2ZDBva0lwTFZyU1ctQkMwd2ZWSDhiRE9PYzFrWnlLMlRJcTlDbVE2UWxKSkhZUjFqWjl3dkxRbUdyTkJ2bE5QRHhqTFRQYl9VVTR1NERCbWpYaGlPVlBQYW5iSnUzSnE4Zl9MZk9jajFxR3RUNFFEaVk5MWNLUFRKVHJMU3JoQ2VOOHZTTTNTcnZSeFdlaFR6N2EzamY5WUZnUmlPS1NXNTRNekpxVlZGVS05dWkxLVRGckFxclBrWmdVYUxrZ2FvZnFOTlJlWi1WYW9oMEJXcjFJMU9xeF83UFRMVThBVWkxVEN0OVhmUV9sUUYzRGc?oc=5",
+   "date": "Sun, 27 Dec 2026 01:48:09 GMT",
+   "vu_le": "2026-12-27T01:58:59.025057+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Une série de nouvelles données économiques publiées pourraient dominer le prix de l'or au cours de la dernière semaine de l'année - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTmQzejNiNDFLdnE1cVY1RF9DaU10Ql9DVmFTVHp0enFpQUFIcE5JVWZsd2J3M3p2MzZXT1hRTXF6MG9IUjFOM1JrQzA1eXJJXy1xcC1XbXB0QTJ5X0RydWxwSGdRNllCTjhGbTAzcHdobVZjQ19sYTJlRGN5NG1vWDdfMktadmhHWXVuLWFEQUoxV2pKVDNUd2VtLTV6dDMySXZPQ25GU3RjbVg1NzItQ3FPVWpFZkpKY2x5Q2VhaVJUN0Zk?oc=5",
+   "date": "Sun, 27 Dec 2026 01:45:31 GMT",
+   "vu_le": "2026-12-27T01:58:59.025057+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.” - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYXFXYmJTMDJCRXpaY3hEZ2NKVWt4d1R5YVRpeUhzeVNSbnBqQi01ZFNTNXEzUENFQmotX3dXUzIxT3ZYeE0yaEowa1ZIcE5xUnNMN01DR1UyVWNJOFJTaW9Cck15a0taODM4UUtZcmRpVmVTWTFFQ2xFY0NyUXlQdUdqaC0ya2lSWFg2UHI4cjVHM1k?oc=5",
+   "date": "Sat, 26 Dec 2026 15:06:55 GMT",
+   "vu_le": "2026-12-27T01:58:59.025057+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Roche (SWX:ROP) Stock May Be Below Fair Value After Polivy Data - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRUlCN3N0UTVjbXIyQml2Qy1SZGtNNVBteE84ZTA3N3hvMXZRM3RzTkY3OV9RMFQwSGMtVFFsYjhkVmNyM1hKNy1SNHFTTF9MQlZoQkQ2M2VBSC1CZGFSNFFrcVN1cjlCQWFGa0taTlZTLUZwVTN6Y2hycjNmVHN0b1gzSVB2RHJkQ3piTnFJbGpmVkJrWkU5cFhhUEVwVXRPTVg4YXo5anBiWFR3aGt1ZVhYVG4yVzVxVjFLa0RoaUdnTVJSX3lWRklIbjkxdnh5aVI4OVNTRmxOeF9wX3ZHNW1EVlfSAeoBQVVfeXFMTmcwTC1FZGhfVXFWVWtqRjZTWHNPLXMzN3liQnByZ3dHdjJxSDItYVM4bzdBZW04blNTTUxCM2ZUaDBnRlFZMExCQngySVk2a2ZoZkJjOHJwb2FwNWF2ZHlhRnZlZVBQOHdGMUxyTmhjV3lLV3ZVWXB3OXhHOS1tcTY3QkdSZEdyTVNVR3RockM4YWZBbUxueV9JbTYyWXRMd0g2MmpjekZwLVh0TlJEdlh1T1U2aVd1X2F5dVpmLUtPRjZkWERWTzZnMDl5R1hLS29ZMGNqekV3WXJuRTg3RUpvOWtFdEg5UHVn?oc=5",
+   "date": "Sat, 26 Dec 2026 19:09:05 GMT",
+   "vu_le": "2026-12-27T01:58:59.025057+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Agencies Accelerated U.S. Crypto Rules in 2026 - Briefs Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdkN4X0lGbGxBeUJldkZXMXYwaFVYS2JadS0zek1oRHc5WnlVNWhqUkMzVnpPN2FjTm55RTFMUjdxOURBSE9pX0ZuRFFpZE5fdU1XMm5EVThlYi1iT256THg4TkFaSXF5ZE1XWkhobUVVQ2FQTWVOcFVBOS1UUGhjU2RnaGtNYzhuOGptLTNnbDE5UQ?oc=5",
+   "date": "Sun, 27 Dec 2026 01:38:00 GMT",
+   "vu_le": "2026-12-27T01:58:59.025057+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Is Anthropic stock in your 401(k)? How to find out fast - Rolling Out",
    "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MWWlwaUNqcWNEb0gwSzQzX3YzTndzb3htZzFSdVhOM2NvRXB4ZXdVU1N2eUhmVmdpbzBGcTV6b0dodk9OanJCZklkR2l2djlzbkNUY1NuZWxxOUptdENfd3dDUV9ZU0lUVjhOd2dhUFZKR3ha?oc=5",
@@ -6383,52 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcV9FYzVJdzNNT2ZWSWlCYVdlcDJPYW1WV0FxV2I4cUU5S1M5NXFHNC1jUWFEcmg3LVRmNEJFM212TlNLYld1XzdLX29vZXJPR1B4SWNJUGVkR3BpcmtfSENIbDB3eThGb2ZDY3Z3VlBpbWhZSXB2aDBxb1V4OGFDT1hSWWdKbDlq?oc=5",
    "date": "Sat, 26 Dec 2026 08:41:24 GMT",
    "vu_le": "2026-12-26T10:20:49.421511+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026? - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdFZHUl9BbUh6aDBUR1FXbTNqLXZGZjFOaXYxWFVSYkRfU1ZIN0lvdFZKcGR3eWpsN3BlZUlRQ1NfSXVNSVBmbEdCMUZBdFgyVVZaV181bmp2U0FDM2dQX25fTXhMdUpidDFxZXJNZWhiMFRvTGJVSGpad2dSRS10WFMtRE5NcUZRQS03SWxVNjV3R0ZWTTBqTzRrT3hTQkI1ZERFUFZkdVo1TFJjdFJsejQtR1NaVUJ0eFhiR0dwQjhYdEI2Wjc0V0pFWkt0d1VwdV9Hc000MXJGS2NM0gHiAUFVX3lxTE1FbzJQbDNGSnJrRWo3QXZMZFJsLWJkZ0ZJNjVwaVVKanJlRGh0aGJaMGVTcy1uWUZEZnNhY1N6RGNfWFZFTkxyNDA0VTVLNHNLWTZCVlZrS2UtX1k0ZTgzTjdGbUJOQUJIbDkxYllnYlR5elZlSi1QZ3Jscm9qYnh4M1JPcFRRNDFFMHRiUmhfb3VVUDlESklfcm55QzBoeU9NUDA2ME04VFJXamJmS3JpUU1DNlpOcUcwTU1ObEhjeW80VWk1Q2JWZE5fUE5lcWVHd05nOEtyU0lqak8xNTI2N3c?oc=5",
-   "date": "Sat, 26 Dec 2026 09:37:44 GMT",
-   "vu_le": "2026-12-26T10:20:49.421511+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 26, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbW0za0poV3RnT3JqeDduVUVUYUpreWlETFRRdkNjdXVjZzFXVkxKalpYdTBqUlNCZnRqSy1GVGFZVDdFNVVpYWgxWXRPdW1hMUV0ZkdkYWJxbWU3c0hRbnNPMHllRXg0Vk83QVhDc3VaRW9iSWtZSFMtbkRNSVpkUVl2OURSNTQ2THhWVndzWHRua2NhU0lfUDVPV1JVNUQzQ0p3X01LdGllaTRnMUE?oc=5",
-   "date": "Sat, 26 Dec 2026 10:15:19 GMT",
-   "vu_le": "2026-12-26T10:20:49.421511+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Presque sans voix en répétition, Félix joue sa place ce soir sur TF1 - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdHFpaWY4dzZFdGZTekEyUWdqbmlQVkFwMEcwNlF2Mmw4Z0xDT05yQUd0NTNKUVMxYmpsdi1DZFhzeFQ4MFBwS3V5alE4TVRRMHM0LXBKOHBOY0ViQ3lHWmdaOGJkUTI1Ujl0aFJwVUFpTGtYYUdjQ0JObjZBd2NUVGhUUVNMODZJaEhrTHlEd0V6c29kQnU1ZjBpd3ZuaVA3YklmVGxZQTNUVVpJaGpJ?oc=5",
-   "date": "Sat, 26 Dec 2026 10:04:47 GMT",
-   "vu_le": "2026-12-26T10:10:38.037498+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPekhyRnVRN0Z0V0RxbDZMTnh0SVdSVEdqVEFXMHRqLWxHV2JtRTdOX2N3RGpIbDFmQ252UDZFcEZJdVQ3dl9nQzViSkJCME1NUUdqQW1NM3lwVXFWbFVkR21xWHY2TnliRVg5cmF1RHVNV3dVNktXWDVkakhnSHJabTQwVmE5Yl9YMENTdXE5UDdSOUVJUGhiLXMxRmVZZ1J4dXQ4NTl2VVRKX3lDSG9NNkZra3JXZGdkcnp4NDJkNUpzMEdwZ0liNERHaDY3QmF6Yzh6RFFTNHpmMGw4clFTODZ0OFlEVjROYmRFU1l3UzUwUGZXVmdObERQckZlMlRQdkFLa016OU14UdIBjwJBVV95cUxOZF85cEJzMVdmU29vc2c5SXBiazFRV3RkY1pMY0NaOEpPR3NoNGxFUmN5WGpzaXROMHN5aG1STlhsWTR5UXIzOWR5WkJBVm11WnZUWHBWZ0ZRdnFBNTV0aUdnREtHaTYyUmZWY3V0NGE1VkwtRExZVGZEWVNfanRvWUEyelRTQ0dwN1FlZVlFMlRRSmVfLXFTaDJVTnRtRXFxUUZFTlJxdExsTEJ6MzA2S0hQWVA3RFJMZDhGOFJEczRaZXg4MU5OdDMwdU5VcWxwT2UzSVhkQjRmWk5kaXNHWE1wVmxHWjBhY08tdVllN1ZKYUlXVUs2bU1ZdWJhb2hzTVZ1ODZrbW5WQVZ4a3BZ?oc=5",
-   "date": "Sat, 26 Dec 2026 09:47:48 GMT",
-   "vu_le": "2026-12-26T10:10:38.037498+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "The changing face of the FTSE 100: How a decade of deals saw big names lost from the UK stock market - This is Money",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVzllcllTQ2IzWnIyOXpzd2V3ZlhPbHJJZ2MxWUZBLS1mdF9qb1lVaXNKNDdJQlZZQTFFUm91c3F5bk1qby0yWnEtT0hwR0lCc0poNzBiZXcxYmx1LVJ0MkNjeFBiQktFTHIwb2FqeDFMeXhMY1oxdnZYdTEwdEQxUEZjT2I0QThwbU94REJUVzN1OFR2UUMyb2NRdkdaRE1fQUpnYXdzUnJUSC1qREcxdmhvSnhYU00ySzQzbFBncFNSeEVUaWdObUNBTExqLVBZcjRDclAwTQ?oc=5",
-   "date": "Sat, 26 Dec 2026 09:54:39 GMT",
-   "vu_le": "2026-12-26T10:10:38.037498+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 26, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZTNGb1Jza1gydzF2cGxSSFptM200OTFFSmJlWW1RaElvM1dzMzZMdHo0cUFiX2w3aXVlbGRuLXNUUWg5VzEzNTVQbHRneEJLTHFFbWRmRnJZMXpBVEg2bmJTZEZBM0hSbUc5WUtOajB5XzQ0aUhUS3FKUGM0bGR2ek5UV2lPN0ctYkVDTGdDcXcwMTlPYnlvNEdMbGNjbEtGdnJMVzRhVFl3cGRZYlpJ?oc=5",
-   "date": "Sat, 26 Dec 2026 10:03:18 GMT",
-   "vu_le": "2026-12-26T10:10:38.037498+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
