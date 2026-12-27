@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T07:50:38.662315+00:00",
+ "mis_a_jour": "2026-12-27T08:00:40.999366+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46289.34,
+   "prix": 46351.22,
    "devise": "EUR",
-   "jour_pct": 0.45,
-   "mois_pct": -16.11,
-   "volume": 10.92169689,
+   "jour_pct": 0.58,
+   "mois_pct": -16.0,
+   "volume": 11.28395646,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "[2026 Stock Market Year in Review] November International Edition | Jensen Huang Returned After 11 Days, but the AI Rally Did Not - www.theconnectmoney.com",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmODNSN00yQTNLVk9hV3VHMmIwM09lM0RETzJaanlBalJvdXJCb1ZvTkMxS2tFOFRCc0pUQXR4cVJNSG1PMlVZbGhFa3BFOVNsREVHd0JWR0RwYmZUNFE1Tw?oc=5",
+   "date": "Sun, 27 Dec 2026 05:17:00 GMT",
+   "vu_le": "2026-12-27T08:00:40.999366+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les dirigeants d'instituts de recherche économique prévoient un taux de change won-dollar autour de 1 300 wons pour 2027 - 재경일보",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PQmFvUWpDZ3EzTGxTRmIycjhxeXM5dWlRSm9GRUp1YXgwcllPSHJVQktBRlN0a3JjaUdQTzBNVDVIMkJhU0lTbTV3WWJIOWdPcWtmSnNXX0N0RGkyS2lfZg?oc=5",
+   "date": "Sun, 27 Dec 2026 06:10:14 GMT",
+   "vu_le": "2026-12-27T08:00:40.999366+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Galaxy Securities: Hong Kong stocks should focus on physical AI and robotics, AI applications, and computing hardware - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNbGMxRTNod1kwTk9tVXg2YS1qN1lvcWpoajhSZEdtV29YUnY0NWk4ZENLTHJOel8yLW94c0hvUnhWbHJfOE1aUEpUZW5IWGEyZnNsLXRfMVo0RndLRGhURGV4cFotSGVsZUM5ay1ZLWk5aDVBNVZYNDB0SGZHVm1CellKR19naG90MkJ1XzRkVmltTXJaMmEyWXBxaHZpQW1Uc3hsT2o4RFpXUWE2eEtPWlZ2QnBNd3RZMkdUQ0NBVlpNWFMyY2ItM0FzWFhuZlROX19JU004TTNuT3lkOG1La1YtVHVSMklBVGktMTNDdWU1RlN4NjAwRHdSalhMcTF2VXoxd0hRbjlCUQ?oc=5",
+   "date": "Sun, 27 Dec 2026 07:52:19 GMT",
+   "vu_le": "2026-12-27T08:00:40.999366+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Saudi Arabia's stc acquires Umniah in $575 million deal - Ammon News",
+   "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53TnJidUhxTnU5VzZpRnc1djIyellIOUg5VzdRN2RHM2czb2FWdlV2ZlBoNUdmQVVXalZzNWdvZ2t1aDBqLVhCempyc3BJdw?oc=5",
+   "date": "Sun, 27 Dec 2026 07:54:11 GMT",
+   "vu_le": "2026-12-27T08:00:40.999366+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes (NFLX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFEwMW9HdWs0RGFxY1JUVE5jVjROMjFDaXFMVmpQbWJZRlpRNzA5ZUFzWW55M0FtSGZnRDFJYzVJQkh2NmFKblVLLWhkYk85MklXLWtxRmk0d2toTVBxLWY2ZzJJMGo3b0FnYzBpc001LTFDOEt3dDVRY0RoRDFGQlI1YnJXaVZyNl8zWFhWSWg4c0VRbS1rQndYMWFDVU9Bd3hzdHFtbXAwcGstT25feFJETl8?oc=5",
+   "date": "Sun, 27 Dec 2026 07:43:56 GMT",
+   "vu_le": "2026-12-27T08:00:40.999366+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - AOL.co.uk",
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUHBvYURKUWVjVEMwWVB1ZVdudm4yUWRVckhOZlN2TEhjR054Mm1yNG9rUXB5NjBLUFRPZXJRem1QRS1lZU80LVdWWHZmSlhQNnp5S19hMHFRNzRWQ0ktcjJtSlRjNkFuUFFVbTczYjFNMGZFUjNfQ0d0ZmdKTmFucTlnNUFzQW5jblgxOXV4ajM?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGFnQ3NvbjM3b25nOVFsYnpIUGlQVFY0M2Y5LUZmajJleDgwUFJVVk0wazFLTm5GalR4T3ZVSW5BX2REcE9wNTctS2E2LU9tajNJRGZsem1KZTRzYUJPM0pwX2lCVkVkdEY0SUJENFZrXzg0bjl0WDQ2WXNYVk1EeGlGekNaSVRGOS1rNnQ0RVJOelcwaFdCYk5XZjlYN2x4Y3o5OVJVbURCZHcxbjloeFJEX0FGeXNsRXFOUHJ0aER2OGtFREp6em8xNzA?oc=5",
    "date": "Sat, 26 Dec 2026 15:20:00 GMT",
    "vu_le": "2026-12-26T15:30:48.329196+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "FormFactor (FORM) Pulls Back Despite Undervalued Views, Is The Selloff Overdone? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3BhRmxwS0pCVHEzNFJLdlhFdU5kdW9oWE1UakhhalRQMkxPb0hpOFVGLW1hcmFDenU3YUs3Mk1BVFpfTDlzSWtYdXJvOVhaV0djMGdKUmRBS3I1c043M2kyeUFhTWVIN3dpVEh1Qm9NTzF3QzIyNlBKNGpxWGNGVm9PMWE4TEZrdXV4S3pDVTdLVU5GVUFWOU1DY3lmU3lD?oc=5",
-   "date": "Sat, 26 Dec 2026 05:08:00 GMT",
-   "vu_le": "2026-12-26T15:20:39.065481+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le cours de l'or continue de chuter aujourd'hui, 27 décembre 2026, dans l'attente d'un possible revirement de la Fed avant un retour au sommet des 5 000 $. Comment les investisseurs devraient-ils répartir leurs portefeuilles dans ce contexte ? - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRUc4M1VjZ0FsNTkzRnhySnJKa3hjcTZBbUNRX0V1T05sbTBPM3pPNTdIbjFXeGQwUkJTeWxyeENZU2JMM0E4QXhMRU9FRlNsRG5RTDFGWVdhMDdQeXJadExFVzhzcTRWZFBqNW5rbkJYdFZ2cERNazF4WExydURrMl9fa0c0UGVidjZzTjVRV1pJWGtQY3dubWtGWm5OUktOYVZRbnBINk8zNXBjWW04ZW1zZzF6dlc3MDBoVm1ZZkxHdVpqSDBhRG5rcmhBcFVHaTRQR01maktjNWZYZXZUNUxB?oc=5",
-   "date": "Sat, 26 Dec 2026 02:07:00 GMT",
-   "vu_le": "2026-12-26T15:20:39.065481+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "BI Rate at 6.25%: The stability-growth trade-off - Independent Observer",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KWTRjeGNMdHFlQ3RtWUZwRGEzTy0zZldsb19tU0pqaTZlYkNvMGhHUEstSWktSnB1bTRoRWh1MHdFYkpSUFF0Vy1MX2ZTWGJ2bnBwVGMtaUh4Tkx2YXRLcUtpd1lLcnFfMHRKRjJpWXBvbk50NWxLZQ?oc=5",
-   "date": "Sat, 26 Dec 2026 07:43:48 GMT",
-   "vu_le": "2026-12-26T15:20:39.065481+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR19ZcUFpbkVKb3FvUC1EY2ctMDBZNDFtUDZmQzhaYnNmeDZqZHZzWmtqRHp4OVhNOHZOMXQxanU4ZlBsZlhOZmIwckJ0MjctdjZqUDZfRWk5Z1FYYTY4TVlkYXliX284V0RRYXV0SzRIcVFMU05jVEJxbzJKQk5MTjFEMTg2Ul91cllkZnhWZ29WeWVYVmdzVUJ3MlA2TEF2MjVKdzlxMHU0NkVQajQ4QTFMMUdST3NYVWpNXzRqVi1MbDJrVHFfMkJ6V0NCZUFURGQ0TXRlRW42MFpWTldWOGppRDRoY2Ru?oc=5",
-   "date": "Sat, 26 Dec 2026 15:16:00 GMT",
-   "vu_le": "2026-12-26T15:20:39.065481+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "CME Bitcoin futures clearing firms must fund weekend trades by Dec. 31 - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGQtNDFnNWVEQjA4cG9jTVkzcTkxczFBOWs5cFMxcVFkOU9LLXZwcVlwem5jS0ZMbEx2ZVRZbWJBWWl3d1pRSUdlMlpjMTZqMnhScVVRWjRqbUhiNGxoVW5YOThQQ1ltWks2eUNPUEplRFp6dXVwdkR6aTdaZmktZ1NXWk1rZlcwc0JZcFp1Q3huOWk0Z3AzR1k2bS0?oc=5",
-   "date": "Sat, 26 Dec 2026 15:01:46 GMT",
-   "vu_le": "2026-12-26T15:20:39.065481+00:00"
   }
  ],
  "erreurs": []

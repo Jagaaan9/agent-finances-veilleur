@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46289.34 EUR, jour 0.45 %, mois -16.11 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46351.22 EUR, jour 0.58 %, mois -16.0 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] [2026 Stock Market Year in Review] November International Edition | Jensen Huang Returned After 11 Days, but the AI Rally Did Not - www.theconnectmoney.com
+- [Banques centrales et taux] Les dirigeants d'instituts de recherche économique prévoient un taux de change won-dollar autour de 1 300 wons pour 2027 - 재경일보
+- [Chine et Asie] China Galaxy Securities: Hong Kong stocks should focus on physical AI and robotics, AI applications, and computing hardware - WEEX
+- [Rachats et fusions] Saudi Arabia's stc acquires Umniah in $575 million deal - Ammon News
+- [Pays émergents] Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes (NFLX) - Seeking Alpha
 - [Anthropic] Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - AOL.co.uk
 - [Marchés mondiaux] Nvidia and Micron Stocks: 70%+ Earnings Growth in 2027? - Stocks Down Under
 - [Banques centrales et taux] Prévision Bitcoin décembre 2026 : cours du BTC et objectifs - CryptoTicker.io
@@ -452,9 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Can Hong Kong’s drone shows scale new heights with end of ‘Symphony of Lights’? - South China Morning Post
 - [Petites valeurs en croissance] Northern Small Cap Value Fund Q3 2026 Commentary (NOSGX) - Seeking Alpha
 - [Pays émergents] 2 ‘Under-the-Radar’ stocks to watch in India’s Rs 2.65 lakh cr battery storage boom - The Financial Express
-- [Défense, énergie, matières premières] META_TITLE_SECTORS - Yahoo Finance
-- [Crypto] SOL price on Dec 26, 2026 at 8pm EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Une preuve assistée par l’IA pourrait résoudre un grand problème de mathématiques, mais personne ne la comprend encore - www.dukagjini.com
-- [Marchés mondiaux] US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish? - Livemint
-- [Banques centrales et taux] Une série de nouvelles données économiques publiées pourraient dominer le prix de l'or au cours de la dernière semaine de l'année - Laodong.vn
-- [Intelligence artificielle] Trump Won’t Veto Congress’s AI Chip Bill. Now China Is Warning of Economic “Chaos.” - Y
+- [Défense, énergie, matières premières] META_TITLE_SECTORS - Ya
