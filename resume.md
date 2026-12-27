@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Three Big Questions for the Cross-Year Week: Fed Minutes, China PMI, and Trump's Chip Bill Signing Deadline - BigGo Finance
 - [Anthropic] Here's the Price at Which Anthropic Stock Becomes a No-Brainer Buy for Me - Nasdaq
 - [Chine et Asie] Nvidia’s $115.8B Quarter Meets Export-Control Scrutiny - shattered.io
 - [Intelligence artificielle] Jalisco Chip Cluster Pushes Mexico Server Exports Past Cars - AI Weekly
@@ -458,5 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - Yahoo Finance
 - [Chine et Asie] China's Profit Growth Slows Sharply as AI Hardware Makers Double Earnings - Startup Fortune
 - [Résultats d'entreprises] NVIDIA Q1 FY2027: Revenue $81.6B Beat, Data Center +92%, but August 26 Guidance Test Will Prove Sustainability - TradingKey
-- [Petites valeurs en croissance] How Share Buybacks At XP (XP) Have Changed Its Investment Story - Simply Wall St
-- [Pays émergents] Stellantis Stock: Contrarian Value, Large Upside, Not For The Risk-Avers
+- [Petites valeurs en croissance] How Share Buybacks At XP (XP) 
