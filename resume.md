@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46519.1 EUR, jour 0.94 %, mois -15.69 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46779.09 EUR, jour 1.51 %, mois -15.22 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Year-End Nighttime Filings Flood In: Buybacks and Stake Increases Surge; ST Chenming Wins CNY 1.586 Billion Debt Forgiveness - BigGo Finance
 - [Anthropic] As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns - Yahoo Finance Singapore
 - [Anthropic] Barclays Sees Anthropic’s Quarterly Growth Slowing to About 14%: “We See 4Q as the Trough.” Time to Buy? - TIKR.com
 - [Intelligence artificielle] Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs - Tom's Hardware
@@ -454,5 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Dogecoin price on Dec 27, 2026 at 5am EST Crypto Prediction Market - Robinhood
 - [Banques centrales et taux] Cours de l’or aujourd’hui 3639 $ : quatre séances restantes dans une année en baisse - FinanceFeeds
 - [Intelligence artificielle] Trump agrees to sign strict bill against AI chip smuggling to China despite Beijing’s threats - UkrMedia News
-- [Crypto] COIN Stock To Face First Trading Test Since Christmas Exploit — Investigator Says Funds Linked To Attack Frozen On Bybit - Yahoo Finance
-- [Résultats d'entreprises] What Archer Daniels Mid
+- [Crypto] COIN Stock To Face First Tra

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T14:30:39.775031+00:00",
+ "mis_a_jour": "2026-12-27T14:40:40.173265+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46519.1,
+   "prix": 46779.09,
    "devise": "EUR",
-   "jour_pct": 0.94,
-   "mois_pct": -15.69,
-   "volume": 41.79428803,
+   "jour_pct": 1.51,
+   "mois_pct": -15.22,
+   "volume": 42.12282581,
    "volume_relatif": 0.26,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Year-End Nighttime Filings Flood In: Buybacks and Stake Increases Surge; ST Chenming Wins CNY 1.586 Billion Debt Forgiveness - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50OFpfUWpneURrXy1aNjFfa0Q2RHVET1ZmczFUY3F6akd5NTUyTGh1NVlHWEdTWnB4UDhKWVVOdGRkQVB5MjlOR3E3OUVQQlE3LWc2WlpBeEJobGRheWlVQlJXWGYzRnpLUGxpbjIxajFXck52ZWc?oc=5",
+   "date": "Sun, 27 Dec 2026 12:35:00 GMT",
+   "vu_le": "2026-12-27T14:40:40.173265+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns - Yahoo Finance Singapore",
    "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmUtZkJsMzhUaVpPTVdKT1FXU0NGOVhuRVd4U2NFRUhBU0w1STEzQ1BQd3dkMVJWTnppNEt6d0x6TlJOdmZmTmRZR2MtMlZFMm1ZSVBoM0tWQ1JzbkZsd2tvQ0h6dVZqMGVkMzVxOUM1TnBzRE13WFY4a1BhNE83SkRZUUJrc3V5c0E?oc=5",
@@ -6417,13 +6424,6 @@
    "titre": "19% of Anthropic’s Float Is Sold Short, Six Times SpaceX’s - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRkdmQTNyN09SOXZ1TG9hT1FOM3E2S2VvMEhFZy15Z3c5bFdHR3VlZ1gyT3JRSVdhYzRHQlJoei01dTZFbm5lb1pBdnNiLU5RRU9weHZEa2lEQS13T2Z4clFqQ3BYUDBuWGp5dEMwQ2JvcEt0a3pfOWRCWVNoQVptQldZbWdLdHhFN3QyMjIwcXJ6bFVtbWVvR1FsUklRaFNtc09lRzYyLXlqbTBsUkpmRXRFOXRDUl9iS0syR25FS01FNjRfZEdjZEhGZ3hiQQ?oc=5",
    "date": "Sat, 26 Dec 2026 15:23:00 GMT",
-   "vu_le": "2026-12-26T21:50:40.014508+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Manifold’s ‘Bitcoin Below $25K in 2026?’ Market Sits at 1% With Five Days Left - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWEtzVlhtaEx1M3d5U0daNnpDMEI5T0ZGRndtUzdXWS1Mcm1nZ3ozMGNSTTZRc3E0SGZKTjMtbHFQcDZuT3M2clFQMHlPakhFQ2ZDaWxtV3BNZTZyVGZvajZjcU0zRmIzSnFSU0lXMU9uRXlsUEpQbTRlOVlYWE5IbGFqa1JrNDJwc1R5Tw?oc=5",
-   "date": "Sat, 26 Dec 2026 15:23:42 GMT",
    "vu_le": "2026-12-26T21:50:40.014508+00:00"
   }
  ],
