@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T00:20:45.085482+00:00",
+ "mis_a_jour": "2026-12-27T00:30:40.270447+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46167.39,
+   "prix": 46155.96,
    "devise": "EUR",
-   "jour_pct": 0.18,
-   "mois_pct": -16.33,
-   "volume": 0.10093354,
+   "jour_pct": 0.16,
+   "mois_pct": -16.35,
+   "volume": 0.15165249,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Is Wall Street too bullish for 2027? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1VOTEx3bHhjTWdFWWtSWTRrX05iWnRwVlNVWDRpYk95djQ2ZmFZM1ViRFZpUzBiZkJRQ01EMThlNzJjV1dLeW1GLWRFR3dMTDVObEl4RllvZ3JiSXR0V0JpYzZybEVUSnNhQzRKNWtHTU1tTnpWZmc4cm5uS1k1UjVVcXBiRGZaNXRHdWRHYWppZzJCMVZ4bw?oc=5",
+   "date": "Sat, 26 Dec 2026 16:21:21 GMT",
+   "vu_le": "2026-12-27T00:30:40.270447+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Can AI topple live-action? China leads as microdramas captivate global audiences - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVUd5ZXY1WjNyRld2ZXJYSHNiMkdkX3YtSWdJZWlnOU85V3E1ektxckRMUnJWTURHYjlWYTJRU2RzSVlaU0FUaWN2LWM3WEU4Vjl4dFpDLUxSNHRKRlNkd3RPYTQ0aklTTmNNREpOU3NrY01fdEhCTGhuM3RVcldzcDdiNVhFVzdBa2swN0pQRl9ScFNDcnN5emVhNWh1bmRha1JtQTdnalZKSVJTaDBtQkVlOXpuajRmV3paRXpLbVlBNGJRZFQzUktOOGNiQ1dudmgyR2hERHXSAdgBQVVfeXFMT1VHeWV2NVozckZXdmVyWEhzYjJHZF92LUlnSWVpZzlPOVdxNXpLcXJETFJyVk1ER2I5VmEyUVNkc0lZWlNBVGljdi1jN1hFOFY5eHRaQy1MUjR0SkZTZHd0T2E0NGpJU05jTURKTlNza2NNX3RIQkxobjN0VXJXc3A3YjVYRVc3QWtrMDdKUEZfUnBTQ3JzeXplYTVodW5kYWtSbUE3Z2pWSklSU2gwbUJFZTl6bmo0Zld6WkV6S21ZQTRiUWRUM1JLTjhjYkNXbnZoMkdoRER1?oc=5",
+   "date": "Sat, 26 Dec 2026 22:00:10 GMT",
+   "vu_le": "2026-12-27T00:30:40.270447+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian Stocks 2027: What Goldman Sachs is really betting on - AktienCheck.de",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2RPY3Q2dE5Rb1Q4Y1MwQ0ZjU3JwbDZuNWJCLWx4Z1RDMWZkLVVfZkJsenlDVURIZ1N4NjZUOTBZMHkxSUdhaW5RU2dxMkNqdUZORDNlcFAzcEdhWDNDZm5CV1BTMzNHcVlVVDN1RWhialBBTTBfdTFtWTMxNkZTUHRtTW1iR1Rx?oc=5",
+   "date": "Sat, 26 Dec 2026 17:04:22 GMT",
+   "vu_le": "2026-12-27T00:30:40.270447+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOUjA0SXZDT2llTVJ2RVVYVnhaTHJkeTVoNnJoSF9uZ3JmU3pscm1WVjZrcTZjZ0xuWl8tcnAwSVBIbXh5WHVWYlBlSjFHVExGUlhMOVo1MXZHWk8zdXNOb3FhU2d2N2otazdvcTRCMFpRcDNZWldmVWJ1ZmM1dWo4RVZCdmV1ZHdSeGRNb3V3ekpLdmJJWG12dWFLaUs4OHNlMDdRbFl5OWhwX1NJaDh5R3UzU1pucjVEN0tvb012ODg1SUFwM2dGc2RYVmMtNFpvcTg4VzlWV3dFaHNoeVVTaDd3QkVzVDZweEUyeTF5VVVKeHRhcUxjbzJNZ3V1MFdVWnIyeGROQ3FuZlFFUWlzQllDVQ?oc=5",
+   "date": "Sun, 27 Dec 2026 00:20:39 GMT",
+   "vu_le": "2026-12-27T00:30:40.270447+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 26, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaEFjeVNEWHMzZGxJV0x2eEF5NV9VbVRNemF1dkwtOEtURXpRSHNmaWpQNGZNVFcyQmpfUTF5c0dUa1pYWTNqZWUzbG9kTUFtRnlDRUtKV0gtTlo1RWhzb2U3WERsWC1XUjBXaFNJQS1WeGhqUjk4MHN3ckNXWEVfbXJlTTNGVVFGS1Z0bUp3T0Fha3NRYlN2VktvTHI5RGUwV0h1c2dDandzSTZxVG91bGoxM2w?oc=5",
+   "date": "Sat, 26 Dec 2026 18:02:45 GMT",
+   "vu_le": "2026-12-27T00:30:40.270447+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "[Chronique boursière 2026] Novembre, édition Corée | Le KOSPI passe sous les 5 000 points puis les reconquiert, et une option multipliée par 501… Un mois de novembre mouvementé - www.theconnectmoney.com",
    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HQlNaYmZZek80TGE3UzN4NmNBZTJvaG4xOWZINFFicFI0T19VQ3hReFlNenIyNnpmdFYyNklmZjhPLXNPQ01lMUN4eXhWRHlvcmpRQjBiTmMxQ1FLUXUxYQ?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZkpjU3hGd0hsQ01MT0FoQU9uZjd0eEU0by1fc1BENVdtZzkxOXdjWlRtNndQaGJnZ3gxbzdsdkpEaEhNVFBnT19BWVlCQy1qWjAwWG0xU2o2Z1VvdVJfRXJaZFhaUGlYd3JLRDFnaFUzR3ZzemFJS2xJOEFXNmc0TnVuR2prMzZrYml4eWN5azN4OVZLOTVvbkVPVDlGNkJPWWwwUmpzYVVRRk8yMWdGaU9lM2xQYy14NXlHU0hVVVNXVlNsTlF0eHBrNldFTlJYLU4tSEg0MXNDOV9UeTF4YUVMSl93M01OaXc2WDdacXZkYXNfUmE1QmNGRVVXOENXQnfSAYcCQVVfeXFMTlFkX3NtdXNOWjBFSVNDQV80Yl96RnRYcnNwQzI1dURWMmVKdXJYUmxXYzRUZGNkZFdLQ2ZRY2M3bHd3bHB5TS1uckhNaUFWZmpJZmgtd0V4WERTak0wYVB1M0UzTzBNelUwYlhqT1FicHo1a0lWYVRTejI1VFB6RF9LSm91bW5sVzNMVFFhSmwyOElnc01PaG91ODBQbWMyZHk0ODMxVkhqR1pQLWN0Q2ZMTU5RSXN1MTBFY1dhU2ZYbE81SGJzdFFJanM5MXYwNmZDakJxMWg0bzJRUGtCZ2dkRU9xNUdGWXJxQXB5YjFPT01YeG1PM1RWYlpjd0VqbG5YUnBQOE0?oc=5",
    "date": "Sat, 26 Dec 2026 04:18:42 GMT",
    "vu_le": "2026-12-26T09:40:37.809095+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto in Your Employer Retirement Plan? Ask These Questions First - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2VSd2RpdWZoUUhoMWpVNGtVdlVNR2NQT1M0S2E2eDhUUlg3ak1fSXNBSnFWZ0xnMngyOXNfbjNvWmZSdUdFWXhqdHMtWFBBVmhvNnBRMGVsUXItbUZyVkQzZzJVUFBJY1FUbEtvNnpmbllIYU9oeFR5SjJSX3lBakliZ1haZXF1d2c?oc=5",
-   "date": "Sat, 26 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-26T09:40:37.809095+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Where Will Anthropic Stock Be in 5 Years? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONWtaUmZhVDRFY1hsb0w5RFJneG9yblVfeEc3dWNoUnRVY3YzRUticUJxb0pfSEdJelY1bTVCdlFDSEI2OXdNZVpfS2RBX21oYUdadmhpb01yT3FfbDNvcjZFTWhhV1l6TW5vMDdBLVJ4YXJGblY3UWFPZG9BVGJETnYySmlkXzZGQXRz?oc=5",
-   "date": "Sat, 26 Dec 2026 09:19:01 GMT",
-   "vu_le": "2026-12-26T09:30:40.137567+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "E.T. et King Kong occuperont les après-midi de vacances sur France 2 - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR0RSTGpFcXk5NVg0OTBqOHFzZWFLWmdnWmFyV1EwN1phcWdJMVZkLU52RXhkd2pxQ3NodklFTEUxOFRNcWdLd3FlWXFTYXk2XzhtOGh2dHBvMTZtbVhQNldBdEQ3VnRuS2RqTWxxRlE1NTJYbnhsTHJLRFpMNHNTMi12R2hyVE4zTDVzbE1JY3hpMWZRNHhVdVk4SGRsTTZqSnN6cWIydDgzWWphRGc?oc=5",
-   "date": "Sat, 26 Dec 2026 09:26:57 GMT",
-   "vu_le": "2026-12-26T09:30:40.137567+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Fervo Energy (FRVO) Stock Looks Overvalued On Its 81% Monthly Run - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMkdDUGNETXBFY3RYMmgwZFlRc24zS1h1VFFXVm5TZ25ZajR6Qnh2WUxiSW1qUkJ2c0NMclR4NUxGRVlZaDI0am4xejB4MThWZ25BN21NVDVTMXkzN0JKZDJ6Mmt6U2NqNks3R3d1S3dWTDl2MGNXYng5YlZRdnhVOFFNZTMwdGYxckFRclNReWNsa2hIOUtpLWwxdk1RY0JIVzlQQy1tLVFVZnhtSmo3cDhSd1p4MkdURUJjRWVqR09MWjdVTm1rLWxhbETSAdIBQVVfeXFMTk42dW1feWp1di1QcTFmWF80YkpXMksyeTk1YnY4Nng5Sk5xc3EtRGlPVmhjU2U1QU9BMEZhY2FLOGV5WkFIX2JUOVFvTW1PdXp1Q2NyZXZXRmxpeHVNbnRXd19PUlRwT3RFMHppZzVHem02MTFBN3gxTXE4Y0JFdjhxLTRjMDl6WHJPTzloRmZZU3BCbVdyRVJmR1k0LWF1TEFCRjFsU3VPRDdhVFRhRVd5TlBjWUlKNkswdWMxdjdBSG5lZjhsR1ota00zeWRhZWR3?oc=5",
-   "date": "Sat, 26 Dec 2026 09:09:57 GMT",
-   "vu_le": "2026-12-26T09:30:40.137567+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Fabrinet (FN) Stock Still Looks Below Fair Value On Its 194% Run - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdWNnMHZFZnJNeDRfOTlHMmFGdnNsZ1lISmp2NWQ5dlZUQlJmT3dTVklrSXdmQl9kcWp0VnVUTUpTc19KQThiN0VyVG1vMkpLckRVWDJjUTlaT2dTdXJ5RDFaR0dEMkVWd0ZUVWVPSzlKcXZINW5ESWVQZXRGdF92R3hKcWZlcmtfblMzRzdZY3NsdGdZR3VObXpEYzQ1TmQybHQ4UFJtR2hiR25SNWUxLTU4RVpxU1Ftbnlr0gHAAUFVX3lxTE45aXdUWUtRdU16aU9WS1o2ZnlsR21lVUVMdEE1eERqcGZ3bW50ZEw1NmFERldManhkYnl1ZHJUMmlMVnVobHlncG5reWs2M1U1N0ZPVW51Ulh5aGZNWXJRSWx3R2JySU84U2tld25mSFhQSWpMZTRaeTh2d19rRHhNVEJlU19Rc09LSkhlSjgza1JKeFZld1ByTjd6aWYxVWhMTHFZeU5oVTdqSUFReU1Ka09PMWFJaGUwZnBidy0xeA?oc=5",
-   "date": "Sat, 26 Dec 2026 09:09:43 GMT",
-   "vu_le": "2026-12-26T09:30:40.137567+00:00"
   }
  ],
  "erreurs": []

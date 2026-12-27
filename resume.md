@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46167.39 EUR, jour 0.18 %, mois -16.33 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46155.96 EUR, jour 0.16 %, mois -16.35 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Is Wall Street too bullish for 2027? - Yahoo Finance
+- [Chine et Asie] Can AI topple live-action? China leads as microdramas captivate global audiences - South China Morning Post
+- [Chine et Asie] Asian Stocks 2027: What Goldman Sachs is really betting on - AktienCheck.de
+- [Intelligence artificielle] Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Globe and Mail
+- [Crypto] Dogecoin price on Dec 26, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] [Chronique boursière 2026] Novembre, édition Corée | Le KOSPI passe sous les 5 000 points puis les reconquiert, et une option multipliée par 501… Un mois de novembre mouvementé - www.theconnectmoney.com
 - [Banques centrales et taux] Taux de change du dollar américain aujourd'hui (27 décembre) : Le dollar américain conserve sa vigueur à l'approche de 2027. - Vietnam.vn
 - [Intelligence artificielle] Former NSA hacker talks Trump’s AI chip export bill, security risks - Fox News
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Top Defense Stocks To Research - December 26th - MarketBeat
 - [Défense, énergie, matières premières] Columbia Small Cap Growth Fund Q3 2026 Commentary (CSGYX) - Seeking Alpha
 - [Crypto] XRP price at Dec 26, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic (ANT) Surpasses Meta (NASDAQ: META) In Market Value Despite Earning A Fraction Of Its Revenue - www.foreignpolicyjournal.com
-- [Marchés mondiaux] Is This the Most Undervalued Stock Heading Into 2027? - 24/7 Wall St.
-- [Résultats d'entreprises] Does First GAAP Profit Change The Bull Case For Unity Software (U)? - Yahoo Finance
-- [Pays émergents] Fidelity Emerging Markets Fund Q3 2026 Commentary (FEMKX) - Seeking Alpha
-- [Défense, énergie, matières premières] Top 19 PSU Stocks In India To Buy In December 2026 - Samco
