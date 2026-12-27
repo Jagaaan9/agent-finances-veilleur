@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T19:00:41.779717+00:00",
+ "mis_a_jour": "2026-12-27T19:10:40.417902+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46878.31,
+   "prix": 46845.98,
    "devise": "EUR",
-   "jour_pct": 1.72,
-   "mois_pct": -15.04,
-   "volume": 68.00419892,
+   "jour_pct": 1.65,
+   "mois_pct": -15.1,
+   "volume": 68.01727525,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,41 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Is Anthropic Stock a Buy Before 2027? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVUIxMzRjOW8yY1AyWWViZFFvdWpJUC04LTFXY3gwdFI5U1BUWUczUnZIaXRXLTgtanpVRndrdkFjYnFyemtRVDRwVTQ1QVJ6aS04TXk3M2RXV0k2VGlmSDRlSThfazZ4Y2JQMXQxcXRzVXBVMXozTFBSYm5PV3hNT2JxWnJ5UQ?oc=5",
+   "date": "Sun, 27 Dec 2026 19:07:02 GMT",
+   "vu_le": "2026-12-27T19:10:40.417902+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Nvidia Or Anthropic? Own Both, But Not Equally - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUDlMYWtLUGtYWVFaQmZiZGxzd2FQbl9hT3p5b0VJU2llcXFGQWREY09iaUJpRlJqN1I1bVZyWndHN3NRd3pIbW9kdzlrLUgzbVF5RzU2VDBZN2I4aW5fdFBsUHM1R2JJWHdYYkl1OUpvNmllRV91Y1h2WWFjbDM5SXlKZUVEdjFjZG1IS2IySVJfRWgyVWhPSVFn?oc=5",
+   "date": "Sun, 27 Dec 2026 18:50:05 GMT",
+   "vu_le": "2026-12-27T19:10:40.417902+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Four Blind Spots for Investors in Indian Stocks in 2027 - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRFAwVHdWclhlN2dNaWhtUnoxTnZtNFhsVGFRZHdlMXNoc1g5VkljR05BUjlNNHltQkpGcGl2dFU2S1RrdjIyT1VpQzNZZmJxLXFUUXdyYjkwblZUTWRZMXhZQldDYXlIT3R6TnhvOTVyZ1ZWZkR4YjUwRnhXMGgtVXlVVmk3UEVnRk83cFA2VlJCSHRLS0dXcDdLX0xJU3QtT1NBa0toWkhVT3NDR2c?oc=5",
+   "date": "Sun, 27 Dec 2026 19:00:27 GMT",
+   "vu_le": "2026-12-27T19:10:40.417902+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown - The Block",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa2diT0NrQ1BxWnpkZ25QYlNUcVc2YllLNk0wRVo3T3FJeGgtY3F0SmFUVVV2d2V2ZFhBRWp1WWJLUm5fVjFFRk5pUjRjZGtsa2RRM2VnQ0ZnNms0QnUzT2kybzR5aW9IWXppM3l1dVJ0UHVfU3lxMEpoZnZlajA4bGtOWUoxT0xCcC1VdkkyWE1GSkI2cUxMUGhpN0hNTFVUdUNidTJZZlJxUWI1SWJYX0dOTTVRTUFhRjJlNlVWSXZpUEV2UncyVm80eFpJbkNNUHVwMUVn?oc=5",
+   "date": "Sun, 27 Dec 2026 18:59:19 GMT",
+   "vu_le": "2026-12-27T19:10:40.417902+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 27, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTHJVbUQwUHI5N2w5YWJXQzY5YnlMcmJYdHhSQTQ5RkxSeE9BdEltV21UY0xZdUticnBoOHNwbVZEU2szR2Y1TXpUeHdmWDQ3UkFWM2I2TGM0YTVxaE9KUVEtcGNoeFQ2Y0NyNjNRdFdPYlNLcFR6ZVpnRkJJdktrV2VwM3ZCazF3RG4yQmFXOUZibk5tQzNSOGNOZzBZNDdMYy1lbll5LTFEWHY4Z1E?oc=5",
+   "date": "Sun, 27 Dec 2026 19:04:23 GMT",
+   "vu_le": "2026-12-27T19:10:40.417902+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "New York City eyes $7.5 billion tax windfall as Anthropic IPO brings in $60 million in a single day | Hindustan Times - Hindustan Times",
    "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUzIzNjhyQ3YyOUlnTFdZckloREpkRF9hZUFpZUphN0hjbzZlZE5JTHNMNkJ0N29CZlBSeVhVYk1id1JwNU1sOWY2aVVWTXM2cTI4X0MxNUEySXVJa3JnM05GMlRTQlBrMV9aX1laUFZzRU4xSXM0b2ljS1dXRmVOd2c1NTZPU3YtbFVYNG9pMEcwSU1hVVRwY2N2LWpvQWtvenpZZVBHcnJpRzdzU0F5M1BWc212YWptUEdLWnFURlhaa045cjBVaEVTSEl4YXN5T1lPcEV4eVRhWkhsQ09HZzVPR3dHSnhrQm9oVTVESGZFTTFvbWdiZjV5X2fSAYICQVVfeXFMTVVWY1hqT0RsZEpFc1J5TGVqLTdtcHBRdC1YVDk2Nmp1NmJoTFozRld1SVlmSDBYR0ljdHRmV1lxVHh5MmhEWlI0RzZqT1E3VmREZjZEVEdjMmJUNnhGV3J0YnNfTlpTMUlIb1lSU0JvUjBQbk5TVl9jYktGX0ZnSXVlSFo5aHg5cmpqSmdtWDRqV2U0WlVFcEdhNjNCMlh2ZjJMT3FrMS1XYmdUZU1zVlBoaGVLeUsyYm91cUdDQlZESVBDTFFoSUFwalJ0VTRidy1TdUk0UVM0SUNFSXVFdTRvdEJsS05JU3EzZnA1NWpaZ25DcW5iYVg0RE96MzFEcDdR?oc=5",
    "date": "Sun, 27 Dec 2026 18:50:46 GMT",
@@ -6389,41 +6424,6 @@
    "titre": "Can Anthropic Shares Surge Further After Topping $150? A Breakdown of 2027 Valuation and Key Growth Drivers - TradingKey",
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZklScFJsai1Vejh1SzBxOE1sQmNVZ2lwdEFGZUEwZ2JnSW03MEt3MmNzMHpEZ0FUdW81bG9YTjhzVlJtNk5uN1l5dV9DWEVObjNoa211NW1maTdKaFdkM3I4Ymw2Y1U0NDFtVWhCcDk3WHdiN242bnctWkpwbHY3SlJCcUF6MmZNUUZyWUtmcXYtTllJN01qdEtaV1BfNVRZVGdYVlRkUl80cGpldncyQlJNZjVuTjA4SGxJNWZjeFVreUZ4eWRVWU5rOWxPVjF6NUkw?oc=5",
    "date": "Sun, 27 Dec 2026 04:05:47 GMT",
-   "vu_le": "2026-12-27T04:10:39.884006+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Nifty's 25,000 battle: Why the last week of 2026 could be crucial for stock market bulls - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMjgtZnZNX0pUSVN2aExHeTFHOWlOT2h6NFViV2hjYUNUaVJUcjdxdTd1dDdzQ3puUGVEVUJxMkNvdXNTMUFialg3ZUVKMzdkb0Z5YTVPWVlEeEpnVFJuN3M1eThkNlBlS2xXVGVHMkhweFlwQVVtclRsb0dhN3RfdDBISkdObVZMM2VtZDJQM2hxTHgzOWt1YV9zQzJWcXA3RVhENnh1RHYzRXEzRXhhbGlINEJxdzdOLVRyd3djal85cnBXMHl6aUpFeVlXWXNoMXJXZHJhNHN6N0JUVUlLLTI3SXdaVHZNb1lrWWtaR3fSAfYBQVVfeXFMUFREa0MwT3pRSHQ2M20tVXlFVW1Qdm4yRmxoWEcwTmVOSk9SZEMxNDJoeXNLaDNRVExXenZfaTd3Yzd2Z1BteFBzUDFrdlNPam53YXZGYko0dEp6Y0hib0ZFdWFhZDFHaGduOV9sWERQd2swdXdnNUNyWGZrYU14dEVYcEFDcWFPRUo2X2xuVTdMd2lGQllzSzJFTXBEakFadnMwbGF0RGFUcW5EQktwdUZmcHJwVXZJaWRfcC1KR3V1cWwzc3hNam1xUlRpaVM4VkhRemhzMm5xU2ZIMUlWSDJCTHlTSGx3X2pDTGtsWURVeHBYRVN3?oc=5",
-   "date": "Sun, 27 Dec 2026 04:05:11 GMT",
-   "vu_le": "2026-12-27T04:10:39.884006+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India's MSMEs face Rs 29.2 lakh crore credit gap despite growing digital and technological capabilities: SID.. - cfo.economictimes.indiatimes.com",
-   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOZDdmVTVVQ1hQR0M1bE1QenRuZkpVOUhlaEtSZTVQV2Y2VjVyS2s5a1pOb2hFbzFyNGJwYU5ZNXY5VE9WRFotZU5IdHh3TDlTWm0zRXpCQTZ4bTRRZ28tcDdhZm9Dc2RfWGRtbHRyN2F2SWtLYjdzSkVxOXBLdjJKVk45NE5RR0ZfRXItdTNFb0lTOFVMZm1ETTVXbkI1MGluZkRvb2lPSy1FNVU4MzJFeHY1VUYwY29SMEtkbko1MGNxcXFseEFSUEFyUnpjX3R0dFVBY19CNGx3SUE4S2I1eFc4WS1QdjRUR1Y3U1JNaXJjUXR5cVRHQlNzR1dOcVRzRDFVRmxzVVhMcnVKN1ZZYlNR0gGXAkFVX3lxTFBqVjJEOFhoMEZwVTJsNU9PcDNDWFhFUFh1eFZJZVUyVl9EeWVSUGZudXkzcjRTalE4XzgtVjNkdWNOS3FLUV8yUEVwd1VLSFNQZWRGSlA4Q1Rubk5rUDVXUWdlTm11Uzl2UUtkMzI4WnZySncwdnBmUF9XaG1HUHJ0eWxOSmM1WmtiVHVCX3hkUVRKdUdOcURtc2poRWIteElNbWxoOWVoWmJiRUwyY09xeE9WbDA2WUs5TkUzcWhGS2lQQjRIZXRZWUZjdmxWY3Y2MlB3RzVQcnB5NTk4dDVWUmdSYkF0NTlGdnUxOGtNaEJneVdRWkRYbVJpMTB3UGpYeVlCclVlN01IZktFUzNldFFFcXJCMA?oc=5",
-   "date": "Sat, 26 Dec 2026 04:47:56 GMT",
-   "vu_le": "2026-12-27T04:10:39.884006+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "DRDO conducts successful deep-dive trials of underwater autopilot vehicle HEAUV in Arabian Sea - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ3JYbDVRajNuWDI4UVVScGJXVk5BcUYyVUxOQnF0ZlF2MTVySXB1OUtUaUZfbXZxdnpaRkFMc2dUbmlkWTlWZ3FUQ2RYRXdzX0lEZmpuY3BST2VKT0gtdnVBa1BGTXkxX0g1RURKaXRZYmZNVjBBaEpkNmd5RTJ4VEpnbklLaFEwTVRyU2ZGejF0czR2OUVtSUx5QUpBa0twQTZqVlA4U2NiaVN2Rm1wVHhRMjY1UlRpbTlBNVlRcVBaUy0zUWRaTmtSd0dHMnc2a1FTZUM3eXFZbTlWM1ZFOC1USlYzREtmX3VNc2tiM0RHanRNU3fSAfYBQVVfeXFMUENyWGw1UWozblgyOFFVUnBiV1ZOQXFGMlVMTkJxdGZRdjE1cklwdTlLVGlGX212cXZ6WkZBTHNnVG5pZFk5VmdxVENkWEV3c19JRGZqbmNwUk9lSk9ILXZ1QWtQRk15MV9INUVESml0WWJmTVYwQWhKZDZneUUyeFRKZ25JS2hRME1UclNmRnoxdHM0djlFbUlMeUFKQWtLcEE2alZQOFNjYmlTdkZtcFR4UTI2NVJUaW05QTVZUXFQWlMtM1FkWk5rUndHRzJ3NmtRU2VDN3lxWW05VjNWRTgtVEpWM0RLZl91TXNrYjNER2p0TVN3?oc=5",
-   "date": "Sat, 26 Dec 2026 04:47:00 GMT",
-   "vu_le": "2026-12-27T04:10:39.884006+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 27, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX05wbTlWZFRPaFBDcm5KajdXRlQtbWY3WFZNSUZYaTVqc08wRXlTZVktNDhWaVhpLVNCWGlEU1IxZ0R5UVJRb09pZElSSmxiaXV6NFpYOGpiS0UtSW5MVlRpRlhJWmstRUhvbG12UzJUVF85REIyeHlnV3NkQ1BZYUhOTDQtUmZGa3dQQzdmWEhMS21vNVZ1Qjd5bTdPaVR3N0NoTC1uVFdMcW1pSE1J?oc=5",
-   "date": "Sun, 27 Dec 2026 04:02:59 GMT",
-   "vu_le": "2026-12-27T04:10:39.884006+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 26, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHk2aHc4dFJYdzYwMlBSQVNpN3RmUHRZN29wQ0o3VkVmak12U3NaNFJ2c1pUWEN5OHNtVC1zX2RmNGxaaFRmVUZNLVJ1YWl6MUc0N2hKNDVCbXpMUUNEVUFpZVJwQ0k2S2puMEk4eVVUcnk1blpzcFZGNDNvTzZYS3ZFMUUtRDdlSl9aR0dmVU5HSnppUHpSRlcwdk5fdW5UVDE2U2hucHRZM016LVJz?oc=5",
-   "date": "Sun, 27 Dec 2026 03:04:46 GMT",
    "vu_le": "2026-12-27T04:10:39.884006+00:00"
   }
  ],

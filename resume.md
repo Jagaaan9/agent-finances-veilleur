@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46878.31 EUR, jour 1.72 %, mois -15.04 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46845.98 EUR, jour 1.65 %, mois -15.1 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Is Anthropic Stock a Buy Before 2027? - The Motley Fool
+- [Anthropic] Nvidia Or Anthropic? Own Both, But Not Equally - Yahoo Finance
+- [Pays émergents] Four Blind Spots for Investors in Indian Stocks in 2027 - Bloomberg.com
+- [Crypto] Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown - The Block
+- [Crypto] SOL price on Dec 27, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] New York City eyes $7.5 billion tax windfall as Anthropic IPO brings in $60 million in a single day | Hindustan Times - Hindustan Times
 - [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - The Globe and Mail
 - [Bourse de Paris et Europe] Les grandes dates du BHV, des débuts à la fermeture définitive - Bourse Direct
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Nvidia vs. Anthropic: A $10,000 Investment in This Stock Will Be Worth More by Year-End 2027 - The Globe and Mail
 - [Résultats d'entreprises] “Compete Each Other Into the Stone Age”: Josh Brown’s Warning for Cybersecurity Stocks - The Globe and Mail
 - [Petites valeurs en croissance] Canadian Pacific Kansas City Stock And 2 Trade Corridor Plays To Watch - Simply Wall St
-- [Pays émergents] Vanguard Emerging Markets Select Stock Fund's Delta Electronics Inc(TPE:2308) Holding History - GuruFocus
-- [Crypto] Grayscale Bitcoin ETFs closed over 2% above NAV on Christmas Eve, but timing could explain most of it - PrimeXBT
-- [Crypto] Bitcoin Miners Collected 912 BTC in Fees by Mid-November, vs 1,720 in All of 2025 - PrimeXBT
-- [Marchés mondiaux] Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row? - MarketWatch
-- [Marchés mondiaux] Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies. - The Globe and Mail
