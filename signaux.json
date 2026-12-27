@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T09:30:39.267821+00:00",
+ "mis_a_jour": "2026-12-27T09:40:41.271416+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46556.03,
+   "prix": 46520.54,
    "devise": "EUR",
-   "jour_pct": 1.02,
-   "mois_pct": -15.63,
-   "volume": 15.14757867,
-   "volume_relatif": 0.09,
+   "jour_pct": 0.95,
+   "mois_pct": -15.69,
+   "volume": 15.37554242,
+   "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Big Tech Hires Persuasion Experts to Overcome Resident Opposition to Data Centers - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXJqbldmR0laUWdSZkhraHVPV0doV3pLMWtxZlNQbGlTNHJGYnhDc05MR2xtVXdidnI2VGx0NzdfSnN6SG9IQ2JPbjRtTS00UTlYUHRRbWZZbGhTRGFwcHRSMmtZQ2MxcnNTRVJyb3ZBUHpVUXhHSk8yQy02WDNWakJyMVlWaTFh?oc=5",
+   "date": "Sun, 27 Dec 2026 05:34:45 GMT",
+   "vu_le": "2026-12-27T09:40:41.271416+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "The Indian stock market’s 2027 performance will depend on these 5 factors - The Indian Express",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUl4RFNnaTkxZi1BdU5VR21wTzkzeWRwWXJwYWhid1gzQWFsTlBiMGF2MXNQYXdaTHBfTjQ3UkRycWdVMk8wSFBOMTRuZWxzOTBreVV5STFOdzltRjYtV1gxQlBuY2UxTERWU2IwdmpzelhLbzlDekRndUk5QWowTXZkQ25yVmVqd3lIMTJNcTFEa2htblpGZm1sSkllYTZyY3VaTkF1M3hwQ09JU0R6VzNiRU1TRnVmb0ZxMtIBwwFBVV95cUxPbGRiZ2NOcUtmeldrSmE3MEJLUzNFWGYxazI1MldUdnlRZFlER3VCaDd5LTR6RzNOeFNZSlRwbGVodTRRcEhyNGt3VHNjd1U2ZF9ESnNQSE4yb1N6ek10ZzFPVUVzRDI1cF9US3Y1UjhlTk9zSnN1dXFDdVpfQ0dvZG1XWHRZWnV6LVE4ZkNPSlpDdUY4S21BRElZR2RVaDEzZGhpY1l3czgzUmdIZTlpMWtwMkRIS05xaGl5VTByQUkxc3c?oc=5",
+   "date": "Sun, 27 Dec 2026 09:30:53 GMT",
+   "vu_le": "2026-12-27T09:40:41.271416+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNX1pfdDZTc0hfX2lXVF9ncFctWHk2Nnk0ZFZ4Sk1ZRENxTmNZLUFnM2JmYnd5a3czQm5JLUhoM3BPWlJaaWFqdmhzOXlOb0JUWE9GQTVmQnhZNmItMlFJNHctV3dqMXZtN21rWmg4dkZZS2xLQ0hiejc4V2syeHpvQ2U1LWlScjVUVXFQd2ZZcWFSSktYV0ZPcjZaWDY3VEs2ekZsTHVmNHlfVDhRbHBnZnY0bmswLTZfdEs2NTgzME9VMHdpc2lnY2pQTTYzcVVHZkVsaWNsRGJMbEFyUDZmUENmdGg3VVM3WWZfN3g3QVBOd2U2RzNKeGVOb09reEVsMmctZ1FVMWdYWGUyWDVv?oc=5",
+   "date": "Sun, 27 Dec 2026 04:43:00 GMT",
+   "vu_le": "2026-12-27T09:40:41.271416+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdFBWZ1RaVnhOeTdEYXVremNXa3loSjlfT3lDd2VNMkZrLUg5YTAwVDRJLWJNeDJlbUFYZHRESUY0MVE4VVdILW9aRjBIUTgxQ3lZOXVOMFBjdDY5eGJ6SkNVNlZFVi1TWWtUTElkcmk0LTJRX3A0ZGphdkVDUkQwSUlaa0RXVTJZclJJZTZURTRwZjNnV2I0dFJ4aU80bzRMSHFHMS1Ba1A?oc=5",
+   "date": "Sat, 26 Dec 2026 18:46:04 GMT",
+   "vu_le": "2026-12-27T09:40:41.271416+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT0REX1AyNWNPUDlCUzJYNU5TTm1wZ1VWWTIxaWpNeVB6R1NTWUF3WUNaTExXek9TeTVvZDBySVpMejBscXZPQTEwa1dNb3ZhYXBoT1QtVTJXendvRTZrY0o4aTc1NnY5d04tWXZQNXpaLTR1V1lJN0tHeEFKdUdQNA?oc=5",
+   "date": "Sun, 27 Dec 2026 08:33:10 GMT",
+   "vu_le": "2026-12-27T09:40:41.271416+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "KTOS 13D / 13G Filings - Kratos Defense & Security Solutions, Inc. SEC 13D / 13G - StockTitan",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sM01ua1dBZmVWdDNPS29POEpMV2NjeWFadWlnWjRhNFhwdmszbVhLZjZUekhGUHJJX0E3bktMQ2xRYjQ0ZHI0MGw0U3BYQVFRcEZ1dUh0U29IdVp3TC05S0VzTmFqRFE?oc=5",
+   "date": "Sat, 26 Dec 2026 17:22:57 GMT",
+   "vu_le": "2026-12-27T09:40:41.271416+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Bear Market Lasts 425 Days, Longest on Record - bloomingbit",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GMGduSjR1dVlIZFBRY1E0WW1oMGQ5ZEVnQmUzUUdNQmYydDNQOFJEc0hzeXE4X3drZXNNWTF0Mmw3Z05XR0pXWjZEaWRTeTRjTlhiTQ?oc=5",
+   "date": "Sun, 27 Dec 2026 09:36:25 GMT",
+   "vu_le": "2026-12-27T09:40:41.271416+00:00"
+  },
+  {
    "sujet": "Résultats d'entreprises",
    "titre": "AMD Beat on Revenue, Profit, and Guidance — So Why Did the Stock Drop 7%? - TradingKey",
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOWgycWIzMXpJOU1OaWNtTm1HRll3eGFEcllxZ0htNzgyRVFyWWJ3VHl1NGJSQnBqbUd6RU1tcXVwVVNtM0pEUWhxcmwxa3k0NF9qU1N2dnJIY0NsV2I0ZWZoTzlWamNLVHJxdjhNeEVkYmMwUEl5dUlLRVU3eHI0MDB6Y1NBLXMtRGctcDhzV3NuQ3FFa1dFbTFJNXVJemsxU2FSaDhZQXRWNVpMS3pLWVV2WGVLVTRkT0E?oc=5",
@@ -6375,55 +6424,6 @@
    "titre": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOX3pxTlRVRWlvVDhadkJBeHRzSnp2eXYwTVQzalRnaEVSdGR6TW12dlhuLUlYNGhwVnhLdTdZNmVMMlVRVVVJNDd2Q0t5TGhkcnZERkRtRTRsRVZCRDRtRGlIVVBBRndwRk9CZFA2b1Z5LVJXV1oyRjJndkpVOGdJN2h6d2tKNnE4bGhXUUVISHFrLWdDSHA4WmpUeUs1clRDWkNEMU13RzFyVHU4TGs3cHU1ZUZMTzhjVFZYLXQ3SjRiZTllWjB4TUZiQ05VbG1SdTF3eGdySFIySHFaY0o3ZHBVeFdxV1lNZElOVjdPb1o3VHNCZXA3NVA2LV9YQThEblZldEx3?oc=5",
    "date": "Fri, 25 Dec 2026 16:50:37 GMT",
-   "vu_le": "2026-12-26T16:20:40.064245+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Did the Santa Rally Come Early? The S&P 500 Is Up 6.6% Since Dec. 15. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUXpzNzRLTVNpNTdoNzN1RHpLa0ZuSmxCZnpWVDlvV2hVcklaX3MzdnFQYUpDSEtGdFNCTGs2bHRhLTN6VzZpeG5rTmc1SkNGMFduRVhmVTU3aWJSV0V2MTJ6OTNMeFZfUXRiN3dZLUhPaDJVYVFUYUNKZkZCdDlQbWExTTk2WllnSld2V25FVnFMM3dqQ3c?oc=5",
-   "date": "Fri, 25 Dec 2026 17:20:02 GMT",
-   "vu_le": "2026-12-26T16:20:40.064245+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "TP ICAP Midcap à l'achat sur Stef malgré une consommation en berne - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOSml2VWhmVzFCX0ttT3EtbW5fQWdEY29CUWtDV2JkaU5GSVFlWG1SNG12YlFibTk3cVR3U2Q0VnhWWVJlczFZNHp2QmlaWkpDUDlyT1VxUTRScmZSUzdwemMzOEFTN2pNc1d1ZzBWNnN6U0Z0UXBKVE9qSWN2aHJveXNhVkRVNWpiOFowRG5OMlZzVFF6RlRQMWJESy0xNUlDZGlGa2ZHWXBmaFJGT0twQ0pvS1pKWG1XWlZOUWpZemxONlRlZHdpdW56RUtSbjdBdzNMelhHcUo3b2hUYUplYmtqdG9LVnQ1aTNERFpDbGNVVEZidHBKM2lOZEdWOEEzVkszbk1sc3hHeHN5VldGNGdfQnlTeXhUY3lSdzB3RDhITjBjN05LM25HSHBGN2NaQmhNcW5GLV9sS1B3RXNIaDBQdFp4Ukk?oc=5",
-   "date": "Sat, 26 Dec 2026 13:05:00 GMT",
-   "vu_le": "2026-12-26T16:20:40.064245+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Best Hong Kong Stock Brokers 2026: Webull, IBKR - Longbridge",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3h3V0Vrb2lGaDl5YkR0cm5TU1lERVgwTkw3V3J0anRoREdadF80RUs3T2JXclJ0SXhETHZDcU5Nd0pwbE9teUVmTXg0dFdvdWF4SzlGQmNRNWZ5WXhFY2ZubllpS3dINktxdE5KRGZocEdYYTZZSlZHVDdBcjFvSVhlVjEzUkxMVmxfY0dyZDVRNEVMN0RXMXFjblVBbE5HOUY0ZXlVTXZMd2VvS2c?oc=5",
-   "date": "Fri, 25 Dec 2026 22:24:39 GMT",
-   "vu_le": "2026-12-26T16:20:40.064245+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "King Charles' Christmas speech calls for compassion in an age of rapid tech advances, World News - AsiaOne.com",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNXUwbjZOYWdzeXU5MzZEQ1RRcHNrWGpDYVRQaTdGWnQ4cGczUURvRXpkdVhLMjczSV9kWW9RWjFMZVVoR0lUaTR2Q05sSkZSNzk2ci1sMFRrUXh3SGt2djE0d3Z2ZjcyLS1VVGNlcWZuTnMwMVB1WE5qU1lGbWN3RDBzZmZjaW9JNUtJSEsxT0FsQ3FGdWJMM2U2LTBIMWFacFE?oc=5",
-   "date": "Sat, 26 Dec 2026 02:40:10 GMT",
-   "vu_le": "2026-12-26T16:20:40.064245+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVnJXaDI4aTBmb2FOTHhNcEREdVRZTDRvN2FDQlF2eEV1V1kxQTBrb3htSTJCclpDQXNnTG9hUkJzMWhXRmw1Rm1lZ2k4cThIcVBiaHR0RnB0UDZ0Q1d4M1ZoRlh0cVdmOVJ2UmZrdFBORFFLVVNtWHdfZU5LYWkwM0Z1a3BxVnJITERJR0hIT1RpT1c1R25uRlZuLUo0NU1wb1lhRlF5cENDbWV6Q2JEX0xJUzZhZjdyRlV2ZHRyWEpHVnZqYWhWMWtQRHhxdmxMZ3N6dGJxQ3dOMURpc2FqYm8wVmRHSV9KYlJQMU9n?oc=5",
-   "date": "Sat, 26 Dec 2026 14:00:00 GMT",
-   "vu_le": "2026-12-26T16:20:40.064245+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "DoorDash Needs $13 Billion in Cash for Instacart. It Has $6 Billion - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONThEd0hIRXBiYVNIT0ozRlVaWUg0ankyekQ4RkhlT3hCMFAyUGFLNTh3ZVVJMHN1RmE1Qmk0NXFadDNaa1E2OTBQVkVOMzV3QVo3WU5DTHh4eUpxNUNXdnctVV9aTEM1ZVFrV2xxMHM2VW82eXV0RU12UVFRdXZRN0tiQ09veXB6UkhKVzlodjlDZnVuM1JyUE9Xb19IQzI5TzRZaVNYb3FxU2xa?oc=5",
-   "date": "Sat, 26 Dec 2026 16:12:00 GMT",
-   "vu_le": "2026-12-26T16:20:40.064245+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Learn Why The Bull Case For Dycom Industries (DY) Could Change Following Earnings Beat - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZXMtUFBNT2h6cjUtS1U1cElaTFpUNzlnYUg3UE9qaWhLREVGaVlWS1FnRXpxTmh1SV9tMHZZcXozMzJ3dlFmSU5ETUQ4MkpiUGxmeDV0WktmTFp6a0Y0WndDU3RKaDZqUzFadHhwY0s1OW1tcm5VdUNsWFQxRjFtZXNrVzh3Z0ZGNER2eE1yM3A3aFVSUmN0a2x1aEpfUzh3dEtfNDE4Sk15LWhRcG5kTkNsRmpjcjB1VHJFamh6bXU5bFhJOUpQWFduNkNtNGZjcEHSAdcBQVVfeXFMT0tSUGs2TnNwQXlMZU1UbE54b2hIbGg2QmRPamIwaVJYaHJ4MW1BeW5kSDhpWU1TcGEwV2Z6akh0QlFLOGlsNjVKVXp6aFlyOVBUeWtyMEl1YWZOUDU5MzZaM0d4WTRvdjdHRW1KS3pWX2FhbVBkNTd1VnM0NUY1QVZvOVZfTWMwM19ZS1doTjFYVW9CaXB3WVVnc0tUSHlBRTFsMThvT2RPQ2tKSnF2aGJFYWUtNHgweWREZTVxVXB4dmU0SmFUY19fX2RqRzA1ZFlOWEoya0k?oc=5",
-   "date": "Sat, 26 Dec 2026 16:07:15 GMT",
    "vu_le": "2026-12-26T16:20:40.064245+00:00"
   }
  ],

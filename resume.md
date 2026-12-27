@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46556.03 EUR, jour 1.02 %, mois -15.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46520.54 EUR, jour 0.95 %, mois -15.69 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Big Tech Hires Persuasion Experts to Overcome Resident Opposition to Data Centers - 조선일보
+- [Marchés mondiaux] The Indian stock market’s 2027 performance will depend on these 5 factors - The Indian Express
+- [Marchés mondiaux] Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness - The Economic Times
+- [Marchés mondiaux] Sensex gains nearly 400 pts in early trade as IT stocks rally, Nifty below 25,900 - DD News
+- [Intelligence artificielle] Congress Cracks Down on U.S. AI Chips to China: What You Need to Know - WSJ
+- [Défense, énergie, matières premières] KTOS 13D / 13G Filings - Kratos Defense & Security Solutions, Inc. SEC 13D / 13G - StockTitan
+- [Crypto] Bitcoin Bear Market Lasts 425 Days, Longest on Record - bloomingbit
 - [Résultats d'entreprises] AMD Beat on Revenue, Profit, and Guidance — So Why Did the Stock Drop 7%? - TradingKey
 - [Crypto] Privacy Coins Had Their Moment In 2026 As Bitcoin Sank — But Did The Whole Sector Win? - TradingView
 - [Intelligence artificielle] Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - The Globe and Mail
@@ -449,11 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Oil and gas GCCs in India moving beyond back-office work to high-value engineering and AI: Report - www.indiagazette.com
 - [Crypto] Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns - Yahoo Finance
 - [Banques centrales et taux] La Fed devrait connaître un renouvellement des électeurs en 2027 dans un contexte d’attentes plutôt dovish - PortalCripto
-- [Chine et Asie] Automaker CVCs are quietly taking their seats at the investment table, who is churning out IPOs in batches? - 36Kr
-- [Pays émergents] EYLD: Emerging Shareholder Yield Should Keep Working In 2027 - Seeking Alpha
-- [Défense, énergie, matières premières] Best and Worst Defense Stocks 2026: Saab +41%, Kratos -56% - Howl.link
-- [Marchés mondiaux] Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm - Nasdaq
-- [Marchés mondiaux] Asia markets stage relief rally as Fed hikes, Nvidia files 10-Q - DD News
-- [Marchés mondiaux] Goldman Sachs: The Santa Rally and the Price of Complacency - The Dark Side Of The Boom
-- [Petites valeurs en croissance] Why Xylem (XYL) Fell Even As Profit Rose - Simply Wall St
-- [Petites valeurs en croissance] Inovio Pharmaceuticals (INO) Stock Looks Hard To Judge On Its 98% Slump -
+- [Chine et Asie] Automaker CVCs are quietly taki
