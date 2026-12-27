@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46072.64 EUR, jour -0.02 %, mois -16.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45996.81 EUR, jour -0.19 %, mois -16.64 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - AOL.com
 - [Marchés mondiaux] Stock markets fall in early trade after two-day rally - DD News
 - [Rachats et fusions] Deal of the Year 2026: Mastercard's $1.8B BVNK Acquisition Takes the Crown - Cryptonews.net
 - [Rachats et fusions] Trump's deal for government to sell historic Red Cross HQ to his library foundation for $25M sparks backlash - ABC News - Breaking News, Latest News and Videos
@@ -457,4 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] EU’s MiCA register sends investors to 86 dead crypto white paper links - Yahoo Finance
 - [Marchés mondiaux] Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds - CoinDesk
 - [Marchés mondiaux] Dell is the Best-Performing Tech Stock in S&P 500 in 2026: Will the Rally Continue? - Benzinga
-- [Marchés mondiaux] "The Bulk Power Overhang Is Over": Why Generac Stock Keeps Surging - 24/7 Wall St.

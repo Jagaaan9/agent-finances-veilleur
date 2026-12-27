@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T00:50:38.697762+00:00",
+ "mis_a_jour": "2026-12-27T01:00:41.511047+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46072.64,
+   "prix": 45996.81,
    "devise": "EUR",
-   "jour_pct": -0.02,
-   "mois_pct": -16.47,
-   "volume": 0.54489947,
-   "volume_relatif": 0.0,
+   "jour_pct": -0.19,
+   "mois_pct": -16.64,
+   "volume": 1.53180046,
+   "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,13 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why. - AOL.com",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY3hXZS1xTGtoUklpR3FkaWt6VUFhUUlJVGZ3Qk5FanhLTzhfdmxiNlBIQTdCRE9QRnlucndibml6WWN5MnpaNGg3ZjVOYjVuSEtNazM2dVRvWU1aVjFPb3BhdHdwNTctbXZraGQ5dlY3aHlZUVF4Q0VGMkIyMHpubXBmMlliYW5vd3JxSkRR?oc=5",
+   "date": "Sun, 27 Dec 2026 00:53:00 GMT",
+   "vu_le": "2026-12-27T01:00:41.511047+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Stock markets fall in early trade after two-day rally - DD News",
    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMC1hYjlmUGFzeUphNkYyOEhoNENDZXU1eFBqd1JVU0hLQ3JRaWdTbkU5RjJzVjIzRzVOWWtEQmx2NWpTc1gzNHdvcGdpUWRXSk5VRTAydXVzcUhfVm8tcEh4TmRxYWpYemVONkQwaTlCckZLVjhRTm8wdi0tNkVSZFhLc2VwZw?oc=5",
@@ -6417,13 +6424,6 @@
    "titre": "Stock Market Today: Santa Rally Starts With a Trade Truce, but Trump Says He'll Sign the Chip Export Bill Anyway - ChartMill",
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVC1pbnV1M0swbjViN0J1X1dJeFZCWVdwSENvVnRQZ2NzZjFaM3VlcndGQlZKODhDREpQVEUyUU1mTnJlaXJURllObVNlQ2diRzJkRlBzbVVwNHR6Q1lzMFVuX040b0tYVE1SaXBwT3VDek5zT09GbnVRSW1ZdXRpQkYwTjFJanRBMzZEbjNPM3phRWdwQnRHTVNvblJvdw?oc=5",
    "date": "Sat, 26 Dec 2026 09:18:33 GMT",
-   "vu_le": "2026-12-26T09:40:37.809095+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Gold outlook 2027: Wall Street sees 20% rebound; why Goldman Sachs, UBS, BofA expect prices to hit $5,000 - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOUlBcUhjZU9FRWJiMXlvWWVDaDh0MkN5S1R1SkVQNUcwQUJaa0tvZnVMODVfNVVfc1hkS1pjX3E2Z2E0ZFRIemF4TkxFOE5UVDU5cDAwMHNmVUpNTDk0bV9VNWkybWt5N0Vuck5BQkVOajRvS3JPZEEzdWVkY0pBOGdPeml4dVlXcDRIcWZROFJVb1pOdjRDdktfVU9fVUtzUjljaUhFMi1vcjNsdG1nUEVrbzVaWHozclozNmx1RC1oZUt3LXBMMWNtMDZkcHJ0YVkzY0RrZlBPVGlTSkt2Sm5uRWRDTThkMWU3Z2xGWVZXYVRw0gH6AUFVX3lxTE8zOFlmSEloV2Q2NTBsRWpiN01vT2ZzRFBkM0lKbGhxRU9TMjJ4WVRtZVJmY2k3MVZfVTU1ZVNPSjhvbllrRTRvdGJzMnZLMnE5c3B2NG85UE1yNnN0XzhYQUtZN2hLN2dESXpmeklvXzNNNjlTd1NuNkRGeXZuWlJER2t5TTQxQjFQRXY1VmhuSUk1WVkycTNwdHBDUDNvSEg3QkN0MGhYQnVDMW5jcldaaWV3Y3FFNzBTWTVfVWlGUzlRaTVzaHd0UFlWUWtrbWpwNUZvb2tMZlZ3M2hFN3NYaGwzOUpCRTRpM2RjTUNjNllPYWVnT1drb2c?oc=5",
-   "date": "Sat, 26 Dec 2026 03:48:09 GMT",
    "vu_le": "2026-12-26T09:40:37.809095+00:00"
   }
  ],
