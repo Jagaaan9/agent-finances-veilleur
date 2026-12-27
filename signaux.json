@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T06:10:43.180764+00:00",
+ "mis_a_jour": "2026-12-27T06:20:39.155259+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46005.48,
+   "prix": 46024.53,
    "devise": "EUR",
-   "jour_pct": -0.17,
-   "mois_pct": -16.62,
-   "volume": 4.38633362,
+   "jour_pct": -0.13,
+   "mois_pct": -16.59,
+   "volume": 4.44100185,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,76 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Chinese firms block Anthropic from using their work amid global outcry over book destruction, AI ‘double standard’ - Global Times",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjRU1Wd0JFdGVOWnZidlNwNk9MVm5ZdG9ZMHBmRWI5Q1lOZnZyOXUxbjhIb2prRUNGUG9Cb2NhdlgzNklOaUJ4VVpLYXU3djFTTERQaTlFeGluVlA4d3NkYVNn?oc=5",
+   "date": "Sun, 27 Dec 2026 04:42:00 GMT",
+   "vu_le": "2026-12-27T06:20:39.155259+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CNA938 Rewind - Stock take today: Wall Street rally faces Fed decision and Big Tech earnings test - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcHNxQ2FDVWQyR044eGRqTVNFZFROSGo5V3dHSjgwNzZCQTFDTElMZTZNYV9kMXFSVDU5REI3Ujd0LUUtelNnYzVfX0htTXZkSG1PbjBLQlFqVVBwbGpvdTNlVUR1VlBiWVloRVE5T0poVVZjWVJlVkN3R0dxY044RHIyTWxGdG5iZTUxa0hUODhtY0oyX3BVLUVqblFnMThlS0Viek1hV29mdnlYMDlsb3BkYkswbmtwNUNtc2FtY19UUzJHazlWZjc1VkE1aTYtSjV2a0JNWnBlVzgydnBVVm9jaw?oc=5",
+   "date": "Sat, 26 Dec 2026 18:59:58 GMT",
+   "vu_le": "2026-12-27T06:20:39.155259+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaHpCTDlEOWlOVkJqbW9jTzE1SkJIdDNWWm9YWEE1N1BULWQ2MjBkamVuSkFad1g2NkVwQmJONnI5c01wZDE5V2JnajFhUGxhV1NLNHFDQXRJLW5ST3RaVWI0RmdnR1M3OWR6Ym0yY3lXd2tmQU42T3ZndmJPR25WTm00M1Y5RGd6c3NmSG1FbGJzN1F2RHFQQkJjSjIxX1c4VUVNWGh1MnNWRFhBNkRuS01NblhfbDE3MFZmYUZJOUswMXpmTXZtTkhtNVlSa1pYVTR2bVQxNFFCdw?oc=5",
+   "date": "Sat, 26 Dec 2026 23:45:02 GMT",
+   "vu_le": "2026-12-27T06:20:39.155259+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Industrial firm profits up 14.8pc in first 11 months - 香港電台",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdkxKNnVhU3VTREYwSlE5Qjk0UjVjcHAwTHEyV0VZOFNCeFVhY2NZTDVJUFB1eFhBRnVySElFVjVlWjFCU1dCME5YTGlkRlJyMVdsUzhibWZERHBHTEotVkpjeXFhNHozYWVoaTJYeXJaY0JXTnlSangxbTJrd0RFMThkaDdiZURWdXM0N083aGZzVFRKT1JONVVtb0x6dmp0TE1r?oc=5",
+   "date": "Sun, 27 Dec 2026 03:32:00 GMT",
+   "vu_le": "2026-12-27T06:20:39.155259+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "CATL Stock And 2 Battery And Grid Equipment Picks For Electrification Growth - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWjB3ZXZLSXc4VDNFTFF0SjUxb3NlaXdaOWpuNHlwVjVRdmxrMkJ2MVg3UUxoZ2puS19xZk40amdBam9BU2FWa3pud0Vxa0V6OWNzMjgzV1JTYmRHT09BaThvQ0ljSlN4ZGpzeDhLNUJwczVOSkF6MFEyTVVtYnZ4ZWQ4VXFqcFNtM0E?oc=5",
+   "date": "Sun, 27 Dec 2026 01:06:00 GMT",
+   "vu_le": "2026-12-27T06:20:39.155259+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Stock Markets Falter on Concerns About Tighter US Chip-Export Controls - www.citynewsservice.cn",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ2dxa1RVNXN4dWJhVW5NWHFSVEpvQ0FHbDNVTXpHU0tSTkF4UWp2Z1gwUGMxV2RfamxOUjA0LV9YVVliRkFmc002LTR1Q24ydkNSVTdId0NCTjdpTDd1VkhuakZkUHE4SzR1TnFmMkNVUmZ0a2R1UTlZQ2JkaU9lOHIyYXRDM3gxVERjUkNIQmF6M1BMejl1VG9zdm4zTWhRNFpkdTVuRFN2dnVZalhTWkRqX0s3Rm9uRjVUYjc4b0xXcjMtZUFORHI5VVNLR00tVVRBY29LTTZrVk1BQkg0?oc=5",
+   "date": "Sat, 26 Dec 2026 06:44:08 GMT",
+   "vu_le": "2026-12-27T06:20:39.155259+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "New US chip bill threatens to widen tech war pain to suppliers, allies - Jamaica Gleaner",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZS10Wm50SC12dzZoei1kZXVhV1ExU1NiN3ZqZmUxTUZaclN6ZUt0RDFwQ05wRlFKd3k2dXFGbzJ3cnZjMU82dnBYR0ZMcVZaREFZdHBQaldCZEotcUhGOUpwcVdSaktVYUdGRHJfMGxtSHFmYzBsZ25JODVXYVp6ay1yel95SS15MkxCWUkxeGptMFJpNi1vRG0wcG55MF9JcXk0RUFLUldrdF9BaHZkQWxtejJwaTlk?oc=5",
+   "date": "Sun, 27 Dec 2026 06:06:43 GMT",
+   "vu_le": "2026-12-27T06:20:39.155259+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "3 Energy Stocks for India US Trade Exposure Investors Should Watch - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM25BRGNVaUlITGxMUXdZdFFib3BOVmQwTHg1a0RYN05DRU5XdTBsTnc4NW9aeDdhVy11Vllkc3RlaDV6Mmx6R1YyZjUycWlMR3BzcTcyRE5xNFRIS1BpZncyLWxXbDJhaFhxc3dFbDhiYVlXUTRxMlIzSXBCc003NlNKWUNfY3o4SUxnZnNEXzF2SG1BQ1Etb0Q1MUNaUElBckQ0TlpHdy04TkQwLWdZcFV2Z0stdUxLLURjOGV2QVlzaEU10gHKAUFVX3lxTE41V1YxNUt6LW9xQUJWcUI3NlB4dmRZNFhhbEVZbW93cThKc2JSc1BmVmJvQlJwSmNxLW9CZjYxSWdjYkhJRVRhZTExYjZGazlvSG5aY0dSWVFGNEtsZy1kRDYtQ0dLWHlwa280Uk9CUzl3dXF4Zm5CbFc5UURsc1JjdDFSaFZqTjN5VzM0NjRIaHJoSVVVekZIVlR0X0VvRUZ3ZUplbkhVYkl6X2ZDX3dnaXVYTEthX25lZjA4d2JwMWpNRFNoRUpZRVE?oc=5",
+   "date": "Sun, 27 Dec 2026 06:10:02 GMT",
+   "vu_le": "2026-12-27T06:20:39.155259+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Rs 13,805 crore selloff in 4 days, 1.1 lakh short contracts: Why FIIs are turning bearish on India again - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPVVB0LWdUZ25YTWotTEhnZ19OREthTXFhUGFkd1VybDhDT3p6LVFMcFBqZmd0X2dmUXhnLURRdTJBVXdJcmxmTmZCYTEyaXpYeG1vWTN3ZkRqTFpJZWVwMmlPUGF4a3o2RURJX2dRaWNXTWJmOGlHckZ5dDZCY1pudXEtR0VOdEFFZDBnOW0xX2pEZHJXeVVhckhiNjhOdFlULVRGOC1tRk1iRV93RTBOeTYtODRkU0JjVmoxNFZrMmlBdjZhcF9RRmtEYmwxaDNnNFl1ckNEblV3TE5IUzgwUEVyYWVmQWoyVjRWdmp0cXM2WUptU2dvblp3cUpFSGh4MDNDMWhB0gGLAkFVX3lxTE1EUHBWSklhLVV1aU9iWTZQdDUwVjczc0VRZmg0TDZjZ0I2OW5YSHEwWXRxM3ZPSzl6WllvT0l2NVMtd2tkaWxKYjctbmdDdGNnaXZfZDJFWlBueXZ1MmZfZzNMOTVqMms4TnpvZkRpdDZFX1pLc2dheGNDZE80bXpWSEE2OWhBUHNaSTdncXRHSElMUmdyNUtULVVZZ0l0NTA5M3Z0RHZvdndnTm9wN1NCS3dBdE1UaDJWMkY3MDBYLTRCX2JjekhyOFBSZ2lNQW9uMWt1N1BoZlJibDlRU0w3aVcxbzk2MF9rWUZyenJTd05vRGx0UHN3WHREU2ttOVBSNTNaaG9QZ0NkTQ?oc=5",
+   "date": "Sun, 27 Dec 2026 05:44:53 GMT",
+   "vu_le": "2026-12-27T06:20:39.155259+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Generics & innovation: Indian pharma eyes high-value leap in 2027 despite global headwinds - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOUlJFcXhhT2doSm1LTS0tdkNPUW1xWjNDeVpHMS1OU2daWWhmZ3JEbTZFc3BpZ1puaUFQZjVRa0hJLXdXRmJIRWtuNUxVcTdjeXdYQXJfWmtYbDhuM09WOTVyNmVPdS00TkRkbkJzNmdaQU9EVHlpQl9ZNVp1UUJWUlRUYUNUNnF5RmRJVE8zNlM5aFU4Sm8yRjFObV9kNWVUT3llU0o4VE1ldlh2N0F4ci1hNHg4SlVVMm1uQUVzMjc0a0ZRMy1kYnVpNk54Um5OckxEX19iVUlZbTB4b3N3ZzhDd2pjSnQzVVE0aFZfSEpaUTFZdnpGdVlWVUFoVWo3RV9yLThscW9aWHhaRTlTYjJlbjPSAZQCQVVfeXFMTlJSRXF4YU9naEptS00tLXZDT1FtcVozQ3laRzEtTlNnWlloZmdyRG02RXNwaWdabmlBUGY1UWtISS13V0ZiSEVrbjVMVXE3Y3l3WEFyX1prWGw4bjNPVjk1cjZlT3UtNE5EZG5CczZnWkFPRFR5aUJfWTVadVFCVlJUVGFDVDZxeUZkSVRPMzZTOWhVOEpvMkYxTm1fZDVlVE95ZVNKOFRNZXZYdjdBeHItYTR4OEpVVTJtbkFFczI3NGtGUTMtZGJ1aTZOeFJuTnJMRF9fYlVJWW0weG9zd2c4Q3dqY0p0M1VRNGhWX0hKWlExWXZ6RnVZVlVBaFVqN0Vfci04bHFvWlh4WkU5U2IyZW4z?oc=5",
+   "date": "Sun, 27 Dec 2026 06:04:00 GMT",
+   "vu_le": "2026-12-27T06:20:39.155259+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "[Chronique des marchés 2026] Édition internationale de novembre | Jensen Huang est revenu au bout de 11 jours… mais le rallye de l’IA, lui, n’est pas revenu - www.theconnectmoney.com",
    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yWnIzMkd5M2k2QXBKc2x1Q2NBV3ZSZlZSVnhyQ0NMS1hEU2FFNk1Kd0pRUlpyMG96S190LTZQSGlwSHM2M25ta2F0WGs0bTVTNkpBZGMtLVZCOF9aN09ZeA?oc=5",
@@ -6355,76 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNlVUWDVhV2RVMHRQYWVzYmdQWnNTc1JxQXBVU0NEX0JxTG5rLTNzLWsyU2oxcTBaazhDVEVUV29pdDZ6eTR2RjVwT2FlclpndEs3RkVJcHdtYkdtQlh0OUpBX1g3TVh5YUZQNVRYZ1Z3aTVzRGVkcUlpNkFxWWV4cW5iYVRybk1EZTVjWEpzUzgxRzUtUUtpMTNBZGJPQXhiQThRT01ZaUZLUWxpR0FmUkotVzFfUjdOakhtOThRZzQ0Zw?oc=5",
    "date": "Sat, 26 Dec 2026 12:52:28 GMT",
    "vu_le": "2026-12-26T13:50:37.873930+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Adtech Consolidation: AppLovin's $1.5 Billion Bid for Criteo - MarkHub24",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTVRcFFVZkg0TnNlb3IzQ1lHYnJwVWtaMTk4b3hFOGpLbktieGRRaDg2eWozb3pMTGF3SG1zNDBiLTZ3Q0x0OGgwTFNtR2FxemkyRjdRYlZiQnBYcnpaYU1yZ3ZicWFhMGpKa1dTa1l3bjVjQ1VZUlJ4cXVOT29UQ2JjX3ljRTNnOGRVd01id0o2dUU?oc=5",
-   "date": "Sat, 26 Dec 2026 13:14:47 GMT",
-   "vu_le": "2026-12-26T13:50:37.873930+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India data centre growth hinges on compute demand, expansion beyond hubs and infrastructure resilience: CB - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQemU2aXM5d1czRUl0Z1BrdTNwMHMwV0FWYWdQaG1BZUlTZ003Q21tNWNKUzZDRWJIVnk5QWhsbDNicTViLXRWNjJtRUZ4Vnp1azhxVHpaWDlnb3BSeHp2ZmhCUnNQUWJPem9LSHNFVm1CM2JUNmk1bUhUTXAwWlR3eElLX09wT3g3cDZpZzg4X3FiWHFUTk9YRTRLNkFmTEJGMzFua1EwWVE5X3dUeU5lSTd5bV9BZ1hzVk9xRG94M1l2bjAzUnpIN0tvQVhhRDVZVXVUUmhmV1lIWWdnWkVyeEtUM19zb3BickFsaTdscG9hT3R0a19xX2tLZ2lYSXJvdndUYTRDMXgtb2ZWSkZoTjN3SEFpYlJ2SkHSAZ8CQVVfeXFMT1Q3bVR5LXVjUWxqZHA3Q01BSnJkX3lWWENNV1ZwOFhadFhhX25CYWV2bXpkXzE0NkxibzdXc3FTS2ptUWx4bE9qLXBzR3dsc1JPblltZFBMa3hhR1UybHBwRkNSVmNHQVJrNUJGOEFodFZvT1NEbWJoaWE4QUU4ay1uRjVjREpHR0RlZ1QtS2VBbDVWdkZ5RUF4RmlYV1FYQlNKSVJ1UWNVWldXSER6RVNaTkZrWUtJazhwaWl4bXBCMHdMcEM0cEZYdWtrUnJyaVJwZFRnUTNoX0U4NzVhc2R4YTRjV3lLeW5TNENJSGNCUlV3eWlDdlpTS3pqVzFveTlyRnhBd3UxS3NqUU5MbTF2TTRuRE92RGpnTnhnSEU?oc=5",
-   "date": "Sat, 26 Dec 2026 05:58:00 GMT",
-   "vu_le": "2026-12-26T13:50:37.873930+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Forget the Charts: These 3 Drone Stocks Are Quietly Growing by Double Digits - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYVM1RTh6ME1PNkJKb09kazlTeUNNRk1Ea2FMTEk3ZTJHRHVkTHJRWGZlLVVlMXB0SkNuMTVtM2IxZ2NXQWJEYVJjUVBVUDFJRzg1c2pfLUJLQWRuem94a3VwTUhidlIzTXVQSTlVRkhBamUwVDFVdURSczRwZXA4Y2JIZkFXUmdraUNKdUxRbG9JUlFEdng5NTVtUVBaQkpSR1FfaW43T21kUXBUak11d1pB?oc=5",
-   "date": "Sat, 26 Dec 2026 13:40:32 GMT",
-   "vu_le": "2026-12-26T13:50:37.873930+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjlKTWVUSHVNNlhBRVNkXzR3Y2hVanpsMXdJa2tkN2R2NlNuX0xobjRRbXlheU5KMWVIVVZJN3VsMXMzTGJmbFJ3S1VudEl6czFLcmMyeE1JZUxUN1VPd1pSN08tcElWSk80dEl6bGJIT09hYnh6NkVUYTJsMmcxbFpzaTdqcFdCd2c?oc=5",
-   "date": "Sat, 26 Dec 2026 05:17:29 GMT",
-   "vu_le": "2026-12-26T13:50:37.873930+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US markets today: Anti-AI stock Xerox jumps 138%, Kodak rises 25% in 6 straight sessions; will rally continue? Explained - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNTNrU1FkUE5OTVR4YWtBZmQtdEsyb1EzUzhPXzZQckZVWTM4NnBLUGtTT1hxVlhHdVNub0FTVU5oRE81dFJtNTVXLVFxZUQyX0ZNSkpCNnNzSjlvNUtISmkxZVlCMWQ3UVQ5VGhYNjZTRnQ1Mjk3YnhFWlV4akdQUHdmZDk4dC1ZMlkyUEhIRFJGbXdkVS1fN1A4OTIyNjROaVpnMmZta0ZROUdTc1hseXpkdlFWOGtzZmJ6XzdZZTdHVWpFV0JVNFlqUEh2SDB2VnFNYmYzMkJTUWpnaG1wSlFFdTNLcjlGX3NSM3Z1TElVZG9sQm1Xc0M0VE9SREduQTdrN2NTZDJic253WTNpVTVB0gGXAkFVX3lxTFBqdXhBeDNLTE9tdUVybkhkLUNBSEZzR29QYXRlUWF2a1UxeDJnSW5sTTI0MXMzTExNdVZVMXdIWG92d2haU3hqdkgwY1Fwck9MRXExd25rcGp2dnNVVGp6TDBtbzd0bUdqaXJyRUtLbGJiSTBSb0N3UzhxTHZMZ1JpNFVEQU1QdTZxUDBGeWZtblkyOG4xX00tV3FsZEdUYUE4V016dG56YnZyV3o5c0ptUHZaQXdUM3pXMW5SUWVGYTh5eS1hUzhWakEwSGJ2U0xVOHptSXJDRm9xWl9rN25WNkthVExtZjljSndKV0dDQWcyMHB0X2pWT0lZbC1pYTVvQzg1VFRKOEE1VzBmcGxqT3lVNFZXZw?oc=5",
-   "date": "Sat, 26 Dec 2026 13:33:50 GMT",
-   "vu_le": "2026-12-26T13:40:42.155595+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Santa Came Early to Wall Street. Did Investors Already Miss the Rally? - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CS0xDVFdYZC1rZVpDVWdFaE1jbGhhNW5jVlJVZ1lVcVY1ZnJkR1FJajJRbk8yYll2aUExalRUR05EWHEtUDNCY2owckkyQnktWTFjcWxiWlFiVVVnTUJsWTNSUmVkbVE?oc=5",
-   "date": "Fri, 25 Dec 2026 16:32:57 GMT",
-   "vu_le": "2026-12-26T13:40:42.155595+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "A $1.5 Billion Hedge Fund’s Stock Portfolio Is 51% in 3 Stocks. Alibaba Is Down 21% Since Sept. 30 - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLUdFUGxkZFI4QThzMUQ0eEFhQnh2TGx3enVhaTBzRWcwb29oZjVxamJ0NDdIN21oU2Zkek9MU1dXN05LRllteFdrZFR4RHRnQ25IcHpkY3NkMjlmM3JzNk4yVGdEb1lqU2M1MHlZT1lGREZ0eTJVdHVLQ2w1U3p6UVAxZExCZFdxaUs1dWZqX3VGMVBEOXROb0hteTJlQzV2cGhtNnJtWjNwNXhnV25KOUNwT0l2SERrOVVFRGlrSkRkeHBBYmh5UGgxUWFyOUs2UlRPOVZVYzFXRXl0RldhWEdGNG10bzZkcGZZZTZuVEY?oc=5",
-   "date": "Sat, 26 Dec 2026 13:30:00 GMT",
-   "vu_le": "2026-12-26T13:40:42.155595+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian stock markets shed over 1% amid FII selling, weak global cues - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0xENFBGZUdFS2ktWFpSckRxNng5M09tdEVGWEIzWEVHTzBuMjl3OHpPTTl0dHVwaG1tamtkRVE4eUNGM3RwQWctcTZmdG9FeEdjcUlmaEJ6T1cweWlYcmdPek9EcWhTS0FVUUxPZ3I4czZwejRiRnZhVUlsOURkb1VDUGpIUDBSZS0wdlh2aHZQR3JwZHRBc3Z0dw?oc=5",
-   "date": "Sat, 26 Dec 2026 05:09:24 GMT",
-   "vu_le": "2026-12-26T13:40:42.155595+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock $157: Record Close Before 303M Share Unlock - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORVNhN0hJSHkzS21LZFRockJBT3Nud3R0Z0tGWkRPYjhkZDRub0FRa3ZPTGNYc3hmR0xEQU9yamRzRzhUNUtWdW5UbUNubVBFdmhubmtTQ3VPU0wyMzRUTmt4M01nb0x2M0FCc3pmVy02cU9JS2hfWHd1X0hjRWNuU2NUbHh5Wm8zM3hIVENnODhWdjVzODZMdTl6dzhxRjhST0o4cHR5Ym0?oc=5",
-   "date": "Sat, 26 Dec 2026 13:20:41 GMT",
-   "vu_le": "2026-12-26T13:30:40.894945+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "El-Erian Says Stock Market Is ‘Overdoing It’ On AI Fears: SNDK, MU, AMD, NBIS Hit Multi-Month Lows - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdjZlMWlqLTdwYnhoaEo5c2JDNmZvVHZuNEJFUkpham1GZ3h1cWVfT3F0QVh0U2d2NXFBVzJpaXRVWlBPbnB1X2wzVk1BTU1vbFIyeldUVUxDMzhpRlptSURFUXd4MEN4MlRNNTBTSVBmcGdGMzV2MU41empIOGMzY1RDSTB3RVhYU1VQVk1sZjF5b0Jiay01YUJtRXQzN2NycFJlVmlhT3N2aUYzVlVIeF9TUm1Hak50TGtQWnBZZHY3ZnZjcFh3VG9SYm5JQ3BWMWhFSHpJczdVUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 14:42:05 GMT",
-   "vu_le": "2026-12-26T13:30:40.894945+00:00"
   }
  ],
  "erreurs": []
