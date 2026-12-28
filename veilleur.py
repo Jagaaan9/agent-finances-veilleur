@@ -127,6 +127,11 @@ def headlines(query, lang):
             for i in root.iter("item")][:20]
 
 
+def cle_titre(titre):
+    """Titre sans la source finale, la casse ni la ponctuation : le même article republié avec un autre lien a la même clé."""
+    return " ".join(re.findall(r"\w+", re.sub(r"\s+-\s+[^-]+$", "", titre).lower()))
+
+
 def notify(title, message, priority="high", tags="rotating_light"):
     if not NTFY_TOPIC:
         print("[ntfy non configuré]", title)
@@ -212,6 +217,12 @@ def main():
     cutoff = (NOW - timedelta(hours=48)).isoformat()
     previous = [a for a in load(SIGNALS_PATH, {}).get("actualites", []) if a.get("vu_le", "") >= cutoff]
     fresh = []
+    # Titres déjà signalés (gardés 14 jours) : un même article ne réveille l'agent qu'une seule fois
+    limite = (NOW - timedelta(days=14)).strftime("%Y-%m-%d")
+    titres = {k: d for k, d in state.get("titres_alertes", {}).items() if d >= limite}
+    for a in previous:
+        if re.search(CONFIG["mots_urgents"], a["titre"], re.I):
+            titres.setdefault(cle_titre(a["titre"]), TODAY)
     for rq in CONFIG["actualites"]:
         try:
             items = headlines(rq["requete"], rq.get("langue", "fr"))
@@ -227,9 +238,14 @@ def main():
             item = {"sujet": rq["sujet"], "titre": h["titre"], "lien": h["lien"], "date": h["date"], "vu_le": NOW.isoformat()}
             fresh.append(item)
             if rq.get("position") and re.search(CONFIG["mots_urgents"], h["titre"], re.I):
+                cle = cle_titre(h["titre"])
+                if cle in titres:
+                    continue
+                titres[cle] = TODAY
                 urgent.append(f"Titre important sur {rq['sujet']} : {h['titre']} ({h['lien']})")
     sig["actualites"] = (fresh + previous)[:400]
     state["seen"] = state["seen"][-3000:]
+    state["titres_alertes"] = titres
 
     # Premier passage : on mémorise sans réveiller
     if not state.get("initialise"):
