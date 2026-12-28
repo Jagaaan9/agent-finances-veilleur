@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-27T23:50:52.130990+00:00",
+ "mis_a_jour": "2026-12-28T00:00:40.712260+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -90,10 +90,10 @@
   {
    "nom": "Japan 225 Index",
    "symbole": "TVC:NI225",
-   "prix": 60244.82,
+   "prix": 60102.01,
    "devise": "JPY",
-   "jour_pct": -0.61,
-   "mois_pct": 3.19,
+   "jour_pct": -0.24,
+   "mois_pct": 4.22,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3625.8,
+   "prix": 3620.981,
    "devise": "USD",
-   "jour_pct": -0.3,
-   "mois_pct": 1.67,
+   "jour_pct": -0.43,
+   "mois_pct": 1.53,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 87.57,
+   "prix": 87.39,
    "devise": "USD",
-   "jour_pct": -0.5,
-   "mois_pct": -4.65,
+   "jour_pct": -0.7,
+   "mois_pct": -4.85,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06998,
+   "prix": 1.06971,
    "devise": "USD",
-   "jour_pct": -0.09,
-   "mois_pct": -2.45,
-   "volume": 2043,
-   "volume_relatif": 0.01,
+   "jour_pct": -0.11,
+   "mois_pct": -2.48,
+   "volume": 2551,
+   "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46057.74,
+   "prix": 46011.99,
    "devise": "EUR",
-   "jour_pct": -0.06,
-   "mois_pct": -16.53,
-   "volume": 110.40164045,
-   "volume_relatif": 0.69,
+   "jour_pct": -0.05,
+   "mois_pct": -15.97,
+   "volume": 0.01238618,
+   "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Geely Completes First Phase Of Global Satellite Constellation｜Daily News Digest｜2026-12-28｜web only - 天下雜誌",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TZWU0N2JEaVZ3Z1J2d1VRQlpyNFJ5SXJBaVBDME8zSkczcmxOa2tldE5yZ2lBQXl6dW91dzRPTUxFSGtDT21CMWJwTVFhc1MxRzFWLVZRdy1RX1FBWTlUcmNabHNxV1k?oc=5",
+   "date": "Sun, 27 Dec 2026 23:42:01 GMT",
+   "vu_le": "2026-12-28T00:00:40.712260+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "U.S. stock futures dip as Trump lets China AI chip bill become law - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdFo4T2UwYjF4RDgzTVNiZlNsTzR6Wm1QTUJqNnhHTFJubWFTUFhmYjE1TkpHOXppcGE3VzJvWG5VLTA2ZVNRNVBXdk9URHoteVRQcUIwMnpUMkI1OERGb0dfVzlDR3laSTFvbS04UzNQVnhPUHo4Q0RpOUFHbGppdDlVNnJnaHN1dzFlUG5Cci1jUF9EMVRYcTZ4Ql9WT3BiTjJwYmxwQnhFUGNCT1JTcy1laVJzMkVIcEhnQVF3?oc=5",
+   "date": "Sun, 27 Dec 2026 23:43:49 GMT",
+   "vu_le": "2026-12-28T00:00:40.712260+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Weekly Recap: HKEX completes T+1 consultation and licenses China index to Fullgoal - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQXh3TUc5dnRuNVpvWkQ2RG9FVU8zMFdkbnFfMFBkc3poQjZoUzVJWXFrSGhqZHJNRjBFWW1FS0pPeU50TUtKUkVkRGd5MjFod0p6NW5qWHE1bXlZSDhNWVRpaTRCRzR3eXBuQzVwZUctWmhwaVVfRGMzaHg2bU04Y19vZHJPYkpMbzVTQ3dwbGdMTjBFa1JLRW1sQ0pIbWF1XzM5Z3BUR00tV1U4aHplOTNfTnN4ZjlMRmNFRm5uTDdYRG9MOWJfYkZhcGV6Zmo2ZG9hcXVDSS0wMWM?oc=5",
@@ -6410,20 +6424,6 @@
    "titre": "Zen Technologies - D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026 - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWkFEMFgzV29XMTcyYVQyV0pkMjRsaXktNFRNSzgwQS1oTEN1QmZhNzRZbE1xTi1PaUVtcm5fVnNHaFFIS3RsWXFweVVnSkN2VXJjWW11Vkd1X0NtWlY0eDhHc2dRMWNoUC1OUWdWSnZZWldFc000bjNCUTRwYlVfb3AxX01lRjVJSldRMnVBa1NCN2x4UHI5QVQyR3Nlc2VuNUkwdDVuRVpXSVNRaVktTXB1QkNZb2ZTek5ZMVlLdkw5Z2JKQW1FVTB0QjktaGdOTm9lZzVrZG45VjJHbkdKcWlXb21KWHN3ZWdid2d1ZFZGYW1s?oc=5",
    "date": "Sat, 26 Dec 2026 09:16:33 GMT",
-   "vu_le": "2026-12-27T09:10:40.374135+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 27, 2026 at 5am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ3ZhVWUyV0N1Zkc0cHBKZzFBRUpOTUV1cWpVaUF1V2NrdnZpUmRidHNfZDQyNkVtbGltbkRfUVl1SFd4aXBUYWM0YWEtNHhYUnR2Zm0wT2xJalo4SHRkbWRVZ19BYlhBMlMwa0t3M3RkTjd2VFpYbFlxNVp3UzM3bmhLcFlWTVJwWE01cVBHcDlGbEE1SGxKSF9CYUJsMUExS3I1RElHR3N1TWVVcHc?oc=5",
-   "date": "Sun, 27 Dec 2026 09:04:17 GMT",
-   "vu_le": "2026-12-27T09:10:40.374135+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 27, 2026 at 5am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSVlzVmxOV3FQYURZSk04SkJMdlZ4Uk04YkJNck9mSDFYQkVjdEl2X3dXczdvd1NRaUEzQXNZS2ppeUN4NDVWbk8ydjhfbmQzVng0LTNjQi1XOG5jMmZqTHlqRG95UHJhRkZ3MTUtVmhvbmxtZVp6QlJGVEluUWVfT0dUUld5ZTc4YmRBcjRVNF9qR1ZBSDcxRXpGMnJqMnpRbzA4X1h2bEtnNXdod003X1FtNVQ?oc=5",
-   "date": "Sun, 27 Dec 2026 09:04:19 GMT",
    "vu_le": "2026-12-27T09:10:40.374135+00:00"
   }
  ],

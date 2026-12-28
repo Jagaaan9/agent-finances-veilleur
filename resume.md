@@ -7,14 +7,14 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 25187.1508 , jour 0.63 %, mois 9.76 %
 - CAC 40 Index (EURONEXT:PX1) : 8382.2 , jour 0.32 %, mois 3.97 %
 - STOXX 50 (TVC:SX5E) : 6257.2 EUR, jour 0.25 %, mois 2.98 %
-- Japan 225 Index (TVC:NI225) : 60244.82 JPY, jour -0.61 %, mois 3.19 %
+- Japan 225 Index (TVC:NI225) : 60102.01 JPY, jour -0.24 %, mois 4.22 %
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3625.8 USD, jour -0.3 %, mois 1.67 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.57 USD, jour -0.5 %, mois -4.65 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06998 USD, jour -0.09 %, mois -2.45 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46057.74 EUR, jour -0.06 %, mois -16.53 %
+- Gold (TVC:GOLD) : 3620.981 USD, jour -0.43 %, mois 1.53 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.39 USD, jour -0.7 %, mois -4.85 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06971 USD, jour -0.11 %, mois -2.48 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46011.99 EUR, jour -0.05 %, mois -15.97 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Geely Completes First Phase Of Global Satellite Constellation｜Daily News Digest｜2026-12-28｜web only - 天下雜誌
+- [Intelligence artificielle] U.S. stock futures dip as Trump lets China AI chip bill become law - Investing.com
 - [Chine et Asie] Weekly Recap: HKEX completes T+1 consultation and licenses China index to Fullgoal - TradingView
 - [Crypto] What Would Happen to Bitcoin if the U.S. Entered a Recession? - 24/7 Wall St.
 - [Anthropic] Who is the richest self-made woman in America? It's not Diane Hendricks, Gwynne Shotwell, or Beyoncé - The Economic Times
@@ -456,5 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work - WSJ
 - [Crypto] XRP price at Dec 27, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Bitcoin’s biggest nearby short cluster sat at $50,625, above $50,000 - PrimeXBT
-- [Chine et Asie] HK ready to anchor a new era of global bay area cooperation - chinadailyhk
-- [Intelligence artificielle] $200M Nvidia chip heist reveals vulnerability in AI supply chain - The Arkansas Democrat-Gazette
