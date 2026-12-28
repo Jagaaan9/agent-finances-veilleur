@@ -7,15 +7,15 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 25187.1508 , jour 0.63 %, mois 9.76 %
 - CAC 40 Index (EURONEXT:PX1) : 8382.2 , jour 0.32 %, mois 3.97 %
 - STOXX 50 (TVC:SX5E) : 6257.2 EUR, jour 0.25 %, mois 2.98 %
-- Japan 225 Index (TVC:NI225) : 60102.01 JPY, jour -0.24 %, mois 4.22 %
+- Japan 225 Index (TVC:NI225) : 60275.84 JPY, jour 0.05 %, mois 4.52 %
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3620.981 USD, jour -0.43 %, mois 1.53 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.39 USD, jour -0.7 %, mois -4.85 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06971 USD, jour -0.11 %, mois -2.48 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46011.99 EUR, jour -0.05 %, mois -15.97 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
+- Gold (TVC:GOLD) : 3621.425 USD, jour -0.42 %, mois 1.55 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.34 USD, jour -0.76 %, mois -4.9 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07019 USD, jour -0.07 %, mois -2.43 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45901.21 EUR, jour -0.29 %, mois -16.17 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.024 , jour -0.08 %, mois 3.08 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - XPLR Infrastructure, LP (NYSE:XIFR, secteur Utilities) jour 95.64 %, mois 69.5 %, prix 10.78 USD, capi 2081128834, PER 6.7, volume x8.95 la normale
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Cours de l'or aujourd'hui, 28 décembre : Quelles sont les prévisions pour 2027 ? - Vietnam.vn
+- [Banques centrales et taux] L'or devrait être le métal le plus performant en 2027. - Vietnam.vn
+- [Intelligence artificielle] Nvidia's China troubles could hand Intel its biggest AI breakthrough yet - TechRadar
+- [Défense, énergie, matières premières] Sagar Defence Engineering Ltd. Share Price Live Today - CNBC TV18
+- [Crypto] SOL price on Dec 27, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Geely Completes First Phase Of Global Satellite Constellation｜Daily News Digest｜2026-12-28｜web only - 天下雜誌
 - [Intelligence artificielle] U.S. stock futures dip as Trump lets China AI chip bill become law - Investing.com
 - [Chine et Asie] Weekly Recap: HKEX completes T+1 consultation and licenses China index to Fullgoal - TradingView
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 27, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Dogecoin price on Dec 27, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Crans-Montana, chaleur, IA: 2026 était une année improbablement épuisante - Watson
-- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
-- [Intelligence artificielle] Beyond Nvidia and Amazon: 3 AI Stocks I'd Love to Buy in 2027. - Nasdaq
-- [Intelligence artificielle] The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work - WSJ
-- [Crypto] XRP price at Dec 27, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin’s biggest nearby short cluster sat at $50,625, above $50,000 - PrimeXBT

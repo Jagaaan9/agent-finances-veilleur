@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-28T00:00:40.712260+00:00",
+ "mis_a_jour": "2026-12-28T00:10:39.805179+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -90,10 +90,10 @@
   {
    "nom": "Japan 225 Index",
    "symbole": "TVC:NI225",
-   "prix": 60102.01,
+   "prix": 60275.84,
    "devise": "JPY",
-   "jour_pct": -0.24,
-   "mois_pct": 4.22,
+   "jour_pct": 0.05,
+   "mois_pct": 4.52,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3620.981,
+   "prix": 3621.425,
    "devise": "USD",
-   "jour_pct": -0.43,
-   "mois_pct": 1.53,
+   "jour_pct": -0.42,
+   "mois_pct": 1.55,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 87.39,
+   "prix": 87.34,
    "devise": "USD",
-   "jour_pct": -0.7,
-   "mois_pct": -4.85,
+   "jour_pct": -0.76,
+   "mois_pct": -4.9,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06971,
+   "prix": 1.07019,
    "devise": "USD",
-   "jour_pct": -0.11,
-   "mois_pct": -2.48,
-   "volume": 2551,
+   "jour_pct": -0.07,
+   "mois_pct": -2.43,
+   "volume": 3474,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46011.99,
+   "prix": 45901.21,
    "devise": "EUR",
-   "jour_pct": -0.05,
-   "mois_pct": -15.97,
-   "volume": 0.01238618,
+   "jour_pct": -0.29,
+   "mois_pct": -16.17,
+   "volume": 0.30458147,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -202,10 +202,10 @@
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 5.028,
+   "prix": 5.024,
    "devise": "",
-   "jour_pct": 0.2,
-   "mois_pct": 1.7,
+   "jour_pct": -0.08,
+   "mois_pct": 3.08,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -3627,6 +3627,41 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours de l'or aujourd'hui, 28 décembre : Quelles sont les prévisions pour 2027 ? - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTDIxOTVrZzd1aDZRRms0Y2R6czh4d2RMcjFaSVRYY3RWcXAtYkhXVkJVMDB4N3Z4MGdsQ0VQQTBURnhmSzRNdUpiS2RHVnFhcmE3Z3JhTHRxODJ3cTloTlllVUlUajZDcTg3bmxDcE9PeXN4YndVcDhBaU90Qk1acA?oc=5",
+   "date": "Mon, 28 Dec 2026 00:02:40 GMT",
+   "vu_le": "2026-12-28T00:10:39.805179+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "L'or devrait être le métal le plus performant en 2027. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLXBvZExIUWtYZVlYcUk0NnNvVTVoeXMwWEROdEtXZThvVjhTSTZiN3VJaW1QYzBJNFYyQkdBcDJ4WEE5cmR1Rzg3c1RnOEJFRHRiVXpyN1Q3M0tEX0x4dG50UVhZX19OVlBXMm4xQlAzWjhxNEM1bzZPQ0dyR1NmVm9B?oc=5",
+   "date": "Mon, 28 Dec 2026 00:01:52 GMT",
+   "vu_le": "2026-12-28T00:10:39.805179+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia's China troubles could hand Intel its biggest AI breakthrough yet - TechRadar",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdTA2b0ExQzE4a0hNaG5yUXMweXgxSVUzNHNicHp2TThKT1laSDJ4N0Ywc3Zrc2lmZmNPN0lyOFRXOTBHM2FPT1c3Q1dPeklIRkJ6WDB3MzZTU2RnMzU5QnJBTC1JZ2tOcWNmY25MNFJQNVViOFhXbTVLMENmU0FLR2VrOTBvdGRtbWI1T1NqZm5VS1BYSUxUeE5HOEtndXRVXzZTWmg0VTFvZlBCb3p3NnBzMXNqYWJCc0NtUW90cmJSdHJOLWtWSFNObHVtc3luc3lnQWtSdkwzTFlUdXdVNzlEOTJTVXRrdkNnWjhNeXAtbkg2UUpEZ2xINGVNZ25YQXZieWNIMUFxQXI2MDhR?oc=5",
+   "date": "Sun, 27 Dec 2026 23:05:00 GMT",
+   "vu_le": "2026-12-28T00:10:39.805179+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Sagar Defence Engineering Ltd. Share Price Live Today - CNBC TV18",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHFaNXF2UVZGRzRyYllNVjhVOE5kT1FybTAtSDZEUl94N1ZDQnNxbUhta0J1bzQwUHZqSjctODFxSGhmbWJXVkhXSGdxVTZQZEJBaWdxOFdGZllwNGJHQkk0amlETWNhSy05UEEtbWdadHI5dURudFZMWDI0cTh0cUhYVkFSVk8waFRlMC1xazVpZw?oc=5",
+   "date": "Sun, 27 Dec 2026 14:01:00 GMT",
+   "vu_le": "2026-12-28T00:10:39.805179+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 27, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObEdCLW1aQUFXV0ZlUm90Q0JuNW43WGc4UnhEa3pqN3c2TmQxUUFxYnV4YjVRcmJSNGxiM3gyYnFFZ2E3ZFA0SFZEUWlhVk5aYkFjeUpyblNxdDRLZ2JKQi00c0kzSk43NzlIS25RNWdBcnoySE9Yc0hzcGQyaG0wMDFlU1hQMnozZDhMdjdRRE82ei1kejNnbU5oZVlmclNPREpPNjRIZThxMjAxQlE?oc=5",
+   "date": "Mon, 28 Dec 2026 00:03:11 GMT",
+   "vu_le": "2026-12-28T00:10:39.805179+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Geely Completes First Phase Of Global Satellite Constellation｜Daily News Digest｜2026-12-28｜web only - 天下雜誌",
    "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TZWU0N2JEaVZ3Z1J2d1VRQlpyNFJ5SXJBaVBDME8zSkczcmxOa2tldE5yZ2lBQXl6dW91dzRPTUxFSGtDT21CMWJwTVFhc1MxRzFWLVZRdy1RX1FBWTlUcmNabHNxV1k?oc=5",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15UFFUVlctQ3dkajlkVkp2eEpEQ3hhdzRER3R5YmVxMUVBWUduNWUxOEdMYmtLWjIwNnNJWktoVmVYU3lDTTBOT1N2VnFTUlU?oc=5",
    "date": "Sun, 27 Dec 2026 09:09:51 GMT",
    "vu_le": "2026-12-27T09:20:40.239574+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Why Energy Fuels Stock Rocketed 14.2% Higher This Week - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMlJCemRENTFuTkt4dDFzQjNlT1luUk1vcVRhcm1rVVQ4UVVlYVRYd0U5WUhHa3UtYXljajdYbmVLVHoxX2xiQmZlSzhTc3Z2eFhIbC13bEgybWZ5bnB1WXBxcHBaV2dKS20xZDE5NG95TnVnUDBOUEJmV0ozTnpMeGk0VnFyQ1dyZldmYVJKY1ZkVlBmcVE5dVBQZEgxXzNjSFlOdUlNX0lxWUNWTDZsUFJMTzZoeFpJREdETTBPMFdoZkhRSWRYRXp2V3hTNHlBMDV1OEJ3UQ?oc=5",
-   "date": "Sat, 26 Dec 2026 21:52:17 GMT",
-   "vu_le": "2026-12-27T09:20:40.239574+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Elmet Group (Nasdaq:ELMT) - Stock Analysis - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1HUWx5b0dmRmJnOUMxYlFKQWVMdGhORjhXbVRhN1hHTXhRamJpV0VoRDZ1ZGdKZ3dBX2xfcVJwTWY3bXI3dFhYOHNjcVVaMmswaTRyZmxseko0VEZhdU84bjZFdldNRkQ2cmtaQU4tU05lUkpGWG92Vw?oc=5",
-   "date": "Sun, 27 Dec 2026 02:32:59 GMT",
-   "vu_le": "2026-12-27T09:20:40.239574+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Immobilier à Wissembourg : les prix progressent en décembre 2026 - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOXBWZHNXVWdCbXlybHluZnlRdHFRcjlEVjFMTTQ1VHkyS2M4NjljRnZVT3Ric2ZaTGxNR1FoTzRXV2d3MmtLWjkzYUZsNUJkdVIxZzZKSnVIUXhDYVFmQVFmazVLa2xMU3R2TVJ3ZVYxSXZhWk9sRVg2WXA5Wlc2d3hWMEctREJnNEFCVXZMMGttbnV3eXRBUHl6MVVPdFlYTC1Tb1ZtcnZHVjR3Z1cwOTR5QmcxZEFPRGF0LVYtRk5UN3NyaXU1NHNTMHhJdDdtNlVKNUo5U0otdGpfaGM3SHRzTEg?oc=5",
-   "date": "Sun, 27 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-27T09:10:40.374135+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Stock Is Closing Out a Losing Year. Here's Where I Think It Will Be in 3 Years. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZXlNQ2V6bjk2bjBaVEw4TUItVFhTRlBESm1wd2IxWWFpbDFsSmNOS0VqU00ySW5Icl9YMHhCTW51eWlVcGctaVVRTXdoZXVMcWxHMW8xWVMxQTAyNXBzb2FEWTRTV1VrNWlDNHM5ZHlYWWJsV3ZuOWhISlBRSy0xZGVocEprYkJ1WHBmcGhLd0pZbm1CQ0FzSUdwTGRsLVNnZVVBWUtlcG5hQnV1QXY0bzk3V2xMdlhvR1dhQ3Z2a2NFbXEzTHRhRENTUUVDNXVFcGFsMnFhc2dJMlVEbGFHNkVhcENqeXNELWVvTGQ2bDlEUzZCeVE?oc=5",
-   "date": "Sun, 27 Dec 2026 09:04:22 GMT",
-   "vu_le": "2026-12-27T09:10:40.374135+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Zen Technologies - D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026 - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWkFEMFgzV29XMTcyYVQyV0pkMjRsaXktNFRNSzgwQS1oTEN1QmZhNzRZbE1xTi1PaUVtcm5fVnNHaFFIS3RsWXFweVVnSkN2VXJjWW11Vkd1X0NtWlY0eDhHc2dRMWNoUC1OUWdWSnZZWldFc000bjNCUTRwYlVfb3AxX01lRjVJSldRMnVBa1NCN2x4UHI5QVQyR3Nlc2VuNUkwdDVuRVpXSVNRaVktTXB1QkNZb2ZTek5ZMVlLdkw5Z2JKQW1FVTB0QjktaGdOTm9lZzVrZG45VjJHbkdKcWlXb21KWHN3ZWdid2d1ZFZGYW1s?oc=5",
-   "date": "Sat, 26 Dec 2026 09:16:33 GMT",
-   "vu_le": "2026-12-27T09:10:40.374135+00:00"
   }
  ],
  "erreurs": []
