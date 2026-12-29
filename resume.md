@@ -12,9 +12,9 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3562.5017 , jour 0.25 %, soit +0.3 sigmas (1 jour sur 2), mois 2.3 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.56 USD, jour 0.78 %, soit +0.1 sigmas (1 jour sur 1), mois -37.48 %
 - Gold (TVC:GOLD) : 3542.75 USD, jour -1.41 %, soit -1.1 sigmas (1 jour sur 4), mois -0.66 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.02 USD, jour -1.1 %, soit -0.5 sigmas (1 jour sur 2), mois -5.25 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 86.91 USD, jour -1.23 %, soit -0.6 sigmas (1 jour sur 2), mois -5.37 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.0665499999999999 USD, jour -0.03 %, soit -0.1 sigmas (1 jour sur 1), mois -2.5 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45321.88 EUR, jour -1.21 %, soit -0.4 sigmas (1 jour sur 2), mois -16.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45189.59 EUR, jour -1.5 %, soit -0.6 sigmas (1 jour sur 2), mois -16.71 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.064 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 3), mois 3.9 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -45,7 +45,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 ÉCRAN États-Unis : plus fortes hausses :
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 434462221.1644399, PER 0.0, volume x16.5 la normale
 - Critical Metals Corp. (NASDAQ:CRML, secteur Non-Energy Minerals) jour 19.09 %, mois 37.5 %, prix 4.18 USD, capi 845301146, PER None, volume x3.04 la normale
-- Cypherpunk Technologies Inc. (NASDAQ:CYPH, secteur Finance) jour 16.9 %, mois -5.31 %, prix 16.05 USD, capi 204634104, PER 0.9, volume x1.42 la normale
+- Cypherpunk Technologies Inc. (NASDAQ:CYPH, secteur Finance) jour 16.9 %, mois -5.31 %, prix 16.05 USD, capi 204634104, PER 0.9, volume x1.43 la normale
 - SES AI Corporation (NYSE:SES, secteur Producer Manufacturing) jour 16.43 %, mois 0.97 %, prix 8.29 USD, capi 2540638507.1200004, PER None, volume x0.79 la normale
 - Yatsen Holding Ltd. Sponsored ADR Class A (NYSE:YSG, secteur Consumer Non-Durables) jour 16.0 %, mois 71.6 %, prix 2.9 USD, capi 234654505, PER None, volume x1.78 la normale
 - Cavvy Energy Ltd (OTC:PTOAF, secteur Energy Minerals) jour 15.32 %, mois -9.4 %, prix 1.06 USD, capi 308435661.2139, PER 17.6, volume x2.45 la normale
@@ -55,10 +55,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 9.36 %, mois 23.91 %, prix 3.68 USD, capi 1029777024, PER None, volume x0.4 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour -40.63 %, mois 19.74 %, prix 12.07 USD, capi 8990340270, PER None, volume x9.75 la normale
+- Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour -40.63 %, mois 19.74 %, prix 12.07 USD, capi 8990340270, PER None, volume x9.76 la normale
 - Cogent Communications Holdings Inc (NASDAQ:CCOI, secteur Communications) jour -30.5 %, mois -7.48 %, prix 2.905 USD, capi 214032227, PER None, volume x1.79 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -21.02 %, mois 6.11 %, prix 1.39 USD, capi 260009738.00000003, PER 6.5, volume x0.96 la normale
-- Arbutus Biopharma Corporation (NASDAQ:ABUS, secteur Health Technology) jour -18.21 %, mois -24.94 %, prix 3.145 USD, capi 589410941, PER 2.8, volume x6.45 la normale
+- Arbutus Biopharma Corporation (NASDAQ:ABUS, secteur Health Technology) jour -18.21 %, mois -24.94 %, prix 3.145 USD, capi 589410941, PER 2.8, volume x6.46 la normale
 - Polibeli Group Ltd Class A (NASDAQ:PLBL, secteur Retail Trade) jour -15.39 %, mois -16.25 %, prix 6.65 USD, capi 2879805522, PER None, volume x1.56 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 341182994.51457, PER 4.0, volume x22.53 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour -14.19 %, mois 87.05 %, prix 2.6 USD, capi 794738718, PER None, volume x0.79 la normale
@@ -67,13 +67,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - American Resources Corporation (NASDAQ:AREC, secteur Energy Minerals) jour -13.4 %, mois 96.61 %, prix 1.81 USD, capi 223630884, PER None, volume x1.71 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9418003427.136375, PER 22.7, volume x885.43 la normale
 - DRI Healthcare Trust (OTC:DHTRF, secteur Miscellaneous) jour 6.75 %, mois 8.62 %, prix 14.39 USD, capi 765910687.4232, PER 13.4, volume x73.46 la normale
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 279675000, PER None, volume x47.71 la normale
-- FIT Hon Teng Limited (OTC:FITGF, secteur Electronic Technology) jour -2.07 %, mois 8.68 %, prix 0.2898 USD, capi 1959227534.45016, PER 12.7, volume x44.14 la normale
+- FIT Hon Teng Limited (OTC:FITGF, secteur Electronic Technology) jour -2.07 %, mois 8.68 %, prix 0.2898 USD, capi 1959227534.45016, PER 12.7, volume x43.28 la normale
 - Sumitomo Mitsui Financial Group, Inc. (OTC:SMFNF, secteur Finance) jour -1.5 %, mois -5.29 %, prix 18.35 USD, capi 138578150870.7972, PER 13.3, volume x36.54 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 738022345.9296, PER 8.5, volume x32.19 la normale
 - Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 467215540.67491996, PER None, volume x28.89 la normale
+- CAB Payments Holdings PLC (OTC:CABPF, secteur Finance) jour -4.22 %, mois 2.34 %, prix 1.1206 USD, capi 292155412.4743, PER 10.8, volume x26.94 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 341182994.51457, PER 4.0, volume x22.53 la normale
 - Lifezone Metals Limited (NYSE:LZM, secteur Non-Energy Minerals) jour -8.49 %, mois 16.87 %, prix 3.88 USD, capi 383342147, PER None, volume x20.11 la normale
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 434462221.1644399, PER 0.0, volume x16.5 la normale
@@ -334,6 +334,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bouygues SA (EURONEXT:EN, secteur Industrial Services) jour -0.12 %, mois 12.51 %, prix 48.2 EUR, capi 18632456621, PER 24.1, volume x0.42 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Trump suggests stock market motive behind his military strikes: ‘Cuba rally?’ - The Independent
+- [Intelligence artificielle] ‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it? - South China Morning Post
+- [Rachats et fusions] McKinley Raises Space-Eyes Deal Value to $292 Million if KMS Acquisition Closes - TradingView
+- [Crypto] Crypto Outlook 2027: Bitcoin poised for recovery, tokenized gold gains traction, but security trumps speculation - Kitco
 - [Rachats et fusions] MKLY: McKinley Acquisition Corporation filed SEC Form 8-K: Entry... - Quantisnow
 - [Pays émergents] INDIA’S LIMITED EXPOSURE T0 Al STOCKS COULD BECOME AN ADVANTAGE IN 2027, BUT A GLOBAL Al CRASH REMAINS A RISK | The Business Guardian - newspaper - Magzter
 - [Crypto] HYPE price on Dec 29, 2026 at 4pm EST Crypto Prediction Market - Robinhood
@@ -439,9 +443,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] 3 Dirt Cheap Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Yahoo Finance
 - [Intelligence artificielle] AWS discounts no longer cover new bookings of Nvidia’s latest AI chips - The Next Web
 - [Rachats et fusions] Horizon Space Acquisition I Gives Nasdaq Delisting Notice | HSPOF SEC Filing - Form 25 - StockTitan
-- [Petites valeurs en croissance] OTC Markets Group (OTCM) Stock Looks Fairly Priced On Its Excess Returns - Simply Wall St
-- [Crypto] USDT Holds Over 9% of the Crypto Market for a Record 27 Days as EU Deadline Nears - TradingView
-- [Crypto] HYPE price on Dec 29, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - The Motley Fool
-- [Anthropic] Why is Anthropic stock gaining today? By Investing.com - Investing.com Nigeria
-- [Marchés mondiaux] Rall
+- [Petites valeurs en croissance] OTC Markets Group (OTCM)
