@@ -7,15 +7,15 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 25090.6305 , jour -0.38 %, mois 4.73 %
 - CAC 40 Index (EURONEXT:PX1) : 8401.16 , jour 0.23 %, mois 3.63 %
 - STOXX 50 (TVC:SX5E) : 6290.64 EUR, jour 0.53 %, mois 4.33 %
-- Japan 225 Index (TVC:NI225) : 60412.02 JPY, jour 0.78 %, mois 4.76 %
+- Japan 225 Index (TVC:NI225) : 60401.84 JPY, jour 0.76 %, mois 4.74 %
 - Hang Seng Index (TVC:HSI) : 22383.56 HKD, jour -1.38 %, mois 0.54 %
 - SSE Composite Index (SSE:000001) : 3553.6697 , jour -0.11 %, mois 2.05 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.44 USD, jour 4.11 %, mois -37.97 %
-- Gold (TVC:GOLD) : 3603.471 USD, jour 0.25 %, mois 1.04 %
+- Gold (TVC:GOLD) : 3602.226 USD, jour 0.22 %, mois 1.01 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 87.99 USD, jour 0.03 %, mois -4.19 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06727 USD, jour 0.04 %, mois -2.7 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45928.54 EUR, jour 0.11 %, mois -15.34 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.026 , jour -0.04 %, mois 3.12 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06738 USD, jour 0.05 %, mois -2.69 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45858.16 EUR, jour -0.04 %, mois -15.47 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.04 %, mois 3.16 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - American Ocean Minerals Corporation (NASDAQ:AOMC, secteur Non-Energy Minerals) jour 24.15 %, mois 44.84 %, prix 13.47 USD, capi 348821238, PER None, volume x1.99 la normale
@@ -26,16 +26,16 @@ POSITIONS ET INDICES :
 - General Fusion Group Ltd. (NASDAQ:GFUZ, secteur Producer Manufacturing) jour 15.61 %, mois 24.26 %, prix 5.48 USD, capi 387209027, PER None, volume x2.11 la normale
 - United States Antimony Corporation (NYSE:UAMY, secteur Non-Energy Minerals) jour 13.87 %, mois 32.2 %, prix 3.12 USD, capi 409162660, PER None, volume x1.43 la normale
 - Bally's Corporation (NYSE:BALY, secteur Consumer Services) jour 13.59 %, mois -14.72 %, prix 7.94 USD, capi 352893289, PER None, volume x1.87 la normale
-- USA Rare Earth, Inc. Class A (NASDAQ:USAR, secteur Producer Manufacturing) jour 13.13 %, mois -0.36 %, prix 6.895 USD, capi 2624936432, PER None, volume x2.91 la normale
+- USA Rare Earth, Inc. Class A (NASDAQ:USAR, secteur Producer Manufacturing) jour 13.13 %, mois -0.36 %, prix 6.895 USD, capi 2624936432, PER None, volume x2.92 la normale
 - Rare Element Resources Ltd. (OTC:REEMF, secteur Non-Energy Minerals) jour 12.81 %, mois 31.56 %, prix 1.1 USD, capi 629266389, PER None, volume x2.51 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -41.27 %, mois 13.98 %, prix 1.345 USD, capi 599710722, PER None, volume x1.42 la normale
-- Trident Digital Tech Holdings Ltd (NASDAQ:TDTH, secteur Commercial Services) jour -20.33 %, mois -75.56 %, prix 7.25 USD, capi 537471675, PER None, volume x38.96 la normale
+- Trident Digital Tech Holdings Ltd (NASDAQ:TDTH, secteur Commercial Services) jour -20.33 %, mois -75.56 %, prix 7.25 USD, capi 537471675, PER None, volume x39.0 la normale
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour -16.34 %, mois 101.69 %, prix 20.33 USD, capi 10745954871, PER None, volume x1.8 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 343565757.95704997, PER 4.0, volume x22.53 la normale
 - Indaptus Therapeutics, Inc. (NASDAQ:INDP, secteur Health Technology) jour -12.46 %, mois 10.62 %, prix 3.02 USD, capi 529928925.00000006, PER None, volume x0.36 la normale
-- Butterfly Network, Inc. Class A (NYSE:BFLY, secteur Health Technology) jour -11.8 %, mois -13.62 %, prix 5.01 USD, capi 1519183777, PER None, volume x1.85 la normale
+- Butterfly Network, Inc. Class A (NYSE:BFLY, secteur Health Technology) jour -11.8 %, mois -13.62 %, prix 5.01 USD, capi 1519183777, PER None, volume x1.86 la normale
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour -11.2 %, mois 131.53 %, prix 15.86 USD, capi 4323725302, PER None, volume x0.83 la normale
 - Lufax Holding Ltd Sponsored ADR (NYSE:LU, secteur Finance) jour -10.75 %, mois 11.59 %, prix 7.22 USD, capi 642467540.5756999, PER None, volume x1.03 la normale
 - APT Satellite Holdings Limited (OTC:ASEJF, secteur Communications) jour -10.37 %, mois -10.37 %, prix 0.2078 USD, capi 204308008.50755, PER 11.3, volume x46.3 la normale
@@ -47,7 +47,7 @@ POSITIONS ET INDICES :
 - Silver Pegasus Acquisition Corp. Class A (NASDAQ:SPEG, secteur Finance) jour 0.67 %, mois 0.67 %, prix 10.56 USD, capi 201058312, PER 30.6, volume x68.25 la normale
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 279675000, PER None, volume x47.71 la normale
 - APT Satellite Holdings Limited (OTC:ASEJF, secteur Communications) jour -10.37 %, mois -10.37 %, prix 0.2078 USD, capi 204308008.50755, PER 11.3, volume x46.3 la normale
-- Trident Digital Tech Holdings Ltd (NASDAQ:TDTH, secteur Commercial Services) jour -20.33 %, mois -75.56 %, prix 7.25 USD, capi 537471675, PER None, volume x38.96 la normale
+- Trident Digital Tech Holdings Ltd (NASDAQ:TDTH, secteur Commercial Services) jour -20.33 %, mois -75.56 %, prix 7.25 USD, capi 537471675, PER None, volume x39.0 la normale
 - Safe Bulkers Inc 8 % Cum Red Perp Pfd Shs Series D (NYSE:SB/PD, secteur Transportation) jour -4.58 %, mois 0.4 %, prix 25 USD, capi 964213749, PER 25.7, volume x38.91 la normale
 - MMTec, Inc. (NASDAQ:MTC, secteur Technology Services) jour 0.74 %, mois -50.18 %, prix 2.74 USD, capi 270878858, PER None, volume x31.95 la normale
 - Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 468331723.5313999, PER None, volume x28.89 la normale
@@ -167,10 +167,10 @@ POSITIONS ET INDICES :
 - Hebei Huijin Group Co., Ltd. Class A (SZSE:300368, secteur Electronic Technology) jour -16.34 %, mois -15.63 %, prix 5.99 CNY, capi 3765755247, PER None, volume x3.0 la normale
 - ZHESHANG SECURITIES CO. LTD ZHESHANG SECURITIES ZHEJIANG (SSE:508001, secteur Miscellaneous) jour -15.13 %, mois -13.33 %, prix 4.102 CNY, capi 2410379005.5, PER None, volume x13.11 la normale
 - Xi'an Tourism Co., Ltd. Class A (SZSE:000610, secteur Consumer Services) jour -12.14 %, mois -4.51 %, prix 5.72 CNY, capi 1541228945, PER None, volume x0.05 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
 - Donghua Testing Technology Co., Ltd. Class A (SZSE:300354, secteur Electronic Technology) jour -11.42 %, mois 13.97 %, prix 28.48 CNY, capi 4446994824, PER 43.7, volume x1.54 la normale
 - SI-TECH Information Technology Co. Ltd. Class A (SZSE:300608, secteur Technology Services) jour -11.13 %, mois 19.26 %, prix 9.66 CNY, capi 4254554363, PER None, volume x0.94 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 - Xiamen Zhongchuang Environmental Technology Co., Ltd. Class A (SZSE:300056, secteur Non-Energy Minerals) jour -10.79 %, mois -5.9 %, prix 6.7 CNY, capi 2895033353, PER None, volume x1.34 la normale
 - Suzhou Shijing Environmental Technology Co., Ltd. Class A (SZSE:301030, secteur Producer Manufacturing) jour -10.49 %, mois -37.56 %, prix 2.56 CNY, capi 578816355, PER None, volume x1.6 la normale
 - China Western Power Industrial Co., Ltd. Class A (SZSE:002630, secteur Producer Manufacturing) jour -10.42 %, mois -75.29 %, prix 0.43 CNY, capi 566784011, PER None, volume x0.1 la normale
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour -0.26 %, mois 12.45 %, prix 17.21 EUR, capi 45879210267, PER 11.4, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] ASX opens higher to extend Santa rally but Janus Electric dives - AFR
+- [Crypto] XRP price at Dec 28, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 28, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Jefferies Financial Group Inc. (JEF) stock price, news, quote and history - Yahoo Finance UK
 - [Marchés mondiaux] Korea’s World-Beating Stock Rally Turns Into AI Cautionary Tale - Bloomberg.com
 - [Marchés mondiaux] US Dollar Wavers, Wall Street Bounces - Risk-On Rally Incoming? - Forex.com
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] How China Can Hit Back at US Over New AI Chip Curbs - Bloomberg.com
 - [Résultats d'entreprises] Nike Yields Nearly 5% but Just Paid Shareholders $74 Million More Than It Earned - The Globe and Mail
 - [Crypto] Bitcoin’s Mining Difficulty Has Fallen 14.6% in 2026. Could the Unusual Mining Slowdown Affect BTC’s Next Recovery? - Yahoo Finance
-- [Petites valeurs en croissance] What Investors Got Wrong About Xero (ASX:XRO) Before The Drop - Simply Wall St
-- [Crypto] Vietnam grants SCEX its first crypto exchange license as regulated market takes shape - The Block
-- [Rachats et fusions] MIMEDX Completes Acquisition of Sanara MedTech - Quantisnow
