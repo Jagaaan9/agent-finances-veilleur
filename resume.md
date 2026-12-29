@@ -11,11 +11,11 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22496.1 HKD, jour 0.5 %, soit +0.5 sigmas (1 jour sur 2), mois 1.04 %
 - SSE Composite Index (SSE:000001) : 3562.5017 , jour 0.25 %, soit +0.3 sigmas (1 jour sur 2), mois 2.3 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.56 USD, jour 0.78 %, soit +0.1 sigmas (1 jour sur 1), mois -37.48 %
-- Gold (TVC:GOLD) : 3542.64 USD, jour -1.42 %, soit -1.1 sigmas (1 jour sur 4), mois -0.67 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 86.86 USD, jour -1.28 %, soit -0.6 sigmas (1 jour sur 2), mois -5.42 %
+- Gold (TVC:GOLD) : 3541.712 USD, jour -1.44 %, soit -1.2 sigmas (1 jour sur 4), mois -0.69 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 86.87 USD, jour -1.27 %, soit -0.6 sigmas (1 jour sur 2), mois -5.41 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.0665499999999999 USD, jour -0.03 %, soit -0.1 sigmas (1 jour sur 1), mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45175.46 EUR, jour -1.53 %, soit -0.6 sigmas (1 jour sur 2), mois -16.73 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.066 , jour 0.8 %, soit +1.0 sigmas (1 jour sur 3), mois 3.94 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45175.49 EUR, jour -1.53 %, soit -0.6 sigmas (1 jour sur 2), mois -16.73 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.064 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 3), mois 3.9 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
 - The SEC Asked Anthropic How Its Confidential IPO Drafts Reached the Press - Deep Quarry (https://news.google.com/rss/articles/CBMihAFBVV95cUxQbU1UNTVPdDRicmZuSUVyaGxfQmJ4X0JiZnhTOWY4Z0VnS3pCV1JnSm9Lb09hYUU2YkdJSzVFa1VzWGRWc2tONHkyYmVPV18tTHkxa3pZUENWalFUMFZ2ZHVJVHRJQ1pYOGJLYmd4MmhjTnJaVGEwbkIxMFpHTmV2SEJpdFI?oc=5)
@@ -56,9 +56,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour -40.63 %, mois 19.74 %, prix 12.07 USD, capi 8990340270, PER None, volume x9.72 la normale
-- Cogent Communications Holdings Inc (NASDAQ:CCOI, secteur Communications) jour -30.5 %, mois -7.48 %, prix 2.905 USD, capi 214032227, PER None, volume x1.78 la normale
+- Cogent Communications Holdings Inc (NASDAQ:CCOI, secteur Communications) jour -30.5 %, mois -7.48 %, prix 2.905 USD, capi 214032227, PER None, volume x1.79 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -21.02 %, mois 6.11 %, prix 1.39 USD, capi 260009738.00000003, PER 6.5, volume x0.96 la normale
-- Arbutus Biopharma Corporation (NASDAQ:ABUS, secteur Health Technology) jour -18.21 %, mois -24.94 %, prix 3.145 USD, capi 589410941, PER 2.8, volume x6.4 la normale
+- Arbutus Biopharma Corporation (NASDAQ:ABUS, secteur Health Technology) jour -18.21 %, mois -24.94 %, prix 3.145 USD, capi 589410941, PER 2.8, volume x6.45 la normale
 - Polibeli Group Ltd Class A (NASDAQ:PLBL, secteur Retail Trade) jour -15.39 %, mois -16.25 %, prix 6.65 USD, capi 2879805522, PER None, volume x1.56 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 341182994.51457, PER 4.0, volume x22.53 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour -14.19 %, mois 87.05 %, prix 2.6 USD, capi 794738718, PER None, volume x0.79 la normale
@@ -127,7 +127,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Anthropic, PBC Class A (TRADEGATE:1ANT, secteur Technology Services) jour -2.13 %, mois 76.07 %, prix 141.56 EUR, capi 1931608788538.4053, PER None, volume x0.8 la normale
 - Hamborner REIT AG (XETR:HABA, secteur Finance) jour -1.87 %, mois -16.18 %, prix 3.42 EUR, capi 283481597, PER None, volume x1.08 la normale
 - TUI AG (GETTEX:TUI1, secteur Consumer Services) jour -1.73 %, mois 2.8 %, prix 7.06 EUR, capi 3622042700, PER 7.2, volume x1.34 la normale
-- Anthropic, PBC Class A (GETTEX:1ANT, secteur Technology Services) jour -1.43 %, mois 76.57 %, prix 142.4 EUR, capi 1931608788538.4053, PER None, volume x0.75 la normale
+- Henkel AG & Co. KGaA (XETR:HEN, secteur Process Industries) jour -1.39 %, mois -0.95 %, prix 78 EUR, capi 33327755276.999996, PER 16.6, volume x0.89 la normale
 
 ÉCRAN Allemagne : volumes anormaux :
 - PT Bank Mandiri (Persero) Tbk (FWB:PQ9, secteur Finance) jour 17.28 %, mois 18.52 %, prix 0.224 EUR, capi 18846676541.72232, PER 6.6, volume x43.33 la normale
@@ -334,6 +334,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bouygues SA (EURONEXT:EN, secteur Industrial Services) jour -0.12 %, mois 12.51 %, prix 48.2 EUR, capi 18632456621, PER 24.1, volume x0.42 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
+- [Intelligence artificielle] Inside the race to track America’s most powerful AI chips - NBC News
+- [Intelligence artificielle] Should Nvidia Investors Be Worried About Anthropic's Custom Chip Deals? - The Globe and Mail
+- [Rachats et fusions] ABCB: Ameris to buy BOCF Holding in stock deal, 0.6279 shares each - Quantisnow
+- [Résultats d'entreprises] ‘Combined They Would Be a More Powerful Force,’ Says ARK’s Brett Winton. Tesla Has Sunk 14% This Year. Here’s When He Expects Merger Talks to Resume - AOL.ca
+- [Petites valeurs en croissance] RTX (RTX) Has The Market Watching, But What Is Behind The Fresh Attention? - Simply Wall St
+- [Crypto] What Could 100 Solana Be Worth if SOL Recovered Its Previous Market Value? - 24/7 Wall St.
 - [Banques centrales et taux] La Fed pourrait devoir relever ses taux au-dessus du niveau neutre, estime Timmer, de Fidelity - Zonebourse Suisse
 - [Intelligence artificielle] 3 of My Favorite AI Stocks for 2027 - The Motley Fool
 - [Petites valeurs en croissance] Cleveland-Cliffs (CLF) Is Back In Focus, But What Is The Market Watching? - Simply Wall St
@@ -436,12 +443,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Dear Perion Stock Fans, Mark Your Calendars for December 31 - Barchart.com
 - [Défense, énergie, matières premières] 4 Low-Beta Defensive Stocks to Buy as Consumer Confidence Shrinks - Nasdaq
 - [Anthropic] Anthropic Stock Outruns Alphabet as AI Spending Fuels Divergence - BigGo Finance
-- [Intelligence artificielle] Nvidia's position in the AI market is weakening, and Huang's problems continue - media - Українські Національні Новини (УНН)
-- [Petites valeurs en croissance] Near-Term Profitability Guidance Dip Creates Opportunity to Add to Valvoline (VVV) - Yahoo Finance
-- [Pays émergents] FPI outflows don't indicate weakness in Indian market: MoS Finance - Business Standard
-- [Pays émergents] Dr Reddy's Q1FY27 revenue falls to ₹8,071 Cr on semaglutide hit - scanx.trade
-- [Anthropic] Bank Nova Scotia Halifax Pfd 3 (BNS): Scotia notes linked to Anthropic stock, 50% downside buffer - Quantisnow
-- [Anthropic] Bank of Nova Scotia Auto-Callable Note Linked to Anthropic Stock - kalkine.com
-- [Rachats et fusions] Surf Air Mobility to Acquire Tuvoli, Adding Financial Technology... - Quantisnow
-- [Crypto] USDT Holds Over 9% of the Crypto Market for a Record 27 Days as EU Deadline Nears - Finance Magnates
-- [Anthropic] Claude Cut Deal Underwriting to “15 Minutes” From 6 to 8 Hours.
+- [Intelligence artificielle] Nvidia's position in the AI market is weakening, and Huang's problems continue - media - Украї
