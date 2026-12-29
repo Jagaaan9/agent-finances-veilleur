@@ -12,10 +12,10 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3562.5017 , jour 0.25 %, soit +0.3 sigmas (1 jour sur 2), mois 2.3 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.56 USD, jour 0.78 %, soit +0.1 sigmas (1 jour sur 1), mois -37.48 %
 - Gold (TVC:GOLD) : 3542.561 USD, jour -1.42 %, soit -1.1 sigmas (1 jour sur 4), mois -0.66 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 86.92 USD, jour -1.22 %, soit -0.6 sigmas (1 jour sur 2), mois -5.36 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 86.86 USD, jour -1.28 %, soit -0.6 sigmas (1 jour sur 2), mois -5.42 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.0665499999999999 USD, jour -0.03 %, soit -0.1 sigmas (1 jour sur 1), mois -2.5 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45268.29 EUR, jour -1.33 %, soit -0.5 sigmas (1 jour sur 2), mois -16.56 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.068 , jour 0.84 %, soit +1.1 sigmas (1 jour sur 4), mois 3.98 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45259.48 EUR, jour -1.35 %, soit -0.5 sigmas (1 jour sur 2), mois -16.58 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.064 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 3), mois 3.9 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
 - The SEC Asked Anthropic How Its Confidential IPO Drafts Reached the Press - Deep Quarry (https://news.google.com/rss/articles/CBMihAFBVV95cUxQbU1UNTVPdDRicmZuSUVyaGxfQmJ4X0JiZnhTOWY4Z0VnS3pCV1JnSm9Lb09hYUU2YkdJSzVFa1VzWGRWc2tONHkyYmVPV18tTHkxa3pZUENWalFUMFZ2ZHVJVHRJQ1pYOGJLYmd4MmhjTnJaVGEwbkIxMFpHTmV2SEJpdFI?oc=5)
@@ -44,15 +44,15 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN États-Unis : plus fortes hausses :
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 434462221.1644399, PER 0.0, volume x16.5 la normale
-- Critical Metals Corp. (NASDAQ:CRML, secteur Non-Energy Minerals) jour 19.09 %, mois 37.5 %, prix 4.18 USD, capi 845301146, PER None, volume x3.03 la normale
+- Critical Metals Corp. (NASDAQ:CRML, secteur Non-Energy Minerals) jour 19.09 %, mois 37.5 %, prix 4.18 USD, capi 845301146, PER None, volume x3.04 la normale
 - Cypherpunk Technologies Inc. (NASDAQ:CYPH, secteur Finance) jour 16.9 %, mois -5.31 %, prix 16.05 USD, capi 204634104, PER 0.9, volume x1.42 la normale
 - SES AI Corporation (NYSE:SES, secteur Producer Manufacturing) jour 16.43 %, mois 0.97 %, prix 8.29 USD, capi 2540638507.1200004, PER None, volume x0.79 la normale
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9418003427.136375, PER 22.7, volume x885.43 la normale
 - Yatsen Holding Ltd. Sponsored ADR Class A (NYSE:YSG, secteur Consumer Non-Durables) jour 16.0 %, mois 71.6 %, prix 2.9 USD, capi 234654505, PER None, volume x1.77 la normale
 - Cavvy Energy Ltd (OTC:PTOAF, secteur Energy Minerals) jour 15.32 %, mois -9.4 %, prix 1.06 USD, capi 308435661.2139, PER 17.6, volume x2.45 la normale
 - NGL Energy Partners LP (NYSE:NGL, secteur Industrial Services) jour 12.35 %, mois 24.21 %, prix 17.29 USD, capi 1920891893, PER None, volume x1.93 la normale
 - KKR Real Estate Finance Trust, Inc. (NYSE:KREF, secteur Finance) jour 11.3 %, mois -1.66 %, prix 5.32 USD, capi 275993855, PER None, volume x0.82 la normale
 - Icahn Enterprises L.P. (NASDAQ:IEP, secteur Energy Minerals) jour 10.62 %, mois 6.51 %, prix 2.865 USD, capi 1960529554, PER None, volume x1.09 la normale
-- Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 9.36 %, mois 23.91 %, prix 3.68 USD, capi 1029777024, PER None, volume x0.4 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour -40.63 %, mois 19.74 %, prix 12.07 USD, capi 8990340270, PER None, volume x9.72 la normale
@@ -311,13 +311,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.4 %, mois 1.71 %, prix 281.75 USD, capi 3522306958496, PER 14.7, volume x0.64 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.59 %, mois 2.3 %, prix 285.55 USD, capi 3522306958496, PER 14.9, volume x0.73 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.59 %, mois 2.3 %, prix 285.55 USD, capi 3522306958496, PER 14.9, volume x0.74 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.08 %, mois 3.47 %, prix 42.88 USD, capi 3522306958496, PER 2.2, volume x0.89 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.82 %, mois 2.86 %, prix 42.4 USD, capi 3522306958496, PER 2.2, volume x0.57 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.8 %, mois 12.0 %, prix 56.69 USD, capi 1863780877414, PER 1.9, volume x1.04 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -4.54 %, mois 13.05 %, prix 712.35 USD, capi 843762724301, PER 6.4, volume x0.76 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.07 %, mois -3.34 %, prix 311.19 USD, capi 827009983252, PER 13.1, volume x0.53 la normale
-- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -3.42 %, mois 0.51 %, prix 117.32 USD, capi 594151333899.1698, PER 6.5, volume x1.16 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.07 %, mois -3.34 %, prix 311.19 USD, capi 827009983252, PER 13.1, volume x0.54 la normale
+- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -3.42 %, mois 0.51 %, prix 117.32 USD, capi 594151333899.1698, PER 6.5, volume x1.17 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -2.18 %, mois -2.05 %, prix 43.95 USD, capi 404136243092.46356, PER 11.8, volume x0.63 la normale
 - Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D- (NYSE:ORCL/PD, secteur Technology Services) jour -1.56 %, mois 6.06 %, prix 37.96 USD, capi 369544306025, PER 6.5, volume x0.38 la normale
 
@@ -334,6 +334,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bouygues SA (EURONEXT:EN, secteur Industrial Services) jour -0.12 %, mois 12.51 %, prix 48.2 EUR, capi 18632456621, PER 24.1, volume x0.42 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stock Market Today: Nasdaq Futures Edge Up While Dow, S&P 500 Hold Steady as Santa Rally Hopes Linger - CoinCodex
+- [Intelligence artificielle] ‘Muddled middle’: the US AI chip dilemma – stop China or keep selling to it? - South China Morning Post
+- [Crypto] SOL price on Dec 29, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 29, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
 - [Intelligence artificielle] 3 of My Favorite AI Stocks for 2027 - Yahoo Finance
 - [Rachats et fusions] Dear Perion Stock Fans, Mark Your Calendars for December 31 - Yahoo Finance
@@ -440,7 +444,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Trump Let the Chip Export Bill Move Forward—Why I’m Still Buying Nvidia Around $140 - 24/7 Wall St.
 - [Rachats et fusions] SpiceJet invites US-based Cow Group for talks on takeover bid - The Bangladesh Monitor
 - [Crypto] Bitcoin's 45% crash may be masking an even bigger threat to crypto - Yahoo Finance
-- [Anthropic] Cathie Wood and Jim Cramer Are Both Buying Anthropic. The Stock Has Soared 69% in a Month. Should You Follow Them In? - 24/7 Wall St.
-- [Marchés mondiaux] Alphabet Slips on Gemini Hack, Cyber Stocks Rally: Stock Market Today - Benzinga
-- [Marchés mondiaux] Wall Street struggles for direction as AI concerns and rising yields weigh on stocks - The Economic Times
-- [Banques centrales et taux] Les minutes de la Fed préciseront le débat su
+- [
