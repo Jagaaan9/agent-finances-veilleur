@@ -1,21 +1,21 @@
 PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
-- Anthropic, PBC Class A (NASDAQ:ANT) : 150.34 USD, jour -2.48 %, soit -0.6 sigmas (1 jour sur 2), mois 76.89 %
+- Anthropic, PBC Class A (NASDAQ:ANT) : 150.34 USD, jour -2.48 %, soit -0.5 sigmas (1 jour sur 2), mois 76.89 %
 - iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 132.66 EUR, jour 0.25 %, soit +0.4 sigmas (1 jour sur 1), mois 4.37 %
-- S&P 500 (SP:SPX) : 7393.4 , jour -0.34 %, soit -0.4 sigmas (1 jour sur 2), mois 1.8 %
-- NASDAQ Composite Index (NASDAQ:IXIC) : 24936.3321 , jour -0.61 %, soit -0.5 sigmas (1 jour sur 2), mois 4.08 %
+- S&P 500 (SP:SPX) : 7393.4 , jour -0.34 %, soit -0.5 sigmas (1 jour sur 2), mois 1.8 %
+- NASDAQ Composite Index (NASDAQ:IXIC) : 24936.3321 , jour -0.61 %, soit -0.6 sigmas (1 jour sur 2), mois 4.08 %
 - CAC 40 Index (EURONEXT:PX1) : 8396.09 , jour -0.06 %, soit -0.1 sigmas (1 jour sur 1), mois 3.57 %
 - STOXX 50 (TVC:SX5E) : 6296.89 EUR, jour 0.1 %, soit +0.1 sigmas (1 jour sur 1), mois 4.44 %
 - Japan 225 Index (TVC:NI225) : 60755.74 JPY, jour 1.35 %, soit +1.0 sigmas (1 jour sur 4), mois 5.35 %
 - Hang Seng Index (TVC:HSI) : 22496.1 HKD, jour 0.5 %, soit +0.5 sigmas (1 jour sur 2), mois 1.04 %
 - SSE Composite Index (SSE:000001) : 3562.5017 , jour 0.25 %, soit +0.3 sigmas (1 jour sur 2), mois 2.3 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.56 USD, jour 0.78 %, soit +0.1 sigmas (1 jour sur 1), mois -37.48 %
-- Gold (TVC:GOLD) : 3539.675 USD, jour -1.5 %, soit -1.2 sigmas (1 jour sur 5), mois -0.75 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 86.84 USD, jour -1.31 %, soit -0.6 sigmas (1 jour sur 2), mois -5.44 %
+- Gold (TVC:GOLD) : 3541.55 USD, jour -1.45 %, soit -1.2 sigmas (1 jour sur 5), mois -0.69 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 86.86 USD, jour -1.28 %, soit -0.6 sigmas (1 jour sur 2), mois -5.42 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.0665499999999999 USD, jour -0.03 %, soit -0.1 sigmas (1 jour sur 1), mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45140.23 EUR, jour -1.61 %, soit -0.6 sigmas (1 jour sur 2), mois -16.8 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.066 , jour 0.8 %, soit +1.0 sigmas (1 jour sur 3), mois 3.94 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45156.07 EUR, jour -1.57 %, soit -0.6 sigmas (1 jour sur 2), mois -16.77 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.064 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 3), mois 3.9 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
 - The SEC Asked Anthropic How Its Confidential IPO Drafts Reached the Press - Deep Quarry (https://news.google.com/rss/articles/CBMihAFBVV95cUxQbU1UNTVPdDRicmZuSUVyaGxfQmJ4X0JiZnhTOWY4Z0VnS3pCV1JnSm9Lb09hYUU2YkdJSzVFa1VzWGRWc2tONHkyYmVPV18tTHkxa3pZUENWalFUMFZ2ZHVJVHRJQ1pYOGJLYmd4MmhjTnJaVGEwbkIxMFpHTmV2SEJpdFI?oc=5)
@@ -24,22 +24,22 @@ POSITIONS ET INDICES :
 
 PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; ce sont des mesures de risque, pas des conseils) :
 (fourchettes à 80 % depuis la dernière clôture ; P = probabilité à 5 jours ; « commun » = trop peu d'historique, modèle appris sur les autres marchés)
-- NASDAQ:ANT : sigma 4.33 %/j, vol an 68.7 %, commun 25 j ; 154.16 le 12-28 -> 1 j [146.54 ; 162.18], 5 j [136.02 ; 174.72] ; P -5%:28.8% +5%:29.7% -10%:13.6% +10%:15.7%
+- NASDAQ:ANT : sigma 4.82 %/j, vol an 76.5 %, commun 26 j ; 150.34 le 12-29 -> 1 j [142.08 ; 159.08], 5 j [131.72 ; 171.59] ; P -5%:29.8% +5%:30.7% -10%:14.7% +10%:17.0%
 - EURONEXT:IWDA : sigma 0.68 %/j, vol an 10.9 %, normal x1.16 ; 132.66 le 12-29 -> 1 j [131.58 ; 133.75], 5 j [129.95 ; 135.43] ; P -5%:0.5% +5%:0.6% -10%:0.0% +10%:0.0%
-- SP:SPX : sigma 0.82 %/j, vol an 13.0 %, normal x1.2 ; 7419 le 12-28 -> 1 j [7346.5 ; 7492.1], 5 j [7245.6 ; 7596.5] ; P -5%:0.9% +5%:1.1% -10%:0.0% +10%:0.0%
-- NASDAQ:IXIC : sigma 1.18 %/j, vol an 18.8 %, normal x1.15 ; 25091 le 12-28 -> 1 j [24735 ; 25451], 5 j [24252 ; 25958] ; P -5%:3.4% +5%:4.0% -10%:0.1% +10%:0.2%
+- SP:SPX : sigma 0.67 %/j, vol an 10.6 %, normal x0.99 ; 7393.4 le 12-29 -> 1 j [7334.2 ; 7453.1], 5 j [7247.4 ; 7542.4] ; P -5%:0.4% +5%:0.5% -10%:0.0% +10%:0.0%
+- NASDAQ:IXIC : sigma 1.0 %/j, vol an 15.9 %, normal x0.98 ; 24936 le 12-29 -> 1 j [24636 ; 25240], 5 j [24220 ; 25674] ; P -5%:2.0% +5%:2.4% -10%:0.1% +10%:0.1%
 - EURONEXT:PX1 : sigma 0.54 %/j, vol an 8.6 %, calme x0.73 ; 8396.1 le 12-29 -> 1 j [8340.3 ; 8452.3], 5 j [8240.1 ; 8555] ; P -5%:0.2% +5%:0.3% -10%:0.0% +10%:0.0%
 - TVC:SX5E : sigma 0.67 %/j, vol an 10.6 %, normal x0.96 ; 6296.9 le 12-29 -> 1 j [6245.1 ; 6349.1], 5 j [6166.4 ; 6430.1] ; P -5%:0.3% +5%:0.4% -10%:0.0% +10%:0.0%
 - TVC:NI225 : sigma 1.3 %/j, vol an 20.6 %, normal x1.01 ; 59947 le 12-28 -> 1 j [59019 ; 60890], 5 j [57765 ; 62212] ; P -5%:4.5% +5%:5.2% -10%:0.2% +10%:0.4%
 - TVC:HSI : sigma 1.12 %/j, vol an 17.9 %, normal x1.14 ; 22384 le 12-28 -> 1 j [22100 ; 22671], 5 j [21746 ; 23040] ; P -5%:2.4% +5%:2.8% -10%:0.2% +10%:0.3%
 - SSE:000001 : sigma 0.72 %/j, vol an 11.5 %, normal x0.93 ; 3553.7 le 12-28 -> 1 j [3524.8 ; 3582.7], 5 j [3491.2 ; 3617.3] ; P -5%:0.5% +5%:0.5% -10%:0.0% +10%:0.0%
-- TVC:VIX : sigma 10.61 %/j, vol an 168.5 %, agité x1.66 ; 15.43 le 12-28 -> 1 j [13.647 ; 17.446], 5 j [12.185 ; 19.539] ; P -5%:38.1% +5%:38.7% -10%:27.1% +10%:29.0%
+- TVC:VIX : sigma 6.57 %/j, vol an 104.3 %, normal x1.03 ; 15.55 le 12-29 -> 1 j [14.412 ; 16.778], 5 j [13.239 ; 18.265] ; P -5%:33.0% +5%:33.8% -10%:19.0% +10%:21.2%
 - TVC:GOLD : sigma 1.24 %/j, vol an 23.7 %, calme x0.79 ; 3603.1 le 12-28 -> 1 j [3548.4 ; 3658.7], 5 j [3469.6 ; 3741.7] ; P -5%:4.5% +5%:5.3% -10%:0.1% +10%:0.3%
 - TVC:UKOIL : sigma 2.22 %/j, vol an 42.5 %, normal x0.82 ; 90.15 le 12-28 -> 1 j [87.794 ; 92.57], 5 j [84.203 ; 96.517] ; P -5%:16.1% +5%:17.2% -10%:3.3% +10%:4.5%
 - FX:EURUSD : sigma 0.33 %/j, vol an 6.4 %, calme x0.79 ; 1.0698 le 12-28 -> 1 j [1.0654 ; 1.0743], 5 j [1.0586 ; 1.0812] ; P -5%:0.0% +5%:0.0% -10%:0.0% +10%:0.0%
 - BITSTAMP:BTCEUR : sigma 2.75 %/j, vol an 52.6 %, agité x1.58 ; 45879 le 12-28 -> 1 j [44410 ; 47396], 5 j [42606 ; 49403] ; P -5%:17.9% +5%:19.0% -10%:4.3% +10%:5.6%
 - TVC:US10Y : sigma 0.77 %/j, vol an 12.2 %, normal x0.89 ; 5.064 le 12-29 -> 1 j [5.0152 ; 5.1133], 5 j [4.9593 ; 5.1709] ; P -5%:0.2% +5%:0.2% -10%:0.0% +10%:0.0%
-FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 93.8 % du temps à 1 jour (16 vérifiées). Proche de 80 % = fiable ; nettement en dessous = il sous-estime le risque.
+FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 95.0 % du temps à 1 jour (20 vérifiées). Proche de 80 % = fiable ; nettement en dessous = il sous-estime le risque.
 MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité à toi (ta consigne : confiance faible, moyen ou élevé). Si ton avis s'écarte du modèle, explique l'écart avec des faits ; sans fait, pas d'avis tranché.
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -55,7 +55,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 9.36 %, mois 23.91 %, prix 3.68 USD, capi 1029777024, PER None, volume x0.4 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour -40.63 %, mois 19.74 %, prix 12.07 USD, capi 8990340270, PER None, volume x9.7 la normale
+- Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour -40.63 %, mois 19.74 %, prix 12.07 USD, capi 8990340270, PER None, volume x9.72 la normale
 - Cogent Communications Holdings Inc (NASDAQ:CCOI, secteur Communications) jour -30.5 %, mois -7.48 %, prix 2.905 USD, capi 214032227, PER None, volume x1.78 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -21.02 %, mois 6.11 %, prix 1.39 USD, capi 260009738.00000003, PER 6.5, volume x0.96 la normale
 - Arbutus Biopharma Corporation (NASDAQ:ABUS, secteur Health Technology) jour -18.21 %, mois -24.94 %, prix 3.145 USD, capi 589410941, PER 2.8, volume x6.4 la normale
@@ -75,7 +75,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 738022345.9296, PER 8.5, volume x32.19 la normale
 - Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 467215540.67491996, PER None, volume x28.89 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 341182994.51457, PER 4.0, volume x22.53 la normale
-- Lifezone Metals Limited (NYSE:LZM, secteur Non-Energy Minerals) jour -8.49 %, mois 16.87 %, prix 3.88 USD, capi 383342147, PER None, volume x20.08 la normale
+- Lifezone Metals Limited (NYSE:LZM, secteur Non-Energy Minerals) jour -8.49 %, mois 16.87 %, prix 3.88 USD, capi 383342147, PER None, volume x20.09 la normale
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 434462221.1644399, PER 0.0, volume x16.5 la normale
 
 ÉCRAN France : plus fortes hausses :
@@ -127,7 +127,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Anthropic, PBC Class A (TRADEGATE:1ANT, secteur Technology Services) jour -2.13 %, mois 76.07 %, prix 141.56 EUR, capi 1931608788538.4053, PER None, volume x0.8 la normale
 - Hamborner REIT AG (XETR:HABA, secteur Finance) jour -1.87 %, mois -16.18 %, prix 3.42 EUR, capi 283481597, PER None, volume x1.08 la normale
 - TUI AG (GETTEX:TUI1, secteur Consumer Services) jour -1.73 %, mois 2.8 %, prix 7.06 EUR, capi 3622042700, PER 7.2, volume x1.34 la normale
-- Anthropic, PBC Class A (GETTEX:1ANT, secteur Technology Services) jour -1.69 %, mois 76.09 %, prix 142.02 EUR, capi 1931608788538.4053, PER None, volume x0.75 la normale
+- Anthropic, PBC Class A (GETTEX:1ANT, secteur Technology Services) jour -1.41 %, mois 76.59 %, prix 142.42 EUR, capi 1931608788538.4053, PER None, volume x0.75 la normale
 
 ÉCRAN Allemagne : volumes anormaux :
 - PT Bank Mandiri (Persero) Tbk (FWB:PQ9, secteur Finance) jour 17.28 %, mois 18.52 %, prix 0.224 EUR, capi 18846676541.72232, PER 6.6, volume x43.33 la normale
@@ -313,10 +313,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.4 %, mois 1.71 %, prix 281.75 USD, capi 3522306958496, PER 14.7, volume x0.63 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.59 %, mois 2.3 %, prix 285.55 USD, capi 3522306958496, PER 14.9, volume x0.7 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.08 %, mois 3.47 %, prix 42.88 USD, capi 3522306958496, PER 2.2, volume x0.89 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.82 %, mois 2.86 %, prix 42.4 USD, capi 3522306958496, PER 2.2, volume x0.54 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.82 %, mois 2.86 %, prix 42.4 USD, capi 3522306958496, PER 2.2, volume x0.57 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.8 %, mois 12.0 %, prix 56.69 USD, capi 1863780877414, PER 1.9, volume x1.04 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -4.54 %, mois 13.05 %, prix 712.35 USD, capi 843762724301, PER 6.4, volume x0.75 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.07 %, mois -3.34 %, prix 311.19 USD, capi 827009983252, PER 13.1, volume x0.43 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.07 %, mois -3.34 %, prix 311.19 USD, capi 827009983252, PER 13.1, volume x0.46 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -3.42 %, mois 0.51 %, prix 117.32 USD, capi 594151333899.1698, PER 6.5, volume x1.16 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -2.18 %, mois -2.05 %, prix 43.95 USD, capi 404136243092.46356, PER 11.8, volume x0.63 la normale
 - Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D- (NYSE:ORCL/PD, secteur Technology Services) jour -1.56 %, mois 6.06 %, prix 37.96 USD, capi 369544306025, PER 6.5, volume x0.38 la normale
@@ -334,6 +334,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bouygues SA (EURONEXT:EN, secteur Industrial Services) jour -0.12 %, mois 12.51 %, prix 48.2 EUR, capi 18632456621, PER 24.1, volume x0.42 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] La Fed pourrait devoir relever ses taux au-dessus du niveau neutre, estime Timmer, de Fidelity - Zonebourse
+- [Chine et Asie] China, HK stocks end higher as tech rebounds - Business Recorder
+- [Résultats d'entreprises] KPIT Technologies Faces Analyst Downgrades as Revenue Outlook Remains Muted - scanx.trade
+- [Crypto] The World’s Biggest Bitcoin ETF Has Given Up All Its Gains. Is It Time to Buy, or Is the Quantum Risk Too Great? - Nasdaq
 - [Anthropic] How to Play the Selloff in Anthropic Stock - Barchart.com
 - [Anthropic] Anthropic Faces an Unexpected Challenge Heading Into 2027 - TradingView
 - [Anthropic (FR)] Wall Street clôture en baisse, les géants de la tech boudés - Le Figaro
@@ -440,9 +444,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Claude Cut Deal Underwriting to “15 Minutes” From 6 to 8 Hours. Time to Buy Anthropic? - TIKR.com
 - [Marchés mondiaux] Wall Street muted as AI trade jitters, rising yields sap risk appetite - Reuters
 - [Marchés mondiaux] Aptiv investors get more bad news. Wall Street still thinks the stock can take off. - MarketWatch
-- [Intelligence artificielle] Nvidia's AI Grip Weakens as Google Chip Competition Grows - Global Banking & Finance Review
-- [Défense, énergie, matières premières] Defense Stocks Worth Watching - December 29th - MarketBeat
-- [Crypto] Bitcoin In Sturdy Spot While Waiting for Return of New Buyers -- Market Talk - Moomoo
-- [Anthropic] Claude Users Are Canceling in Anger, but Anthropic Investors Are Not Selling - BeInCrypto
-- [Anthropic (FR)] Binance clôture le Button Game : Anthropic Edition avec un prix de 30 000 $ remis au gagnant - Traders Union
-- [Bourse de Paris et Europe] La gé
+- [Intelligence artificielle] Nvidia's AI Grip Weakens as Google Chip Competition Grows - Global Banking & Fin
