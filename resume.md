@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22496.1 HKD, jour 0.5 %, soit +0.5 sigmas (1 jour sur 2), mois 1.04 %
 - SSE Composite Index (SSE:000001) : 3562.5017 , jour 0.25 %, soit +0.3 sigmas (1 jour sur 2), mois 2.3 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.56 USD, jour 0.78 %, soit +0.1 sigmas (1 jour sur 1), mois -37.48 %
-- Gold (TVC:GOLD) : 3544.72 USD, jour 0.06 %, soit +0.1 sigmas (1 jour sur 1), mois -2.98 %
+- Gold (TVC:GOLD) : 3545.01 USD, jour 0.07 %, soit +0.1 sigmas (1 jour sur 1), mois -2.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 87.12 USD, jour -0.99 %, soit -0.5 sigmas (1 jour sur 2), mois -3.86 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.0665499999999999 USD, jour -0.03 %, soit -0.1 sigmas (1 jour sur 1), mois -2.5 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45302.16 EUR, jour -1.25 %, soit -0.5 sigmas (1 jour sur 2), mois -16.5 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45234.93 EUR, jour -1.4 %, soit -0.5 sigmas (1 jour sur 2), mois -16.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.064 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 3), mois 3.9 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -57,7 +57,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 ÉCRAN États-Unis : plus fortes baisses :
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour -40.63 %, mois 19.74 %, prix 12.07 USD, capi 8990340270, PER None, volume x9.79 la normale
 - Cogent Communications Holdings Inc (NASDAQ:CCOI, secteur Communications) jour -30.5 %, mois -7.48 %, prix 2.905 USD, capi 214032227, PER None, volume x1.79 la normale
-- Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -21.02 %, mois 6.11 %, prix 1.39 USD, capi 260009738.00000003, PER 6.5, volume x0.96 la normale
+- Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -21.02 %, mois 6.11 %, prix 1.39 USD, capi 260009738.00000003, PER 6.5, volume x0.97 la normale
 - Arbutus Biopharma Corporation (NASDAQ:ABUS, secteur Health Technology) jour -18.21 %, mois -24.94 %, prix 3.145 USD, capi 589410941, PER 2.8, volume x6.46 la normale
 - Polibeli Group Ltd Class A (NASDAQ:PLBL, secteur Retail Trade) jour -15.39 %, mois -16.25 %, prix 6.65 USD, capi 2879805522, PER None, volume x1.56 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 341182994.51457, PER 4.0, volume x22.53 la normale
@@ -76,7 +76,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - CAB Payments Holdings PLC (OTC:CABPF, secteur Finance) jour -4.22 %, mois 2.34 %, prix 1.1206 USD, capi 292155412.4743, PER 10.8, volume x26.94 la normale
 - AGF Management Limited Class B (OTC:AGFMF, secteur Finance) jour 0.92 %, mois -4.66 %, prix 9.82 USD, capi 617973000.6285, PER 6.4, volume x24.95 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 341182994.51457, PER 4.0, volume x22.53 la normale
-- Lifezone Metals Limited (NYSE:LZM, secteur Non-Energy Minerals) jour -8.49 %, mois 16.87 %, prix 3.88 USD, capi 383342147, PER None, volume x20.13 la normale
+- Lifezone Metals Limited (NYSE:LZM, secteur Non-Energy Minerals) jour -8.49 %, mois 16.87 %, prix 3.88 USD, capi 383342147, PER None, volume x20.14 la normale
 
 ÉCRAN France : plus fortes hausses :
 - SES SA FDR (Class A) (EURONEXT:SESG, secteur Communications) jour 5.28 %, mois 13.65 %, prix 5.18 EUR, capi 2049499179, PER None, volume x0.79 la normale
@@ -298,7 +298,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 0.01 %, mois 83.8 %, prix 253.77 USD, capi 13500043230, PER 106.4, volume x0.42 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -1.7 %, mois 72.49 %, prix 151.76 USD, capi 1613247071590.4507, PER None, volume x0.63 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -1.7 %, mois 72.49 %, prix 151.76 USD, capi 1613247071590.4507, PER None, volume x0.65 la normale
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 19.83 %, mois 52.75 %, prix 139 GBX, capi 550644175, PER None, volume x1.7 la normale
 - Eco (Atlantic) Oil & Gas Ltd. (LSE:ECO, secteur Energy Minerals) jour 4.4 %, mois 41.88 %, prix 49.8 GBX, capi 215453012.63736, PER None, volume x2.41 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 39.8 %, prix 692 GBX, capi 8610533771, PER 54.3, volume x0.37 la normale
@@ -334,6 +334,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bouygues SA (EURONEXT:EN, secteur Industrial Services) jour -0.12 %, mois 12.51 %, prix 48.2 EUR, capi 18632456621, PER 24.1, volume x0.42 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest - The Motley Fool
+- [Banques centrales et taux] EUR/USD Près de 1,067 Avant les Minutes de la Fed, Rendement 10 Ans > - FinanceFeeds
+- [Crypto] Metaplanet Starts a Waitlist for Its Bitcoin-Back Credit Card - Yahoo Finance
 - [Rachats et fusions] Concord Medical Announces Entry into Share Purchase Agreement for the Sale of Ascendium Group Limited - Quantisnow
 - [Crypto] Bitcoin Price Prediction: Rally Hits Exhaustion Phase as BTC Rejects Move Above $50K - FXEmpire
 - [Banques centrales et taux] PDG GraniteShares : l'or pourrait établir un nouveau record en 2027 - IDNFinancials
@@ -442,7 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - The Globe and Mail
 - [Anthropic (FR)] Anthropic porte Claude sur puces AMD en trois jours face à CUDA - www.linformatique.org
 - [Défense, énergie, matières premières] T3 Defense Inc. (DFNS) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Bourse de Paris et Europe] Bourse de Tokyo : le Nikkei rebondit de 1,35 % ce 29 décembre 2026 - Le Revenu
-- [Rachats et fusions] Willow Lane Signs Merger Deal With Boost Run | WLAC SEC Filing - Form 425 - StockTitan
-- [Anthropic] Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - Yahoo Finance
-- [
+- [Bourse de Paris et Europe] Bourse de Tokyo : le 
