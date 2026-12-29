@@ -1,21 +1,21 @@
 PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
-- Anthropic, PBC Class A (NASDAQ:ANT) : 155.68 USD, jour 0.99 %, soit +0.2 sigmas (1 jour sur 1), mois 83.17 %
+- Anthropic, PBC Class A (NASDAQ:ANT) : 155.885 USD, jour 1.12 %, soit +0.3 sigmas (1 jour sur 1), mois 83.42 %
 - iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 132.66 EUR, jour 0.25 %, soit +0.3 sigmas (1 jour sur 1), mois 4.37 %
-- S&P 500 (SP:SPX) : 7395.77 , jour -0.31 %, soit -0.4 sigmas (1 jour sur 1), mois 1.83 %
-- NASDAQ Composite Index (NASDAQ:IXIC) : 25012.3813 , jour -0.31 %, soit -0.3 sigmas (1 jour sur 1), mois 4.4 %
+- S&P 500 (SP:SPX) : 7398.47 , jour -0.28 %, soit -0.3 sigmas (1 jour sur 1), mois 1.87 %
+- NASDAQ Composite Index (NASDAQ:IXIC) : 25031.5252 , jour -0.24 %, soit -0.2 sigmas (1 jour sur 1), mois 4.48 %
 - CAC 40 Index (EURONEXT:PX1) : 8396.09 , jour -0.06 %, soit -0.1 sigmas (1 jour sur 1), mois 3.57 %
-- STOXX 50 (TVC:SX5E) : 6301.26 EUR, jour 0.17 %, soit +0.3 sigmas (1 jour sur 1), mois 4.51 %
+- STOXX 50 (TVC:SX5E) : 6296.89 EUR, jour 0.1 %, soit +0.2 sigmas (1 jour sur 1), mois 4.44 %
 - Japan 225 Index (TVC:NI225) : 60755.74 JPY, jour 1.35 %, soit +1.0 sigmas (1 jour sur 4), mois 5.35 %
 - Hang Seng Index (TVC:HSI) : 22496.1 HKD, jour 0.5 %, soit +0.5 sigmas (1 jour sur 2), mois 1.04 %
 - SSE Composite Index (SSE:000001) : 3562.5017 , jour 0.25 %, soit +0.3 sigmas (1 jour sur 2), mois 2.3 %
-- VOLATILITY S&P 500 (TVC:VIX) : 15.59 USD, jour 0.97 %, soit +0.1 sigmas (1 jour sur 1), mois -37.36 %
-- Gold (TVC:GOLD) : 3555.01 USD, jour -1.07 %, soit -0.9 sigmas (1 jour sur 3), mois -0.32 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.84 USD, jour -0.17 %, soit -0.1 sigmas (1 jour sur 1), mois -4.36 %
+- VOLATILITY S&P 500 (TVC:VIX) : 15.69 USD, jour 1.62 %, soit +0.1 sigmas (1 jour sur 1), mois -36.96 %
+- Gold (TVC:GOLD) : 3553.37 USD, jour -1.12 %, soit -0.9 sigmas (1 jour sur 3), mois -0.36 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.8 USD, jour -0.22 %, soit -0.1 sigmas (1 jour sur 1), mois -4.4 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.0665499999999999 USD, jour -0.03 %, soit -0.1 sigmas (1 jour sur 1), mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45294.44 EUR, jour -1.27 %, soit -0.5 sigmas (1 jour sur 2), mois -16.51 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.066 , jour 0.8 %, soit +1.0 sigmas (1 jour sur 3), mois 3.94 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45287 EUR, jour -1.29 %, soit -0.5 sigmas (1 jour sur 2), mois -16.53 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.062 , jour 0.72 %, soit +0.9 sigmas (1 jour sur 3), mois 3.86 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
 - Anthropic’s soaring sales, steep losses put AI frenzy to IPO test - DD News (https://news.google.com/rss/articles/CBMikwFBVV95cUxNSTNtZHlVWV83bHVZZU9iN2FyYWNIVUdvNkpLQmRJd0xwVTJMblQ1N2k1UXVTSzg3aTcyUXVmQXFINHFDZW5WV0RVOU5md3NXVUFVZ2g5YU1BbUVoeVZrOHdWZDlTd0R3S2tMUHpZQzJMU3JDU3NjLU9GejJmSWdxLUFmYUtfZVhGR2k1WnNYNzVsdHM?oc=5)
@@ -42,65 +42,66 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN États-Unis : plus fortes hausses :
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 434462221.1644399, PER 0.0, volume x16.5 la normale
-- Cypherpunk Technologies Inc. (NASDAQ:CYPH, secteur Finance) jour 20.03 %, mois -2.77 %, prix 16.48 USD, capi 204634104, PER 0.9, volume x0.79 la normale
-- Critical Metals Corp. (NASDAQ:CRML, secteur Non-Energy Minerals) jour 19.94 %, mois 38.49 %, prix 4.21 USD, capi 845301146, PER None, volume x1.99 la normale
+- Critical Metals Corp. (NASDAQ:CRML, secteur Non-Energy Minerals) jour 20.23 %, mois 38.82 %, prix 4.22 USD, capi 845301146, PER None, volume x2.03 la normale
+- Cypherpunk Technologies Inc. (NASDAQ:CYPH, secteur Finance) jour 19.88 %, mois -2.89 %, prix 16.46 USD, capi 204634104, PER 0.9, volume x0.81 la normale
 - Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9418003427.136375, PER 22.7, volume x885.43 la normale
 - Cavvy Energy Ltd (OTC:PTOAF, secteur Energy Minerals) jour 14.23 %, mois -10.26 %, prix 1.05 USD, capi 308435661.2139, PER 17.4, volume x2.45 la normale
-- Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 12.88 %, mois 74.41 %, prix 20.5101 USD, capi 434997436, PER None, volume x0.52 la normale
-- IonQ, Inc. (NYSE:IONQ, secteur Electronic Technology) jour 9.94 %, mois 31.35 %, prix 32.51 USD, capi 13687417552, PER 85.1, volume x1.63 la normale
+- Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 13.21 %, mois 74.91 %, prix 20.57 USD, capi 434997436, PER None, volume x0.53 la normale
+- IonQ, Inc. (NYSE:IONQ, secteur Electronic Technology) jour 10.45 %, mois 31.96 %, prix 32.66 USD, capi 13687417552, PER 85.5, volume x1.68 la normale
+- Iambic Therapeutics, Inc. (NASDAQ:IAM, secteur Health Technology) jour 9.38 %, mois 42.37 %, prix 22.85 USD, capi 1022228720, PER None, volume x0.17 la normale
 - Arafura Rare Earths Limited (OTC:ARAFF, secteur Non-Energy Minerals) jour 9.37 %, mois 11.12 %, prix 0.1039 USD, capi 573278907.4569, PER None, volume x0.56 la normale
-- Iambic Therapeutics, Inc. (NASDAQ:IAM, secteur Health Technology) jour 9.14 %, mois 42.06 %, prix 22.8 USD, capi 1022228720, PER None, volume x0.17 la normale
-- Claros Mortgage Trust, Inc. (NYSE:CMTG, secteur Finance) jour 9.09 %, mois 8.33 %, prix 1.56 USD, capi 201752927, PER None, volume x0.52 la normale
+- Claros Mortgage Trust, Inc. (NYSE:CMTG, secteur Finance) jour 8.93 %, mois 8.17 %, prix 1.5577 USD, capi 201752927, PER None, volume x0.53 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour -34.53 %, mois 32.04 %, prix 13.31 USD, capi 8990340270, PER None, volume x3.33 la normale
-- Cogent Communications Holdings Inc (NASDAQ:CCOI, secteur Communications) jour -29.07 %, mois -5.57 %, prix 2.965 USD, capi 214032227, PER None, volume x0.51 la normale
-- Arbutus Biopharma Corporation (NASDAQ:ABUS, secteur Health Technology) jour -23.96 %, mois -30.22 %, prix 2.9239 USD, capi 589410941, PER 2.6, volume x3.22 la normale
-- Xerox Holdings Corporation (NASDAQ:XRX, secteur Electronic Technology) jour -15.28 %, mois 101.3 %, prix 1.4995 USD, capi 242633032, PER None, volume x1.96 la normale
+- Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour -36.2 %, mois 28.67 %, prix 12.97 USD, capi 8990340270, PER None, volume x3.55 la normale
+- Cogent Communications Holdings Inc (NASDAQ:CCOI, secteur Communications) jour -28.47 %, mois -4.78 %, prix 2.99 USD, capi 214032227, PER None, volume x0.53 la normale
+- Arbutus Biopharma Corporation (NASDAQ:ABUS, secteur Health Technology) jour -23.71 %, mois -30.0 %, prix 2.933164 USD, capi 589410941, PER 2.6, volume x3.32 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 341182994.51457, PER 4.0, volume x22.53 la normale
-- Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -12.22 %, mois 17.94 %, prix 1.545 USD, capi 260009738.00000003, PER 7.2, volume x0.35 la normale
-- GoPro, Inc. Class A (NASDAQ:GPRO, secteur Consumer Durables) jour -9.17 %, mois 45.84 %, prix 0.8142 USD, capi 200323893, PER None, volume x1.01 la normale
+- Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -14.16 %, mois 15.33 %, prix 1.5108 USD, capi 260009738.00000003, PER 7.1, volume x0.35 la normale
+- Xerox Holdings Corporation (NASDAQ:XRX, secteur Electronic Technology) jour -9.89 %, mois 114.12 %, prix 1.595 USD, capi 242633032, PER None, volume x2.07 la normale
+- GoPro, Inc. Class A (NASDAQ:GPRO, secteur Consumer Durables) jour -9.79 %, mois 44.84 %, prix 0.80865 USD, capi 200323893, PER None, volume x1.03 la normale
 - Hercules Metals Corp (OTC:BADEF, secteur Non-Energy Minerals) jour -8.7 %, mois 6.05 %, prix 0.7243 USD, capi 286085499.3381, PER None, volume x2.9 la normale
-- Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -8.22 %, mois 147.64 %, prix 2.625 USD, capi 835019510, PER None, volume x0.12 la normale
-- Cerro de Pasco Resources, Inc. (OTC:CDPMF, secteur Non-Energy Minerals) jour -7.72 %, mois 7.89 %, prix 0.41 USD, capi 263641892.60970002, PER None, volume x0.4 la normale
+- Cerro de Pasco Resources, Inc. (OTC:CDPMF, secteur Non-Energy Minerals) jour -8.32 %, mois 7.19 %, prix 0.40732 USD, capi 263641892.60970002, PER None, volume x0.41 la normale
+- Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -8.22 %, mois 147.64 %, prix 2.625 USD, capi 835019510, PER None, volume x0.13 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- Seatrium Limited (OTC:SMBMF, secteur Producer Manufacturing) jour 7.26 %, mois 3.81 %, prix 1.09 USD, capi 3640726848.1073, PER 8.8, volume x96.42 la normale
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9418003427.136375, PER 22.7, volume x885.43 la normale
+- Seatrium Limited (OTC:SMBMF, secteur Producer Manufacturing) jour 7.26 %, mois -8.4 %, prix 1.09 USD, capi 3640726848.1073, PER 8.8, volume x96.42 la normale
 - DRI Healthcare Trust (OTC:DHTRF, secteur Miscellaneous) jour 6.75 %, mois 8.62 %, prix 14.39 USD, capi 765910687.4232, PER 13.4, volume x73.46 la normale
 - Silver Pegasus Acquisition Corp. Class A (NASDAQ:SPEG, secteur Finance) jour 0.67 %, mois 0.67 %, prix 10.56 USD, capi 202399991, PER 30.6, volume x68.25 la normale
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 279675000, PER None, volume x47.71 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 738022345.9296, PER 8.5, volume x32.19 la normale
 - Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 467215540.67491996, PER None, volume x28.89 la normale
-- CAB Payments Holdings PLC (OTC:CABPF, secteur Finance) jour -4.22 %, mois 2.34 %, prix 1.1206 USD, capi 292155412.4743, PER 10.8, volume x26.94 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 341182994.51457, PER 4.0, volume x22.53 la normale
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 434462221.1644399, PER 0.0, volume x16.5 la normale
-- Lifezone Metals Limited (NYSE:LZM, secteur Non-Energy Minerals) jour -7.31 %, mois 18.37 %, prix 3.93 USD, capi 383342147, PER None, volume x14.4 la normale
+- Lifezone Metals Limited (NYSE:LZM, secteur Non-Energy Minerals) jour -5.9 %, mois 20.18 %, prix 3.99 USD, capi 383342147, PER None, volume x14.45 la normale
 
 ÉCRAN France : plus fortes hausses :
 - SES SA FDR (Class A) (EURONEXT:SESG, secteur Communications) jour 5.28 %, mois 13.65 %, prix 5.18 EUR, capi 2049499179, PER None, volume x0.79 la normale
-- OVH Groupe S.A. (EURONEXT:OVH, secteur Technology Services) jour 4.99 %, mois 39.32 %, prix 18.53 EUR, capi 2702198890, PER 297.9, volume x1.39 la normale
-- Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 4.36 %, mois -63.21 %, prix 2.87 EUR, capi 303494596, PER None, volume x0.42 la normale
-- UBISOFT Entertainment (EURONEXT:UBI, secteur Technology Services) jour 3.72 %, mois 48.73 %, prix 4.685 EUR, capi 628261201, PER None, volume x1.02 la normale
+- OVH Groupe S.A. (EURONEXT:OVH, secteur Technology Services) jour 4.99 %, mois 39.32 %, prix 18.53 EUR, capi 2702198890, PER 297.9, volume x1.64 la normale
+- Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 4.36 %, mois -63.21 %, prix 2.87 EUR, capi 303494596, PER None, volume x0.45 la normale
+- UBISOFT Entertainment (EURONEXT:UBI, secteur Technology Services) jour 3.72 %, mois 48.73 %, prix 4.685 EUR, capi 628261201, PER None, volume x1.23 la normale
 - Worldline SA (EURONEXT:WLN, secteur Commercial Services) jour 3.34 %, mois 25.17 %, prix 12.118 EUR, capi 665732162, PER None, volume x1.04 la normale
 - DBV Technologies SA (EURONEXT:DBV, secteur Health Technology) jour 3.25 %, mois -12.78 %, prix 1.652 EUR, capi 504269734, PER None, volume x0.91 la normale
-- Nanobiotix SA (EURONEXT:NANO, secteur Health Technology) jour 3.02 %, mois -23.72 %, prix 21.16 EUR, capi 1046565638, PER None, volume x0.46 la normale
-- 2CRSI SA (EURONEXT:AL2SI, secteur Electronic Technology) jour 2.82 %, mois 11.63 %, prix 19.3 EUR, capi 423450448, PER 25.5, volume x0.72 la normale
+- Nanobiotix SA (EURONEXT:NANO, secteur Health Technology) jour 3.02 %, mois -23.72 %, prix 21.16 EUR, capi 1046565638, PER None, volume x0.53 la normale
+- 2CRSI SA (EURONEXT:AL2SI, secteur Electronic Technology) jour 2.82 %, mois 11.63 %, prix 19.3 EUR, capi 423450448, PER 25.5, volume x0.77 la normale
 - X-FAB Silicon Foundries SE (EURONEXT:XFAB, secteur Electronic Technology) jour 1.99 %, mois 7.11 %, prix 5.03 EUR, capi 644276687, PER None, volume x0.86 la normale
-- Valneva SE (EURONEXT:VLA, secteur Health Technology) jour 1.83 %, mois -1.81 %, prix 2.339 EUR, capi 437291783, PER None, volume x0.82 la normale
+- Valneva SE (EURONEXT:VLA, secteur Health Technology) jour 1.83 %, mois -1.81 %, prix 2.339 EUR, capi 437291783, PER None, volume x0.91 la normale
 
 ÉCRAN France : plus fortes baisses :
 - Danone SA (EURONEXT:BN, secteur Consumer Non-Durables) jour -1.43 %, mois -2.88 %, prix 66.2 EUR, capi 43124481988, PER 21.9, volume x0.53 la normale
-- EssilorLuxottica SA (EURONEXT:EL, secteur Health Technology) jour -1.23 %, mois -8.5 %, prix 156.7 EUR, capi 73497180569, PER 29.3, volume x0.19 la normale
+- EssilorLuxottica SA (EURONEXT:EL, secteur Health Technology) jour -1.23 %, mois -8.5 %, prix 156.7 EUR, capi 73497180569, PER 29.3, volume x0.41 la normale
 - Kering SA (EURONEXT:KER, secteur Consumer Non-Durables) jour -1.12 %, mois -14.99 %, prix 150.18 EUR, capi 18618503424, PER None, volume x0.6 la normale
-- Veolia Environnement SA (EURONEXT:VIE, secteur Utilities) jour -0.91 %, mois 2.64 %, prix 35.78 EUR, capi 26429243129, PER 21.1, volume x0.13 la normale
+- L'Oreal S.A. (EURONEXT:OR, secteur Consumer Non-Durables) jour -1.08 %, mois 2.54 %, prix 451.45 EUR, capi 242785770801, PER 38.3, volume x0.57 la normale
+- Veolia Environnement SA (EURONEXT:VIE, secteur Utilities) jour -0.91 %, mois 2.64 %, prix 35.78 EUR, capi 26429243129, PER 21.1, volume x0.43 la normale
 - LVMH Moet Hennessy Louis Vuitton SE (EURONEXT:MC, secteur Consumer Non-Durables) jour -0.85 %, mois -6.5 %, prix 372.3 EUR, capi 184883890366, PER 17.0, volume x0.55 la normale
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour -0.75 %, mois 6.67 %, prix 26.56 EUR, capi 67995167955, PER 16.8, volume x0.67 la normale
-- Accor SA (EURONEXT:AC, secteur Consumer Services) jour -0.7 %, mois 2.44 %, prix 49.87 EUR, capi 11377230317, PER 45.4, volume x0.4 la normale
-- Cie Generale des Etablissements Michelin SA (EURONEXT:ML, secteur Consumer Durables) jour -0.61 %, mois 4.09 %, prix 32.81 EUR, capi 21492994460, PER 14.5, volume x0.58 la normale
-- Air France-KLM SA (EURONEXT:AF, secteur Transportation) jour -0.54 %, mois 11.74 %, prix 15.75 EUR, capi 4158613728.0000005, PER 3.3, volume x0.25 la normale
-- VINCI SA (EURONEXT:DG, secteur Industrial Services) jour -0.39 %, mois 1.22 %, prix 116.15 EUR, capi 63537548192, PER 12.9, volume x0.4 la normale
+- Accor SA (EURONEXT:AC, secteur Consumer Services) jour -0.7 %, mois 2.44 %, prix 49.87 EUR, capi 11377230317, PER 45.4, volume x0.67 la normale
+- Pernod Ricard SA (EURONEXT:RI, secteur Consumer Non-Durables) jour -0.68 %, mois -3.76 %, prix 67.08 EUR, capi 17384661848, PER 14.1, volume x0.57 la normale
+- Getlink SE (EURONEXT:GET, secteur Transportation) jour -0.67 %, mois 2.96 %, prix 20.9 EUR, capi 11381411535, PER 34.9, volume x0.39 la normale
 
 ÉCRAN France : volumes anormaux :
+- Beneteau SA (EURONEXT:BEN, secteur Consumer Durables) jour 1.34 %, mois 2.91 %, prix 5.3 EUR, capi 425972991, PER None, volume x2.09 la normale
 
 ÉCRAN Allemagne : plus fortes hausses :
 - PT Bank Mandiri (Persero) Tbk (FWB:PQ9, secteur Finance) jour 17.28 %, mois 18.52 %, prix 0.224 EUR, capi 18846676541.72232, PER 6.6, volume x43.33 la normale
@@ -108,19 +109,19 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Vulcan Energy Resources Ltd. (TRADEGATE:VUL, secteur Non-Energy Minerals) jour 13.45 %, mois 80.58 %, prix 1.088 EUR, capi 443892115.6784904, PER None, volume x2.96 la normale
 - Vulcan Energy Resources Ltd. (SWB:VUL, secteur Non-Energy Minerals) jour 13.41 %, mois 78.33 %, prix 1.078 EUR, capi 443892115.6784904, PER None, volume x4.35 la normale
 - Vulcan Energy Resources Ltd. (XETR:VUL, secteur Non-Energy Minerals) jour 13.4 %, mois 80.67 %, prix 1.075 EUR, capi 443892115.6784904, PER None, volume x1.56 la normale
-- SINGULUS TECHNOLOGIES AG (XETR:SNG, secteur Electronic Technology) jour 11.54 %, mois 185.71 %, prix 58 EUR, capi 462619419, PER None, volume x1.18 la normale
-- SINGULUS TECHNOLOGIES AG (TRADEGATE:SNG, secteur Electronic Technology) jour 8.96 %, mois 179.43 %, prix 58.4 EUR, capi 462619419, PER None, volume x1.07 la normale
+- SINGULUS TECHNOLOGIES AG (XETR:SNG, secteur Electronic Technology) jour 11.54 %, mois 185.71 %, prix 58 EUR, capi 462619419, PER None, volume x1.19 la normale
+- SINGULUS TECHNOLOGIES AG (TRADEGATE:SNG, secteur Electronic Technology) jour 8.96 %, mois 179.43 %, prix 58.4 EUR, capi 462619419, PER None, volume x1.08 la normale
 - Arafura Rare Earths Limited (GETTEX:REB, secteur Non-Energy Minerals) jour 8.65 %, mois 13.76 %, prix 0.0967 EUR, capi 537391877.8538218, PER None, volume x0.81 la normale
-- Sivers Semiconductors AB (XETR:2DG, secteur Electronic Technology) jour 8.26 %, mois 9.03 %, prix 1.232 EUR, capi 361832174.2383622, PER None, volume x0.92 la normale
-- Metaplanet Inc. (GETTEX:DN3, secteur Finance) jour 5.95 %, mois -14.19 %, prix 0.89 EUR, capi 1217481678.0123773, PER None, volume x1.14 la normale
+- Sivers Semiconductors AB (TRADEGATE:2DG, secteur Electronic Technology) jour 7.77 %, mois 8.7 %, prix 1.249 EUR, capi 361832174.2383622, PER None, volume x0.48 la normale
+- Sivers Semiconductors AB (XETR:2DG, secteur Electronic Technology) jour 7.64 %, mois 8.41 %, prix 1.225 EUR, capi 361832174.2383622, PER None, volume x0.92 la normale
 
 ÉCRAN Allemagne : plus fortes baisses :
 - Golden Agri-Resources Ltd (LS:A0NC6L, secteur Process Industries) jour -8.77 %, mois -8.77 %, prix 0.156 EUR, capi 2192671664.1941166, PER 5.6, volume x11.81 la normale
-- Energy Fuels Inc. (TRADEGATE:VO51, secteur Non-Energy Minerals) jour -5.38 %, mois 24.75 %, prix 6.33 EUR, capi 1772503674.6095726, PER None, volume x0.91 la normale
+- Energy Fuels Inc. (TRADEGATE:VO51, secteur Non-Energy Minerals) jour -4.42 %, mois 26.01 %, prix 6.394 EUR, capi 1772503674.6095726, PER None, volume x0.96 la normale
 - Concord New Energy Group Limited (LS:A14QFY, secteur Utilities) jour -3.23 %, mois -3.23 %, prix 0.03 EUR, capi 277451792.90567875, PER None, volume xNone la normale
 - Aston Martin Lagonda Global Holdings Plc (XETR:A5SA, secteur Consumer Durables) jour -2.23 %, mois 0.11 %, prix 0.3764 EUR, capi 381966417.5305124, PER None, volume x2.82 la normale
-- Red Cat Holdings Inc (TRADEGATE:BQ73, secteur Technology Services) jour -2.08 %, mois 30.87 %, prix 2.264 EUR, capi 352719506.3649487, PER None, volume x1.23 la normale
 - Hamborner REIT AG (XETR:HABA, secteur Finance) jour -1.87 %, mois -16.18 %, prix 3.42 EUR, capi 283481597, PER None, volume x1.07 la normale
+- Red Cat Holdings Inc (TRADEGATE:BQ73, secteur Technology Services) jour -1.56 %, mois 31.56 %, prix 2.276 EUR, capi 352719506.3649487, PER None, volume x1.24 la normale
 - Henkel AG & Co. KGaA (XETR:HEN, secteur Process Industries) jour -1.39 %, mois -0.95 %, prix 78 EUR, capi 33327755276.999996, PER 16.6, volume x0.89 la normale
 - Henkel AG & Co. KGaA Pref (XETR:HEN3, secteur Process Industries) jour -1.13 %, mois -1.44 %, prix 86.06 EUR, capi 33327755276.999996, PER 18.3, volume x0.59 la normale
 - St. George Mining Ltd. (LS:A1CZK7, secteur Non-Energy Minerals) jour -1.06 %, mois 31.73 %, prix 0.0465 EUR, capi 207949383.32275632, PER None, volume x2.87 la normale
@@ -134,7 +135,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Aroundtown SA (SWB:AT1, secteur Finance) jour 1.11 %, mois 7.49 %, prix 1.908 EUR, capi 2080242425, PER 7.9, volume x6.68 la normale
 - Sinopec Shanghai Petrochemical Co. Ltd. Class H (LSX:A0M4Y5, secteur Energy Minerals) jour 0.9 %, mois 0.75 %, prix 0.135 EUR, capi 3320512448.0056057, PER None, volume x6.57 la normale
 - Lloyds Banking Group plc (XETR:LLD, secteur Finance) jour 0.89 %, mois -2.28 %, prix 1.1335 EUR, capi 64255250750.555786, PER 9.7, volume x5.41 la normale
-- Rigetti Computing, Inc. (TRADEGATE:A00, secteur Electronic Technology) jour 3.01 %, mois 29.32 %, prix 9.893 EUR, capi 3287153994.263109, PER None, volume x5.39 la normale
+- Rigetti Computing, Inc. (TRADEGATE:A00, secteur Electronic Technology) jour 3.1 %, mois 29.44 %, prix 9.902 EUR, capi 3287153994.263109, PER None, volume x5.4 la normale
 - Aston Martin Lagonda Global Holdings Plc (FWB:A5SA, secteur Consumer Durables) jour 0 %, mois 2.59 %, prix 0.365 EUR, capi 381966417.5305124, PER None, volume x5.06 la normale
 - Vulcan Energy Resources Ltd. (SWB:VUL, secteur Non-Energy Minerals) jour 13.41 %, mois 78.33 %, prix 1.078 EUR, capi 443892115.6784904, PER None, volume x4.35 la normale
 
@@ -283,54 +284,58 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Eris Lifesciences Ltd (BSE:ERIS, secteur Health Technology) jour -0.7 %, mois -0.28 %, prix 1295.9 INR, capi 181067685929, PER 25.2, volume x86.78 la normale
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
-- Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -8.22 %, mois 147.64 %, prix 2.625 USD, capi 835019510, PER None, volume x0.12 la normale
-- Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour -4.85 %, mois 120.29 %, prix 15.09 USD, capi 3839545323, PER None, volume x0.47 la normale
-- American Resources Corporation (NASDAQ:AREC, secteur Energy Minerals) jour -7.66 %, mois 109.65 %, prix 1.93 USD, capi 223630884, PER None, volume x0.81 la normale
-- Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour -6.93 %, mois 102.88 %, prix 2.8201 USD, capi 794738718, PER None, volume x0.33 la normale
-- Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour -0.93 %, mois 102.84 %, prix 21.805 USD, capi 17602803975, PER None, volume x0.17 la normale
-- Xerox Holdings Corporation (NASDAQ:XRX, secteur Electronic Technology) jour -15.28 %, mois 101.3 %, prix 1.4995 USD, capi 242633032, PER None, volume x1.96 la normale
-- Silicom Ltd. (NASDAQ:SILC, secteur Electronic Technology) jour 5.39 %, mois 87.16 %, prix 49.26 USD, capi 268643350, PER None, volume x0.31 la normale
-- Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 0.01 %, mois 83.8 %, prix 253.775 USD, capi 13500043230, PER 106.4, volume x0.11 la normale
-- Anthropic, PBC Class A (NASDAQ:ANT, secteur Technology Services) jour 0.99 %, mois 83.17 %, prix 155.68 USD, capi 2060601623437, PER None, volume x0.22 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -4.79 %, mois 79.74 %, prix 2.085 USD, capi 508210989, PER None, volume x0.43 la normale
+- Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -8.22 %, mois 147.64 %, prix 2.625 USD, capi 835019510, PER None, volume x0.13 la normale
+- Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour -4.73 %, mois 120.58 %, prix 15.11 USD, capi 3839545323, PER None, volume x0.47 la normale
+- Xerox Holdings Corporation (NASDAQ:XRX, secteur Electronic Technology) jour -9.89 %, mois 114.12 %, prix 1.595 USD, capi 242633032, PER None, volume x2.07 la normale
+- American Resources Corporation (NASDAQ:AREC, secteur Energy Minerals) jour -6.69 %, mois 111.83 %, prix 1.9501 USD, capi 223630884, PER None, volume x0.84 la normale
+- Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour -0.86 %, mois 102.98 %, prix 21.82 USD, capi 17602803975, PER None, volume x0.18 la normale
+- Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour -6.92 %, mois 102.9 %, prix 2.8203 USD, capi 794738718, PER None, volume x0.33 la normale
+- Silicom Ltd. (NASDAQ:SILC, secteur Electronic Technology) jour 6.76 %, mois 89.59 %, prix 49.9 USD, capi 268643350, PER None, volume x0.31 la normale
+- Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 0.02 %, mois 83.83 %, prix 253.81 USD, capi 13500043230, PER 106.4, volume x0.11 la normale
+- Anthropic, PBC Class A (NASDAQ:ANT, secteur Technology Services) jour 1.12 %, mois 83.42 %, prix 155.885 USD, capi 2060601623437, PER None, volume x0.23 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -5.48 %, mois 78.45 %, prix 2.07 USD, capi 508210989, PER None, volume x0.45 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour 0.95 %, mois 77.14 %, prix 155.85 USD, capi 1613247071590.4507, PER None, volume x0.46 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour 0.79 %, mois 76.87 %, prix 155.61 USD, capi 1613247071590.4507, PER None, volume x0.47 la normale
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 19.83 %, mois 52.75 %, prix 139 GBX, capi 550644175, PER None, volume x1.7 la normale
 - Eco (Atlantic) Oil & Gas Ltd. (LSE:ECO, secteur Energy Minerals) jour 4.4 %, mois 41.88 %, prix 49.8 GBX, capi 215453012.63736, PER None, volume x2.41 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 39.8 %, prix 692 GBX, capi 8610533771, PER 54.3, volume x0.37 la normale
 - TT Electronics plc (LSE:TTG, secteur Electronic Technology) jour 0.84 %, mois 33.06 %, prix 239.5 GBX, capi 424515486, PER None, volume x0.67 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 4.17 %, mois 30.26 %, prix 37.45 GBX, capi 272342768, PER None, volume x1.17 la normale
-- Softcat Plc (LSE:SCT, secteur Technology Services) jour 1.37 %, mois 28.31 %, prix 2076 GBX, capi 4407024589, PER 27.6, volume x0.48 la normale
+- Softcat Plc (LSE:SCT, secteur Technology Services) jour 1.37 %, mois 28.31 %, prix 2076 GBX, capi 4407024589, PER 27.6, volume x0.5 la normale
 - Raspberry PI Holdings plc (LSE:RPI, secteur Electronic Technology) jour 4.05 %, mois 27.86 %, prix 604 GBX, capi 1125801574, PER 48.0, volume x0.89 la normale
 - Rockhopper Exploration plc (LSE:RKH, secteur Energy Minerals) jour 4.6 %, mois 23.81 %, prix 72.8 GBX, capi 744733997, PER 104.0, volume x1.4 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 1.63 %, mois 23.72 %, prix 2180 GBX, capi 4771002739, PER None, volume x0.69 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.26 %, mois 1.85 %, prix 282.155 USD, capi 3522306958496, PER 14.7, volume x0.23 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.41 %, mois 2.48 %, prix 286.07 USD, capi 3522306958496, PER 14.9, volume x0.26 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.92 %, mois 3.64 %, prix 42.95 USD, capi 3522306958496, PER 2.2, volume x0.15 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.92 %, mois 2.75 %, prix 42.355 USD, capi 3522306958496, PER 2.2, volume x0.09 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.21 %, mois 1.91 %, prix 282.3 USD, capi 3522306958496, PER 14.7, volume x0.24 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.36 %, mois 2.53 %, prix 286.21 USD, capi 3522306958496, PER 14.9, volume x0.27 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.97 %, mois 3.6 %, prix 42.93 USD, capi 3522306958496, PER 2.2, volume x0.15 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.91 %, mois 2.77 %, prix 42.36 USD, capi 3522306958496, PER 2.2, volume x0.09 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.35 %, mois 12.52 %, prix 56.95 USD, capi 1863780877414, PER 1.9, volume x0.11 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -2.52 %, mois 15.45 %, prix 727.48 USD, capi 843762724301, PER 6.6, volume x0.28 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.13 %, mois -3.4 %, prix 311.01 USD, capi 827009983252, PER 13.0, volume x0.09 la normale
-- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -3.0 %, mois 0.95 %, prix 117.835 USD, capi 594151333899.1698, PER 6.6, volume x0.41 la normale
-- Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.49 %, mois -1.36 %, prix 44.26 USD, capi 404136243092.46356, PER 11.9, volume x0.23 la normale
-- Bank of America Corp (NYSE:BAC, secteur Finance) jour -0.12 %, mois -4.19 %, prix 47.175 USD, capi 325896867173, PER 11.2, volume x0.1 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -2.43 %, mois 15.55 %, prix 728.1201 USD, capi 843762724301, PER 6.6, volume x0.29 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.11 %, mois -3.37 %, prix 311.08 USD, capi 827009983252, PER 13.1, volume x0.1 la normale
+- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -2.54 %, mois 1.4 %, prix 118.39 USD, capi 594151333899.1698, PER 6.6, volume x0.42 la normale
+- Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.53 %, mois -1.4 %, prix 44.242 USD, capi 404136243092.46356, PER 11.9, volume x0.24 la normale
+- Bank of America Corp (NYSE:BAC, secteur Finance) jour -0.08 %, mois -4.16 %, prix 47.19 USD, capi 325896867173, PER 11.2, volume x0.1 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
-- UBISOFT Entertainment (EURONEXT:UBI, secteur Technology Services) jour 3.72 %, mois 48.73 %, prix 4.685 EUR, capi 628261201, PER None, volume x1.02 la normale
-- OVH Groupe S.A. (EURONEXT:OVH, secteur Technology Services) jour 4.99 %, mois 39.32 %, prix 18.53 EUR, capi 2702198890, PER 297.9, volume x1.39 la normale
+- UBISOFT Entertainment (EURONEXT:UBI, secteur Technology Services) jour 3.72 %, mois 48.73 %, prix 4.685 EUR, capi 628261201, PER None, volume x1.23 la normale
+- OVH Groupe S.A. (EURONEXT:OVH, secteur Technology Services) jour 4.99 %, mois 39.32 %, prix 18.53 EUR, capi 2702198890, PER 297.9, volume x1.64 la normale
 - Worldline SA (EURONEXT:WLN, secteur Commercial Services) jour 3.34 %, mois 25.17 %, prix 12.118 EUR, capi 665732162, PER None, volume x1.04 la normale
-- Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour 1.72 %, mois 15.02 %, prix 1.8 EUR, capi 2083686064, PER None, volume x0.65 la normale
+- Thales SA (EURONEXT:HO, secteur Electronic Technology) jour 0.24 %, mois 22.09 %, prix 286.9 EUR, capi 58827334717, PER 39.5, volume x0.49 la normale
+- Soitec SA (EURONEXT:SOI, secteur Electronic Technology) jour 0.09 %, mois 16.9 %, prix 110.4 EUR, capi 3949839474, PER None, volume x0.53 la normale
+- Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour 1.72 %, mois 15.02 %, prix 1.8 EUR, capi 2083686064, PER None, volume x0.83 la normale
 - SES SA FDR (Class A) (EURONEXT:SESG, secteur Communications) jour 5.28 %, mois 13.65 %, prix 5.18 EUR, capi 2049499179, PER None, volume x0.79 la normale
 - STMicroelectronics NV (EURONEXT:STMPA, secteur Electronic Technology) jour 0.29 %, mois 13.55 %, prix 42.1 EUR, capi 37495635915, PER 87.2, volume x0.52 la normale
-- Orange SA (EURONEXT:ORA, secteur Communications) jour 0.15 %, mois 12.61 %, prix 17.235 EUR, capi 45759559844, PER 11.4, volume x0.13 la normale
+- Orange SA (EURONEXT:ORA, secteur Communications) jour 0.15 %, mois 12.61 %, prix 17.235 EUR, capi 45759559844, PER 11.4, volume x0.38 la normale
 - Bouygues SA (EURONEXT:EN, secteur Industrial Services) jour -0.12 %, mois 12.51 %, prix 48.2 EUR, capi 18632456621, PER 24.1, volume x0.42 la normale
-- Air France-KLM SA (EURONEXT:AF, secteur Transportation) jour -0.54 %, mois 11.74 %, prix 15.75 EUR, capi 4158613728.0000005, PER 3.3, volume x0.25 la normale
-- 2CRSI SA (EURONEXT:AL2SI, secteur Electronic Technology) jour 2.82 %, mois 11.63 %, prix 19.3 EUR, capi 423450448, PER 25.5, volume x0.72 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Turkey's stock market rally turns into $150 billion rout - 8 remarkable trades in global markets in 2026 - The Economic Times
+- [Bourse de Paris et Europe] CAC 40 : La Bourse de Paris a fini pratiquement inchangé et au ralenti - Zonebourse Suisse
+- [Bourse de Paris et Europe] Stellantis en vue à Milan, la piste Dongfeng en France refait surface - Bourse Direct
+- [Rachats et fusions] LIND Stock News: Lindblad Expeditions Board Investigated for... - Quantisnow
 - [Anthropic] Anthropic vs. Alphabet: Which AI Stock Has the Edge Right Now? - TradingView
 - [Petites valeurs en croissance] Valvoline (VVV): Can Store-Level Execution and Franchise Growth Drive Earnings? - Yahoo Finance
 - [Crypto] Understanding Bitcoin Prices and Blockchain Technology in Everyday Finance - Record Searchlight
@@ -447,9 +452,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Claude Ultra’s Usage Is Worth “115x the $200 Price” Through Jan. 3, per SemiAnalysis. Anthropic’s Gross Margin Has to Absorb It - TIKR.com
 - [Intelligence artificielle] Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell? - Nasdaq
 - [Intelligence artificielle] Meta Platforms (META) Has A $36 Billion AI Chip Accounting Risk - Yahoo Finance
-- [Défense, énergie, matières premières] KTOS vs. ESLT: Which Defense Stock Offers Better Growth Potential? - TradingView
-- [Crypto] Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline - Bitcoin Magazine
-- [Crypto] SOL price on Dec 29, 2026 at 10am EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Chinese State Buyers Snap Up US Soybeans Despite AI Chip Bill Concerns - China Labour Bulletin
-- [Chine et Asie] China’s state assets regulator orders state-owned firms to step up share buybacks for market stability - clb.org.hk
-- [Pays émergents] India Attracts Foreign Capita
+- [Défense, én
