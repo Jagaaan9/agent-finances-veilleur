@@ -1,4 +1,4 @@
-"""Veilleur 24h/24 de l'agent finances de Léon.
+"""Veilleur 24h/24 d'un agent finances personnel.
 
 Il ne décide RIEN. Toutes les 10 minutes (GitHub Actions, gratuit, sans IA) il ramasse
 tout ce qui bouge et l'écrit dans signaux.json :
@@ -8,8 +8,22 @@ tout ce qui bouge et l'écrit dans signaux.json :
 L'agent Claude lit signaux.json à chacun de ses passages, analyse et décide.
 Le veilleur réveille l'agent tout de suite seulement si quelque chose de gros bouge
 (position ou marché), avec un nombre maximum de réveils par jour pour économiser les tokens.
+
+Depuis le 28/11/2026 (probabilites.py) : chaque heure, un modèle HAR + Student-t (repris d'un bot Polymarket)
+mesure le risque de chaque position et indice : mouvement du jour en sigmas, fourchettes à 80 %, probabilités
+de -5/-10 % et +5/+10 % à 5 jours. Réveil aussi quand un mouvement dépasse `reveil_sigma_defaut` sigmas.
+calibration.json garde chaque prévision et vérifie après coup si les fourchettes tiennent (idéal 80 %).
+Contrôles : python -m unittest test_probabilites ; python backtest_probabilites.py (vrais cours, 78 % au 28/11).
+
+Depuis le 28/12/2026 (alertes.py) : une alerte ne part que si un marché ouvert vient de bouger fort, jamais la nuit,
+une seule fois par secousse. Les titres de journaux ne sonnent plus, sauf cotation suspendue : l'agent les lit
+en tête de resume.md à son passage suivant. Seul l'agent reçoit le détail. Le téléphone sonne par l'espace privé de l'utilisateur
+(secrets ALERTE_URL et ALERTE_JETON), qui ne reçoit aucun texte et choisit sa phrase. S'il ne répond pas, un message GitHub
+public et neutre le remplace.
+Contrôle : python -m unittest test_alertes (sous Windows : python -m pip install tzdata avant).
 """
 import json
+import math
 import os
 import re
 import urllib.parse
@@ -18,13 +32,21 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+import alertes as al
+import probabilites as pb
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONFIG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
 STATE_PATH = os.path.join(HERE, "state.json")
 SIGNALS_PATH = os.path.join(HERE, "signaux.json")
+CALIB_PATH = os.path.join(HERE, "calibration.json")
+PROBAS = {"actif": True, "rafraichir_min": 60, "seuils_pct": [5, 10], **CONFIG.get("probas", {})}
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
+YAHOO_UA = {"User-Agent": "Mozilla/5.0"}  # Yahoo renvoie 429 à l'en-tête Chrome complet (vérifié le 28/11/2026)
 
-NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "")
+ALERTE_URL = os.environ.get("ALERTE_URL", "").strip()
+ALERTE_JETON = os.environ.get("ALERTE_JETON", "").strip()
+ALERTE_DELAI = 8   # secondes
 ROUTINE_URL = os.environ.get("ROUTINE_FIRE_URL", "")
 ROUTINE_TOKEN = os.environ.get("ROUTINE_TOKEN", "")
 PAGE = CONFIG["page_url"]
@@ -39,8 +61,8 @@ def load(path, default):
         return default
 
 
-def get(url, timeout=20):
-    req = urllib.request.Request(url, headers=UA)
+def get(url, timeout=20, headers=None):
+    req = urllib.request.Request(url, headers=headers or UA)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
@@ -93,7 +115,7 @@ def quote(symbol):
 
 def yahoo_quote(symbol):
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?interval=1d&range=1mo"
-    res = json.loads(get(url))["chart"]["result"][0]
+    res = json.loads(get(url, headers=YAHOO_UA))["chart"]["result"][0]
     meta = res["meta"]
     closes = [c for c in (res.get("indicators", {}).get("quote", [{}])[0].get("close") or []) if c]
     price, prev = meta.get("regularMarketPrice"), meta.get("chartPreviousClose") or meta.get("previousClose")
@@ -103,6 +125,70 @@ def yahoo_quote(symbol):
     month = (price - closes[0]) / closes[0] * 100 if closes else None
     return {"prix": round(price, 4), "devise": meta.get("currency", ""), "jour_pct": round(day, 2) if day is not None else None,
             "mois_pct": round(month, 2) if month is not None else None}
+
+
+def yahoo_barres(symbol, rng="2y"):
+    """Barres quotidiennes TERMINÉES (la séance en cours est retirée). Rend (barres, jours de cotation par an)."""
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?interval=1d&range={rng}"
+    res = json.loads(get(url, headers=YAHOO_UA))["chart"]["result"][0]
+    meta, q = res["meta"], res["indicators"]["quote"][0]
+    decal = meta.get("gmtoffset") or 0
+    par_date = {}
+    for i, t in enumerate(res.get("timestamp") or []):
+        c = q["close"][i]
+        if c is None:
+            continue
+        d = datetime.fromtimestamp(t + decal, timezone.utc)
+        par_date[d.strftime("%Y-%m-%d")] = {"date": d.strftime("%Y-%m-%d"), "o": q["open"][i], "h": q["high"][i], "l": q["low"][i], "c": c, "wd": d.weekday()}
+    barres = [par_date[k] for k in sorted(par_date)]
+    seance = (meta.get("currentTradingPeriod") or {}).get("regular") or {}
+    if barres and seance.get("start") and seance.get("end") and seance["start"] <= NOW.timestamp() < seance["end"] + 900:
+        barres = barres[:-1]
+    jours_an = 365 if any(b["wd"] >= 5 for b in barres[-60:]) else 252
+    return barres, jours_an
+
+
+def calculer_probas(state, sig):
+    """Toutes les heures : apprend le modèle HAR + Student-t sur l'historique de chaque symbole, met à jour le
+    journal de calibration et garde les mesures dans state["probas"] (les alertes en sigmas les utilisent à chaque passage)."""
+    if not PROBAS["actif"]:
+        return state.get("probas", {})
+    dernier = state.get("probas_maj", "")
+    if dernier and NOW - datetime.fromisoformat(dernier) < timedelta(minutes=PROBAS["rafraichir_min"]):
+        return state.get("probas", {})
+    items = [it for it in CONFIG["positions"] + CONFIG["indices"] if it.get("yahoo")]
+    series, jours_an = {}, {}
+    for it in items:
+        try:
+            barres, jours_an[it["symbole"]] = yahoo_barres(it["yahoo"])
+            series[it["symbole"]] = pb.series_rv(barres)
+        except Exception as e:
+            sig["erreurs"].append(f"historique {it['yahoo']}: {e}")
+    if not series:
+        return state.get("probas", {})
+    modeles = pb.apprendre(series)
+    journal = load(CALIB_PATH, [])
+    pb.verifier(journal, series)
+    probas = {}
+    for it in items:
+        s = it["symbole"]
+        if s not in series:
+            continue
+        a = pb.analyser(s, series[s], modeles.get(s), seuils_pct=PROBAS["seuils_pct"], jours_an=jours_an[s])
+        if a:
+            probas[s] = {"nom": it["nom"], "base": series[s][-1][3], "base_date": series[s][-1][0], **a}
+            pb.enregistrer_prevision(journal, s, series[s], modeles.get(s))
+    json.dump(journal, open(CALIB_PATH, "w", encoding="utf-8"), ensure_ascii=False)
+    state["probas"], state["probas_maj"], state["calibration"] = probas, NOW.isoformat(), pb.bilan(journal)
+    return probas
+
+
+def sigma_du_jour(pr, jour_pct):
+    """Mouvement du jour en sigmas du modèle, et sa rareté (1 jour sur N)."""
+    if not pr or jour_pct is None or jour_pct <= -100:
+        return None, None
+    z = math.log(1 + jour_pct / 100) / (pr["sigma_jour_pct"] / 100)
+    return round(z, 2), pb.rarete(z, pr["degres_liberte"])
 
 
 def screener(scr_id, count=15):
@@ -132,21 +218,35 @@ def cle_titre(titre):
     return " ".join(re.findall(r"\w+", re.sub(r"\s+-\s+[^-]+$", "", titre).lower()))
 
 
-def notify(title, message, priority="high", tags="rotating_light"):
-    if not NTFY_TOPIC:
-        print("[ntfy non configuré]", title)
-        return
-    req = urllib.request.Request(f"https://ntfy.sh/{NTFY_TOPIC}", data=message.encode("utf-8"), method="POST",
-                                 headers={"Title": title.encode("utf-8"), "Priority": priority, "Tags": tags, "Click": PAGE})
-    urllib.request.urlopen(req, timeout=20).read()
+class SansDetour(urllib.request.HTTPRedirectHandler):
+    """Une redirection emporterait le jeton ailleurs : on n'en suit aucune."""
+
+    def redirect_request(self, *_):
+        return None
+
+
+def notify(genre, cle):
+    """Fait sonner le téléphone par l'espace privé. Il ne part que le genre (« alerte » ou « panne ») et la clé, jamais un nom ni un chiffre.
+    Vrai si l'espace a pris l'alerte en charge, même s'il choisit de ne pas sonner (déjà dit, heures calmes)."""
+    if not (ALERTE_URL and ALERTE_JETON):
+        print("[espace privé non configuré]")
+        return False
+    if not ALERTE_URL.startswith(("https://", "http://127.0.0.1:")):   # 127.0.0.1 : le faux serveur des tests
+        raise ValueError("adresse non chiffrée")
+    req = urllib.request.Request(ALERTE_URL, data=json.dumps({"genre": genre, "cle": cle}).encode("utf-8"), method="POST",
+                                 headers={"Authorization": f"Bearer {ALERTE_JETON}", "Content-Type": "application/json", "User-Agent": "veilleur"})
+    with urllib.request.build_opener(SansDetour).open(req, timeout=ALERTE_DELAI) as r:
+        reponse = json.loads(r.read(10_000))
+        return r.status == 200 and isinstance(reponse, dict) and reponse.get("ok") is True
 
 
 def github_alert(title, body):
+    """Message PUBLIC (n'y mettre que al.message_public). Attribué au propriétaire du dépôt : sans ça, GitHub ne le prévient pas."""
     repo, tok = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
     if not (repo and tok):
         return
     req = urllib.request.Request(f"https://api.github.com/repos/{repo}/issues", method="POST",
-                                 data=json.dumps({"title": title[:200], "body": body}).encode("utf-8"),
+                                 data=json.dumps({"title": title, "body": f"{body}\n\n{PAGE}", "assignees": [repo.split("/")[0]]}).encode("utf-8"),
                                  headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"})
     urllib.request.urlopen(req, timeout=20).read()
 
@@ -162,13 +262,68 @@ def wake_agent(text):
     return True
 
 
+def nature(e):
+    """Ce qui a raté, sans le texte de l'erreur : il peut contenir une adresse ou un jeton, et signaux.json est public."""
+    raison = getattr(e, "reason", None)
+    return f"HTTP {e.code}" if hasattr(e, "code") else type(raison if isinstance(raison, Exception) else e).__name__
+
+
+def prevenir(reveille, contenu, sig):
+    """Prévient l'utilisateur : son espace privé d'abord, le message public neutre seulement si l'espace n'a pas pris l'alerte en charge."""
+    genre = "alerte" if reveille else "panne"
+    try:
+        if notify(genre, al.cle_alerte(TODAY, genre, contenu)):
+            return
+        sig["erreurs"].append("espace privé: pas configuré ou refusé")
+    except Exception as e:
+        sig["erreurs"].append(f"espace privé: {nature(e)}")
+    try:
+        github_alert(*al.message_public(reveille))
+    except Exception as e:
+        sig["erreurs"].append(f"message GitHub: {nature(e)}")
+
+
+def lignes_probas(sig):
+    """Section du résumé pour l'agent : risque mesuré par le modèle HAR + Student-t, et sa fiabilité."""
+    pr_all = sig.get("probabilites") or {}
+    if not pr_all:
+        return []
+    seuils = PROBAS["seuils_pct"]
+    lines = ["", "PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; "
+                 "ce sont des mesures de risque, pas des conseils) :"]
+    lines.append("(fourchettes à 80 % depuis la dernière clôture ; P = probabilité à 5 jours ; « commun » = trop peu d'historique, modèle appris sur les autres marchés)")
+    for s, pr in pr_all.items():
+        regime = f", {pr['regime']} x{pr['vol_vs_mediane_an']}" if pr.get("regime") else ""
+        f1, f5 = pr["fourchette80_1j"], pr["fourchette80_5j"]
+        p5 = " ".join(f"-{p}%:{pr[f'proba_baisse_{p}pct_5j']}% +{p}%:{pr[f'proba_hausse_{p}pct_5j']}%" for p in seuils)
+        commun = f", commun {pr['jours_historique']} j" if pr["modele"] == "commun" else ""
+        lines.append(f"- {s} : sigma {pr['sigma_jour_pct']} %/j, vol an {pr['vol_annuelle_pct']} %{regime}{commun} ; "
+                     f"{pr['base']:.5g} le {pr['base_date'][5:]} -> 1 j [{f1[0]:.5g} ; {f1[1]:.5g}], 5 j [{f5[0]:.5g} ; {f5[1]:.5g}] ; P {p5}")
+    cal = sig.get("calibration") or {}
+    if cal.get("verifiees_1j"):
+        lines.append(f"FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes {cal['couverture_1j_pct']} % du temps à 1 jour "
+                     f"({cal['verifiees_1j']} vérifiées)" + (f", {cal['couverture_5j_pct']} % à 5 jours ({cal['verifiees_5j']} vérifiées)" if cal.get("verifiees_5j") else "")
+                     + ". Proche de 80 % = fiable ; nettement en dessous = il sous-estime le risque.")
+    else:
+        lines.append("FIABILITÉ DU MODÈLE : journal de calibration en cours de remplissage (premières vérifications demain).")
+    lines.append("MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité à toi (ta consigne : confiance faible, moyen ou élevé). "
+                 "Si ton avis s'écarte du modèle, explique l'écart avec des faits ; sans fait, pas d'avis tranché.")
+    return lines
+
+
 def digest(sig, paris):
     """Résumé de tout ce que le veilleur a ramassé, envoyé à l'agent (moins de 60 Ko)."""
     moment = {7: "PASSAGE DU MATIN (avant l'ouverture de Trade Republic à 7h30)", 15: "PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30)",
               23: "PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour"}.get(paris.hour, "PASSAGE")
     lines = [f"{moment}. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).", "", "POSITIONS ET INDICES :"]
     for p in sig["positions"] + sig["indices"]:
-        lines.append(f"- {p['nom']} ({p['symbole']}) : {p['prix']} {p['devise']}, jour {p['jour_pct']} %, mois {p['mois_pct']} %")
+        extra = f", soit {p['sigma']:+.1f} sigmas (1 jour sur {p['rarete_1_jour_sur']})" if p.get("sigma") is not None else ""
+        lines.append(f"- {p['nom']} ({p['symbole']}) : {p['prix']} {p['devise']}, jour {p['jour_pct']} %{extra}, mois {p['mois_pct']} %")
+    a_lire = [a for a in sig["actualites"] if a.get("a_lire")][:12]
+    if a_lire:
+        lines.append("\nÀ LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :")
+        lines += [f"- {a['titre']} ({a['lien']})" for a in a_lire]
+    lines += lignes_probas(sig)
     for scr, items in sig["mouvements"].items():
         lines.append(f"\nÉCRAN {scr} :")
         for q in items[:10]:
@@ -183,11 +338,25 @@ def digest(sig, paris):
 
 
 def main():
-    state = load(STATE_PATH, {"seen": [], "wakes": {}, "flags": {}})
+    state = load(STATE_PATH, {"seen": [], "wakes": {}})
     sig = {"mis_a_jour": NOW.isoformat(), "positions": [], "indices": [], "mouvements": {}, "actualites": [], "erreurs": []}
     urgent = []
 
-    # 1. Positions et indices
+    # 0. Probabilités (HAR + Student-t), recalculées au plus une fois par heure
+    try:
+        probas = calculer_probas(state, sig)
+    except Exception as e:
+        sig["erreurs"].append(f"probabilités: {e}")
+        probas = state.get("probas", {})
+    sig["probabilites"], sig["calibration"] = probas, state.get("calibration", {})
+
+    # 1. Positions et indices. Réveil si le mouvement dépasse le seuil en % OU s'il est rare pour ce marché
+    #    (en sigmas du modèle : -3 % sur un indice calme peut être plus anormal que -8 % sur une action agitée).
+    #    Règles dans alertes.py : marché ouvert, pas la nuit, une secousse = une alerte
+    state["wakes"] = {d: n for d, n in state["wakes"].items() if d == TODAY}
+    heure = NOW.astimezone(ZoneInfo("Europe/Paris")).hour
+    permis = al.heure_permise(heure, CONFIG.get("heures_alerte", [7, 23])) and state["wakes"].get(TODAY, 0) < CONFIG["reveils_max_par_jour"]
+    cotations = []
     for grp, key in (("positions", "positions"), ("indices", "indices")):
         for it in CONFIG[grp]:
             try:
@@ -197,13 +366,15 @@ def main():
                 continue
             if not q:
                 continue
-            sig[key].append({"nom": it["nom"], "symbole": it["symbole"], **q})
-            jp = q["jour_pct"]
-            if jp is not None and abs(jp) >= it["reveil_pct"]:
-                flag = f"{it['symbole']}:{TODAY}:{int(abs(jp) // it['reveil_pct'])}:{'b' if jp < 0 else 'h'}"
-                if flag not in state["flags"]:
-                    state["flags"][flag] = TODAY
-                    urgent.append(f"{it['nom']} ({it['symbole']}) {jp:+.2f} % aujourd'hui, {q['mois_pct']:+.2f} % sur un mois, cours {q['prix']} {q['devise']}.")
+            z, rare = sigma_du_jour(probas.get(it["symbole"]), q["jour_pct"])
+            sig[key].append({"nom": it["nom"], "symbole": it["symbole"], **q, "sigma": z, "rarete_1_jour_sur": rare})
+            cotations.append({"nom": re.sub(r"\s*\(.*?\)", "", it["nom"]), "symbole": it["symbole"], "prix": q["prix"], "devise": q["devise"],
+                              "jour_pct": q["jour_pct"], "mois_pct": q.get("mois_pct"), "seuil": it["reveil_pct"], "position": grp == "positions", "groupe": it.get("groupe"),
+                              "sigma": z, "seuil_sigma": it.get("reveil_sigma", CONFIG.get("reveil_sigma_defaut")), "rare": rare,
+                              "cote": al.heure_permise(heure, it.get("heures", [0, 24]))})
+    avant = dict(state.get("paliers", {}))
+    urgent += al.signaux_cours(cotations, state, TODAY, permis)
+    contenu = al.identite(avant, state["paliers"])
 
     # 2. Ce qui bouge sur tout le marché, dans plusieurs pays
     for ec in CONFIG["ecrans_marche"]:
@@ -237,12 +408,16 @@ def main():
             state["seen"].append(hid)
             item = {"sujet": rq["sujet"], "titre": h["titre"], "lien": h["lien"], "date": h["date"], "vu_le": NOW.isoformat()}
             fresh.append(item)
-            if rq.get("position") and re.search(CONFIG["mots_urgents"], h["titre"], re.I):
-                cle = cle_titre(h["titre"])
-                if cle in titres:
-                    continue
+            entreprise = re.sub(r"\s*\(.*?\)$", "", rq["sujet"])
+            cle = cle_titre(h["titre"])
+            if not rq.get("position") or cle in titres or entreprise.lower() not in h["titre"].lower():
+                continue
+            grave = al.titre_grave(h["titre"], entreprise, CONFIG.get("mots_graves"))
+            if grave or re.search(CONFIG["mots_urgents"], h["titre"], re.I):
                 titres[cle] = TODAY
-                urgent.append(f"Titre important sur {rq['sujet']} : {h['titre']} ({h['lien']})")
+                item["a_lire"] = True   # en tête de resume.md, lu par l'agent à son passage suivant
+            if grave:
+                state.setdefault("titres_graves", []).append(f"Titre grave sur {entreprise} : {h['titre']} ({h['lien']})")
     sig["actualites"] = (fresh + previous)[:400]
     state["seen"] = state["seen"][-3000:]
     state["titres_alertes"] = titres
@@ -250,26 +425,21 @@ def main():
     # Premier passage : on mémorise sans réveiller
     if not state.get("initialise"):
         state["initialise"] = True
-        urgent = [u for u in urgent if not u.startswith("Titre important")]
+        state["titres_graves"] = []
+    if permis and state.get("titres_graves"):   # un titre grave arrivé la nuit attend le matin, il n'est pas perdu
+        urgent += state["titres_graves"]
+        contenu += state["titres_graves"]
+        state["titres_graves"] = []
 
-    # 4. Réveil de l'agent si quelque chose de gros bouge (plafonné par jour)
-    state["wakes"] = {d: n for d, n in state["wakes"].items() if d == TODAY}
-    if urgent and state["wakes"].get(TODAY, 0) < CONFIG["reveils_max_par_jour"]:
+    # 4. Réveil de l'agent si quelque chose de gros bouge (plafonné par jour). Le détail ne part qu'à lui ; ensuite le téléphone sonne
+    if urgent:
         state["wakes"][TODAY] = state["wakes"].get(TODAY, 0) + 1
-        notify("Agent finances : ça bouge", "\n".join(urgent)[:500] + "\n\nTon agent analyse et te dit s'il faut faire quelque chose.")
         try:
-            github_alert("Alerte marchés : " + urgent[0][:120],
-                         "\n".join("- " + u for u in urgent) + f"\n\nTon agent analyse et met ta page à jour : {PAGE}\n\n_Ce n'est pas un ordre d'achat ou de vente, c'est un signal._")
+            reveille = wake_agent(al.texte_reveil(urgent, [a for a in sig["actualites"] if a.get("a_lire")][:5]))
         except Exception as e:
-            sig["erreurs"].append(f"alerte GitHub: {e}")
-        text = ("RÉVEIL PAR LE VEILLEUR : quelque chose de gros bouge. Ce n'est pas une règle de vente ni d'achat, c'est un signal à analyser. "
-                "Lis aussi signaux.json, analyse en profondeur, mets la page à jour et dis clairement à Léon s'il faut agir ou non, et pourquoi :\n- "
-                + "\n- ".join(urgent))
-        try:
-            wake_agent(text)
-        except Exception as e:
-            sig["erreurs"].append(f"réveil agent: {e}")
-            notify("Agent finances : réveil impossible", "Le veilleur n'a pas pu réveiller l'agent Claude.", priority="default", tags="warning")
+            sig["erreurs"].append(f"réveil agent: {nature(e)}")
+            reveille = False
+        prevenir(reveille, contenu, sig)
 
     # 5. Rendez-vous d'analyse : 7h, 15h et 23h (heure de Paris), le veilleur envoie à l'agent tout ce qu'il a ramassé
     paris = NOW.astimezone(ZoneInfo("Europe/Paris"))
@@ -279,9 +449,11 @@ def main():
         try:
             wake_agent(digest(sig, paris))
         except Exception as e:
-            sig["erreurs"].append(f"rendez-vous agent: {e}")
+            sig["erreurs"].append(f"rendez-vous agent: {nature(e)}")
 
-    state["flags"] = {k: v for k, v in state["flags"].items() if v == TODAY}
+    state["flags"] = {}   # remplacé par state["paliers"] (alertes.py) ; gardé vide pour pouvoir revenir à l'ancienne version
+    if not os.path.exists(CALIB_PATH):   # le workflow enregistre ce fichier : s'il manque, plus rien n'est mémorisé
+        json.dump([], open(CALIB_PATH, "w", encoding="utf-8"))
     json.dump(state, open(STATE_PATH, "w", encoding="utf-8"), ensure_ascii=False)
     json.dump(sig, open(SIGNALS_PATH, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(os.path.join(HERE, "resume.md"), "w", encoding="utf-8").write(digest(sig, NOW.astimezone(ZoneInfo("Europe/Paris"))))

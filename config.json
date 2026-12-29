@@ -1,84 +1,156 @@
 {
   "page_url": "https://claude.ai/artifact/44puqcw7Ndtxcr8wXdxQDA",
   "reveils_max_par_jour": 4,
+  "heures_alerte": [
+    7,
+    23
+  ],
+  "reveil_sigma_defaut": 3,
+  "probas": {
+    "actif": true,
+    "rafraichir_min": 60,
+    "seuils_pct": [
+      5,
+      10
+    ]
+  },
   "rendez_vous_heures": [],
   "positions": [
     {
       "nom": "Anthropic",
       "symbole": "NASDAQ:ANT",
-      "reveil_pct": 5
+      "reveil_pct": 5,
+      "yahoo": "ANT",
+      "heures": [
+        14,
+        23
+      ]
     }
   ],
   "indices": [
     {
       "nom": "MSCI World (ETF iShares, Amsterdam)",
       "symbole": "EURONEXT:IWDA",
-      "reveil_pct": 2
+      "reveil_pct": 2,
+      "yahoo": "IWDA.AS",
+      "groupe": "Bourses occidentales",
+      "heures": [
+        9,
+        18
+      ]
     },
     {
       "nom": "S&P 500",
       "symbole": "SP:SPX",
-      "reveil_pct": 2
+      "reveil_pct": 2,
+      "yahoo": "^GSPC",
+      "groupe": "Bourses occidentales",
+      "heures": [
+        14,
+        23
+      ]
     },
     {
       "nom": "Nasdaq Composite",
       "symbole": "NASDAQ:IXIC",
-      "reveil_pct": 2.5
+      "reveil_pct": 2.5,
+      "yahoo": "^IXIC",
+      "groupe": "Bourses occidentales",
+      "heures": [
+        14,
+        23
+      ]
     },
     {
       "nom": "CAC 40",
       "symbole": "EURONEXT:PX1",
-      "reveil_pct": 2
+      "reveil_pct": 2,
+      "yahoo": "^FCHI",
+      "groupe": "Bourses occidentales",
+      "heures": [
+        9,
+        19
+      ]
     },
     {
       "nom": "Euro Stoxx 50",
       "symbole": "TVC:SX5E",
-      "reveil_pct": 2
+      "reveil_pct": 2,
+      "yahoo": "^STOXX50E",
+      "groupe": "Bourses occidentales",
+      "heures": [
+        9,
+        19
+      ]
     },
     {
       "nom": "Nikkei 225 (Japon)",
       "symbole": "TVC:NI225",
-      "reveil_pct": 3
+      "reveil_pct": 3,
+      "yahoo": "^N225",
+      "groupe": "Bourses d'Asie",
+      "heures": [
+        1,
+        9
+      ]
     },
     {
       "nom": "Hang Seng (Hong Kong)",
       "symbole": "TVC:HSI",
-      "reveil_pct": 3
+      "reveil_pct": 3,
+      "yahoo": "^HSI",
+      "groupe": "Bourses d'Asie",
+      "heures": [
+        2,
+        11
+      ]
     },
     {
       "nom": "Shanghai Composite (Chine)",
       "symbole": "SSE:000001",
-      "reveil_pct": 3
+      "reveil_pct": 3,
+      "yahoo": "000001.SS",
+      "groupe": "Bourses d'Asie",
+      "heures": [
+        2,
+        10
+      ]
     },
     {
       "nom": "VIX (peur des marchés)",
       "symbole": "TVC:VIX",
-      "reveil_pct": 25
+      "reveil_pct": 25,
+      "yahoo": "^VIX"
     },
     {
       "nom": "Or",
       "symbole": "TVC:GOLD",
-      "reveil_pct": 3
+      "reveil_pct": 3,
+      "yahoo": "GC=F"
     },
     {
       "nom": "Pétrole Brent",
       "symbole": "TVC:UKOIL",
-      "reveil_pct": 5
+      "reveil_pct": 5,
+      "yahoo": "BZ=F"
     },
     {
       "nom": "Euro / dollar",
       "symbole": "FX:EURUSD",
-      "reveil_pct": 1.5
+      "reveil_pct": 1.5,
+      "yahoo": "EURUSD=X"
     },
     {
       "nom": "Bitcoin en euros",
       "symbole": "BITSTAMP:BTCEUR",
-      "reveil_pct": 8
+      "reveil_pct": 8,
+      "yahoo": "BTC-EUR"
     },
     {
       "nom": "Taux US 10 ans",
       "symbole": "TVC:US10Y",
-      "reveil_pct": 5
+      "reveil_pct": 5,
+      "yahoo": "^TNX"
     }
   ],
   "ecrans_marche": [
@@ -366,5 +438,6 @@
       "langue": "en"
     }
   ],
-  "mots_urgents": "effondr|plonge|chute|krach|crash|plunge|tumble|soar|bondit|s'envole|halt|suspen|enquête|probe|SEC |lawsuit|procès|faillite|bankrupt|rachat|acqui|takeover|résultats|earnings|guidance|lock-up|downgrade|upgrade"
+  "mots_urgents": "effondr|plonge|chute|krach|crash|plunge|tumble|soar|bondit|s'envole|halt|suspen|enquête|probe|SEC |lawsuit|procès|faillite|bankrupt|rachat|acqui|takeover|résultats|earnings|guidance|lock-up|downgrade|upgrade",
+  "mots_graves": "cotation (?:est |a été )?suspendue|suspension de (?:la )?cotation|suspend(?:ed|s)? trading|trading (?:halt|(?:is |was )?suspended)|halts? trading|delist|radiation de la cote"
 }
