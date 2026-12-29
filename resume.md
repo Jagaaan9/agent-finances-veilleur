@@ -2,19 +2,19 @@ PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'ana
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 150.34 USD, jour -2.48 %, soit -0.5 sigmas (1 jour sur 2), mois 76.89 %
-- iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 132.66 EUR, jour 0.25 %, soit +0.4 sigmas (1 jour sur 1), mois 4.37 %
+- iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 132.66 EUR, jour 0.25 %, soit +0.3 sigmas (1 jour sur 1), mois 4.37 %
 - S&P 500 (SP:SPX) : 7393.4 , jour -0.34 %, soit -0.5 sigmas (1 jour sur 2), mois 1.8 %
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24936.3321 , jour -0.61 %, soit -0.6 sigmas (1 jour sur 2), mois 4.08 %
 - CAC 40 Index (EURONEXT:PX1) : 8396.09 , jour -0.06 %, soit -0.1 sigmas (1 jour sur 1), mois 3.57 %
-- STOXX 50 (TVC:SX5E) : 6296.89 EUR, jour 0.1 %, soit +0.1 sigmas (1 jour sur 1), mois 4.44 %
+- STOXX 50 (TVC:SX5E) : 6296.89 EUR, jour 0.1 %, soit +0.2 sigmas (1 jour sur 1), mois 4.44 %
 - Japan 225 Index (TVC:NI225) : 60755.74 JPY, jour 1.35 %, soit +1.0 sigmas (1 jour sur 4), mois 5.35 %
 - Hang Seng Index (TVC:HSI) : 22496.1 HKD, jour 0.5 %, soit +0.5 sigmas (1 jour sur 2), mois 1.04 %
 - SSE Composite Index (SSE:000001) : 3562.5017 , jour 0.25 %, soit +0.3 sigmas (1 jour sur 2), mois 2.3 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.56 USD, jour 0.78 %, soit +0.1 sigmas (1 jour sur 1), mois -37.48 %
-- Gold (TVC:GOLD) : 3545.01 USD, jour 0.07 %, soit +0.1 sigmas (1 jour sur 1), mois -2.97 %
+- Gold (TVC:GOLD) : 3540.64 USD, jour -0.05 %, soit -0.0 sigmas (1 jour sur 1), mois -3.09 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 87.12 USD, jour -0.99 %, soit -0.5 sigmas (1 jour sur 2), mois -3.86 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.0665499999999999 USD, jour -0.03 %, soit -0.1 sigmas (1 jour sur 1), mois -2.5 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45234.93 EUR, jour -1.4 %, soit -0.5 sigmas (1 jour sur 2), mois -16.62 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45196.69 EUR, jour -1.48 %, soit -0.5 sigmas (1 jour sur 2), mois -16.69 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.064 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 3), mois 3.9 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -25,11 +25,11 @@ POSITIONS ET INDICES :
 PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; ce sont des mesures de risque, pas des conseils) :
 (fourchettes à 80 % depuis la dernière clôture ; P = probabilité à 5 jours ; « commun » = trop peu d'historique, modèle appris sur les autres marchés)
 - NASDAQ:ANT : sigma 4.82 %/j, vol an 76.5 %, commun 26 j ; 150.34 le 12-29 -> 1 j [142.08 ; 159.08], 5 j [131.72 ; 171.59] ; P -5%:29.8% +5%:30.7% -10%:14.7% +10%:17.0%
-- EURONEXT:IWDA : sigma 0.68 %/j, vol an 10.9 %, normal x1.16 ; 132.66 le 12-29 -> 1 j [131.58 ; 133.75], 5 j [129.95 ; 135.43] ; P -5%:0.5% +5%:0.6% -10%:0.0% +10%:0.0%
+- EURONEXT:IWDA : sigma 0.8 %/j, vol an 12.8 %, normal x1.37 ; 132.33 le 12-28 -> 1 j [131.06 ; 133.61], 5 j [129.35 ; 135.38] ; P -5%:0.7% +5%:0.9% -10%:0.0% +10%:0.0%
 - SP:SPX : sigma 0.67 %/j, vol an 10.6 %, normal x0.99 ; 7393.4 le 12-29 -> 1 j [7334.2 ; 7453.1], 5 j [7247.4 ; 7542.4] ; P -5%:0.4% +5%:0.5% -10%:0.0% +10%:0.0%
 - NASDAQ:IXIC : sigma 1.0 %/j, vol an 15.9 %, normal x0.98 ; 24936 le 12-29 -> 1 j [24636 ; 25240], 5 j [24220 ; 25674] ; P -5%:2.0% +5%:2.4% -10%:0.1% +10%:0.1%
-- EURONEXT:PX1 : sigma 0.54 %/j, vol an 8.6 %, calme x0.73 ; 8396.1 le 12-29 -> 1 j [8340.3 ; 8452.3], 5 j [8240.1 ; 8555] ; P -5%:0.2% +5%:0.3% -10%:0.0% +10%:0.0%
-- TVC:SX5E : sigma 0.67 %/j, vol an 10.6 %, normal x0.96 ; 6296.9 le 12-29 -> 1 j [6245.1 ; 6349.1], 5 j [6166.4 ; 6430.1] ; P -5%:0.3% +5%:0.4% -10%:0.0% +10%:0.0%
+- EURONEXT:PX1 : sigma 0.49 %/j, vol an 7.7 %, calme x0.65 ; 8401.2 le 12-28 -> 1 j [8351.2 ; 8451.5], 5 j [8256.3 ; 8548.6] ; P -5%:0.1% +5%:0.2% -10%:0.0% +10%:0.0%
+- TVC:SX5E : sigma 0.63 %/j, vol an 10.0 %, normal x0.9 ; 6290.6 le 12-28 -> 1 j [6242 ; 6339.6], 5 j [6164.8 ; 6419] ; P -5%:0.3% +5%:0.3% -10%:0.0% +10%:0.0%
 - TVC:NI225 : sigma 1.3 %/j, vol an 20.6 %, normal x1.01 ; 59947 le 12-28 -> 1 j [59019 ; 60890], 5 j [57765 ; 62212] ; P -5%:4.5% +5%:5.2% -10%:0.2% +10%:0.4%
 - TVC:HSI : sigma 1.12 %/j, vol an 17.9 %, normal x1.14 ; 22384 le 12-28 -> 1 j [22100 ; 22671], 5 j [21746 ; 23040] ; P -5%:2.4% +5%:2.8% -10%:0.2% +10%:0.3%
 - SSE:000001 : sigma 0.72 %/j, vol an 11.5 %, normal x0.93 ; 3553.7 le 12-28 -> 1 j [3524.8 ; 3582.7], 5 j [3491.2 ; 3617.3] ; P -5%:0.5% +5%:0.5% -10%:0.0% +10%:0.0%
@@ -67,13 +67,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - American Resources Corporation (NASDAQ:AREC, secteur Energy Minerals) jour -13.4 %, mois 96.61 %, prix 1.81 USD, capi 223630884, PER None, volume x1.71 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9418003427.136375, PER 22.7, volume x885.43 la normale
 - DRI Healthcare Trust (OTC:DHTRF, secteur Miscellaneous) jour 6.75 %, mois 8.62 %, prix 14.39 USD, capi 765910687.4232, PER 13.4, volume x73.46 la normale
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 279675000, PER None, volume x47.71 la normale
-- FIT Hon Teng Limited (OTC:FITGF, secteur Electronic Technology) jour -2.07 %, mois 8.68 %, prix 0.2898 USD, capi 1959227534.45016, PER 12.7, volume x43.28 la normale
+- FIT Hon Teng Limited (OTC:FITGF, secteur Electronic Technology) jour -2.07 %, mois 8.68 %, prix 0.2898 USD, capi 1959227534.45016, PER 12.7, volume x44.14 la normale
 - Sumitomo Mitsui Financial Group, Inc. (OTC:SMFNF, secteur Finance) jour -1.5 %, mois -5.29 %, prix 18.35 USD, capi 138578150870.7972, PER 13.3, volume x36.54 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 738022345.9296, PER 8.5, volume x32.19 la normale
 - Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 467215540.67491996, PER None, volume x28.89 la normale
-- CAB Payments Holdings PLC (OTC:CABPF, secteur Finance) jour -4.22 %, mois 2.34 %, prix 1.1206 USD, capi 292155412.4743, PER 10.8, volume x26.94 la normale
 - AGF Management Limited Class B (OTC:AGFMF, secteur Finance) jour 0.92 %, mois -4.66 %, prix 9.82 USD, capi 617973000.6285, PER 6.4, volume x24.95 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 341182994.51457, PER 4.0, volume x22.53 la normale
 - Lifezone Metals Limited (NYSE:LZM, secteur Non-Energy Minerals) jour -8.49 %, mois 16.87 %, prix 3.88 USD, capi 383342147, PER None, volume x20.14 la normale
@@ -191,10 +191,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Chine continentale : plus fortes baisses :
 - Shenzhen Infinova Ltd. Class A (SZSE:002528, secteur Electronic Technology) jour -14.17 %, mois -19.7 %, prix 4.24 CNY, capi 5902779955, PER None, volume x0.01 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
 - Hangzhou SDIC Microelectronics, Inc. Class A (SSE:688130, secteur Electronic Technology) jour -11.43 %, mois -80.29 %, prix 2.48 CNY, capi 277404585, PER None, volume x1.13 la normale
 - Xingyuan Environment Technology Co., Ltd. Class A (SZSE:300266, secteur Electronic Technology) jour -11.21 %, mois -29.1 %, prix 0.95 CNY, capi 1644276996, PER None, volume x3.22 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 - RiseSun Real Estate Development Co., Ltd. Class A (SZSE:002146, secteur Finance) jour -10.81 %, mois -64.13 %, prix 0.33 CNY, capi 1609131405, PER None, volume x0.03 la normale
 - Shanying International Holdings Co., Ltd. Class A (SSE:600567, secteur Process Industries) jour -10.64 %, mois -62.16 %, prix 0.42 CNY, capi 2843815315, PER None, volume x0.02 la normale
 - Wintime Energy Group Co. Ltd. Class A (SSE:600157, secteur Utilities) jour -10.38 %, mois -28.57 %, prix 0.95 CNY, capi 23126828244, PER 730.8, volume x2.06 la normale
@@ -334,6 +334,14 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bouygues SA (EURONEXT:EN, secteur Industrial Services) jour -0.12 %, mois 12.51 %, prix 48.2 EUR, capi 18632456621, PER 24.1, volume x0.42 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] US stock market today: Will there be Santa Claus rally to cheer S&P 500, Nasdaq, Dow Jones? Check top gain - The Economic Times
+- [Chine et Asie] SpaceX seeks US approval for Lunarlink satellite network around moon - clb.org.hk
+- [Petites valeurs en croissance] International Container Terminal Services (PSE:ICT) Stock Still Looks Cheap Following a 391% Five Year Run - Simply Wall St
+- [Défense, énergie, matières premières] Axon vs. Woodward: Which Aerospace & Defense Stock is a Better Pick? - Nasdaq
+- [Défense, énergie, matières premières] U.S. Removing CXMT From Military List Is Another Blow to Memory Stocks - Barron's
+- [Défense, énergie, matières premières] KTOS vs. ESLT: Which Defense Stock Offers Better Growth Potential? - Zacks Investment Research
+- [Défense, énergie, matières premières] KTOS vs. ESLT: Which Defense Stock Offers Better Growth Potential? - Nasdaq
+- [Défense, énergie, matières premières] BA vs. NOC: Which Stock Is the Better Investment Pick Right Now? - Yahoo Finance Singapore
 - [Anthropic] Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest - The Motley Fool
 - [Banques centrales et taux] EUR/USD Près de 1,067 Avant les Minutes de la Fed, Rendement 10 Ans > - FinanceFeeds
 - [Crypto] Metaplanet Starts a Waitlist for Its Bitcoin-Back Credit Card - Yahoo Finance
@@ -435,14 +443,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Alphabet Slips on Gemini Hack, Cyber Stocks Rally: Stock Market Today - TradingView
 - [Rachats et fusions] Bass Pro Shops parent makes tender offer for Sportsman's Warehouse stock - Chain Store Age
 - [Rachats et fusions] BOS Submits Non-Binding Proposal to Acquire Dangot Computers Ltd.... - Quantisnow
-- [Crypto] HYPE price on Dec 29, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin Can Put Forgettable 2026 Behind It - ETF Trends
-- [Crypto] Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial - CoinDesk
-- [Anthropic] Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - Nasdaq
-- [Intelligence artificielle] US export curbs would not affect Taiwan: minister - Taipei Times
-- [Résultats d'entreprises] Tractor Supply Stock Is Having Its Worst Year Since 2000. Buy the Dip? - 24/7 Wall St.
-- [Crypto] XRP price at Dec 29, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows - The Globe and Mail
-- [Anthropic (FR)] Anthropic porte Claude sur puces AMD en trois jours face à CUDA - www.linformatique.org
-- [Défense, énergie, matières premières] T3 Defense Inc. (DFNS) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Bourse de Paris et Europe] Bourse de Tokyo : le 
+- [Crypto] HYPE price on Dec 29, 2026 at 2
