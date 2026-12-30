@@ -12,9 +12,9 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3583.5685 , jour 0.59 %, soit +0.8 sigmas (1 jour sur 3), mois -0.47 %
 - VOLATILITY S&P 500 (TVC:VIX) : 16.81 USD, jour 8.03 %, soit +0.9 sigmas (1 jour sur 3), mois -27.73 %
 - Gold (TVC:GOLD) : 3525.372 USD, jour -0.49 %, soit -0.3 sigmas (1 jour sur 1), mois -3.51 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 85.43 USD, jour -1.94 %, soit -0.9 sigmas (1 jour sur 3), mois -5.73 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05996 USD, jour 0.02 %, soit +0.1 sigmas (1 jour sur 1), mois -2.6 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46762.76 EUR, jour 3.44 %, soit +1.4 sigmas (1 jour sur 7), mois -14.72 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 85.49 USD, jour -1.87 %, soit -0.9 sigmas (1 jour sur 3), mois -5.66 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.05983 USD, jour 0.01 %, soit +0.0 sigmas (1 jour sur 1), mois -2.61 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46952.16 EUR, jour 3.86 %, soit +1.5 sigmas (1 jour sur 9), mois -14.38 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.076 , jour 0.24 %, soit +0.3 sigmas (1 jour sur 1), mois 2.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -44,16 +44,16 @@ FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 91.4 % du temps
 MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité à toi (ta consigne : confiance faible, moyen ou élevé). Si ton avis s'écarte du modèle, explique l'écart avec des faits ; sans fait, pas d'avis tranché.
 
 ÉCRAN États-Unis : plus fortes hausses :
-- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.15 la normale
-- Cypherpunk Technologies Inc. (NASDAQ:CYPH, secteur Finance) jour 24.3 %, mois 19.46 %, prix 19.95 USD, capi 239211749, PER 1.1, volume x1.77 la normale
+- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.33 la normale
+- Cypherpunk Technologies Inc. (NASDAQ:CYPH, secteur Finance) jour 24.3 %, mois 19.46 %, prix 19.95 USD, capi 239211749, PER 1.1, volume x1.78 la normale
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 445409425.69850993, PER 0.0, volume x16.5 la normale
 - Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 18.21 %, mois 42.62 %, prix 4.35 USD, capi 1126175188, PER None, volume x1.01 la normale
 - Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 17.89 %, mois 47.79 %, prix 22.73 USD, capi 461571317, PER None, volume x1.36 la normale
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9400184840.286093, PER 22.7, volume x885.43 la normale
 - Regencell Bioscience Holdings Ltd. (NASDAQ:RGC, secteur Health Technology) jour 16.34 %, mois 9.2 %, prix 5.34 USD, capi 2276109329, PER None, volume x5.05 la normale
 - AvePoint, Inc. Class A (NASDAQ:AVPT, secteur Technology Services) jour 13.49 %, mois 24.38 %, prix 22.04 USD, capi 4079689349, PER 64.7, volume x3.53 la normale
 - Hydrograph Clean Power Inc (OTC:HGRAF, secteur Producer Manufacturing) jour 12.71 %, mois -8.2 %, prix 2.6713 USD, capi 836140562.4288, PER None, volume x1.92 la normale
 - BlackBerry Limited (NYSE:BB, secteur Technology Services) jour 11.66 %, mois 60.49 %, prix 14.46 USD, capi 7574952973.3536, PER 106.8, volume x2.01 la normale
+- Rubrik, Inc. Class A (NYSE:RBRK, secteur Technology Services) jour 10.17 %, mois 41.99 %, prix 164.62 USD, capi 31260597041, PER None, volume x1.93 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - SES AI Corporation Class A (NYSE:SES, secteur Producer Manufacturing) jour -22.8 %, mois -31.29 %, prix 6.4 USD, capi 493493304, PER None, volume x2.04 la normale
@@ -68,16 +68,16 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Q32 Bio Inc (NASDAQ:QTTB, secteur Health Technology) jour -12.9 %, mois -11.9 %, prix 8.81 USD, capi 302680074, PER 2.6, volume x1.45 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9400184840.286093, PER 22.7, volume x885.43 la normale
 - Iris Acquisition Corp. II Class A (NYSE:IRAB, secteur Finance) jour 0.19 %, mois 1.1 %, prix 10.12 USD, capi 231360039, PER 246.8, volume x200.0 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 332909114.4728, PER None, volume x151.18 la normale
 - CanSino Biologics, Inc. Class H (OTC:CASBF, secteur Health Technology) jour -10.82 %, mois -22.9 %, prix 2.39 USD, capi 1299847269.1324801, PER 133.9, volume x147.8 la normale
 - Advantest Corp. (OTC:ADTTF, secteur Electronic Technology) jour 0.09 %, mois -4.92 %, prix 162.58 USD, capi 116518786467.482, PER 32.5, volume x135.38 la normale
-- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.15 la normale
+- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.33 la normale
 - DRI Healthcare Trust (OTC:DHTRF, secteur Miscellaneous) jour 6.75 %, mois 8.62 %, prix 14.39 USD, capi 769790117.7984, PER 13.4, volume x73.46 la normale
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 279675000, PER None, volume x47.71 la normale
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 252999997, PER 103.8, volume x45.68 la normale
 - Churchill Capital Corp. XIII Class A (NASDAQ:XIII, secteur Finance) jour 0.48 %, mois 1.65 %, prix 10.45 USD, capi 374400000, PER None, volume x41.14 la normale
+- AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 737352525.2952, PER 8.5, volume x32.19 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 4.53 %, mois -61.04 %, prix 3 EUR, capi 316737984, PER None, volume x0.56 la normale
@@ -286,7 +286,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - NGL Fine-Chem Ltd. (NSE:NGLFINE, secteur Health Technology) jour 5.71 %, mois 15.58 %, prix 3238.6 INR, capi 18910004798, PER 31.4, volume x41.71 la normale
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
-- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.15 la normale
+- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.33 la normale
 - Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 5.33 %, mois 142.15 %, prix 6.32 USD, capi 271671315, PER None, volume x0.3 la normale
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -8.11 %, mois 115.49 %, prix 2.435 USD, capi 773706945, PER None, volume x0.37 la normale
 - Xerox Holdings Corporation (NASDAQ:XRX, secteur Electronic Technology) jour -10.46 %, mois 94.33 %, prix 1.37 USD, capi 209733636, PER None, volume x1.14 la normale
@@ -334,6 +334,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour -1.92 %, mois 10.07 %, prix 1.7655 EUR, capi 2119601458, PER None, volume x0.62 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] Surf Air Mobility Agrees to Acquire Tuvoli for $30.6M - kalkine.com
+- [Crypto] Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market - The Block
 - [Marchés mondiaux] U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade - WSJ
 - [Crypto] Crypto Market Today, Dec. 30: Bitcoin Holds Above $48,000 as the Fed Signals More Pain Ahead - The Motley Fool
 - [Crypto] Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash - BeInCrypto
@@ -429,6 +431,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Etats-Unis : La Fed s'inquiète de la persistance de l'inflation - minutes - Zonebourse Suisse
 - [Marchés mondiaux] Fed Minutes Turn Hawkish as the Santa Rally Vanishes - State Street SPDR S&P 500 ETF Trust (ARCA:SPY) - Benzinga
 - [Rachats et fusions] South Korea blocks Naver Financial’s bid for Upbit operator Dunamu - TradingView
-- [Anthropic] Anthropic’s IPO gave California an estimated $1 billion income-tax boost - Crypto Briefing
-- [Banques centrales et taux] Les procès-verbaux de la Fed montrent que presque tous les responsables prévoient d'autres hausses de taux à venir. - Quartz en Français
-- [Banqu
+- [Anthropic] Anthropic’s IPO gave California an estimated $1 billion inc
