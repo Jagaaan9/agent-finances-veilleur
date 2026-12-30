@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22723.82 HKD, jour 1.01 %, soit +0.9 sigmas (1 jour sur 3), mois -0.37 %
 - SSE Composite Index (SSE:000001) : 3583.5685 , jour 0.59 %, soit +0.8 sigmas (1 jour sur 3), mois -0.47 %
 - VOLATILITY S&P 500 (TVC:VIX) : 16.81 USD, jour 8.03 %, soit +0.9 sigmas (1 jour sur 3), mois -27.73 %
-- Gold (TVC:GOLD) : 3524.845 USD, jour -0.01 %, soit -0.0 sigmas (1 jour sur 1), mois -2.83 %
+- Gold (TVC:GOLD) : 3522.85 USD, jour -0.07 %, soit -0.1 sigmas (1 jour sur 1), mois -2.88 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 85.55 USD, jour -1.8 %, soit -0.8 sigmas (1 jour sur 3), mois -5.59 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05958 USD, jour -0.02 %, soit -0.1 sigmas (1 jour sur 1), mois -2.64 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46830.83 EUR, jour 3.59 %, soit +1.4 sigmas (1 jour sur 8), mois -14.6 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0597 USD, jour -0.01 %, soit -0.0 sigmas (1 jour sur 1), mois -2.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46927.62 EUR, jour 3.8 %, soit +1.5 sigmas (1 jour sur 9), mois -14.42 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.076 , jour 0.24 %, soit +0.3 sigmas (1 jour sur 1), mois 2.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -44,7 +44,7 @@ FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 91.4 % du temps
 MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité à toi (ta consigne : confiance faible, moyen ou élevé). Si ton avis s'écarte du modèle, explique l'écart avec des faits ; sans fait, pas d'avis tranché.
 
 ÉCRAN États-Unis : plus fortes hausses :
-- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.42 la normale
+- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.45 la normale
 - Cypherpunk Technologies Inc. (NASDAQ:CYPH, secteur Finance) jour 24.3 %, mois 19.46 %, prix 19.95 USD, capi 239211749, PER 1.1, volume x1.78 la normale
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 445409425.69850993, PER 0.0, volume x16.5 la normale
 - Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 18.21 %, mois 42.62 %, prix 4.35 USD, capi 1126175188, PER None, volume x1.01 la normale
@@ -72,7 +72,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 332909114.4728, PER None, volume x151.18 la normale
 - CanSino Biologics, Inc. Class H (OTC:CASBF, secteur Health Technology) jour -10.82 %, mois -22.9 %, prix 2.39 USD, capi 1299847269.1324801, PER 133.9, volume x147.8 la normale
 - Advantest Corp. (OTC:ADTTF, secteur Electronic Technology) jour 0.09 %, mois -4.92 %, prix 162.58 USD, capi 116518786467.482, PER 32.5, volume x135.38 la normale
-- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.42 la normale
+- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.45 la normale
 - DRI Healthcare Trust (OTC:DHTRF, secteur Miscellaneous) jour 6.75 %, mois 8.62 %, prix 14.39 USD, capi 769790117.7984, PER 13.4, volume x73.46 la normale
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 279675000, PER None, volume x47.71 la normale
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 252999997, PER 103.8, volume x45.68 la normale
@@ -286,7 +286,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - NGL Fine-Chem Ltd. (NSE:NGLFINE, secteur Health Technology) jour 5.71 %, mois 15.58 %, prix 3238.6 INR, capi 18910004798, PER 31.4, volume x41.71 la normale
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
-- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.42 la normale
+- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.45 la normale
 - Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 5.33 %, mois 142.15 %, prix 6.32 USD, capi 271671315, PER None, volume x0.3 la normale
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -8.11 %, mois 115.49 %, prix 2.435 USD, capi 773706945, PER None, volume x0.37 la normale
 - Xerox Holdings Corporation (NASDAQ:XRX, secteur Electronic Technology) jour -10.46 %, mois 94.33 %, prix 1.37 USD, capi 209733636, PER None, volume x1.14 la normale
@@ -334,6 +334,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour -1.92 %, mois 10.07 %, prix 1.7655 EUR, capi 2119601458, PER None, volume x0.62 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] What is the "Santa Claus rally"? - www.marketplace.org
+- [Rachats et fusions] BNCCORP and OppFi Call Off BNC National Bank Deal - StockTitan
+- [Résultats d'entreprises] Why Brunello Cucinelli (bit:bc) Fell Even as Profit Rose - JournalArta
+- [Pays émergents] Stock markets give negative returns for first time in decade - Mathrubhumi English
+- [Crypto] XRP price at Dec 30, 2026 at 7pm EST Crypto Prediction Market - Robinhood
+- [Crypto] How Will the Next Decade of Halvings Affect Bitcoin and Litecoin’s Supply? - 24/7 Wall St.
+- [Crypto] SOL price on Dec 30, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
 - [Banques centrales et taux] Les bourses en direct | Wall Street clôture en rouge loin du rallye de Noël européen, la Fed s’inquiète de l’inflation - L'Echo
 - [Banques centrales et taux] Réserve fédérale américaine (Fed) : tous les participants ont soutenu la hausse de taux de 25 points de base, selon le compte rendu de la dernière réunion - Zonebourse Suisse
@@ -424,10 +431,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Nvidia’s Role as AI Banker Faces a Test in 2027 - Morningstar
 - [Petites valeurs en croissance] Lyntris (NYSE:LYNX) - Stock Analysis - Simply Wall St
 - [Défense, énergie, matières premières] Red Cat Is Down 7% Today and 72% This Year as Drone Stocks Slide After the Fed Minutes. What Will It Take to Get RCAT Stock Back to $3? - 24/7 Wall St.
-- [Crypto] Trump signs DEATH BETS Act, banning prediction market bets on war and assassination - The Block
-- [Bourse de Paris et Europe] Nexity et BPCE concrétisent leur partenariat dans la distribution de logements - Bourse Direct
-- [Crypto] XRP price at Dec 30, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 30, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Crypto] HYPE price on Dec 30, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Anthropic déjoue des tentatives de piratage similaires à l’attaque visant l’IA de Google - Zonebourse Suisse
-- [Anthropic (FR)] Musk affirme avoir suspendu l’accès à Anthropic chez SpaceX et T
+- [Crypto] Trump signs DEATH BETS Act, banning prediction market b
