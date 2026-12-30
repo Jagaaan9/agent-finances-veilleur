@@ -2,20 +2,20 @@ PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'ana
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 150.34 USD, jour -2.48 %, soit -0.5 sigmas (1 jour sur 2), mois 76.89 %
-- iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 133.16 EUR, jour 0.38 %, soit +0.6 sigmas (1 jour sur 2), mois 3.43 %
+- iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 133.19 EUR, jour 0.4 %, soit +0.6 sigmas (1 jour sur 2), mois 3.46 %
 - S&P 500 (SP:SPX) : 7393.4 , jour -0.34 %, soit -0.5 sigmas (1 jour sur 2), mois 1.8 %
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24936.3321 , jour -0.61 %, soit -0.6 sigmas (1 jour sur 2), mois 4.08 %
-- CAC 40 Index (EURONEXT:PX1) : 8396.77 , jour 0.01 %, soit +0.0 sigmas (1 jour sur 1), mois 2.53 %
-- STOXX 50 (TVC:SX5E) : 6309.75 EUR, jour 0.2 %, soit +0.3 sigmas (1 jour sur 1), mois 3.08 %
+- CAC 40 Index (EURONEXT:PX1) : 8401.19 , jour 0.06 %, soit +0.1 sigmas (1 jour sur 1), mois 2.58 %
+- STOXX 50 (TVC:SX5E) : 6312.6 EUR, jour 0.25 %, soit +0.4 sigmas (1 jour sur 1), mois 3.13 %
 - Japan 225 Index (TVC:NI225) : 61060.24 JPY, jour 0.5 %, soit +0.4 sigmas (1 jour sur 2), mois 2.99 %
 - Hang Seng Index (TVC:HSI) : 22723.82 HKD, jour 1.01 %, soit +0.8 sigmas (1 jour sur 3), mois -0.37 %
 - SSE Composite Index (SSE:000001) : 3583.5685 , jour 0.59 %, soit +0.8 sigmas (1 jour sur 3), mois -0.47 %
-- VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour 0.77 %, soit +0.1 sigmas (1 jour sur 1), mois -32.59 %
-- Gold (TVC:GOLD) : 3540.34 USD, jour -0.06 %, soit -0.0 sigmas (1 jour sur 1), mois -3.1 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 85.19 USD, jour -2.22 %, soit -1.0 sigmas (1 jour sur 4), mois -5.99 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06061 USD, jour -0.56 %, soit -1.6 sigmas (1 jour sur 10), mois -3.04 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46067.45 EUR, jour 1.9 %, soit +0.8 sigmas (1 jour sur 3), mois -15.99 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.076 , jour 0.24 %, soit +0.3 sigmas (1 jour sur 1), mois 2.75 %
+- VOLATILITY S&P 500 (TVC:VIX) : 15.66 USD, jour 0.64 %, soit +0.1 sigmas (1 jour sur 1), mois -32.67 %
+- Gold (TVC:GOLD) : 3538.747 USD, jour -0.11 %, soit -0.1 sigmas (1 jour sur 1), mois -3.14 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 85.09 USD, jour -2.33 %, soit -1.1 sigmas (1 jour sur 4), mois -6.1 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06077 USD, jour -0.54 %, soit -1.6 sigmas (1 jour sur 9), mois -3.03 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45920.47 EUR, jour 1.58 %, soit +0.6 sigmas (1 jour sur 2), mois -16.26 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.07 , jour 0.12 %, soit +0.2 sigmas (1 jour sur 1), mois 2.63 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
 - Anthropic suspend ses essais de collecte de données utilisateurs en raison de problèmes de confidentialité. - Vietnam.vn (https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN2RnM194eTRjRDMwbHVzUlhmRDdRWXN4Z3lvOVFxbzRWYkd4MW4wUV9FZllKc0xHZkRFMzJ2R3M4bFJxSmhwVWZEc1RFSWY1ZXNVaWQ0MVE5NkZ4ek9IbXJiOTJoZUtOWUZsN3pKNnhoamMxbFZvbXZvQUpHSWRZTEdETEk5YnY0Vmw1Q1p5cTlxSHE0QXVTYzZ1SGUzTFd4Z3hGMzBFNkk?oc=5)
@@ -78,54 +78,54 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Winpak Ltd. (OTC:WIPKF, secteur Process Industries) jour -1.09 %, mois -2.9 %, prix 32.27 USD, capi 1890378795.9, PER 14.4, volume x19.14 la normale
 
 ÉCRAN France : plus fortes hausses :
-- UBISOFT Entertainment (EURONEXT:UBI, secteur Technology Services) jour 3.33 %, mois 57.38 %, prix 4.841 EUR, capi 651627975, PER None, volume x0.32 la normale
-- SES SA FDR (Class A) (EURONEXT:SESG, secteur Communications) jour 2.61 %, mois 18.11 %, prix 5.315 EUR, capi 2157805942, PER None, volume x0.15 la normale
-- Worldline SA (EURONEXT:WLN, secteur Commercial Services) jour 2.54 %, mois 24.51 %, prix 12.426 EUR, capi 687987590, PER None, volume x0.32 la normale
-- OVH Groupe S.A. (EURONEXT:OVH, secteur Technology Services) jour 2.27 %, mois 40.47 %, prix 18.95 EUR, capi 2836926254, PER 304.7, volume x0.61 la normale
-- Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 2.26 %, mois -61.88 %, prix 2.935 EUR, capi 316737984, PER None, volume x0.25 la normale
-- Air France-KLM SA (EURONEXT:AF, secteur Transportation) jour 1.3 %, mois 14.58 %, prix 15.955 EUR, capi 4136290878, PER 3.3, volume x0.13 la normale
-- Stellantis N.V. (EURONEXT:STLAP, secteur Consumer Durables) jour 1.03 %, mois -17.47 %, prix 2.934 EUR, capi 10973631135, PER None, volume x0.11 la normale
-- STMicroelectronics NV (EURONEXT:STMPA, secteur Electronic Technology) jour 0.87 %, mois 10.79 %, prix 42.465 EUR, capi 37584867384, PER 88.0, volume x0.09 la normale
-- Sanofi SA (EURONEXT:SAN, secteur Health Technology) jour 0.32 %, mois 3.59 %, prix 100.82 EUR, capi 120570458496, PER 30.3, volume x0.08 la normale
-- Vallourec SA (EURONEXT:VK, secteur Non-Energy Minerals) jour 0.24 %, mois 7.18 %, prix 16.725 EUR, capi 4336963868, PER 12.3, volume x0.16 la normale
+- UBISOFT Entertainment (EURONEXT:UBI, secteur Technology Services) jour 3.76 %, mois 58.03 %, prix 4.861 EUR, capi 651627975, PER None, volume x0.33 la normale
+- Worldline SA (EURONEXT:WLN, secteur Commercial Services) jour 2.99 %, mois 25.05 %, prix 12.48 EUR, capi 687987590, PER None, volume x0.33 la normale
+- SES SA FDR (Class A) (EURONEXT:SESG, secteur Communications) jour 2.8 %, mois 18.33 %, prix 5.325 EUR, capi 2157805942, PER None, volume x0.15 la normale
+- Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 2.09 %, mois -61.95 %, prix 2.93 EUR, capi 316737984, PER None, volume x0.26 la normale
+- OVH Groupe S.A. (EURONEXT:OVH, secteur Technology Services) jour 2.05 %, mois 40.18 %, prix 18.91 EUR, capi 2836926254, PER 304.0, volume x0.62 la normale
+- Air France-KLM SA (EURONEXT:AF, secteur Transportation) jour 1.37 %, mois 14.65 %, prix 15.965 EUR, capi 4136290878, PER 3.3, volume x0.13 la normale
+- Stellantis N.V. (EURONEXT:STLAP, secteur Consumer Durables) jour 0.93 %, mois -17.55 %, prix 2.931 EUR, capi 10973631135, PER None, volume x0.12 la normale
+- STMicroelectronics NV (EURONEXT:STMPA, secteur Electronic Technology) jour 0.9 %, mois 10.83 %, prix 42.48 EUR, capi 37584867384, PER 88.0, volume x0.09 la normale
+- Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour 0.5 %, mois 12.78 %, prix 1.809 EUR, capi 2119601458, PER None, volume x0.19 la normale
+- Societe Generale SA Class A (EURONEXT:GLE, secteur Finance) jour 0.37 %, mois 9.55 %, prix 71.21 EUR, capi 51058080094, PER 9.4, volume x0.09 la normale
 
 ÉCRAN France : plus fortes baisses :
-- Kering SA (EURONEXT:KER, secteur Consumer Non-Durables) jour -3.73 %, mois -18.58 %, prix 144.58 EUR, capi 18410104148, PER None, volume x0.33 la normale
-- DBV Technologies SA (EURONEXT:DBV, secteur Health Technology) jour -0.85 %, mois -8.95 %, prix 1.638 EUR, capi 520658476.99999994, PER None, volume x0.29 la normale
-- Alstom SA (EURONEXT:ALO, secteur Producer Manufacturing) jour -0.73 %, mois 3.29 %, prix 9.292 EUR, capi 4330118140, PER None, volume x0.11 la normale
-- Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour -0.35 %, mois 8.35 %, prix 1.713 EUR, capi 1649664080, PER 96.2, volume x0.12 la normale
+- Kering SA (EURONEXT:KER, secteur Consumer Non-Durables) jour -3.58 %, mois -18.46 %, prix 144.8 EUR, capi 18410104148, PER None, volume x0.33 la normale
+- Alstom SA (EURONEXT:ALO, secteur Producer Manufacturing) jour -0.62 %, mois 3.4 %, prix 9.302 EUR, capi 4330118140, PER None, volume x0.11 la normale
+- DBV Technologies SA (EURONEXT:DBV, secteur Health Technology) jour -0.54 %, mois -8.67 %, prix 1.643 EUR, capi 520658476.99999994, PER None, volume x0.37 la normale
 - Veolia Environnement SA (EURONEXT:VIE, secteur Utilities) jour -0.28 %, mois 1.94 %, prix 35.68 EUR, capi 26187711740, PER 21.0, volume x0.07 la normale
-- ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour -0.19 %, mois 5.79 %, prix 26.51 EUR, capi 67486980909.00001, PER 16.7, volume x0.17 la normale
-- Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour -0.03 %, mois 12.19 %, prix 1.7995 EUR, capi 2119601458, PER None, volume x0.15 la normale
-- LVMH Moet Hennessy Louis Vuitton SE (EURONEXT:MC, secteur Consumer Non-Durables) jour -0.03 %, mois -6.02 %, prix 372.2 EUR, capi 183308309258, PER 17.0, volume x0.26 la normale
-- Credit Agricole SA (EURONEXT:ACA, secteur Finance) jour 0.06 %, mois 1.69 %, prix 15.905 EUR, capi 48077711885, PER 7.6, volume x0.05 la normale
-- Valneva SE (EURONEXT:VLA, secteur Health Technology) jour 0.09 %, mois -9.96 %, prix 2.341 EUR, capi 445287551, PER None, volume x0.37 la normale
+- Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour -0.23 %, mois 8.48 %, prix 1.715 EUR, capi 1649664080, PER 96.3, volume x0.13 la normale
+- ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour -0.15 %, mois 5.83 %, prix 26.52 EUR, capi 67486980909.00001, PER 16.7, volume x0.17 la normale
+- LVMH Moet Hennessy Louis Vuitton SE (EURONEXT:MC, secteur Consumer Non-Durables) jour 0 %, mois -6.01 %, prix 372.3 EUR, capi 183308309258, PER 17.0, volume x0.26 la normale
+- Valneva SE (EURONEXT:VLA, secteur Health Technology) jour 0.13 %, mois -9.92 %, prix 2.342 EUR, capi 445287551, PER None, volume x0.37 la normale
+- TotalEnergies SE (EURONEXT:TTE, secteur Energy Minerals) jour 0.14 %, mois 1.68 %, prix 80.6 EUR, capi 179668786757, PER 9.3, volume x0.1 la normale
+- Orange SA (EURONEXT:ORA, secteur Communications) jour 0.15 %, mois 12.11 %, prix 17.26 EUR, capi 45826036246, PER 11.4, volume x0.03 la normale
 
 ÉCRAN France : volumes anormaux :
 
 ÉCRAN Allemagne : plus fortes hausses :
-- Vulcan Energy Resources Ltd. (XETR:VUL, secteur Non-Energy Minerals) jour 6.98 %, mois 91.83 %, prix 1.15 EUR, capi 490210620.9957081, PER None, volume x1.45 la normale
-- Vulcan Energy Resources Ltd. (TRADEGATE:VUL, secteur Non-Energy Minerals) jour 6.65 %, mois 90.3 %, prix 1.138 EUR, capi 490210620.9957081, PER None, volume x1.31 la normale
-- DroneShield Limited (GETTEX:DRH, secteur Electronic Technology) jour 6.41 %, mois 35.42 %, prix 0.9796 EUR, capi 906301282.7101256, PER None, volume x0.95 la normale
+- Vulcan Energy Resources Ltd. (TRADEGATE:VUL, secteur Non-Energy Minerals) jour 8.9 %, mois 94.31 %, prix 1.162 EUR, capi 490210620.9957081, PER None, volume x1.35 la normale
+- Vulcan Energy Resources Ltd. (XETR:VUL, secteur Non-Energy Minerals) jour 7.63 %, mois 92.99 %, prix 1.157 EUR, capi 490210620.9957081, PER None, volume x1.52 la normale
+- DroneShield Limited (GETTEX:DRH, secteur Electronic Technology) jour 6.58 %, mois 35.64 %, prix 0.9812 EUR, capi 906301282.7101256, PER None, volume x0.97 la normale
 - Meteoric Resources Limited (GETTEX:RNF, secteur Non-Energy Minerals) jour 6.4 %, mois 27.97 %, prix 0.183 EUR, capi 524923542.57434636, PER None, volume x12.05 la normale
-- NEL ASA (GETTEX:D7G, secteur Producer Manufacturing) jour 4.35 %, mois -3.23 %, prix 0.168 EUR, capi 305305093.67910326, PER None, volume x1.0 la normale
-- Almonty Industries Inc. (TRADEGATE:ALI1, secteur Non-Energy Minerals) jour 2.66 %, mois 35.38 %, prix 9.252 EUR, capi 2569509892.137116, PER 38.4, volume x0.27 la normale
+- NEL ASA (GETTEX:D7G, secteur Producer Manufacturing) jour 4.84 %, mois -2.76 %, prix 0.1688 EUR, capi 305305093.67910326, PER None, volume x1.0 la normale
+- Almonty Industries Inc. (TRADEGATE:ALI1, secteur Non-Energy Minerals) jour 2.66 %, mois 35.38 %, prix 9.252 EUR, capi 2569509892.137116, PER 38.4, volume x0.28 la normale
 - Arafura Rare Earths Limited (LS:787896, secteur Non-Energy Minerals) jour 2.57 %, mois 13.8 %, prix 0.0998 EUR, capi 575690256.5297518, PER None, volume x1.34 la normale
 - NEL ASA (LS:A0B733, secteur Producer Manufacturing) jour 2.55 %, mois -3.44 %, prix 0.1686 EUR, capi 305305093.67910326, PER None, volume x2.65 la normale
 - St. George Mining Ltd. (LSX:A1CZK7, secteur Non-Energy Minerals) jour 2.47 %, mois 23.51 %, prix 0.0457 EUR, capi 214185937.4311786, PER None, volume x1.12 la normale
-- Schaeffler AG (XETR:SHA0, secteur Producer Manufacturing) jour 1.78 %, mois 8.54 %, prix 5.72 EUR, capi 5310251589, PER None, volume x0.45 la normale
+- Schaeffler AG (XETR:SHA0, secteur Producer Manufacturing) jour 1.6 %, mois 8.35 %, prix 5.71 EUR, capi 5310251589, PER None, volume x0.47 la normale
 
 ÉCRAN Allemagne : plus fortes baisses :
-- SINGULUS TECHNOLOGIES AG (TRADEGATE:SNG, secteur Electronic Technology) jour -10.2 %, mois 152.63 %, prix 52.8 EUR, capi 515998583.00000006, PER None, volume x1.73 la normale
+- SINGULUS TECHNOLOGIES AG (TRADEGATE:SNG, secteur Electronic Technology) jour -10.2 %, mois 152.63 %, prix 52.8 EUR, capi 515998583.00000006, PER None, volume x1.74 la normale
 - Golden Agri-Resources Ltd (LS:A0NC6L, secteur Process Industries) jour -8.77 %, mois -8.77 %, prix 0.156 EUR, capi 2202447251.8325396, PER 5.6, volume x11.81 la normale
-- SINGULUS TECHNOLOGIES AG (XETR:SNG, secteur Electronic Technology) jour -8.62 %, mois 152.38 %, prix 53 EUR, capi 515998583.00000006, PER None, volume x1.42 la normale
+- SINGULUS TECHNOLOGIES AG (XETR:SNG, secteur Electronic Technology) jour -8.28 %, mois 153.33 %, prix 53.2 EUR, capi 515998583.00000006, PER None, volume x1.43 la normale
 - Goodbaby International Holdings Ltd. (LSX:A1C9EU, secteur Consumer Durables) jour -6.21 %, mois -1.95 %, prix 0.151 EUR, capi 200914519.90008098, PER 6.0, volume x20.16 la normale
 - Concord New Energy Group Limited (LS:A14QFY, secteur Utilities) jour -3.23 %, mois -3.23 %, prix 0.03 EUR, capi 283289540.7807165, PER None, volume xNone la normale
-- DEUTZ AG (XETR:DEZ, secteur Producer Manufacturing) jour -1.22 %, mois 14.19 %, prix 9.695 EUR, capi 2350866277, PER 20.2, volume x0.12 la normale
-- DEUTZ AG (TRADEGATE:DEZ, secteur Producer Manufacturing) jour -1.07 %, mois 14.98 %, prix 9.71 EUR, capi 2350866277, PER 20.2, volume x0.36 la normale
-- K+S AG (XETR:SDF, secteur Process Industries) jour -0.77 %, mois 3.3 %, prix 12.83 EUR, capi 2315763134, PER 2.5, volume x0.38 la normale
+- DEUTZ AG (XETR:DEZ, secteur Producer Manufacturing) jour -1.38 %, mois 14.02 %, prix 9.68 EUR, capi 2350866277, PER 20.2, volume x0.13 la normale
+- DEUTZ AG (TRADEGATE:DEZ, secteur Producer Manufacturing) jour -1.27 %, mois 14.74 %, prix 9.69 EUR, capi 2350866277, PER 20.2, volume x0.39 la normale
+- K+S AG (XETR:SDF, secteur Process Industries) jour -0.85 %, mois 3.22 %, prix 12.82 EUR, capi 2315763134, PER 2.5, volume x0.38 la normale
 - Deutsche Pfandbriefbank AG (TRADEGATE:PBB, secteur Finance) jour -0.64 %, mois -8.11 %, prix 2.492 EUR, capi 335112490, PER None, volume x0.34 la normale
-- Vonovia SE (XETR:VNA, secteur Finance) jour -0.56 %, mois 1.21 %, prix 17.915 EUR, capi 15285731380, PER 9.2, volume x0.1 la normale
+- Vonovia SE (XETR:VNA, secteur Finance) jour -0.58 %, mois 1.19 %, prix 17.91 EUR, capi 15285731380, PER 9.2, volume x0.11 la normale
 
 ÉCRAN Allemagne : volumes anormaux :
 - Goodbaby International Holdings Ltd. (LSX:A1C9EU, secteur Consumer Durables) jour -6.21 %, mois -1.95 %, prix 0.151 EUR, capi 200914519.90008098, PER 6.0, volume x20.16 la normale
@@ -291,16 +291,16 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - IRulya Therapeutics Inc. (NASDAQ:IRLA, secteur Health Technology) jour 0.83 %, mois 79.72 %, prix 70.09 USD, capi 759878576, PER None, volume x0.49 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
-- Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 9.93 %, mois 57.53 %, prix 152.8 GBX, capi 659823635, PER None, volume x0.26 la normale
-- Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour -0.14 %, mois 37.32 %, prix 691 GBX, capi 8622995032, PER 54.2, volume x0.02 la normale
+- Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 6.76 %, mois 52.99 %, prix 148.4 GBX, capi 659823635, PER None, volume x0.26 la normale
+- Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour -0.19 %, mois 37.26 %, prix 690.707 GBX, capi 8622995032, PER 54.2, volume x0.02 la normale
 - Airtel Africa Plc (LSE:AAF, secteur Communications) jour 0.53 %, mois 36.06 %, prix 302.6 GBX, capi 10823579307, PER 19.8, volume x0.41 la normale
-- Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.8 %, mois 33.91 %, prix 38.5 GBX, capi 283706178, PER None, volume x1.34 la normale
+- Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.54 %, mois 33.57 %, prix 38.4 GBX, capi 283706178, PER None, volume x1.36 la normale
 - TT Electronics plc (LSE:TTG, secteur Electronic Technology) jour 0.21 %, mois 33.33 %, prix 240 GBX, capi 428090350, PER None, volume x0.49 la normale
 - Eco (Atlantic) Oil & Gas Ltd. (LSE:ECO, secteur Energy Minerals) jour -1.2 %, mois 23.0 %, prix 49.2 GBX, capi 228045531.03205535, PER None, volume x0.31 la normale
-- Vodafone Group Public Limited Company (LSE:VOD, secteur Communications) jour 0.71 %, mois 22.15 %, prix 126.85 GBX, capi 29183464305, PER None, volume x0.06 la normale
-- Seraphim Space Investment Trust Plc (LSE:SSIT, secteur Miscellaneous) jour 1.69 %, mois 20.01 %, prix 210.4935 GBX, capi 3316731399, PER 5.5, volume x0.31 la normale
-- Saipem S.p.A. (LSIN:0RPI, secteur Industrial Services) jour 1.34 %, mois 19.27 %, prix 5.59 EUR, capi 9083326621.450207, PER 42.7, volume x1.03 la normale
-- Thungela Resources Limited (LSE:TGA, secteur Utilities) jour -1.37 %, mois 18.86 %, prix 649 GBX, capi 931049230.4215117, PER None, volume x0.74 la normale
+- Vodafone Group Public Limited Company (LSE:VOD, secteur Communications) jour 0.79 %, mois 22.24 %, prix 126.942 GBX, capi 29183464305, PER None, volume x0.06 la normale
+- Seraphim Space Investment Trust Plc (LSE:SSIT, secteur Miscellaneous) jour 1.71 %, mois 20.03 %, prix 210.5411 GBX, capi 3316731399, PER 5.5, volume x0.34 la normale
+- Saipem S.p.A. (LSIN:0RPI, secteur Industrial Services) jour 1.31 %, mois 19.22 %, prix 5.588 EUR, capi 9083326621.450207, PER 42.7, volume x1.05 la normale
+- Thungela Resources Limited (LSE:TGA, secteur Utilities) jour -1.49 %, mois 18.72 %, prix 648.2 GBX, capi 931049230.4215117, PER None, volume x0.74 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.4 %, mois 1.71 %, prix 281.75 USD, capi 3469274968262, PER 14.7, volume x0.66 la normale
@@ -315,18 +315,22 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D- (NYSE:ORCL/PD, secteur Technology Services) jour -1.56 %, mois 6.06 %, prix 37.96 USD, capi 361852670403, PER 6.5, volume x0.38 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
-- UBISOFT Entertainment (EURONEXT:UBI, secteur Technology Services) jour 3.33 %, mois 57.38 %, prix 4.841 EUR, capi 651627975, PER None, volume x0.32 la normale
-- OVH Groupe S.A. (EURONEXT:OVH, secteur Technology Services) jour 2.27 %, mois 40.47 %, prix 18.95 EUR, capi 2836926254, PER 304.7, volume x0.61 la normale
-- Worldline SA (EURONEXT:WLN, secteur Commercial Services) jour 2.54 %, mois 24.51 %, prix 12.426 EUR, capi 687987590, PER None, volume x0.32 la normale
-- SES SA FDR (Class A) (EURONEXT:SESG, secteur Communications) jour 2.61 %, mois 18.11 %, prix 5.315 EUR, capi 2157805942, PER None, volume x0.15 la normale
-- Air France-KLM SA (EURONEXT:AF, secteur Transportation) jour 1.3 %, mois 14.58 %, prix 15.955 EUR, capi 4136290878, PER 3.3, volume x0.13 la normale
-- Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour -0.03 %, mois 12.19 %, prix 1.7995 EUR, capi 2119601458, PER None, volume x0.15 la normale
-- Orange SA (EURONEXT:ORA, secteur Communications) jour 0.17 %, mois 12.15 %, prix 17.265 EUR, capi 45826036246, PER 11.4, volume x0.03 la normale
-- STMicroelectronics NV (EURONEXT:STMPA, secteur Electronic Technology) jour 0.87 %, mois 10.79 %, prix 42.465 EUR, capi 37584867384, PER 88.0, volume x0.09 la normale
-- Societe Generale SA Class A (EURONEXT:GLE, secteur Finance) jour 0.24 %, mois 9.42 %, prix 71.12 EUR, capi 51058080094, PER 9.3, volume x0.09 la normale
-- Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour -0.35 %, mois 8.35 %, prix 1.713 EUR, capi 1649664080, PER 96.2, volume x0.12 la normale
+- UBISOFT Entertainment (EURONEXT:UBI, secteur Technology Services) jour 3.76 %, mois 58.03 %, prix 4.861 EUR, capi 651627975, PER None, volume x0.33 la normale
+- OVH Groupe S.A. (EURONEXT:OVH, secteur Technology Services) jour 2.05 %, mois 40.18 %, prix 18.91 EUR, capi 2836926254, PER 304.0, volume x0.62 la normale
+- Worldline SA (EURONEXT:WLN, secteur Commercial Services) jour 2.99 %, mois 25.05 %, prix 12.48 EUR, capi 687987590, PER None, volume x0.33 la normale
+- SES SA FDR (Class A) (EURONEXT:SESG, secteur Communications) jour 2.8 %, mois 18.33 %, prix 5.325 EUR, capi 2157805942, PER None, volume x0.15 la normale
+- Air France-KLM SA (EURONEXT:AF, secteur Transportation) jour 1.37 %, mois 14.65 %, prix 15.965 EUR, capi 4136290878, PER 3.3, volume x0.13 la normale
+- Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour 0.5 %, mois 12.78 %, prix 1.809 EUR, capi 2119601458, PER None, volume x0.19 la normale
+- Orange SA (EURONEXT:ORA, secteur Communications) jour 0.15 %, mois 12.11 %, prix 17.26 EUR, capi 45826036246, PER 11.4, volume x0.03 la normale
+- STMicroelectronics NV (EURONEXT:STMPA, secteur Electronic Technology) jour 0.9 %, mois 10.83 %, prix 42.48 EUR, capi 37584867384, PER 88.0, volume x0.09 la normale
+- Societe Generale SA Class A (EURONEXT:GLE, secteur Finance) jour 0.37 %, mois 9.55 %, prix 71.21 EUR, capi 51058080094, PER 9.4, volume x0.09 la normale
+- Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour -0.23 %, mois 8.48 %, prix 1.715 EUR, capi 1649664080, PER 96.3, volume x0.13 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Should You Buy Anthropic Stock Before Jan. 5? - The Motley Fool
+- [Anthropic] Why Wall Street Loves Claude’s New 5.6 Models and What That Means for Anthropic Stock - Barchart.com
+- [Chine et Asie] 2 mainland Chinese chip firms soar on debut as Hong Kong closes IPO year - South China Morning Post
+- [Défense, énergie, matières premières] BAE Systems plc (BA.L) stock price, news, quote and history - Yahoo Finance UK
 - [Anthropic (FR)] Bilan 2026: les Bourses ont tenu le coup malgré tous les chocs - QUB Radio
 - [Anthropic (FR)] Nvidia développe ses propres modèles d’IA pour empêcher d’autres acteurs de définir sa prochaine génération de puces - www.tmgm.com
 - [Marchés mondiaux] Wall St futures subdued as AI jitters persist; Fed minutes on tap - The Mighty 790 KFGO
@@ -448,8 +452,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Investors seek new winners on D-Street as blue-chip bets unravel - The Economic Times
 - [Crypto] Here's How Bitcoin and XRP Bear Markets Keep Getting Deeper - Moomoo
 - [Crypto] Bitcoin Rises Ahead of Fed Minutes - Moomoo
-- [Bourse de Paris et Europe] CAC 40: La Bourse de Paris attendue en hausse, le marché sondera les intentions de la Fed - ABC Bourse
-- [Chine et Asie] Japan bond yields to end 2026 near multi-decade highs amid fiscal concerns, BOJ tightening - The Economic Times
-- [Petites valeurs en croissance] FormFactor (FORM) Stock Could Be 24% Undervalued On Cash Flow - Simply Wall St
-- [Banques centrales et taux] Le cours mondial de l'or chute de 17 % en 2025, en lien avec The Fed ? - IDNFinancials
-- [Chine et Asie] South Korea
+- [Bourse de Paris et Europe] CAC 40: La Bourse de Paris attendue en hausse, le marché sondera le
