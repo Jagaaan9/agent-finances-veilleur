@@ -7,14 +7,14 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24936.3321 , jour -0.61 %, soit -0.6 sigmas (1 jour sur 2), mois 4.08 %
 - CAC 40 Index (EURONEXT:PX1) : 8396.09 , jour -0.06 %, soit -0.1 sigmas (1 jour sur 1), mois 3.57 %
 - STOXX 50 (TVC:SX5E) : 6296.89 EUR, jour 0.1 %, soit +0.2 sigmas (1 jour sur 1), mois 4.44 %
-- Japan 225 Index (TVC:NI225) : 60755.74 JPY, jour 1.35 %, soit +1.0 sigmas (1 jour sur 4), mois 5.35 %
+- Japan 225 Index (TVC:NI225) : 60574.39 JPY, jour -0.3 %, soit -0.2 sigmas (1 jour sur 1), mois 2.17 %
 - Hang Seng Index (TVC:HSI) : 22496.1 HKD, jour 0.5 %, soit +0.5 sigmas (1 jour sur 2), mois 1.04 %
 - SSE Composite Index (SSE:000001) : 3562.5017 , jour 0.25 %, soit +0.3 sigmas (1 jour sur 2), mois 2.3 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.56 USD, jour 0.78 %, soit +0.1 sigmas (1 jour sur 1), mois -37.48 %
-- Gold (TVC:GOLD) : 3541.71 USD, jour -0.02 %, soit -0.0 sigmas (1 jour sur 1), mois -3.06 %
+- Gold (TVC:GOLD) : 3540.72 USD, jour -0.05 %, soit -0.0 sigmas (1 jour sur 1), mois -3.09 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 87.12 USD, jour -0.99 %, soit -0.5 sigmas (1 jour sur 2), mois -3.86 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.0665499999999999 USD, jour -0.03 %, soit -0.1 sigmas (1 jour sur 1), mois -2.5 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45240.59 EUR, jour -1.39 %, soit -0.5 sigmas (1 jour sur 2), mois -16.61 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45202.57 EUR, jour -0.01 %, soit -0.0 sigmas (1 jour sur 1), mois -17.57 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.064 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 3), mois 3.9 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -55,7 +55,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 9.36 %, mois 23.91 %, prix 3.68 USD, capi 1029777024, PER None, volume x0.4 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour -40.63 %, mois 19.74 %, prix 12.07 USD, capi 8990340270, PER None, volume x9.8 la normale
+- Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour -40.63 %, mois 19.74 %, prix 12.07 USD, capi 8990340270, PER None, volume x9.81 la normale
 - Cogent Communications Holdings Inc (NASDAQ:CCOI, secteur Communications) jour -30.5 %, mois -7.48 %, prix 2.905 USD, capi 214032227, PER None, volume x1.79 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -21.02 %, mois 6.11 %, prix 1.39 USD, capi 260009738.00000003, PER 6.5, volume x1.0 la normale
 - Arbutus Biopharma Corporation (NASDAQ:ABUS, secteur Health Technology) jour -18.21 %, mois -24.94 %, prix 3.145 USD, capi 589410941, PER 2.8, volume x6.46 la normale
@@ -75,7 +75,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 467215540.67491996, PER None, volume x28.89 la normale
 - AGF Management Limited Class B (OTC:AGFMF, secteur Finance) jour 0.92 %, mois -4.66 %, prix 9.82 USD, capi 617973000.6285, PER 6.4, volume x24.95 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 341182994.51457, PER 4.0, volume x22.53 la normale
-- Lifezone Metals Limited (NYSE:LZM, secteur Non-Energy Minerals) jour -8.49 %, mois 16.87 %, prix 3.88 USD, capi 383342147, PER None, volume x20.14 la normale
+- Lifezone Metals Limited (NYSE:LZM, secteur Non-Energy Minerals) jour -8.49 %, mois 16.87 %, prix 3.88 USD, capi 383342147, PER None, volume x20.15 la normale
 - Winpak Ltd. (OTC:WIPKF, secteur Process Industries) jour -1.09 %, mois -2.9 %, prix 32.27 USD, capi 1889976720.5253, PER 14.4, volume x19.14 la normale
 
 ÉCRAN France : plus fortes hausses :
@@ -334,6 +334,12 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bouygues SA (EURONEXT:EN, secteur Industrial Services) jour -0.12 %, mois 12.51 %, prix 48.2 EUR, capi 18632456621, PER 24.1, volume x0.42 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] La livre sterling progresse sur fond de repli de la confiance des consommateurs américains, avant la publication du compte rendu de la Fed - www.tmgm.com
+- [Chine et Asie] S&P 500 and Nasdaq fall on AI worries and rising Treasury yields - China Labour Bulletin
+- [Intelligence artificielle] AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027 - Yahoo Finance
+- [Intelligence artificielle] The chip war has entered a dangerous new phase - The Economist
+- [Intelligence artificielle] 3 of My Favorite AI Stocks for 2027 - The Globe and Mail
+- [Intelligence artificielle] 1 AI Stock to Buy in January Before Its Earnings Double - The Motley Fool
 - [Bourse de Paris et Europe] Inde: les actions reculent de 0,4% - ABC Bourse
 - [Marchés mondiaux] US stock market today: Will there be Santa Claus rally to cheer S&P 500, Nasdaq, Dow Jones? Check top gain - The Economic Times
 - [Chine et Asie] SpaceX seeks US approval for Lunarlink satellite network around moon - clb.org.hk
@@ -438,9 +444,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] CAPCO secures $1.1b cross-border dual-currency loan facility - China Labour Bulletin
 - [Rachats et fusions] Bass Pro Shops owner makes its tender offer for Sportsman's Warehouse - TradingView
 - [Banques centrales et taux] Avec le renforcement du dollar américain, le prix de l'or a chuté à 3 590 dollars l'once. - Vietnam.vn
-- [Intelligence artificielle] Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027 - Nasdaq
-- [Intelligence artificielle] NVIDIA's dominance in AI chips faces challenges! Google and AMD intensify efforts to capture market share as major clients begin seeking alternatives. - Moomoo
-- [Intelligence artificielle] US AI Chip Bill Set to Become Law: What IT Teams Should Check - TechRepublic
-- [Marchés mondiaux] Alphabet Slips on Gemini Hack, Cyber Stocks Rally: Stock Market Today - TradingView
-- [Rachats et fusions] Bass Pro Shops parent makes tender offer for Sportsman's Warehouse stock - Chain Store Age
-- [Rachats et fusions] BOS Submits Non-Binding Proposal to Acquire Dangot Compute
+- [Intelligence art
