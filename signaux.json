@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-31T22:40:35.139227+00:00",
+ "mis_a_jour": "2026-12-31T22:50:49.331756+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -8,7 +8,7 @@
    "devise": "USD",
    "jour_pct": -5.65,
    "mois_pct": 37.95,
-   "volume": 107431703,
+   "volume": 107475340,
    "volume_relatif": 0.59,
    "capitalisation": 2050041861816,
    "per": null,
@@ -58,7 +58,7 @@
    "devise": "",
    "jour_pct": -0.96,
    "mois_pct": -0.3,
-   "volume": 5888909317,
+   "volume": 5897280726,
    "volume_relatif": 0.75,
    "capitalisation": null,
    "per": null,
@@ -96,7 +96,7 @@
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": -0.31,
+   "sigma": -0.36,
    "rarete_1_jour_sur": 1
   },
   {
@@ -214,12 +214,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47138.33,
+   "prix": 47136.41,
    "devise": "EUR",
    "jour_pct": -0.03,
    "mois_pct": -13.83,
-   "volume": 344.28397143,
-   "volume_relatif": 2.16,
+   "volume": 358.78460999,
+   "volume_relatif": 2.25,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -267,8 +267,8 @@
     "devise": "USD",
     "jour_pct": 36.36,
     "mois_pct": 19.21,
-    "volume": 696842,
-    "volume_relatif": 9.98,
+    "volume": 706376,
+    "volume_relatif": 10.11,
     "capitalisation": 264762974,
     "per": null,
     "bourse": "NASDAQ",
@@ -295,7 +295,7 @@
     "devise": "USD",
     "jour_pct": 24.18,
     "mois_pct": 13.41,
-    "volume": 23425417,
+    "volume": 23426042,
     "volume_relatif": 8.88,
     "capitalisation": 2123987520.8172,
     "per": 49.3,
@@ -337,26 +337,12 @@
     "devise": "USD",
     "jour_pct": 16.67,
     "mois_pct": 0.82,
-    "volume": 8009471,
+    "volume": 8016492,
     "volume_relatif": 2.82,
     "capitalisation": 842828896,
     "per": null,
     "bourse": "AMEX",
     "secteur": "Non-Energy Minerals"
-   },
-   {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9398038288.844389,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
    },
    {
     "symbole": "NASDAQ:ELRY",
@@ -379,11 +365,25 @@
     "devise": "USD",
     "jour_pct": 13.39,
     "mois_pct": -5.88,
-    "volume": 3635694,
+    "volume": 3635724,
     "volume_relatif": 1.62,
     "capitalisation": 228644618.44349998,
     "per": null,
     "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
+   },
+   {
+    "symbole": "NYSE:HBM",
+    "nom": "Hudbay Minerals Inc",
+    "prix": 20.44,
+    "devise": "USD",
+    "jour_pct": 13.05,
+    "mois_pct": 5.36,
+    "volume": 11399412,
+    "volume_relatif": 3.41,
+    "capitalisation": 8017704692.3379,
+    "per": 14.2,
+    "bourse": "NYSE",
     "secteur": "Non-Energy Minerals"
    }
   ],
@@ -465,7 +465,7 @@
     "devise": "USD",
     "jour_pct": -13.13,
     "mois_pct": -23.82,
-    "volume": 36509394,
+    "volume": 36512320,
     "volume_relatif": 2.15,
     "capitalisation": 1264128618,
     "per": null,
@@ -530,20 +530,6 @@
    }
   ],
   "États-Unis : volumes anormaux": [
-   {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9398038288.844389,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
    {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 461474642.90304,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3094,7 +3094,7 @@
     "devise": "USD",
     "jour_pct": 3.5,
     "mois_pct": 261.11,
-    "volume": 2902710,
+    "volume": 2904197,
     "volume_relatif": 3.37,
     "capitalisation": 467457869,
     "per": 115.0,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7693521,
+    "volume": 7694302,
     "volume_relatif": 1.86,
     "capitalisation": 34440633083,
     "per": null,
@@ -3150,7 +3150,7 @@
     "devise": "USD",
     "jour_pct": 5.04,
     "mois_pct": 68.92,
-    "volume": 6130447,
+    "volume": 6136915,
     "volume_relatif": 0.67,
     "capitalisation": 3219795374,
     "per": null,
@@ -3192,7 +3192,7 @@
     "devise": "USD",
     "jour_pct": -2.58,
     "mois_pct": 60.74,
-    "volume": 8890291,
+    "volume": 8892405,
     "volume_relatif": 0.79,
     "capitalisation": 18696050793,
     "per": null,
@@ -3206,7 +3206,7 @@
     "devise": "USD",
     "jour_pct": -0.48,
     "mois_pct": 59.79,
-    "volume": 1698085,
+    "volume": 1698169,
     "volume_relatif": 0.99,
     "capitalisation": 908237774,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1614079959482.2095,
     "per": null,
     "bourse": "LSE",
@@ -3378,7 +3378,7 @@
     "devise": "USD",
     "jour_pct": -0.26,
     "mois_pct": -4.83,
-    "volume": 14985772,
+    "volume": 14996793,
     "volume_relatif": 0.75,
     "capitalisation": 3427268329224,
     "per": 14.5,
@@ -3392,7 +3392,7 @@
     "devise": "USD",
     "jour_pct": -0.28,
     "mois_pct": -4.75,
-    "volume": 20789478,
+    "volume": 20809890,
     "volume_relatif": 0.73,
     "capitalisation": 3427268329224,
     "per": 14.7,
@@ -3420,7 +3420,7 @@
     "devise": "USD",
     "jour_pct": -0.98,
     "mois_pct": -2.83,
-    "volume": 1840486,
+    "volume": 1840615,
     "volume_relatif": 1.06,
     "capitalisation": 3427268329224,
     "per": 2.2,
@@ -3434,8 +3434,8 @@
     "devise": "USD",
     "jour_pct": -1.33,
     "mois_pct": -14.13,
-    "volume": 140544347,
-    "volume_relatif": 0.61,
+    "volume": 140670696,
+    "volume_relatif": 0.62,
     "capitalisation": 3280079956055,
     "per": 14.5,
     "bourse": "NASDAQ",
@@ -3462,7 +3462,7 @@
     "devise": "USD",
     "jour_pct": -0.95,
     "mois_pct": -6.05,
-    "volume": 5361503,
+    "volume": 5365050,
     "volume_relatif": 0.67,
     "capitalisation": 818512000053,
     "per": 12.8,
@@ -3476,7 +3476,7 @@
     "devise": "USD",
     "jour_pct": -2.61,
     "mois_pct": -3.89,
-    "volume": 26628294,
+    "volume": 26642849,
     "volume_relatif": 0.78,
     "capitalisation": 789446006663,
     "per": 6.1,
@@ -3490,7 +3490,7 @@
     "devise": "USD",
     "jour_pct": -0.72,
     "mois_pct": -13.16,
-    "volume": 13913593,
+    "volume": 13918263,
     "volume_relatif": 0.93,
     "capitalisation": 589704517746.0939,
     "per": 6.4,
@@ -6462,7 +6462,22 @@
    "vu_le": "2026-12-31T08:20:40.840972+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Anthropic: HTTP Error 503: Service Unavailable",
+  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
+  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
+  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
+  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
+  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
+  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
+  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
+  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
+  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
+  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
+  "actu Pays émergents: HTTP Error 503: Service Unavailable",
+  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
+  "actu Crypto: HTTP Error 503: Service Unavailable"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
@@ -6474,12 +6489,12 @@
    "sigma_jour_pct": 4.46,
    "vol_annuelle_pct": 70.8,
    "fourchette80_1j": [
-    137.3224,
-    152.4739
+    137.3219,
+    152.4745
    ],
    "fourchette80_5j": [
-    127.9557,
-    163.6354
+    127.9556,
+    163.6356
    ],
    "proba_baisse_5pct_5j": 28.5,
    "proba_hausse_5pct_5j": 29.4,
@@ -6589,22 +6604,22 @@
    "modele": "propre",
    "jours_historique": 501,
    "degres_liberte": 11.2,
-   "sigma_jour_pct": 0.55,
-   "vol_annuelle_pct": 8.7,
+   "sigma_jour_pct": 0.47,
+   "vol_annuelle_pct": 7.4,
    "fourchette80_1j": [
-    6258.2088,
-    6343.7014
+    6264.5017,
+    6337.3289
    ],
    "fourchette80_5j": [
-    6187.1902,
-    6416.5164
+    6198.2165,
+    6405.1017
    ],
    "proba_baisse_5pct_5j": 0.1,
-   "proba_hausse_5pct_5j": 0.2,
+   "proba_hausse_5pct_5j": 0.1,
    "proba_baisse_10pct_5j": 0.0,
    "proba_hausse_10pct_5j": 0.0,
    "regime": "calme",
-   "vol_vs_mediane_an": 0.79
+   "vol_vs_mediane_an": 0.68
   },
   "TVC:NI225": {
    "nom": "Nikkei 225 (Japon)",
