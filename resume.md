@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22723.82 HKD, jour 1.01 %, soit +0.9 sigmas (1 jour sur 3), mois -0.37 %
 - SSE Composite Index (SSE:000001) : 3583.5685 , jour 0.59 %, soit +0.8 sigmas (1 jour sur 3), mois -0.47 %
 - VOLATILITY S&P 500 (TVC:VIX) : 16.81 USD, jour 8.03 %, soit +0.9 sigmas (1 jour sur 3), mois -27.73 %
-- Gold (TVC:GOLD) : 3519.584 USD, jour -0.16 %, soit -0.1 sigmas (1 jour sur 1), mois -2.97 %
+- Gold (TVC:GOLD) : 3522.7 USD, jour -0.08 %, soit -0.1 sigmas (1 jour sur 1), mois -2.89 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 85.55 USD, jour -1.8 %, soit -0.8 sigmas (1 jour sur 3), mois -5.59 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05981 USD, jour 0.0 %, soit +0.0 sigmas (1 jour sur 1), mois -2.62 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47776.81 EUR, jour 1.33 %, soit +0.5 sigmas (1 jour sur 2), mois -12.66 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.05979 USD, jour 0.0 %, soit +0.0 sigmas (1 jour sur 1), mois -2.62 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47902.29 EUR, jour 1.59 %, soit +0.6 sigmas (1 jour sur 2), mois -12.43 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.076 , jour 0.24 %, soit +0.3 sigmas (1 jour sur 1), mois 2.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -25,7 +25,7 @@ POSITIONS ET INDICES :
 
 PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; ce sont des mesures de risque, pas des conseils) :
 (fourchettes à 80 % depuis la dernière clôture ; P = probabilité à 5 jours ; « commun » = trop peu d'historique, modèle appris sur les autres marchés)
-- NASDAQ:ANT : sigma 4.42 %/j, vol an 70.2 %, commun 27 j ; 153.37 le 12-30 -> 1 j [145.62 ; 161.53], 5 j [135.6 ; 173.46] ; P -5%:28.5% +5%:29.4% -10%:13.2% +10%:15.4%
+- NASDAQ:ANT : sigma 4.42 %/j, vol an 70.2 %, commun 27 j ; 153.37 le 12-30 -> 1 j [145.62 ; 161.53], 5 j [135.6 ; 173.47] ; P -5%:28.5% +5%:29.4% -10%:13.2% +10%:15.4%
 - EURONEXT:IWDA : sigma 0.68 %/j, vol an 10.9 %, normal x1.16 ; 132.66 le 12-29 -> 1 j [131.58 ; 133.75], 5 j [129.95 ; 135.43] ; P -5%:0.5% +5%:0.6% -10%:0.0% +10%:0.0%
 - SP:SPX : sigma 0.86 %/j, vol an 13.7 %, normal x1.26 ; 7331.4 le 12-30 -> 1 j [7255.9 ; 7407.7], 5 j [7157.5 ; 7509.6] ; P -5%:0.9% +5%:1.2% -10%:0.0% +10%:0.0%
 - NASDAQ:IXIC : sigma 1.14 %/j, vol an 18.1 %, normal x1.1 ; 24730 le 12-30 -> 1 j [24393 ; 25072], 5 j [23943 ; 25542] ; P -5%:2.9% +5%:3.4% -10%:0.1% +10%:0.2%
@@ -37,14 +37,14 @@ PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatil
 - TVC:VIX : sigma 9.03 %/j, vol an 143.4 %, agité x1.41 ; 16.82 le 12-30 -> 1 j [15.151 ; 18.673], 5 j [13.681 ; 20.679] ; P -5%:36.5% +5%:37.2% -10%:24.4% +10%:26.4%
 - TVC:GOLD : sigma 1.47 %/j, vol an 28.2 %, normal x0.94 ; 3564.2 le 12-29 -> 1 j [3499.9 ; 3629.7], 5 j [3415.4 ; 3719.5] ; P -5%:6.5% +5%:7.4% -10%:0.3% +10%:0.5%
 - TVC:UKOIL : sigma 2.15 %/j, vol an 41.0 %, calme x0.79 ; 89.37 le 12-29 -> 1 j [87.117 ; 91.681], 5 j [83.74 ; 95.379] ; P -5%:15.1% +5%:16.2% -10%:2.8% +10%:3.9%
-- FX:EURUSD : sigma 0.35 %/j, vol an 6.8 %, normal x0.84 ; 1.0676 le 12-29 -> 1 j [1.0629 ; 1.0723], 5 j [1.0563 ; 1.079] ; P -5%:0.0% +5%:0.0% -10%:0.0% +10%:0.0%
-- BITSTAMP:BTCEUR : sigma 2.46 %/j, vol an 47.0 %, agité x1.41 ; 45197 le 12-29 -> 1 j [43903 ; 46529], 5 j [42214 ; 48391] ; P -5%:16.1% +5%:17.2% -10%:3.4% +10%:4.5%
+- FX:EURUSD : sigma 0.39 %/j, vol an 7.4 %, normal x0.92 ; 1.0629 le 12-30 -> 1 j [1.0578 ; 1.0681], 5 j [1.0511 ; 1.0749] ; P -5%:0.0% +5%:0.0% -10%:0.0% +10%:0.0%
+- BITSTAMP:BTCEUR : sigma 2.46 %/j, vol an 47.0 %, agité x1.41 ; 45197 le 12-29 -> 1 j [43904 ; 46529], 5 j [42213 ; 48392] ; P -5%:16.1% +5%:17.2% -10%:3.4% +10%:4.5%
 - TVC:US10Y : sigma 0.78 %/j, vol an 12.4 %, normal x0.91 ; 5.056 le 12-30 -> 1 j [5.0063 ; 5.1062], 5 j [4.9493 ; 5.165] ; P -5%:0.2% +5%:0.3% -10%:0.0% +10%:0.0%
-FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 91.4 % du temps à 1 jour (35 vérifiées). Proche de 80 % = fiable ; nettement en dessous = il sous-estime le risque.
+FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 91.7 % du temps à 1 jour (36 vérifiées). Proche de 80 % = fiable ; nettement en dessous = il sous-estime le risque.
 MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité à toi (ta consigne : confiance faible, moyen ou élevé). Si ton avis s'écarte du modèle, explique l'écart avec des faits ; sans fait, pas d'avis tranché.
 
 ÉCRAN États-Unis : plus fortes hausses :
-- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.86 la normale
+- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.87 la normale
 - Cypherpunk Technologies Inc. (NASDAQ:CYPH, secteur Finance) jour 24.3 %, mois 19.46 %, prix 19.95 USD, capi 239211749, PER 1.1, volume x1.8 la normale
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 445409425.69850993, PER 0.0, volume x16.5 la normale
 - Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 18.21 %, mois 42.62 %, prix 4.35 USD, capi 1126175188, PER None, volume x1.01 la normale
@@ -68,16 +68,16 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Q32 Bio Inc (NASDAQ:QTTB, secteur Health Technology) jour -12.9 %, mois -11.9 %, prix 8.81 USD, capi 302680074, PER 2.6, volume x1.45 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9400184840.286093, PER 22.7, volume x885.43 la normale
 - Iris Acquisition Corp. II Class A (NYSE:IRAB, secteur Finance) jour 0.19 %, mois 1.1 %, prix 10.12 USD, capi 231360039, PER 246.8, volume x200.0 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 332909114.4728, PER None, volume x151.18 la normale
 - CanSino Biologics, Inc. Class H (OTC:CASBF, secteur Health Technology) jour -10.82 %, mois -22.9 %, prix 2.39 USD, capi 1299847269.1324801, PER 133.9, volume x147.8 la normale
 - Advantest Corp. (OTC:ADTTF, secteur Electronic Technology) jour 0.09 %, mois -4.92 %, prix 162.58 USD, capi 116518786467.482, PER 32.5, volume x135.38 la normale
-- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.86 la normale
+- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.87 la normale
 - DRI Healthcare Trust (OTC:DHTRF, secteur Miscellaneous) jour 6.75 %, mois 8.62 %, prix 14.39 USD, capi 769790117.7984, PER 13.4, volume x73.46 la normale
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 279675000, PER None, volume x47.71 la normale
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 252999997, PER 103.8, volume x45.68 la normale
 - Churchill Capital Corp. XIII Class A (NASDAQ:XIII, secteur Finance) jour 0.48 %, mois 1.65 %, prix 10.45 USD, capi 374400000, PER None, volume x41.14 la normale
-- AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 737352525.2952, PER 8.5, volume x32.19 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 4.53 %, mois -61.04 %, prix 3 EUR, capi 316737984, PER None, volume x0.56 la normale
@@ -286,7 +286,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - NGL Fine-Chem Ltd. (NSE:NGLFINE, secteur Health Technology) jour 5.71 %, mois 15.58 %, prix 3238.6 INR, capi 18910004798, PER 31.4, volume x41.71 la normale
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
-- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.86 la normale
+- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.87 la normale
 - Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 5.33 %, mois 142.15 %, prix 6.32 USD, capi 271671315, PER None, volume x0.3 la normale
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -8.11 %, mois 115.49 %, prix 2.435 USD, capi 773706945, PER None, volume x0.37 la normale
 - Xerox Holdings Corporation (NASDAQ:XRX, secteur Electronic Technology) jour -10.46 %, mois 94.33 %, prix 1.37 USD, capi 209733636, PER None, volume x1.15 la normale
@@ -298,7 +298,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Quantum Corporation (NASDAQ:QMCO, secteur Electronic Technology) jour 3.89 %, mois 70.58 %, prix 22.96 USD, capi 874218465, PER None, volume x1.35 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour 0.19 %, mois 59.3 %, prix 152.05 USD, capi 1578834030226.316, PER None, volume x0.65 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour 0.19 %, mois 59.3 %, prix 152.05 USD, capi 1578834030226.316, PER None, volume x0.67 la normale
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 3.6 %, mois 48.45 %, prix 144 GBX, capi 659823635, PER None, volume x0.78 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour -0.29 %, mois 37.12 %, prix 690 GBX, capi 8622995032, PER 54.1, volume x1.19 la normale
 - Airtel Africa Plc (LSE:AAF, secteur Communications) jour 0.73 %, mois 36.33 %, prix 303.2 GBX, capi 10823579307, PER 19.9, volume x0.78 la normale
@@ -334,6 +334,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour -1.92 %, mois 10.07 %, prix 1.7655 EUR, capi 2119601458, PER None, volume x0.62 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Wall Street termine en baisse, l'incertitude sur l'IA s'accentue - Investir Les Echos
 - [Intelligence artificielle] China May Wait to See If Trump Enforces AI Chip Law - Bloomberg
 - [Défense, énergie, matières premières] 3 Cybersecurity Stocks Worth Watching As AI Threats Keep Rising - Simply Wall St
 - [Bourse de Paris et Europe] Les gagnants et les perdants du CAC 40 en 2026 - Bourse Direct
@@ -432,4 +433,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Trois relèvements des taux de la Fed plutôt que deux en 2027, selon Rosengren - Zonebourse Suisse
 - [Banques centrales et taux] Le procès-verbal de la Réserve fédérale américaine (Fed) signale un recours accru aux opérations de repo face aux tensions sur le marché monétaire - Zonebourse Suisse
 - [Banques centrales et taux] Le dollar conserve ses gains après la publication du compte rendu de la Fed - Zonebourse Suisse
-- [Banques centrales et taux] Le dollar monte, poussé par la perspective d'une Fed ferme - Zonebourse Suiss

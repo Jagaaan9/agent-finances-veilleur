@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-31T00:30:38.001849+00:00",
+ "mis_a_jour": "2026-12-31T00:40:53.013225+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -8,7 +8,7 @@
    "devise": "USD",
    "jour_pct": 2.02,
    "mois_pct": 58.74,
-   "volume": 112742424,
+   "volume": 112787955,
    "volume_relatif": 0.6,
    "capitalisation": 2009540952012,
    "per": null,
@@ -58,7 +58,7 @@
    "devise": "",
    "jour_pct": -0.83,
    "mois_pct": 1.92,
-   "volume": 7113097437,
+   "volume": 7119082241,
    "volume_relatif": 0.88,
    "capitalisation": null,
    "per": null,
@@ -166,17 +166,17 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3519.584,
+   "prix": 3522.7,
    "devise": "USD",
-   "jour_pct": -0.16,
-   "mois_pct": -2.97,
+   "jour_pct": -0.08,
+   "mois_pct": -2.89,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": -0.11,
+   "sigma": -0.05,
    "rarete_1_jour_sur": 1
   },
   {
@@ -198,11 +198,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.05981,
+   "prix": 1.05979,
    "devise": "USD",
    "jour_pct": 0.0,
    "mois_pct": -2.62,
-   "volume": 3205,
+   "volume": 3525,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47776.81,
+   "prix": 47902.29,
    "devise": "EUR",
-   "jour_pct": 1.33,
-   "mois_pct": -12.66,
-   "volume": 12.94860728,
-   "volume_relatif": 0.08,
+   "jour_pct": 1.59,
+   "mois_pct": -12.43,
+   "volume": 17.32660858,
+   "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.54,
+   "sigma": 0.64,
    "rarete_1_jour_sur": 2
   },
   {
@@ -253,8 +253,8 @@
     "devise": "USD",
     "jour_pct": 77.04,
     "mois_pct": 260.08,
-    "volume": 7821252,
-    "volume_relatif": 92.86,
+    "volume": 7821591,
+    "volume_relatif": 92.87,
     "capitalisation": 264045233,
     "per": 111.1,
     "bourse": "NASDAQ",
@@ -267,7 +267,7 @@
     "devise": "USD",
     "jour_pct": 24.3,
     "mois_pct": 19.46,
-    "volume": 3994077,
+    "volume": 3995448,
     "volume_relatif": 1.8,
     "capitalisation": 239211749,
     "per": 1.1,
@@ -309,7 +309,7 @@
     "devise": "USD",
     "jour_pct": 17.89,
     "mois_pct": 47.79,
-    "volume": 1908038,
+    "volume": 1908642,
     "volume_relatif": 1.38,
     "capitalisation": 461571317,
     "per": null,
@@ -337,7 +337,7 @@
     "devise": "USD",
     "jour_pct": 16.34,
     "mois_pct": 9.2,
-    "volume": 268466,
+    "volume": 268490,
     "volume_relatif": 5.07,
     "capitalisation": 2276109329,
     "per": null,
@@ -351,7 +351,7 @@
     "devise": "USD",
     "jour_pct": 13.49,
     "mois_pct": 24.38,
-    "volume": 7591717,
+    "volume": 7592827,
     "volume_relatif": 3.6,
     "capitalisation": 4079689349,
     "per": 64.7,
@@ -379,7 +379,7 @@
     "devise": "USD",
     "jour_pct": 11.66,
     "mois_pct": 60.49,
-    "volume": 44607602,
+    "volume": 44617440,
     "volume_relatif": 2.03,
     "capitalisation": 7574952973.3536,
     "per": 106.8,
@@ -395,7 +395,7 @@
     "devise": "USD",
     "jour_pct": -22.8,
     "mois_pct": -31.29,
-    "volume": 2021988,
+    "volume": 2022532,
     "volume_relatif": 2.04,
     "capitalisation": 493493304,
     "per": null,
@@ -423,7 +423,7 @@
     "devise": "USD",
     "jour_pct": -16.51,
     "mois_pct": -13.0,
-    "volume": 14885865,
+    "volume": 14890019,
     "volume_relatif": 1.18,
     "capitalisation": 732366961,
     "per": null,
@@ -437,7 +437,7 @@
     "devise": "USD",
     "jour_pct": -16.35,
     "mois_pct": -14.29,
-    "volume": 50559505,
+    "volume": 50568188,
     "volume_relatif": 2.44,
     "capitalisation": 1345663085,
     "per": null,
@@ -451,7 +451,7 @@
     "devise": "USD",
     "jour_pct": -16.11,
     "mois_pct": 0,
-    "volume": 3158672,
+    "volume": 3158677,
     "volume_relatif": 1.56,
     "capitalisation": 489805572,
     "per": 7.7,
@@ -493,7 +493,7 @@
     "devise": "USD",
     "jour_pct": -14.62,
     "mois_pct": 37.89,
-    "volume": 5202979,
+    "volume": 5203004,
     "volume_relatif": 1.03,
     "capitalisation": 681953997,
     "per": null,
@@ -507,7 +507,7 @@
     "devise": "USD",
     "jour_pct": -13.16,
     "mois_pct": 21.4,
-    "volume": 70261878,
+    "volume": 70275938,
     "volume_relatif": 1.85,
     "capitalisation": 1006654888,
     "per": null,
@@ -530,6 +530,20 @@
    }
   ],
   "États-Unis : volumes anormaux": [
+   {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9400184840.286093,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
    {
     "symbole": "NYSE:IRAB",
     "nom": "Iris Acquisition Corp. II Class A",
@@ -593,8 +607,8 @@
     "devise": "USD",
     "jour_pct": 77.04,
     "mois_pct": 260.08,
-    "volume": 7821199,
-    "volume_relatif": 92.86,
+    "volume": 7821591,
+    "volume_relatif": 92.87,
     "capitalisation": 264045233,
     "per": 111.1,
     "bourse": "NASDAQ",
@@ -655,20 +669,6 @@
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "OTC:AEPLF",
-    "nom": "AEP Plantations Plc",
-    "prix": 1.9638,
-    "devise": "USD",
-    "jour_pct": 1.75,
-    "mois_pct": 1.75,
-    "volume": 120000,
-    "volume_relatif": 32.19,
-    "capitalisation": 737352525.2952,
-    "per": 8.5,
-    "bourse": "OTC",
-    "secteur": "Process Industries"
    }
   ],
   "France : plus fortes hausses": [
@@ -3094,8 +3094,8 @@
     "devise": "USD",
     "jour_pct": 77.04,
     "mois_pct": 260.08,
-    "volume": 7821199,
-    "volume_relatif": 92.86,
+    "volume": 7821591,
+    "volume_relatif": 92.87,
     "capitalisation": 264045233,
     "per": 111.1,
     "bourse": "NASDAQ",
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": -10.46,
     "mois_pct": 94.33,
-    "volume": 49918004,
+    "volume": 49957640,
     "volume_relatif": 1.15,
     "capitalisation": 209733636,
     "per": null,
@@ -3150,7 +3150,7 @@
     "devise": "USD",
     "jour_pct": -9.59,
     "mois_pct": 80.46,
-    "volume": 9125197,
+    "volume": 9128838,
     "volume_relatif": 1.04,
     "capitalisation": 3561142060,
     "per": null,
@@ -3178,7 +3178,7 @@
     "devise": "USD",
     "jour_pct": 1.47,
     "mois_pct": 73.79,
-    "volume": 2384545,
+    "volume": 2384744,
     "volume_relatif": 0.7,
     "capitalisation": 15598086160,
     "per": null,
@@ -3192,7 +3192,7 @@
     "devise": "USD",
     "jour_pct": -1.52,
     "mois_pct": 71.65,
-    "volume": 242720,
+    "volume": 243170,
     "volume_relatif": 0.75,
     "capitalisation": 283012378,
     "per": null,
@@ -3220,7 +3220,7 @@
     "devise": "USD",
     "jour_pct": 3.89,
     "mois_pct": 70.58,
-    "volume": 2215886,
+    "volume": 2217093,
     "volume_relatif": 1.35,
     "capitalisation": 874218465,
     "per": null,
@@ -3237,7 +3237,7 @@
     "jour_pct": 0.19,
     "mois_pct": 59.3,
     "volume": 562125,
-    "volume_relatif": 0.65,
+    "volume_relatif": 0.67,
     "capitalisation": 1578834030226.316,
     "per": null,
     "bourse": "LSE",
@@ -3378,7 +3378,7 @@
     "devise": "USD",
     "jour_pct": -1.19,
     "mois_pct": 0.88,
-    "volume": 14402791,
+    "volume": 14406446,
     "volume_relatif": 0.7,
     "capitalisation": 3469274968262,
     "per": 14.5,
@@ -3392,7 +3392,7 @@
     "devise": "USD",
     "jour_pct": -1.23,
     "mois_pct": 1.29,
-    "volume": 21190433,
+    "volume": 21195231,
     "volume_relatif": 0.72,
     "capitalisation": 3469274968262,
     "per": 14.7,
@@ -3434,7 +3434,7 @@
     "devise": "USD",
     "jour_pct": -2.46,
     "mois_pct": -7.23,
-    "volume": 157644347,
+    "volume": 157761263,
     "volume_relatif": 0.65,
     "capitalisation": 3362640014648,
     "per": 14.7,
@@ -3462,7 +3462,7 @@
     "devise": "USD",
     "jour_pct": -0.95,
     "mois_pct": -5.42,
-    "volume": 6546306,
+    "volume": 6546319,
     "volume_relatif": 0.75,
     "capitalisation": 826399163864,
     "per": 12.9,
@@ -3476,7 +3476,7 @@
     "devise": "USD",
     "jour_pct": -1.98,
     "mois_pct": 3.48,
-    "volume": 25173726,
+    "volume": 25183123,
     "volume_relatif": 0.7,
     "capitalisation": 805422169473,
     "per": 6.3,
@@ -3490,7 +3490,7 @@
     "devise": "USD",
     "jour_pct": -1.06,
     "mois_pct": -8.36,
-    "volume": 16415946,
+    "volume": 16418330,
     "volume_relatif": 1.08,
     "capitalisation": 609465559461.5481,
     "per": 6.5,
@@ -3656,6 +3656,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Wall Street termine en baisse, l'incertitude sur l'IA s'accentue - Investir Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM2tJWjE4UG05bHc2MHRKWmFqWUhwYTdDSUFialdFVVhOVThUdXM1M3dkVGM0Z3lBNENkNXVEVWxoZjZBZmhaNkJ3UU44V0JhQmlhZGpoT0JBTldaNjZvWE4tZzIzMFpXXzZCY0NZWkdHWjhBRTVGc2EzVFM1X0FFRkJKeTFIa1R5T2w4NmhVWUQ3cFV4djJ5T3dCRHJkcnlSeXpRZ0NEdjI0Wi1hVjRxNHo1azJBTWJEc1Z1Mm90Vk9aUm51OGlUUEZuQ3o0UQ?oc=5",
+   "date": "Wed, 30 Dec 2026 21:06:17 GMT",
+   "vu_le": "2026-12-31T00:40:53.013225+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "China May Wait to See If Trump Enforces AI Chip Law - Bloomberg",
@@ -6452,16 +6459,15 @@
    "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWlF1d25LWF9jVnZiTm53SHdNcGkwU0lySTk3S0ZOTUxQTGdiMlExSFZFdUluVkJOdkRxVWZzOEdfZ2h0a0hCTDFraEktZUg4UWJPa1JHVFg0YS1wcmJKbUZJSk1COHlVcTJOMmo5ejVNeWpySUZsRlgtOVc5WnRCaDNBZUpaNldtTGl0eTZ6YXVwdlpCZDYtdG9MMTRISzNuUEFuWU1qSUE1YnNVZ1c3U3NjRE5OeXYyX2dCMGZ1LXdBNW0zT0lrb1ZLR20xcU80cUdGZjNiNXgzM2s?oc=5",
    "date": "Wed, 30 Dec 2026 12:55:01 GMT",
    "vu_le": "2026-12-30T13:00:40.896599+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nasdaq, S&P 500 futures steady as chip stocks recover; Fed minutes in focus - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "date": "Wed, 30 Dec 2026 12:47:35 GMT",
-   "vu_le": "2026-12-30T13:00:40.896599+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests",
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
@@ -6473,12 +6479,12 @@
    "sigma_jour_pct": 4.42,
    "vol_annuelle_pct": 70.2,
    "fourchette80_1j": [
-    145.6243,
-    161.5277
+    145.6238,
+    161.5282
    ],
    "fourchette80_5j": [
-    135.6035,
-    173.4642
+    135.5983,
+    173.4709
    ],
    "proba_baisse_5pct_5j": 28.5,
    "proba_hausse_5pct_5j": 29.4,
@@ -6751,44 +6757,44 @@
   },
   "FX:EURUSD": {
    "nom": "Euro / dollar",
-   "base": 1.0675777196884155,
-   "base_date": "2026-12-29",
+   "base": 1.062925100326538,
+   "base_date": "2026-12-30",
    "modele": "propre",
    "jours_historique": 515,
-   "degres_liberte": 12.5,
-   "sigma_jour_pct": 0.35,
-   "vol_annuelle_pct": 6.8,
+   "degres_liberte": 12.6,
+   "sigma_jour_pct": 0.39,
+   "vol_annuelle_pct": 7.4,
    "fourchette80_1j": [
-    1.0629,
-    1.0723
+    1.0578,
+    1.0681
    ],
    "fourchette80_5j": [
-    1.0563,
-    1.079
+    1.0511,
+    1.0749
    ],
    "proba_baisse_5pct_5j": 0.0,
    "proba_hausse_5pct_5j": 0.0,
    "proba_baisse_10pct_5j": 0.0,
    "proba_hausse_10pct_5j": 0.0,
    "regime": "normal",
-   "vol_vs_mediane_an": 0.84
+   "vol_vs_mediane_an": 0.92
   },
   "BITSTAMP:BTCEUR": {
    "nom": "Bitcoin en euros",
    "base": 45196.96484375,
    "base_date": "2026-12-29",
    "modele": "propre",
-   "jours_historique": 729,
+   "jours_historique": 728,
    "degres_liberte": 6.3,
    "sigma_jour_pct": 2.46,
    "vol_annuelle_pct": 47.0,
    "fourchette80_1j": [
-    43902.9205,
-    46529.1513
+    43903.5267,
+    46528.5088
    ],
    "fourchette80_5j": [
-    42214.1839,
-    48390.504
+    42212.9793,
+    48391.8848
    ],
    "proba_baisse_5pct_5j": 16.1,
    "proba_hausse_5pct_5j": 17.2,
@@ -6823,7 +6829,7 @@
   }
  },
  "calibration": {
-  "couverture_1j_pct": 91.4,
-  "verifiees_1j": 35
+  "couverture_1j_pct": 91.7,
+  "verifiees_1j": 36
  }
 }
