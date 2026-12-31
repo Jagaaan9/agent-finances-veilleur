@@ -6,16 +6,16 @@ POSITIONS ET INDICES :
 - S&P 500 (SP:SPX) : 7331.44 , jour -0.84 %, soit -1.0 sigmas (1 jour sur 3), mois 0.04 %
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24729.8185 , jour -0.83 %, soit -0.7 sigmas (1 jour sur 2), mois 1.92 %
 - CAC 40 Index (EURONEXT:PX1) : 8405.01 , jour 0.11 %, soit +0.2 sigmas (1 jour sur 1), mois 2.63 %
-- STOXX 50 (TVC:SX5E) : 6300.87 EUR, jour -0.17 %, soit -0.3 sigmas (1 jour sur 1), mois 2.95 %
+- STOXX 50 (TVC:SX5E) : 6291.77 EUR, jour -0.31 %, soit -0.5 sigmas (1 jour sur 2), mois 2.8 %
 - Japan 225 Index (TVC:NI225) : 61060.24 JPY, jour 0.5 %, soit +0.4 sigmas (1 jour sur 2), mois 2.99 %
 - Hang Seng Index (TVC:HSI) : 22773.48 HKD, jour 0.22 %, soit +0.2 sigmas (1 jour sur 1), mois 0.59 %
 - SSE Composite Index (SSE:000001) : 3610.9718 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 4), mois -0.91 %
-- VOLATILITY S&P 500 (TVC:VIX) : 16.81 USD, jour 8.03 %, soit +0.9 sigmas (1 jour sur 3), mois -27.73 %
-- Gold (TVC:GOLD) : 3563.92 USD, jour 1.09 %, soit +0.8 sigmas (1 jour sur 3), mois -1.75 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.79 USD, jour 2.62 %, soit +1.4 sigmas (1 jour sur 8), mois -3.22 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05701 USD, jour -0.26 %, soit -0.7 sigmas (1 jour sur 2), mois -2.87 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48458.67 EUR, jour 2.77 %, soit +1.1 sigmas (1 jour sur 4), mois -11.41 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.132 , jour 1.1 %, soit +1.4 sigmas (1 jour sur 6), mois 3.38 %
+- VOLATILITY S&P 500 (TVC:VIX) : 16.81 USD, jour 8.03 %, soit +1.2 sigmas (1 jour sur 5), mois -27.73 %
+- Gold (TVC:GOLD) : 3562.16 USD, jour 1.04 %, soit +0.8 sigmas (1 jour sur 2), mois -1.8 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.92 USD, jour 2.77 %, soit +1.5 sigmas (1 jour sur 9), mois -3.09 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.05617 USD, jour -0.34 %, soit -0.9 sigmas (1 jour sur 3), mois -2.95 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48346.43 EUR, jour 2.53 %, soit +0.9 sigmas (1 jour sur 3), mois -11.62 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.134 , jour 1.14 %, soit +1.4 sigmas (1 jour sur 7), mois 3.42 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
 - Musk affirme avoir suspendu l’accès à Anthropic chez SpaceX et Tesla dans un différend sur des « données contaminées - Zonebourse Suisse (https://news.google.com/rss/articles/CBMi7gFBVV95cUxPek5TdDVMWlJXampmYWJGZXR2TXQ1dk9GTHM1S29wdGpVTWdzc2dBTHJDcmdpLUtCbVQyeEYycGJJdGprMVlzSG5yRUJoX1U1bTU1S0lfdHNTNUFJS1JQVXh2aEhuQUI2SHFyU05SX0ZkLXh3WUNvVGhiT2VrM2pXZlNLcXZ5cWFhMy1PZDJMZmFGWmgwa1dvTFlIaW8tQU8wVUZ6TDctRnB4WHItN0VYUXpNZXlXQy1uV3FwM241N05GX2VVXzNGRXdEd0JUZkJzNVlVZkVndzR0LW9DaG5OdnhHNW9NUGRNNFh1WjNn?oc=5)
@@ -24,22 +24,22 @@ POSITIONS ET INDICES :
 
 PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; ce sont des mesures de risque, pas des conseils) :
 (fourchettes à 80 % depuis la dernière clôture ; P = probabilité à 5 jours ; « commun » = trop peu d'historique, modèle appris sur les autres marchés)
-- NASDAQ:ANT : sigma 4.41 %/j, vol an 70.0 %, commun 27 j ; 153.37 le 12-30 -> 1 j [145.64 ; 161.51], 5 j [135.63 ; 173.44] ; P -5%:28.5% +5%:29.4% -10%:13.2% +10%:15.3%
-- EURONEXT:IWDA : sigma 0.68 %/j, vol an 10.9 %, normal x1.16 ; 132.66 le 12-29 -> 1 j [131.58 ; 133.75], 5 j [129.95 ; 135.43] ; P -5%:0.5% +5%:0.6% -10%:0.0% +10%:0.0%
+- NASDAQ:ANT : sigma 4.41 %/j, vol an 70.1 %, commun 27 j ; 153.37 le 12-30 -> 1 j [145.64 ; 161.52], 5 j [135.61 ; 173.45] ; P -5%:28.5% +5%:29.4% -10%:13.2% +10%:15.4%
+- EURONEXT:IWDA : sigma 0.8 %/j, vol an 12.8 %, normal x1.37 ; 132.33 le 12-28 -> 1 j [131.06 ; 133.61], 5 j [129.35 ; 135.37] ; P -5%:0.7% +5%:0.9% -10%:0.0% +10%:0.0%
 - SP:SPX : sigma 0.86 %/j, vol an 13.7 %, normal x1.26 ; 7331.4 le 12-30 -> 1 j [7255.9 ; 7407.7], 5 j [7157.5 ; 7509.6] ; P -5%:0.9% +5%:1.2% -10%:0.0% +10%:0.0%
 - NASDAQ:IXIC : sigma 1.14 %/j, vol an 18.1 %, normal x1.1 ; 24730 le 12-30 -> 1 j [24393 ; 25072], 5 j [23943 ; 25542] ; P -5%:2.9% +5%:3.4% -10%:0.1% +10%:0.2%
-- EURONEXT:PX1 : sigma 0.52 %/j, vol an 8.2 %, calme x0.69 ; 8405 le 12-30 -> 1 j [8351.8 ; 8458.5], 5 j [8253.8 ; 8559] ; P -5%:0.2% +5%:0.2% -10%:0.0% +10%:0.0%
+- EURONEXT:PX1 : sigma 0.54 %/j, vol an 8.6 %, calme x0.73 ; 8396.1 le 12-29 -> 1 j [8340.2 ; 8452.3], 5 j [8240.1 ; 8555] ; P -5%:0.2% +5%:0.3% -10%:0.0% +10%:0.0%
 - TVC:SX5E : sigma 0.61 %/j, vol an 9.7 %, normal x0.88 ; 6311.3 le 12-30 -> 1 j [6264 ; 6359], 5 j [6189 ; 6436] ; P -5%:0.2% +5%:0.3% -10%:0.0% +10%:0.0%
 - TVC:NI225 : sigma 1.26 %/j, vol an 20.0 %, normal x0.98 ; 61060 le 12-30 -> 1 j [60142 ; 61993], 5 j [58890 ; 63311] ; P -5%:4.2% +5%:4.9% -10%:0.2% +10%:0.3%
-- TVC:HSI : sigma 1.05 %/j, vol an 16.7 %, normal x1.06 ; 22773 le 12-31 -> 1 j [22504 ; 23047], 5 j [22160 ; 23404] ; P -5%:2.0% +5%:2.4% -10%:0.1% +10%:0.2%
-- SSE:000001 : sigma 0.74 %/j, vol an 11.8 %, normal x0.96 ; 3583.6 le 12-30 -> 1 j [3553.7 ; 3613.7], 5 j [3519.7 ; 3648.5] ; P -5%:0.5% +5%:0.6% -10%:0.0% +10%:0.0%
-- TVC:VIX : sigma 9.03 %/j, vol an 143.4 %, agité x1.41 ; 16.82 le 12-30 -> 1 j [15.151 ; 18.673], 5 j [13.681 ; 20.679] ; P -5%:36.5% +5%:37.2% -10%:24.4% +10%:26.4%
+- TVC:HSI : sigma 1.18 %/j, vol an 18.8 %, normal x1.2 ; 22724 le 12-30 -> 1 j [22420 ; 23031], 5 j [22060 ; 23408] ; P -5%:2.6% +5%:3.0% -10%:0.2% +10%:0.3%
+- SSE:000001 : sigma 0.74 %/j, vol an 11.7 %, normal x0.96 ; 3611 le 12-31 -> 1 j [3581.1 ; 3641.1], 5 j [3546.9 ; 3676.2] ; P -5%:0.5% +5%:0.6% -10%:0.0% +10%:0.0%
+- TVC:VIX : sigma 6.55 %/j, vol an 104.0 %, normal x1.02 ; 15.55 le 12-29 -> 1 j [14.415 ; 16.775], 5 j [13.247 ; 18.253] ; P -5%:32.9% +5%:33.7% -10%:18.9% +10%:21.1%
 - TVC:GOLD : sigma 1.31 %/j, vol an 25.1 %, normal x0.84 ; 3533.6 le 12-30 -> 1 j [3476.8 ; 3591.3], 5 j [3398.4 ; 3674.2] ; P -5%:5.0% +5%:5.8% -10%:0.2% +10%:0.3%
 - TVC:UKOIL : sigma 1.8 %/j, vol an 34.4 %, calme x0.67 ; 87.03 le 12-30 -> 1 j [85.182 ; 88.918], 5 j [82.321 ; 92.008] ; P -5%:11.7% +5%:12.7% -10%:1.6% +10%:2.3%
 - FX:EURUSD : sigma 0.39 %/j, vol an 7.4 %, normal x0.92 ; 1.0629 le 12-30 -> 1 j [1.0578 ; 1.0681], 5 j [1.0511 ; 1.0749] ; P -5%:0.0% +5%:0.0% -10%:0.0% +10%:0.0%
-- BITSTAMP:BTCEUR : sigma 2.46 %/j, vol an 47.0 %, agité x1.41 ; 45197 le 12-29 -> 1 j [43904 ; 46529], 5 j [42213 ; 48392] ; P -5%:16.1% +5%:17.2% -10%:3.4% +10%:4.5%
+- BITSTAMP:BTCEUR : sigma 2.73 %/j, vol an 52.1 %, agité x1.56 ; 47124 le 12-30 -> 1 j [45630 ; 48668], 5 j [43908 ; 50576] ; P -5%:16.9% +5%:18.0% -10%:3.7% +10%:5.0%
 - TVC:US10Y : sigma 0.78 %/j, vol an 12.4 %, normal x0.91 ; 5.056 le 12-30 -> 1 j [5.0063 ; 5.1062], 5 j [4.9493 ; 5.165] ; P -5%:0.2% +5%:0.3% -10%:0.0% +10%:0.0%
-FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 89.7 % du temps à 1 jour (39 vérifiées). Proche de 80 % = fiable ; nettement en dessous = il sous-estime le risque.
+FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 87.8 % du temps à 1 jour (41 vérifiées). Proche de 80 % = fiable ; nettement en dessous = il sous-estime le risque.
 MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité à toi (ta consigne : confiance faible, moyen ou élevé). Si ton avis s'écarte du modèle, explique l'écart avec des faits ; sans fait, pas d'avis tranché.
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -250,39 +250,39 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Inde : plus fortes hausses :
 - Kratikal Tech Limited (BSE:KRATIKAL, secteur Technology Services) jour 20 %, mois 60.15 %, prix 239.1 INR, capi 2117984006.0000002, PER None, volume x5.56 la normale
-- Jeena Sikho Lifecare Limited (NSE:JSLL, secteur Health Services) jour 19.99 %, mois -20.06 %, prix 265.65 INR, capi 34101149987.999996, PER 15.4, volume x35.9 la normale
-- Jeena Sikho Lifecare Limited (BSE:JSLL, secteur Health Services) jour 19.98 %, mois -20.06 %, prix 264.8 INR, capi 34101149987.999996, PER 15.4, volume x17.09 la normale
+- Jeena Sikho Lifecare Limited (NSE:JSLL, secteur Health Services) jour 19.99 %, mois -20.06 %, prix 265.65 INR, capi 34101149987.999996, PER 15.4, volume x35.98 la normale
+- Jeena Sikho Lifecare Limited (BSE:JSLL, secteur Health Services) jour 19.98 %, mois -20.06 %, prix 264.8 INR, capi 34101149987.999996, PER 15.4, volume x17.1 la normale
 - Diligent Media Corp. Ltd. (NSE:DNAMEDIA, secteur Consumer Services) jour 19.77 %, mois -6.79 %, prix 2.06 INR, capi 210697343, PER None, volume x6.73 la normale
 - Diligent Media Corp. Ltd. (BSE:DNAMEDIA, secteur Consumer Services) jour 19.55 %, mois 3.88 %, prix 2.14 INR, capi 210697343, PER None, volume x10.53 la normale
 - Dharan Infra-EPC Ltd (NSE:DHARAN, secteur Finance) jour 16.67 %, mois -46.15 %, prix 0.07 INR, capi 993464065, PER None, volume x0.17 la normale
-- Nelcast Limited (NSE:NELCAST, secteur Non-Energy Minerals) jour 14.3 %, mois 42.23 %, prix 206.23 INR, capi 16504128407, PER 34.2, volume x10.19 la normale
-- Nelcast Limited (BSE:NELCAST, secteur Non-Energy Minerals) jour 14.04 %, mois 41.34 %, prix 206.35 INR, capi 16504128407, PER 34.2, volume x2.74 la normale
-- IKIO Technologies Ltd (BSE:IKIO, secteur Producer Manufacturing) jour 12.33 %, mois -7.18 %, prix 174.5 INR, capi 12391960826, PER 27.9, volume x24.79 la normale
-- IKIO Technologies Ltd (NSE:IKIO, secteur Producer Manufacturing) jour 11.18 %, mois -8.05 %, prix 174 INR, capi 12391960826, PER 27.8, volume x267.69 la normale
+- Nelcast Limited (NSE:NELCAST, secteur Non-Energy Minerals) jour 15.26 %, mois 42.76 %, prix 207.96 INR, capi 16504128407, PER 34.5, volume x10.3 la normale
+- Longspur International Ventures Ltd (BSE:LONGSPUR, secteur Finance) jour 14.91 %, mois 7.67 %, prix 7.86 INR, capi 221553000, PER 29.1, volume x5.74 la normale
+- Nelcast Limited (BSE:NELCAST, secteur Non-Energy Minerals) jour 14.73 %, mois 42.19 %, prix 207.6 INR, capi 16504128407, PER 34.4, volume x2.78 la normale
+- Dilip Buildcon Ltd. (BSE:DBL, secteur Industrial Services) jour 13.39 %, mois -1.98 %, prix 385.2 INR, capi 56628266714, PER 5.7, volume x40.9 la normale
 
 ÉCRAN Inde : plus fortes baisses :
 - Cupid Limited (NSE:CUPID, secteur Consumer Non-Durables) jour -26.06 %, mois -48.86 %, prix 215.95 INR, capi 510433235209, PER 174.9, volume x0.39 la normale
 - Cupid Limited (BSE:CUPID, secteur Consumer Non-Durables) jour -26.0 %, mois -48.63 %, prix 218.3 INR, capi 510433235209, PER 176.8, volume x0.37 la normale
 - Tourism Finance Corporation of India Limited (NSE:TFCILTD, secteur Finance) jour -20.0 %, mois -42.76 %, prix 99.9 INR, capi 72016114891, PER 28.3, volume x1.63 la normale
-- Magellanic Cloud Ltd. (BSE:MCLOUD, secteur Technology Services) jour -19.99 %, mois -31.61 %, prix 15.73 INR, capi 12205470709, PER 8.5, volume x5.23 la normale
-- Magellanic Cloud Ltd. (NSE:MCLOUD, secteur Technology Services) jour -19.98 %, mois -32.09 %, prix 15.7 INR, capi 12205470709, PER 8.5, volume x3.84 la normale
+- Magellanic Cloud Ltd. (BSE:MCLOUD, secteur Technology Services) jour -19.99 %, mois -31.61 %, prix 15.73 INR, capi 12205470709, PER 8.5, volume x5.24 la normale
+- Magellanic Cloud Ltd. (NSE:MCLOUD, secteur Technology Services) jour -19.98 %, mois -32.09 %, prix 15.7 INR, capi 12205470709, PER 8.5, volume x3.87 la normale
 - Tourism Finance Corporation of India Limited (BSE:TFCILTD, secteur Finance) jour -19.97 %, mois -43.0 %, prix 99.6 INR, capi 72016114891, PER 28.2, volume x1.02 la normale
-- BLB Limited (NSE:BLBLIMITED, secteur Finance) jour -12.29 %, mois -19.54 %, prix 11.2 INR, capi 687777009, PER 2.8, volume x26.04 la normale
-- Akme Fintrade (India) Limited (BSE:AFIL, secteur Technology Services) jour -11.03 %, mois -37.39 %, prix 5.81 INR, capi 3068457332, PER 5.6, volume x1.2 la normale
-- Avonmore Capital & Management Services Limited (NSE:AVONMORE, secteur Finance) jour -10.58 %, mois -35.95 %, prix 6.93 INR, capi 2330846128, PER 10.8, volume x2.39 la normale
-- Infomedia Press Ltd. (NSE:INFOMEDIA, secteur Consumer Services) jour -10.0 %, mois -17.57 %, prix 4.41 INR, capi 220352408, PER None, volume x7.07 la normale
+- BLB Limited (NSE:BLBLIMITED, secteur Finance) jour -10.81 %, mois -18.18 %, prix 11.39 INR, capi 687777009, PER 2.9, volume x26.05 la normale
+- Infomedia Press Ltd. (NSE:INFOMEDIA, secteur Consumer Services) jour -10.2 %, mois -17.76 %, prix 4.4 INR, capi 220352408, PER None, volume x7.08 la normale
+- Akme Fintrade (India) Limited (BSE:AFIL, secteur Technology Services) jour -9.95 %, mois -36.64 %, prix 5.88 INR, capi 3068457332, PER 5.6, volume x1.21 la normale
+- Avonmore Capital & Management Services Limited (NSE:AVONMORE, secteur Finance) jour -9.94 %, mois -35.49 %, prix 6.98 INR, capi 2330846128, PER 10.9, volume x2.49 la normale
 
 ÉCRAN Inde : volumes anormaux :
-- IKIO Technologies Ltd (NSE:IKIO, secteur Producer Manufacturing) jour 11.18 %, mois -8.05 %, prix 174 INR, capi 12391960826, PER 27.8, volume x267.69 la normale
-- Real Touch Finance Ltd. (BSE:RTFL, secteur Finance) jour -4.18 %, mois -22.35 %, prix 16.5 INR, capi 218568128, PER 4.4, volume x229.7 la normale
-- Dolphin Offshore Enterprises India Ltd. (NSE:DOLPHIN, secteur Industrial Services) jour 8.09 %, mois -19.83 %, prix 523.85 INR, capi 20750374909, PER 27.9, volume x132.76 la normale
-- Associated Alcohols & Breweries Ltd. (NSE:ASALCBR, secteur Consumer Non-Durables) jour 9.25 %, mois -10.02 %, prix 468.7 INR, capi 9019576363, PER 12.0, volume x89.31 la normale
-- Thirumalai Chemicals Limited (NSE:TIRUMALCHM, secteur Process Industries) jour 5.87 %, mois -13.16 %, prix 101.95 INR, capi 11729785134, PER None, volume x88.11 la normale
-- Fabtech Technologies Limited (BSE:FABTECH, secteur Health Technology) jour 7.5 %, mois 5.69 %, prix 144 INR, capi 5958629101, PER 16.4, volume x64.49 la normale
-- Dilip Buildcon Ltd. (NSE:DBL, secteur Industrial Services) jour 9.94 %, mois -5.65 %, prix 373.45 INR, capi 56628266714, PER 5.5, volume x41.47 la normale
-- HealthCare Global Enterprises Ltd. (BSE:HCG, secteur Health Services) jour -2.44 %, mois -0.1 %, prix 627.4 INR, capi 96023713779, PER 861.2, volume x41.11 la normale
-- Jeena Sikho Lifecare Limited (NSE:JSLL, secteur Health Services) jour 19.99 %, mois -20.06 %, prix 265.65 INR, capi 34101149987.999996, PER 15.4, volume x35.9 la normale
-- Ddev Plastiks Industries Limited (BSE:DDEVPLSTIK, secteur Process Industries) jour 1.51 %, mois -6.98 %, prix 214.45 INR, capi 22568260544, PER 10.2, volume x34.37 la normale
+- IKIO Technologies Ltd (NSE:IKIO, secteur Producer Manufacturing) jour 8.84 %, mois -9.99 %, prix 170.33 INR, capi 12391960826, PER 27.3, volume x280.38 la normale
+- Real Touch Finance Ltd. (BSE:RTFL, secteur Finance) jour -4.18 %, mois -22.35 %, prix 16.5 INR, capi 218568128, PER 4.4, volume x237.32 la normale
+- Dolphin Offshore Enterprises India Ltd. (NSE:DOLPHIN, secteur Industrial Services) jour 7.09 %, mois -20.58 %, prix 519 INR, capi 20750374909, PER 27.6, volume x133.29 la normale
+- Associated Alcohols & Breweries Ltd. (NSE:ASALCBR, secteur Consumer Non-Durables) jour 6.04 %, mois -12.52 %, prix 454.9 INR, capi 9019576363, PER 11.6, volume x93.82 la normale
+- Thirumalai Chemicals Limited (NSE:TIRUMALCHM, secteur Process Industries) jour 5.82 %, mois -13.2 %, prix 101.9 INR, capi 11729785134, PER None, volume x88.67 la normale
+- Fabtech Technologies Limited (BSE:FABTECH, secteur Health Technology) jour 6.42 %, mois 4.62 %, prix 142.55 INR, capi 5958629101, PER 16.2, volume x64.66 la normale
+- Kilburn Engineering Ltd (BSE:KLBRENG_B, secteur Producer Manufacturing) jour -1.31 %, mois 5.39 %, prix 404 INR, capi 22814545744, PER 28.0, volume x64.54 la normale
+- Dilip Buildcon Ltd. (NSE:DBL, secteur Industrial Services) jour 13.26 %, mois -2.79 %, prix 384.75 INR, capi 56628266714, PER 5.7, volume x54.79 la normale
+- HealthCare Global Enterprises Ltd. (BSE:HCG, secteur Health Services) jour -2.56 %, mois -0.21 %, prix 626.65 INR, capi 96023713779, PER 860.2, volume x41.13 la normale
+- Dilip Buildcon Ltd. (BSE:DBL, secteur Industrial Services) jour 13.39 %, mois -1.98 %, prix 385.2 INR, capi 56628266714, PER 5.7, volume x40.9 la normale
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x93.01 la normale
@@ -297,16 +297,16 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Quantum Corporation (NASDAQ:QMCO, secteur Electronic Technology) jour 3.89 %, mois 70.58 %, prix 22.96 USD, capi 874218465, PER None, volume x1.35 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
-- Vodafone Group Public Limited Company (LSE:VOD, secteur Communications) jour -0.18 %, mois 20.49 %, prix 126.273 GBX, capi 29183464305, PER None, volume x0.0 la normale
+- Vodafone Group Public Limited Company (LSE:VOD, secteur Communications) jour -0.2 %, mois 20.47 %, prix 126.25 GBX, capi 29183464305, PER None, volume x0.0 la normale
 - Saipem S.p.A. (LSIN:0RPI, secteur Industrial Services) jour 0.91 %, mois 18.75 %, prix 5.566 EUR, capi 9078049046.569101, PER 42.5, volume x1.72 la normale
 - Vodafone Group Public Limited Company Sponsored ADR (LSE:0LQQ, secteur Communications) jour 0.55 %, mois 18.28 %, prix 16.168496 USD, capi 29245518622.691868, PER None, volume x84.71 la normale
+- IQE plc (LSE:IQE, secteur Producer Manufacturing) jour -0.83 %, mois 11.57 %, prix 31.685 GBX, capi 423268111, PER None, volume x0.03 la normale
+- Antofagasta plc (LSE:ANTO, secteur Non-Energy Minerals) jour 8.41 %, mois 11.28 %, prix 3146 GBX, capi 28599702787, PER 25.2, volume x0.18 la normale
+- Rolls-Royce Holdings plc (LSE:RR., secteur Electronic Technology) jour -0.87 %, mois 10.75 %, prix 1483.6 GBX, capi 123267629922, PER 41.0, volume x0.02 la normale
 - Nokia Oyj (LSIN:0HAF, secteur Electronic Technology) jour 1.19 %, mois 10.05 %, prix 7.83 EUR, capi 36691662462.68649, PER 57.3, volume x0.15 la normale
 - Intrum AB (LSIN:0H9P, secteur Commercial Services) jour 1.6 %, mois 9.44 %, prix 2.098 SEK, capi 488224010.09508, PER None, volume x0.66 la normale
+- Glencore plc (LSE:GLEN, secteur Distribution Services) jour 6.06 %, mois 9.25 %, prix 521 GBX, capi 56719792966, PER 15.5, volume x0.1 la normale
 - Gulf Marine Services PLC (LSE:GMS, secteur Industrial Services) jour -0.83 %, mois 9.03 %, prix 19.08 GBX, capi 221676734, PER 954.0, volume x1.56 la normale
-- Schaeffler AG (LSIN:0RBK, secteur Producer Manufacturing) jour 1.59 %, mois 8.71 %, prix 5.74 EUR, capi 4430114559.884373, PER None, volume x0.18 la normale
-- Infineon Technologies AG (LSIN:0KED, secteur Electronic Technology) jour -0.55 %, mois 8.68 %, prix 49.1925 EUR, capi 53382962811.59064, PER 43.2, volume x0.25 la normale
-- Snap, Inc. Class A (LSE:0RNH, secteur Technology Services) jour 3.27 %, mois 7.77 %, prix 5.69 USD, capi 7585467914.90036, PER None, volume x0.44 la normale
-- Deutsche Telekom AG (LSIN:0MPH, secteur Communications) jour 0.46 %, mois 7.6 %, prix 29.395 EUR, capi 117144234612.20415, PER 15.8, volume x0.19 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.19 %, mois 0.88 %, prix 278.39 USD, capi 3469274968262, PER 14.5, volume x0.7 la normale
@@ -333,6 +333,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour -1.92 %, mois 10.07 %, prix 1.7655 EUR, capi 2119601458, PER None, volume x0.62 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Après Mistral et Google, Anthropic dans le viseur des pirates - Next.ink
+- [Pays émergents] India to gain from shift in global investments away from US AI stocks in 2027: SBI Funds - www.irishsun.com
+- [Crypto] U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out - CoinDesk
 - [Bourse de Paris et Europe] CAC 40 : La Bourse de Paris attendue en baisse, alors que les cours du pétrole rebondissent - Zonebourse Suisse
 - [Banques centrales et taux] Procès-verbal de la Fed : les taux d'intérêt vont à nouveau augmenter en 2027 - IDNFinancials
 - [Crypto] Take Out Hyperliquid And Zcash, And Crypto’s 2026 Winners Look Very Different, Grayscale Data Shows - Yahoo Finance
@@ -441,8 +444,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] James Pethokoukis: Anthropic IPO AI examples were not exactly astounding - Traders Union
 - [Marchés mondiaux] ‘If Santa Claus should fail to call, bears may come to Broad and Wall’: Traders on edge as seasonal rally falters - Yahoo Finance
 - [Banques centrales et taux] Le compte rendu de la Fed attendu alors que les responsables envisagent deux ou trois nouvelles hausses de taux d'ici 2027 - CEO Economy
-- [Intelligence artificielle] Indonesia prepares AI computing rules, defends Nvidia chip use amid US export curbs - MLex
-- [Défense, énergie, matières premières] Cybersecurity Stocks Run Following Google Cyber Attack - Investorideas.com
-- [Crypto] SOL price on Dec 30, 2026 at 11pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Is This Cryptocurrency a Millionaire-Maker? - Nasdaq
-- [
+- [Intelligence artificielle] Indonesia prepares AI computing rules, defends Nvidia chip use amid US export curbs 
