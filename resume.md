@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22773.48 HKD, jour 0.22 %, soit +0.2 sigmas (1 jour sur 1), mois 0.59 %
 - SSE Composite Index (SSE:000001) : 3610.9718 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 4), mois -0.91 %
 - VOLATILITY S&P 500 (TVC:VIX) : 16.81 USD, jour 8.03 %, soit +0.9 sigmas (1 jour sur 3), mois -27.73 %
-- Gold (TVC:GOLD) : 3563.992 USD, jour 1.1 %, soit +0.8 sigmas (1 jour sur 3), mois -1.75 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.89 USD, jour 2.74 %, soit +1.5 sigmas (1 jour sur 8), mois -3.11 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05816 USD, jour -0.15 %, soit -0.4 sigmas (1 jour sur 1), mois -2.77 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48254.28 EUR, jour 2.34 %, soit +0.9 sigmas (1 jour sur 3), mois -11.79 %
+- Gold (TVC:GOLD) : 3560.787 USD, jour 1.0 %, soit +0.8 sigmas (1 jour sur 2), mois -1.84 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.84 USD, jour 2.68 %, soit +1.5 sigmas (1 jour sur 8), mois -3.16 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.058 USD, jour -0.17 %, soit -0.4 sigmas (1 jour sur 2), mois -2.78 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48400 EUR, jour 2.65 %, soit +1.1 sigmas (1 jour sur 4), mois -11.52 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.126 , jour 0.99 %, soit +1.3 sigmas (1 jour sur 5), mois 3.26 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -252,37 +252,37 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Kratikal Tech Limited (BSE:KRATIKAL, secteur Technology Services) jour 20 %, mois 60.15 %, prix 239.1 INR, capi 2117984006.0000002, PER None, volume x5.27 la normale
 - Diligent Media Corp. Ltd. (NSE:DNAMEDIA, secteur Consumer Services) jour 19.77 %, mois -6.79 %, prix 2.06 INR, capi 210697343, PER None, volume x6.73 la normale
 - Diligent Media Corp. Ltd. (BSE:DNAMEDIA, secteur Consumer Services) jour 19.55 %, mois 3.88 %, prix 2.14 INR, capi 210697343, PER None, volume x10.53 la normale
-- Jeena Sikho Lifecare Limited (BSE:JSLL, secteur Health Services) jour 18.17 %, mois -21.27 %, prix 260.8 INR, capi 34101149987.999996, PER 15.2, volume x16.04 la normale
-- Jeena Sikho Lifecare Limited (NSE:JSLL, secteur Health Services) jour 17.84 %, mois -21.49 %, prix 260.9 INR, capi 34101149987.999996, PER 15.2, volume x31.99 la normale
+- Jeena Sikho Lifecare Limited (BSE:JSLL, secteur Health Services) jour 18.49 %, mois -21.06 %, prix 261.5 INR, capi 34101149987.999996, PER 15.2, volume x16.3 la normale
+- Jeena Sikho Lifecare Limited (NSE:JSLL, secteur Health Services) jour 17.98 %, mois -21.4 %, prix 261.2 INR, capi 34101149987.999996, PER 15.2, volume x33.17 la normale
 - Dharan Infra-EPC Ltd (NSE:DHARAN, secteur Finance) jour 16.67 %, mois -46.15 %, prix 0.07 INR, capi 993464065, PER None, volume x0.16 la normale
-- IKIO Technologies Ltd (BSE:IKIO, secteur Producer Manufacturing) jour 15.03 %, mois -4.95 %, prix 178.7 INR, capi 12391960826, PER 28.6, volume x21.54 la normale
-- IKIO Technologies Ltd (NSE:IKIO, secteur Producer Manufacturing) jour 14.12 %, mois -5.63 %, prix 178.59 INR, capi 12391960826, PER 28.6, volume x192.88 la normale
-- Nelcast Limited (NSE:NELCAST, secteur Non-Energy Minerals) jour 13.83 %, mois 41.65 %, prix 205.39 INR, capi 16504128407, PER 34.0, volume x9.97 la normale
-- Nelcast Limited (BSE:NELCAST, secteur Non-Energy Minerals) jour 13.01 %, mois 40.07 %, prix 204.5 INR, capi 16504128407, PER 33.9, volume x2.66 la normale
+- Associated Alcohols & Breweries Ltd. (NSE:ASALCBR, secteur Consumer Non-Durables) jour 15.24 %, mois -4.92 %, prix 494.4 INR, capi 9019576363, PER 12.6, volume x54.66 la normale
+- IKIO Technologies Ltd (BSE:IKIO, secteur Producer Manufacturing) jour 14.61 %, mois -5.29 %, prix 178.05 INR, capi 12391960826, PER 28.5, volume x22.1 la normale
+- Nelcast Limited (NSE:NELCAST, secteur Non-Energy Minerals) jour 14.37 %, mois 42.31 %, prix 206.35 INR, capi 16504128407, PER 34.2, volume x10.03 la normale
+- Nelcast Limited (BSE:NELCAST, secteur Non-Energy Minerals) jour 13.82 %, mois 41.06 %, prix 205.95 INR, capi 16504128407, PER 34.1, volume x2.7 la normale
 
 ÉCRAN Inde : plus fortes baisses :
-- Cupid Limited (NSE:CUPID, secteur Consumer Non-Durables) jour -26.06 %, mois -48.86 %, prix 215.95 INR, capi 510433235209, PER 174.9, volume x0.36 la normale
-- Cupid Limited (BSE:CUPID, secteur Consumer Non-Durables) jour -26.0 %, mois -48.63 %, prix 218.3 INR, capi 510433235209, PER 176.8, volume x0.35 la normale
+- Cupid Limited (NSE:CUPID, secteur Consumer Non-Durables) jour -26.06 %, mois -48.86 %, prix 215.95 INR, capi 510433235209, PER 174.9, volume x0.37 la normale
+- Cupid Limited (BSE:CUPID, secteur Consumer Non-Durables) jour -26.0 %, mois -48.63 %, prix 218.3 INR, capi 510433235209, PER 176.8, volume x0.36 la normale
 - Tourism Finance Corporation of India Limited (NSE:TFCILTD, secteur Finance) jour -20.0 %, mois -42.76 %, prix 99.9 INR, capi 72016114891, PER 28.3, volume x1.63 la normale
-- Magellanic Cloud Ltd. (BSE:MCLOUD, secteur Technology Services) jour -19.99 %, mois -31.61 %, prix 15.73 INR, capi 12205470709, PER 8.5, volume x5.03 la normale
-- Magellanic Cloud Ltd. (NSE:MCLOUD, secteur Technology Services) jour -19.98 %, mois -32.09 %, prix 15.7 INR, capi 12205470709, PER 8.5, volume x3.74 la normale
-- Tourism Finance Corporation of India Limited (BSE:TFCILTD, secteur Finance) jour -19.97 %, mois -43.0 %, prix 99.6 INR, capi 72016114891, PER 28.2, volume x1.01 la normale
-- Standard Capital Markets Ltd. (BSE:STANCAP, secteur Finance) jour -12.5 %, mois -30 %, prix 0.21 INR, capi 589098620, PER 0.9, volume x0.91 la normale
-- BLB Limited (NSE:BLBLIMITED, secteur Finance) jour -11.75 %, mois -19.04 %, prix 11.27 INR, capi 687777009, PER 2.9, volume x25.82 la normale
-- Infomedia Press Ltd. (NSE:INFOMEDIA, secteur Consumer Services) jour -10.0 %, mois -17.57 %, prix 4.41 INR, capi 220352408, PER None, volume x7.06 la normale
-- One Point One Solutions Ltd. (NSE:ONEPOINT, secteur Commercial Services) jour -9.99 %, mois -33.37 %, prix 49.84 INR, capi 16074341542, PER 24.4, volume x0.28 la normale
+- Magellanic Cloud Ltd. (BSE:MCLOUD, secteur Technology Services) jour -19.99 %, mois -31.61 %, prix 15.73 INR, capi 12205470709, PER 8.5, volume x5.23 la normale
+- Magellanic Cloud Ltd. (NSE:MCLOUD, secteur Technology Services) jour -19.98 %, mois -32.09 %, prix 15.7 INR, capi 12205470709, PER 8.5, volume x3.75 la normale
+- Tourism Finance Corporation of India Limited (BSE:TFCILTD, secteur Finance) jour -19.97 %, mois -43.0 %, prix 99.6 INR, capi 72016114891, PER 28.2, volume x1.02 la normale
+- Filatex Fashions Limited (BSE:FILATFASH, secteur Process Industries) jour -12.5 %, mois -12.5 %, prix 0.14 INR, capi 1333451533, PER 140, volume x4.49 la normale
+- Infomedia Press Ltd. (NSE:INFOMEDIA, secteur Consumer Services) jour -11.63 %, mois -19.07 %, prix 4.33 INR, capi 220352408, PER None, volume x7.07 la normale
+- BLB Limited (NSE:BLBLIMITED, secteur Finance) jour -10.88 %, mois -18.25 %, prix 11.38 INR, capi 687777009, PER 2.9, volume x25.91 la normale
+- Akme Fintrade (India) Limited (BSE:AFIL, secteur Technology Services) jour -10.72 %, mois -37.18 %, prix 5.83 INR, capi 3068457332, PER 5.6, volume x1.01 la normale
 
 ÉCRAN Inde : volumes anormaux :
-- Real Touch Finance Ltd. (BSE:RTFL, secteur Finance) jour -4.18 %, mois -22.35 %, prix 16.5 INR, capi 218568128, PER 4.4, volume x223.99 la normale
-- IKIO Technologies Ltd (NSE:IKIO, secteur Producer Manufacturing) jour 14.12 %, mois -5.63 %, prix 178.59 INR, capi 12391960826, PER 28.6, volume x192.88 la normale
-- Dolphin Offshore Enterprises India Ltd. (NSE:DOLPHIN, secteur Industrial Services) jour 8.23 %, mois -19.73 %, prix 524.55 INR, capi 20750374909, PER 27.9, volume x132.13 la normale
-- Thirumalai Chemicals Limited (NSE:TIRUMALCHM, secteur Process Industries) jour 8.83 %, mois -10.73 %, prix 104.8 INR, capi 11729785134, PER None, volume x82.59 la normale
-- Fabtech Technologies Limited (BSE:FABTECH, secteur Health Technology) jour 5.34 %, mois 3.56 %, prix 141.1 INR, capi 5958629101, PER 16.0, volume x63.17 la normale
-- HealthCare Global Enterprises Ltd. (BSE:HCG, secteur Health Services) jour -2.48 %, mois -0.14 %, prix 627.15 INR, capi 96023713779, PER 860.9, volume x41.07 la normale
-- Associated Alcohols & Breweries Ltd. (NSE:ASALCBR, secteur Consumer Non-Durables) jour 13.01 %, mois -6.77 %, prix 484.8 INR, capi 9019576363, PER 12.4, volume x37.52 la normale
-- Jeena Sikho Lifecare Limited (NSE:JSLL, secteur Health Services) jour 17.84 %, mois -21.49 %, prix 260.9 INR, capi 34101149987.999996, PER 15.2, volume x31.99 la normale
-- Dilip Buildcon Ltd. (NSE:DBL, secteur Industrial Services) jour 9.42 %, mois -6.09 %, prix 371.7 INR, capi 56628266714, PER 5.5, volume x31.07 la normale
-- Ddev Plastiks Industries Limited (BSE:DDEVPLSTIK, secteur Process Industries) jour 0.59 %, mois -7.83 %, prix 212.5 INR, capi 22568260544, PER 10.1, volume x26.44 la normale
+- Real Touch Finance Ltd. (BSE:RTFL, secteur Finance) jour -4.18 %, mois -22.35 %, prix 16.5 INR, capi 218568128, PER 4.4, volume x229.7 la normale
+- IKIO Technologies Ltd (NSE:IKIO, secteur Producer Manufacturing) jour 13.67 %, mois -5.99 %, prix 177.9 INR, capi 12391960826, PER 28.5, volume x213.43 la normale
+- Dolphin Offshore Enterprises India Ltd. (NSE:DOLPHIN, secteur Industrial Services) jour 8.11 %, mois -19.82 %, prix 523.95 INR, capi 20750374909, PER 27.9, volume x132.29 la normale
+- Thirumalai Chemicals Limited (NSE:TIRUMALCHM, secteur Process Industries) jour 7.68 %, mois -11.67 %, prix 103.7 INR, capi 11729785134, PER None, volume x84.39 la normale
+- Fabtech Technologies Limited (BSE:FABTECH, secteur Health Technology) jour 4.89 %, mois 3.12 %, prix 140.5 INR, capi 5958629101, PER 16.0, volume x63.28 la normale
+- Associated Alcohols & Breweries Ltd. (NSE:ASALCBR, secteur Consumer Non-Durables) jour 15.24 %, mois -4.92 %, prix 494.4 INR, capi 9019576363, PER 12.6, volume x54.66 la normale
+- HealthCare Global Enterprises Ltd. (BSE:HCG, secteur Health Services) jour -2.6 %, mois -0.25 %, prix 626.4 INR, capi 96023713779, PER 859.8, volume x41.07 la normale
+- Ddev Plastiks Industries Limited (BSE:DDEVPLSTIK, secteur Process Industries) jour 0.38 %, mois -8.02 %, prix 212.05 INR, capi 22568260544, PER 10.1, volume x34.36 la normale
+- Dilip Buildcon Ltd. (NSE:DBL, secteur Industrial Services) jour 9.63 %, mois -5.91 %, prix 372.4 INR, capi 56628266714, PER 5.5, volume x33.42 la normale
+- Jeena Sikho Lifecare Limited (NSE:JSLL, secteur Health Services) jour 17.98 %, mois -21.35 %, prix 261.2 INR, capi 34101149987.999996, PER 15.2, volume x33.13 la normale
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x93.01 la normale
@@ -333,6 +333,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour -1.92 %, mois 10.07 %, prix 1.7655 EUR, capi 2119601458, PER None, volume x0.62 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] AppLovin’s $1.5 Billion Bid for Criteo Redraws the Ad-Tech Map - MarkHub24
+- [Pays émergents] India Could Gain As Global Investors Shift Away From US AI Stocks In 2027: Report - BW Businessworld
+- [Crypto] Bitcoin Stages Year-End Rally on Quantum Consensus Hopes - WSJ
+- [Crypto] Meet 2026's 3 Biggest Crypto Winners and the 3 That Crashed Hardest - Yahoo Finance
 - [Bourse de Paris et Europe] La Bourse de Paris termine à plat pour son avant-dernière séance - Yahoo Finance France
 - [Crypto] Meet 2026's 3 Biggest Crypto Winners and the 3 That Crashed Hardest - BeInCrypto
 - [Bourse de Paris et Europe] L'Europe attendue dans le rouge après les "minutes" de la Fed - ABC Bourse
@@ -441,7 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Crypto Attempts Year-End Rally Against Tough Backdrop -- Market Talk - Moomoo
 - [Introductions en bourse] Sagar Defence stock wipes out listing gains, ends nearly 1% lower - Business Standard
 - [Introductions en bourse] Year-End Hong Kong IPO Finale: Xihua Technology and Xintianxia Both Double on Debut; Xihua Technology, Oversubscribed 6,378 Times, Still Loss-Making for Years - BigGo Finance
-- [Introductions en bourse] It’s been a lean five years for Boston tech companies going public. Can 2027 be different? - The Boston Globe
-- [Introductions en bourse] News by CNBC TV18 on TradingView, 2026-12-30 — cnbctv:7cf9e6e95094b:0 - TradingView
-- [Pays émergents] Indian shares to rise on last day of 2026 on steady bank asset outlook - Reuters
-- [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drive
+- [Introductions en bourse] It’s been a lean five years for Bosto
