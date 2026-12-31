@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-31T13:20:42.564066+00:00",
+ "mis_a_jour": "2026-12-31T13:30:40.644549+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -166,44 +166,44 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3551.68,
+   "prix": 3552.472,
    "devise": "USD",
-   "jour_pct": 0.75,
-   "mois_pct": -2.09,
+   "jour_pct": 0.77,
+   "mois_pct": -2.07,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.57,
+   "sigma": 0.59,
    "rarete_1_jour_sur": 2
   },
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 88.87,
+   "prix": 88.96,
    "devise": "USD",
-   "jour_pct": 3.88,
-   "mois_pct": -2.03,
+   "jour_pct": 3.99,
+   "mois_pct": -1.93,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 2.11,
-   "rarete_1_jour_sur": 24
+   "sigma": 2.17,
+   "rarete_1_jour_sur": 27
   },
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.0579,
+   "prix": 1.05781,
    "devise": "USD",
    "jour_pct": -0.18,
-   "mois_pct": -2.79,
-   "volume": 94406,
-   "volume_relatif": 0.52,
+   "mois_pct": -2.8,
+   "volume": 96245,
+   "volume_relatif": 0.53,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -214,34 +214,34 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 48089.17,
+   "prix": 48059.72,
    "devise": "EUR",
-   "jour_pct": 1.99,
-   "mois_pct": -12.09,
-   "volume": 215.89362056,
-   "volume_relatif": 1.36,
+   "jour_pct": 1.93,
+   "mois_pct": -12.14,
+   "volume": 223.11088631,
+   "volume_relatif": 1.4,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.72,
+   "sigma": 0.7,
    "rarete_1_jour_sur": 2
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 5.134,
+   "prix": 5.146,
    "devise": "",
-   "jour_pct": 1.14,
-   "mois_pct": 3.42,
+   "jour_pct": 1.38,
+   "mois_pct": 3.67,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 1.45,
-   "rarete_1_jour_sur": 7
+   "sigma": 1.76,
+   "rarete_1_jour_sur": 13
   }
  ],
  "mouvements": {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’ - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOdl9leF9aSlpxcTE5MXRQOEFWX3RXZGktUnplVFN6MThHbW1BM3hINzJHVU1wc0FuMURrT0UtMVFkWndGVzNHTjB4X193QUp5dVVodDRRS3ZHRTFVMWNtN092QmhYMnJvZUxxNHZqTFhIaVFXTEVIX1NnaldfOE42R253SFBmdHI4TmhjdXBJRm1VNUV5SVBQdC1MUmRDOTNnT0Y2WTVNM29RVE5KclZrZXU3X0Y0NXZmcVdqYzlSbE44SHFrZjNKOThRT3RDb3pZX25oWU1Za2JyeWdWaktPTXF4c00zYU1IcjZrd1J0RXhIdUk0VEFYRTR0QURfcmpZNjdJZ1ZvS1c3N3FybFhmSA?oc=5",
+   "date": "Thu, 31 Dec 2026 04:17:00 GMT",
+   "vu_le": "2026-12-31T13:30:40.644549+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC 40: La Bourse de Paris termine l'année sur une légère baisse - ABC Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSHE0MkMzc0QwNnd1dnVtVkVsUnhKMVhYYWtCOUNOY1k3MllUUlJ5dkhOTl9UczBnRjZjanFVUVNSNUg2WWRqcWtWYk5PY1NCaURBekRnZFhuTTlxVVJBeHVZQnhVQnR4RmhkNEdiUXNMZThFR3VHbndLUkp4SGgxV2tRcnVOWkZpUHFJRE5nWGNWcy1YLS0tV09FMVlCeGYtUmRIZHN4RQ?oc=5",
+   "date": "Thu, 31 Dec 2026 13:19:06 GMT",
+   "vu_le": "2026-12-31T13:30:40.644549+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed envisage de nouvelles hausses de taux face à une inflation persistante - www.prudencia.media",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSUNlRTZmYVVmcndDT1VQUWVyRlNqRDU1U0JTVVdSOGpYVGFHQ1lib09nbG1HdFg0NW9QUVYyQlFfTUdQYVNHd3VWWXJOUVQxOWJtYm9zcVZmN2pmLUZ6S0NfZTlxVTJpYWdwVU9mQXpzX0pvak9pQmZkTTZ1VG4tdkpZM2o1VjRTYWkwUDdiQkxqbUxVc0tvN0QtMlRPeXd3Sm1iWW40NUkteEQ4S0ZMaWo5T0dQaURwOFFwWHhFWHI?oc=5",
+   "date": "Thu, 31 Dec 2026 12:49:51 GMT",
+   "vu_le": "2026-12-31T13:30:40.644549+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Closing Day Gains Fail to Rescue China Stocks from Worst Annual Performance in 4 Years - www.citynewsservice.cn",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYzYwMFc3TmppVjV2U1pzSkNuNTlEZlR2Z1JRTGhFZmtrbGxoVWFTck1meGJQSW1IT21pU3F6V052REVpRU5GeWJLV3J6M3IwV2VfVGtHUnJjNXVVZmNGbkticGVxZnFpb2txOGhfNEZtMF8wbjlCT21CeGJsNm5Tb0NCNHhUa3FjOXcwTVBsaFJsa19hUjVFZnBnMXBfSHNZakkzU0U2bWdxWm9oVE9BSWVjdTVINHpGWk51NDVmZnVRVEIwMmhUb0J0UE80aTMydlV2Y0lWdC1zbC15aHFBMm9JZTNBaUpEWkp1Vg?oc=5",
+   "date": "Thu, 31 Dec 2026 12:08:22 GMT",
+   "vu_le": "2026-12-31T13:30:40.644549+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian markets trade mixed on final day of 2026 as China PMI stabilizes; Trump sets 15% copper tariff - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTlJYZlZQT21LMV9QWVMxajhaRXVUZTg0amNfOVZsWW5HT3EtTzBtUE9WOUUtSm9rYVYyc015QkpMb3JjMUd1RGoyaERDMzBadUdDdGM2b1hoVWx6el9LRE9yV040VXdhdWVFS3dpWXZZdTlFbzNrWFZTaDBIbHhycFB3cWxVdlJBUldhblRWUnE3YWhnRUxOc0s2VnEyOHR2bVZCNWx1UE9ISV9SZF9sLVYzanNkZ3ZHUjc5UXVJd1ZWYTdRZEpzb0NKSnBuQkFhS1E?oc=5",
+   "date": "Thu, 31 Dec 2026 06:08:56 GMT",
+   "vu_le": "2026-12-31T13:30:40.644549+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM1dtQk9PUnBZNEJRZUhIZDVFSDdmdmNVYmxtZ3BBWDlveWk5R2hoRVNVZ1c2dzJTTmdkVS1qZzR4d1dUWmxfZDd2RGRTZW9WU0xCSVd0NXlnUm45Yk5BVjU1MWdPa2t2VXo3SXBrX3ZfcXBsZlJ5eGxpT3dRV29WRHFrbFY0aVZRMV9MUVJiQndWMGltVlE?oc=5",
+   "date": "Thu, 31 Dec 2026 10:22:02 GMT",
+   "vu_le": "2026-12-31T13:30:40.644549+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Siddhi SPAC Signs US$750 Million Rare Earth Deal After Nasdaq Warning - the deep dive",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZUVscFpNaDZtQXV2czFQNXFoNU16QWZyTkFuMjM4OXhGWkpBc3NnOTd0M1U5cXBENllvdTlUa1duSUZBeHdCbFBvQmJOdVhCa1lUd00tX1NfNF9RYVZaemUzbFpueFVEazNiNzFmZDJ0VVZhRmd1T1JRX3JUUjNiMlNNWEpxNkNIcl9oVDV1UmV3QnFsNU9V?oc=5",
+   "date": "Thu, 31 Dec 2026 13:24:58 GMT",
+   "vu_le": "2026-12-31T13:30:40.644549+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "U.S. defense stocks slip premarket as Trump notes ’extremely good’ Cuba talks - Investing.com Nigeria",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM3NhNjc2QWJfOGFaZEI2czlFdzR4R0p2Ni02cGZMMzlKWE9UWlB3TXNWbG9JWkEzUnpZdzdvR3hCcHlSSXR4eU5Mc242MEJOcTF5YjFkVDFaUW1ZeXl3NEIxelpzUzQzZnFDX2JCUGRHZ1FPQ1Mxa2lUUl9nUlh5WmR6aDNfMWxRMVNwVGxjdE9YRHRfU1dZMFFpYUVmLXpuWnZBWEJ0YkVGUG02cHhxLU5PejE0eHNqa1cwTVBjVWNaaVVNX0kxcw?oc=5",
+   "date": "Wed, 30 Dec 2026 16:43:48 GMT",
+   "vu_le": "2026-12-31T13:30:40.644549+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Strategy vs. Riot Platforms: Which Bitcoin Stock Has the Edge in 2027? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObXpSdVN4aDVaWG5VVHRTYUhSVExCYTdFR045dDVXSzVDOEJVaXFkYlVmdTZ4WERWNHRLU2tmZE5HaTVMSlhKZ3ZDeEs0ekhSTHpseGRCTFFCREFYeVJUUC1IcmNSY3V5YzZXemJXSEFoQnFiRU16YkR4anY3QmdzZ1g5dDVCbV9idnhSMjZtemoxRnNXMUFPUUNWcXhjejct?oc=5",
+   "date": "Thu, 31 Dec 2026 12:22:00 GMT",
+   "vu_le": "2026-12-31T13:30:40.644549+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Tom Lee Sees Fed Moving Away From 'Max Hawkish' Mode, Fueling Stock Market Rally in 2027: 'Full Year Gain - Benzinga",
@@ -6394,74 +6457,9 @@
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTnJMcXNvRDRlOXZHRUVPNXpxZmYtbEgxd0Z4Z19fUmxNTFY4Q0ZQN1ZxaTlLcHBzRVQzZkRKcVFPMXh3djBWeDVqWC1zbGxCRlUtU0QtN05XbkJuS0FuWFNHQ0NTRDg0VXdVdjlkeWZvekNhY04tUldubTlpWWlaUnhWTFJsVEtVeE9zeFZBbXBWNElnZnc?oc=5",
    "date": "Wed, 30 Dec 2026 21:34:06 GMT",
    "vu_le": "2026-12-30T22:10:57.707853+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic désactive un outil de suivi caché après la réaction négative des utilisateurs, rapporte Bloomberg - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOT3hvT05kS2plY01MTDhJSkdlVkpENDczZ2tGdVRrbmwyazZ5bWd0bEtGeWJTX09Qd0NMZ3JWRmdrX3F2c0s2VHZlNEpVNTZ5M01kRHJuSExQSlJSX3c1eElpSTFtN09ZbGEwNEd3UVloTVZDcjRpcWZsRDJQOGJHcTI0V1h2VUlpZm14RUZLVWF0djNlZkV5a01xWEZDUjlVNVBWSDFKTG96ZkxZOEc3UWtnYlRVakg4SjNMY3h2WFZfWm82bjYyNlFFZ04wTHlnTmo4LTVpMGhwaWRmZVZ2a1pjYUw0Q0p2QnlKc0Y5bFY?oc=5",
-   "date": "Wed, 30 Dec 2026 18:25:53 GMT",
-   "vu_le": "2026-12-30T22:10:57.707853+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "SpaceX a utilisé secrètement des modèles d’IA d’Anthropic pour entraîner Grok, rapporte le New York Times (NYT) - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNckNtM1M3MGhROWlGa0thbEpGX0F3X2lIRy1WSGhqc1dmQ2F1clROYnd5Q0NoUDZ6QnktVnpkVUZRRmpBTXJtT29iM1FMRHdtVTh6dnpmZl9FcFcxMm9aRHJrUXd3SGFRU3lXTVNNMVAtektOQmR3UGJua05PdlNtYnFTNU1SRGVqUm5NQ0hzTkNkSVVqTS00d2NCUEI0UmdiX3RFZjdMMFpDQjZKalhOejBneXEtS05IS0FLUWFrVGpsUmliNjQ1cGZHZnZOUkRZRHJhODlUUDJNSF90VGw3VEhscmJGWnBvUlhLaFd3?oc=5",
-   "date": "Wed, 30 Dec 2026 15:39:12 GMT",
-   "vu_le": "2026-12-30T22:10:57.707853+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Presque tous les responsables de la Fed favorables à de nouvelles hausses de taux face à une inflation persistante, selon les minutes - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcE1YOWZGcF90T1JYRVpRdGZXOUZwM3JWb2prcTl1eTJzemlSOGRNUHRBMXhuc3ZlZHJKWFJlZnNGOWpVeEUzRDBwcngtRHEyM0F3emROZjV0bHphc211V2M0Snh1YXN5N29fek9uNTVyRWZZWlRRMWMyc3E0d3Z6SGRHNDdzVWpWX2VwMkMyaC1CYTNwZGF1dHlHUUFNT3pGc0hva2luTkhQMXVlLUQ4amxiV1hTY3VZMzlJYngwN1pJdFZRU3BmT2I3MmNCeDAzdWZ6XzNCQ3hiZ2QtdG5fNDZ6Y2dzWWVNckVFWG1XTktUSEE?oc=5",
-   "date": "Wed, 30 Dec 2026 20:22:26 GMT",
-   "vu_le": "2026-12-30T22:10:57.707853+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Digital Asset Acquisition Seeks Deal Extension to Jan. 30, 2028 | DAAQ SEC Filing - Form PRE 14A - StockTitan",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUmtrYmRnbHh3aHBleTNIdzBDRzNnazFfUVNaTHVzLXBwYTE1WFdEMDVWRVFCSVNyRDRhMUNpRjhwb3lpM2d6Z0JEallmUDdjSXpxajBtWTJqQlZTU05nd1U2UFhDSUs2cVo0UUtGMWZoWGpiRTJFNjBha1dmZVlidVBwaF8wcE1iOWcxcHlGRmZhOTlIUllRZWtDNWpXcGt5UlVNYXhfUkc0cDlOVnBtS1Bhd20zUkNtNkxfb2t0dGtZZ0ZKa1Fr?oc=5",
-   "date": "Wed, 30 Dec 2026 22:00:05 GMT",
-   "vu_le": "2026-12-30T22:10:57.707853+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "First Digital Advances Proposed Deal With CSLM III Holdings | FDGX SEC Filing - Form 425 - StockTitan",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTZSR2g1UERiTm45cmRyZGlKeERoZEctZ0c1ZVRwVThjQ1NwV0pUQV8wY3VSY3RYLThscmtCVUR5Wm90TWJQWlJLbFRnZEE0ejk0dEZTcFdhckxpZC03cndHZktuOXVyalIxWFBxOVVhamMwMG1SY0ZDVHlpQWZJUnVIZDRYeHl5LXZ6eUkyRm5OemtSSDNZYUlzc1BYUlY0RDRhZGNSUnR4YWtEUmxnN29GaktvYzdIWmo4MDVMQWxCQTNDX3JaYjg3aw?oc=5",
-   "date": "Wed, 30 Dec 2026 22:07:33 GMT",
-   "vu_le": "2026-12-30T22:10:57.707853+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "ClearOne bought its Cortigent merger 28 more days, then waited a week to tell anyone - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMDNGcGw5bURlN2djX0JXVjZiVkEtWE9vSEJPdS1YSkhlYVJ1STdrQXZGZzUzN0d5X3NTTUhadGtGT2RWRTZjc3Bid1c5N0M4Vl8ybmZvS0ZuWWVQV1AyRXJYLWRJN2ZBeEp5LWYyLU1HRHVTMkxoWk5NVlBQbVZqcURPWjRnUjBoWmpLNEgzMll6RjIxcXdLZ3BmSVgyWFhCeUFOd0J1dw?oc=5",
-   "date": "Wed, 30 Dec 2026 15:06:37 GMT",
-   "vu_le": "2026-12-30T22:10:57.707853+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 30, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGNLVG0zUEJibk5TRXdZYXFHLVBybDdrZWxoek50bTFKeDlCOWZQbUpZTEVMT1oyT21VS0hYbGFlclNCb0cyTFBZQVZxeEVzVmU1ellsS1Nia1VtSzVJNFc2M1dhWmhtR0hodlFCbkZmVlBhT0NxOC1jS2VtWVIxWGdURHFwWk9US0NWQi02eHBRWmVmVG1TVDN2ckllbmMyRWIzTEFrcHRiRVYwbnc?oc=5",
-   "date": "Wed, 30 Dec 2026 22:08:58 GMT",
-   "vu_le": "2026-12-30T22:10:57.707853+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock lifted by cybersecurity trend, market expert says - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpUkNtdjV4QWh2RDdsT2puR3ZIQUJfbVFBM3VQTGVGbk5rUkZOX3JWSTZXa3RLZXBzbW9rR2ZGenFhUEx1Q0pwenpid3pnbk93cjE5TjNuSTFBa0VJeEpNXzN5UzRocGc?oc=5",
-   "date": "Wed, 30 Dec 2026 21:50:08 GMT",
-   "vu_le": "2026-12-30T22:00:42.102465+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "S&P 500 - Les actions en vue mercredi: SpaceX, Nvidia, Oracle, Broadcom, NRG, SK Hynix, American Airlines - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOU42UTVZWExiREdlS1lfblNVbXFUUUhJTHZqdlN4U1RMYTRJRlFxbGZFN2o0ZHJMNGpVTzF6R2VsZG1yZ09nMHROd0V0b1p4ZWhKemxRSjVYN1BtMEhWaVg4eW9MWVFyUUZhallON2E1UFYxRmdpZ1luZTc4QWRCMWlMeHlnX0Q3TDNhVVZrVUFaM3dfbjR3MVExZmdXdzAyMVFuMldya3NneHpGbHo5cm5Hcw?oc=5",
-   "date": "Wed, 30 Dec 2026 21:53:15 GMT",
-   "vu_le": "2026-12-30T22:00:42.102465+00:00"
   }
  ],
- "erreurs": [
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
