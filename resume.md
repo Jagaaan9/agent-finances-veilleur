@@ -5,16 +5,16 @@ POSITIONS ET INDICES :
 - iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 132.02 EUR, jour -0.41 %, soit -0.6 sigmas (1 jour sur 2), mois 2.4 %
 - S&P 500 (SP:SPX) : 7331.44 , jour -0.84 %, soit -1.0 sigmas (1 jour sur 3), mois 0.04 %
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24729.8185 , jour -0.83 %, soit -0.7 sigmas (1 jour sur 2), mois 1.92 %
-- CAC 40 Index (EURONEXT:PX1) : 8356.48 , jour -0.58 %, soit -1.1 sigmas (1 jour sur 4), mois 1.84 %
-- STOXX 50 (TVC:SX5E) : 6293.79 EUR, jour -0.28 %, soit -0.5 sigmas (1 jour sur 2), mois 2.83 %
+- CAC 40 Index (EURONEXT:PX1) : 8357.17 , jour -0.57 %, soit -1.1 sigmas (1 jour sur 4), mois 1.85 %
+- STOXX 50 (TVC:SX5E) : 6294.53 EUR, jour -0.27 %, soit -0.5 sigmas (1 jour sur 2), mois 2.84 %
 - Japan 225 Index (TVC:NI225) : 61060.24 JPY, jour 0.5 %, soit +0.4 sigmas (1 jour sur 2), mois 2.99 %
 - Hang Seng Index (TVC:HSI) : 22773.48 HKD, jour 0.22 %, soit +0.2 sigmas (1 jour sur 1), mois 0.59 %
 - SSE Composite Index (SSE:000001) : 3610.9718 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 4), mois -0.91 %
-- VOLATILITY S&P 500 (TVC:VIX) : 17.74 USD, jour 5.53 %, soit +0.6 sigmas (1 jour sur 2), mois -16.99 %
-- Gold (TVC:GOLD) : 3557.215 USD, jour 0.9 %, soit +0.7 sigmas (1 jour sur 2), mois -1.94 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 89.41 USD, jour 4.51 %, soit +2.5 sigmas (1 jour sur 43), mois -1.43 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05918 USD, jour -0.05 %, soit -0.1 sigmas (1 jour sur 1), mois -2.67 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48134.94 EUR, jour 2.09 %, soit +0.8 sigmas (1 jour sur 3), mois -12.01 %
+- VOLATILITY S&P 500 (TVC:VIX) : 17.79 USD, jour 5.83 %, soit +0.6 sigmas (1 jour sur 2), mois -16.75 %
+- Gold (TVC:GOLD) : 3560.372 USD, jour 0.99 %, soit +0.8 sigmas (1 jour sur 2), mois -1.85 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 89.49 USD, jour 4.61 %, soit +2.5 sigmas (1 jour sur 47), mois -1.34 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.05917 USD, jour -0.06 %, soit -0.1 sigmas (1 jour sur 1), mois -2.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48198.04 EUR, jour 2.22 %, soit +0.8 sigmas (1 jour sur 3), mois -11.89 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.148 , jour 1.42 %, soit +1.8 sigmas (1 jour sur 14), mois 3.71 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -77,28 +77,28 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Churchill Capital Corp. XIII Class A (NASDAQ:XIII, secteur Finance) jour 0.48 %, mois 1.65 %, prix 10.45 USD, capi 376200000, PER None, volume x41.14 la normale
 
 ÉCRAN France : plus fortes hausses :
-- Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 5.33 %, mois -58.42 %, prix 3.16 EUR, capi 331085014, PER None, volume x0.46 la normale
-- 2CRSI SA (EURONEXT:AL2SI, secteur Electronic Technology) jour 3.81 %, mois 2.84 %, prix 19.89 EUR, capi 432248819, PER 26.3, volume x0.52 la normale
-- Rexel SA (EURONEXT:RXL, secteur Distribution Services) jour 1.93 %, mois 1.36 %, prix 34.35 EUR, capi 10324188787, PER 15.2, volume x0.27 la normale
+- Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 5.67 %, mois -58.29 %, prix 3.17 EUR, capi 331085014, PER None, volume x0.46 la normale
+- 2CRSI SA (EURONEXT:AL2SI, secteur Electronic Technology) jour 3.65 %, mois 2.69 %, prix 19.86 EUR, capi 432248819, PER 26.2, volume x0.55 la normale
+- Rexel SA (EURONEXT:RXL, secteur Distribution Services) jour 2.11 %, mois 1.53 %, prix 34.41 EUR, capi 10324188787, PER 15.2, volume x0.28 la normale
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.18 %, mois 8.09 %, prix 1.711 EUR, capi 1639107729, PER 96.1, volume x0.08 la normale
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour 0 %, mois 2.46 %, prix 32.84 EUR, capi 14565852946, PER 29.1, volume x0.19 la normale
-- Credit Agricole SA (EURONEXT:ACA, secteur Finance) jour -0.09 %, mois 1.18 %, prix 15.89 EUR, capi 48107956758, PER 7.6, volume x0.07 la normale
-- Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour -0.11 %, mois 0.77 %, prix 1.7635 EUR, capi 2078975899, PER None, volume x0.16 la normale
+- DBV Technologies SA (EURONEXT:DBV, secteur Health Technology) jour 0 %, mois -0.99 %, prix 1.599 EUR, capi 503954551, PER None, volume x0.31 la normale
+- Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour 0 %, mois 0.89 %, prix 1.7655 EUR, capi 2078975899, PER None, volume x0.16 la normale
 - Orange SA (EURONEXT:ORA, secteur Communications) jour -0.12 %, mois 14.12 %, prix 17.255 EUR, capi 45932389360, PER 11.4, volume x0.04 la normale
-- Carrefour SA (EURONEXT:CA, secteur Retail Trade) jour -0.26 %, mois -3.44 %, prix 13.325 EUR, capi 9710812460, PER 12.5, volume x0.09 la normale
-- AXA SA (EURONEXT:CS, secteur Finance) jour -0.31 %, mois 6.07 %, prix 48.93 EUR, capi 98667872641, PER 10.3, volume x0.05 la normale
+- Credit Agricole SA (EURONEXT:ACA, secteur Finance) jour -0.13 %, mois 1.15 %, prix 15.885 EUR, capi 48107956758, PER 7.6, volume x0.07 la normale
+- Carrefour SA (EURONEXT:CA, secteur Retail Trade) jour -0.26 %, mois -3.44 %, prix 13.325 EUR, capi 9710812460, PER 12.5, volume x0.1 la normale
 
 ÉCRAN France : plus fortes baisses :
-- Renault SA (EURONEXT:RNO, secteur Consumer Durables) jour -1.97 %, mois -3.13 %, prix 28.43 EUR, capi 8397793060, PER 8.7, volume x0.34 la normale
+- Renault SA (EURONEXT:RNO, secteur Consumer Durables) jour -2.0 %, mois -3.17 %, prix 28.42 EUR, capi 8397793060, PER 8.7, volume x0.35 la normale
 - UBISOFT Entertainment (EURONEXT:UBI, secteur Technology Services) jour -1.78 %, mois 43.55 %, prix 4.526 EUR, capi 640918168, PER None, volume x0.1 la normale
-- Accor SA (EURONEXT:AC, secteur Consumer Services) jour -1.38 %, mois 0.02 %, prix 49.49 EUR, capi 11368168198, PER 45.1, volume x0.26 la normale
-- Air France-KLM SA (EURONEXT:AF, secteur Transportation) jour -1.36 %, mois 13.39 %, prix 15.925 EUR, capi 4240026548, PER 3.3, volume x0.15 la normale
-- STMicroelectronics NV (EURONEXT:STMPA, secteur Electronic Technology) jour -1.08 %, mois 7.83 %, prix 41.65 EUR, capi 37549176839, PER 86.3, volume x0.06 la normale
-- Veolia Environnement SA (EURONEXT:VIE, secteur Utilities) jour -0.95 %, mois 0.37 %, prix 35.37 EUR, capi 26136478316, PER 20.9, volume x0.07 la normale
-- Stellantis N.V. (EURONEXT:STLAP, secteur Consumer Durables) jour -0.8 %, mois -16.38 %, prix 2.8675 EUR, capi 10907637898, PER None, volume x0.09 la normale
+- Air France-KLM SA (EURONEXT:AF, secteur Transportation) jour -1.49 %, mois 13.24 %, prix 15.905 EUR, capi 4240026548, PER 3.3, volume x0.15 la normale
+- Accor SA (EURONEXT:AC, secteur Consumer Services) jour -1.38 %, mois 0.02 %, prix 49.49 EUR, capi 11368168198, PER 45.1, volume x0.27 la normale
+- STMicroelectronics NV (EURONEXT:STMPA, secteur Electronic Technology) jour -1.06 %, mois 7.86 %, prix 41.66 EUR, capi 37549176839, PER 86.3, volume x0.07 la normale
+- Veolia Environnement SA (EURONEXT:VIE, secteur Utilities) jour -0.92 %, mois 0.4 %, prix 35.38 EUR, capi 26136478316, PER 20.9, volume x0.08 la normale
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour -0.71 %, mois 3.69 %, prix 26.39 EUR, capi 67537800583.00001, PER 16.7, volume x0.06 la normale
-- BNP Paribas S.A. Class A (EURONEXT:BNP, secteur Finance) jour -0.56 %, mois 3.82 %, prix 96.49 EUR, capi 107184202365, PER 8.3, volume x0.08 la normale
-- Societe Generale SA Class A (EURONEXT:GLE, secteur Finance) jour -0.53 %, mois 7.9 %, prix 70.91 EUR, capi 51302758749, PER 9.3, volume x0.1 la normale
+- Stellantis N.V. (EURONEXT:STLAP, secteur Consumer Durables) jour -0.67 %, mois -16.27 %, prix 2.871 EUR, capi 10907637898, PER None, volume x0.09 la normale
+- BNP Paribas S.A. Class A (EURONEXT:BNP, secteur Finance) jour -0.53 %, mois 3.85 %, prix 96.52 EUR, capi 107184202365, PER 8.4, volume x0.08 la normale
+- Societe Generale SA Class A (EURONEXT:GLE, secteur Finance) jour -0.49 %, mois 7.94 %, prix 70.94 EUR, capi 51302758749, PER 9.3, volume x0.1 la normale
 
 ÉCRAN France : volumes anormaux :
 
@@ -295,16 +295,16 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Lattice Semiconductor Corporation (NASDAQ:LSCC, secteur Electronic Technology) jour -0.46 %, mois 68.87 %, prix 179.83 USD, capi 25576446587, PER 568.0, volume x1.01 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
-- Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 7.64 %, mois 56.57 %, prix 155 GBX, capi 683558333, PER None, volume x0.51 la normale
-- Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour -0.2 %, mois 37.06 %, prix 688.606 GBX, capi 8598073105, PER 54.0, volume x0.03 la normale
-- Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 1.08 %, mois 32.55 %, prix 38.108 GBX, capi 285600076, PER None, volume x0.34 la normale
-- Seraphim Space Investment Trust PLC Class C (LSE:SSIC, secteur Miscellaneous) jour 5.85 %, mois 22.46 %, prix 79.6 GBX, capi 1204918846.3999999, PER 2.1, volume x0.73 la normale
-- Vodafone Group Public Limited Company (LSE:VOD, secteur Communications) jour -0.28 %, mois 20.37 %, prix 126.152 GBX, capi 29310902061, PER None, volume x0.04 la normale
-- Seraphim Space Investment Trust Plc (LSE:SSIT, secteur Miscellaneous) jour -0.72 %, mois 19.94 %, prix 207.5 GBX, capi 3348777113, PER 5.4, volume x0.39 la normale
+- Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 6.72 %, mois 55.23 %, prix 153.6799 GBX, capi 683558333, PER None, volume x0.51 la normale
+- Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour -0.06 %, mois 37.26 %, prix 689.6 GBX, capi 8598073105, PER 54.1, volume x0.05 la normale
+- Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 1.86 %, mois 33.57 %, prix 38.4 GBX, capi 285600076, PER None, volume x0.34 la normale
+- Vodafone Group Public Limited Company (LSE:VOD, secteur Communications) jour -0.24 %, mois 20.42 %, prix 126.2 GBX, capi 29310902061, PER None, volume x0.04 la normale
+- Seraphim Space Investment Trust PLC Class C (LSE:SSIC, secteur Miscellaneous) jour 3.72 %, mois 20 %, prix 78 GBX, capi 1204918846.3999999, PER 2.0, volume x0.89 la normale
+- Seraphim Space Investment Trust Plc (LSE:SSIT, secteur Miscellaneous) jour -0.81 %, mois 19.83 %, prix 207.31 GBX, capi 3348777113, PER 5.4, volume x0.4 la normale
 - Saipem S.p.A. (LSIN:0RPI, secteur Industrial Services) jour 0.91 %, mois 18.75 %, prix 5.566 EUR, capi 9160337697.659466, PER 42.5, volume x1.72 la normale
-- NCC Group plc (LSE:NCC, secteur Technology Services) jour -0.44 %, mois 17.27 %, prix 180.6 GBX, capi 270286361, PER 2.9, volume x0.09 la normale
-- S4 Capital plc (LSE:SFOR, secteur Commercial Services) jour -1.12 %, mois 16.91 %, prix 39.75 GBX, capi 266529073.99999997, PER None, volume x0.3 la normale
-- Eco (Atlantic) Oil & Gas Ltd. (LSE:ECO, secteur Energy Minerals) jour -0.4 %, mois 16.28 %, prix 50 GBX, capi 230769721.75143686, PER None, volume x0.38 la normale
+- NCC Group plc (LSE:NCC, secteur Technology Services) jour -0.54 %, mois 17.15 %, prix 180.4187 GBX, capi 270286361, PER 2.9, volume x0.09 la normale
+- S4 Capital plc (LSE:SFOR, secteur Commercial Services) jour -1.14 %, mois 16.88 %, prix 39.74 GBX, capi 266529073.99999997, PER None, volume x0.3 la normale
+- Eco (Atlantic) Oil & Gas Ltd. (LSE:ECO, secteur Energy Minerals) jour -0.1 %, mois 16.62 %, prix 50.148 GBX, capi 230769721.75143686, PER None, volume x0.39 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.19 %, mois 0.88 %, prix 278.39 USD, capi 3427268329224, PER 14.5, volume x0.7 la normale
@@ -321,16 +321,21 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 ÉCRAN France : meilleures performances sur 1 mois :
 - UBISOFT Entertainment (EURONEXT:UBI, secteur Technology Services) jour -1.78 %, mois 43.55 %, prix 4.526 EUR, capi 640918168, PER None, volume x0.1 la normale
 - Orange SA (EURONEXT:ORA, secteur Communications) jour -0.12 %, mois 14.12 %, prix 17.255 EUR, capi 45932389360, PER 11.4, volume x0.04 la normale
-- Air France-KLM SA (EURONEXT:AF, secteur Transportation) jour -1.36 %, mois 13.39 %, prix 15.925 EUR, capi 4240026548, PER 3.3, volume x0.15 la normale
+- Air France-KLM SA (EURONEXT:AF, secteur Transportation) jour -1.49 %, mois 13.24 %, prix 15.905 EUR, capi 4240026548, PER 3.3, volume x0.15 la normale
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.18 %, mois 8.09 %, prix 1.711 EUR, capi 1639107729, PER 96.1, volume x0.08 la normale
-- Societe Generale SA Class A (EURONEXT:GLE, secteur Finance) jour -0.53 %, mois 7.9 %, prix 70.91 EUR, capi 51302758749, PER 9.3, volume x0.1 la normale
-- STMicroelectronics NV (EURONEXT:STMPA, secteur Electronic Technology) jour -1.08 %, mois 7.83 %, prix 41.65 EUR, capi 37549176839, PER 86.3, volume x0.06 la normale
-- AXA SA (EURONEXT:CS, secteur Finance) jour -0.31 %, mois 6.07 %, prix 48.93 EUR, capi 98667872641, PER 10.3, volume x0.05 la normale
-- Alstom SA (EURONEXT:ALO, secteur Producer Manufacturing) jour -0.39 %, mois 4.4 %, prix 9.256 EUR, capi 4298660089, PER None, volume x0.09 la normale
-- BNP Paribas S.A. Class A (EURONEXT:BNP, secteur Finance) jour -0.56 %, mois 3.82 %, prix 96.49 EUR, capi 107184202365, PER 8.3, volume x0.08 la normale
+- Societe Generale SA Class A (EURONEXT:GLE, secteur Finance) jour -0.49 %, mois 7.94 %, prix 70.94 EUR, capi 51302758749, PER 9.3, volume x0.1 la normale
+- STMicroelectronics NV (EURONEXT:STMPA, secteur Electronic Technology) jour -1.06 %, mois 7.86 %, prix 41.66 EUR, capi 37549176839, PER 86.3, volume x0.07 la normale
+- AXA SA (EURONEXT:CS, secteur Finance) jour -0.35 %, mois 6.03 %, prix 48.91 EUR, capi 98667872641, PER 10.3, volume x0.05 la normale
+- Alstom SA (EURONEXT:ALO, secteur Producer Manufacturing) jour -0.3 %, mois 4.49 %, prix 9.264 EUR, capi 4298660089, PER None, volume x0.09 la normale
+- BNP Paribas S.A. Class A (EURONEXT:BNP, secteur Finance) jour -0.53 %, mois 3.85 %, prix 96.52 EUR, capi 107184202365, PER 8.4, volume x0.08 la normale
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour -0.71 %, mois 3.69 %, prix 26.39 EUR, capi 67537800583.00001, PER 16.7, volume x0.06 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
+- [Banques centrales et taux] IA : les centres de données compliquent la lutte de la Fed contre l’inflation - Idéal Investisseur
+- [Pays émergents] How India’s top fund managers are positioned going into 2027 - CNBC TV18
+- [Pays émergents] Indian rupee falls for ninth year as oil, outflows test RBI defences - Reuters
+- [Crypto] Better Buy in 2027: XRP, Solana, or Bitcoin? - Nasdaq
 - [Chine et Asie] China passes landmark financial law to tighten oversight of $85 trillion sector - The Economic Times
 - [Pays émergents] Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook - The Mighty 790 KFGO
 - [Crypto] Bitcoin Jumps Above $50,000 to End Awful Year. Cryptos’ Existential Threat Is Easing. - Barron's
@@ -447,8 +452,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] China’s yuan set for strongest annual gain since 2020 despite Thursday’s dip - The Economic Times
 - [Crypto] Crypto market surges as Bitcoin price reclaims $51K, Zcash jumps 19% and Dash gains 25% - Crypto News
 - [Pays émergents] India to gain from shift in global investments away from US AI stocks in 2027: SBI Funds - ET Enterprise AI
-- [Pays émergents] Indian shares to rise on last day of 2026 on steady bank asset outlook - Business Recorder
-- [Pays émergents] Emerging Asian stocks adrift, set for weakest yearly gain in a decade - The Edge Malaysia
-- [Crypto] Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion - CNBC
-- [Crypto] Bitcoin reclaims $51,000 as cryptocurrency market stages year-end rebound - Anadolu Ajansı
-- [Anthropic (FR)] Opinion: Anthropic “Is Going to Be Worth More” Than OpenAI, per Scott Galloway. Microsoft Hol
