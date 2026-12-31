@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22723.82 HKD, jour 1.01 %, soit +0.9 sigmas (1 jour sur 3), mois -0.37 %
 - SSE Composite Index (SSE:000001) : 3583.5685 , jour 0.59 %, soit +0.8 sigmas (1 jour sur 3), mois -0.47 %
 - VOLATILITY S&P 500 (TVC:VIX) : 16.81 USD, jour 8.03 %, soit +0.9 sigmas (1 jour sur 3), mois -27.73 %
-- Gold (TVC:GOLD) : 3515.04 USD, jour -0.29 %, soit -0.2 sigmas (1 jour sur 1), mois -3.1 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 85.89 USD, jour 0.4 %, soit +0.2 sigmas (1 jour sur 1), mois -5.31 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05979 USD, jour 0.0 %, soit +0.0 sigmas (1 jour sur 1), mois -2.62 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48541.66 EUR, jour 2.95 %, soit +1.2 sigmas (1 jour sur 5), mois -11.26 %
+- Gold (TVC:GOLD) : 3515.605 USD, jour -0.28 %, soit -0.2 sigmas (1 jour sur 1), mois -3.08 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 86.34 USD, jour 0.92 %, soit +0.4 sigmas (1 jour sur 2), mois -4.82 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.05991 USD, jour 0.01 %, soit +0.0 sigmas (1 jour sur 1), mois -2.61 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48558.27 EUR, jour 2.98 %, soit +1.2 sigmas (1 jour sur 5), mois -11.23 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.076 , jour 0.24 %, soit +0.3 sigmas (1 jour sur 1), mois 2.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -44,7 +44,7 @@ FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 91.7 % du temps
 MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité à toi (ta consigne : confiance faible, moyen ou élevé). Si ton avis s'écarte du modèle, explique l'écart avec des faits ; sans fait, pas d'avis tranché.
 
 ÉCRAN États-Unis : plus fortes hausses :
-- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.94 la normale
+- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.97 la normale
 - Cypherpunk Technologies Inc. (NASDAQ:CYPH, secteur Finance) jour 24.3 %, mois 19.46 %, prix 19.95 USD, capi 239211749, PER 1.1, volume x1.8 la normale
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 445409425.69850993, PER 0.0, volume x16.5 la normale
 - Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 18.21 %, mois 42.62 %, prix 4.35 USD, capi 1126175188, PER None, volume x1.01 la normale
@@ -72,7 +72,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 332909114.4728, PER None, volume x151.18 la normale
 - CanSino Biologics, Inc. Class H (OTC:CASBF, secteur Health Technology) jour -10.82 %, mois -22.9 %, prix 2.39 USD, capi 1299847269.1324801, PER 133.9, volume x147.8 la normale
 - Advantest Corp. (OTC:ADTTF, secteur Electronic Technology) jour 0.09 %, mois -4.92 %, prix 162.58 USD, capi 116518786467.482, PER 32.5, volume x135.38 la normale
-- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.94 la normale
+- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.97 la normale
 - DRI Healthcare Trust (OTC:DHTRF, secteur Miscellaneous) jour 6.75 %, mois 8.62 %, prix 14.39 USD, capi 769790117.7984, PER 13.4, volume x73.46 la normale
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 279675000, PER None, volume x47.71 la normale
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 252999997, PER 103.8, volume x45.68 la normale
@@ -286,7 +286,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - NGL Fine-Chem Ltd. (NSE:NGLFINE, secteur Health Technology) jour 5.71 %, mois 15.58 %, prix 3238.6 INR, capi 18910004798, PER 31.4, volume x41.71 la normale
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
-- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.94 la normale
+- Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 77.04 %, mois 260.08 %, prix 19.12 USD, capi 264045233, PER 111.1, volume x92.97 la normale
 - Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 5.33 %, mois 142.15 %, prix 6.32 USD, capi 271671315, PER None, volume x0.3 la normale
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -8.11 %, mois 115.49 %, prix 2.435 USD, capi 773706945, PER None, volume x0.37 la normale
 - Xerox Holdings Corporation (NASDAQ:XRX, secteur Electronic Technology) jour -10.46 %, mois 94.33 %, prix 1.37 USD, capi 209733636, PER None, volume x1.15 la normale
@@ -334,6 +334,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour -1.92 %, mois 10.07 %, prix 1.7655 EUR, capi 2119601458, PER None, volume x0.62 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] La Fed devrait relever ses taux deux fois en 2027 - IDNFinancials
+- [Rachats et fusions] BigCommerce Parent Commerce.com Agrees to $380 Million Sale to Haveli Investments - immigration-analytics.com
+- [Rachats et fusions] Destination XL shareholders reject proposed FullBeauty merger - FashionUnited
+- [Rachats et fusions] BNCCORP and OppFi Mutually Terminate Acquisition Agreement - PR Newswire
+- [Rachats et fusions] American Industrial Technologies Agrees to $450 Million SPAC Merger - Securities.io
+- [Rachats et fusions] TCGX to merge with TriGemX Bio, redeem public shares - Quantisnow
+- [Crypto] SOL price on Dec 30, 2026 at 9pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] 'To Be Clear, They Did Not Cut Us Off, I Cut Them Off,' Says Elon Musk. Anthropic Is Up 66% in a Month as Rosenblatt Lifts Its Target - 24/7 Wall St.
 - [Anthropic (FR)] Musk affirme avoir brièvement suspendu l’utilisation d’Anthropic chez SpaceX et Tesla en raison de « données contaminées », et indique que Tesla a signé la semaine dernière un accord d’utilisation à long terme avec Anthropic - Zonebourse Suisse
 - [Introductions en bourse] Will OpenAI’s IPO Be a Tax Windfall for California? - The Information
@@ -426,9 +433,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] CompX International (CIX) Stock May Be 21% Undervalued On Cash Flow - Simply Wall St
 - [Bourse de Paris et Europe] L'Oréal campe sur ses sommets, Deutsche Bank ne suffit pas à relancer le titre - Bourse Direct
 - [Banques centrales et taux] Le dollar monte, poussé par la perspective d'une Fed ferme... - Fortuneo
-- [Intelligence artificielle] Nvidia vs. SpaceX: Here's The Better Artificial Intelligence (AI) Stock to Buy With $1,000 Right Now - The Motley Fool
-- [Rachats et fusions] CCC Intelligent Solutions Stockholders Approve Acquisition by GTCR and Elliott - Quantisnow
-- [Rachats et fusions] OppFi and BNCCORP Agree to Terminate Merger Deal - StockTitan
-- [Rachats et fusions] Laiva Gold Inc. (Formerly Edgemont Gold Corp.) Announces Updates to Transaction - TMX Newsfile
-- [Crypto] TeraWulf Sinks 8% as AI Infrastructure and Bitcoin Miners Slide With the Market - Yahoo Finance
-- [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
+- [Intell
