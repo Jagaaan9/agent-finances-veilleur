@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.1 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.9 sigmas (1 jour sur 86), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.3 sigmas (1 jour sur 5), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46728.84 EUR, jour -0.9 %, soit -0.3 sigmas (1 jour sur 1), mois -14.58 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46762.75 EUR, jour -0.82 %, soit -0.3 sigmas (1 jour sur 1), mois -14.52 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -46,7 +46,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN États-Unis : plus fortes hausses :
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 51.67 %, mois -14.73 %, prix 0.0091 USD, capi 2406253432.5, PER 17.3, volume x1.34 la normale
-- SS Innovations International, Inc (NASDAQ:SSII, secteur Health Technology) jour 36.36 %, mois 19.21 %, prix 1.8 USD, capi 264762974, PER None, volume x10.42 la normale
+- SS Innovations International, Inc (NASDAQ:SSII, secteur Health Technology) jour 36.36 %, mois 19.21 %, prix 1.8 USD, capi 264762974, PER None, volume x10.46 la normale
 - Hesai Group Class B (OTC:HSIGF, secteur Producer Manufacturing) jour 32.1 %, mois 32.1 %, prix 2.14 USD, capi 2612714817.24748, PER 59.4, volume xNone la normale
 - Trekor Metals Limited (AMEX:TGB, secteur Non-Energy Minerals) jour 24.18 %, mois 13.41 %, prix 7.19 USD, capi 2123987520.8172, PER 49.3, volume x8.88 la normale
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 429660496.79968, PER 0.0, volume x16.5 la normale
@@ -335,6 +335,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Zhitong HK Stock Short Interest Statistics | December 31 - Moomoo
 - [Anthropic (FR)] Pourquoi l’action Anthropic chute-t-elle jeudi ? - TradingView
 - [Banques centrales et taux] Zone euro : le crédit aux entreprises accélère malgré des banques plus sélectives - Idéal Investisseur
 - [Rachats et fusions] BCIC: SEC Form N-14 8C filed by BCP Investment Corporation - Quantisnow
@@ -438,5 +439,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] The Unlikely Driver of Value Stocks' Dramatic Outperformance This Year - Moomoo
 - [Petites valeurs en croissance] Buy These Goldman Sachs Mutual Funds for Solid Returns in 2027 - TradingView
 - [Petites valeurs en croissance] The Gabelli Global Small and Mid Cap Value Trust (GGZ) Down 3.1% - GuruFocus
-- [Pays émergents] Lagos, Harare beat NSE dollar returns - Business Daily
-- [Crypto] Strategy vs. Riot Platforms: Which Bitcoin Stock Has t
+- [Pays émergents] Lagos, Harare beat NSE dollar retur
