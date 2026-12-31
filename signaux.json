@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-31T14:30:37.044084+00:00",
+ "mis_a_jour": "2026-12-31T14:40:41.400166+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -38,18 +38,18 @@
   {
    "nom": "S&P 500",
    "symbole": "SP:SPX",
-   "prix": 7331.44,
+   "prix": 7317.17,
    "devise": "",
-   "jour_pct": -0.84,
-   "mois_pct": 0.04,
-   "volume": 1974604126,
-   "volume_relatif": 0.65,
+   "jour_pct": -0.19,
+   "mois_pct": -0.73,
+   "volume": 45504244,
+   "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
    "bourse": "SP",
    "secteur": null,
-   "sigma": -0.98,
-   "rarete_1_jour_sur": 3
+   "sigma": -0.22,
+   "rarete_1_jour_sur": 1
   },
   {
    "nom": "NASDAQ Composite Index",
@@ -150,98 +150,98 @@
   {
    "nom": "VOLATILITY S&P 500",
    "symbole": "TVC:VIX",
-   "prix": 17.61,
+   "prix": 18.07,
    "devise": "USD",
-   "jour_pct": 4.76,
-   "mois_pct": -17.59,
+   "jour_pct": 7.5,
+   "mois_pct": -15.44,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.51,
-   "rarete_1_jour_sur": 2
+   "sigma": 0.8,
+   "rarete_1_jour_sur": 3
   },
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3585.44,
+   "prix": 3584.47,
    "devise": "USD",
-   "jour_pct": 1.7,
-   "mois_pct": -1.16,
+   "jour_pct": 1.68,
+   "mois_pct": -1.19,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 1.29,
+   "sigma": 1.27,
    "rarete_1_jour_sur": 5
   },
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 89.19,
+   "prix": 89.39,
    "devise": "USD",
-   "jour_pct": 4.25,
-   "mois_pct": -1.68,
+   "jour_pct": 4.49,
+   "mois_pct": -1.46,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 2.31,
-   "rarete_1_jour_sur": 34
+   "sigma": 2.44,
+   "rarete_1_jour_sur": 42
   },
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.05699,
+   "prix": 1.05719,
    "devise": "USD",
-   "jour_pct": -0.26,
+   "jour_pct": -0.24,
    "mois_pct": -2.86,
-   "volume": 108282,
-   "volume_relatif": 0.6,
+   "volume": 110674,
+   "volume_relatif": 0.61,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
    "secteur": null,
-   "sigma": -0.67,
+   "sigma": -0.62,
    "rarete_1_jour_sur": 2
   },
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47961.8,
+   "prix": 48330.7,
    "devise": "EUR",
-   "jour_pct": 1.72,
-   "mois_pct": -12.32,
-   "volume": 236.57047157,
-   "volume_relatif": 1.49,
+   "jour_pct": 2.5,
+   "mois_pct": -11.65,
+   "volume": 241.68779839,
+   "volume_relatif": 1.52,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.62,
-   "rarete_1_jour_sur": 2
+   "sigma": 0.9,
+   "rarete_1_jour_sur": 3
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 5.175,
+   "prix": 5.177,
    "devise": "",
-   "jour_pct": 1.95,
-   "mois_pct": 4.25,
+   "jour_pct": 1.99,
+   "mois_pct": 4.29,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 2.48,
-   "rarete_1_jour_sur": 62
+   "sigma": 2.53,
+   "rarete_1_jour_sur": 70
   }
  ],
  "mouvements": {
@@ -317,20 +317,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9398038288.844389,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:RGC",
     "nom": "Regencell Bioscience Holdings Ltd.",
     "prix": 5.34,
@@ -383,6 +369,20 @@
     "volume_relatif": 2.03,
     "capitalisation": 8451092343.432899,
     "per": 106.8,
+    "bourse": "NYSE",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NYSE:RBRK",
+    "nom": "Rubrik, Inc. Class A",
+    "prix": 164.62,
+    "devise": "USD",
+    "jour_pct": 10.17,
+    "mois_pct": 41.99,
+    "volume": 7371837,
+    "volume_relatif": 1.94,
+    "capitalisation": 34440633083,
+    "per": null,
     "bourse": "NYSE",
     "secteur": "Technology Services"
    }
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9398038288.844389,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NYSE:IRAB",
     "nom": "Iris Acquisition Corp. II Class A",
     "prix": 10.12,
@@ -669,6 +655,20 @@
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "OTC:AEPLF",
+    "nom": "AEP Plantations Plc",
+    "prix": 1.9638,
+    "devise": "USD",
+    "jour_pct": 1.75,
+    "mois_pct": 1.75,
+    "volume": 120000,
+    "volume_relatif": 32.19,
+    "capitalisation": 730973010.8083,
+    "per": 8.5,
+    "bourse": "OTC",
+    "secteur": "Process Industries"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Bulgaria's stock market beat Wall Street: How did the rest of Europe fare in 2026? - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObU9kcXNsX21SOUQ1dE11NzZSUHNPQklrSHdHVy1QcFZtdmtPdEc2VkNYWHEwMVVwYWotbUpWLXlLdjcyZ0FwZHowUFlvQXgyaU1EYjhJVFlfQUxjdXUycFhoZzc2aGRWcG5QRzZ2bzVmZjBFeXI4NGlRSjBXNnFoY21YUU9iOFBiX3c?oc=5",
+   "date": "Wed, 30 Dec 2026 16:55:25 GMT",
+   "vu_le": "2026-12-31T14:40:41.400166+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "3 AI Stocks That Could Double by 2028 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOXFqSF9WNHpOaGN2ZXU2RU9ESlgwVGhGalZhRnlWdDZsUVp2S05KWURpR2xBQ3dBZG56OUJRbENibXVnUk1sM0JudzJ6d1pJRHBpQXN0TmxZeVZNakhtbERNNTBPZzVVWGV5UlNkbDdVRFM0M0FIQnpNYzFXZzRIWGJycV9sY1d4?oc=5",
+   "date": "Thu, 31 Dec 2026 14:33:00 GMT",
+   "vu_le": "2026-12-31T14:40:41.400166+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "4 S&P 500 Industrial Dividend Stocks That Struggled in 2026 and Can Rebound in 2027 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd0pvQi1XUkJKUjhDWDFMLTJwY29EekRXeFFMdUJCd1ExbUR4V3hJS0JQemZLVld0Tmo5ZzFFQ2Z0X0NqaU9rNjNVYVZZbVFsQ3BLZjIzdWlVNEpfZ3BwTTF3RThzU25jd3BNY0FJckM3QmZYeWtjV1BRQ0RhdXNjT0JYUXRqM2tscUdVSzhMZzZVOGFOX3M3SGhCdTkzZl9HbF9UWlZRLW9WVUdmdm5UNjFWaEJFanF6YUxQTDhtQ0VDOEl4?oc=5",
+   "date": "Thu, 31 Dec 2026 14:27:00 GMT",
+   "vu_le": "2026-12-31T14:40:41.400166+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "These 3 Defense Dividend Stocks Have Record Backlogs and Keep Giving Investors a Raise - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxON0tFcW1JUDFrbUFPX3dBTTB0b2hvQ3RzTk96NlVRVzQ0T2hoNXIycGk3b0EtTkhBRnNvLWZLelU1WEx5NEg2N3lFVTk5M1Y5cmo2aEtrMHA0U3VXdEQ4OTljQnY3bmUySGZIY1RJS3ZISEt5RERMc2d4ZmQ1N0FXM0htTG1PLXRuRDZxeXNaVHlNaFE1c2tJWGxFT1lkLUItRy1XRzJFR3ZiZk1sZnBFcGJCWlBDVlpmbUJ6OGdxWTFtcnVETlhLbFdXdWUwM0lHRTYxTUZjX3lRM3dYMGpLeXlFVmVvSjhmUzRHYzhiOEZ0YjFoRzlKQVpfQ0NLQQ?oc=5",
+   "date": "Wed, 30 Dec 2026 20:02:47 GMT",
+   "vu_le": "2026-12-31T14:40:41.400166+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 31, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQUYyR0ItQS1NMUI5TzVfbVFWOU1hcWMzT2ZRdTBEU1ZmbGtMODBlWlV6Vm9ZeDB6akprRDJuTldGekVSU1hsV2h1elpZUmNmUE1hVnRRQTJwVjdtQUJZMkFmWGNVU1M4cnNGR2JUUTJKOFNkN2JiX3RIRHJLemJHV2lOMV9mUV9UN2RGTlpQLVlhMm5CUE9JcGx1YUNOUW5tUjVIU0NrWjNvTUkwaVU1aw?oc=5",
+   "date": "Thu, 31 Dec 2026 14:02:42 GMT",
+   "vu_le": "2026-12-31T14:40:41.400166+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
@@ -6422,41 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPZmw5NGMtT2hlY2lUM0t4NG82OUZlSHVpQkFBYUV4bS1uVF9zMFNGMU9pT0ozODlpZ3o4RDQzXzlMUmhiWTVwSkZObXZXY3k2UWt5MHhoUDhjaF9lMU5FUmNoSEVkUUYxN05jc3lMcHdpWE9RQzNOR1o3U3NJRFZacXh2SC1nTUpKYmZTODRyYndiYXU0TDdxUzlNSFFtOXVRNm5McUhPQzhBdGhjVk1fRXF2TXNWc05vcXZ2NkxBNDBScThKamNfbkt0amVpWlVaVElYcmdLdlBQWl9UVWZPaUk0SUN2eDlyaGp5OXVVT3JjZHpodmpuZjUzRDR5Q29tTVpzMElwc0FEeldGZ0hyTVAxTDhvcFhKZmI0SFhVR2ZTUHZZVDY4RmUteXJNa2VGZlo0eTZ3?oc=5",
    "date": "Wed, 30 Dec 2026 19:50:00 GMT",
    "vu_le": "2026-12-31T00:20:41.689039+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaldQc0hncEtqVTAwTTdEbEFJbmh6Q1VDNVp1MFBJUzJSbVBtSmFnemtlZGZxem9yaXIwZ1VYVGpEYVFPc0w5WDJWa3E0R19pWUpGZk5oMERCbVFCMDMzQkNOYjIxaERIOFVDeURwWXgxcnZpMlZlM2U2anpUWG1xVVdTUjdUNG82OUZjWUhsSGdwaTVmUGc?oc=5",
-   "date": "Wed, 30 Dec 2026 23:10:16 GMT",
-   "vu_le": "2026-12-31T00:20:41.689039+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40: La Bourse de Paris finit en hausse symbolique avant les \"minutes\" de la Fed - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOXNsclNpQnFmRHp5bGs0TENwaWEwaDVlU3FzbER1cEx5WlBnUTlfTDFESDJhT09ZaTdkX0oyMTNOOTJsdjc2WDJXaGpjVVkxUXNxZDF6RWxadzdQWXE2SXV0QjJrY1h4cnE5SUpQR3pzaDdEN2h2ODRJZXNjMXRybWZaWlctTjdSSUxMU3l0QWMwM1QtZzJFazNKa0JTVmVZYy1TUF84MzFyMmJ5dmt3amsxd1B2Z0RM?oc=5",
-   "date": "Wed, 30 Dec 2026 16:43:06 GMT",
-   "vu_le": "2026-12-31T00:10:40.353065+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNHR5dm5FU2gyNGYzYmotVEpFVHpmZnYwUjliQXhBTHJwQ2JkVDFSZkd4VnNBckQ4M04tcmlsRXpGZ09pZ01EU0NOb194S1NtaW5HSGpkNDNmbmpjSnduSXNtcDFaUHBmRTBLUk1NVjFZX1hialZHbXdpM0k2MFZmblRzQ2tOZjg2ZEhKbmpZX0xkYjA3NXpncVJFZ19VVmhtZWJXdDFoZnJ3RXlPTExYUF9CU2U?oc=5",
-   "date": "Thu, 31 Dec 2026 00:00:00 GMT",
-   "vu_le": "2026-12-31T00:10:40.353065+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "OpenAI Falls Behind Anthropic With $13.5 Billion Quarterly Loss and IPO Setback, Sparking Talk of Replacing Altman - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LMmtOUGRabjFuUmpua0lNMGFBdXVZNmd6WjFvaW9mYXBPeGFKYXV4a2hoSjg1OGpUOTQtLTByZ3ZsNGh2NVV0QzIwTE5XZ0FYczg1TTZkX1JNUlZ4NFA0c1hEaWhNOUhrT21UbEpCLXlYRVg4WkE?oc=5",
-   "date": "Wed, 30 Dec 2026 06:35:00 GMT",
-   "vu_le": "2026-12-31T00:10:40.353065+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "DoorDash’s Proposed Instacart Acquisition Faces Canadian Competition Clearance Requirement - Retail Insider",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMjZrbzR2aFV1Zi1LcmhuWWpGemxnUFNFTF81OHBGMlpPVzg1aXY0c1FOYkVMZFVEQVROejB3c3RPNTlZaUh0VXUyZnRZX245TThuLVR6YnFrMG84TXVCTDFLRmQtQmU4akYzNnpwZDlqcS1vTGdBYVZETndzMFF0dmlkZlRuOFV5MTB0RUFYODZNMklNZVJ2S1dGV1AxTnJkRUJjM2FXQXhOXzVlZXlzeU1za0hwN0lyckZ5Um5pR1hfQjlGNkQxOGpZWUxKMUU?oc=5",
-   "date": "Wed, 30 Dec 2026 22:01:34 GMT",
-   "vu_le": "2026-12-31T00:10:40.353065+00:00"
   }
  ],
  "erreurs": [],
