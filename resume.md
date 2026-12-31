@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22773.48 HKD, jour 0.22 %, soit +0.2 sigmas (1 jour sur 1), mois 0.59 %
 - SSE Composite Index (SSE:000001) : 3589.0905 , jour 0.15 %, soit +0.2 sigmas (1 jour sur 1), mois -1.51 %
 - VOLATILITY S&P 500 (TVC:VIX) : 16.81 USD, jour 8.03 %, soit +0.9 sigmas (1 jour sur 3), mois -27.73 %
-- Gold (TVC:GOLD) : 3574.84 USD, jour 1.4 %, soit +0.9 sigmas (1 jour sur 3), mois -1.45 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.31 USD, jour 2.06 %, soit +0.9 sigmas (1 jour sur 3), mois -3.75 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05924 USD, jour -0.05 %, soit -0.1 sigmas (1 jour sur 1), mois -2.67 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48235.57 EUR, jour 2.3 %, soit +0.9 sigmas (1 jour sur 3), mois -11.82 %
+- Gold (TVC:GOLD) : 3573.15 USD, jour 1.36 %, soit +0.9 sigmas (1 jour sur 3), mois -1.5 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.45 USD, jour 2.22 %, soit +1.0 sigmas (1 jour sur 4), mois -3.59 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.05937 USD, jour -0.04 %, soit -0.1 sigmas (1 jour sur 1), mois -2.66 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48283.75 EUR, jour 2.4 %, soit +1.0 sigmas (1 jour sur 4), mois -11.73 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.076 , jour 0 %, soit +0.0 sigmas (1 jour sur 1), mois 2.26 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -49,11 +49,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 445409425.69850993, PER 0.0, volume x16.5 la normale
 - Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 18.21 %, mois 42.62 %, prix 4.35 USD, capi 1126175188, PER None, volume x1.01 la normale
 - Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 17.89 %, mois 47.79 %, prix 22.73 USD, capi 461571317, PER None, volume x1.38 la normale
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9400184840.286093, PER 22.7, volume x885.43 la normale
 - Regencell Bioscience Holdings Ltd. (NASDAQ:RGC, secteur Health Technology) jour 16.34 %, mois 9.2 %, prix 5.34 USD, capi 2276109329, PER None, volume x5.08 la normale
 - AvePoint, Inc. Class A (NASDAQ:AVPT, secteur Technology Services) jour 13.49 %, mois 24.38 %, prix 22.04 USD, capi 4079689349, PER 64.7, volume x3.61 la normale
 - Hydrograph Clean Power Inc (OTC:HGRAF, secteur Producer Manufacturing) jour 12.71 %, mois -8.2 %, prix 2.6713 USD, capi 836140562.4288, PER None, volume x1.92 la normale
 - BlackBerry Limited (NYSE:BB, secteur Technology Services) jour 11.66 %, mois 60.49 %, prix 14.46 USD, capi 7574952973.3536, PER 106.8, volume x2.03 la normale
-- Rubrik, Inc. Class A (NYSE:RBRK, secteur Technology Services) jour 10.17 %, mois 41.99 %, prix 164.62 USD, capi 31260597041, PER None, volume x1.94 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - SES AI Corporation Class A (NYSE:SES, secteur Producer Manufacturing) jour -22.8 %, mois -31.29 %, prix 6.4 USD, capi 493493304, PER None, volume x2.05 la normale
@@ -250,38 +250,38 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Fudo Tetra Corporation (TSE:1813, secteur Industrial Services) jour 39.04 %, mois 122.95 %, prix 5770 JPY, capi 63142626619, PER 17.4, volume x8.87 la normale
 
 ÉCRAN Inde : plus fortes hausses :
-- Dharan Infra-EPC Ltd (NSE:DHARAN, secteur Finance) jour 16.67 %, mois -46.15 %, prix 0.07 INR, capi 993464065, PER None, volume x0.03 la normale
-- Diligent Media Corp. Ltd. (NSE:DNAMEDIA, secteur Consumer Services) jour 13.37 %, mois -11.76 %, prix 1.95 INR, capi 210697343, PER None, volume x2.01 la normale
-- Shemaroo Entertainment Ltd. (NSE:SHEMAROO, secteur Consumer Services) jour 10.31 %, mois -3.08 %, prix 85.99 INR, capi 1867469435, PER None, volume x5.18 la normale
-- Indian Emulsifiers Ltd. (NSE:IEML, secteur Process Industries) jour 9.98 %, mois -3.63 %, prix 29.2 INR, capi 885494598.45, PER 2.5, volume x1.22 la normale
-- Hindustan Copper Ltd (NSE:HINDCOPPER, secteur Non-Energy Minerals) jour 9.65 %, mois -8.31 %, prix 381.65 INR, capi 358910946805, PER 25.1, volume x5.5 la normale
-- Polycab India Ltd. (NSE:POLYCAB, secteur Producer Manufacturing) jour 9.53 %, mois -3.28 %, prix 7393 INR, capi 1070440631223.9999, PER 35.4, volume x2.89 la normale
-- Hindustan Copper Ltd (BSE:HINDCOPPER, secteur Non-Energy Minerals) jour 9.43 %, mois -9.12 %, prix 381.35 INR, capi 358910946805, PER 25.1, volume x3.31 la normale
-- Bharat Wire Ropes Ltd. (NSE:BHARATWIRE, secteur Producer Manufacturing) jour 8.47 %, mois -13.64 %, prix 129.54 INR, capi 9185967439, PER 16.9, volume x1.88 la normale
-- KEI Industries Limited (NSE:KEI, secteur Producer Manufacturing) jour 7.8 %, mois -0.88 %, prix 3723.8 INR, capi 338671466437, PER 33.7, volume x1.67 la normale
-- Urja Global Limited (NSE:URJA, secteur Electronic Technology) jour 6.43 %, mois -10.53 %, prix 6.29 INR, capi 3215774559, PER 128.6, volume x0.45 la normale
+- Dharan Infra-EPC Ltd (NSE:DHARAN, secteur Finance) jour 16.67 %, mois -46.15 %, prix 0.07 INR, capi 993464065, PER None, volume x0.04 la normale
+- Diligent Media Corp. Ltd. (NSE:DNAMEDIA, secteur Consumer Services) jour 12.79 %, mois -12.22 %, prix 1.94 INR, capi 210697343, PER None, volume x2.02 la normale
+- Dolphin Offshore Enterprises India Ltd. (NSE:DOLPHIN, secteur Industrial Services) jour 12.04 %, mois -16.9 %, prix 543 INR, capi 20750374909, PER 28.9, volume x11.32 la normale
+- Polycab India Ltd. (NSE:POLYCAB, secteur Producer Manufacturing) jour 10.22 %, mois -2.68 %, prix 7439 INR, capi 1070440631223.9999, PER 35.6, volume x3.56 la normale
+- Indian Emulsifiers Ltd. (NSE:IEML, secteur Process Industries) jour 9.98 %, mois -3.63 %, prix 29.2 INR, capi 885494598.45, PER 2.5, volume x1.3 la normale
+- Hindustan Copper Ltd (NSE:HINDCOPPER, secteur Non-Energy Minerals) jour 9.63 %, mois -8.34 %, prix 381.55 INR, capi 358910946805, PER 25.1, volume x6.62 la normale
+- Hindustan Copper Ltd (BSE:HINDCOPPER, secteur Non-Energy Minerals) jour 9.57 %, mois -9.0 %, prix 381.85 INR, capi 358910946805, PER 25.1, volume x3.81 la normale
+- Bharat Wire Ropes Ltd. (NSE:BHARATWIRE, secteur Producer Manufacturing) jour 8.72 %, mois -13.43 %, prix 129.85 INR, capi 9185967439, PER 17.0, volume x4.25 la normale
+- Urja Global Limited (NSE:URJA, secteur Electronic Technology) jour 8.12 %, mois -9.1 %, prix 6.39 INR, capi 3215774559, PER 130.7, volume x0.65 la normale
+- Jeena Sikho Lifecare Limited (BSE:JSLL, secteur Health Services) jour 8.11 %, mois -27.97 %, prix 238.6 INR, capi 34101149987.999996, PER 13.9, volume x5.53 la normale
 
 ÉCRAN Inde : plus fortes baisses :
 - Tourism Finance Corporation of India Limited (NSE:TFCILTD, secteur Finance) jour -20.0 %, mois -42.76 %, prix 99.9 INR, capi 72016114891, PER 28.3, volume x1.62 la normale
 - Tourism Finance Corporation of India Limited (BSE:TFCILTD, secteur Finance) jour -19.97 %, mois -43.0 %, prix 99.6 INR, capi 72016114891, PER 28.2, volume x0.99 la normale
-- BLB Limited (NSE:BLBLIMITED, secteur Finance) jour -15.04 %, mois -22.05 %, prix 10.85 INR, capi 687777009, PER 2.7, volume x16.54 la normale
-- Cupid Limited (NSE:CUPID, secteur Consumer Non-Durables) jour -15.01 %, mois -41.22 %, prix 248.2 INR, capi 510433235209, PER 201.0, volume x0.21 la normale
-- Cupid Limited (BSE:CUPID, secteur Consumer Non-Durables) jour -15 %, mois -40.99 %, prix 250.75 INR, capi 510433235209, PER 203.1, volume x0.26 la normale
-- Ujin Pharma Limited (NSE:UJINPHARMA, secteur Distribution Services) jour -10.02 %, mois 10.39 %, prix 183.25 INR, capi 13048376413, PER None, volume xNone la normale
+- BLB Limited (NSE:BLBLIMITED, secteur Finance) jour -16.76 %, mois -23.64 %, prix 10.63 INR, capi 687777009, PER 2.7, volume x19.2 la normale
+- Cupid Limited (NSE:CUPID, secteur Consumer Non-Durables) jour -15.01 %, mois -41.22 %, prix 248.2 INR, capi 510433235209, PER 201.0, volume x0.22 la normale
+- Cupid Limited (BSE:CUPID, secteur Consumer Non-Durables) jour -15 %, mois -40.99 %, prix 250.75 INR, capi 510433235209, PER 203.1, volume x0.27 la normale
+- Filatex Fashions Limited (BSE:FILATFASH, secteur Process Industries) jour -12.5 %, mois -12.5 %, prix 0.14 INR, capi 1333451533, PER 140, volume x2.0 la normale
 - One Point One Solutions Ltd. (NSE:ONEPOINT, secteur Commercial Services) jour -9.99 %, mois -33.37 %, prix 49.84 INR, capi 16074341542, PER 24.4, volume x0.27 la normale
-- One Point One Solutions Ltd. (BSE:ONEPOINT, secteur Commercial Services) jour -9.98 %, mois -34.06 %, prix 49.5 INR, capi 16074341542, PER 24.2, volume x0.7 la normale
-- Ujin Pharma Limited (BSE:UJINPHARMA, secteur Distribution Services) jour -9.43 %, mois 11.21 %, prix 183.55 INR, capi 13048376413, PER None, volume xNone la normale
-- Kalyan Jewellers India Ltd. (BSE:KALYANKJIL, secteur Retail Trade) jour -7.69 %, mois -0.36 %, prix 664.6 INR, capi 747645129329, PER 42.9, volume x0.87 la normale
+- One Point One Solutions Ltd. (BSE:ONEPOINT, secteur Commercial Services) jour -9.98 %, mois -34.06 %, prix 49.5 INR, capi 16074341542, PER 24.2, volume x0.72 la normale
+- Sadbhav Engineering Limited (NSE:SADBHAV, secteur Industrial Services) jour -9.55 %, mois -23.38 %, prix 5.21 INR, capi 998542090, PER 1.7, volume x0.68 la normale
+- Ujin Pharma Limited (NSE:UJINPHARMA, secteur Distribution Services) jour -9.51 %, mois 11.02 %, prix 184.3 INR, capi 13048376413, PER None, volume xNone la normale
 
 ÉCRAN Inde : volumes anormaux :
-- Oxygenta Pharmaceutical Limited (BSE:OXYGENTAPH, secteur Health Technology) jour -0.6 %, mois -6.81 %, prix 46.49 INR, capi 1729718379, PER None, volume x59.03 la normale
 - Silky Overseas Ltd. (NSE:SILKY, secteur Process Industries) jour 0.67 %, mois 0.67 %, prix 60.4 INR, capi 382057380, PER 10.7, volume x40 la normale
 - Scan Steels Ltd (BSE:SCANSTL, secteur Non-Energy Minerals) jour -6.3 %, mois 4.84 %, prix 46.14 INR, capi 2991159547, PER 7.1, volume x27.97 la normale
 - N R Vandana Tex Industries Limited (NSE:NRVANDANA, secteur Consumer Non-Durables) jour -2.48 %, mois -3.54 %, prix 66.8 INR, capi 1595694485, PER 14.2, volume x22.31 la normale
-- BLB Limited (NSE:BLBLIMITED, secteur Finance) jour -15.04 %, mois -22.05 %, prix 10.85 INR, capi 687777009, PER 2.7, volume x16.54 la normale
+- BLB Limited (NSE:BLBLIMITED, secteur Finance) jour -16.76 %, mois -23.64 %, prix 10.63 INR, capi 687777009, PER 2.7, volume x19.2 la normale
 - Richa Info Systems Ltd. (NSE:RICHA, secteur Electronic Technology) jour -5 %, mois -11.33 %, prix 66.5 INR, capi 1083649910, PER 31.5, volume x13.7 la normale
+- Dolphin Offshore Enterprises India Ltd. (NSE:DOLPHIN, secteur Industrial Services) jour 12.04 %, mois -16.9 %, prix 543 INR, capi 20750374909, PER 28.9, volume x11.32 la normale
 - Alliance Integrated Metaliks Limited (BSE:AIML, secteur Non-Energy Minerals) jour -1.41 %, mois 28.21 %, prix 3.5 INR, capi 1402072525, PER None, volume x10.99 la normale
-- Gallantt Ispat Limited (NSE:GALLANTT, secteur Non-Energy Minerals) jour 2.01 %, mois -3.0 %, prix 522.95 INR, capi 125200688160, PER 31.0, volume x9.64 la normale
+- Gallantt Ispat Limited (NSE:GALLANTT, secteur Non-Energy Minerals) jour 2.11 %, mois -2.9 %, prix 523.45 INR, capi 125200688160, PER 31.0, volume x10.11 la normale
 - Kandarp Digi Smart BPO Limited (NSE:KANDARP, secteur Commercial Services) jour -1.85 %, mois 0.65 %, prix 77 INR, capi 690921000, PER 34.4, volume x8.31 la normale
 - Global Ocean Logistics India Ltd. (BSE:GLOBALLOG, secteur Transportation) jour 4.89 %, mois 4.4 %, prix 99.65 INR, capi 1372055645, PER 11.3, volume x7.93 la normale
 
@@ -334,6 +334,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour -1.92 %, mois 10.07 %, prix 1.7655 EUR, capi 2119601458, PER None, volume x0.62 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Pourquoi SpaceX a coupé l’accès à Claude alors qu’Anthropic compte parmi ses clients - Économie Matin
+- [Marchés mondiaux] After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever - Yahoo Finance
+- [Banques centrales et taux] La Fed envisage deux ou trois hausses de taux en 2027, Trump réclame une baisse - Économie Matin
+- [Petites valeurs en croissance] What Investors Might Be Missing On Cenovus Energy (TSX:CVE) - Simply Wall St
+- [Crypto] SOL price on Dec 31, 2026 at 12am EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin Just Recovered Above $50,000. Here’s Why - BeInCrypto
+- [Crypto] Bitcoin Reclaims $50,000 on Signs of Consensus on New Security - Bloomberg.com
 - [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
 - [Banques centrales et taux] Fed Meeting Minutes Cite 'Considerable Uncertainty' About Inflation Effects of Lower Energy Prices and Slower AI Investment - TradingView
 - [Chine et Asie] Hang Seng opens 150 points lower on New Year's Eve amid tech stock decline - clb.org.hk
@@ -430,11 +437,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide - Yahoo Finance
 - [Défense, énergie, matières premières] 3 defence stocks in the global rush for 155mm shells. One just won a Rs 3,400 cr export deal - The Financial Express
 - [Banques centrales et taux] La Fed devrait relever ses taux deux fois en 2027 - IDNFinancials
-- [Rachats et fusions] BigCommerce Parent Commerce.com Agrees to $380 Million Sale to Haveli Investments - immigration-analytics.com
-- [Rachats et fusions] Destination XL shareholders reject proposed FullBeauty merger - FashionUnited
-- [Rachats et fusions] BNCCORP and OppFi Mutually Terminate Acquisition Agreement - PR Newswire
-- [Rachats et fusions] American Industrial Technologies Agrees to $450 Million SPAC Merger - Securities.io
-- [Rachats et fusions] TCGX to merge with TriGemX Bio, redeem public shares - Quantisnow
-- [Crypto] SOL price on Dec 30, 2026 at 9pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] 'To Be Clear, They Did Not Cut Us Off, I Cut Them Off,' Says Elon Musk. Anthropic Is Up 66% in a Month as Rosenblatt Lifts Its Target - 24/7 Wall St.
-- [Anthropi
+- [Rachats et fusions] BigCommerce 
