@@ -10,12 +10,12 @@ POSITIONS ET INDICES :
 - Japan 225 Index (TVC:NI225) : 61060.24 JPY, jour 0.5 %, soit +0.4 sigmas (1 jour sur 2), mois 2.99 %
 - Hang Seng Index (TVC:HSI) : 22773.48 HKD, jour 0.22 %, soit +0.2 sigmas (1 jour sur 1), mois 0.59 %
 - SSE Composite Index (SSE:000001) : 3610.9718 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 4), mois -0.91 %
-- VOLATILITY S&P 500 (TVC:VIX) : 17.9 USD, jour 6.48 %, soit +0.7 sigmas (1 jour sur 2), mois -16.24 %
-- Gold (TVC:GOLD) : 3563.115 USD, jour 1.07 %, soit +0.8 sigmas (1 jour sur 3), mois -1.77 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 89.01 USD, jour 4.04 %, soit +2.2 sigmas (1 jour sur 28), mois -1.87 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05738 USD, jour -0.22 %, soit -0.6 sigmas (1 jour sur 2), mois -2.84 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48031.9 EUR, jour 1.87 %, soit +0.7 sigmas (1 jour sur 2), mois -12.2 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.15 , jour 1.46 %, soit +1.9 sigmas (1 jour sur 16), mois 3.75 %
+- VOLATILITY S&P 500 (TVC:VIX) : 17.75 USD, jour 5.59 %, soit +0.6 sigmas (1 jour sur 2), mois -16.94 %
+- Gold (TVC:GOLD) : 3568.527 USD, jour 1.22 %, soit +0.9 sigmas (1 jour sur 3), mois -1.63 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 88.87 USD, jour 3.88 %, soit +2.1 sigmas (1 jour sur 24), mois -2.03 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.05758 USD, jour -0.21 %, soit -0.5 sigmas (1 jour sur 2), mois -2.82 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48135.11 EUR, jour 2.09 %, soit +0.8 sigmas (1 jour sur 3), mois -12.01 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.138 , jour 1.22 %, soit +1.6 sigmas (1 jour sur 8), mois 3.51 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
 - Anthropic Class Action Lawsuit Over Hidden Claude Desktop Device Check - ClashReport (https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXM4dXZSaGVONFRuSjY5WUdDNU1sTjc1RnNtS0FxZmtDMk03dU5PcFZIcHI0c0dsNTJKYkh0ZjB3eU9TNkJqY3RoLXVvcVlTcFFuNjdEbXA5MWtwYTJkNktDNjNLc0FfdU1ZSVI5cWJKbTZxclNRZmdMblJ4U0ZBYzFhbE5uR3E0M0ROTTJPSjM1SnZSYTZTMHdILU02QVliQkZuRXZCU3VwXzdQTFpabWhJdUJCM09IZEFpa1VQYw?oc=5)
@@ -37,7 +37,7 @@ PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatil
 - TVC:UKOIL : sigma 1.8 %/j, vol an 34.4 %, calme x0.67 ; 87.03 le 12-30 -> 1 j [85.182 ; 88.918], 5 j [82.321 ; 92.008] ; P -5%:11.7% +5%:12.7% -10%:1.6% +10%:2.3%
 - FX:EURUSD : sigma 0.39 %/j, vol an 7.4 %, normal x0.92 ; 1.0629 le 12-30 -> 1 j [1.0578 ; 1.0681], 5 j [1.0511 ; 1.0749] ; P -5%:0.0% +5%:0.0% -10%:0.0% +10%:0.0%
 - BITSTAMP:BTCEUR : sigma 2.73 %/j, vol an 52.1 %, agité x1.56 ; 47124 le 12-30 -> 1 j [45630 ; 48668], 5 j [43908 ; 50576] ; P -5%:16.9% +5%:18.0% -10%:3.7% +10%:5.0%
-- TVC:US10Y : sigma 0.78 %/j, vol an 12.4 %, normal x0.91 ; 5.056 le 12-30 -> 1 j [5.0063 ; 5.1062], 5 j [4.9493 ; 5.165] ; P -5%:0.2% +5%:0.3% -10%:0.0% +10%:0.0%
+- TVC:US10Y : sigma 0.78 %/j, vol an 12.4 %, normal x0.91 ; 5.056 le 12-30 -> 1 j [5.0062 ; 5.1063], 5 j [4.9492 ; 5.1651] ; P -5%:0.2% +5%:0.3% -10%:0.0% +10%:0.0%
 FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 88.1 % du temps à 1 jour (42 vérifiées). Proche de 80 % = fiable ; nettement en dessous = il sous-estime le risque.
 MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité à toi (ta consigne : confiance faible, moyen ou élevé). Si ton avis s'écarte du modèle, explique l'écart avec des faits ; sans fait, pas d'avis tranché.
 
@@ -332,6 +332,16 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic devrait clôturer sa première année en nette hausse après une introduction en Bourse record - Boursorama
+- [Bourse de Paris et Europe] Bourse de Paris : le CAC 40 a gagné 2,80% sur toute l’année 2026 - La Provence
+- [Bourse de Paris et Europe] Une année 2026 mitigée pour le CAC 40, des risques pour 2027 - Bourse Direct
+- [Bourse de Paris et Europe] La Bourse de Paris termine l'année 2026 en modeste hausse et à la traine à l'échelle mondiale - France 24
+- [Bourse de Paris et Europe] L'Europe a calé face à la perspective de nouvelles hausses des taux en 2027 - ABC Bourse
+- [Banques centrales et taux] Les craintes d’une hausse des taux de la Fed entraînent l’or vers sa pire perte annuelle depuis 2013 - Zonebourse Suisse
+- [Banques centrales et taux] La Fed, le pétrole et la Chine plombent l'ambiance pour le Nouvel An - Bourse Direct
+- [Rachats et fusions] Siddhi SPAC strikes $750M merger with US Critical Materials after Nasdaq warning - Dealroom
+- [Défense, énergie, matières premières] Airline, cruise stocks turn defensive on geopolitically fueled oil spike (DAL) - Seeking Alpha
+- [Défense, énergie, matières premières] Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally? - TradingView
 - [Anthropic] An author’s yearlong pursuit of a payout after Anthropic’s AI piracy comes to an ambiguous ending - GeekWire
 - [Marchés mondiaux] Dow futures crash over 290 points: 5 things to know before Wall Street opens - Invezz
 - [Intelligence artificielle] Nvidia AI Chip Market Grip Loosens: Google, AMD Rise - shattered.io
@@ -435,17 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Le concepteur des modèles Claude, Anthropic, vole de sommet en sommet, surpassant désormais les 2.000 milliards de dollars de valorisation - Investir Les Echos
 - [Anthropic (FR)] SpaceX : l'affaire Grok-Anthropic refroidit les investisseurs - Le Revenu
 - [Bourse de Paris et Europe] L'Europe ouvre en baisse, pénalisée par le pétrole - Investir Les Echos
-- [Chine et Asie] Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags - Livemint
-- [Pays émergents] What to expect from industrial stocks in 2027? - Invezz
-- [Pays émergents] Stock markets rebound in early trade on buying in banks - The New Indian Express
-- [Crypto] Bitcoin Update: Is BTC Stalling Near $45,000? - Forex.com
-- [Crypto] Coinbase CEO Sees Bitcoin At $400,000 By 2030 — Now His Own Strategist Warns The Rally Could Take Years - Yahoo Finance
-- [Crypto] Is Wall Street Done With Bitcoin? $7.4 Billion Left ETFs in 2026, With One Catch - Yahoo Finance
-- [Crypto] Upbit Lists 2 Meme Coins, and One Jumps 25% in Minutes - BeInCrypto
-- [Marchés mondiaux] Money Matters: Santa has skipped Wall Street for three years. Will Asia’s God of Wealth still hand out red packets? - 联合早报
-- [Rachats et fusions] Blueport shareholders approve $1.2B SingAuto merger - grafa.com
-- [Anthropic (FR)] SpaceX et Anthropic auraient résolu leur conflit, affirme Musk... - Fortuneo
-- [Marchés mondiaux] Santa Claus Rally at Risk After Stocks' Latest Slide: Stock Market Today - Yahoo Finance
-- [Chine et Asie] Why 2026 disappointed mainland China, Hong Kong investors – and what lies ahead - South China Morning Post
-- [Rachats et fusions] Blueport shareholders approve $1.2B SingAuto merger - grafa.com
-- [Pays émergents] Outflows, Iran war end
+- [Chine et Asie] Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags - Li

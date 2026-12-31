@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-31T13:40:37.398759+00:00",
+ "mis_a_jour": "2026-12-31T13:50:38.617718+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -150,98 +150,98 @@
   {
    "nom": "VOLATILITY S&P 500",
    "symbole": "TVC:VIX",
-   "prix": 17.9,
+   "prix": 17.75,
    "devise": "USD",
-   "jour_pct": 6.48,
-   "mois_pct": -16.24,
+   "jour_pct": 5.59,
+   "mois_pct": -16.94,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.69,
+   "sigma": 0.6,
    "rarete_1_jour_sur": 2
   },
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3563.115,
+   "prix": 3568.527,
    "devise": "USD",
-   "jour_pct": 1.07,
-   "mois_pct": -1.77,
+   "jour_pct": 1.22,
+   "mois_pct": -1.63,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.81,
+   "sigma": 0.93,
    "rarete_1_jour_sur": 3
   },
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 89.01,
+   "prix": 88.87,
    "devise": "USD",
-   "jour_pct": 4.04,
-   "mois_pct": -1.87,
+   "jour_pct": 3.88,
+   "mois_pct": -2.03,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 2.2,
-   "rarete_1_jour_sur": 28
+   "sigma": 2.11,
+   "rarete_1_jour_sur": 24
   },
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.05738,
+   "prix": 1.05758,
    "devise": "USD",
-   "jour_pct": -0.22,
-   "mois_pct": -2.84,
-   "volume": 97870,
-   "volume_relatif": 0.54,
+   "jour_pct": -0.21,
+   "mois_pct": -2.82,
+   "volume": 99843,
+   "volume_relatif": 0.55,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
    "secteur": null,
-   "sigma": -0.56,
+   "sigma": -0.54,
    "rarete_1_jour_sur": 2
   },
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 48031.9,
+   "prix": 48135.11,
    "devise": "EUR",
-   "jour_pct": 1.87,
-   "mois_pct": -12.2,
-   "volume": 225.6951616,
+   "jour_pct": 2.09,
+   "mois_pct": -12.01,
+   "volume": 226.79092721,
    "volume_relatif": 1.42,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.68,
-   "rarete_1_jour_sur": 2
+   "sigma": 0.76,
+   "rarete_1_jour_sur": 3
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 5.15,
+   "prix": 5.138,
    "devise": "",
-   "jour_pct": 1.46,
-   "mois_pct": 3.75,
+   "jour_pct": 1.22,
+   "mois_pct": 3.51,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 1.86,
-   "rarete_1_jour_sur": 16
+   "sigma": 1.55,
+   "rarete_1_jour_sur": 8
   }
  ],
  "mouvements": {
@@ -3657,6 +3657,76 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic devrait clôturer sa première année en nette hausse après une introduction en Bourse record - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOR0RRS0lDR3RjRWpWbUZ4QjhrS3dEYjlSR0E5V081b2JlY1lVcmJJcWQ4djRBdl9lQW51dEF2RVQxNGZQLTQtN1RoWUF5NWJONTNmOTh0WkZDZW54VlA4OXpmWTUxeVZ0WXBqNWU5ZHQ5czZrb2NWcnJOaGpMcUhPekJ3alRUNHlvWmpOQ2JKbjZ4RC1sZUZQWjdYeEpTRmg5SUNKSU5vMzVJbFR2ZmRjM2lUb1FYc2JiY3FvWi1tT3l5ZlMxREFTNXVueDFNZW9mWmFkMW9kWGNuc0k5SnAtTDAtS3U0UEFUSEU1VlM1U2lGUkZQaGpMWjBKNVl2dWdNcTVUMFhzRWdzd9IBjwJBVV95cUxObWIxWFVRc3RJclZzVERJTjV4emd6Z2F5RFNtOWd2emlLUjFoZWx5VUFtbE8tbDlobW5ncnJFQUlxTjdENnFtMmJtdkUyamROYk1RdjBvdTFmZG5mcGRjOWNqalhNeU96Vi1uRy1XQ0V5bFF4Ukgzbm5rMnVURHpkNGt2YmNRMVlYajJpWnBtRTRqYUh5ajVlZnBjSU80U3FXRFJmRDlDRGMxVVJfLXVLbzFaZXJxNnBfeDJlNnlFc0hPdjFPcnN6SVpoU0k3WlJ5Zl9ZNmJQTlNzQ0N2ZWFlR3lwX2VVNm50VHYwWS1jUlBUaHZmb0VmR29ka0JoM1BuWGlFNVluQmExS2xpMHk0?oc=5",
+   "date": "Thu, 31 Dec 2026 13:35:00 GMT",
+   "vu_le": "2026-12-31T13:50:38.617718+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourse de Paris : le CAC 40 a gagné 2,80% sur toute l’année 2026 - La Provence",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWlcxUXd2NHlfMkp5Y0psYnI1TzNaaEh4WExxaHR6X3pGdTdRZ0ZMVDJGQ2pyZ0pNTl9MNVZxREVpeTFIZmJaR3pST1F4Y1JVNWNLMlo1YlU1R0haWkZqdkNZMG9CSnVGQVZVZXlTQ3lWem52RGJjSHBGWXJhQ2F1QU9leUpVN3dUYV9mNnFkeWFGRVRMVkRtZk0xblY3S2lUd3ZsOHBjb0lHbTF2WlY1c0s2bkRCRHlXZ1pFNw?oc=5",
+   "date": "Thu, 31 Dec 2026 13:43:26 GMT",
+   "vu_le": "2026-12-31T13:50:38.617718+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Une année 2026 mitigée pour le CAC 40, des risques pour 2027 - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNVDRnTTVnT25weVpja2tnQWNzNFNJaGdZNEQtdDdod1J5NUNDVDF3RUk3VE9NU0hxWTBMdzVXQnRKOVBjekh6dHA4QTlfdnBTbkQtZlFfSzFhenp1VzBnbmdrYTlvb1NobDN3bVF2M3NuZjNvWnVPMTRNcmc3QS1CY184MEFfWENKakZRWTJWOVQzajBURlVuTGptekxfSXZwSWFIX2Y3S3VrVmFVV2FueTZqd0o3eF84SVRrQlZXMGRYWGtUZUY2S0pfS3ZQSVp5VGtOX2dpbHprX3plRnJXa2pLRjZxY29ySllEanhMclBIRHVzN0dCZENTbGRGUW92VEF1TnZldzdwVWZmWVZmeUtLX1hVZi1HVGVXbQ?oc=5",
+   "date": "Thu, 31 Dec 2026 13:44:00 GMT",
+   "vu_le": "2026-12-31T13:50:38.617718+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris termine l'année 2026 en modeste hausse et à la traine à l'échelle mondiale - France 24",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOT0xVQVU2UVE3azVIWTB2VGw4MDhKendSZmRpZGVPdWl0QkdFUF8xbWQ2MlpTSWRyakdoRTRlZWdJVXF3TXVybmJVUmtLajRPRnR2YWg3NW1nYkFiNFdfWU9Qei11YmxCNWdEeG5VaS1FZEZ1QmpmQnU5NnN0VEtrMU8wOXZkWV9XWkVUR1NicjNhenVTSFhfeTdwdmlKY3NxcnlzTWxmR01LSGplQlFYRXJuWDRVbVh4bkw2Z2UzYTF0RHh1M0hkaG85MWVlRjlEdUN6bVBCY0JKei1EMy1YeEVyRGRpdklmS2RVOFl1SWlobHlVUkI0Q2lB?oc=5",
+   "date": "Thu, 31 Dec 2026 13:48:20 GMT",
+   "vu_le": "2026-12-31T13:50:38.617718+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "L'Europe a calé face à la perspective de nouvelles hausses des taux en 2027 - ABC Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSmNmeWl2Q3RpRktlWklfT1NSdHJyWjhsaWUyTGJ6TkJ5T2lpdlptalFFSGRTNlRfNlQyU2dsUTBMbnZkNG5uSFJrMnlOaXZhU0otSzFPVXJrOHlmdHZ0YktQRy1DcGdnNmg3WThVU2sybzJKMkxLb0p4YnZlSVRHN3Z0NVhLNjVpM2lKOFZSWmxVV295SkZnbVlaWDAwZlVUdDdNZjhzeXk4TTBWRlNFSnoxZXJLSW8?oc=5",
+   "date": "Thu, 31 Dec 2026 13:39:52 GMT",
+   "vu_le": "2026-12-31T13:50:38.617718+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les craintes d’une hausse des taux de la Fed entraînent l’or vers sa pire perte annuelle depuis 2013 - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMWJRRDBGLWgxY3BLOXY3RlVaeDVVNktnOWlhOXhFTkZHamlEeVpKdnd0b3M1V0ZTOXdMVEpFV0RIdUdJSzNoZnd0d0RTVm5oSnhpWTZBRGNtOS1TdVEtR0ctbC0xLTMtZU94Ulk5MTZuNmxkQ2JiOV9Jc21EdnNaNkdLWWpzYV9UZGNrbVJ3Z01RaUxjTGVqd1Nfd3Z3US1aakotR2xmaVlQOEtxUzllQ3BpRlpraFg1aTAzd3Y3UThVVjczdHhvTXp2REpPT3VkQlRtZUowYi1RQ193SG9nM1FGOHBvSlc4S1dyR1dn?oc=5",
+   "date": "Thu, 31 Dec 2026 13:44:14 GMT",
+   "vu_le": "2026-12-31T13:50:38.617718+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed, le pétrole et la Chine plombent l'ambiance pour le Nouvel An - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOOUdHLTlnZkpMQWdhTjh4cnd4dUp1cFVkeDJocEFkRWt4RWxQYVpMUlItbkJfdTlJUk5lTkhHX3ZZZlp0UGRyYmFEaS1TZk14bzhpdF85MG5kbFlRdTNkTmh3OVpnMjhIVG5XenJqWVJyeTUzcy1waGxiQlRiYXVLNDNDeGJETUZrVm9BUDY4TTI3M241blV6QzhWYkFpdWt0alhzWFRGVVVHZVpSN3dJS3A4bmc4T1JfUTBoUjEtTmJyNks5dXl3LUg4MDlPcFFEdk1ydzV2SklmTjhaaUVJREEyOU83RGxNMmFOSExYU3JmZDk4UExocE5sOU1FaVhtRlhOMjVSNW1WSEd6Vk5KSm55S1kzZXpKRmRXNnFIaTZLVjc0VUlr?oc=5",
+   "date": "Thu, 31 Dec 2026 13:44:00 GMT",
+   "vu_le": "2026-12-31T13:50:38.617718+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Siddhi SPAC strikes $750M merger with US Critical Materials after Nasdaq warning - Dealroom",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd19rQ3g1LWhvS3dMcXkydmk0LVlnZWMycWE2TUZmR3lpb2VnZ1Q3SnoyYXBqZFVIbjBwTXdyYk9hT3FQX0tFZWxzOUIzZ2Y5dXI3aDV4WEFCV2FiY3RKdHhtLWhEMG5QV2NmbkU0WHhjdG5OcjRFRVZBcU5HTWNJcUpIcVBybWxoaG1kYXFlNER1NEljTHczVTBYeVFLd3k1b1d3am5kc1RKbVJSMFpEYmNjZw?oc=5",
+   "date": "Thu, 31 Dec 2026 13:42:17 GMT",
+   "vu_le": "2026-12-31T13:50:38.617718+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Airline, cruise stocks turn defensive on geopolitically fueled oil spike (DAL) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dvalV6WU15VlR0c1dZdHJzcEZDX25najdST3djWHBWb1Jjc0cyM1l2ZnFGc19QNjQ5YUJTb1lhRnVSQno2cUtWYnhqQV91b0tFZDU3UFVnTGoyR0pWM0prVVRPdG5nVGk3cE1fak9IQkY4elNCZXp6YzRKT0Z2Vm1sQ1FmWGVYeHpGZDhKZzJOdkxTWmwtOXBZNjEyRUhydWRlN0dUYUV3LUhsYkE?oc=5",
+   "date": "Thu, 31 Dec 2026 13:38:51 GMT",
+   "vu_le": "2026-12-31T13:50:38.617718+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally? - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQVhxblhvZmc1NFdqOTJCTWJ3Y3lJVUhXYVM1NzFYMFlJYVJjeVU5YzZPWGo0Q081QUtLSW5fNlVCaGprSDRrcXRJbGRld2NUYVF5QlNJV01HQ2ZPREVWSGRyam12RVltVVpvVG0xTDNYSlBUclUtSVBHNjV5QnFUeksxOTEyT2lqOEd1Q1ZCMGE5eWhSMngxdlplbmxGNmJzcHlxY0c5UzRBOGY5b1JscHplMm1RdG94N0R1QTRhazFqeC0yNHg1RXE0QjJwelRHUTlr?oc=5",
+   "date": "Thu, 31 Dec 2026 13:29:14 GMT",
+   "vu_le": "2026-12-31T13:50:38.617718+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "An author’s yearlong pursuit of a payout after Anthropic’s AI piracy comes to an ambiguous ending - GeekWire",
    "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZNU8wMTloOC1tZERnb2NiTTg1dDJvLUpIR1hvYlA1Qm5UTjdxTDAwREJNNFJadG5TMWlUU2Z5Tk9EYWVJUF9TclYtdjZwa3RsMldEVVdtclRBdlN0YUdTdGVvLVUtUFlP?oc=5",
@@ -6387,76 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcjNiSE1jalROaHpYdzFsdjVBYklWdjNabEVoSDZoR1FieTU3WDA2OGl6QnM1MmxjQVEwSFc4UmRYaFdrc3lQZzRnYVNoYmU0dTJObWUwRmVIeldBT2xQbFpna0sxLU1tTC1oUTlXWm9QcjJTRDlYNzRhQUg0WHFEZjlkdkZUelJRa2ZOMURGdlZweDR0?oc=5",
    "date": "Wed, 30 Dec 2026 22:23:05 GMT",
    "vu_le": "2026-12-30T22:40:40.933136+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market - The Block",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUpWMk9YTWFNbkdTV0tUbENqREFUdTV2YTgzRHd3YWgzZGIxZ1hKd1N4dzI0RnpMWGNuU1VPUVBzOXJaaVNSaFlJZFFtWk51c2FibHl2czRKLWJJaGVfSmxxMl9qU2t3YmtrZWdHZnBZckM5a3pwNmlLYXlVVmRabzdQZE1pUHQ1ZnVtVjd6bHBVdkJTZ2NDYTdRTmxOZEp4cDZtSEc0VVZVYkRWeVJFRzR4NXNraG5qTjJqUlN5Wlp2b1Q3MTRoNFYzRk1YcGs1RV83RnJn?oc=5",
-   "date": "Wed, 30 Dec 2026 22:31:02 GMT",
-   "vu_le": "2026-12-30T22:40:40.933136+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmgtRFhEVmcyYXZpa3oxMWdQMUY2eGpmdWlpUXhTZDB2YW1WMTBaWEhPYzlSZTc0dVQxeE90ci1YaGJMSmsycXVIUmY4MWZOd0lfeHVueFd3ekR6UGJpVThoV1FrUGNFZTkyVlEzQ1cwdGwteWdHUmJZSjJtVHhZSnRzRm5iOHhJSGRWank2V09va0xZQ21wY2VJZWx6N1lUWFFTaUtB?oc=5",
-   "date": "Wed, 30 Dec 2026 21:23:00 GMT",
-   "vu_le": "2026-12-30T22:29:11.976101+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Today, Dec. 30: Bitcoin Holds Above $48,000 as the Fed Signals More Pain Ahead - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQblcyZkVDTkVHUlhrLWVkcVBzM0dHQmpTcXNkNFk3QVM2RVNBbzQ1VzNmck9ILWZQRzJrZHczMUhKbmhCOVhEcG9TRnZlRkpzemxFSVdpcU44SXpNZmxGYmRpb21tMUV3Z2N2SkRyZFBVckJRclhkeUNGb2prdC1YbVh4bUk0WVkxRVVRYlBwbThSSDI3T2NFeHJPUnF4TFJYbW5XUWJxMHdRTlZmekdrbDBvYjJONV9hSzBtOXBsNl9XekJtSFQ2SExvM2N4WTgzeU5CZ2xPelJpRmlseFhCb05DbW41Nlk?oc=5",
-   "date": "Wed, 30 Dec 2026 22:17:02 GMT",
-   "vu_le": "2026-12-30T22:29:11.976101+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LLTRHc3pIZWN6QzJNb19udzAwVjl3SC1LWUlSNVJMc2V0QktzN3lSMzc3aDRrRDdzZE8xdUgwZ1VmOEdxMDcxQ3hRRUVMaFVXYVB0dXVDWlZTa1NTUFBxeWJSZWx3V0FWRkotMlhXRk54S0tNcmxOb3dfWQ?oc=5",
-   "date": "Wed, 30 Dec 2026 15:00:00 GMT",
-   "vu_le": "2026-12-30T22:29:11.976101+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Major crypto ETF issuer is closing most of its U.S. funds - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdHZLZFhKbHFxcE1sQkpEbDFzQkM3cjRjZmlCZkxqYVhXTEE5OVFocjZTSlVEeVplVG4yYVpWLUh2NldaVzViSmN2Q2phbEhYbXBIY0JyNHdTYWFYOUFrT1QtaERCeTRKNkxhZ29NVmI0emhRa0o3Y2R0aHJfY2lPQmp0VldTbUxpeVNueFdIR01uR3R6MWRoNjE2djU?oc=5",
-   "date": "Wed, 30 Dec 2026 22:13:12 GMT",
-   "vu_le": "2026-12-30T22:29:11.976101+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "USA: Wall Street finit dans le rouge face au risque de hausse des taux - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdkpXNnNnX0FqOGtBYkw1aGt1VU56S05kSXNEeERJcXk5ZHRjN3FqYjBjb1VzUUVLdGdZTFdFZ2tDTTViTmpzZXhvTHQtQXdOSXhha0c0SjBYSHZnTktuM0p6UVlTaERwVzdKSnk2SE5ISk1TQVQyWDF1U0hyVFRhM1hDS3QyaHJSenhPaU1OSDhOSFV4cmw1RU51bWo3NW0tLW1FamF6WkE1NXBQOEZB?oc=5",
-   "date": "Wed, 30 Dec 2026 21:40:30 GMT",
-   "vu_le": "2026-12-30T22:20:40.346009+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le compte rendu de la Fed laisse présager de nouvelles hausses de taux, le Bitcoin a peu varié - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTldBS1lkSlF5ZXU0VkxrSENoTHFpVGVzOUo0VDJNM3JIMkhnS0pDc254T2o2OF9NSlFiU2c4SUdwTUpXRFZ5RlZlN2RVRmVhU09wekZjYV9fYVJZUzlYQTJIbDEzVk5rTU96dGxEN2lLa1V2VXZqYmFUMlcwSnV0ZWFGZEY2d1hrUVNXcHBGSl81bFgxQ1Fla1F3?oc=5",
-   "date": "Wed, 30 Dec 2026 22:00:23 GMT",
-   "vu_le": "2026-12-30T22:20:40.346009+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar conserve ses gains après la publication du compte rendu de la Fed - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObG0tN2tGX0VUbVI3TS16WEZlV1lTWDNLY2FYMWhLY2tVa0J6dHdMN0tmWXpvc0VfeTZtSzBOejlpY0M2ZFh4aEVSUXV1aHJtWHo0UkM0NmkzeGRSUm5lUTNjU3k1RjE5TEx2VlNhQkRSZHhDTzlkczVCSVlUVGJnbl8xRk9ad0dlSFRrakNxNVdfdDlxQmp4dk84SUlLeHNkVmxTcWUxVUh2MFJIb1dOSFh2ZVF5V2hKekcweG4xV2hOQkR2TGg1R3JHY0NpV2I5UHc?oc=5",
-   "date": "Wed, 30 Dec 2026 20:02:18 GMT",
-   "vu_le": "2026-12-30T22:20:40.346009+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOaXVWT1JHcmFYa25WaV9oSWJZVnp5V0loRlpvU1d5V2tPTElrX3dvVU1OR3M5aUNhZE93cGxXSFpuaXFnaTBlMjFlTjY3Qks1Tzk4bFNDZXNCMW8xTzVGdERtQzFVSmRmQ2YyVmdteXJQdTZzcExPS2huX2I1UVp4bUZTTVVEcm5kYlNjT09tS0YwWmw4UDU1SHBnRVNRV3dmRnNZZUNiWHRwNEdleDhwdnBVWUx2c0syLWMtc2szWEtSX2kxMEJqVXZZazY3bDNfR0VNT1pEcC1VT1JfaTFOTS1zc2ZwaVZpYldJcHlMdW9VcHVkRkwwQ2RNbEQtNzlBNnJ5ODJYX3RTMW10a256TGFLNjRvZ2Z5OW1GQ0xsbTc0aTNOcS1BN2pESEZuRTdTY1E?oc=5",
-   "date": "Wed, 30 Dec 2026 21:45:00 GMT",
-   "vu_le": "2026-12-30T22:20:40.346009+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "AIT to go public via $450 million SPAC merger with SIM Acquisition Corp. I - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUWlXRlVHc1p1WXZLQ0hVbThJdnpYXzl5YzFWRFFUNzU4WER4cXRvd0JfSUtXVVVBQlE4R3AzVmlJdG83Uk1fZU1OY2hkLUFvR2hmdHNGVV9Ec3JiaC1EamwtNDZMYXlqVXE2QkwwdHpCaC1vdklMUnpJOGhhenFfOC1QX3EwdTRVWHRwREVxZGpEZktad3c1SFdKVUZSbElYckVXR2Z4cE1VTGtLSm0tX0ZPcDBhZw?oc=5",
-   "date": "Wed, 30 Dec 2026 22:12:24 GMT",
-   "vu_le": "2026-12-30T22:20:40.346009+00:00"
   }
  ],
  "erreurs": [],
@@ -6471,12 +6471,12 @@
    "sigma_jour_pct": 4.41,
    "vol_annuelle_pct": 70.1,
    "fourchette80_1j": [
-    145.6328,
-    161.5183
+    145.6323,
+    161.5188
    ],
    "fourchette80_5j": [
-    135.6142,
-    173.4505
+    135.6131,
+    173.4519
    ],
    "proba_baisse_5pct_5j": 28.5,
    "proba_hausse_5pct_5j": 29.4,
@@ -6800,17 +6800,17 @@
    "base": 5.056000232696533,
    "base_date": "2026-12-30",
    "modele": "propre",
-   "jours_historique": 501,
-   "degres_liberte": 25.3,
+   "jours_historique": 500,
+   "degres_liberte": 25.5,
    "sigma_jour_pct": 0.78,
    "vol_annuelle_pct": 12.4,
    "fourchette80_1j": [
-    5.0063,
-    5.1062
+    5.0062,
+    5.1063
    ],
    "fourchette80_5j": [
-    4.9493,
-    5.165
+    4.9492,
+    5.1651
    ],
    "proba_baisse_5pct_5j": 0.2,
    "proba_hausse_5pct_5j": 0.3,
