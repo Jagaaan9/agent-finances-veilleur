@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.1 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.9 sigmas (1 jour sur 86), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.3 sigmas (1 jour sur 5), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47036.62 EUR, jour -0.24 %, soit -0.1 sigmas (1 jour sur 1), mois -14.01 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47135.46 EUR, jour -0.03 %, soit -0.0 sigmas (1 jour sur 1), mois -13.83 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -46,7 +46,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN États-Unis : plus fortes hausses :
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 51.67 %, mois -14.73 %, prix 0.0091 USD, capi 2406253432.5, PER 17.3, volume x1.34 la normale
-- SS Innovations International, Inc (NASDAQ:SSII, secteur Health Technology) jour 36.36 %, mois 19.21 %, prix 1.8 USD, capi 264762974, PER None, volume x9.88 la normale
+- SS Innovations International, Inc (NASDAQ:SSII, secteur Health Technology) jour 36.36 %, mois 19.21 %, prix 1.8 USD, capi 264762974, PER None, volume x9.89 la normale
 - Hesai Group Class B (OTC:HSIGF, secteur Producer Manufacturing) jour 32.1 %, mois 32.1 %, prix 2.14 USD, capi 2612714817.24748, PER 59.4, volume xNone la normale
 - Trekor Metals Limited (AMEX:TGB, secteur Non-Energy Minerals) jour 24.18 %, mois 13.41 %, prix 7.19 USD, capi 2123987520.8172, PER 49.3, volume x8.61 la normale
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 429660496.79968, PER 0.0, volume x16.5 la normale
@@ -61,7 +61,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 345732304.77137, PER 4.0, volume x22.53 la normale
 - EverCommerce, Inc. (NASDAQ:EVCM, secteur Technology Services) jour -14.56 %, mois -12.46 %, prix 5.69 USD, capi 1169723549, PER 34.0, volume x1.94 la normale
 - Saba Capital Income & Opportunities Fund II (NYSE:SABA, secteur Miscellaneous) jour -14.03 %, mois -11.52 %, prix 6.68 USD, capi 207878580, PER 7.4, volume x1.19 la normale
-- Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -13.82 %, mois -28.02 %, prix 1.31 USD, capi 224553863, PER 6.1, volume x0.62 la normale
+- Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -13.82 %, mois -28.02 %, prix 1.31 USD, capi 224553863, PER 6.1, volume x0.63 la normale
 - JetBlue Airways Corporation (NASDAQ:JBLU, secteur Transportation) jour -13.13 %, mois -23.82 %, prix 2.91 USD, capi 1264128618, PER None, volume x2.15 la normale
 - Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour -11.72 %, mois 31.06 %, prix 3.84 USD, capi 1331212465, PER None, volume x0.49 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -11.61 %, mois -10.61 %, prix 1.18 USD, capi 349613035, PER None, volume x0.18 la normale
@@ -335,6 +335,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Smugglers Allegedly Set Data Center on Fire to Hide Nvidia AI Chip Sales to China - Yahoo
+- [Introductions en bourse] Here’s How Much Amazon’s Anthropic Stake Is Worth Now - Yahoo Finance
+- [Rachats et fusions] Proofpoint, not Netskope, is the buyer in Varonis's twelve-item 8-K - Quantisnow
+- [Petites valeurs en croissance] Clear Secure (YOU) Stock Still Looks Undervalued Despite Its 211% Run - Simply Wall St
+- [Défense, énergie, matières premières] Church & Dwight (NYSE:CHD) Slips As Defensive Consumer Stocks Give Up Ground - Kalkine Media
 - [Intelligence artificielle] Oregon chip company doubled in value during 2026, leading all regional stocks - OregonLive.com
 - [Rachats et fusions] Melar SPAC closes merger with Everli, sponsor holds 47.1% - Dealroom
 - [Défense, énergie, matières premières] Three defence stocks surge as one secures a Rs 3,400 cr 155mm shell export deal - FlipItMoney
@@ -433,8 +438,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Smugglers "paid off" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims - CBS News
 - [Rachats et fusions] US critical materials to go public on Nasdaq with $750 million SPAC deal - The News International
 - [Résultats d'entreprises] The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors - AOL.com
-- [Bourse de Paris et Europe] Bourse : pourquoi le CAC 40 affiche une progression bien inférieure à celle de ses voisins européens en 2026 - Europe 1
-- [Crypto] Bitcoin gets some year-end relief after a historically brutal 2026 - Yahoo Finance
-- [Marchés mondiaux] Major U.S. and Canadian indexes drop as bond yields jump amid oil rally; copper stocks surge - The Globe and Mail
-- [Chine et Asie] Standing firm at 30: HKSAR’s next chapter starts right now - chinadailyhk
-- [Intelligence artificielle] The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27% - 24/7 Wa
+- [Bourse de Paris et Europe] 
