@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 153.37 USD, jour 2.02 %, soit +0.5 sigmas (1 jour sur 2), mois 58.74 %
@@ -10,12 +10,12 @@ POSITIONS ET INDICES :
 - Japan 225 Index (TVC:NI225) : 61060.24 JPY, jour 0.5 %, soit +0.4 sigmas (1 jour sur 2), mois 2.99 %
 - Hang Seng Index (TVC:HSI) : 22773.48 HKD, jour 0.22 %, soit +0.2 sigmas (1 jour sur 1), mois 0.59 %
 - SSE Composite Index (SSE:000001) : 3610.9718 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 4), mois -0.91 %
-- VOLATILITY S&P 500 (TVC:VIX) : 17.75 USD, jour 5.59 %, soit +0.6 sigmas (1 jour sur 2), mois -16.94 %
-- Gold (TVC:GOLD) : 3568.527 USD, jour 1.22 %, soit +0.9 sigmas (1 jour sur 3), mois -1.63 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 88.87 USD, jour 3.88 %, soit +2.1 sigmas (1 jour sur 24), mois -2.03 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05758 USD, jour -0.21 %, soit -0.5 sigmas (1 jour sur 2), mois -2.82 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48135.11 EUR, jour 2.09 %, soit +0.8 sigmas (1 jour sur 3), mois -12.01 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.138 , jour 1.22 %, soit +1.6 sigmas (1 jour sur 8), mois 3.51 %
+- VOLATILITY S&P 500 (TVC:VIX) : 17.65 USD, jour 5.0 %, soit +0.5 sigmas (1 jour sur 2), mois -17.41 %
+- Gold (TVC:GOLD) : 3570.51 USD, jour 1.28 %, soit +1.0 sigmas (1 jour sur 3), mois -1.57 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 89 USD, jour 4.03 %, soit +2.2 sigmas (1 jour sur 28), mois -1.89 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.05769 USD, jour -0.2 %, soit -0.5 sigmas (1 jour sur 2), mois -2.81 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48137.23 EUR, jour 2.09 %, soit +0.8 sigmas (1 jour sur 3), mois -12.0 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.144 , jour 1.34 %, soit +1.7 sigmas (1 jour sur 11), mois 3.63 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
 - Anthropic Class Action Lawsuit Over Hidden Claude Desktop Device Check - ClashReport (https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXM4dXZSaGVONFRuSjY5WUdDNU1sTjc1RnNtS0FxZmtDMk03dU5PcFZIcHI0c0dsNTJKYkh0ZjB3eU9TNkJqY3RoLXVvcVlTcFFuNjdEbXA5MWtwYTJkNktDNjNLc0FfdU1ZSVI5cWJKbTZxclNRZmdMblJ4U0ZBYzFhbE5uR3E0M0ROTTJPSjM1SnZSYTZTMHdILU02QVliQkZuRXZCU3VwXzdQTFpabWhJdUJCM09IZEFpa1VQYw?oc=5)
@@ -332,6 +332,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario - Yahoo Finance
+- [Anthropic (FR)] Anthropic devrait clôturer sa première année en nette hausse après une introduction en Bourse record - TradingView
+- [Bourse de Paris et Europe] Bourse de Paris : le CAC 40 a gagné 2,80 % sur toute l'année 2026 - TradingView
 - [Anthropic (FR)] Anthropic devrait clôturer sa première année en nette hausse après une introduction en Bourse record - Boursorama
 - [Bourse de Paris et Europe] Bourse de Paris : le CAC 40 a gagné 2,80% sur toute l’année 2026 - La Provence
 - [Bourse de Paris et Europe] Une année 2026 mitigée pour le CAC 40, des risques pour 2027 - Bourse Direct
@@ -442,7 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 31, 2026 at 6am EST Crypto Prediction Market - Robinhood
 - [Bourse de Paris et Europe] Bourses européennes : Paris ouvre en baisse pour sa dernière séance de l'année, Londres stable - Bourse Direct
 - [Défense, énergie, matières premières] Indian Defence Stocks Beyond HAL and BEL: Index Gains 26% - Multibagg AI
-- [Anthropic (FR)] Le concepteur des modèles Claude, Anthropic, vole de sommet en sommet, surpassant désormais les 2.000 milliards de dollars de valorisation - Investir Les Echos
-- [Anthropic (FR)] SpaceX : l'affaire Grok-Anthropic refroidit les investisseurs - Le Revenu
-- [Bourse de Paris et Europe] L'Europe ouvre en baisse, pénalisée par le pétrole - Investir Les Echos
-- [Chine et Asie] Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags - Li
+- [Anthropic 

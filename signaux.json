@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-31T13:50:38.617718+00:00",
+ "mis_a_jour": "2026-12-31T14:00:36.087440+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -150,76 +150,76 @@
   {
    "nom": "VOLATILITY S&P 500",
    "symbole": "TVC:VIX",
-   "prix": 17.75,
+   "prix": 17.65,
    "devise": "USD",
-   "jour_pct": 5.59,
-   "mois_pct": -16.94,
+   "jour_pct": 5.0,
+   "mois_pct": -17.41,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.6,
+   "sigma": 0.54,
    "rarete_1_jour_sur": 2
   },
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3568.527,
+   "prix": 3570.51,
    "devise": "USD",
-   "jour_pct": 1.22,
-   "mois_pct": -1.63,
+   "jour_pct": 1.28,
+   "mois_pct": -1.57,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.93,
+   "sigma": 0.97,
    "rarete_1_jour_sur": 3
   },
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 88.87,
+   "prix": 89,
    "devise": "USD",
-   "jour_pct": 3.88,
-   "mois_pct": -2.03,
+   "jour_pct": 4.03,
+   "mois_pct": -1.89,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 2.11,
-   "rarete_1_jour_sur": 24
+   "sigma": 2.19,
+   "rarete_1_jour_sur": 28
   },
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.05758,
+   "prix": 1.05769,
    "devise": "USD",
-   "jour_pct": -0.21,
-   "mois_pct": -2.82,
-   "volume": 99843,
-   "volume_relatif": 0.55,
+   "jour_pct": -0.2,
+   "mois_pct": -2.81,
+   "volume": 101608,
+   "volume_relatif": 0.56,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
    "secteur": null,
-   "sigma": -0.54,
+   "sigma": -0.51,
    "rarete_1_jour_sur": 2
   },
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 48135.11,
+   "prix": 48137.23,
    "devise": "EUR",
    "jour_pct": 2.09,
-   "mois_pct": -12.01,
-   "volume": 226.79092721,
-   "volume_relatif": 1.42,
+   "mois_pct": -12.0,
+   "volume": 227.94663582,
+   "volume_relatif": 1.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -230,18 +230,18 @@
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 5.138,
+   "prix": 5.144,
    "devise": "",
-   "jour_pct": 1.22,
-   "mois_pct": 3.51,
+   "jour_pct": 1.34,
+   "mois_pct": 3.63,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 1.55,
-   "rarete_1_jour_sur": 8
+   "sigma": 1.71,
+   "rarete_1_jour_sur": 11
   }
  ],
  "mouvements": {
@@ -3657,6 +3657,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeHlCakJINUNxYzZISUxVM2Z6R19oVDJhcVhBenBHbWRWeUdIZi1selh1cGJVMHVPQWZjY05yTC1jeTR2RHVlXzBGcFFIaTZuVEJIUVpUR0lRVHZWTGQxV1RzckRvMVFBVDE0ejRFb1k0Z0E3MUw0WDhXVFU3Y1AzR2lLazhVWDBibGpuSlZyWmtvZ1pDTHkyRlNsYjJoTUQyRlEwcg?oc=5",
+   "date": "Wed, 30 Dec 2026 20:20:02 GMT",
+   "vu_le": "2026-12-31T14:00:36.087440+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic devrait clôturer sa première année en nette hausse après une introduction en Bourse record - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ESDRPa1piTjQ5VXVycXB0MnlGdlhIOUQzLTlaenJZTW54UnQwOUdvX0R1RUdxVlcwa0pqLXdxWTE5ZmwzcWVxdEo0cG9lcGllTE85SkRIX0tTX256YU1ybnIxbm9kVTQ2MTdVMHBJTjRsdHZ5QUFV?oc=5",
+   "date": "Thu, 31 Dec 2026 13:35:00 GMT",
+   "vu_le": "2026-12-31T14:00:36.087440+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourse de Paris : le CAC 40 a gagné 2,80 % sur toute l'année 2026 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2bW52M3dFclpzSU1NMVlyN3JEVE5PRzlGV0xQazJjUm9JTGV1U0l0dXJhYkFiU2oyR1ZEanNfMFR1YTdZTFREb2ZhMUlsa2VPQ2lEQ1NxZEJhaDRMTDRVWTZR?oc=5",
+   "date": "Thu, 31 Dec 2026 13:16:33 GMT",
+   "vu_le": "2026-12-31T14:00:36.087440+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic devrait clôturer sa première année en nette hausse après une introduction en Bourse record - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOR0RRS0lDR3RjRWpWbUZ4QjhrS3dEYjlSR0E5V081b2JlY1lVcmJJcWQ4djRBdl9lQW51dEF2RVQxNGZQLTQtN1RoWUF5NWJONTNmOTh0WkZDZW54VlA4OXpmWTUxeVZ0WXBqNWU5ZHQ5czZrb2NWcnJOaGpMcUhPekJ3alRUNHlvWmpOQ2JKbjZ4RC1sZUZQWjdYeEpTRmg5SUNKSU5vMzVJbFR2ZmRjM2lUb1FYc2JiY3FvWi1tT3l5ZlMxREFTNXVueDFNZW9mWmFkMW9kWGNuc0k5SnAtTDAtS3U0UEFUSEU1VlM1U2lGUkZQaGpMWjBKNVl2dWdNcTVUMFhzRWdzd9IBjwJBVV95cUxObWIxWFVRc3RJclZzVERJTjV4emd6Z2F5RFNtOWd2emlLUjFoZWx5VUFtbE8tbDlobW5ncnJFQUlxTjdENnFtMmJtdkUyamROYk1RdjBvdTFmZG5mcGRjOWNqalhNeU96Vi1uRy1XQ0V5bFF4Ukgzbm5rMnVURHpkNGt2YmNRMVlYajJpWnBtRTRqYUh5ajVlZnBjSU80U3FXRFJmRDlDRGMxVVJfLXVLbzFaZXJxNnBfeDJlNnlFc0hPdjFPcnN6SVpoU0k3WlJ5Zl9ZNmJQTlNzQ0N2ZWFlR3lwX2VVNm50VHYwWS1jUlBUaHZmb0VmR29ka0JoM1BuWGlFNVluQmExS2xpMHk0?oc=5",
@@ -6436,27 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcTltdng3ZWlpLTZjbFUwWS13Zk1GQlBRY2p4TGg3RXkzVkdQcy03WV9mWnJrNG9VMjJFek83Z2RXOERXdF9XTkpNbTMzX1FIdlFhVllvQmRpSVhRbEhGSWpmekxqS3ZycnB2SW1tc1UwT191X1JpYmp1X1FRTFpvTW03MklrUEFIYXFaMklnSkJtNnIzLXFwYVl4MjVtYzliLTVaeHdOZm1VLXEyR3BYSTgyN214Q2c3dmoxajFLUVNDajhYakF6anFENXJtQUs3bVM3c2VRZGdzdWt6V2xMVVJfck5CR1lXbGxPYQ?oc=5",
    "date": "Wed, 30 Dec 2026 19:03:04 GMT",
    "vu_le": "2026-12-30T23:00:40.428158+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le compte rendu de la réunion de décembre de la Fed fait apparaître un fort penchant en faveur de nouvelles hausses de taux, ainsi qu'une inquiétude accrue face à l'inflation - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQX0V2NFZqdzF1aktxWHpPR1EyQnlybUlvM2JyeGhid19XQlVPa3g0Qm1aU0xETFhPa21tTUlhMWpxMzhBaVN0ZFRWTGVPQWVjeHB6ZlhuMjBmUGN4YkJkdDQ2MDNMZDVydHNBUGk1NVI0elBGTjI4aDdOWVVoODlMZEl4OWsteml0RWRLN0pUaHBCa0lFcUJfVFBGTUEtd1ZOYmljTk5vY21QTmVZRVN6a3p4N1FSd2hKNUdKWHFGcW12RXNHNi10VUl2ZnNWSF9PVlJvQ19Zb2NUaU1rMjN3VzQ3SmRiN2FzYngxV2JvNzI1aGs?oc=5",
-   "date": "Wed, 30 Dec 2026 19:02:30 GMT",
-   "vu_le": "2026-12-30T23:00:40.428158+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar proche d'un pic de 22 mois alors que les investisseurs guettent le compte rendu de la Fed sur la trajectoire des taux pour 2027 - CEO Economy",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTXFaN215VmFRNmxKbEg1TGhpanA2Wmx3b3NtWlNyUXRqd3lIalRXeEswRWZHWDAzcXdpc1R5cnJub1lrVV9tdU1rTkRFMWN5cEdOWmliOGxkd2dIdnJBTlFHSTg0ZDhHOUhPS0o1MXFNTmdkVTNLb1FEdmtQQVlJWmUzZ2FTUjRVSkJJV0ZJZUZHYXd0ekwtbm5SSFZLOHVmMHpuNkFtQQ?oc=5",
-   "date": "Wed, 30 Dec 2026 14:26:04 GMT",
-   "vu_le": "2026-12-30T22:50:41.172101+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Surf Air Mobility Agrees to Acquire Tuvoli for $30.6M - kalkine.com",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcjNiSE1jalROaHpYdzFsdjVBYklWdjNabEVoSDZoR1FieTU3WDA2OGl6QnM1MmxjQVEwSFc4UmRYaFdrc3lQZzRnYVNoYmU0dTJObWUwRmVIeldBT2xQbFpna0sxLU1tTC1oUTlXWm9QcjJTRDlYNzRhQUg0WHFEZjlkdkZUelJRa2ZOMURGdlZweDR0?oc=5",
-   "date": "Wed, 30 Dec 2026 22:23:05 GMT",
-   "vu_le": "2026-12-30T22:40:40.933136+00:00"
   }
  ],
  "erreurs": [],
