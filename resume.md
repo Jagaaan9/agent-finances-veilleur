@@ -10,12 +10,12 @@ POSITIONS ET INDICES :
 - Japan 225 Index (TVC:NI225) : 61060.24 JPY, jour 0.5 %, soit +0.4 sigmas (1 jour sur 2), mois 2.99 %
 - Hang Seng Index (TVC:HSI) : 22773.48 HKD, jour 0.22 %, soit +0.2 sigmas (1 jour sur 1), mois 0.59 %
 - SSE Composite Index (SSE:000001) : 3610.9718 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 4), mois -0.91 %
-- VOLATILITY S&P 500 (TVC:VIX) : 17.57 USD, jour 4.52 %, soit +0.5 sigmas (1 jour sur 2), mois -17.78 %
-- Gold (TVC:GOLD) : 3583.531 USD, jour 1.65 %, soit +1.2 sigmas (1 jour sur 5), mois -1.21 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 89.19 USD, jour 4.25 %, soit +2.3 sigmas (1 jour sur 34), mois -1.68 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05868 USD, jour -0.1 %, soit -0.3 sigmas (1 jour sur 1), mois -2.72 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48133 EUR, jour 2.08 %, soit +0.8 sigmas (1 jour sur 3), mois -12.01 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.15 , jour 1.46 %, soit +1.9 sigmas (1 jour sur 16), mois 3.75 %
+- VOLATILITY S&P 500 (TVC:VIX) : 17.51 USD, jour 4.16 %, soit +0.5 sigmas (1 jour sur 2), mois -18.06 %
+- Gold (TVC:GOLD) : 3589.135 USD, jour 1.81 %, soit +1.4 sigmas (1 jour sur 6), mois -1.06 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 89.22 USD, jour 4.29 %, soit +2.3 sigmas (1 jour sur 35), mois -1.64 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.05758 USD, jour -0.21 %, soit -0.5 sigmas (1 jour sur 2), mois -2.82 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48103.38 EUR, jour 2.02 %, soit +0.7 sigmas (1 jour sur 2), mois -12.06 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.158 , jour 1.62 %, soit +2.1 sigmas (1 jour sur 24), mois 3.91 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
 - Anthropic Class Action Lawsuit Over Hidden Claude Desktop Device Check - ClashReport (https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXM4dXZSaGVONFRuSjY5WUdDNU1sTjc1RnNtS0FxZmtDMk03dU5PcFZIcHI0c0dsNTJKYkh0ZjB3eU9TNkJqY3RoLXVvcVlTcFFuNjdEbXA5MWtwYTJkNktDNjNLc0FfdU1ZSVI5cWJKbTZxclNRZmdMblJ4U0ZBYzFhbE5uR3E0M0ROTTJPSjM1SnZSYTZTMHdILU02QVliQkZuRXZCU3VwXzdQTFpabWhJdUJCM09IZEFpa1VQYw?oc=5)
@@ -66,7 +66,6 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Q32 Bio Inc (NASDAQ:QTTB, secteur Health Technology) jour -12.9 %, mois -11.9 %, prix 8.81 USD, capi 263629426.00000003, PER 2.6, volume x1.45 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9398038288.844389, PER 22.7, volume x885.43 la normale
 - Iris Acquisition Corp. II Class A (NYSE:IRAB, secteur Finance) jour 0.19 %, mois 1.1 %, prix 10.12 USD, capi 231795228, PER 246.8, volume x200.0 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 338518576.8874, PER None, volume x151.18 la normale
 - CanSino Biologics, Inc. Class H (OTC:CASBF, secteur Health Technology) jour -10.82 %, mois -22.9 %, prix 2.39 USD, capi 1262959170.2016299, PER 133.9, volume x147.8 la normale
@@ -76,6 +75,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 279816250, PER None, volume x47.71 la normale
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 252749991, PER 103.8, volume x45.68 la normale
 - Churchill Capital Corp. XIII Class A (NASDAQ:XIII, secteur Finance) jour 0.48 %, mois 1.65 %, prix 10.45 USD, capi 376200000, PER None, volume x41.14 la normale
+- AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 730973010.8083, PER 8.5, volume x32.19 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 8.33 %, mois -57.24 %, prix 3.25 EUR, capi 331085014, PER None, volume x0.57 la normale
@@ -332,6 +332,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] 'I Cut Them Off,' Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here's What It Means for a 62-Year-Old With $150,000 in Anthropic - 24/7 Wall St.
+- [Bourse de Paris et Europe] Bourses européennes : Paris ouvre en baisse pour sa dernière séance de l'année, Londres stable - Bourse Direct
+- [Petites valeurs en croissance] Earnings Outlook Improves Might Change The Case For Investing In Cheniere Energy Stock - Simply Wall St
+- [Défense, énergie, matières premières] Buy 5 Aerospace Giant Stocks to Enhance Your Portfolio Returns in 2027 - Yahoo Finance UK
+- [Crypto] Bitcoin Briefly Tops $51,000 as Short Sellers Get Squeezed, Zcash and Dash Rally - Yahoo Finance
+- [Crypto] Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act? - Decrypt
+- [Crypto] Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $150K. - The Motley Fool
 - [Anthropic] Anthropic faces a proposed class action over Claude Desktop's hidden 'Umber Finch' device scans - TweakTown
 - [Anthropic] Could Anthropic Stock Hit $1,000? Dan Ives Didn’t Say No - The Globe and Mail
 - [Anthropic (FR)] S&P 500 - Les actions à suivre jeudi: Anthropic, Freeport-McMoRan, Southern Copper, Strategy - ABC Bourse
@@ -437,11 +444,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027 - The Globe and Mail
 - [Introductions en bourse] 2026's Mega IPOs - SpaceX & Anthropic: The Better Pick for 2027? - TradingView
 - [Rachats et fusions] OppFi Bank Charter Bid Collapses as BNCCORP Deal Is Terminated - FinanceX Magazine
-- [Anthropic (FR)] Wall Street termine en baisse, l'incertitude sur l'IA s'accentue - Investir Les Echos
-- [Intelligence artificielle] Korea Approves Frontier AI Plan: Winner Will Borrow 2,000 Nvidia GPUs Toward 10,000-Chip Goal - Tech Times
-- [Intelligence artificielle] US stock market: AMD vs Nvidia - which AI chip stock is a better buy in 2027; comparison, analysis by experts - Livemint
-- [Rachats et fusions] Blueport shareholders approve $1.2B SingAuto merger - grafa.com
-- [Pays émergents] How India’s top fund managers are positioned going into 2027 - CNBC TV18
-- [Marchés mondiaux] Money Matters: Santa has skipped Wall Street for three years. Will Asia’s God of Wealth still hand out red packets? - 联合早报
-- [Petites valeurs en croissance] Xtend AI Robotics (XTND) Stock Still Looks Undervalued Despite Its 71% Slump - Simply Wall St
-- [Petites valeurs en croissance] 3 Copper Stocks to Watch as Higher Commodity Prices Test Mining Mar
+- [Anthropic (FR)] Wall Street termine en bai

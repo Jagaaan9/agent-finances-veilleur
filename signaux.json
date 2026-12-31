@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-31T14:10:40.691118+00:00",
+ "mis_a_jour": "2026-12-31T14:20:38.567787+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -150,98 +150,98 @@
   {
    "nom": "VOLATILITY S&P 500",
    "symbole": "TVC:VIX",
-   "prix": 17.57,
+   "prix": 17.51,
    "devise": "USD",
-   "jour_pct": 4.52,
-   "mois_pct": -17.78,
+   "jour_pct": 4.16,
+   "mois_pct": -18.06,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.49,
+   "sigma": 0.45,
    "rarete_1_jour_sur": 2
   },
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3583.531,
+   "prix": 3589.135,
    "devise": "USD",
-   "jour_pct": 1.65,
-   "mois_pct": -1.21,
+   "jour_pct": 1.81,
+   "mois_pct": -1.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 1.25,
-   "rarete_1_jour_sur": 5
+   "sigma": 1.37,
+   "rarete_1_jour_sur": 6
   },
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 89.19,
+   "prix": 89.22,
    "devise": "USD",
-   "jour_pct": 4.25,
-   "mois_pct": -1.68,
+   "jour_pct": 4.29,
+   "mois_pct": -1.64,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 2.31,
-   "rarete_1_jour_sur": 34
+   "sigma": 2.33,
+   "rarete_1_jour_sur": 35
   },
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.05868,
+   "prix": 1.05758,
    "devise": "USD",
-   "jour_pct": -0.1,
-   "mois_pct": -2.72,
-   "volume": 104371,
-   "volume_relatif": 0.57,
+   "jour_pct": -0.21,
+   "mois_pct": -2.82,
+   "volume": 106323,
+   "volume_relatif": 0.59,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
    "secteur": null,
-   "sigma": -0.26,
-   "rarete_1_jour_sur": 1
+   "sigma": -0.54,
+   "rarete_1_jour_sur": 2
   },
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 48133,
+   "prix": 48103.38,
    "devise": "EUR",
-   "jour_pct": 2.08,
-   "mois_pct": -12.01,
-   "volume": 232.9740117,
-   "volume_relatif": 1.46,
+   "jour_pct": 2.02,
+   "mois_pct": -12.06,
+   "volume": 234.497082,
+   "volume_relatif": 1.47,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.75,
-   "rarete_1_jour_sur": 3
+   "sigma": 0.73,
+   "rarete_1_jour_sur": 2
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 5.15,
+   "prix": 5.158,
    "devise": "",
-   "jour_pct": 1.46,
-   "mois_pct": 3.75,
+   "jour_pct": 1.62,
+   "mois_pct": 3.91,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 1.86,
-   "rarete_1_jour_sur": 16
+   "sigma": 2.06,
+   "rarete_1_jour_sur": 24
   }
  ],
  "mouvements": {
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9398038288.844389,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NYSE:IRAB",
     "nom": "Iris Acquisition Corp. II Class A",
     "prix": 10.12,
@@ -669,6 +655,20 @@
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "OTC:AEPLF",
+    "nom": "AEP Plantations Plc",
+    "prix": 1.9638,
+    "devise": "USD",
+    "jour_pct": 1.75,
+    "mois_pct": 1.75,
+    "volume": 120000,
+    "volume_relatif": 32.19,
+    "capitalisation": 730973010.8083,
+    "per": 8.5,
+    "bourse": "OTC",
+    "secteur": "Process Industries"
    }
   ],
   "France : plus fortes hausses": [
@@ -3658,6 +3658,55 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "'I Cut Them Off,' Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here's What It Means for a 62-Year-Old With $150,000 in Anthropic - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdlFydXNoTV9UbkJ5U1kzNS1uSU1wcFRkU0RlTFdDXzNlWHJLc2hTS2VfWXh6MTZIQkVVYzZob0h6RDJnYUw4R1NlbS1hN1pZMHhJb0hGYkYwR3VHNDZvRm9OX2xSZkhxNVV5VVNZdXk2bjRRLV9Ta1lqR2VNYWFrNW8ycW1BZXY2dmtEcmVGdkJWTnZNVUZPbTdFaGg4bTYwbVAxZ3gzN1U5YkxXMDFSQnNtSFI2QTdycV9QNW1CalM4MGxqeUlpV2x1eURDV2VXdjdYQTBtcjZQM3hIZzA2aXBVNmpwSnE5aVhObG9xYmY5Ql9mdFpHNjVfSjN5RjN4UXc?oc=5",
+   "date": "Thu, 31 Dec 2026 14:11:00 GMT",
+   "vu_le": "2026-12-31T14:20:38.567787+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourses européennes : Paris ouvre en baisse pour sa dernière séance de l'année, Londres stable - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNUxkdFR4YXgyakNkWG1lR2ROd3dKUUYtZmVHNktDNmhqU3YxZ01STXFITHRuQmx4cDZadjV3RUNIS2I3czZvVHpjTi0xc2xqbGNSa3B2bE5IdGlhblZpcy1pcjQxV0lhajlJM2loYngtYU5HWnRQWTlyZzBHemRQbUl5dHlPLVNUM0tvcFpGem1rbHowZHVCdkdCbjlFRkEzUHpwa0FPM0xaWDkwNUVTYjg2TFJBZEZwNzkzR3gyUlZIdldqckI5YU84VzZtN3BnbkJmM0Q3d2FaN056NmIydE5fVFN1UzdPbkRsdzc2M2VsVXNKZWdhV0xQOVFTb1B3d1AzR0tiVDVHQmZNaEdTYnJPR2tGQVdNTW5ndnBCWTRHSXM?oc=5",
+   "date": "Thu, 31 Dec 2026 13:47:00 GMT",
+   "vu_le": "2026-12-31T14:20:38.567787+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Earnings Outlook Improves Might Change The Case For Investing In Cheniere Energy Stock - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObGFFcWcxMUhuVTZLWWhtSzluZTRQQlhkUDczOFhydGFXdGNIMWxMeDhKRWtWODFnMUdmdS02cHZaa0dieWNCLUlVb2l5MEFyYkMyUzJNMV96WlhrSmU4Snp3a0J0RWVvY0dheWFiZ0JSbi1WOFE2WGlfbUJWM1BfaF9wazRocmVnR2hHWVg3U3dIb2lFNlFxNDU1Q3lqaTl4YWMwUmJnbWR6OVdDUmYwQ0VpdGwwd2RkMmlIWll0ZVlYWWVJSjViWFdWcw?oc=5",
+   "date": "Thu, 31 Dec 2026 14:10:48 GMT",
+   "vu_le": "2026-12-31T14:20:38.567787+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Buy 5 Aerospace Giant Stocks to Enhance Your Portfolio Returns in 2027 - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdkF5Qy1iSm4xVnkzNERuRGJURTJiWnpfSWY3SGdGaU9UeVVlV3BXQ1N4ZGozbHpmRGNxbldCTXBFV2lxYkh3QUtWTVdiVGh6a3E3anBBNWNRZWtFdkJJUXJ6QVR6NGE2RFRhNURrZXBiNmdwYWsyeUdtTVMydU5vQVJ1UQ?oc=5",
+   "date": "Thu, 31 Dec 2026 12:09:00 GMT",
+   "vu_le": "2026-12-31T14:20:38.567787+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Briefly Tops $51,000 as Short Sellers Get Squeezed, Zcash and Dash Rally - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ3VDRmxiTGpkSmZQVjlhU1E5T1J4T2hrZGZna080bV83bEhjT2FfZEtsRDNlMEVpYmV6SU5xWHhHQXo5VGhmWENKWWRVYWI5cnFsRnFQWjJLcHhIU2sxMC1vVHRqT0d4TmQ4WW1FcGpjOHRiQk45YlRQM0xvSWFPTFNDSld4ZWhjdjRRbnprT3NSNk9uNkxn?oc=5",
+   "date": "Thu, 31 Dec 2026 13:43:00 GMT",
+   "vu_le": "2026-12-31T14:20:38.567787+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act? - Decrypt",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2V0WmhPWWM2TzluNDJvVW1Ia0dMVjYxaVhlR2RPYXRiVGVVWVp1aDdDc3FvWnFidS1xOTYzWHpmNXk1RVJaUlRudHJKUlZFNHhzV0JjYWFuNWZfMm1tbUZsMjFxdTdYMTktQ1VuRl9BX3IxTlRSNnlmYUhIVTZZZVBuMEJ1a2NvcjBnTWJpaw?oc=5",
+   "date": "Thu, 31 Dec 2026 14:01:02 GMT",
+   "vu_le": "2026-12-31T14:20:38.567787+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $150K. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeWZFN2ZpMXdMQWVmNUNYdk5SUUxER1IzQUxFc3c3N2p6bTRMckRrenNXUnZuZHZ4NjhVczg4a25WeHduUFAtajI3MFVNdXJuWUVPZXF4Sk1QOU1vYUs0OV96VnZXX0RISmdDaDVQQnFrckhhRkdhSEoxTGx0ZTFPaHE3bFp2SXFFcGwwT3VBQU5IeS04OHRydm0tQUg3a2ZVLV9tOE5EX2dWdnhteGU2alZtZ2IwU3h1NmY0R0JsVDRCWEF0czBiNVl1SU5Gd2M?oc=5",
+   "date": "Thu, 31 Dec 2026 14:15:02 GMT",
+   "vu_le": "2026-12-31T14:20:38.567787+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic faces a proposed class action over Claude Desktop's hidden 'Umber Finch' device scans - TweakTown",
    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNenAtVHZBQWs1VkVHc2pnRFhsU1dkbUlFcDU0V3hYU214dmNrTmZxNDBObG8welIxOXMyNGd0bmNTa3FJLUpDMGd3UmVPdWtSSHc2M1FrYWlWT19xLTNyaGtpX3dwM1BFMFNrN0JNREtZN1pWd2ZvaVpGODFfWERmU2YwenJsSVNCQ2tlMXR3ci1WVld3VXlydjl0LUFfclg0bDFudkpXZGQwQXVyaUpid3lCZ1NGR2IwUUFRck9GMWJUdVg1QkxYdzg2dTdOUFdUUFJ3d2xaLUI?oc=5",
    "date": "Thu, 31 Dec 2026 13:57:03 GMT",
@@ -6408,55 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa2ctUzhBZHBQSFJQRk9Idk1GYV91S25mQ3VIQXpJa2ZlUFVoZWdEZ3FJZHQzVkV1WHU1UUdBUmxXRzIzMFBabEVtNFdIRktjM19TRFE1MjUyU3dfUC01VG9vMHFHTDRqNFVSOTF4UjYwb2xRelpzMWY4Vk5ud1RvZGtjckNVazMtMTNDNHZDdFRfUTA?oc=5",
    "date": "Wed, 30 Dec 2026 21:15:52 GMT",
    "vu_le": "2026-12-30T23:30:39.546188+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "OpenAI IPO, the Decisive Test for SoftBank Group's Fate, Set for February 2027 as Revenue Target Faces $44 Billion Shortfall - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54d1Z6WUdiUFlaaU9zZkZ0aC1TaVFsbmstZ2RCVEk5aDlxbzRCTXVuWjNMdkZIUXB2MVBYdjd5VmUzbkczUzVqNFlmMTVhTU5XemdOazFWS3R2cGdzR2szVlBvQWJUdFhXazRGZ3JNVkE1NHlKSFE?oc=5",
-   "date": "Wed, 30 Dec 2026 00:05:00 GMT",
-   "vu_le": "2026-12-30T23:30:39.546188+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "OppFi and BNCCORP End Proposed Bank Deal With Cash Settlement - Securities.io",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3E1d2QwNWVXalpWRWQwMERCNHhHOGtLTWE2TGZYanNVdXgwWHU3d1QtaXhzaW1MX3VDdmlXUUFoRlFaODd3c2R0T3FSRndKSHFWLUpQMHpkeXlkLTFzZ1d0aXRrb3NwTmJJbHM5MkNRVUZTWmtDV0YzblI1aE54MnZJN2Fwdk1OR1lGS2tnZEZQdw?oc=5",
-   "date": "Wed, 30 Dec 2026 23:24:05 GMT",
-   "vu_le": "2026-12-30T23:30:39.546188+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Lowe's (LOW) Stock Could Be Cheap Based On Future Cash Flow - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc1dINFFQTHhVR21KdEZMM1l2OUlHUE9QS1VkSjdRNUVTZnhfRjJ0VjdYaUpka3hQTjFuR3BtTElEUkhyYmZjVjBTQmhBQUdCTnVyRkxyQm1KT090YzZzMzlMTVlVb1c4dTlxMTVhVUZRZkFseE45c3NJYlJMVE5EcVkwZjUzNnF1UUlpbDl1dEcwNDdiV0x5c2JFQkZESVROS1ZwSkJBTGRLYkJ6UjBVRkRyems0enoybHRBWDdRTmhTOEnSAcgBQVVfeXFMT0dma1ZkcXNhaXRtWkUwTkRndjFHVVZhR1c0RmlpZ3puZzd0WkU2R1Q5R1F5R1lCLTJWREJCY1lXODYyaWpWR08wV1dkampRVHNKeFVwaENyMmtiS2lVWF9pNnhuSnVZRHNLWFd2bXp0TTN0TmcySkhFeV9zalZ2b3E3bDV2Q3Fma3dQRkNyUEtybGZES1ZPNUthWFVJcXJxNFlXWEtYWVQ2SG55RkNjcHBiUzl2YlQtLWhIb2R3d09Pb0tIX3lzTkc?oc=5",
-   "date": "Wed, 30 Dec 2026 23:16:31 GMT",
-   "vu_le": "2026-12-30T23:30:39.546188+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "How Will the Next Decade of Halvings Affect Bitcoin and Litecoin’s Supply? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeXR5RVBHUVdYcnZJYWZaVmhDRlJYblh6NWRGYjZXb21yOEp4dGJna1hxSmp2UThmcnNJS1YxRmRPRzQ2SkE5U2RPdDlqYy1KVWhQVlpDUlJpV0h5WE9JbGxJSndRcmlQNEMyUDJrdjMtOFhfREhoY2FRZ0R0X2c4LTM3UHl2Z3FtTkduNENyUjRPWVljOEJMczk0Rlgxc3FTamc?oc=5",
-   "date": "Wed, 30 Dec 2026 23:06:48 GMT",
-   "vu_le": "2026-12-30T23:30:39.546188+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "AsiaStrategy Opens Door to Merger With Bitcoin Lender SALT - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOem9UR3k5aFAtY05XTmV0SC1ibzBMNndBUjJ1ZHpGZ0FrSFp2NlVvemsxaHF1RndyaDBKbVl1blBpN2xUZ0g1dE1FcWkwbllYX2JGZmhHcmJ5SzhzbzRaN3p6Ql95YzJOczdGTW56X1h0OTIwQjNmTnpEOUo3Rkd1dklQaG5PY3pvSFEzQldZeWJ1a3k2dFkwZTZHamt3ZDkydjBIZTRB?oc=5",
-   "date": "Wed, 30 Dec 2026 23:07:00 GMT",
-   "vu_le": "2026-12-30T23:30:39.546188+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "BNCCORP, INC. (BNCC) and OppFi Terminate Acquisition; BNCCORP Receives $1.5M - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNWprejhpWWZySnJtZ1JxX1BzLVFHNWZHRy1CcFFNdDlJVEhlbkprN3FDdWNvRVh4amJGUl9ZZ1N4R1NCNWN1QkdzQjVrMk1tdWZMX3ZGdmNyS2JKMjBrc3hoMm1xaU0xMmJ2UjNKZ0hFcVFtRTN3dWJPZElmUjdOUVplUUFNOXdnSk5IaHRpVkkzdnBaWFJhQzZoTGZ5Vmt4WWJaMlMzZ2xZRUVmYzZPalhqY2ZEc0o0czZDNGNUQVhaTmE4ZG9DNVhxOGU?oc=5",
-   "date": "Wed, 30 Dec 2026 23:01:00 GMT",
-   "vu_le": "2026-12-30T23:20:52.930159+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Hackers Steal $36 Million From Bittensor as 2026 Crypto Losses Hit Record - PYMNTS.com",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORXlVdWhwdFNlMDB2MWJSOHdDZk84bDRXbG5yZTRUT19sRGViakdGZnc4ZzhzWXVaWVFXUWktQkRtME5TQTBNRHlaRzR0Sk9oNTRUcHVuVXVOZXFGMDRSNFNDTl9qUk5mOTZNd2dsR25VcXQ2OEltbmJiOFRZVHNKU0pVMTE3SHhBdWRzMnBvMXpkQ21qMTVRMk1aM3JKQUx1QkNLOEZ6X1k5ZEJ6eHEtajMzTnRPSVk?oc=5",
-   "date": "Wed, 30 Dec 2026 18:09:52 GMT",
-   "vu_le": "2026-12-30T23:20:52.930159+00:00"
   }
  ],
  "erreurs": [],
