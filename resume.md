@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.1 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.9 sigmas (1 jour sur 86), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.3 sigmas (1 jour sur 5), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46741.01 EUR, jour -0.87 %, soit -0.3 sigmas (1 jour sur 1), mois -14.55 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46892.85 EUR, jour -0.55 %, soit -0.2 sigmas (1 jour sur 1), mois -14.28 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -46,7 +46,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN États-Unis : plus fortes hausses :
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 51.67 %, mois -14.73 %, prix 0.0091 USD, capi 2406253432.5, PER 17.3, volume x1.34 la normale
-- SS Innovations International, Inc (NASDAQ:SSII, secteur Health Technology) jour 36.36 %, mois 19.21 %, prix 1.8 USD, capi 264762974, PER None, volume x10.46 la normale
+- SS Innovations International, Inc (NASDAQ:SSII, secteur Health Technology) jour 36.36 %, mois 19.21 %, prix 1.8 USD, capi 264762974, PER None, volume x10.48 la normale
 - Hesai Group Class B (OTC:HSIGF, secteur Producer Manufacturing) jour 32.1 %, mois 32.1 %, prix 2.14 USD, capi 2612714817.24748, PER 59.4, volume xNone la normale
 - Trekor Metals Limited (AMEX:TGB, secteur Non-Energy Minerals) jour 24.18 %, mois 13.41 %, prix 7.19 USD, capi 2123987520.8172, PER 49.3, volume x8.89 la normale
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 429660496.79968, PER 0.0, volume x16.5 la normale
@@ -199,8 +199,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 3497247544, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1194832133, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1225593004, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3730469225, PER 14.0, volume x18.84 la normale
@@ -290,7 +290,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 3.5 %, mois 261.11 %, prix 19.79 USD, capi 467457869, PER 115.0, volume x3.38 la normale
 - Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour -5.06 %, mois 125.99 %, prix 6 USD, capi 286160459, PER None, volume x0.67 la normale
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour -0.05 %, mois 75.03 %, prix 253.42 USD, capi 13488870423, PER 106.3, volume x0.45 la normale
-- Rubrik, Inc. Class A (NYSE:RBRK, secteur Technology Services) jour 2.03 %, mois 70.06 %, prix 167.97 USD, capi 34440633083, PER None, volume x1.86 la normale
+- Rubrik, Inc. Class A (NYSE:RBRK, secteur Technology Services) jour 2.03 %, mois 70.06 %, prix 167.97 USD, capi 34440633083, PER None, volume x1.87 la normale
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 5.04 %, mois 68.92 %, prix 13.97 USD, capi 3219795374, PER None, volume x0.68 la normale
 - Dave & Buster's Entertainment, Inc. (NASDAQ:PLAY, secteur Consumer Services) jour 4.4 %, mois 68.58 %, prix 11.16 USD, capi 372878860, PER None, volume x0.9 la normale
 - Suja Life, Inc. Class A (NASDAQ:SUJA, secteur Consumer Non-Durables) jour -4.07 %, mois 65.53 %, prix 7.78 USD, capi 313248835, PER None, volume x0.86 la normale
@@ -335,6 +335,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Dario Amodei, patron d’Anthropic, mise sur la sécurité : sa prochaine IA est déjà retardée - Martin Cid Magazine
+- [Bourse de Paris et Europe] Les valeurs à suivre à Paris et en Europe (actualisé) - Boursorama
+- [Chine et Asie] China Down, FXI Net Position Down Sharply - S3 Partners
 - [Intelligence artificielle] The Case for Selling American AI Chips to China (opinion) - Yahoo
 - [Crypto] Bitcoin Has Erased 6 Years of Price Gains: What's Holding It Back? - Yahoo Finance
 - [Chine et Asie] Zhitong HK Stock Short Interest Statistics | December 31 - Moomoo
@@ -437,6 +440,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Crypto Hack Losses Tripled to Record $10 Billion in 2026 - PYMNTS.com
 - [Intelligence artificielle] EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says - Yahoo Finance
 - [Petites valeurs en croissance] Celebrating 40 years of innovation in equity style: How Russell set the standard for measuring growth and value - LSEG
-- [Petites valeurs en croissance] Value Crushed Growth in 2026. History Says Don’t Count on an Automatic Snapback - RealMoney Pro
-- [Petites valeurs en croissance] The Unlikely Driver of Value Stocks' Dramatic Outperformance This Year - Moomoo
-- [Petites valeurs en croissance] Buy These Goldman Sachs Mutual Funds for Solid Return
+- [Petites valeurs en croissa
