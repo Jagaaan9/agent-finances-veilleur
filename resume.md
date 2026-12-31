@@ -10,12 +10,12 @@ POSITIONS ET INDICES :
 - Japan 225 Index (TVC:NI225) : 61060.24 JPY, jour 0.5 %, soit +0.4 sigmas (1 jour sur 2), mois 2.99 %
 - Hang Seng Index (TVC:HSI) : 22773.48 HKD, jour 0.22 %, soit +0.2 sigmas (1 jour sur 1), mois 0.59 %
 - SSE Composite Index (SSE:000001) : 3610.9718 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 4), mois -0.91 %
-- VOLATILITY S&P 500 (TVC:VIX) : 17.65 USD, jour 5.0 %, soit +0.5 sigmas (1 jour sur 2), mois -17.41 %
-- Gold (TVC:GOLD) : 3570.51 USD, jour 1.28 %, soit +1.0 sigmas (1 jour sur 3), mois -1.57 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 89 USD, jour 4.03 %, soit +2.2 sigmas (1 jour sur 28), mois -1.89 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05769 USD, jour -0.2 %, soit -0.5 sigmas (1 jour sur 2), mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48137.23 EUR, jour 2.09 %, soit +0.8 sigmas (1 jour sur 3), mois -12.0 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.144 , jour 1.34 %, soit +1.7 sigmas (1 jour sur 11), mois 3.63 %
+- VOLATILITY S&P 500 (TVC:VIX) : 17.57 USD, jour 4.52 %, soit +0.5 sigmas (1 jour sur 2), mois -17.78 %
+- Gold (TVC:GOLD) : 3583.531 USD, jour 1.65 %, soit +1.2 sigmas (1 jour sur 5), mois -1.21 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 89.19 USD, jour 4.25 %, soit +2.3 sigmas (1 jour sur 34), mois -1.68 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.05868 USD, jour -0.1 %, soit -0.3 sigmas (1 jour sur 1), mois -2.72 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48133 EUR, jour 2.08 %, soit +0.8 sigmas (1 jour sur 3), mois -12.01 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.15 , jour 1.46 %, soit +1.9 sigmas (1 jour sur 16), mois 3.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
 - Anthropic Class Action Lawsuit Over Hidden Claude Desktop Device Check - ClashReport (https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXM4dXZSaGVONFRuSjY5WUdDNU1sTjc1RnNtS0FxZmtDMk03dU5PcFZIcHI0c0dsNTJKYkh0ZjB3eU9TNkJqY3RoLXVvcVlTcFFuNjdEbXA5MWtwYTJkNktDNjNLc0FfdU1ZSVI5cWJKbTZxclNRZmdMblJ4U0ZBYzFhbE5uR3E0M0ROTTJPSjM1SnZSYTZTMHdILU02QVliQkZuRXZCU3VwXzdQTFpabWhJdUJCM09IZEFpa1VQYw?oc=5)
@@ -47,11 +47,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 429660496.79968, PER 0.0, volume x16.5 la normale
 - Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 18.21 %, mois 42.62 %, prix 4.35 USD, capi 1331212465, PER None, volume x1.01 la normale
 - Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 17.89 %, mois 47.79 %, prix 22.73 USD, capi 544165739, PER None, volume x1.38 la normale
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9398038288.844389, PER 22.7, volume x885.43 la normale
 - Regencell Bioscience Holdings Ltd. (NASDAQ:RGC, secteur Health Technology) jour 16.34 %, mois 9.2 %, prix 5.34 USD, capi 2648022606, PER None, volume x5.08 la normale
 - AvePoint, Inc. Class A (NASDAQ:AVPT, secteur Technology Services) jour 13.49 %, mois 24.38 %, prix 22.04 USD, capi 4630090455, PER 64.7, volume x3.61 la normale
 - Hydrograph Clean Power Inc (OTC:HGRAF, secteur Producer Manufacturing) jour 12.71 %, mois -8.2 %, prix 2.6713 USD, capi 973393121.1219, PER None, volume x1.92 la normale
 - BlackBerry Limited (NYSE:BB, secteur Technology Services) jour 11.66 %, mois 60.49 %, prix 14.46 USD, capi 8451092343.432899, PER 106.8, volume x2.03 la normale
-- Rubrik, Inc. Class A (NYSE:RBRK, secteur Technology Services) jour 10.17 %, mois 41.99 %, prix 164.62 USD, capi 34440633083, PER None, volume x1.94 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - SES AI Corporation Class A (NYSE:SES, secteur Producer Manufacturing) jour -22.8 %, mois -31.29 %, prix 6.4 USD, capi 380983982, PER None, volume x2.05 la normale
@@ -66,6 +66,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Q32 Bio Inc (NASDAQ:QTTB, secteur Health Technology) jour -12.9 %, mois -11.9 %, prix 8.81 USD, capi 263629426.00000003, PER 2.6, volume x1.45 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9398038288.844389, PER 22.7, volume x885.43 la normale
 - Iris Acquisition Corp. II Class A (NYSE:IRAB, secteur Finance) jour 0.19 %, mois 1.1 %, prix 10.12 USD, capi 231795228, PER 246.8, volume x200.0 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 338518576.8874, PER None, volume x151.18 la normale
 - CanSino Biologics, Inc. Class H (OTC:CASBF, secteur Health Technology) jour -10.82 %, mois -22.9 %, prix 2.39 USD, capi 1262959170.2016299, PER 133.9, volume x147.8 la normale
@@ -75,7 +76,6 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 279816250, PER None, volume x47.71 la normale
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 252749991, PER 103.8, volume x45.68 la normale
 - Churchill Capital Corp. XIII Class A (NASDAQ:XIII, secteur Finance) jour 0.48 %, mois 1.65 %, prix 10.45 USD, capi 376200000, PER None, volume x41.14 la normale
-- AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 730973010.8083, PER 8.5, volume x32.19 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 8.33 %, mois -57.24 %, prix 3.25 EUR, capi 331085014, PER None, volume x0.57 la normale
@@ -332,6 +332,16 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic faces a proposed class action over Claude Desktop's hidden 'Umber Finch' device scans - TweakTown
+- [Anthropic] Could Anthropic Stock Hit $1,000? Dan Ives Didn’t Say No - The Globe and Mail
+- [Anthropic (FR)] S&P 500 - Les actions à suivre jeudi: Anthropic, Freeport-McMoRan, Southern Copper, Strategy - ABC Bourse
+- [Bourse de Paris et Europe] Le Cac 40 boucle une deuxième année de hausse, mais reste à distance des grandes places mondiales - Investir Les Echos
+- [Bourse de Paris et Europe] La Bourse de Paris en baisse sur sa dernière séance de l'année - Yahoo Finance France
+- [Bourse de Paris et Europe] La Bourse de Paris en baisse sur sa dernière séance de l'année - Bourse Direct
+- [Intelligence artificielle] Outlook For AI Stocks In 2027 (SPY) - Seeking Alpha
+- [Pays émergents] Equity Outlook: After a challenging 2026, can earnings drive a better 2027? - Cafemutual
+- [Pays émergents] India's Nifty and Sensex end 10-year winning streak with first loss since 2015 - MLQ.ai
+- [Crypto] Eric Trump lost $970M as Bitcoin crashed 45% — and portfolios heavy on crypto faced the same brutal wipeout - Yahoo Finance
 - [Anthropic] Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario - Yahoo Finance
 - [Anthropic (FR)] Anthropic devrait clôturer sa première année en nette hausse après une introduction en Bourse record - TradingView
 - [Bourse de Paris et Europe] Bourse de Paris : le CAC 40 a gagné 2,80 % sur toute l'année 2026 - TradingView
@@ -434,15 +444,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] How India’s top fund managers are positioned going into 2027 - CNBC TV18
 - [Marchés mondiaux] Money Matters: Santa has skipped Wall Street for three years. Will Asia’s God of Wealth still hand out red packets? - 联合早报
 - [Petites valeurs en croissance] Xtend AI Robotics (XTND) Stock Still Looks Undervalued Despite Its 71% Slump - Simply Wall St
-- [Petites valeurs en croissance] 3 Copper Stocks to Watch as Higher Commodity Prices Test Mining Margins - Simply Wall St
-- [Petites valeurs en croissance] Five Below (FIVE), Why Is Its Latest Update Drawing Attention? - Simply Wall St
-- [Petites valeurs en croissance] Royal Bank Of Canada (TSX:RY) Stock Looks Cheap As Its 127% Run Continues - Simply Wall St
-- [Pays émergents] Chinese stocks cap bruising year as AI boom fades, spending lags - Moneycontrol.com
-- [Bourse de Paris et Europe] Le CAC 40 se prend les pieds dans les cotillons - Zonebourse Suisse
-- [Chine et Asie] 8 China ETFs That Gained in 2026 While China Stocks Fell - Dr Wealth
-- [Chine et Asie] China state investment firms pledge to increase share purchases to stabilise market - China Labour Bulletin
-- [Intelligence artificielle] New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes - Yahoo Finance
-- [Crypto] XRP price at Dec 31, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Bourse de Paris et Europe] Bourses européennes : Paris ouvre en baisse pour sa dernière séance de l'année, Londres stable - Bourse Direct
-- [Défense, énergie, matières premières] Indian Defence Stocks Beyond HAL and BEL: Index Gains 26% - Multibagg AI
-- [Anthropic 
+- [Petites valeurs en croissance] 3 Copper Stocks to Watch as Higher Commodity Prices Test Mining Mar
