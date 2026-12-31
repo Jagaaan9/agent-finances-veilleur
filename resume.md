@@ -8,14 +8,14 @@ POSITIONS ET INDICES :
 - CAC 40 Index (EURONEXT:PX1) : 8405.01 , jour 0.11 %, soit +0.2 sigmas (1 jour sur 1), mois 2.63 %
 - STOXX 50 (TVC:SX5E) : 6311.33 EUR, jour 0.23 %, soit +0.3 sigmas (1 jour sur 1), mois 3.11 %
 - Japan 225 Index (TVC:NI225) : 61060.24 JPY, jour 0.5 %, soit +0.4 sigmas (1 jour sur 2), mois 2.99 %
-- Hang Seng Index (TVC:HSI) : 22723.82 HKD, jour 1.01 %, soit +0.9 sigmas (1 jour sur 3), mois -0.37 %
+- Hang Seng Index (TVC:HSI) : 22592.91 HKD, jour -0.58 %, soit -0.5 sigmas (1 jour sur 2), mois -0.21 %
 - SSE Composite Index (SSE:000001) : 3583.5685 , jour 0.59 %, soit +0.8 sigmas (1 jour sur 3), mois -0.47 %
 - VOLATILITY S&P 500 (TVC:VIX) : 16.81 USD, jour 8.03 %, soit +0.9 sigmas (1 jour sur 3), mois -27.73 %
-- Gold (TVC:GOLD) : 3518.84 USD, jour -0.19 %, soit -0.1 sigmas (1 jour sur 1), mois -2.99 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 86.79 USD, jour 1.45 %, soit +0.7 sigmas (1 jour sur 2), mois -4.32 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0599 USD, jour 0.01 %, soit +0.0 sigmas (1 jour sur 1), mois -2.61 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48589.6 EUR, jour 3.05 %, soit +1.2 sigmas (1 jour sur 5), mois -11.18 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.076 , jour 0.24 %, soit +0.3 sigmas (1 jour sur 1), mois 2.75 %
+- Gold (TVC:GOLD) : 3525.622 USD, jour 0.01 %, soit +0.0 sigmas (1 jour sur 1), mois -2.81 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 86.91 USD, jour 1.59 %, soit +0.7 sigmas (1 jour sur 2), mois -4.19 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.05965 USD, jour -0.01 %, soit -0.0 sigmas (1 jour sur 1), mois -2.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48457.93 EUR, jour 2.77 %, soit +1.1 sigmas (1 jour sur 4), mois -11.42 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.076 , jour 0 %, soit +0.0 sigmas (1 jour sur 1), mois 2.26 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
 - Musk affirme avoir suspendu l’accès à Anthropic chez SpaceX et Tesla dans un différend sur des « données contaminées - Zonebourse Suisse (https://news.google.com/rss/articles/CBMi7gFBVV95cUxPek5TdDVMWlJXampmYWJGZXR2TXQ1dk9GTHM1S29wdGpVTWdzc2dBTHJDcmdpLUtCbVQyeEYycGJJdGprMVlzSG5yRUJoX1U1bTU1S0lfdHNTNUFJS1JQVXh2aEhuQUI2SHFyU05SX0ZkLXh3WUNvVGhiT2VrM2pXZlNLcXZ5cWFhMy1PZDJMZmFGWmgwa1dvTFlIaW8tQU8wVUZ6TDctRnB4WHItN0VYUXpNZXlXQy1uV3FwM241N05GX2VVXzNGRXdEd0JUZkJzNVlVZkVndzR0LW9DaG5OdnhHNW9NUGRNNFh1WjNn?oc=5)
@@ -298,7 +298,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Quantum Corporation (NASDAQ:QMCO, secteur Electronic Technology) jour 3.89 %, mois 70.58 %, prix 22.96 USD, capi 874218465, PER None, volume x1.35 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour 0.19 %, mois 59.3 %, prix 152.05 USD, capi 1578834030226.316, PER None, volume x0.65 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour 0.19 %, mois 59.3 %, prix 152.05 USD, capi 1578834030226.316, PER None, volume x0.67 la normale
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 3.6 %, mois 48.45 %, prix 144 GBX, capi 659823635, PER None, volume x0.78 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour -0.29 %, mois 37.12 %, prix 690 GBX, capi 8622995032, PER 54.1, volume x1.19 la normale
 - Airtel Africa Plc (LSE:AAF, secteur Communications) jour 0.73 %, mois 36.33 %, prix 303.2 GBX, capi 10823579307, PER 19.9, volume x0.78 la normale
@@ -334,6 +334,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Eutelsat Communications SA (EURONEXT:ETL, secteur Communications) jour -1.92 %, mois 10.07 %, prix 1.7655 EUR, capi 2119601458, PER None, volume x0.62 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] US Stock Market Today: Dow Drops Nearly 500 Points as Fed Minutes Fuel Fresh Rate Hike Concerns - Stocks Down Under
+- [Défense, énergie, matières premières] Defense And Aerospace Stocks To Watch And Industry News - Investor's Business Daily
 - [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
 - [Marchés mondiaux] U.S. stock futures steady after Wall Street’s third straight decline - Yahoo Finance
 - [Marchés mondiaux] Wall Street Stocks Fall for Third Straight Day - cwibc.co.id
@@ -431,6 +433,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] AM Best reviews Assa ratings after $1.2bn Chubb deal - Royal Gazette | Bermuda
 - [Pays émergents] Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease - Livemint
 - [Défense, énergie, matières premières] These 3 Defense Dividend Stocks Have Record Backlogs and Keep Giving Investors a Raise - Yahoo Finance
-- [Crypto] 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal - CoinDesk
-- [Anthropic (FR)] Les Bourses chutent alors que l'incertitude autour de l'IA s'accentue - Boursorama
-- [Banques centrales et taux] Minutes de la Fed : quasiment tous les responsable
+- [Crypto] 'Rough consensus' in sight a

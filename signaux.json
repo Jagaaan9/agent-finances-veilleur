@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-31T01:20:39.971010+00:00",
+ "mis_a_jour": "2026-12-31T01:30:42.445954+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -118,18 +118,18 @@
   {
    "nom": "Hang Seng Index",
    "symbole": "TVC:HSI",
-   "prix": 22723.82,
+   "prix": 22592.91,
    "devise": "HKD",
-   "jour_pct": 1.01,
-   "mois_pct": -0.37,
+   "jour_pct": -0.58,
+   "mois_pct": -0.21,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.87,
-   "rarete_1_jour_sur": 3
+   "sigma": -0.5,
+   "rarete_1_jour_sur": 2
   },
   {
    "nom": "SSE Composite Index",
@@ -166,81 +166,81 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3518.84,
+   "prix": 3525.622,
    "devise": "USD",
-   "jour_pct": -0.19,
-   "mois_pct": -2.99,
+   "jour_pct": 0.01,
+   "mois_pct": -2.81,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": -0.13,
+   "sigma": 0.01,
    "rarete_1_jour_sur": 1
   },
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 86.79,
+   "prix": 86.91,
    "devise": "USD",
-   "jour_pct": 1.45,
-   "mois_pct": -4.32,
+   "jour_pct": 1.59,
+   "mois_pct": -4.19,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.67,
+   "sigma": 0.73,
    "rarete_1_jour_sur": 2
   },
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.0599,
+   "prix": 1.05965,
    "devise": "USD",
-   "jour_pct": 0.01,
-   "mois_pct": -2.61,
-   "volume": 6441,
+   "jour_pct": -0.01,
+   "mois_pct": -2.63,
+   "volume": 7194,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
    "secteur": null,
-   "sigma": 0.03,
+   "sigma": -0.03,
    "rarete_1_jour_sur": 1
   },
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 48589.6,
+   "prix": 48457.93,
    "devise": "EUR",
-   "jour_pct": 3.05,
-   "mois_pct": -11.18,
-   "volume": 29.06245926,
-   "volume_relatif": 0.18,
+   "jour_pct": 2.77,
+   "mois_pct": -11.42,
+   "volume": 29.72867144,
+   "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 1.22,
-   "rarete_1_jour_sur": 5
+   "sigma": 1.11,
+   "rarete_1_jour_sur": 4
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
    "prix": 5.076,
    "devise": "",
-   "jour_pct": 0.24,
-   "mois_pct": 2.75,
+   "jour_pct": 0,
+   "mois_pct": 2.26,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.31,
+   "sigma": 0.0,
    "rarete_1_jour_sur": 1
   }
  ],
@@ -3237,7 +3237,7 @@
     "jour_pct": 0.19,
     "mois_pct": 59.3,
     "volume": 562125,
-    "volume_relatif": 0.65,
+    "volume_relatif": 0.67,
     "capitalisation": 1578834030226.316,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Stock Market Today: Dow Drops Nearly 500 Points as Fed Minutes Fuel Fresh Rate Hike Concerns - Stocks Down Under",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qWC1hTEV6ODI4V1RFdnA2eXFXV2drQXA1NUtrWVR0LS1CeDZoS2twaXhXMm5tTV9XMnE2VmRrZmlUSTNIN002TG91akFhdXFaVkJmOHZoVGhIdVhrREpITE9uNWh5eHNoSGxBTFFXZGd2TWlmQU84?oc=5",
+   "date": "Wed, 30 Dec 2026 21:00:10 GMT",
+   "vu_le": "2026-12-31T01:30:42.445954+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Defense And Aerospace Stocks To Watch And Industry News - Investor's Business Daily",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORjd0emVpMjhDLXNuUjJCZzZ0eXM4NjhrZjNrdTVZTU9yTjBBUHdKQi1tNFYzbFBjMEZvdmdfZ2tyTHM2bHBMRWNmeUFlNnY4a1pnWXozYTVyRFVZOGpNYm1WM0NuWmN4ZUZlbTVKcnZmTDJBcUYwV1ZORmdUZnkxVGE2UFA0d3BkemdKak13bVk?oc=5",
+   "date": "Wed, 30 Dec 2026 17:34:00 GMT",
+   "vu_le": "2026-12-31T01:30:42.445954+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
@@ -6444,20 +6458,6 @@
    "titre": "Rs 69,928 crore deal: SMBC to take control of Yes Bank, proposes open offer at Rs 22.1/share - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2RrTEszWHc1N2pYWWVCaGJWY1ZGM1c4NGd6eWduMm5BOEE3R0pESFZSdmFXdWNoZ2hudmE4bExKaEkyOFhRMmJUcGQ2U0JBRlhKOGVCZDFpRGRVZnIyVmhBTUZ0dWRuNzlYdXJZRC1nN3luUW1zczlqbFd1cVMtZWswSkRLVUt1LWwwQkdDV0Jha3FtNlF2bVZRN19ITkxLN0hzYkhtMnpnY0hiM21YbDJFNXh0X3pFd2lmSVYwUzNkYXVpYlFGclFOSVNWQkxHQzFzcHp3N2laRFY0RlpEYjNTSUhRZjI1ekhOVkdRYVp2MmtSdHfSAfsBQVVfeXFMUGRwSFE1cW9HeTJMN3Z4QW83dThCQ1NKX2hFYXF6Slp0YjBXNUJCdXJ3bHZmT3gwTG56Y2lzTk95ejAwSDQ4c0dCX0lYLWVZMlI4LVF3SGh5a0N2eFItYW1paV9VS1ZWcXhIem1fdWtfbmFieTFOOUVwQ3VfSDlFWDAwNW12OGJNMGFOT2I3YkstdGZfYlVueTB3eFNieUg1ZHNpY0RZem8tS0FGR080bFNiUjJGbkRsSTgyaEt2RWJUOURWZ0NEdUlkMG5lMjIzTXNhYlhMZThvcTJOaE1hUGE2OS16VFhydzNQb3dxN19VQlFENVRQemlTSjg?oc=5",
    "date": "Wed, 30 Dec 2026 10:08:21 GMT",
-   "vu_le": "2026-12-30T13:30:40.561416+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "What Does Lockheed Martin (LMT) Winning $100 Million And Turkey News Mean? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQamQwb1UzVjZvZFlvb29IWlBrUUMtTUhLZjdtRHhtbVhNVTBiUnN1YU5idDJhRDVrYV9WTFhkdFIxY3YwV3dneldueVBNM0NPRV91bXFPb3hDVUMtR0p2bGJSbEVFSmRWYzBlQXZsblJpd3dpdEdsdW1PcFJTMXNLem1aenM5Q1VzRl9CdFdBTkVMM2dGUHlTUklxVVEybkRjaTBWZ2NiVG9IVnpXd2VsWWdOdkdkTGZWaHhYTTV1YUJNRHlEc2hCMkFKUXJhNW1kMHfSAdcBQVVfeXFMUDBmV0lMZnVYWWtXQjRzQm5LaEZkMDktdlVTazNDTTl4ZGg2MnRCM0drdWtydUFzWFpkUkhUTTdqc09QanpCMWFKb2lCSkFaYWZVTHdmSmVlRVROZm5tcE92cXVVSU5zdUZuWWlrT3pGSkg2SEdlSktnY0VZMzhweWJxRm1IV3JlelhWekdlbE5BTjZWR2E0RkxNOXllejV3c0M5R1pzbEwtQXZuanhLakY5VFpWbVExZlp6dnZSZDYyZXFoYnFnME9LamJHUUtUWEQyRWJiSUU?oc=5",
-   "date": "Wed, 30 Dec 2026 13:12:03 GMT",
-   "vu_le": "2026-12-30T13:30:40.561416+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "BAE Systems plc (BA.L) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZbkJyM2dvLUNfbDUxOVNIdWdHSTg1Sm9LME5RSXRrbXNZVmJiSWlRU0FHc3NEXzQxb2EtamxVRnNuQ3VpS1pDMHZQc29tZkgzMUE?oc=5",
-   "date": "Wed, 30 Dec 2026 04:36:48 GMT",
    "vu_le": "2026-12-30T13:30:40.561416+00:00"
   }
  ],
