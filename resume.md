@@ -10,12 +10,12 @@ POSITIONS ET INDICES :
 - Japan 225 Index (TVC:NI225) : 61060.24 JPY, jour 0.5 %, soit +0.4 sigmas (1 jour sur 2), mois 2.99 %
 - Hang Seng Index (TVC:HSI) : 22773.48 HKD, jour 0.22 %, soit +0.2 sigmas (1 jour sur 1), mois 0.59 %
 - SSE Composite Index (SSE:000001) : 3610.9718 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 4), mois -0.91 %
-- VOLATILITY S&P 500 (TVC:VIX) : 17.94 USD, jour 6.72 %, soit +0.7 sigmas (1 jour sur 2), mois -16.05 %
-- Gold (TVC:GOLD) : 3552.472 USD, jour 0.77 %, soit +0.6 sigmas (1 jour sur 2), mois -2.07 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 88.96 USD, jour 3.99 %, soit +2.2 sigmas (1 jour sur 27), mois -1.93 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05781 USD, jour -0.18 %, soit -0.5 sigmas (1 jour sur 2), mois -2.8 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48059.72 EUR, jour 1.93 %, soit +0.7 sigmas (1 jour sur 2), mois -12.14 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.146 , jour 1.38 %, soit +1.8 sigmas (1 jour sur 13), mois 3.67 %
+- VOLATILITY S&P 500 (TVC:VIX) : 17.9 USD, jour 6.48 %, soit +0.7 sigmas (1 jour sur 2), mois -16.24 %
+- Gold (TVC:GOLD) : 3563.115 USD, jour 1.07 %, soit +0.8 sigmas (1 jour sur 3), mois -1.77 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 89.01 USD, jour 4.04 %, soit +2.2 sigmas (1 jour sur 28), mois -1.87 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.05738 USD, jour -0.22 %, soit -0.6 sigmas (1 jour sur 2), mois -2.84 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48031.9 EUR, jour 1.87 %, soit +0.7 sigmas (1 jour sur 2), mois -12.2 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.15 , jour 1.46 %, soit +1.9 sigmas (1 jour sur 16), mois 3.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
 - Anthropic Class Action Lawsuit Over Hidden Claude Desktop Device Check - ClashReport (https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXM4dXZSaGVONFRuSjY5WUdDNU1sTjc1RnNtS0FxZmtDMk03dU5PcFZIcHI0c0dsNTJKYkh0ZjB3eU9TNkJqY3RoLXVvcVlTcFFuNjdEbXA5MWtwYTJkNktDNjNLc0FfdU1ZSVI5cWJKbTZxclNRZmdMblJ4U0ZBYzFhbE5uR3E0M0ROTTJPSjM1SnZSYTZTMHdILU02QVliQkZuRXZCU3VwXzdQTFpabWhJdUJCM09IZEFpa1VQYw?oc=5)
@@ -332,6 +332,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] An author’s yearlong pursuit of a payout after Anthropic’s AI piracy comes to an ambiguous ending - GeekWire
+- [Marchés mondiaux] Dow futures crash over 290 points: 5 things to know before Wall Street opens - Invezz
+- [Intelligence artificielle] Nvidia AI Chip Market Grip Loosens: Google, AMD Rise - shattered.io
+- [Pays émergents] AI competition in 2027 to hinge on cybersecurity, intellectual property and computing access: Debjani Ghosh - ET Enterprise AI
+- [Défense, énergie, matières premières] Buy 5 Aerospace Giant Stocks to Enhance Your Portfolio Returns in 2027 - Yahoo Finance
 - [Anthropic] SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’ - TradingView
 - [Bourse de Paris et Europe] CAC 40: La Bourse de Paris termine l'année sur une légère baisse - ABC Bourse
 - [Banques centrales et taux] La Fed envisage de nouvelles hausses de taux face à une inflation persistante - www.prudencia.media
@@ -443,9 +448,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Santa Claus Rally at Risk After Stocks' Latest Slide: Stock Market Today - Yahoo Finance
 - [Chine et Asie] Why 2026 disappointed mainland China, Hong Kong investors – and what lies ahead - South China Morning Post
 - [Rachats et fusions] Blueport shareholders approve $1.2B SingAuto merger - grafa.com
-- [Pays émergents] Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook - Reuters
-- [Crypto] Bitcoin rises 7% to lead year-end market performance; Ethereum posts largest weekly gain since May 2024 - Moomoo
-- [Anthropic] DAX Stabilises as Markets Await Fed Minutes and Anthropic IPO - Forex.com
-- [Introductions en bourse] 2026’s Wildest AI Market Moments: The Biggest IPO Ever, Jensen Huang’s Comeback, Midterm Rout - TradingView
-- [Rachats et fusions] Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination - Quantisnow
-- [Crypto] Why These 2 Altcoins Beat 
+- [Pays émergents] Outflows, Iran war end

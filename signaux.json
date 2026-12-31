@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-31T13:30:40.644549+00:00",
+ "mis_a_jour": "2026-12-31T13:40:37.398759+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -150,98 +150,98 @@
   {
    "nom": "VOLATILITY S&P 500",
    "symbole": "TVC:VIX",
-   "prix": 17.94,
+   "prix": 17.9,
    "devise": "USD",
-   "jour_pct": 6.72,
-   "mois_pct": -16.05,
+   "jour_pct": 6.48,
+   "mois_pct": -16.24,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.72,
+   "sigma": 0.69,
    "rarete_1_jour_sur": 2
   },
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3552.472,
+   "prix": 3563.115,
    "devise": "USD",
-   "jour_pct": 0.77,
-   "mois_pct": -2.07,
+   "jour_pct": 1.07,
+   "mois_pct": -1.77,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.59,
-   "rarete_1_jour_sur": 2
+   "sigma": 0.81,
+   "rarete_1_jour_sur": 3
   },
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 88.96,
+   "prix": 89.01,
    "devise": "USD",
-   "jour_pct": 3.99,
-   "mois_pct": -1.93,
+   "jour_pct": 4.04,
+   "mois_pct": -1.87,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 2.17,
-   "rarete_1_jour_sur": 27
+   "sigma": 2.2,
+   "rarete_1_jour_sur": 28
   },
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.05781,
+   "prix": 1.05738,
    "devise": "USD",
-   "jour_pct": -0.18,
-   "mois_pct": -2.8,
-   "volume": 96245,
-   "volume_relatif": 0.53,
+   "jour_pct": -0.22,
+   "mois_pct": -2.84,
+   "volume": 97870,
+   "volume_relatif": 0.54,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
    "secteur": null,
-   "sigma": -0.46,
+   "sigma": -0.56,
    "rarete_1_jour_sur": 2
   },
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 48059.72,
+   "prix": 48031.9,
    "devise": "EUR",
-   "jour_pct": 1.93,
-   "mois_pct": -12.14,
-   "volume": 223.11088631,
-   "volume_relatif": 1.4,
+   "jour_pct": 1.87,
+   "mois_pct": -12.2,
+   "volume": 225.6951616,
+   "volume_relatif": 1.42,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.7,
+   "sigma": 0.68,
    "rarete_1_jour_sur": 2
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 5.146,
+   "prix": 5.15,
    "devise": "",
-   "jour_pct": 1.38,
-   "mois_pct": 3.67,
+   "jour_pct": 1.46,
+   "mois_pct": 3.75,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 1.76,
-   "rarete_1_jour_sur": 13
+   "sigma": 1.86,
+   "rarete_1_jour_sur": 16
   }
  ],
  "mouvements": {
@@ -3658,6 +3658,41 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "An author’s yearlong pursuit of a payout after Anthropic’s AI piracy comes to an ambiguous ending - GeekWire",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZNU8wMTloOC1tZERnb2NiTTg1dDJvLUpIR1hvYlA1Qm5UTjdxTDAwREJNNFJadG5TMWlUU2Z5Tk9EYWVJUF9TclYtdjZwa3RsMldEVVdtclRBdlN0YUdTdGVvLVUtUFlP?oc=5",
+   "date": "Wed, 30 Dec 2026 14:00:00 GMT",
+   "vu_le": "2026-12-31T13:40:37.398759+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Dow futures crash over 290 points: 5 things to know before Wall Street opens - Invezz",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaEUtSHllb3VQTkZJVEhucEZjZnZ3bjhPbDZaX0FxT0hKS3lWei1EdUxEMmp3NjV3eDI3LTVBUE52RjVVczA3U3hIN3MteFlNdHpZaWZrYk1zOEdkMTZmUFFSZXgzMHN3WTF2N0hBZXhzYUViVUk3TkhESW85SDJBS2M2RHVnY0hudVpGalN2Q2tnNUNRd2UwcWwtNUtTcWxpMHFqclZkMFZJRFFWb1RIamRxbmo?oc=5",
+   "date": "Thu, 31 Dec 2026 11:42:41 GMT",
+   "vu_le": "2026-12-31T13:40:37.398759+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia AI Chip Market Grip Loosens: Google, AMD Rise - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX052T242T29yYkJDNkRjLUxJLUk5UmNTSTRxVEJjTDBtcXZMMklLNWw5SXRuSW8waUhNWVdlM0hFQ1VBQkpZRmsxRWl4aTBjVlpZc1M1UkdjTFZIdzhJeDhkWWVzUFFMR0pCNGM2SjhnMURieXZNX0gxXzZoUmNtampPYjg2ZEJrWlhnTkRaZTRTY05RS0E?oc=5",
+   "date": "Thu, 31 Dec 2026 13:37:41 GMT",
+   "vu_le": "2026-12-31T13:40:37.398759+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "AI competition in 2027 to hinge on cybersecurity, intellectual property and computing access: Debjani Ghosh - ET Enterprise AI",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMzN3V2ZOSVp1X0RPdUxFeGlTdnFXVG51T0duRzVRWU5mQUlKWE1Qa1hDWUFCOThTaUJuc2hNNjhucUZONS1FdkRhSmRwcTZlU18tR19veEtzNUJwQ2xDM2hKRVhqMlZONzBXandMaGxlVm5KSmw1QVN3TDUyYVhGVU9XbXNDamlxLXBqWTJBVmVlbld5WFlra2R1TGllcHdCSVV3eG1tbFFwMm4xVzZESFE4YkktMkY5SWxRMWVIOVhqeHppRmZQOUZMcWZHTlVQWkRzbVRMVXRiVjhHczF6SXJUeXIwZVJLYUVWVnhFNVR1QndJTktndG5USUNaSGJkS2ljclpSOThVYlXSAZACQVVfeXFMTWwwenV5N09uOXdDMFBrVkRwQUdlcVVMZlRXX25vcGlTNWs3U19JbTJrc183dUlLOGF6NkRDcndnVnRSRnNtT3ZWMG1iaTlVd3JENThPNlFkaGtxdjB3QW1lQWlubEtFRUR0cWNrZURlTVQyaWJFSmIyUUEtN19jNUZMYXJYM2J5WGVqNGt2elh1VkhQcVFDdXZ1TW13SndnWWJoWUNYSHZzTTltM2lObHpPMEZrR1haLXhKVVFidXZ5YVZtY1VQVVJCajM0QV94cmRUUWNZUGRCal9nY2JfWDhqT19samR0bUhiZHhBdDYxMXVZeFdmamY5U2ROdVE2blgxdFl0Z21DLVpWb3Vkb24?oc=5",
+   "date": "Thu, 31 Dec 2026 09:54:58 GMT",
+   "vu_le": "2026-12-31T13:40:37.398759+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Buy 5 Aerospace Giant Stocks to Enhance Your Portfolio Returns in 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR2p4c3Q0LUxZdVVVblRsZWJSWjRONlhJV2FMMHFoNHhwX3Jkb3dacmtpdzZ2SjZOa29tMHpJOGRZOFlfajYtNFF3TUg5d29rblVNMDdVY2J4WWlIZmJtTWZRUXFzcFc1NEd4RzlseHdCNjJNRG8tUk5oVURFTkUtUzJHRmtlNEgyV3dCRHdyM25XMWJJSkNkZ2FCRFZ0WXJFWXZKc2J3?oc=5",
+   "date": "Thu, 31 Dec 2026 12:09:00 GMT",
+   "vu_le": "2026-12-31T13:40:37.398759+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’ - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOdl9leF9aSlpxcTE5MXRQOEFWX3RXZGktUnplVFN6MThHbW1BM3hINzJHVU1wc0FuMURrT0UtMVFkWndGVzNHTjB4X193QUp5dVVodDRRS3ZHRTFVMWNtN092QmhYMnJvZUxxNHZqTFhIaVFXTEVIX1NnaldfOE42R253SFBmdHI4TmhjdXBJRm1VNUV5SVBQdC1MUmRDOTNnT0Y2WTVNM29RVE5KclZrZXU3X0Y0NXZmcVdqYzlSbE44SHFrZjNKOThRT3RDb3pZX25oWU1Za2JyeWdWaktPTXF4c00zYU1IcjZrd1J0RXhIdUk0VEFYRTR0QURfcmpZNjdJZ1ZvS1c3N3FybFhmSA?oc=5",
    "date": "Thu, 31 Dec 2026 04:17:00 GMT",
@@ -6422,41 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUWlXRlVHc1p1WXZLQ0hVbThJdnpYXzl5YzFWRFFUNzU4WER4cXRvd0JfSUtXVVVBQlE4R3AzVmlJdG83Uk1fZU1OY2hkLUFvR2hmdHNGVV9Ec3JiaC1EamwtNDZMYXlqVXE2QkwwdHpCaC1vdklMUnpJOGhhenFfOC1QX3EwdTRVWHRwREVxZGpEZktad3c1SFdKVUZSbElYckVXR2Z4cE1VTGtLSm0tX0ZPcDBhZw?oc=5",
    "date": "Wed, 30 Dec 2026 22:12:24 GMT",
    "vu_le": "2026-12-30T22:20:40.346009+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "First Digital SPAC Deal Moves Ahead With Draft F-4 - StockTitan",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc3duUkQ2OXE1VEJuQW9FT3JlV1JjRS1qZk1MODBWdlozV2c3TllONGhLRm9JeEh6Qy1HVFMwcC1GLTJzLTkwWG5iSUs5cExobzhTdWpQcElwUFpsT0pQazZvWUdxLTJNZ1Zmd3lLNFN0MTNWR2M1RjZtWk82X2pBU2RPcjg4aU1uMVVicnpIQ1kyN0FobUM4MXJGWTVMX1RQTjBvaXVqMzJya1JuT0tJUER3?oc=5",
-   "date": "Wed, 30 Dec 2026 22:05:00 GMT",
-   "vu_le": "2026-12-30T22:20:40.346009+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Yatra to Host Conference Call to Discuss ixigo’s Acquisition of Yatra India on January 5, 2027 - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZXY3bDBveG9Ra29kYzFaNWpZeGM2a0NrZ1oxQl9MV1dRaE93aDlKS0dkWmFfNllVSU9JdlkybWg4M1FHSVlub0c4NlNKZFBfQ1J2MXZpY21nRVUxRGNZTDFrWWlNZUpFeVloQmJMZl8wQ2cyTTd3dTM2Mnh4a1JHa1ZDS1FTdVZiMDJJay1aVktnTUhZeG9obVRGS3g1N0dzN1RfLW1IYjA?oc=5",
-   "date": "Wed, 30 Dec 2026 22:15:14 GMT",
-   "vu_le": "2026-12-30T22:20:40.346009+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "3 Defensive Stocks Retail Investors Are Watching for Sticky Rates and Recession Fears - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN0FsOTlLdk1JU0kwbnlPRHhqRHJQbVdyUEFTX2drQ01ENldlUnJBNnlrMllRbGNwa1dBSFRScUE3NU5MN3U0ZEprLVFtQjd3bHp1OWYtVzZQQWlHMjlmQXM3THZsdjdSckRxYVE0R0MzQTg0UGVTU0ZPS1ExdjNpWjNEa05PT0tfMWtHSnhDQVNHdGRMUWFkbEQzOXNweTI5OVV4M2VEWlRwNlJteVI5dnpzbUQyejl3cnhoeDEyZVd5UFFRNU1wNjdxUmlKa0hqVGVMMFl30gHbAUFVX3lxTE1DRzhEb2QyS0xvRjd6WU1nMW5YWVR4Y2l5UnVhUHdCZXY1RGQ3OEx3cW4zUUtiYkM0N2swY09JVlJRUlA0YkNnY0cxM2RxeDYwSmxmelV4RXoxYmFOenBMazZ5UENNeHdBcGtHVnlyVHhhdlpqNVB6bFVZeE9yenllNlJzR09zRDZCWVJ6Qk1UOERtbFUtR1M5WkNWbzliN3l3WjlLUVZMa084a19ybWdkc1V6XzctQUt3R3l4V1JGdWhZbnhYLWpzdFUyS1lockJWRmkzS09VV1I0bw?oc=5",
-   "date": "Wed, 30 Dec 2026 22:09:01 GMT",
-   "vu_le": "2026-12-30T22:20:40.346009+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Ouster (OUST) Stock Could Be 50% Overvalued As Tech Rally Lifts Lidar - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNDJEcW56ZXAwdk81VHJUR2JRS1NQU2VwdUlpRm5tUXozMGZkMm52UjY4Nkd5YS1FUmM3Q0hldDlFeTdhaGJJejBNbEhzQi13VVlwVk1NRjB6NTBhaFBEb0ZNSkczQS03MGtseFR2bFdUWjM0bEttM2UxazNET0FqZURLWUw4c2lkQ2U3TU1ETXdsdFpEMWpyYnhhWnNvUmVINzNHWWphQUpaMVlyNlFGRWRlVjQ0QUs2Y0FURFpn0gHDAUFVX3lxTE0zd3R6cm9YQ29rNmNYdXVtTEhOV0V0SnNHaldnQk5FOFhxYWdwSzFmb3I1dFdLRWNoM0paejBZakZ3YkYtdmh1cmZNdGFFUGRrZ2Q1SmQ5UGdvekF6bjhLRjJGb3J3bW4wWlVaR1NPbTBWZ2V4d0dDNEhoak9HVlE4ZHljaXE1VC1STHhOclRxRllQRnc0bXkwLUNxdmFmMDZJN08wcHBmNXJPcndraG1RdENwWTFTeWluT29tM1E3UjZpMA?oc=5",
-   "date": "Wed, 30 Dec 2026 22:07:46 GMT",
-   "vu_le": "2026-12-30T22:20:40.346009+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock lifted by cybersecurity trend, market expert says - Yahoo",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTnJMcXNvRDRlOXZHRUVPNXpxZmYtbEgxd0Z4Z19fUmxNTFY4Q0ZQN1ZxaTlLcHBzRVQzZkRKcVFPMXh3djBWeDVqWC1zbGxCRlUtU0QtN05XbkJuS0FuWFNHQ0NTRDg0VXdVdjlkeWZvekNhY04tUldubTlpWWlaUnhWTFJsVEtVeE9zeFZBbXBWNElnZnc?oc=5",
-   "date": "Wed, 30 Dec 2026 21:34:06 GMT",
-   "vu_le": "2026-12-30T22:10:57.707853+00:00"
   }
  ],
  "erreurs": [],
