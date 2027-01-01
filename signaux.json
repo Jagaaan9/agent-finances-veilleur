@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T18:20:35.020764+00:00",
+ "mis_a_jour": "2027-01-01T18:30:36.213737+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46549,
+   "prix": 46601.58,
    "devise": "EUR",
-   "jour_pct": -0.65,
-   "mois_pct": -15.27,
-   "volume": 75.09127565,
+   "jour_pct": -0.53,
+   "mois_pct": -15.18,
+   "volume": 75.1340833,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.21,
+   "sigma": -0.17,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQSVI0bWh2bEIyeG03c3NjaFQ5XzM4ckxhQjZ1UEFlc2FiM1otZkh5RmRaSlVwMXkxVm9tcFZDQmZudU9yR0xZaXdSMVdqZ1dJTThTbXlqSU9wTVBSQloxM09wdk1MaW56dndGSnFOclRNWDBiZkMxc2JvS1pVaWMzUUdqMVo5TlViMXctbkhjamlIOGVQZ01uQ0l1RXRCZUlfWnJzb1Y1MXVOX3dFSkJYZExmbTJESU5FZ0h4NDNmRHJjaGxYVkJrX0lUQkQ1Wlp5cFZsd0dQQk83VzAyQ3F2cjJZU1FZNjAwQlM0QzBFZ19abHZIQlBqMnhjeHhIc3BxNmVRUFMxVzRZdkg3OG5naURDblRheFp3ejhuY0VIYVhiVWc?oc=5",
+   "date": "Fri, 01 Jan 2027 10:22:02 GMT",
+   "vu_le": "2027-01-01T18:30:36.213737+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+   "date": "Fri, 01 Jan 2027 00:46:57 GMT",
+   "vu_le": "2027-01-01T18:30:36.213737+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Bilan crypto décembre 2026 : cours, piratages, perspectives - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pc1cwN3c4cHl1SkN2bWRVUlBLbllSVlJXOEN2bUxwc05SMkpNTF94djYxSm5lcWJudXVQTWZDZ0VYWDBjWnMwNWNocmtoYzN3ODFNdkdTRG9wdFdkMnNicmNKTWw?oc=5",
+   "date": "Fri, 01 Jan 2027 11:00:50 GMT",
+   "vu_le": "2027-01-01T18:30:36.213737+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc19FbFdlNUVRZExqVWZsWUJPbG94bFVQLTctQjVJY1VONkFvM2dJOHFPZlVpd0NMQ1Q4S0syZ3IxSnM1XzhiNlE3MkV6endoUDdSSlpLZjQwaUZXckpmVEdyWUw5MVl2cGJsa0pqaUUtdkYySHYzelo1S3FONWw1cHNtRzhsXzhGYTgtdkdadldYcEI0WXc4M1N2d3RadlJBZmdZ?oc=5",
+   "date": "Fri, 01 Jan 2027 08:35:00 GMT",
+   "vu_le": "2027-01-01T18:30:36.213737+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin options price a near-equal move for the week after US jobs and CPI data - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRG5ubjRpRjNGLUh2bHFITi15TFN2RHlheUhzV0pQME5LbHFUWExTZGRTa2dsZzQ5VVFLZHRsb2MxbjBFV25hRkJCRzNXUVFEaFZad21sT3NWWkY2dnVZTDVjbW1zSzFjczRlb1dVN29TVzhDLVpwQXEwOVUtWG55aXlKX3M5UUc0ZlpvQUFKSWRpQlRwNHVZZjh5T3pCelBoRk90bkVoSnc?oc=5",
+   "date": "Fri, 01 Jan 2027 18:02:04 GMT",
+   "vu_le": "2027-01-01T18:30:36.213737+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic IPO Filing Shows Customers Paying Over $1M A Year Has Nearly Doubled Since April - Stocktwits",
@@ -6422,41 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjhLSlRBQkJaQ1Y1ZjJTTWwxcjg0LThUeFVTMW9BQ2M5dXdydG1lSVlXUjhpVTV0cGQ1MEZhY1VNR2pxcm5GQVVZQzBZQ3B2Qld6dklMX250RHY5bmZRVkZ6MjF2ZUp2MHk2RFBXOVhEVm42bHE0dndBc3VKaXpET3hXalNqVVpkQ1JqVW94N0pQMW91bTd6MmwxLUpmc1R2RnFoVTFhTjNXdXRN?oc=5",
    "date": "Fri, 01 Jan 2027 06:09:23 GMT",
    "vu_le": "2027-01-01T06:10:34.539575+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin and Ethereum in January 2027: 4 Dates to Watch - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JYUhEbjFtVTFJY3dKdnBCZzN0QklsWjV1R0tMejBtS3Y0c0hKUzFzT245elNjZjhfVy0yMEpfS01UR0R4Tm5tTU5UR3pkVGJkZ1Y1Z1R1bUlIYkhKbnJzRTlzdG42WXZ5VmJv?oc=5",
-   "date": "Fri, 01 Jan 2027 04:47:16 GMT",
-   "vu_le": "2027-01-01T06:10:34.539575+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Action Anthropic à 153 $ : Musk affirme que Tesla a signé un accord à long terme - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2VId2YzdTZlNWp0VnhkcHptRzQ3Y0V3ekpqY1A4V2JNcUVTdmhpclNQUnlCV1FNejFiQ29rSjZBVE0zdm9ZdWZkbUFZWGRpZkZfb1dsN1UzUjVHVFlfTlI4OFB3ZkFqVXZNamh1RmpYZHNXaG8xZVlRUHpoRmJBenFMUHg?oc=5",
-   "date": "Thu, 31 Dec 2026 13:32:08 GMT",
-   "vu_le": "2027-01-01T06:00:38.187710+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "A 65-Year-Old Who Bought 1,000 AST SpaceMobile Shares at $8 Just Watched a Space-Stock Selloff Send It Down 4%. Here's What's Left of His $16,000 Gain - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQU3BIODZpREV4Ulk2V1FYaGl1akt6b0tUaWN3b09WVlZHelNGUEFWNmt5X01iYXV5bkFSckhJMWw4b2JpWlYyOFBOdkloYWJHWjNWMG5pZmctZlNlOE1MVkEzMlRNbkxwTEw0WW1VLU9MVGJRLTJ5ZkZ1RVk4eUVOYm1ZSUN0ZTU4ckZEMEtxNnE1R0hnYm14OFVHOEhlRE1haG4yMldOMUJBa3J3SmVIUUNkZ0h4NllJUWc1VFRQb2RaRW55bHRkbTltYVFTLW5YdExKUldpOWFQLU4tNXRQV3B2LTNGRkxvZEhCa21qZU9EakExajYxMG5wdWdfR0FsVDJGVnJyWndPYTFGOXRUZ1FfNUU?oc=5",
-   "date": "Thu, 31 Dec 2026 17:56:00 GMT",
-   "vu_le": "2027-01-01T06:00:38.187710+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVU96VnJNVUMyRDVvWnluWUotNm9NME5yeUh5RUNBbEVDRU45UFFfUFpZTW1lYVZ5R2xPN3IySnNXTlJiV2Q3WlZRb2JtWV83M3dIb1V0V1JtMnEtQVE5YzJsNm9wd3Y0c2xvTThFaUdwWEd1LWdlVlo1UkpMbFFHWlR1R3F4WTNJdVA5Y3ZwQzlfREdvVTNJeDBOemFJdUF3Sm5odW1WR012clZqdzFOdHhOUWpWal9Ba2ppSmJNQmhmWFVoLUpmWWYtaFFqNWxq?oc=5",
-   "date": "Thu, 31 Dec 2026 18:19:38 GMT",
-   "vu_le": "2027-01-01T06:00:38.187710+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "What are the 5 Hong Kong IPOs highly anticipated in 2027? - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTkxFTnFPSkt3SkpsMEhJUjdUS01MU0JPRWlLNEVUbnBNUlQyRm13VmtjUTNJTmlHbEhVTlo3aTJYeGd0Zi1uUFluMnRVZWZzODN1NW92QXZ3Z1NXTlNtaWRHaUUzZXZqSUxLWTBsRUFZdDdYVGVSaDVUdEF0NVZLSDZyREpHNDFWek5Vc01fN25ReDRwSEREQktNWE9mMmhpMWJ5cDBYcUFza2ZDOU5Ld9IBsAFBVV95cUxQcUc0QTBWN0VsWHhZTGtKZkx6WHlocC1wMFNFb3hRX3FlelVaZVY4NVhxdjhrU3ROeEVzQ2J3N3VLeWxILXRlSlFicjlIaUpmYXVxTTNLS1ZKLXl4R1RqOGhDS3BaWGQzeHNldTVGLWw3ck5fdl9WdUxoaTg0R3pzUEc5d3RsdFBacG9xUk5xd0dsS3ZsZVV4M1JETm9HazY2TTFWSmFlZzcybHJVUlNOSw?oc=5",
-   "date": "Fri, 01 Jan 2027 05:11:10 GMT",
-   "vu_le": "2027-01-01T06:00:38.187710+00:00"
   }
  ],
  "erreurs": [],
