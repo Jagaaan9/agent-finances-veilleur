@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47071.8 EUR, jour 0.47 %, soit +0.1 sigmas (1 jour sur 1), mois -14.32 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47105.15 EUR, jour 0.54 %, soit +0.2 sigmas (1 jour sur 1), mois -14.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -297,7 +297,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.46 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.45 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -332,6 +332,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Chinese display chip designer Chipone seeks $750 million in Shanghai IPO - 740 The FAN
+- [Rachats et fusions] BNCcorp and OppFi call off planned bank acquisition - StreetInsider
+- [Rachats et fusions] Enlight Acquires 300 MW Wind Project in Romania from OX2 - Quantisnow
+- [Résultats d'entreprises] Adobe Stock Nears $244 Support as AI Growth Fails to Spark Post-Earnings Rally - TradingKey
+- [Petites valeurs en croissance] Chewy (CHWY) Stock May Trade At A Premium As Earnings Face Scrutiny - Simply Wall St
 - [Bourse de Paris et Europe] L'Europe ouvre en baisse, pénalisée par le pétrole - Boursenews.ma
 - [Banques centrales et taux] La Fed devrait augmenter les taux de 2 à 3 fois en 2027 en raison des préoccupations liées à l'inflation - KuCoin
 - [Chine et Asie] Chinese display chip designer Chipone seeks $750 million in Shanghai IPO - 1470 & 100.3 WMBD
@@ -440,8 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] ‘India offers big opportunities for long-term investors’: Kailash Kulkarni, CEO, HSBC Mutual Fund - The Financial Express
 - [Chine et Asie] Horizon Robotics Drops After Saying BYD to Boost Stake in Chinese Smart Driving Firm - Yicai Global
 - [Intelligence artificielle] Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End - The Motley Fool
-- [Pays émergents] Market outlook 2027: Can cheaper oil, easing yields revive Indian equities? - Business Standard
-- [Anthropic] Anthropic Stock $144.70: 303M-Share Lock-Up Ends Tuesday - FinanceFeeds
-- [Chine et Asie] What are the 5 Hong Kong IPOs highly anticipated in 2027? - South China Morning Post
-- [Banques centrales et taux] Le dollar australien trouve du soutien en Chine, mais les anticipations de hausse des taux de la Fed freinent les acheteurs - www.tmgm.com
-- [Chine et Asie] South Korea's December exports hit record high, annual gr
+- [Pays émergents] 

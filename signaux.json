@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T11:00:36.279072+00:00",
+ "mis_a_jour": "2027-01-01T11:10:35.187113+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47071.8,
+   "prix": 47105.15,
    "devise": "EUR",
-   "jour_pct": 0.47,
-   "mois_pct": -14.32,
-   "volume": 34.85300715,
+   "jour_pct": 0.54,
+   "mois_pct": -14.26,
+   "volume": 35.73062622,
    "volume_relatif": 0.2,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.15,
+   "sigma": 0.18,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO - 740 The FAN",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeE5WemtGak1mMWNwOUlBQl9GT0h5MnlWRzFGb25JTzQtT21LaWRzY1hVaDd2M0lsMDhMMkRNWGh0VWY4YVlsVVRySTZybm1PanlMUWRTNWItcGVTMGh0TjdfRE5yVzV5RHRaUTk0UzdQYnY3WTl4Rk5Pd2RmVG9LZWo3OVA5SWVMMmtGQ3huajBEQWd5N2lhelZXYnJ2Y0NoOVF4YTk3UVM?oc=5",
+   "date": "Thu, 31 Dec 2026 15:41:11 GMT",
+   "vu_le": "2027-01-01T11:10:35.187113+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "BNCcorp and OppFi call off planned bank acquisition - StreetInsider",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWIyc1l4QmZNcmVfVWpIb1FqRXZkRk80bXptSzUxeDlnd2Zmb09Zall5S1dBZUVtYkRpWUd5bHZwTTFONExsOU9BR1lkdjhUWVVmQjM4VzNxUXZtdDExTXRxOWVldkhRbkFYWjAxTHhKYmROeGpXTE85VlV0UXVQdng5cmtMT1l4VzFMbk5MRTdtTkNqM0JHR3c2dm9oQzJwVmhTS1lCeXFCUEJURXdJ?oc=5",
+   "date": "Thu, 31 Dec 2026 15:17:40 GMT",
+   "vu_le": "2027-01-01T11:10:35.187113+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Enlight Acquires 300 MW Wind Project in Romania from OX2 - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPamtCS1gzOHEzeDJueU1hT1F5dGdodE4zbk5HcDRvZllQZlVNRHF6SEVqV1lQUTcyaXFiem9YbURnRTNab2VCa2VrTHpVZzdQTERsV2R6SmU3MXpkY3lodGVrVEs0NFBReWdFRzU4RGFGSzRVREVQT1RzUW9SQTdzOEpCNndRYWpvaUsyaFhwRlpKd2hwRXFrbnVMMWVtT0pm?oc=5",
+   "date": "Thu, 31 Dec 2026 11:16:05 GMT",
+   "vu_le": "2027-01-01T11:10:35.187113+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Adobe Stock Nears $244 Support as AI Growth Fails to Spark Post-Earnings Rally - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGFuZ1ZveHQtY0FHNER2bEdJeGloaHFJd2ZaQWYtVXZ0NmtMM2dIMmVKN1VySG5reGJQZm9HR2N6STF0T1U0SVlXQlR0T1hDQ29uRXRGajY3LWQ1QXd1YkctbVJ5NzV2d1FLaXlZdllLU0Nad1pSVUhJdnhwNkp4MFdrN192WUNEdGp1VU5VSUJ1LXVWZk1CY25jNkpjMGlBQnc0YnJxWTVxWnRzTngtbzQyc1dlU0hy?oc=5",
+   "date": "Thu, 31 Dec 2026 12:40:24 GMT",
+   "vu_le": "2027-01-01T11:10:35.187113+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Chewy (CHWY) Stock May Trade At A Premium As Earnings Face Scrutiny - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSlpXOHZObExpMEpuMVM3UG9yaHRDSk9RLTEzcVMtMkNsTkZIdklQdUxXbldKdmd1THJabzFtSFpKRmN1cjVEVHJVUDJJTWw2NWZqLWstY24tTXFSb0R6Vzk3SW14U0Voa2t5S19MZXdlTzEyVzhEd0RTZXBZclItQUhiZlJ5X1NXOTBjb2F0SGJMX0ZsbjdwY3VOV012Qk54dHpJTHNIaUxlTE9ULVhfNm1FNHV5UFhyUmpjQdIBwgFBVV95cUxOZEg2ZTJIVWFjak8za01ObDN2a25Vak9UdG9mT1FXUGdSd0RtUS1GVHVhbEFZN1dWaU1WcmZsNFZrdWNxLWNUUlNJS2p4MnhKcmRUMzRrZGtCd1RWOFhUTnFvc0ZYZm9QZFpyM0xxbUlpMXp0S3hyajM2RkpkNTItUF95N21PSXBtc0ZUcGhZVVpmV1czenZwbFVDSW9BX01CcmVFRXhPaFJGVWxmdmM1dzM1YVM0X3VNQjdkSU0tcVhoQQ?oc=5",
+   "date": "Fri, 01 Jan 2027 10:06:34 GMT",
+   "vu_le": "2027-01-01T11:10:35.187113+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "L'Europe ouvre en baisse, pénalisée par le pétrole - Boursenews.ma",
@@ -6422,44 +6457,12 @@
    "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CN1RTWWFpeG9pZXR4bWdOMDJhdnR0RVhkSGVnQ1lPU0std3E1VGZNd05PVkU1ME04RGlRc0ViUXdVTHVsMkdULVhCY1Nqb0drMXdza0RkUDd3RENfRXR0djR1NWxSR24tLXZ4SQ?oc=5",
    "date": "Thu, 31 Dec 2026 16:10:27 GMT",
    "vu_le": "2026-12-31T17:00:36.624352+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Stock Brokerages' Year-End Ratings: Shenwan Hongyuan Backs Hesai and Huaxida with HK$80.77 Target Price - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzQmM3NVdiU21Xb0tYX0pNdWNCT3A5UGNhSVZwVE5oZmc4S3E5MWNuaHVzZFNNanZ4dnFmVmY2enp5U042N3BkaGFyaHBtN0huNW9WWG51aHQwclJtbmIwUWZDZnBsSUd1VDJNdGsxTnJ1VEN5UlE?oc=5",
-   "date": "Thu, 31 Dec 2026 09:36:00 GMT",
-   "vu_le": "2026-12-31T17:00:36.624352+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Zhitong Analysis of Stock Connect Holdings in Hong Kong | December 31 - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRzZDUlhRN0hOd3RxM2R3OGJSYUJHczlJcFFwRkh4cmc2SHNHOEk4b0hRUW50MHZ4QkQ0TFVYVVlBNWhHRk9WbE5sbG10djN4alJLRmt3QzJqaHpUVVUtenQ0VlY1Y0xiUWFpVmVCSkZoWWhrQk83ZmtkUEJISlBpUUtnaVNHZGRuVG4yUndxYUZqNmpLUWUwX2RIRGt3dlpCZUc5UnRneUw1b1JW?oc=5",
-   "date": "Thu, 31 Dec 2026 00:30:02 GMT",
-   "vu_le": "2026-12-31T17:00:36.624352+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic prévoit d’accroître ses investissements dans la cybersécurité face aux menaces alimentées par l’intelligence artificielle (IA) - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSzRlWEt0QTM2ckFYZUIyMjFWdkdEZjAzeWhiRkhKZG5WTnVDNkowMkM0QkNRU05IeEs5T3RQX3ktWnZOLWZkcGM1UjJMT0pabDNFZVYzNXFCTUNsNHpJNjI4OVc0RFRJTXRFMUYtQzgtN2hDT3U0ajJxUE1rQXdldVpoQ0V0MzdGRk5TMkJSVkdqRmlYNjMzdV9MRnBBbkZsVjRoY2duSWttU0xjQ0ZXR3YwekVkZ2hEWmlULUwxXzVsM1Etc3V2dF84WVhFWURjRlZnTXlJNEExc3o3Y2c5UzRXVVc2c0ZZMU1tX0JvNTE?oc=5",
-   "date": "Thu, 31 Dec 2026 16:34:14 GMT",
-   "vu_le": "2026-12-31T16:50:40.058842+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The Stock Nobody Expected Just Delivered Wall Street's Biggest 2026 Rally - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdlF5RkotTFRZdno2NFBLb2VlODlSeVNrczc2QmpyekhtM1Jfcy1TcVdVUXJYNXJKa2JwUEszanRyNnViZjJqTVBYeEJleVFIN1BLOXo3U1A2cXE1eE8yTHktaFZJdXNpSnhlUi1iZGdxZXlMMWRSNEVfVkw2U29STG9kRG1SRWw0eVJPZTRqeVJRcWtaSWtSUWZVU1NZOXRWRkVF?oc=5",
-   "date": "Thu, 31 Dec 2026 16:10:27 GMT",
-   "vu_le": "2026-12-31T16:50:40.058842+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Ivanhoe Electric Stock Surges As Trump’s Copper Tariffs Spark Sector-Wide Rally - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYThVdXhMRmFtWVpyWW9OcjRaYllRNzZPdHRHQ1Q5T1pnS2Y5a3YxdXpwbjlUMVRLOWFpS2Rvc29pRnhWQ3lWbTdGS2ZvMDVpNzl0S1U0Y19mNm1nUXMxMWw0YjVpNTg5Q0RDSW1Kb0FfR0JsR3M3VC12dVlDUkJsMnYya21yQjZidS13dFdjMUEyak41LW4yWW85elhMbS0yZ0xtMzNOaUszb1ZDY2ZfaEQwSEhmN1RSNUxEUkt3UzlnaG1fS2lwX21iMjRLYkpMVmZ4dVpB?oc=5",
-   "date": "Thu, 31 Dec 2026 16:15:06 GMT",
-   "vu_le": "2026-12-31T16:50:40.058842+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Pays émergents: HTTP Error 429: Too Many Requests",
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
