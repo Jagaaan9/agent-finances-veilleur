@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T09:30:35.063988+00:00",
+ "mis_a_jour": "2027-01-01T09:40:40.156558+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -10,7 +10,7 @@
    "mois_pct": 37.95,
    "volume": 108006035,
    "volume_relatif": 0.59,
-   "capitalisation": 2050041861816,
+   "capitalisation": 1934153097689,
    "per": null,
    "bourse": "NASDAQ",
    "secteur": "Technology Services",
@@ -214,11 +214,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47007.13,
+   "prix": 47005.73,
    "devise": "EUR",
    "jour_pct": 0.33,
    "mois_pct": -14.44,
-   "volume": 25.79508956,
+   "volume": 27.11219794,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -339,7 +339,7 @@
     "mois_pct": 0.82,
     "volume": 8080687,
     "volume_relatif": 2.84,
-    "capitalisation": 842828896,
+    "capitalisation": 983300315,
     "per": null,
     "bourse": "AMEX",
     "secteur": "Non-Energy Minerals"
@@ -367,7 +367,7 @@
     "mois_pct": -64.58,
     "volume": 158248,
     "volume_relatif": 1.37,
-    "capitalisation": 256235997,
+    "capitalisation": 293400009,
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
@@ -481,7 +481,7 @@
     "mois_pct": 31.06,
     "volume": 506059,
     "volume_relatif": 0.49,
-    "capitalisation": 1331212465,
+    "capitalisation": 1175139279,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -567,7 +567,7 @@
     "mois_pct": 3.54,
     "volume": 540000,
     "volume_relatif": 151.18,
-    "capitalisation": 337505766.40619993,
+    "capitalisation": 333727714.76940006,
     "per": null,
     "bourse": "OTC",
     "secteur": "Commercial Services"
@@ -581,7 +581,7 @@
     "mois_pct": -11.18,
     "volume": 370100,
     "volume_relatif": 90.15,
-    "capitalisation": 2362967277.43692,
+    "capitalisation": 2332542914.63781,
     "per": 6.5,
     "bourse": "OTC",
     "secteur": "Consumer Services"
@@ -595,7 +595,7 @@
     "mois_pct": -0.53,
     "volume": 534927,
     "volume_relatif": 75.85,
-    "capitalisation": 1037450964.7681999,
+    "capitalisation": 1005551368.6067,
     "per": 66.4,
     "bourse": "OTC",
     "secteur": "Consumer Durables"
@@ -637,7 +637,7 @@
     "mois_pct": 0.3,
     "volume": 1000006,
     "volume_relatif": 45.68,
-    "capitalisation": 252749991,
+    "capitalisation": 253125000,
     "per": 103.8,
     "bourse": "NASDAQ",
     "secteur": "Finance"
@@ -665,7 +665,7 @@
     "mois_pct": 1.75,
     "volume": 120000,
     "volume_relatif": 32.19,
-    "capitalisation": 728786019.6729,
+    "capitalisation": 736467517.0376999,
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
@@ -695,7 +695,7 @@
     "mois_pct": 2.64,
     "volume": 142963,
     "volume_relatif": 0.69,
-    "capitalisation": 432248819,
+    "capitalisation": 447815203,
     "per": 26.2,
     "bourse": "EURONEXT",
     "secteur": "Electronic Technology"
@@ -723,7 +723,7 @@
     "mois_pct": 8.59,
     "volume": 726038,
     "volume_relatif": 0.5,
-    "capitalisation": 1639107729,
+    "capitalisation": 1649664080,
     "per": 96.6,
     "bourse": "EURONEXT",
     "secteur": "Consumer Services"
@@ -823,7 +823,7 @@
     "mois_pct": 43.83,
     "volume": 286169,
     "volume_relatif": 0.21,
-    "capitalisation": 640918168,
+    "capitalisation": 630764739,
     "per": null,
     "bourse": "EURONEXT",
     "secteur": "Technology Services"
@@ -893,7 +893,7 @@
     "mois_pct": -2.22,
     "volume": 502397,
     "volume_relatif": 0.6,
-    "capitalisation": 35449839501,
+    "capitalisation": 35043039821,
     "per": 13.4,
     "bourse": "EURONEXT",
     "secteur": "Producer Manufacturing"
@@ -907,7 +907,7 @@
     "mois_pct": -16.88,
     "volume": 212561,
     "volume_relatif": 0.36,
-    "capitalisation": 18027633527,
+    "capitalisation": 17826591037,
     "per": null,
     "bourse": "EURONEXT",
     "secteur": "Consumer Non-Durables"
@@ -1220,7 +1220,7 @@
     "mois_pct": 2.99,
     "volume": 126581,
     "volume_relatif": 16.23,
-    "capitalisation": 5555415518.611925,
+    "capitalisation": 5646217568.495802,
     "per": 22.1,
     "bourse": "XETR",
     "secteur": "Energy Minerals"
@@ -1278,7 +1278,7 @@
     "mois_pct": 2.99,
     "volume": 126581,
     "volume_relatif": 16.23,
-    "capitalisation": 5555415518.611925,
+    "capitalisation": 5646217568.495802,
     "per": 22.1,
     "bourse": "XETR",
     "secteur": "Energy Minerals"
@@ -1306,7 +1306,7 @@
     "mois_pct": 0.75,
     "volume": 157048,
     "volume_relatif": 6.57,
-    "capitalisation": 3377328289.73303,
+    "capitalisation": 3393409281.5206203,
     "per": null,
     "bourse": "LSX",
     "secteur": "Energy Minerals"
@@ -1362,7 +1362,7 @@
     "mois_pct": 8.41,
     "volume": 349498,
     "volume_relatif": 2.01,
-    "capitalisation": 21204054413,
+    "capitalisation": 21141954330,
     "per": null,
     "bourse": "TRADEGATE",
     "secteur": "Communications"
@@ -1383,6 +1383,20 @@
    }
   ],
   "Hong Kong / Chine : plus fortes hausses": [
+   {
+    "symbole": "HKEX:828",
+    "nom": "Dynasty Fine Wines Group Limited",
+    "prix": 0.209,
+    "devise": "HKD",
+    "jour_pct": 91.74,
+    "mois_pct": 99.05,
+    "volume": 19798000,
+    "volume_relatif": 35.22,
+    "capitalisation": 294356839,
+    "per": 48.6,
+    "bourse": "HKEX",
+    "secteur": "Consumer Non-Durables"
+   },
    {
     "symbole": "HKEX:1728",
     "nom": "China Zhengtong Auto Services Holdings Limited",
@@ -1420,7 +1434,7 @@
     "mois_pct": 8.19,
     "volume": 8232900,
     "volume_relatif": 14.91,
-    "capitalisation": 8166376169,
+    "capitalisation": 9823417740,
     "per": null,
     "bourse": "HKEX",
     "secteur": "Technology Services"
@@ -1448,7 +1462,7 @@
     "mois_pct": 29.42,
     "volume": 722000,
     "volume_relatif": 1.57,
-    "capitalisation": 31086201802,
+    "capitalisation": 39046105035,
     "per": 790.7,
     "bourse": "HKEX",
     "secteur": "Health Services"
@@ -1504,24 +1518,10 @@
     "mois_pct": -4.88,
     "volume": 12692000,
     "volume_relatif": 1.6,
-    "capitalisation": 1163212662,
+    "capitalisation": 1395855275,
     "per": 2.4,
     "bourse": "HKEX",
     "secteur": "Producer Manufacturing"
-   },
-   {
-    "symbole": "HKEX:1872",
-    "nom": "Guan Chao Holdings Limited",
-    "prix": 3.585,
-    "devise": "HKD",
-    "jour_pct": 19.9,
-    "mois_pct": 15.65,
-    "volume": 245000,
-    "volume_relatif": 0.68,
-    "capitalisation": 1948586145,
-    "per": null,
-    "bourse": "HKEX",
-    "secteur": "Retail Trade"
    }
   ],
   "Hong Kong / Chine : plus fortes baisses": [
@@ -1618,7 +1618,7 @@
     "mois_pct": -38.25,
     "volume": 511000,
     "volume_relatif": 2.04,
-    "capitalisation": 682477784,
+    "capitalisation": 579849525,
     "per": null,
     "bourse": "HKEX",
     "secteur": "Transportation"
@@ -1682,6 +1682,20 @@
     "secteur": "Health Technology"
    },
    {
+    "symbole": "HKEX:828",
+    "nom": "Dynasty Fine Wines Group Limited",
+    "prix": 0.209,
+    "devise": "HKD",
+    "jour_pct": 91.74,
+    "mois_pct": 99.05,
+    "volume": 19798000,
+    "volume_relatif": 35.22,
+    "capitalisation": 294356839,
+    "per": 48.6,
+    "bourse": "HKEX",
+    "secteur": "Consumer Non-Durables"
+   },
+   {
     "symbole": "HKEX:252",
     "nom": "Southeast Asia Properties & Finance Limited",
     "prix": 2,
@@ -1718,7 +1732,7 @@
     "mois_pct": 28.33,
     "volume": 3030000,
     "volume_relatif": 14.94,
-    "capitalisation": 317535712,
+    "capitalisation": 354351439,
     "per": null,
     "bourse": "HKEX",
     "secteur": "Producer Manufacturing"
@@ -1732,7 +1746,7 @@
     "mois_pct": 8.19,
     "volume": 8232900,
     "volume_relatif": 14.91,
-    "capitalisation": 8166376169,
+    "capitalisation": 9823417740,
     "per": null,
     "bourse": "HKEX",
     "secteur": "Technology Services"
@@ -1746,7 +1760,7 @@
     "mois_pct": -11.88,
     "volume": 4740000,
     "volume_relatif": 14.03,
-    "capitalisation": 400000006,
+    "capitalisation": 352499992,
     "per": 18.3,
     "bourse": "HKEX",
     "secteur": "Producer Manufacturing"
@@ -1792,20 +1806,6 @@
     "per": null,
     "bourse": "HKEX",
     "secteur": "Consumer Durables"
-   },
-   {
-    "symbole": "HKEX:8509",
-    "nom": "Wine's Link International Holdings Limited",
-    "prix": 0.52,
-    "devise": "HKD",
-    "jour_pct": 0.97,
-    "mois_pct": 14.29,
-    "volume": 408000,
-    "volume_relatif": 11.86,
-    "capitalisation": 207999992,
-    "per": 5.6,
-    "bourse": "HKEX",
-    "secteur": "Distribution Services"
    }
   ],
   "Chine continentale : plus fortes hausses": [
@@ -1818,7 +1818,7 @@
     "mois_pct": 13.74,
     "volume": 10494620,
     "volume_relatif": 1.86,
-    "capitalisation": 1003301811,
+    "capitalisation": 1204116028,
     "per": null,
     "bourse": "SZSE",
     "secteur": "Consumer Services"
@@ -1944,7 +1944,7 @@
     "mois_pct": -20.7,
     "volume": 2518539,
     "volume_relatif": 1.39,
-    "capitalisation": 2836916219,
+    "capitalisation": 3404193935,
     "per": 56.6,
     "bourse": "SZSE",
     "secteur": "Process Industries"
@@ -1960,7 +1960,7 @@
     "mois_pct": -88.68,
     "volume": 180209255,
     "volume_relatif": 0.96,
-    "capitalisation": 303802436,
+    "capitalisation": 239844041,
     "per": null,
     "bourse": "SZSE",
     "secteur": "Technology Services"
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -2116,7 +2116,7 @@
     "mois_pct": 2.38,
     "volume": 4185365,
     "volume_relatif": 13.68,
-    "capitalisation": 4810587636.8,
+    "capitalisation": 5215575904,
     "per": 37.7,
     "bourse": "SSE",
     "secteur": "Miscellaneous"
@@ -2172,7 +2172,7 @@
     "mois_pct": 29.41,
     "volume": 93547060,
     "volume_relatif": 7.93,
-    "capitalisation": 2652856010,
+    "capitalisation": 2851604201,
     "per": null,
     "bourse": "SSE",
     "secteur": "Finance"
@@ -2200,7 +2200,7 @@
     "mois_pct": -5.94,
     "volume": 19170930,
     "volume_relatif": 7.26,
-    "capitalisation": 8068386994,
+    "capitalisation": 7828880367,
     "per": 16.0,
     "bourse": "SZSE",
     "secteur": "Retail Trade"
@@ -2668,8 +2668,8 @@
     "devise": "INR",
     "jour_pct": 20.0,
     "mois_pct": 10.12,
-    "volume": 753808,
-    "volume_relatif": 2.55,
+    "volume": 757494,
+    "volume_relatif": 2.56,
     "capitalisation": 323924387,
     "per": 29.5,
     "bourse": "BSE",
@@ -2684,10 +2684,24 @@
     "mois_pct": 5.49,
     "volume": 132182,
     "volume_relatif": 13.82,
-    "capitalisation": 16661386909,
+    "capitalisation": 19989662926,
     "per": 985.5,
     "bourse": "NSE",
     "secteur": "Utilities"
+   },
+   {
+    "symbole": "BSE:HIRECT",
+    "nom": "Hirect Limited",
+    "prix": 660.15,
+    "devise": "INR",
+    "jour_pct": 19.99,
+    "mois_pct": -26.63,
+    "volume": 162216,
+    "volume_relatif": 29.92,
+    "capitalisation": 19750443943,
+    "per": 67.8,
+    "bourse": "BSE",
+    "secteur": "Producer Manufacturing"
    },
    {
     "symbole": "NSE:FISCHER",
@@ -2696,7 +2710,7 @@
     "devise": "INR",
     "jour_pct": 19.98,
     "mois_pct": -11.51,
-    "volume": 53247443,
+    "volume": 53253171,
     "volume_relatif": 5.48,
     "capitalisation": 12553607546,
     "per": 92.4,
@@ -2710,7 +2724,7 @@
     "devise": "INR",
     "jour_pct": 19.96,
     "mois_pct": -9.94,
-    "volume": 4902178,
+    "volume": 4902759,
     "volume_relatif": 7.88,
     "capitalisation": 12553607546,
     "per": 92.5,
@@ -2724,8 +2738,8 @@
     "devise": "INR",
     "jour_pct": 19.96,
     "mois_pct": 13.83,
-    "volume": 235799,
-    "volume_relatif": 3.67,
+    "volume": 236539,
+    "volume_relatif": 3.68,
     "capitalisation": 948413216,
     "per": null,
     "bourse": "NSE",
@@ -2738,54 +2752,26 @@
     "devise": "INR",
     "jour_pct": 19.91,
     "mois_pct": 13.63,
-    "volume": 242029,
-    "volume_relatif": 26.43,
-    "capitalisation": 948413216,
+    "volume": 242084,
+    "volume_relatif": 26.44,
+    "capitalisation": 959021906,
     "per": null,
     "bourse": "BSE",
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "BSE:HIRECT",
-    "nom": "Hirect Limited",
-    "prix": 656.95,
-    "devise": "INR",
-    "jour_pct": 19.41,
-    "mois_pct": -26.98,
-    "volume": 157438,
-    "volume_relatif": 29.04,
-    "capitalisation": 19750443943,
-    "per": 67.5,
-    "bourse": "BSE",
-    "secteur": "Producer Manufacturing"
-   },
-   {
     "symbole": "NSE:HIRECT",
     "nom": "Hirect Limited",
-    "prix": 655.65,
+    "prix": 656.9,
     "devise": "INR",
-    "jour_pct": 19.18,
-    "mois_pct": -25.92,
-    "volume": 5217126,
-    "volume_relatif": 55.03,
-    "capitalisation": 19750443943,
-    "per": 67.4,
+    "jour_pct": 19.4,
+    "mois_pct": -25.78,
+    "volume": 5302730,
+    "volume_relatif": 55.94,
+    "capitalisation": 19507553353,
+    "per": 67.5,
     "bourse": "NSE",
     "secteur": "Producer Manufacturing"
-   },
-   {
-    "symbole": "NSE:RBS",
-    "nom": "Ramdevbaba Solvent Limited",
-    "prix": 67.85,
-    "devise": "INR",
-    "jour_pct": 19.04,
-    "mois_pct": -14.11,
-    "volume": 133600,
-    "volume_relatif": 3.81,
-    "capitalisation": 1397938837.5,
-    "per": 7.6,
-    "bourse": "NSE",
-    "secteur": "Process Industries"
    },
    {
     "symbole": "NSE:DHARAN",
@@ -2794,12 +2780,26 @@
     "devise": "INR",
     "jour_pct": 16.67,
     "mois_pct": -46.15,
-    "volume": 14562665,
-    "volume_relatif": 0.31,
+    "volume": 15027206,
+    "volume_relatif": 0.32,
     "capitalisation": 993464065,
     "per": null,
     "bourse": "NSE",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "NSE:UJINPHARMA",
+    "nom": "Ujin Pharma Limited",
+    "prix": 222,
+    "devise": "INR",
+    "jour_pct": 16.57,
+    "mois_pct": 33.73,
+    "volume": 83129448,
+    "volume_relatif": null,
+    "capitalisation": 14614335723,
+    "per": null,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    }
   ],
   "Inde : plus fortes baisses": [
@@ -2824,7 +2824,7 @@
     "devise": "INR",
     "jour_pct": -20.0,
     "mois_pct": -34.72,
-    "volume": 112166,
+    "volume": 112293,
     "volume_relatif": 1.75,
     "capitalisation": 15715738628,
     "per": null,
@@ -2838,7 +2838,7 @@
     "devise": "INR",
     "jour_pct": -20.0,
     "mois_pct": -31.32,
-    "volume": 3672796,
+    "volume": 3674499,
     "volume_relatif": 2.16,
     "capitalisation": 29889827133,
     "per": null,
@@ -2852,9 +2852,9 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -33.03,
-    "volume": 1127776,
+    "volume": 1127797,
     "volume_relatif": 0.83,
-    "capitalisation": 31052349623,
+    "capitalisation": 28795210029,
     "per": 57.0,
     "bourse": "BSE",
     "secteur": "Distribution Services"
@@ -2866,7 +2866,7 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -34.87,
-    "volume": 12448552,
+    "volume": 12478832,
     "volume_relatif": 0.66,
     "capitalisation": 31052349623,
     "per": 55.5,
@@ -2880,7 +2880,7 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -31.2,
-    "volume": 219874,
+    "volume": 219891,
     "volume_relatif": 2.78,
     "capitalisation": 29889827133,
     "per": null,
@@ -2894,12 +2894,26 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -34.97,
-    "volume": 1036135,
+    "volume": 1036976,
     "volume_relatif": 0.69,
     "capitalisation": 15715738628,
     "per": null,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "BSE:MKEXIM",
+    "nom": "M.K. Exim (India) Limited",
+    "prix": 36,
+    "devise": "INR",
+    "jour_pct": -10.45,
+    "mois_pct": -28.04,
+    "volume": 128612,
+    "volume_relatif": 26.47,
+    "capitalisation": 1622763422,
+    "per": null,
+    "bourse": "BSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "NSE:TFCILTD",
@@ -2908,8 +2922,8 @@
     "devise": "INR",
     "jour_pct": -10.0,
     "mois_pct": -48.58,
-    "volume": 2632773,
-    "volume_relatif": 0.2,
+    "volume": 2668191,
+    "volume_relatif": 0.21,
     "capitalisation": 57617519142,
     "per": 25.4,
     "bourse": "NSE",
@@ -2928,20 +2942,6 @@
     "per": null,
     "bourse": "NSE",
     "secteur": "Industrial Services"
-   },
-   {
-    "symbole": "BSE:TFCILTD",
-    "nom": "Tourism Finance Corporation of India Limited",
-    "prix": 89.64,
-    "devise": "INR",
-    "jour_pct": -10.0,
-    "mois_pct": -48.5,
-    "volume": 7224301,
-    "volume_relatif": 4.39,
-    "capitalisation": 57617519142,
-    "per": 25.4,
-    "bourse": "BSE",
-    "secteur": "Finance"
    }
   ],
   "Inde : volumes anormaux": [
@@ -2962,28 +2962,28 @@
    {
     "symbole": "NSE:BAJEL",
     "nom": "Bajel Projects Limited",
-    "prix": 134.9,
+    "prix": 136.36,
     "devise": "INR",
-    "jour_pct": 6.84,
-    "mois_pct": -10.66,
-    "volume": 58707041,
-    "volume_relatif": 331.55,
+    "jour_pct": 8.0,
+    "mois_pct": -9.7,
+    "volume": 59102459,
+    "volume_relatif": 333.78,
     "capitalisation": 14204505594,
-    "per": 63.5,
+    "per": 64.2,
     "bourse": "NSE",
     "secteur": "Industrial Services"
    },
    {
     "symbole": "NSE:STARCEMENT",
     "nom": "Star Cement Ltd.",
-    "prix": 167.05,
+    "prix": 165.85,
     "devise": "INR",
-    "jour_pct": 13.97,
-    "mois_pct": -1.8,
-    "volume": 27918123,
-    "volume_relatif": 196.53,
+    "jour_pct": 13.15,
+    "mois_pct": -2.5,
+    "volume": 30628646,
+    "volume_relatif": 215.61,
     "capitalisation": 58788040844,
-    "per": 20.0,
+    "per": 19.8,
     "bourse": "NSE",
     "secteur": "Non-Energy Minerals"
    },
@@ -3004,42 +3004,42 @@
    {
     "symbole": "NSE:HIRECT",
     "nom": "Hirect Limited",
-    "prix": 655.65,
+    "prix": 656.9,
     "devise": "INR",
-    "jour_pct": 19.18,
-    "mois_pct": -25.92,
-    "volume": 5217126,
-    "volume_relatif": 55.03,
-    "capitalisation": 19750443943,
-    "per": 67.4,
+    "jour_pct": 19.4,
+    "mois_pct": -25.78,
+    "volume": 5302730,
+    "volume_relatif": 55.94,
+    "capitalisation": 19507553353,
+    "per": 67.5,
     "bourse": "NSE",
     "secteur": "Producer Manufacturing"
    },
    {
     "symbole": "NSE:WAAREERTL",
     "nom": "Waaree Renewable Technologies Ltd",
-    "prix": 605,
+    "prix": 602.15,
     "devise": "INR",
-    "jour_pct": 11.0,
-    "mois_pct": -21.49,
-    "volume": 14975285,
-    "volume_relatif": 52.15,
-    "capitalisation": 59010788945,
-    "per": 13.6,
+    "jour_pct": 10.48,
+    "mois_pct": -21.86,
+    "volume": 15352634,
+    "volume_relatif": 53.47,
+    "capitalisation": 56881456698,
+    "per": 13.5,
     "bourse": "NSE",
     "secteur": "Utilities"
    },
    {
     "symbole": "BSE:BAJEL",
     "nom": "Bajel Projects Limited",
-    "prix": 134.95,
+    "prix": 136.5,
     "devise": "INR",
-    "jour_pct": 7.19,
-    "mois_pct": -10.36,
-    "volume": 644797,
-    "volume_relatif": 51.73,
+    "jour_pct": 8.42,
+    "mois_pct": -9.33,
+    "volume": 653817,
+    "volume_relatif": 52.46,
     "capitalisation": 14204505594,
-    "per": 63.5,
+    "per": 64.3,
     "bourse": "BSE",
     "secteur": "Industrial Services"
    },
@@ -3058,6 +3058,20 @@
     "secteur": "Retail Trade"
    },
    {
+    "symbole": "NSE:ADROITIND",
+    "nom": "Adroit Industries (India) Limited",
+    "prix": 173.8,
+    "devise": "INR",
+    "jour_pct": 13.78,
+    "mois_pct": 0.13,
+    "volume": 6531750,
+    "volume_relatif": 45.1,
+    "capitalisation": 6929609224,
+    "per": null,
+    "bourse": "NSE",
+    "secteur": "Producer Manufacturing"
+   },
+   {
     "symbole": "NSE:SYLVANPLY",
     "nom": "Sylvan Plyboard (India) Limited",
     "prix": 42.05,
@@ -3070,20 +3084,6 @@
     "per": 10.4,
     "bourse": "NSE",
     "secteur": "Non-Energy Minerals"
-   },
-   {
-    "symbole": "NSE:ZYDUSWELL",
-    "nom": "Zydus Wellness Limited",
-    "prix": 434,
-    "devise": "INR",
-    "jour_pct": 2.67,
-    "mois_pct": -3.98,
-    "volume": 5249173,
-    "volume_relatif": 31.11,
-    "capitalisation": 131941248482,
-    "per": 56.1,
-    "bourse": "NSE",
-    "secteur": "Consumer Non-Durables"
    }
   ],
   "États-Unis : meilleures performances sur 1 mois": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 34440633083,
     "per": null,
@@ -3152,7 +3152,7 @@
     "mois_pct": 68.92,
     "volume": 6220912,
     "volume_relatif": 0.68,
-    "capitalisation": 3219795374,
+    "capitalisation": 3381995608,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -3166,7 +3166,7 @@
     "mois_pct": 68.58,
     "volume": 2845799,
     "volume_relatif": 0.9,
-    "capitalisation": 372878860,
+    "capitalisation": 389272982,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Consumer Services"
@@ -3251,8 +3251,8 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
-    "capitalisation": 1618922158359.8188,
+    "volume_relatif": 0.46,
+    "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
     "secteur": "Technology Services"
@@ -3322,7 +3322,7 @@
     "mois_pct": 21.4,
     "volume": 121517,
     "volume_relatif": 0.17,
-    "capitalisation": 842144813,
+    "capitalisation": 845103817,
     "per": null,
     "bourse": "LSE",
     "secteur": "Commercial Services"
@@ -3364,27 +3364,13 @@
     "mois_pct": 19.65,
     "volume": 435857,
     "volume_relatif": 0.49,
-    "capitalisation": 3348777113,
+    "capitalisation": 3316731399,
     "per": 5.4,
     "bourse": "LSE",
     "secteur": "Miscellaneous"
    }
   ],
   "États-Unis : grosses sociétés à PER bas": [
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 277.68,
-    "devise": "USD",
-    "jour_pct": -0.26,
-    "mois_pct": -4.83,
-    "volume": 15032941,
-    "volume_relatif": 0.76,
-    "capitalisation": 3427268329224,
-    "per": 14.5,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
    {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
@@ -3424,6 +3410,20 @@
     "volume_relatif": 1.06,
     "capitalisation": 3427268329224,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 277.68,
+    "devise": "USD",
+    "jour_pct": -0.26,
+    "mois_pct": -4.83,
+    "volume": 15032941,
+    "volume_relatif": 0.76,
+    "capitalisation": 3417987319519,
+    "per": 14.5,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3506,7 +3506,7 @@
     "mois_pct": -0.09,
     "volume": 2218716,
     "volume_relatif": 0.79,
-    "capitalisation": 405157891839.6252,
+    "capitalisation": 402568255166.28674,
     "per": 12.0,
     "bourse": "OTC",
     "secteur": "Technology Services"
@@ -3522,7 +3522,7 @@
     "mois_pct": 43.83,
     "volume": 286169,
     "volume_relatif": 0.21,
-    "capitalisation": 640918168,
+    "capitalisation": 630764739,
     "per": null,
     "bourse": "EURONEXT",
     "secteur": "Technology Services"
@@ -3564,7 +3564,7 @@
     "mois_pct": 14.35,
     "volume": 934010,
     "volume_relatif": 0.18,
-    "capitalisation": 45932389360,
+    "capitalisation": 45972276216,
     "per": 11.4,
     "bourse": "EURONEXT",
     "secteur": "Communications"
@@ -3606,7 +3606,7 @@
     "mois_pct": 10.11,
     "volume": 115942,
     "volume_relatif": 0.28,
-    "capitalisation": 22110242889,
+    "capitalisation": 22017976570,
     "per": 16.7,
     "bourse": "EURONEXT",
     "secteur": "Technology Services"
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Is Anthropic Stock a Buy Below 170? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb0djQjI4NGluUjJxUmZHdFU5UXB5SFlRazV4Z0VRc1NtVU1QbUNGMVk0VXJSTE14TUlaYVVTM3pZdXJEeDJwcnVKUS1RTHdIYW1JaFMzR3g4X1RlSzUwdGtYWkNmaTZuMkdHN1h5STdFTU9CZkxDTWhWd1gxVHpIM2hHdE1RajZ3RER3YXhXbEt2MmptVEtnNGlB?oc=5",
+   "date": "Fri, 01 Jan 2027 09:26:02 GMT",
+   "vu_le": "2027-01-01T09:40:40.156558+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Eternal, Urban Company, Honasa shares rally up to 5%, scale fresh highs - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPN3VVcHlFZUFiQlhQYmV0SHNERjNfZUdvbVpFUks3TTZBblR5Xy1YdDlMVDR2OF81N3BMbHdSNTFqeFBJN3E0U2U3Y1dTazFCZUdLYjhoYUNiTkI4UGtodGZVY0hhUFZTMjNyY2ZkVVRCMk14VGlsRENGUEN3N3pJQzRzaVFCcXJNQzNZaXRNU0JJNXdEZldTejlXNnVWZk9ldmd3RXBER3pjREVsb3RaTFhLWW5aZk9RaW5hRUliamJURFBpSjdScHJNNUbSAdIBQVVfeXFMTjJ5ZDJDQjMxVm51c1pkNG5HWHI5bTFDanhvWlhya0hubHBhYkxYY0NULWdSSjluMk5BbkFHQmJ6Y2VqbnRpYzNjb0VPWm5QTE9ud1lkT1BKR3I1TzdLdDd6dEtWY1dacnlNVkhsVlFZYWxSUWhkbm9naFFlbkJwOElBdDN1ejVvaFZsNmFSUEtwQWpUUW1RTzVmbWZUTXYzbHlobHk5VlI3U2RqaVdZdEhiTEdLQ2NpSk5ZemV3cVRacGR2bFA0MVpUQlk2aEh1TF93?oc=5",
+   "date": "Fri, 01 Jan 2027 09:28:25 GMT",
+   "vu_le": "2027-01-01T09:40:40.156558+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Cupid shares rally 15% after intraday crash on upbeat ₹281 crore Q3 revenue estimate; stronger full-year growth ahead? - Upstox",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZENiVjkxNWpLbXI5eXNSNWNhMEpuY3djemVzckNJUmpMT1JCdnBKd1l2Y25BZ0l3dk1zNzNVNGpLYTdKcmU2VWM4ZEVRRjhXRmlONGgzZG5sUXRiSU80bGthWDZUTTFmeVFxcmFwY1QzVXpoWDM5cmxWWU91UmVKWW4yVEZVMk1WQ25OcFkyQVh3YXRmU2xJN2h4cjJkSWJ2cU81dFVYUUpSdzc0UUczSlluQTFXdHlZY3JzNmd1enJRZVVxaE1SSkVxWVhXY0F1aFZUYjFMbk01Y2FmT2tJRTViYXcxQVliWWlCekF0ZDNJMUpwSndBcVJrOWM?oc=5",
+   "date": "Fri, 01 Jan 2027 03:05:55 GMT",
+   "vu_le": "2027-01-01T09:40:40.156558+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "HK logs over 55m visitor arrivals in 2026, hitting post-pandemic high - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyMnZJSlJmbXp6NEZlRFcyZEZ3VzNxQUdnVWZSN09zMVVKOVlaYVNwUGhFR2F2OWl4dUFHNzBBV1Jmb1ZTNU92TWtpbUhIaHJUb0QxaWJoYjhhUQ?oc=5",
+   "date": "Thu, 31 Dec 2026 12:14:00 GMT",
+   "vu_le": "2027-01-01T09:40:40.156558+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbkh3bXBfdTVwV3plWjBoQ19CVmR6SFY1QVJfOTI0eFpqUWd1X3A1djZ2cTk4elRCdjJsdDBDblJXZk9hdVl6ejR3elYyNWNZcXRhWTQ0akZ1Y2kwbFFjNFg4cGpINVBEcDN4VEdpMy05VlNJUzNlZTh3OXJJX1R0bmVuN05QNGN0UXhCTFhTX0RSc21TcE5qdjRTQ3BlV0lMeEpST3NvOTJYMndVYVI5YXVpN1Q4c3Z3Mk51dXFobElBNy02M09jYmI3b256SXp0TTZ1UVFFcnQ3SWRRdFZrU1FzcTNIWmJqcnU2eTVPY1NxZzc5Zk5CWA?oc=5",
+   "date": "Fri, 01 Jan 2027 08:38:11 GMT",
+   "vu_le": "2027-01-01T09:40:40.156558+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally? - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ1R1UFBEWjBlNXhaOUstUFljdVdQYnVNMkY3WTdiREZrR19GWHlKOGdQSEhBb2RJYXZzLXdObVk4NklpazVWeUlpYmZSbHQya3BGaTRFUzNZb1E2S1doUjlLb09SQU9xQUd4NjBndGo0Z2lBbFlzQ1BfYXlpMVQ5X3dZbUdmZGF4OENiUkEwTFVrWmZ6UkZpUG1zUG9TVlFkWTRvcl9LZWxDY3JGWDNHU24yRXdaNzJEMDYzRGZXU2VSMFVNTDdualE3bTFWWHZBZFE?oc=5",
+   "date": "Thu, 31 Dec 2026 13:29:14 GMT",
+   "vu_le": "2027-01-01T09:40:40.156558+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Large-Cap Segment Sees Mixed Performance Amid Defensive and Cyclical Divergence - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORmVTY2VCSks5MktlU1dTZEx6ZlFHaWctdUdfeW9XeFhRWGQxNzJQNVZtTXNpelRpWFUzMGZuaG5lYTc4MGhNc1ptVTJsNnZMeWhLMVRBSUxON21reVN1QzJjWWZlQlBackY3a3RWSzItSDlGZHJ6ZHJpRlNVNGlfbWtDTWJMZ1ROTDI5YXd6VTdsS3Y2d1JuTDlOUDFyS3lpODcyZVZxYlVhNlJONXJxSko5SmpYb1FWZXF1UDlCSHFiOVBJMUtjUkkzS1pJdjBRR3gzXw?oc=5",
+   "date": "Fri, 01 Jan 2027 06:30:08 GMT",
+   "vu_le": "2027-01-01T09:40:40.156558+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Measures facilitating talent movement deepen SARs-mainland ties - chinadailyhk",
@@ -6409,56 +6458,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSk1KWFZoSE1OZXU0OGxlM2RqX3h5MFdTQW4zR1phSzYzVWtpUjUwQUFpM1pndmNqbXJDRzZMOGRBZmtvYmQ2QkNSZDRuTW82eC1QamZwYWVZLTR3NlNhbWloWmFFUHhvNEIyN1NfUFJqcFB3Rml6X2FzYTJYNlo4SklwWEJVejNTMXdpcXBueEhwaVBhNzVlN0xRdG1wRXNpYks4Z3Zyem5TNUhlSkhBNjFRV01XbGxfVWlxeU13aGh6WVpnbHBZ?oc=5",
    "date": "Thu, 31 Dec 2026 14:37:56 GMT",
    "vu_le": "2026-12-31T15:50:38.847261+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Market Cap Pushes Back Over $1T -- Market Talk - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMS13cDdMQlFhRFdKdXdMcXFPZG4xRHZ6UHhzOXFGZ3YxTjJkLVhwZjMyVVZnWHFtX3pBRUE1OU0tV1otWTY5bXVFcWNycWRUYXdublhaZk9haE9LdWJ5OWxPX1VLRGFYcGQwYmJEQzRBT0F5WTB6YXo5T1phS2M3NUR2azZvekFMOWpER0JfSnBWaGxVa1hDTjRR?oc=5",
-   "date": "Thu, 31 Dec 2026 14:57:51 GMT",
-   "vu_le": "2026-12-31T15:50:38.847261+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourses mondiales : une année 2026 dans le vert, mais à plusieurs vitesses - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3NDR3owUEdkVzZsaWN2WEtNYW9ITUU0WEZjVnc3RUFHZ3Z2dF9iV0FralJXRl9rZUE1SHJuSmxIZ05WYmVScUlhcElJTll1TGc4dG9RNVpuZWN1QTNvdEdDc1NRQ3JHY3k0S0xodjlOb3JrRmF3ZEU3eXc5NkJVRHZoZmlPclhucTliX0otaGRmQWhKNnh6Zk9fNGhNUQ?oc=5",
-   "date": "Thu, 31 Dec 2026 14:21:34 GMT",
-   "vu_le": "2026-12-31T15:40:39.531267+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Two Record Streaks Are Sending a Crucial Signal for Bitcoin in 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdkV1Yll6dHVTNFZlclV5MzdFOTRzaEN4WWpKVkpPSVg0ZDl4Y0lNXzZHSHFrYjgxUmlVV3NCOENQdVl1cnlPQ2RKUGlvaWNaSllZU1Y3dlEwY19saS0tMDF3aUhCdEc3dkM1NjhLWVNKeUN6djdVWWRPbFdLVGdLcUVLVG1QVEtkQjlpMUpYM25CRHZwX3VsVnJ0bzNFNzlo?oc=5",
-   "date": "Thu, 31 Dec 2026 15:04:01 GMT",
-   "vu_le": "2026-12-31T15:40:39.531267+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why Anthropic shares are tumbling on Thursday? - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNURUUEg5dXJVMlh5V1ppeWNzNXBVT0pmUkhCUkZQeTFOYmdrWVAyWkRCdXRrdjJnRkc2N0hyUFg2U2REc1RlOTNDWDUySlR3OVBGYk1aZ2d0bm8tQWZPZEc3NjA4ZHBTY3gxU1FXT2ZDUTE1bk4telBOYUZral9MUTJxck54aWJiX1Jvcw?oc=5",
-   "date": "Thu, 31 Dec 2026 15:21:53 GMT",
-   "vu_le": "2026-12-31T15:30:43.144638+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "S&P 500 - Les actions à suivre jeudi: Anthropic, Freeport-McMoRan, Southern Copper, Strategy, Abbott - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajJ4VkVQREd6anpNakw3V3RrMHBkQThxcTJ0OHR0UjktLW1zaFA0a0tqWklTQ1VtcnN6cmw3ai0wbmRFUG1EMEQ2U0dCWDgzR2NRUE15RmhKX2tsYS0xVDFpUmtMekEycVJpaGw2dUNwa2dkbTg5czk3U3I1VldLX0QyX1JEOE4xaGt5dU1BQXpib1cwWjlHOUNFbHlrbl84RF9iVTdoZmpMeDN0VTlFN1lYMWRHV28?oc=5",
-   "date": "Thu, 31 Dec 2026 15:19:42 GMT",
-   "vu_le": "2026-12-31T15:30:43.144638+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Pourquoi l’action Anthropic chute-t-elle jeudi ? - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOXzNZVlB5OFVEZ2U4UUVPdEUxWkowelN1YWhHUU1fX2luczhYeF8yczJCR0RPS2taRlU1N3FRRU52a002YjVMRlE3NllhVFBWNEhoLXJZWEVEZXl5aEhFbl9lTTlRbTU4cktHMkFmM1hJa29UTVdEa05BRUZMcjJwdExKZE9IWmt1eTBRalh2UGdDYUJG?oc=5",
-   "date": "Thu, 31 Dec 2026 15:19:00 GMT",
-   "vu_le": "2026-12-31T15:30:43.144638+00:00",
-   "a_lire": true
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "S&P 500 - Les actions à suivre jeudi : Anthropic, Freeport-McMoRan, Southern Copper, Strategy, Abbott - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdEZISDBkQW4zbXdCLVM1bDl3QWxVbHgwLWo4MEtNbjNFWjBGY0l1Z25nYUY3NlVMOUhzR245UU5YZ2lWa2diLVhZcTFabWRkc0hGYjhEWV91RklONzQ4eXNkUVAzdjBZdUhrak5MdDlRR3VWbFp4c2VfM0hmNkRZSlBBUnR5NG1fZDJIV01SblFOaVlhRDlMRWhJUEphM1ZBYzhVcWR3aHUxWjVMNjhpU0VNU1Budi1ETzh3SmgtMWpLaEJuVWFCYkxCclFKNHBwOWRqZWFsYUZDOU1fQTZjaU9JenFWZzA?oc=5",
-   "date": "Thu, 31 Dec 2026 15:20:14 GMT",
-   "vu_le": "2026-12-31T15:30:43.144638+00:00"
   }
  ],
  "erreurs": [],
