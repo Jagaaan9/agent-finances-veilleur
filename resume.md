@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45212.46 EUR, jour -3.5 %, soit -1.2 sigmas (1 jour sur 5), mois -17.71 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45174.26 EUR, jour -3.58 %, soit -1.2 sigmas (1 jour sur 5), mois -17.78 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -196,8 +196,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -332,6 +332,16 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Forecast 2027: How the Rally Could Shape an OpenAI IPO - FXEmpire
+- [Anthropic (FR)] Celui qui allume la flamme de la connaissance. - Vietnam.vn
+- [Marchés mondiaux] Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - AP News
+- [Intelligence artificielle] These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - Yahoo Finance
+- [Intelligence artificielle] Cyberthreats, chip pressures to mount in 2027 as AI continues mainstream march - The Straits Times
+- [Introductions en bourse] SPCX Rises After Hours On AI-Driven Revenue Surge And First Profit Since IPO - Stocktwits
+- [Rachats et fusions] Wilson Sonsini Goodrich & Rosati - yespress.io
+- [Pays émergents] Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk - Energy Connects
+- [Défense, énergie, matières premières] Moog Inc. (MOG-B) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback? - The Motley Fool
 - [Bourse de Paris et Europe] CAC40 : Fait du surplace - Bourse Direct
 - [Rachats et fusions] Cohen Tauber Spievack & Wagner P.C. - Manhattan business law firm - yespress.io
 - [Petites valeurs en croissance] FedEx (FDX) Stock Still Looks Undervalued Following Its 65% Run - Simply Wall St
@@ -437,12 +447,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] How Aussie shares measured up against the world in 2026 - The Australian
 - [Crypto] Has Buying Bitcoin on New Year’s Day Historically Paid Off? - Yahoo Finance
 - [Marchés mondiaux] Goldman Sachs names 3 stocks poised to rally in 2027 - Invezz
-- [Banques centrales et taux] Le Dow Jones perd 447 points, Wall Street clôture 2026 sur une note morose - TradingView
-- [Résultats d'entreprises] Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit - The Globe and Mail
-- [Défense, énergie, matières premières] LMT Stock Tracks Best Week Since Mid-August: CEO Calls Defense Demand ‘Permanent’ As $300M Texas Expansion Takes Shape - Stocktwits
-- [Crypto] Bitcoin Forecast 2027: BTC Will Make a Comeback This Year If History Repeats - FXEmpire
-- [Anthropic] Anthropic Stock Falls Below Wall Street's Average Target: What's Going On? - NewsBreak: Local News & Alerts
-- [Anthropic] Anthropic Stock Gets a $165 Price Target as Rosenblatt Turns Its Attention to AI Agents - TipRanks
-- [Bourse de Paris et Europe] CAC 40 : derrière une hausse en trompe-l'œil, cette rechute de Kering et Stellantis qui menace votre portefeuille pour 2027 - Bourse Inside
-- [Intelligence artificielle] Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail
-- [Intelligence artificielle] U.S. AI chip export crackdown bill set to become law, risking renewed trade tensions with China - The Glo
+- [Banques centrales et taux] Le Dow Jones perd 447 points, Wall Street clôture 2026 sur une note m

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T21:40:51.588464+00:00",
+ "mis_a_jour": "2027-01-01T21:50:36.825672+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45212.46,
+   "prix": 45174.26,
    "devise": "EUR",
-   "jour_pct": -3.5,
-   "mois_pct": -17.71,
-   "volume": 106.88107499,
-   "volume_relatif": 0.61,
+   "jour_pct": -3.58,
+   "mois_pct": -17.78,
+   "volume": 109.83017582,
+   "volume_relatif": 0.62,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -1.17,
+   "sigma": -1.2,
    "rarete_1_jour_sur": 5
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,76 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Forecast 2027: How the Rally Could Shape an OpenAI IPO - FXEmpire",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVUlmZ2c4SUpBdEtvOEJXVThvNnA4UlBVSGdrZGIzdEU3SEk2RmZYZmNFQ0VXeGlXTFVwckxOZDl6UUlUcjNlTkc0NWRtX2taVmlyZzQ1YjhSYU14aUVoUEJyaWpvZ2JSR3J5UUVjQXFGakQweHUwZFJ2TnU3bHItSWpRWmtJQlFiWDlwNjJHSlR4cTZhV195NU5VM1FUZk5TRFlublBGYl9jNnFtYlN0bW1FTWZmSjZ6b1RnZg?oc=5",
+   "date": "Fri, 01 Jan 2027 21:42:13 GMT",
+   "vu_le": "2027-01-01T21:50:36.825672+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Celui qui allume la flamme de la connaissance. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40Q0FVTVRxakJ2bUpxRnFrQ29tY2J4RmtqdGluVFg5QnQteHhWRHY3d2RQSGJ3b3hhV2VOWjNWTVNzTVVVX28zVDBYcDZUTWFTcGlPRzJ0ZklCZWxLZ1lXeWVLUXE0ZGFtTVE?oc=5",
+   "date": "Fri, 01 Jan 2027 16:14:07 GMT",
+   "vu_le": "2027-01-01T21:50:36.825672+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - AP News",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
+   "date": "Thu, 31 Dec 2026 22:44:00 GMT",
+   "vu_le": "2027-01-01T21:50:36.825672+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQThlQkYybGNzOXd3VDR1VjZkS0hPc3laUkVxaXIzX3V3UmRkOHlxQXllUW15TVdQOUxoak9tRFR2dGFKRy1LVlBBSzNnWXQ4NGtRNWhPRElSZ2V0S0g0cXRUalZKczM4TC1tZkdHMHRRWlB0M212NnlmMGVobkdGSjlMVTNqMkRsT1pwWG5JRUh1QQ?oc=5",
+   "date": "Fri, 01 Jan 2027 15:20:02 GMT",
+   "vu_le": "2027-01-01T21:50:36.825672+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Cyberthreats, chip pressures to mount in 2027 as AI continues mainstream march - The Straits Times",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWUZodE0zU0xmeUNxMWxXUzhGcVF0TGhWeEl1ZDJzbmNrM1ppbHJrQmR5cWlhS05tN3dxMktjRmw0RWRscEFaSkdRYkZ3U0xDMF82R29hcEt3WFFCWE0tOWoxenlMWTdyRkZPNWlnRjI4YVRxOGZxWHVCSnVsdTFGaXZIV3hTQm5KY0hJRVFyYWpNYUtJTTJjYXFCMmRZYkFEVk1IRlJWT1JTOVczZHkya2hn?oc=5",
+   "date": "Fri, 01 Jan 2027 21:00:00 GMT",
+   "vu_le": "2027-01-01T21:50:36.825672+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "SPCX Rises After Hours On AI-Driven Revenue Surge And First Profit Since IPO - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRzRYb2JISWNiWmE3UjhVVWRSanBvMGU5aTNJanRsNGhIYU9TLWdBVXJMdWVTTHZ2SjJNaFdxUF9YdjUydmdEZk9yVkRiOGt1c0thRENWV2FFWTNucXoxX1Y2WGZfT2VSOGdaY0pBWjF5UVN5ek14aU9GS1dGZDdicWJmemhlSXBxOC01UnFTNHhJS2E1bk5aMHlTM0xCM3JaZTJDY2sxU21iY0RZNXplZXJJSHZOakdLenZ6Q1lZUVU1STZWVnJ2S0ZuRTU5b2JMdGdjUUM3SQ?oc=5",
+   "date": "Fri, 01 Jan 2027 15:36:09 GMT",
+   "vu_le": "2027-01-01T21:50:36.825672+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Wilson Sonsini Goodrich & Rosati - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ibEhVUF9CNmxnbGJNamdYVEJ4R3JoUWxXVWRPR0IyLTNzMTlvd1RVVUl4RVctSVRsY1M0NUxLVWtZUzN5MmlOaTZHOUM0ekV5elNXRkdVWmpZWGhmaExpTE9Sek4?oc=5",
+   "date": "Fri, 01 Jan 2027 04:09:31 GMT",
+   "vu_le": "2027-01-01T21:50:36.825672+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk - Energy Connects",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ29fZC15ZF93TmdGN0E4S3NyWUJoeFhSYVRFdkZzd1ViNDFkZHJWYVhHOWI4TG1wM0YyYW1TblJDb29JakpXOVlqaXBFQWRvUUVIWXZ3YjMwMU1Sa09Ob0o1ZUFqNTJfODh3c0ZHT05CV3EtNF9Ic25ZOTRzci1xNGQwZ1pwRnR6UmNMZWJyMW5zd09QYjktQlBUWHZKemUyWDlxY3NVZHRRLXVoc2NMQUNzcHpVeUh6Qmc?oc=5",
+   "date": "Fri, 01 Jan 2027 05:51:08 GMT",
+   "vu_le": "2027-01-01T21:50:36.825672+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Moog Inc. (MOG-B) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ia1dVUjFtV3liRURadC1wVDhlalJmTk54cmh4WEc4MEpmZkYzN185MXNFeFJLSEZna2NQZ2M2czEyQ3Rvenp3bVBhVUMxa1pnQUZJ?oc=5",
+   "date": "Fri, 01 Jan 2027 03:38:58 GMT",
+   "vu_le": "2027-01-01T21:50:36.825672+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNT0JHZ211WUxQMWZPOEo0UTlraFg3Y0ZPalVnTl9SOFlMRU5iaHB5MHE4MFhHVmoxbDlPTVRsR2w2UHpKVzlvZXlWblhJZGo4UnBvQ2xOZXh4R1F1NHpRVXQ2amZEQzRiRF9HaHkzV29DeHFGeWlsZmFaTFdLY0ZFMDh0emdfV3c0dEVDZGxYZXRTQ0taelRFcDdYNDZMUlpwQVR5UFFDdDhxR0h4Zjc5YzFNd1h0dl9tSm4yN05fdl8tNzJxY01IZjR6MUtJSnlxMHNvdG1Fa0pEdGdabmhIR2xiZkZqTzhGY19wZXpVOHNaNzEyNmdZMA?oc=5",
+   "date": "Fri, 01 Jan 2027 21:45:09 GMT",
+   "vu_le": "2027-01-01T21:50:36.825672+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "CAC40 : Fait du surplace - Bourse Direct",
@@ -6387,76 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ1hfN0dRMGd5Vjk4cmFsLS01ZUNhOTA3U25GeElpaGNNWlZQcUF5TmlYQXlzM25KMVNkOFp0YWJBdEtMdW54cU03bEhvYmY4QmpETjhLeXE4RTZ2MUtGRk0zTGhPazZyd3JmeU05a0NlTEJ6dXhLXy1UbjhwN3pHSTYybVNKbGJVbkMyRUg2ZjdIX2VrTF90dEJkdzlfeHlHRkZzUmlJeUZWRVBEWk5zc0VWbjJKckh4UF9RUS1TdGE2Nk04d1hTOVh1d1gzZ9IB1AFBVV95cUxQc2J5Qk40NFNEeVIxTThsalNzZzNpa0FkNVAwc2tqc1FGeTU1SlNQWnZnN1pVTDZHbzEtc0xMNWRRMTROTU1wVVJ2d3RPSUtVV252NURGektkemxvX1p4VGM4UnZTSjNKZERnUF9wWDBZejR1YVYwaEU2c2o1LWxjeFl6cEVDXzYybmxUZ0hPZy0wcmk0VlNuVDJJbHFtUUx1VUtFYVNLWm4yb2JfejY2QkNrcVVNVm1OWDBXOXVZS1Y1VmRJTE1LdE5INzRIcUROM2dlZw?oc=5",
    "date": "Fri, 01 Jan 2027 09:30:38 GMT",
    "vu_le": "2027-01-01T09:50:35.363592+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "DUTY: Half Defense, Half Tech (NYSEARCA:DUTY) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUHVLTE90VS1feld0QWJXaHJpSlk5bkhtZHJCdS1JRS12cEF3UzFQc2ZWUDI2XzFNR1p0RnRUQ0M4YTN0VEIwcUk3OWdHVUxETnNabWNBaHdES2otTEh3XzVLaG14LU1JakhaNDFMUjlFeDJ2M1FFNE1fQW1lbFpMUm0weDhkeEtIZThTVFdFRDJELVFFdVBwRmFpXzZ3UElpNGFF?oc=5",
-   "date": "Thu, 31 Dec 2026 17:58:58 GMT",
-   "vu_le": "2027-01-01T09:50:35.363592+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Is Anthropic Stock a Buy Below 170? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb0djQjI4NGluUjJxUmZHdFU5UXB5SFlRazV4Z0VRc1NtVU1QbUNGMVk0VXJSTE14TUlaYVVTM3pZdXJEeDJwcnVKUS1RTHdIYW1JaFMzR3g4X1RlSzUwdGtYWkNmaTZuMkdHN1h5STdFTU9CZkxDTWhWd1gxVHpIM2hHdE1RajZ3RER3YXhXbEt2MmptVEtnNGlB?oc=5",
-   "date": "Fri, 01 Jan 2027 09:26:02 GMT",
-   "vu_le": "2027-01-01T09:40:40.156558+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Eternal, Urban Company, Honasa shares rally up to 5%, scale fresh highs - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPN3VVcHlFZUFiQlhQYmV0SHNERjNfZUdvbVpFUks3TTZBblR5Xy1YdDlMVDR2OF81N3BMbHdSNTFqeFBJN3E0U2U3Y1dTazFCZUdLYjhoYUNiTkI4UGtodGZVY0hhUFZTMjNyY2ZkVVRCMk14VGlsRENGUEN3N3pJQzRzaVFCcXJNQzNZaXRNU0JJNXdEZldTejlXNnVWZk9ldmd3RXBER3pjREVsb3RaTFhLWW5aZk9RaW5hRUliamJURFBpSjdScHJNNUbSAdIBQVVfeXFMTjJ5ZDJDQjMxVm51c1pkNG5HWHI5bTFDanhvWlhya0hubHBhYkxYY0NULWdSSjluMk5BbkFHQmJ6Y2VqbnRpYzNjb0VPWm5QTE9ud1lkT1BKR3I1TzdLdDd6dEtWY1dacnlNVkhsVlFZYWxSUWhkbm9naFFlbkJwOElBdDN1ejVvaFZsNmFSUEtwQWpUUW1RTzVmbWZUTXYzbHlobHk5VlI3U2RqaVdZdEhiTEdLQ2NpSk5ZemV3cVRacGR2bFA0MVpUQlk2aEh1TF93?oc=5",
-   "date": "Fri, 01 Jan 2027 09:28:25 GMT",
-   "vu_le": "2027-01-01T09:40:40.156558+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Cupid shares rally 15% after intraday crash on upbeat ₹281 crore Q3 revenue estimate; stronger full-year growth ahead? - Upstox",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZENiVjkxNWpLbXI5eXNSNWNhMEpuY3djemVzckNJUmpMT1JCdnBKd1l2Y25BZ0l3dk1zNzNVNGpLYTdKcmU2VWM4ZEVRRjhXRmlONGgzZG5sUXRiSU80bGthWDZUTTFmeVFxcmFwY1QzVXpoWDM5cmxWWU91UmVKWW4yVEZVMk1WQ25OcFkyQVh3YXRmU2xJN2h4cjJkSWJ2cU81dFVYUUpSdzc0UUczSlluQTFXdHlZY3JzNmd1enJRZVVxaE1SSkVxWVhXY0F1aFZUYjFMbk01Y2FmT2tJRTViYXcxQVliWWlCekF0ZDNJMUpwSndBcVJrOWM?oc=5",
-   "date": "Fri, 01 Jan 2027 03:05:55 GMT",
-   "vu_le": "2027-01-01T09:40:40.156558+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "HK logs over 55m visitor arrivals in 2026, hitting post-pandemic high - chinadailyhk",
-   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyMnZJSlJmbXp6NEZlRFcyZEZ3VzNxQUdnVWZSN09zMVVKOVlaYVNwUGhFR2F2OWl4dUFHNzBBV1Jmb1ZTNU92TWtpbUhIaHJUb0QxaWJoYjhhUQ?oc=5",
-   "date": "Thu, 31 Dec 2026 12:14:00 GMT",
-   "vu_le": "2027-01-01T09:40:40.156558+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbkh3bXBfdTVwV3plWjBoQ19CVmR6SFY1QVJfOTI0eFpqUWd1X3A1djZ2cTk4elRCdjJsdDBDblJXZk9hdVl6ejR3elYyNWNZcXRhWTQ0akZ1Y2kwbFFjNFg4cGpINVBEcDN4VEdpMy05VlNJUzNlZTh3OXJJX1R0bmVuN05QNGN0UXhCTFhTX0RSc21TcE5qdjRTQ3BlV0lMeEpST3NvOTJYMndVYVI5YXVpN1Q4c3Z3Mk51dXFobElBNy02M09jYmI3b256SXp0TTZ1UVFFcnQ3SWRRdFZrU1FzcTNIWmJqcnU2eTVPY1NxZzc5Zk5CWA?oc=5",
-   "date": "Fri, 01 Jan 2027 08:38:11 GMT",
-   "vu_le": "2027-01-01T09:40:40.156558+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ1R1UFBEWjBlNXhaOUstUFljdVdQYnVNMkY3WTdiREZrR19GWHlKOGdQSEhBb2RJYXZzLXdObVk4NklpazVWeUlpYmZSbHQya3BGaTRFUzNZb1E2S1doUjlLb09SQU9xQUd4NjBndGo0Z2lBbFlzQ1BfYXlpMVQ5X3dZbUdmZGF4OENiUkEwTFVrWmZ6UkZpUG1zUG9TVlFkWTRvcl9LZWxDY3JGWDNHU24yRXdaNzJEMDYzRGZXU2VSMFVNTDdualE3bTFWWHZBZFE?oc=5",
-   "date": "Thu, 31 Dec 2026 13:29:14 GMT",
-   "vu_le": "2027-01-01T09:40:40.156558+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Large-Cap Segment Sees Mixed Performance Amid Defensive and Cyclical Divergence - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORmVTY2VCSks5MktlU1dTZEx6ZlFHaWctdUdfeW9XeFhRWGQxNzJQNVZtTXNpelRpWFUzMGZuaG5lYTc4MGhNc1ptVTJsNnZMeWhLMVRBSUxON21reVN1QzJjWWZlQlBackY3a3RWSzItSDlGZHJ6ZHJpRlNVNGlfbWtDTWJMZ1ROTDI5YXd6VTdsS3Y2d1JuTDlOUDFyS3lpODcyZVZxYlVhNlJONXJxSko5SmpYb1FWZXF1UDlCSHFiOVBJMUtjUkkzS1pJdjBRR3gzXw?oc=5",
-   "date": "Fri, 01 Jan 2027 06:30:08 GMT",
-   "vu_le": "2027-01-01T09:40:40.156558+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Measures facilitating talent movement deepen SARs-mainland ties - chinadailyhk",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZRjlwalptQmFwMGZSaGpvNXBCZlFhcUN4U1VramhfTUMtLW5OSGtuT2EyS1JCVE91T3ZSMEhhajRtdXhzb09iSXlCaVVWa3VqVldfRXFWTzc?oc=5",
-   "date": "Thu, 31 Dec 2026 12:48:54 GMT",
-   "vu_le": "2027-01-01T09:30:35.063988+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Is Anthropic Stock a Buy Below 170? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlY1UzdXRWhDbjJFSkJnZDlDUFBLQUZXNlA3b2tjNVFSN2lGVkZsRnB4bTVKRVcwREw0dDRQdlhqYUp6ajR3ZngzY01TaVdtQ0tyaHEzX2lhajNIRlJSOXNqd0dxVjVKREJjNmtZd2hjMldnT3loRDYtUzhpTlVSR1hKWQ?oc=5",
-   "date": "Fri, 01 Jan 2027 09:06:02 GMT",
-   "vu_le": "2027-01-01T09:20:34.817683+00:00"
   }
  ],
  "erreurs": [],
