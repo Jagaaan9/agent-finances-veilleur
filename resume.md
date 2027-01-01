@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46650.39 EUR, jour -0.43 %, soit -0.1 sigmas (1 jour sur 1), mois -15.09 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46471.76 EUR, jour -0.81 %, soit -0.3 sigmas (1 jour sur 1), mois -15.41 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -65,7 +65,6 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - ARS Pharmaceuticals, Inc. (NASDAQ:SPRY, secteur Health Technology) jour -10.55 %, mois -10.79 %, prix 3.265 USD, capi 328225225, PER None, volume x1.02 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - McBride plc (OTC:MCBRF, secteur Consumer Non-Durables) jour -0.84 %, mois -6.12 %, prix 1.765 USD, capi 287815532.6529, PER 7.9, volume x355.91 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 333727714.76940006, PER None, volume x151.18 la normale
 - Wynn Macau Ltd. (OTC:WYNMF, secteur Consumer Services) jour -4.61 %, mois -11.18 %, prix 0.4402 USD, capi 2332542914.63781, PER 6.5, volume x90.15 la normale
@@ -75,6 +74,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 253125000, PER 103.8, volume x45.68 la normale
 - Extendicare Inc. (OTC:EXETF, secteur Health Services) jour -3.14 %, mois 6.94 %, prix 21.58 USD, capi 2048234805.1297998, PER 22.3, volume x39.3 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 736467517.0376999, PER 8.5, volume x32.19 la normale
+- Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 458341606.2018, PER None, volume x28.89 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 8.33 %, mois -57.24 %, prix 3.25 EUR, capi 358675432, PER None, volume x0.57 la normale
@@ -195,8 +195,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -296,7 +296,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.45 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.46 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -331,6 +331,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Proposed Class Action Accuses Anthropic of Using “Umber Finch” in Claude Desktop to Quietly Inspect Users’ Computers - Gadget Review
+- [Anthropic (FR)] Top 10 des capitalisations tech fin 2026 : Apple reprend la tête - EcranMobile
+- [Chine et Asie] Coherent Is Betting $601 Million on a Chinese Supplier for Its AI Lasers - 24/7 Wall St.
+- [Pays émergents] India (Sensex) - How Nifty, Sensex and 12 other indices performed in 2026 - The Economic Times
+- [Crypto] ‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR - Yahoo Finance
 - [Anthropic] Why is Anthropic stock sliding today? By Investing.com - Investing.com Australia
 - [Anthropic (FR)] Pourquoi l’action Anthropic chute-t-elle jeudi ? - TradingView
 - [Anthropic (FR)] Le S&P 500 recule de 0,90% lors de la dernière séance de 2026, mais termine l'année en hausse de 6,14% - CEO Economy
@@ -440,9 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Cybersécurité : la NSA désigne les algorithmes de chiffrement à remplacer en urgence - Le Revenu
 - [Chine et Asie] Binance Market Update | Copper Miners Rally on Trump Tariff, Bitcoin ETFs Draw Inflows - TradingView
 - [Intelligence artificielle] Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - The Motley Fool
-- [Intelligence artificielle] 3 Korean Chip Stocks With Low P E Ratios and Pricing Power - Yahoo Finance
-- [Crypto] Binance Wallet suspends crypto relay services after security incident - Reuters
-- [Crypto] 'Mysterious' Crypto Whale Scoops Up $4 Million in Tokenized Gold—Betting on a 2027 Bullion Comeback? - Yahoo Finance
-- [Anthropic (FR)] AI 2027, ce qui s'est réalisé et l'état de l'art fin 2026 - Pasquale Pillitteri
-- [Banques centrales et taux] Le cours de Bitcoin et d’Ethereum en janvier 2027 : 4 dates à surveiller - Yahoo Finance France
-- [Banques centrales et taux] Actualités par CNBC TV18 sur TradingView, 2026-12-31 — cnbctv:a7e8df
+- [Intelligence artificielle] 3 

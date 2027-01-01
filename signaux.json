@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T15:20:35.684669+00:00",
+ "mis_a_jour": "2027-01-01T15:30:37.490348+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46650.39,
+   "prix": 46471.76,
    "devise": "EUR",
-   "jour_pct": -0.43,
-   "mois_pct": -15.09,
-   "volume": 64.14412759,
-   "volume_relatif": 0.36,
+   "jour_pct": -0.81,
+   "mois_pct": -15.41,
+   "volume": 64.50126947,
+   "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.14,
+   "sigma": -0.27,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Proposed Class Action Accuses Anthropic of Using “Umber Finch” in Claude Desktop to Quietly Inspect Users’ Computers - Gadget Review",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMFNxQ3A3U3BoQUkxNHRjdWJyWTNSNllTU3ctNTJ2bTA5SG5VcTU1aC1qRjlBeHRfai1OMjlVd09aWFVocWNqLWtxaVF5UF8xT245a3ZtdGRfWXMxSmxhckllWGRzZU1TT3hGNWMxSV9hRTRpelVLMHBIUUtraXlVVmpNRmlFTTZpUWJKRThIT01tWGFFYnpuSFBQNjdDZWhPMk96V3p5LXFtcVU3OXZCWHNUMllnb0trengxNUJiandBcWl1eHRyemg1aUxYMEJGVC1aRlZVekVDUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 15:17:38 GMT",
+   "vu_le": "2027-01-01T15:30:37.490348+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Top 10 des capitalisations tech fin 2026 : Apple reprend la tête - EcranMobile",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWmVWRUhrMnhoQzVBWDhfcTdvZG5SR0hVa0RUazVJYmF5Z2REbGJLYnc2c1Z1ZEo2cngtdW82aFpNX21JMW1WZDFxRW5FUUo1R3RVNmZjdlZ1dEFKNXVQS1l3QnNJemVVTS1DV1ZNOGh0ZzQ0SHFxLWNVN2xSMWhwODU4UGlNWkZoa3Y0MVVB?oc=5",
+   "date": "Thu, 31 Dec 2026 17:00:00 GMT",
+   "vu_le": "2027-01-01T15:30:37.490348+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Coherent Is Betting $601 Million on a Chinese Supplier for Its AI Lasers - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGlOTnVxTFR4R3JUUVpVNGhTYVlBM29fdzVqcGxwb2ZNN2dwQTFvS2VUaWhPZmYwWWdYamhiT0pueldteDNRcTR5T2d6YklhMFJJQV8yTFNIcl9tRVJUNjRsRDR4VVJKakF0bDVwamFGZFN3Qm10RW1TWTFFcU8tZ0xZSGltektLdmFHNkMyaDFPWUpKZkZ2cVBQcFdRTmhhLTY4UFp1MVRHX1dQamZUU0RxdzdhUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 15:18:00 GMT",
+   "vu_le": "2027-01-01T15:30:37.490348+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India (Sensex) - How Nifty, Sensex and 12 other indices performed in 2026 - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOXzZab0t4ZVRzU2IxZmFhMFM5ZUZkQ3dQQkc2bEhIbUVSc1BSS2stRGdMQ1BTWEVKbE1YUU84U2JDNV9iWnNvb0doeWdMdGVCQkhXRVNqVXJkaDNqMTN5dHk0czliTWU1SE5jeHdZczBid1lXSGJXQWFHakRUdUUzQzRBejI3NTRlU2pOZEExSW5iRlRVM19sT09hNjFUcTNaZW1ieXI4TzYxeVBRMU9QTTJWaHVKN19LUnFlMkZubDVxNkxmM0VSbmowVEx0ejVtVnNMS1hPaw?oc=5",
+   "date": "Fri, 01 Jan 2027 14:04:25 GMT",
+   "vu_le": "2027-01-01T15:30:37.490348+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSGVfdEJwSldxVThKTjVBeEtZZldwclFCczNmVlB5cmtOM2hpTVZ1RkN6ekVYekVNbk5hWUFqZkNXME0xc0hjaG5hS0szdnhpY2pBYS1aUTRxM3hUSnZkeFd3bmUwX2NQOFNaNkU3NTIxbVd6OEEtVXFaVVhiUnktWVNWamFCOTFTeFRwNnVjdzd5M0RUMXJ4eg?oc=5",
+   "date": "Fri, 01 Jan 2027 15:09:18 GMT",
+   "vu_le": "2027-01-01T15:30:37.490348+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Why is Anthropic stock sliding today? By Investing.com - Investing.com Australia",
@@ -6421,41 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjJyVFJRU2M4NUdyYVl0ZTRDaW1iZGw5NHJKSUpTclo4TDJ4REhkQTlGaGZ3MW4zRHZweUticFZnWmNicGxGOWFHMU50WU1ydU4yZXlodEFQaE5vUjlRZ0JQXzRkYW5uN3MtSm80bDR5SmpMN1hkb1VOYUtVY2pBbENjdXphb0lWSlV2dWIzeEtzLUZiZGNjZg?oc=5",
    "date": "Thu, 31 Dec 2026 22:30:05 GMT",
    "vu_le": "2026-12-31T23:40:49.692677+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Zhitong HK Stock Short Interest Statistics | December 31 - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdU5TSnFCb1NFVTltY0RrMWtuMF9CREdZbWplYkZsak4xRi1NdmdCVHhNMGRvSER3YzVsTHoxaVY4ZTZQMmFucWpzM1l4d3NQeGRweFZ3akt3YllzR0hnX0E2Nms0TlZOUm94TWhMcF9NMGpLWWpyV2ZmTFBKR2N3RFhkQm0wYXpEenRtTFNJQzVpRl9vYmxGdWNrVGtOSGs?oc=5",
-   "date": "Thu, 31 Dec 2026 10:33:00 GMT",
-   "vu_le": "2026-12-31T23:35:49.991532+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Pourquoi l’action Anthropic chute-t-elle jeudi ? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ETEUxLVM3Z05Oal9LSmd0ZnNJWXdwU191UWtueXc4SVNmXzRQVnJTUGhyNTBGSEp1SGZxYjVCcUZBUmRCMlhSQWZoakVZQVB5MEtsWHFtWU9MWjRzZUxhQlM1Vi0wZw?oc=5",
-   "date": "Thu, 31 Dec 2026 15:19:48 GMT",
-   "vu_le": "2026-12-31T23:20:39.134052+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Zone euro : le crédit aux entreprises accélère malgré des banques plus sélectives - Idéal Investisseur",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUVBWczN1bUxIMDJrWGVMb1V0Z1IxOWs2d3hCTGo1dEFTajhMelg3M3NXVGFkdm9LZjAxUTlZamlhTHJqWlJwT0NHR2d6YlViOXI5VXViYlBmcDJyYTEzWFAxSUM4cmlXWTRtN3lIaVlVMlVIYUhaMHFVRjlWMzNkaFpLNFFNUmhxdWtKTVlCQWgta3EtbW52YldIbnl3WUJMRzJrU0wxUDltU0ItMmZUTXhCZWQwVTFuQTlQZUNnRDJmc1M3TjBFTEFmVy1TVXdEMndVMQ?oc=5",
-   "date": "Thu, 31 Dec 2026 11:28:00 GMT",
-   "vu_le": "2026-12-31T23:10:40.630497+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "BCIC: SEC Form N-14 8C filed by BCP Investment Corporation - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWW1IRFYzcENfcE9rZUpqMVJRdlRBOXNoX1Vocy1nTHdmZHprQ01ROUxZQjU5Z3RLY3VUZ0FvaEFaZ00tQURLUzdFWWRkRUxsZllFTjV4MHMtbGtndEZzalVLMnNLaHpTTWttOF9rUnk1eGpFa3c1QXU5Y0wzUHJMSWZqdmRKb3oxVzJmMnN1VWpVYWRWQm5oeGZxMA?oc=5",
-   "date": "Thu, 31 Dec 2026 21:35:15 GMT",
-   "vu_le": "2026-12-31T23:10:40.630497+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "M&A: Magnolia Oil & Gas to Buy WildFire Energy in $4.06 Billion Deal - EnergyNow.com",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcVBXM1dLLWlsb1FCVHVmZ29aejE5aUc5cldRczNkZ2tTNEY2elZNTGctQzJkWXU1ak9jTVVSQnc5RVhBSGs5QWpOeWVnc1pwRENIVWQ4eURYdlVIQ1JmRVFkZkJPTHJYUVowT1k0XzhoYzhCbEhRc0ZhRUpmZGN0cno3VUZUM0hmZUt3OGFQd0c1MjZqQnc?oc=5",
-   "date": "Thu, 31 Dec 2026 15:42:14 GMT",
-   "vu_le": "2026-12-31T23:10:40.630497+00:00"
   }
  ],
  "erreurs": [],
