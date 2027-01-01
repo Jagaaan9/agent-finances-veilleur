@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T11:20:40.237614+00:00",
+ "mis_a_jour": "2027-01-01T11:30:52.974021+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47101.74,
+   "prix": 47049.83,
    "devise": "EUR",
-   "jour_pct": 0.53,
-   "mois_pct": -14.27,
-   "volume": 36.03360678,
-   "volume_relatif": 0.2,
+   "jour_pct": 0.42,
+   "mois_pct": -14.36,
+   "volume": 36.17155611,
+   "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.17,
+   "sigma": 0.14,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Dubai Stocks Outpace Abu Dhabi After Sharp Year-End Rebound - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZExDdnpwQWpxT25oaHhUVWJJcDhqQmE3Nlg3bDN2X3BsZy16RnZhWm9nZlRUT2M1dTJTYUZBLXFmR3FpbDkwQWhnbWZ3VzlwZ19qY3I1Z2JNLWlIRi14VW5aQ2ZVWGJrSGs1dXRqM0hfQnM3RllQUDZfTldGVnYzcnkyN19rQTNGWjdXSlczNzhadDZ4YzVGOXdLSDNISGdoVEszMlp5NWJjbW5wVHduZDB2X0UyazZkeC1mUDNEa2I0OWc?oc=5",
+   "date": "Thu, 31 Dec 2026 22:10:58 GMT",
+   "vu_le": "2027-01-01T11:30:52.974021+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le prix de l'or en 2027 reçoit une prévision inattendue de J.P. Morgan - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVjg5N1BNZGFBZUdsM2FMS0V0V0hkVXJNelNqWHhUWndfb0FESW9tZlBVWnE2VUM5NDlhbElnRTR5Q1pjaUF1dTZ0aUQ1bFc0SmhrNWVfOXdVQWxFM3k0QWVQN0VLdkFyaU5MSFQ5YXVoQ1dtZUNiMDFVMGdfd1daNUhuMTJhaDVldmVzS09OS05ranMteURjUzRSY3RNLUU?oc=5",
+   "date": "Fri, 01 Jan 2027 03:56:07 GMT",
+   "vu_le": "2027-01-01T11:30:52.974021+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "How to Select U.S. AI Stocks in 2027? Morningstar’s “Undervalued” List and Forbes’ “Underweight Magnificent Seven” Portfolio - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXZyVTY1cmlpbE5lRVBfNFZKeVhfdUc2cWNlckRPRzJ2dHQxdnN2OERSVzd4c0pYYzNXcTlHRUNmZWJJTGVGTzRkNHpqX1FnWXVmTTdqQW40MTF4aWlsYWtOOWlSMW9rU0ZPUmxuSkVYVW02SWh1RTB4U1RVdktVT0c1RHhIQVR1QkJiRV9qc2FBT05FY3dZ?oc=5",
+   "date": "Fri, 01 Jan 2027 11:10:19 GMT",
+   "vu_le": "2027-01-01T11:30:52.974021+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Is Struggling To Hold $50,000. But The 'Godfather Of Crypto' Says It Could Hit $1 Million By 2037. - International Business Times",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xMWhxNmg3UDlEbFBFN21ELWs2alU0LUxONmhtLWRadzdTT0xjMS13V0lCNV9BOGR1empjYTdpSDlNbnc3M1ZJV3B2NjQtSTJDN3ZjZVYwV1BYYnBRdWlyV0hOMkI5c3Z1YmRSYjVUUU5XeGI3WXc?oc=5",
+   "date": "Fri, 01 Jan 2027 11:05:17 GMT",
+   "vu_le": "2027-01-01T11:30:52.974021+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "China’s stocks lag global markets despite $150 billion rescue - Korea JoongAng Daily",
@@ -6429,37 +6457,13 @@
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVllHOEloMEhCeEV6WGFhbDlzRzQxSE1ReExGazdEZnJWLWRhQWJuOVcwS0RoVzhXSnItanlUX1lmTk9UOHo3VkNzanpvQjAxVEMzSDJrZ1NKaDdtNk1NVXhGOThDXzVLcmtieEx5MDk2ZXdvdDF0M0x5QnRtak1ray1ocFVJRFZoSV94Tkc1X3l0em9Va0NHS2JYYw?oc=5",
    "date": "Thu, 31 Dec 2026 01:33:13 GMT",
    "vu_le": "2026-12-31T17:30:40.098167+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Charter Communications (CHTR) Stock Still Looks Like A Bargain - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORXhUNkEwTDdrQXo2a25FSHhmUTlvZnZvdVpWY0RPSkZPbDJJNm1yZEN5b2pVSlhod1F1UVJ3cWVtV1ozbGdxWFJpWGU5b3JmaURRcHlPVDhHRXZUNTJkTmk4OE9FN2hoeGRSbnRVLTlDYjJTM3B6REFVRmJkQlpHZ3Nzc3FZazd2ZE5ERjkyYTFMcUs0ODV1SndXc2xTVXpQYWtoSDlNUjBxbGR4b0x3TEc4VndteVdGNWN3TzMxS3psQWotRmc0YzhHbjZEeEFrNDRHbNIB2gFBVV95cUxNWVRPa00takszcEhaR1VUdVN5eHNkLXB2LWRsYzVLaUlQSEtrTVNmWXI0bVdsLUtRT01kT1lVRWMxdUVDaE5xWENCUk5wMlM3dUlFR3hDMXU5Q2JRMjlnYlp5S2wzTjZzU1FpeXM5M1pfZi14LWhlem9naWozdWVEbE5yTjhvU0xKd1lscnJGNnh5aW43WHY1bHZqdGttVEY3cjBuY2tBMDFVOWZoUFRocWN0Nm10VjMzVWhMMWlKbF9VQUV0dTZPdU9hd25pQTdLX0ZTTVVfSVk4dw?oc=5",
-   "date": "Thu, 31 Dec 2026 17:09:31 GMT",
-   "vu_le": "2026-12-31T17:30:40.098167+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Intuitive Machines (LUNR) Stock Now Has A New Rival In Lunar Communications - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZTFLTHdyMG9oVHAwTlRINHlTc09PZV9KNFhnVzYzamtEbkp4TjlXZmlKMHNGSzlmT2VHWllkWFFrZ01iQXpPZ0FENE1ONWY4THlRRmJpNXNWc1hHdUhNY3FWNXpKd2wza2hzTWZQb05BLS10WU02R3V2YUlfQmR1cnBOTmVyeFJvTENZNE84Ym8wQy10RHU0TzBpOVpEVE1TM1NfSHJlQWNJM2JIVzlyZUZvMHZYZHp1eXJzMk1tV3pOZGRqeDMyendiUnotbUpzcUlIRS1zQVIwZ9IB3wFBVV95cUxOQVpKd0NlTTVzQTlTLXhCMFpTV3JvMVNmN0R6WmN3Rm0wLVJ1ZWYyU0ZEb3lzTmQzLThZQVBBV2ZCRGJ2U1lpTXNRZUhEVFRKek4wQ29rNEJmM3JWdFJrSWJlbFktaUpHZkctZTMyWGVGcEhBSVBaWjczS1NtVWU2TFVPTEJ0WXpma05tc3dSVVFIZFdTczdwdXpWeHRSMm92QmJKRHdrbFR0dnZBLWk2clAtakVrbzVTTjFZeVl0Z0I0NDdVZXUwY040eTJLdlowTzd4T182QUlvWGZzYjVZ?oc=5",
-   "date": "Thu, 31 Dec 2026 17:10:56 GMT",
-   "vu_le": "2026-12-31T17:30:40.098167+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Adobe perd 78 milliards en Bourse à cause de l'IA alors que ses ventes montent - Pasquale Pillitteri",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb2xFSTFDSkRZWnNubTdpeGdDd2Nrb0N3cUs2VUdmQ083SUxhTDNHT21rRFZSVE5TY3pUVURLRC1KOG1VM0tndmZnNnBvcWt3R2s1NXVkMGZWWUhyYnZxMHN0SUI4M2VKSDF2WEM3M3p5S3VoVmUyU2pFcnlPYldnRDU1YV9kdw?oc=5",
-   "date": "Thu, 31 Dec 2026 16:00:45 GMT",
-   "vu_le": "2026-12-31T17:20:45.449551+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Grok entraîné avec Claude ? Elon Musk répond au NYT - SpaceX France",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWEZrcENLVFRVV19PdzNCSmtjLU1NRl9uVTZBNjltc0lyVmlKVmM1bEJCRzJRYjZmNmEtQUtYTlFFRzRLSER1dEZGTl9PQWJSYXBJaDJWZmVPWjhVRHlOc1piQTBhMTRwckkyS1g5bVpEeG51b1J2RDZxbGNVWjlmRUNaZ3hveTRxeEFLc25mU0x0cG8?oc=5",
-   "date": "Thu, 31 Dec 2026 15:30:00 GMT",
-   "vu_le": "2026-12-31T17:20:45.449551+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests",
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",

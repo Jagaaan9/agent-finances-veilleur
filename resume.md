@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47101.74 EUR, jour 0.53 %, soit +0.2 sigmas (1 jour sur 1), mois -14.27 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47049.83 EUR, jour 0.42 %, soit +0.1 sigmas (1 jour sur 1), mois -14.36 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -50,8 +50,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498876071.1596, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498808, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300315, PER None, volume x2.84 la normale
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400009, PER 47.6, volume x1.37 la normale
-- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795673.48479998, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974316, PER None, volume x0.63 la normale
@@ -332,6 +332,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Dubai Stocks Outpace Abu Dhabi After Sharp Year-End Rebound - Forbes Middle East
+- [Banques centrales et taux] Le prix de l'or en 2027 reçoit une prévision inattendue de J.P. Morgan - Laodong.vn
+- [Intelligence artificielle] How to Select U.S. AI Stocks in 2027? Morningstar’s “Undervalued” List and Forbes’ “Underweight Magnificent Seven” Portfolio - Moomoo
+- [Crypto] Bitcoin Is Struggling To Hold $50,000. But The 'Godfather Of Crypto' Says It Could Hit $1 Million By 2037. - International Business Times
 - [Chine et Asie] China’s stocks lag global markets despite $150 billion rescue - Korea JoongAng Daily
 - [Intelligence artificielle] Global AI boom fuels South Korea's fastest export growth in 53 years - Euronews.com
 - [Rachats et fusions] Man United finally agree deal with Real Madrid for JJ Gabriel: 16-year-old yet to play a senior game signs three-year contract with significant sell-on clause at Spanish giants three months after walking out on Old Trafford club - b-c-e.us
@@ -441,9 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Introductions en bourse] Cupid Limited drops 45.60% in two sessions after F&O debut - Multibagg AI
 - [Introductions en bourse] NSE Mobilises Rs 26.8 Lakh Crore Funds in 2026 With Record IPO Growth - Asianet Newsable
 - [Introductions en bourse] 2026 IPO Wrap: 5 biggest mainboard listing gainers and losers in busiest year in decades - Zee Business
-- [Pays émergents] Sensex Surges 703 Points, Nifty Ends 2026 With First Annual Loss Since 2015 - IBTimes India
-- [Crypto] Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027. - Yahoo Finance
-- [Crypto] Bitcoin's market capitalization as a share of gold falls below 4%: Speculative logic dominates - Moomoo
-- [Chine et Asie] Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times
-- [Défense, énergie, matières premières] 3 Energy Stocks Investors Are Finding Through Oil And LNG Supply Risk - Yahoo Finance
-- [Défense, énergie, matières premi
+- [Pays émergents] Sensex Surges 703 Points, Nifty Ends 2026 With First Annual Loss
