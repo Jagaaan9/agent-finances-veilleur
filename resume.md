@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.1 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.9 sigmas (1 jour sur 86), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.3 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46765.39 EUR, jour -0.18 %, soit -0.1 sigmas (1 jour sur 1), mois -14.88 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46795.08 EUR, jour -0.12 %, soit -0.0 sigmas (1 jour sur 1), mois -14.83 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -334,6 +334,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic va auditer ses pratiques en matière de données et ses liens avec ses fournisseurs après des incidents de confidentialité - Zonebourse
+- [Bourse de Paris et Europe] La Bourse de Paris termine l'année 2026 en modeste hausse et à la traine à l'échelle mondiale - lecourrier.vn
+- [Intelligence artificielle] US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses? - Livemint
+- [Rachats et fusions] Affle 3i Limited Says Perion Merger Approved for Early 2027 Close - Multibagg AI
+- [Défense, énergie, matières premières] AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade. - Yahoo Finance
 - [Rachats et fusions] Blueport Holders Approve $1.2B SINGAUTO Merger - StockTitan
 - [Défense, énergie, matières premières] Cuba Strike, Japanese Yen, And Butterfly Effect On S&P 500 (DJI) - Seeking Alpha
 - [Chine et Asie] Why 2026 disappointed mainland China, Hong Kong investors – and what lies ahead - South China Morning Post
@@ -434,10 +439,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Laiva Gold Inc. (Formerly Edgemont Gold Corp.) Announces Completion of Reverse Takeover Transaction - TMX Newsfile
 - [Petites valeurs en croissance] Comfort Systems USA (FIX), Why Is It Back In The Spotlight? - Simply Wall St
 - [Crypto] Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle - Yahoo Finance
-- [Anthropic (FR)] Bourses mondiales : une année 2026 dans le vert, mais à plusieurs vitesses - SNRTnews
-- [Défense, énergie, matières premières] RTX Has Paid Dividends Since 1936 but L3Harris Offers Retirees a Higher Yield Today - Yahoo Finance
-- [Crypto] The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Business Insider
-- [Crypto] Bitcoin Fell Below $50,000. I Still Think It Will Top $100K by the End of 2027. - The Motley Fool
-- [Crypto] Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle - 24/7 Wall St.
-- [Bourse de Paris et Europe] Les Bourses européennes terminent l’année en léger recul - www.prudencia.media
-- [Crypto] CryptoQuant Sees $99,000 Bitcoin in 2027, but Key Factors Could Shape Its Path 
+- [Anthropic (FR)] Bourses mondiales : une année 2026 dans le vert, mais à plusieurs vitesse

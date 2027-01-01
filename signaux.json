@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T02:40:50.538816+00:00",
+ "mis_a_jour": "2027-01-01T02:50:35.967663+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46765.39,
+   "prix": 46795.08,
    "devise": "EUR",
-   "jour_pct": -0.18,
-   "mois_pct": -14.88,
-   "volume": 8.3429194,
+   "jour_pct": -0.12,
+   "mois_pct": -14.83,
+   "volume": 8.49336684,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.07,
+   "sigma": -0.04,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3657,6 +3657,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic va auditer ses pratiques en matière de données et ses liens avec ses fournisseurs après des incidents de confidentialité - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcEhuUklrbDBQX18yR0ZOYmx6VVRyQ0hCUXB5a0p1bThNbnBFRXEwdkpUMWh2UVdkY1RreTNXbUZBVDNvZ1l1SzI3MUQ4M09hTDZGZkNDV0RCZFB2c2JsbS1lVWtuZ19aOWM5NHFSbG95TDBobzIzb2N6TUtaS0ZmLXdQUUd4SDZwREZRbWRoMnB2ZGdVdEV1dERyX0FBNnZPM09aS0RoT3VEN1l6Zm5yU0ZhNDVUVU14UlZTX3FuV1pZT1ROWGdPWTktTWFTamZ4ZlRaSW5EdjRDUEpIYlRuNmEtN1NKcEI4UjZZbDdtTGFSWjQ?oc=5",
+   "date": "Fri, 01 Jan 2027 02:45:17 GMT",
+   "vu_le": "2027-01-01T02:50:35.967663+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris termine l'année 2026 en modeste hausse et à la traine à l'échelle mondiale - lecourrier.vn",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSWRMeGF6TFdiOG82aDlrUW91b1R1bFlaSzhTR3ZPZVdqN2hnMUZXSGVVYjRvYzk4QW5vRXFXaUFWbDNpSUxwdUVKYWJKNXp4aEdMNVphcEdXY19VVEl2d1ZyeHl2UTZpZTYtY1RQUE5OOENhbmk0dlRfYnhQZmRJNXFRVk05bDIxWFBHZk9rcDdzYk9KNjloeExkdXJCM0lTb3FRaEMzbTBLOTNsNnBkMFZGNXhYNGRPRjhSMm1sU1ZyNjlf?oc=5",
+   "date": "Fri, 01 Jan 2027 02:41:00 GMT",
+   "vu_le": "2027-01-01T02:50:35.967663+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses? - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUXJCNnlUM2FTNEtrTFExNjJiV1FDV016eFpOOGZ5b19aNnFiTDZiejR4X0NNazdQdVdZQjRZdFdZazdNVUJuTGtwVWVRMXN6NnNQNzI3RFNsYmVjRWFhYUlCM3NIaEVLQURKNkJXTUxuMHVZeEtiM1VnUzMydDh2TGFkRWNuMWJCRzlBcDc1YVkzUkhuQ01NbUhwSlY1S3EtYm1fajUtZzBIUlo0SW9ZZDdQVFdwWG40OWxxT3Y0bzA4T2t2WF9LM1JCakxlTnU2aXFkOTg1RnRTMjZ5cy1kNWo0d0JYY1dqVVdtTTBRVHFQOE1zS1NlVU9vdFFoYlhrckHSAYcCQVVfeXFMTzYzV2xxSFUyMG9xQ1U4T05DVnpXeXFaVkg0NkJ2VEU0ZjlFZGdhc1JZcldZS0hkQ1RoSXIzVkNCXzdIQWFEVTV0NVF6dXBKY0MtX0I2STlMak44ZG9qQVgyZGxQWWJxa0stZ2plNnkyX3lRalRNSHRWb05CdDNFdnNjWlVqVTQ3TVdpWWJJTWJrTWFTd0JvUUNSUWtsT0hIU1lQdUNGRkxCbDY4Z0hiMkhOV1VwNFRkdy1ncVd3eHVHbEgwQWhxTUl1dnFhby1rTnFpMlNEVnh5Mkw1R0pRMjJUQTZIb2laNHZqLTM0UlVuVE1MOVBUeWpxRDV0eDlQbk5ESXhubms?oc=5",
+   "date": "Fri, 01 Jan 2027 02:37:11 GMT",
+   "vu_le": "2027-01-01T02:50:35.967663+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Affle 3i Limited Says Perion Merger Approved for Early 2027 Close - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQU5nck9yNHotQnlTZnpMWkxwMVYzNUtiVE1WRGh2UTRMQ3Jhcl83OV85d2h4TzF4ODZEZTVYSnFaWUVuNmU1U1VFOW1sRnJ2cUlERl9XMzBON1dNbkF1OHJqQkxyd1pHaHF1RkhLdGJhbFBkNHdEUHV0dlFJYU9QQmlveGNWcDVXYXc?oc=5",
+   "date": "Fri, 01 Jan 2027 02:39:14 GMT",
+   "vu_le": "2027-01-01T02:50:35.967663+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLVlxeHVrS2J0bG44SnJVaWxZM1IxLWZ1NXlMVlRVSUtaRW9peFlzN1pWTnRUeGlId0FKVUhsZmxvQkRPRkZpRVVVdHg1RFBQdkl2MElCVkhOeTczVjVuRkhFMlRtNTBqdnhoeF93M09Lc2xFQnViQlR4enlfTjBVS2dndk9mU21TalZOMVBWcUtrdTlQb21oMWUwRUNiN3czaThxQXEzcnpPam1VeHJRWEZlaWRqRkFRcVhHRnJma1dpNzZXbG1yV2FZSQ?oc=5",
+   "date": "Thu, 31 Dec 2026 15:55:36 GMT",
+   "vu_le": "2027-01-01T02:50:35.967663+00:00"
+  },
+  {
    "sujet": "Rachats et fusions",
    "titre": "Blueport Holders Approve $1.2B SINGAUTO Merger - StockTitan",
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0ZBNUQ3ejhYMHRqNXByXzdKZFhfUUZNWEVjZHg5UWR2QjBkejZmck9ZbmRHTXRtVUMwYldocE5xbFFRZDZ5dTdxMU9GMlowWmN1T1llMXFqaTcxc3VGTk9XMEkxcUlJV0ctS0hCV3pSaTdsczRVeGE0SmdyUC0xMl9NNURrcVl2bWVoQURtQU9hMkE0Qy00LXJGLTgtWjhKQVlfb0FRSDdiX3F5bFlBS3hROA?oc=5",
@@ -6424,46 +6459,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbThJODIxbWJXUnRGYlp6SW5BVGVpQnJET3poeHZMUFlEQ2hjWEdSMWJ3aXkxbjV5ODc3N1BjajFCYTZOSURYcWpkeUFzdFFYQXFJOXhKNUxTa29ldzhnVG5sLTRjUTdXRkNGZnFCX2w5VElOeEN0UGh1a2FkNUhueG12UF80NzdjY3NfbnZfNWdPRUU0Y25oMjZ4UTlIQ0gxeDFqaWRJMWVFeV9ocmNZM1p0bw?oc=5",
    "date": "Thu, 31 Dec 2026 06:02:27 GMT",
    "vu_le": "2026-12-31T10:40:40.496836+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "OppFi Bank Charter Bid Collapses as BNCCORP Deal Is Terminated - FinanceX Magazine",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaGpHTkYtRkJUbXRadTFiYl9ZbGJKNzBEN21GQ0JMYldsV0htU3dhR0lqSWVxQ1ZWdmJ4c1lpRnhncmRSZVd1UU9qblFXTXNkN2ZkNmhERkVUSldoLUxvNWJBc0lGQmlBQ3d1MnlfZG5pYjVLNXVLblFSZlEwSEltLWM5TVBoekdFcFBwbE9JTENIeHpCM2NOX2gzbUgwM2pMcnc?oc=5",
-   "date": "Thu, 31 Dec 2026 09:03:52 GMT",
-   "vu_le": "2026-12-31T10:40:40.496836+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street termine en baisse, l'incertitude sur l'IA s'accentue - Investir Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSGhUYjdUYW1DRFZ3M3E0MlNFS19MeFZOUkZLZkNRZkFpSVh3VmNqTzIzR0xtR0x5OEtJYUg2anc4T1VFek43b0M5MXR1d3MxaDhuaG5XRTFCQk5WMUx4eUFTdk1SOUdUZXdzdnBxTDAtLVBGaUluZU9mTHVIMldCM2kyeDZObk9ROGtWcVRhYUV2UElDZzBsTEdLb1ZkclZKcUV6VHNJU3RMSUlMOTlLQVNBWHlyOUxiUEVPbjlvd2xRMVBXUlJZMmdhMA?oc=5",
-   "date": "Wed, 30 Dec 2026 21:06:17 GMT",
-   "vu_le": "2026-12-31T10:33:09.883184+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Korea Approves Frontier AI Plan: Winner Will Borrow 2,000 Nvidia GPUs Toward 10,000-Chip Goal - Tech Times",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ1BIRGdBWW5KUW5IRko0eWl1cTkxdi01OUZoclVYaUdobGNqUl93aHJxVDd2dHViQVdQNTFRQVZOQjdqY1R5eW11bjVYVWdKS08wVUxnenZoQ2hray02RXBaeENudkd0bG11endGbGlIUC1Cb0cyd0Q0WHF4cmwxaUpJWnoyT1ZydGZxbk5sMXZSc09iUXJVOTlUNWpOZEdMMkNyaHp2VmtXRm96SUZWUzI0aFEyLW1uSUtXblR1NjhocmwycFcwTmxpV2RFMmVfaXNvdmdGR0owZUMxcnc?oc=5",
-   "date": "Thu, 31 Dec 2026 09:12:28 GMT",
-   "vu_le": "2026-12-31T10:30:39.309069+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "US stock market: AMD vs Nvidia - which AI chip stock is a better buy in 2027; comparison, analysis by experts - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVzM1cDJLSU9DQkZRN2ZxWGoxV1FEM0ZONEN2Q0JVNWpMeUlmelBZX3FvTWY4STFiV0hqZ3VKN2FSMUJHVjVTNm9ITW81RG1fRS1wRDRzb1BQekpmel9Zc1I5dE11Sko4NDQwUHNMdzBKS3pNeGtfYk5oWGxVZ3lQeFpYbGdnejh0amRBMG5vU0JsR1FpZllRdkhmdmE3aVdxSDREVFFibDZHZG5LQVRzMV9wZmJOUHhLbHk4dWFfeF8xaXdSYU5xSWhiSVJSbldWaG1CZ2ozQTkwNjlLUWVwYVBmTXdPUHhxSVFwRnczM2g2dEgxTlNwUEg3Sk80NXgydEhxMtIBigJBVV95cUxPdm1TX081YU82WXhBNlJhUUxXTUt2bURVa19LNkhrZWVVaFJEZ29uQ1NZNUtkYXRLN0w5VHpKWkxfNEl5SlJsaXpQa0Q2MWVDNjRNa0dKVmZDSlpvMHo3cHJvaUdYNF9GQUJscHdwMVlvM1psX0x4UXRFTlFuZ3NmcEtUc1ZyLWpxcEtsWlhrd1pET1cyRHdvTC1aSUtCOHBnM282UW51Zjh6X3M3cGlpRWhFUnByLUpaMXJPbEhjYkRkM3Vsek1HcEFtbDBKR0NUY0h5a0VJSk9ORnpvZ2pIM29VeFJ3cXJ6TlVvbDUxYWhZOVF2TmtBWUw2SXZIUUZocHk0aUl5WEUtUQ?oc=5",
-   "date": "Thu, 31 Dec 2026 10:11:43 GMT",
-   "vu_le": "2026-12-31T10:30:39.309069+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Blueport shareholders approve $1.2B SingAuto merger - grafa.com",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmRTMWt0NnZTVW1raGc1QVpaSHVVYWJGbnZYakFzMy1HaHY1aWFDbTI3OThhWF92YmN0ZDBITnlGX09PU0RLbE1KZ2wtZExRbjNNb1Z0SGlhMUMzWE1XSUEwTWlJdkIwWTR4V3BYSFRPVnRnTHg2T2FyWUpueHB6YzZZNDJwbHZ2T3F1NE1PTFF0Y1MtWTc4?oc=5",
-   "date": "Thu, 31 Dec 2026 09:35:24 GMT",
-   "vu_le": "2026-12-31T10:30:39.309069+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
