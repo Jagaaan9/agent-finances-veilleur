@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T20:20:38.480859+00:00",
+ "mis_a_jour": "2027-01-01T20:30:38.131039+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46551.2,
+   "prix": 46412.83,
    "devise": "EUR",
-   "jour_pct": -0.64,
-   "mois_pct": -15.27,
-   "volume": 76.1902693,
+   "jour_pct": -0.94,
+   "mois_pct": -15.52,
+   "volume": 76.40062104,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.21,
+   "sigma": -0.31,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHFQbnFUNXRJcjgxTTRwbEk1MWxhQ1oyYzMtR3lJTlBXeFhkZUlwMTZkODN2UGdDZlRSNnpHLTNwMjVQZ3RoUkFBOVdFYzlIWFluZ08tbmNmZkF4Zng2ZU9ZbUV5QWlpM0dDN3QwNFdaU0R2WjFkcmxoQ3dwc3luNGlXVzNaVVdiYURGRmZIWXZCWGM1OXRlYnd4UGZ3MDR2?oc=5",
+   "date": "Fri, 01 Jan 2027 12:58:40 GMT",
+   "vu_le": "2027-01-01T20:30:38.131039+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Zalando augmente ses ventes, mais avec moins de marge - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNWHRpaHFIS2V0ZTg4QzVWSWNlNVZ3a3A1S1FocjJqQW10VHBLcjJDODJ2N3FETVhtWWxiVzVBSzczRFczN0JBVXdxQkJZcUpiMmpaNkQ0NFhVQm1LZmNnYXQ3X1IxNUV5RE9XT3NjbHNUZTk1bU1TY0UzQjZqZF9RNG5DNWVzZnRlNDIyUGI5cFMyMDRyaWdoalNfdFJnQ0o4bXlIYVlBcDlEZVduQy1ESHY3dWEtTWp5ZkMzYnY0MktCVFA2VXRTeWd6WTdId0tFNUdPQVNiWElmUDNDeDBqQ3FBTGtjc0pxem9MTTlpbTFxVjk0d2RnQ0xSS2daY1RicXl2T0puSHV5TEYwUHM3akdPNHJOVHc2X2ZXaHkzMnFBamVrdDhMT1RtNkxjYkR5V1JNaw?oc=5",
+   "date": "Fri, 01 Jan 2027 05:40:00 GMT",
+   "vu_le": "2027-01-01T20:30:38.131039+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC 40 : en 2026, les dividendes font plus que doubler la hausse de l'indice - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMmJ1LS15cGlmQkROU2tiWE5ZSlB2czlILUhzMGRxT2J2R1QxTEVrNTJ0dDZlU25kX2VjOElkQzhyZVVvQWNvNkhhSzR0SDJPNjlaQzQzY0F2eE95bk52YWZWcU9TTW9wVDRmdU5JajNodE5GQTk5ay1JMHpGVFNZQkR1ckhsM0pNMHkzSXNxVVVMNXVBeFRhbnhTa1dHQlZMcnlQNXUzS1dXY0pRMy1qTktDNkdjQQ?oc=5",
+   "date": "Fri, 01 Jan 2027 06:38:41 GMT",
+   "vu_le": "2027-01-01T20:30:38.131039+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Santé 2027 : fin du remboursement des ordonnances des médecins de secteur 3 - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdktQVkhvWm53Uzktb0didVdXLWdIY2hORnZsQWRZSFBnZ1FkNkxXUWlRTUk3ODVNRV9Ubjk0Z010VW5BRTBFdWVoakkxcjJYYXd4b001VmR5d2N5RTc4aGsxVFQ5elQ4ZmdFMExfbktxUVA3a1JXZkIxSkxHTHVyMnFLVXF0b3BKUnZHd2JuNkl5WXRMRlh5azFnbjVBSEZEaFJHMXk1UlJja3Zfa2hyeXJuTTJrVjhaOUljVllxOExhZkJ6T0pQbl9pWkZ5djhXbXUwckJVNA?oc=5",
+   "date": "Fri, 01 Jan 2027 08:17:28 GMT",
+   "vu_le": "2027-01-01T20:30:38.131039+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "PSKY Rises Premarket: Analyst Says Paramount’s Potential $2B Merger Delay Cost May Be ‘Minimal’ - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOEtqZmVZbmVhUmVTWlhvQ01tMVBkZXBfVGlFU2lYZHVqMzdmeXBOdU1Ybm5ieDFzOWEtQm81RnBqclpaaEtTT3FzaEdJaWs1QmV3M3lVQmh2a0h4MFlKNk82bXhIMEZVTU5icEJpR0dkZ1R6Vy04X0NtaHZxeUowMmhkeTlqdWtwNEVTN3F6aFBIbGZoMEtTcHVqTVY1UURKNDFlUThvcHN2OEczaEFlbmV3Nld6TXZZRGRIejZ0UVhWbTR5NDJWR3VRR29GeUVrVHRyb2p5MFpzbDdrQm5nN3dOamVSOVNfOTFQbllWNmFFUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 10:53:54 GMT",
+   "vu_le": "2027-01-01T20:30:38.131039+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock ANT Ends 2026 Falling Despite Bullish Analysts as SpaceX Dispute Raises Questions - FXLeaders",
@@ -6422,41 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYTlvRlJiTnNJdE5NTF9LRWUwNFdyVnp3UGFpVlJhLUQ5VWl6M09MdkpTbENDS1NHbndHLXRHdUNsSTZYX1M0Y3VjZnJMdEVHdm1aN1ZuRGJKaHlWdmZVMGg0RmdlOGJOeXlBQUVXeUxKaWFJMzdSNkw1SER3bFFxV0NGcTMxaEpWWWRCNkMtOXRlblByWDVtQUtxTzk0amZfVzNINkoyb3ZGM0xvNFMwNnVaZnFueHFGUkRsZkp6NllTbzByYVhjYmk5dHFLY0tiSmk4ZEdfZVItN0g4YnJXa2tDVjFiblJiZ3N3ZW03NkVrdDF1b3FDYTU3VFNGZw?oc=5",
    "date": "Fri, 01 Jan 2027 08:38:00 GMT",
    "vu_le": "2027-01-01T08:40:35.646904+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "AI Bust Insurance? Why Global Investors See Indian Stocks As The Hedge For 2027 - NDTV Profit",
-   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNb1hRSUZ0UGxydWcyT3BxU0xCZXpnZTFXRWI4eGtNVFUyM3RoajB2Nl8yUTNIdmZpQkFVcHllM1o4QVpTYy1qLXFoUUI2WndnLVo4czFjTk4yMGp5WHRNcWw3LWhhdVNXN081SU8yRFloeDJDVFR3d1V1TEo3Sl9aQVJlTjNsTHc5bnhyUEFVS1FyellMeXRkYjl2dEw2X0hMYk9jV1NqY21KWWNMZ00tQXYtMGxJY3ZtYU9UbVd5LUVvRlphZnVLMEYzdno5SUY2UmlOUHQxR3M3UGhEa1NQX1k4M0EweWN2dXdEN2FFQVN3VVBfX00yc3JJbHNxS3Q5dGg3R2tsMUNVeEZ4cDB4enQwcnBISEFoX0pmdEQ1c9IBpwJBVV95cUxPaW1tcFpBWXlaU1FQQTE3RlJmMUo5bFZfTjNfNUhJS0J3WHBydUQwYnJod2FxRk5EQ3g2Ul9NYzlPd25jaW1uY0kwTGdfVURCaXhUQ2djREo0amRFU3R4cHdUWUNoWVRwWDBYMUVFaFIzcExHX3gtOFFGdGdvXzZhVU8wTkFnRFhEQ3p4ZFFhYThZcmJuZi1uN2g3ZWRHX3hHZUlrMVBOUS1aLWp3c05WV09TazR1cmhHb1BmTEt0cHJrd2kyNklNeFVHRTNSREVOa2NHT29PNVdnN0d5MFNqNWpuR01ZdEVxRmtSX0Y3cWgzSUJVMjByWTBIWVNOOFZUT1Z5eVUyOFNpaEtSd0RMV3lpTUtscWYxU2NyRzcyMHh0cGhwbmtn?oc=5",
-   "date": "Fri, 01 Jan 2027 08:30:04 GMT",
-   "vu_le": "2027-01-01T08:40:35.646904+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Weeks Ahead Of Expected Anthropic IPO, DeepSeek Launches Autonomous Coding Agent To Take On Claude Code - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaXBscHNvYmNNV2RfZTJ0ZXlEanNzeUx6bVU1RW1UOThQcjhkRVdOMVl4bHlLZ3dDaUZFc3RiWE0xWHd0Y3RDU2ZUTVprR09fZHhheGg1Vm55NnFKYjZxeXItR2s1LVZWWVM0akEtbmNvSU9fYl9PVFpXWDc0b2o0SlkyVTd6MGRwTTd4S2RZb1loNkFuNnlUS0VDaUhtenU0R2V1cmVtUWFfbWFBem9VVmllMUxrNGlOdTMxaGs4dw?oc=5",
-   "date": "Thu, 31 Dec 2026 20:44:50 GMT",
-   "vu_le": "2027-01-01T08:20:40.157018+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le cours de Bitcoin et d’Ethereum en janvier 2027 : 4 dates à surveiller - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV0FwQ1llN1p4YTY4ZWtHYmFUUi1xQ0tjS0xldzg4OGlvUmNnNEU2Wm55ME5JTEZHNFRZeV9yVWdmX1AwZHF5M1JtV1FXdmlyakd3MFBaX0NDWGlNNjJ3SGUzQ0gxMi1sUHItOGFWaEM1a2RZNWVLLXJtV1NnbkxsUTl5bmF1dw?oc=5",
-   "date": "Fri, 01 Jan 2027 04:47:16 GMT",
-   "vu_le": "2027-01-01T08:20:40.157018+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Banques centrales: Les hausses de taux que l'on n'attendait plus - Boursenews.ma",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUEdTc2sxQXdIaEN6SmdwSUVvTE5KT2pqZl9oSXVDcjQxWUVxRE53UGpsNG9wTFNQSFoxNXczbUtjX1JkX2gzQkV1VTdhUHctbEozUEw2dnlmV0xQbnRhbEFoYUUyWFA5dlROWjdXazRId3BFczZtNk9TTHJsVjBCUUprSE5sZy1MTXdnS3FUeG5VX2hBTDZEdEl1R01yeWc2cUdtWEZxTDVSWGlTbVM1N2RndFVjWEdtZVE?oc=5",
-   "date": "Thu, 31 Dec 2026 17:30:59 GMT",
-   "vu_le": "2027-01-01T08:20:40.157018+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les cours mondiaux de l'or devraient augmenter de 50 dollars l'once d'ici la fin de 2026. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVFtZlB1aVpjV0I5cTNrYldoWFJPVjczUDk2ZkVFaWttcjdUS1N5WGp5SUY3bk1qV0VOT0ZVbzh1ekpSVWRVZm5Db3A3UkdraGdHVnJQSFpiZnNUVEJYa0tXZWMwVnJ1NDVIelJReTVWZEx4clRnS1pHQWR2RlQzZDBsWkc3NlN0T2tpREVObnBNOHM?oc=5",
-   "date": "Thu, 31 Dec 2026 19:47:10 GMT",
-   "vu_le": "2027-01-01T08:20:40.157018+00:00"
   }
  ],
  "erreurs": [],
