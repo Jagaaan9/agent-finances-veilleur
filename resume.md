@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45406.68 EUR, jour -3.08 %, soit -1.0 sigmas (1 jour sur 4), mois -17.35 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45392.77 EUR, jour -3.11 %, soit -1.0 sigmas (1 jour sur 4), mois -17.38 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -196,8 +196,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -332,6 +332,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] China drafts bill to fight foreign curbs on AI firms - Taipei Times
+- [Petites valeurs en croissance] Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story? - Yahoo Finance
+- [Crypto] Crypto market outlook for January 2027: 5 things to watch - Crypto News
 - [Anthropic (FR)] 5 événements qui façonneront le marché mondial en 2026 : un retournement de situation pour les puces d’IA, des introductions en bourse record et une chute vertigineuse du bitcoin. - Vietnam.vn
 - [Anthropic (FR)] La fortune des 500 personnes les plus riches du monde a augmenté de 617 milliards de dollars. - Vietnam.vn
 - [Rachats et fusions] Graf Global Amends BIG3 Deal Terms, Adds $5M Interim Financing - kalkine.com
@@ -443,6 +446,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Grok 5 : l'IA de SpaceX pour ingénieurs, notes et prix - SpaceX France
 - [Chine et Asie] Hong Kong's incredible NYE drone display that amazed the world - NewsBreak: Local News & Alerts
 - [Résultats d'entreprises] HD Stock Gains On Q2 Beat: Home Depot Reaffirms Guidance, CFO Says Tariff Refunds Help 'Maintain Value' - Stocktwits
-- [Résultats d'entreprises] Stocktwits AI Roundup: Meta’s Capex, Lam’s Supply Warning Hit Tech Stocks As Netflix Disappoints - Stocktwits
-- [Petites valeurs en croissance] Realty Income (O) Stock Still Looks Cheap On Its 18% Rise - Simply Wall St
-- [Défense, énergie, matières premières] Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24% - The Economic Times
+- [Résultats d'entreprises] Stocktwits AI Roundup: Meta’s Capex, Lam’s Supply Warning Hit Tech Stocks A

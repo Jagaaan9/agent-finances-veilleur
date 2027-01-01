@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T22:00:35.549512+00:00",
+ "mis_a_jour": "2027-01-01T22:10:35.913911+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45406.68,
+   "prix": 45392.77,
    "devise": "EUR",
-   "jour_pct": -3.08,
-   "mois_pct": -17.35,
-   "volume": 113.42945436,
-   "volume_relatif": 0.64,
+   "jour_pct": -3.11,
+   "mois_pct": -17.38,
+   "volume": 119.68371679,
+   "volume_relatif": 0.68,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -1.03,
+   "sigma": -1.04,
    "rarete_1_jour_sur": 4
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "China drafts bill to fight foreign curbs on AI firms - Taipei Times",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53UFc2UnI3bURUeDVYekJPaXMwRGdwRFkxYXlNM1d2MVdQa1RHT1JoTFpoT05hRmpFdzNZZ2YwaDloT3ZzU0ozRDJRRHZwUWdVR0U2Q1lpTXEtZVFJMWNGdTZvZ1NDZWdfS1IzbE5qcHNSRjU4WHc?oc=5",
+   "date": "Fri, 01 Jan 2027 16:00:00 GMT",
+   "vu_le": "2027-01-01T22:10:35.913911+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTjZxelJhUTVxSkZfZFFQOTJ3WW5hc1pNOVZMdVhUbUtVRElheXpEb1JCS3E4dWN2WXdBVThwZlJyNE05emRBalNOTnFXclVYLUxiN2YwNTBkMFhnMnh2VzJ6YkdOUThJNGFPMHFqc1JRMzRGRk5KZkdHU011LUZpSEZ3V1VqaC15S29uVlFRWENvM2RiUnJPYkN1cHk?oc=5",
+   "date": "Thu, 31 Dec 2026 23:13:31 GMT",
+   "vu_le": "2027-01-01T22:10:35.913911+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto market outlook for January 2027: 5 things to watch - Crypto News",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNk1ibmdZN0VJa2szaTFqN1c5WDF2MHBaZ290Z2poYlRISldldE1QVl9TT3hWMUtDM1FQVWRxMWlxUTUyc0F0eVBLbDNfU0o1UVNRQ0dKeW9wOFdaYWNtWEo4VUQ1cmFQc1pUa25FWlNPTTRub2VTbjBmTU9XQ0lMOGFR?oc=5",
+   "date": "Fri, 01 Jan 2027 22:06:19 GMT",
+   "vu_le": "2027-01-01T22:10:35.913911+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "5 événements qui façonneront le marché mondial en 2026 : un retournement de situation pour les puces d’IA, des introductions en bourse record et une chute vertigineuse du bitcoin. - Vietnam.vn",
@@ -6436,27 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSE9lN3pXTGlGZFNCd0tyTlVJNk9jMVp4dnREYWRQcDl4dmotdGRUaVpDSzFrWFF1dVZURFB0SHFkR1p1eC1kcDhxRHZvbTZMRmxfNi1MWTNzeVFUOVZ2MjdQcEZpVWJqb01RVGlUb1JEUW1EUzVsX2VTLTBzamlHeXVuX2p4WlFRX0dZc1RyRGhCUW5RTzJuS3BLX3N6Yl9fWmVnMzVGclcwWkVBRFdoeXpPM0RqbWVCd2M4VVZOYWxHYkE1OXNraGQybkJGRXFyWDNOWjVOSEdMM3o4SHlkMFBn?oc=5",
    "date": "Thu, 31 Dec 2026 23:59:31 GMT",
    "vu_le": "2027-01-01T10:10:35.175354+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade. - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMllwckxxWHkxakpfZ0g5bUZuR2NQWTdKWk51cndtSElaenVmMGJMakRvck1RR1JCMS1LLUVRampqd0tkaVhJbjZBOUpSRU9FNnFPV0RyOW9lV19ORzZwQ2dad0xNa21KZWFKYjNnNEo3amdxd081WnhIM1V1aVpGNDhwWmJoY2ho?oc=5",
-   "date": "Thu, 31 Dec 2026 15:55:36 GMT",
-   "vu_le": "2027-01-01T10:10:35.175354+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Is Anthropic Stock a Buy Below 170? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTZG1wcHZmM2tqWVpnUW1HTVdtU3lSWnIyRjdqREJ0Yl92c3pLdnVnT1VhTTUxdnlFTHY4bVlLTjM2V3JRM0RDSGpuSTNsQnBuempmUS1QbFVITzVUZXFvem9iMDE5dFlLMWNNR0Fn?oc=5",
-   "date": "Fri, 01 Jan 2027 09:26:00 GMT",
-   "vu_le": "2027-01-01T10:00:37.878256+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Xi hails resilient economy in New Year's Message - 香港電台新聞網",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QQ2FJWFFXNDJ0LURvZFMzTXVrZVdfenN4cm5YU2txeXQtXzFreDU4d0xCR2ZtUkdtNmJIYm1XUEdnc3dzb1NvNUhLcklET1NLOUlULXdYUURtRXV5cjFKcVphMHhWRFNVM2hvTEVtMA?oc=5",
-   "date": "Thu, 31 Dec 2026 12:01:00 GMT",
-   "vu_le": "2027-01-01T10:00:37.878256+00:00"
   }
  ],
  "erreurs": [],
