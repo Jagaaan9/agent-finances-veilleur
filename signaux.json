@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T04:10:34.567716+00:00",
+ "mis_a_jour": "2027-01-01T04:20:35.932353+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46727.17,
+   "prix": 46747.83,
    "devise": "EUR",
-   "jour_pct": -0.27,
-   "mois_pct": -14.95,
-   "volume": 12.73896233,
+   "jour_pct": -0.22,
+   "mois_pct": -14.91,
+   "volume": 12.94095272,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.1,
+   "sigma": -0.08,
    "rarete_1_jour_sur": 1
   },
   {
@@ -345,6 +345,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -370,20 +384,6 @@
     "capitalisation": 227984463.63349998,
     "per": null,
     "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
-   },
-   {
-    "symbole": "NYSE:HBM",
-    "nom": "Hudbay Minerals Inc",
-    "prix": 20.44,
-    "devise": "USD",
-    "jour_pct": 13.05,
-    "mois_pct": 5.36,
-    "volume": 11407642,
-    "volume_relatif": 3.42,
-    "capitalisation": 7994555552.1839,
-    "per": 14.2,
-    "bourse": "NYSE",
     "secteur": "Non-Energy Minerals"
    }
   ],
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 461197314.39167994,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2668,8 +2668,8 @@
     "devise": "INR",
     "jour_pct": 20.0,
     "mois_pct": 5.49,
-    "volume": 126558,
-    "volume_relatif": 13.23,
+    "volume": 129022,
+    "volume_relatif": 13.49,
     "capitalisation": 16661386909,
     "per": 985.5,
     "bourse": "NSE",
@@ -2682,8 +2682,8 @@
     "devise": "INR",
     "jour_pct": 17.48,
     "mois_pct": 16.35,
-    "volume": 260307,
-    "volume_relatif": 2.84,
+    "volume": 642047,
+    "volume_relatif": 7.02,
     "capitalisation": 210697343,
     "per": null,
     "bourse": "NSE",
@@ -2696,26 +2696,12 @@
     "devise": "INR",
     "jour_pct": 16.67,
     "mois_pct": -46.15,
-    "volume": 932519,
-    "volume_relatif": 0.02,
+    "volume": 1264398,
+    "volume_relatif": 0.03,
     "capitalisation": 993464065,
     "per": null,
     "bourse": "NSE",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "NSE:ICELCO",
-    "nom": "IC Electricals Company Limited",
-    "prix": 88.55,
-    "devise": "INR",
-    "jour_pct": 9.66,
-    "mois_pct": -29.16,
-    "volume": 141600,
-    "volume_relatif": 1.64,
-    "capitalisation": 1474624200,
-    "per": null,
-    "bourse": "NSE",
-    "secteur": "Electronic Technology"
    },
    {
     "symbole": "NSE:CHANDAN",
@@ -2732,32 +2718,60 @@
     "secteur": "Health Services"
    },
    {
+    "symbole": "BSE:BAJEL",
+    "nom": "Bajel Projects Limited",
+    "prix": 137.4,
+    "devise": "INR",
+    "jour_pct": 9.13,
+    "mois_pct": -8.73,
+    "volume": 153048,
+    "volume_relatif": 12.28,
+    "capitalisation": 14204505594,
+    "per": 64.7,
+    "bourse": "BSE",
+    "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:BAJEL",
+    "nom": "Bajel Projects Limited",
+    "prix": 137,
+    "devise": "INR",
+    "jour_pct": 8.51,
+    "mois_pct": -9.27,
+    "volume": 4692394,
+    "volume_relatif": 26.5,
+    "capitalisation": 14204505594,
+    "per": 64.5,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:FCSSOFT",
+    "nom": "FCS Software Solutions Limited",
+    "prix": 1.24,
+    "devise": "INR",
+    "jour_pct": 7.83,
+    "mois_pct": -10.14,
+    "volume": 725744,
+    "volume_relatif": 0.26,
+    "capitalisation": 1983081540,
+    "per": 48.4,
+    "bourse": "NSE",
+    "secteur": "Commercial Services"
+   },
+   {
     "symbole": "NSE:FILATFASH",
     "nom": "Filatex Fashions Limited",
     "prix": 0.16,
     "devise": "INR",
     "jour_pct": 6.67,
     "mois_pct": 0,
-    "volume": 641145,
+    "volume": 776551,
     "volume_relatif": 0.04,
     "capitalisation": 1333451533,
     "per": 160,
     "bourse": "NSE",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "NSE:JBMA",
-    "nom": "JBM Auto Limited",
-    "prix": 460.45,
-    "devise": "INR",
-    "jour_pct": 6.49,
-    "mois_pct": -2.03,
-    "volume": 1389560,
-    "volume_relatif": 0.41,
-    "capitalisation": 100628308777,
-    "per": 47.3,
-    "bourse": "NSE",
-    "secteur": "Producer Manufacturing"
    },
    {
     "symbole": "NSE:VIKASECO",
@@ -2766,8 +2780,8 @@
     "devise": "INR",
     "jour_pct": 6.33,
     "mois_pct": -13.4,
-    "volume": 354638,
-    "volume_relatif": 0.11,
+    "volume": 483798,
+    "volume_relatif": 0.16,
     "capitalisation": 1273471222,
     "per": null,
     "bourse": "NSE",
@@ -2786,23 +2800,23 @@
     "per": 2.8,
     "bourse": "NSE",
     "secteur": "Industrial Services"
-   },
-   {
-    "symbole": "BSE:SUPERIRON",
-    "nom": "Super Iron Foundry Ltd.",
-    "prix": 30.07,
-    "devise": "INR",
-    "jour_pct": 5.51,
-    "mois_pct": -12.33,
-    "volume": 129600,
-    "volume_relatif": 36,
-    "capitalisation": 666719679,
-    "per": 2.9,
-    "bourse": "BSE",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "Inde : plus fortes baisses": [
+   {
+    "symbole": "NSE:AONESTEELS",
+    "nom": "A-One Steels India Limited",
+    "prix": 322.45,
+    "devise": "INR",
+    "jour_pct": -20.0,
+    "mois_pct": -31.32,
+    "volume": 1056341,
+    "volume_relatif": 0.62,
+    "capitalisation": 29889827133,
+    "per": null,
+    "bourse": "NSE",
+    "secteur": "Non-Energy Minerals"
+   },
    {
     "symbole": "BSE:SBC",
     "nom": "SBC Exports Ltd.",
@@ -2810,7 +2824,7 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -33.03,
-    "volume": 1117542,
+    "volume": 1118824,
     "volume_relatif": 0.82,
     "capitalisation": 31052349623,
     "per": 57.0,
@@ -2824,7 +2838,7 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -34.87,
-    "volume": 11643064,
+    "volume": 11715416,
     "volume_relatif": 0.62,
     "capitalisation": 31052349623,
     "per": 55.5,
@@ -2838,40 +2852,12 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -34.97,
-    "volume": 839084,
-    "volume_relatif": 0.55,
+    "volume": 873488,
+    "volume_relatif": 0.58,
     "capitalisation": 15715738628,
     "per": null,
     "bourse": "NSE",
     "secteur": "Industrial Services"
-   },
-   {
-    "symbole": "NSE:AONESTEELS",
-    "nom": "A-One Steels India Limited",
-    "prix": 324.9,
-    "devise": "INR",
-    "jour_pct": -19.39,
-    "mois_pct": -30.8,
-    "volume": 462199,
-    "volume_relatif": 0.27,
-    "capitalisation": 29889827133,
-    "per": null,
-    "bourse": "NSE",
-    "secteur": "Non-Energy Minerals"
-   },
-   {
-    "symbole": "NSE:CUPID",
-    "nom": "Cupid Limited",
-    "prix": 168.43,
-    "devise": "INR",
-    "jour_pct": -15.0,
-    "mois_pct": -61.16,
-    "volume": 1891291,
-    "volume_relatif": 0.08,
-    "capitalisation": 396674926147,
-    "per": 136.4,
-    "bourse": "NSE",
-    "secteur": "Consumer Non-Durables"
    },
    {
     "symbole": "BSE:ASCENSIVE",
@@ -2888,28 +2874,14 @@
     "secteur": "Commercial Services"
    },
    {
-    "symbole": "NSE:INFOMEDIA",
-    "nom": "Infomedia Press Ltd.",
-    "prix": 4.31,
-    "devise": "INR",
-    "jour_pct": -12.04,
-    "mois_pct": -19.44,
-    "volume": 129900,
-    "volume_relatif": 8.38,
-    "capitalisation": 250970860,
-    "per": null,
-    "bourse": "NSE",
-    "secteur": "Consumer Services"
-   },
-   {
     "symbole": "NSE:TFCILTD",
     "nom": "Tourism Finance Corporation of India Limited",
     "prix": 89.91,
     "devise": "INR",
     "jour_pct": -10.0,
     "mois_pct": -48.58,
-    "volume": 442592,
-    "volume_relatif": 0.03,
+    "volume": 449820,
+    "volume_relatif": 0.04,
     "capitalisation": 57617519142,
     "per": 25.4,
     "bourse": "NSE",
@@ -2922,7 +2894,7 @@
     "devise": "INR",
     "jour_pct": -10.0,
     "mois_pct": -48.5,
-    "volume": 331298,
+    "volume": 333821,
     "volume_relatif": 0.2,
     "capitalisation": 57617519142,
     "per": 25.4,
@@ -2936,11 +2908,39 @@
     "devise": "INR",
     "jour_pct": -10.0,
     "mois_pct": -38.48,
-    "volume": 765109,
-    "volume_relatif": 0.1,
+    "volume": 823201,
+    "volume_relatif": 0.11,
     "capitalisation": 11581059856,
     "per": 7.6,
     "bourse": "NSE",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NSE:SHALPAINTS",
+    "nom": "Shalimar Paints Ltd",
+    "prix": 103.75,
+    "devise": "INR",
+    "jour_pct": -9.99,
+    "mois_pct": -11.89,
+    "volume": 1912673,
+    "volume_relatif": 0.1,
+    "capitalisation": 15512633970,
+    "per": null,
+    "bourse": "NSE",
+    "secteur": "Process Industries"
+   },
+   {
+    "symbole": "BSE:MCLOUD",
+    "nom": "Magellanic Cloud Ltd.",
+    "prix": 14.16,
+    "devise": "INR",
+    "jour_pct": -9.98,
+    "mois_pct": -37.4,
+    "volume": 154349,
+    "volume_relatif": 0.71,
+    "capitalisation": 11581059856,
+    "per": 7.6,
+    "bourse": "BSE",
     "secteur": "Technology Services"
    }
   ],
@@ -2958,20 +2958,6 @@
     "per": null,
     "bourse": "BSE",
     "secteur": "Miscellaneous"
-   },
-   {
-    "symbole": "BSE:RTFL",
-    "nom": "Real Touch Finance Ltd.",
-    "prix": 16.65,
-    "devise": "INR",
-    "jour_pct": -3.31,
-    "mois_pct": -21.65,
-    "volume": 643261,
-    "volume_relatif": 244.93,
-    "capitalisation": 218568128,
-    "per": 4.4,
-    "bourse": "BSE",
-    "secteur": "Finance"
    },
    {
     "symbole": "NSE:IMPEXFERRO",
@@ -3016,6 +3002,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "NSE:BAJEL",
+    "nom": "Bajel Projects Limited",
+    "prix": 137,
+    "devise": "INR",
+    "jour_pct": 8.51,
+    "mois_pct": -9.27,
+    "volume": 4692394,
+    "volume_relatif": 26.5,
+    "capitalisation": 14204505594,
+    "per": 64.5,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
+   },
+   {
     "symbole": "BSE:ONEINDIG",
     "nom": "Oneindig Technologies Limited",
     "prix": 121,
@@ -3028,6 +3028,20 @@
     "per": 12.0,
     "bourse": "BSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:ZYDUSWELL",
+    "nom": "Zydus Wellness Limited",
+    "prix": 443.5,
+    "devise": "INR",
+    "jour_pct": 4.92,
+    "mois_pct": -1.88,
+    "volume": 2336135,
+    "volume_relatif": 13.85,
+    "capitalisation": 131941248482,
+    "per": 57.3,
+    "bourse": "NSE",
+    "secteur": "Consumer Non-Durables"
    },
    {
     "symbole": "BSE:ADCOUNTY",
@@ -3050,40 +3064,26 @@
     "devise": "INR",
     "jour_pct": 20.0,
     "mois_pct": 5.49,
-    "volume": 126558,
-    "volume_relatif": 13.23,
+    "volume": 129022,
+    "volume_relatif": 13.49,
     "capitalisation": 16661386909,
     "per": 985.5,
     "bourse": "NSE",
     "secteur": "Utilities"
    },
    {
-    "symbole": "NSE:JAINIK",
-    "nom": "Jainik Power and Cables Ltd.",
-    "prix": 115.8,
+    "symbole": "BSE:BAJEL",
+    "nom": "Bajel Projects Limited",
+    "prix": 137.4,
     "devise": "INR",
-    "jour_pct": -4.97,
-    "mois_pct": -17.58,
-    "volume": 144600,
-    "volume_relatif": 9.41,
-    "capitalisation": 1748267245,
-    "per": 10.6,
-    "bourse": "NSE",
-    "secteur": "Non-Energy Minerals"
-   },
-   {
-    "symbole": "NSE:MAGNUM",
-    "nom": "Magnum Ventures Limited.",
-    "prix": 17.38,
-    "devise": "INR",
-    "jour_pct": 1.4,
-    "mois_pct": -8.48,
-    "volume": 121968,
-    "volume_relatif": 8.78,
-    "capitalisation": 1186936490,
-    "per": null,
-    "bourse": "NSE",
-    "secteur": "Process Industries"
+    "jour_pct": 9.13,
+    "mois_pct": -8.73,
+    "volume": 153048,
+    "volume_relatif": 12.28,
+    "capitalisation": 14204505594,
+    "per": 64.7,
+    "bourse": "BSE",
+    "secteur": "Industrial Services"
    }
   ],
   "États-Unis : meilleures performances sur 1 mois": [
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic va auditer ses pratiques en matière de données et ses liens avec ses fournisseurs après des incident - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQSTJaOVpNc1Q0NEpGRG5jbzd1Um1HSnU1OGpXSXloLUxtTnRJS1JNWmhQUjVaN0dMcktaUm03UUI0VlMtQ09BUVJ0M0xZbENBaXlZTl9KbS1LNXRxdThqQ0xERVh2RzRtcFJ0SXA2Zl85WExiWkF0VkpoSFR5c3FNbTFGZTRYY0otLU1zaFRad3ZlQjJpV3ZFQ0xPbGlFa3djdkZlNncwUEV4d2hQWHp3NFJ6aTVUbFJUVzVGTWtyOGM1aXVVaVNJc3hzWjRVZzRZTkhFY3dYMjZpMl9vRE9GVkhaWExyRFE0OUwtT1oycDh1Z1daeWNpQVJsWVVSWVFLNXZSakNDWFEwZnZfdjVlUm9TNW9Cb0dFZ1RvWUIyWWFScTRZcTY5YmtmTnJMY1otb1HSAbcCQVVfeXFMTkstUVlhX1FNRGhJM2pxWDItY3M5ZWNjUGU0cTd0S3NiSzRCNVJlMkZXOUdzeWk5Vnpzb1o1WTBULV9zV0RXNnZHUk9tbkRKQ3llblI5WHFLVmpWYm5BMEdXNzN2dGFsY1Z6NUtnQnhpY1dpd1hYbGkyaVFwcjR3LWRNTnR0OGcyZmlILS1CbzExSzdidktCNmdXZjVkbjRzS3doOG5TWE5OLU1Xc3ctcTVGY05mYWxPRnRzU2dMblloc1AyclRNVXpySjdCbEtzM2hfaDFyZEZMQnVDdHEyUjJjb29STFI5dnBQM0tHeXA4U3FqQXFqT1c2emtCbDVHdkd3NTFCTnlBdjBVRmFRcE5NTFBnNWVSd29sXy1vT1d6eFNLbUtZbTB2S0hPbVJnS3hPTG1yVWM?oc=5",
+   "date": "Fri, 01 Jan 2027 02:44:55 GMT",
+   "vu_le": "2027-01-01T04:20:35.932353+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "President Xi’s message lifts HK, Macao morale - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91Z0U5RHRJRDRyM0xKMHVoUWRWejd3dkZlazVFVHgxVWFfU2xESkZ3VWdNOEVSSFlvS0NtQVg0VUI2dDBuUXpHMTVyYzRac19zUmlFREM0R3k?oc=5",
+   "date": "Fri, 01 Jan 2027 02:52:45 GMT",
+   "vu_le": "2027-01-01T04:20:35.932353+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian shares mostly advance despite losses in US technology stocks after strikes on Cuba - 朝日新聞",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYVkJTMVRjN0t1VjRJU3h6bm40dWNGelVPenJkTzFZTzVQQjRFd1pMWFZMTXk4dEFLVWtjSDFXYkZkaWVCMmExTnBLTHp0SzdFVzVkWHF6bm42Nk9pb1E?oc=5",
+   "date": "Fri, 01 Jan 2027 02:06:19 GMT",
+   "vu_le": "2027-01-01T04:20:35.932353+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Stock market predictions 2027: How high can Nifty go and which stocks could make you money? - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeVdWX1VSelF3aS02T19DcTB5UWNlX0xZUWJTVkdHTHNzckp4dDdzU04tbkxNa0ZkZ3YtY0tSSV9XaTVBbDNrUGV2VTFsMkxYRGhzUW5GR2p0X3hSNzBxYUJUM2VVRi1MZkhHa0lIaFNzeGdLN2g2Y2RBR2ZXVVRocXIwcUZFRTlIWDhoWmluelMzcHo3cEpySDlrN0I4aUIyemE5TWJXSnUtd0tNSVFPanYyUktKOEJETklBU2dTOU5EVjNOTl9WLVBqaHEzWEVoZmdpWm1nQ3FaQUhTZVM4a2dwTVFvSUVOTW1OLS04ZTV6eUIxU2fSAfsBQVVfeXFMTWZ1RVRkbEJPajJNb2NjaVRhTDBLVXVMYmFXU1FkVVhzSW5aekpLYk1QeUNrcGxxQVh3bzhjSGg4SHBxTFcxd0hDUjRad05SMUtHUEUwblJnakg5UFFJQWpBekJhbWpNZlZaOU1NOWpkRTRKTE41SDloaHloWjJVSWdNS1JRWm9MQ1hscE83c0pYdEl0UlRtUWtuWVN6U1duRU1lTEhKRko3MmVvQ2dXN2p2dzZEbUROSGRiNUM2eW9YMl9IVFlBWTFEOWZDcWZmQUxUMDE0UHh0amNtckMzS0EwMTlNSVVMRG8wcVVtUEJNSkFKR3JkVXFZZmc?oc=5",
+   "date": "Fri, 01 Jan 2027 03:58:35 GMT",
+   "vu_le": "2027-01-01T04:20:35.932353+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India could be in a better position in 2027 as AI trade fades, earnings improve: Helios' Samir Arora - CNBC TV18",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYUVlUF9wcUhMOG15ZTR3STdGeGR3QWJmenNzZ1BuUkhac2djTzBiTVBSOEo5dWowOURmanVKZ0tuNGJaX1U2Zl9MakZ4X2Yzd0RoazR4S0tXZmZwdG1qVF9sMWc1NE5McERWLV9fbFZPc0w1QUVabm9lWk9UVlNKTkxrVDIyVWlsclMzMXMySDV6ZlV4UndJV3NPcGI2N25CVHlMOXY5aFowdjRVWHdScFlsUGRVX29ST1pMekRSUGxDY2RFbWJHc01HSHlXaFZSWFljTExIb3hGUDlxTms4dUtzQjlYd2Z2LURxVFFqOU01d9IB9wFBVV95cUxNTDZrdWJRVnRCb1lfelZBRXJIXzV5SERhOERLMjM1SHhsSXZKU2Vibmo5TW5ZZENzelNNV0VPWVpZaG5vZWk0MElwZnV0cWpTWEdHa2dSYTU1YzhWbGpDTHphbDkxREJoeUI4a0Izc1lSYzNMWm40U0U5TmkzMF82UVdyd1JlV01RS0phX0psc0lqSFBYaDVscmJoWEN5R19wWEJ3ZjZ0ZFNvWVpKdFBQYjhJVUI5dkFuRmZBTmdmYklubjJybHgzQWZhalZNX1JQWF9tQ3ByRHQ3NnpFc25OU01DNk1rTnZ1RFJRTjVQYll3dnVQazlZ?oc=5",
+   "date": "Fri, 01 Jan 2027 04:07:46 GMT",
+   "vu_le": "2027-01-01T04:20:35.932353+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA",
@@ -6424,41 +6459,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPN09UWkd5dXREd0dnOU9jYkgwVTZ0blc3RmZxclJ0WDRHOTZlT0IxMXg5aS1lbTA4N0RZdkVLT0MtcnVlM2QxeHFLUUI1VVN6aVF0cloxVThTeXNmNVZxMVNOT3I2TWpDakw1dzdWOENEMkR6TUdCT1hkWlJoUWV1VkYyZUNVZXI3MkFuY2h0M3h3SjVYcTRZUWJ1OEZMLUNJQ2xEVklqMW1KWWN2aTlGXzZmTWxET3pqTGlJazlTMV9Mcjl1RU1rWW1xLXoxVk0zWTNXbzNILXBMUTRzcmxkenRmZWlTelp1YXhwNFQzem1zVThhMF9yRFFydXFSdXVqajY5UF84TUlGRDZvM0dSR3RrMHNTLWhiOVNwMzFmWk43d3c?oc=5",
    "date": "Thu, 31 Dec 2026 06:21:42 GMT",
    "vu_le": "2026-12-31T11:40:40.653005+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "IA : les centres de données compliquent la lutte de la Fed contre l’inflation - Idéal Investisseur",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdFhEZy10N3NVYzM3MnBqdWNueFA0Qm8wMVpkOWxGQlNHXzF3akFjTHh3NmhoUUpTc0hDOEI1dUpuNFNHX21wT0YzTzdiU1ZKZWV0eHFjbG0tdDRqNWhab3hnUWUtNzB5UzdVMTVLUURlclNOMDVUX3hTTjlYY3BPVTQzeXIxcC0xVS1Rd0k4dEx6OHFZaWFNaXlGdDBEOEZUTUJYalhfRlN2STBGaW9pbUp2Q3dMVDY0eVBWdWRhSUh1VzBGdVdKYW1RbmFkQQ?oc=5",
-   "date": "Thu, 31 Dec 2026 11:27:00 GMT",
-   "vu_le": "2026-12-31T11:40:40.653005+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "How India’s top fund managers are positioned going into 2027 - CNBC TV18",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONEhBZjlKYU8yYTdrR2pKVE1kSk83Sk52X0VaekotMUtsT2FZOUxZcmZfQjRjT2gtUnBoSG9vajNpclBBazRwemdIX1d4WlhLWUt2LUx0WGpHaGxiNktjLWpaSDV6VEJJT1J2bHEyMHA1VDlIaThMY2huMXM2Y29Rdm1HWE9BM1ZRUUFmY0hYWDJtb0lDY29tWFUyUQ?oc=5",
-   "date": "Thu, 31 Dec 2026 10:22:43 GMT",
-   "vu_le": "2026-12-31T11:40:40.653005+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian rupee falls for ninth year as oil, outflows test RBI defences - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5",
-   "date": "Thu, 31 Dec 2026 10:14:00 GMT",
-   "vu_le": "2026-12-31T11:40:40.653005+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Better Buy in 2027: XRP, Solana, or Bitcoin? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91bDhUYWFyUW5QUkhTZC1ucDRxYmJZbkxiSExGeEllN0xJeFRJeFFQYzY3cC1GR01QWmJ6UUg3cmR5MlE4YW5kNHN3V0huS3NuaVlWcF9HQnF3WUNvZmpEeDNCOU5TSE9lbHBQbXkyWW9vb04xRkJfeA?oc=5",
-   "date": "Thu, 31 Dec 2026 11:22:00 GMT",
-   "vu_le": "2026-12-31T11:40:40.653005+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China passes landmark financial law to tighten oversight of $85 trillion sector - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd1pUYWdFRU1TU3pXbENER1JEMGJoV2dUc1lhRjlIRkxUa092ZTRBMW5qcFNPTEllTVpNVzVhQWYxOW1GNnlETG5fNjBwRU44Wk8tRGlUODdqcWliUllqWmF3X3luUHlQQ0lfU241TEIzZG0xamtwWnhFS0JEX2JoTkdESEdobEtxNlhsalJSb0NoclY5cVM5bTNZZHhaUmtwZ2lhWUd3OHlLUXhnNWVxTDdjTkJ0bXAxZGRKUEk0cmFuYkxYOUEyWlJ4UTFpTUV5bXVlT1p2X2VTUElTVlR1Z2VPMUVRdmxSRzlv0gHwAUFVX3lxTE9RdnFsdVFWbndqOEUzbVd6djJudkhCY2RrcU9Fcmxud2ZtQ1RQaF9TZjVzS21mSGVnSjM5b2I2dVBMT2xZZUg1ZlNMaVBBMkxMano2SDM3ZlNjaFZtTUpJOTF1UWk5Z3Rycng4bUt0MUJidnJuMFVvRVBWVDYxQ3FLMks1T3FnM0hYMkwzdV9kOVV5TEUxNms2eG5GWFRLQnZsVnFWU2V5TlBrSzNETnBHdVJzWmc4RzlRSTVWQUxNQVF6ZGRseDJOZFZhNDM5Y2RiY09zY3FVQXBEeFlBblBwTEtnQzVoc09OMXFLT1Rtdg?oc=5",
-   "date": "Thu, 31 Dec 2026 11:19:25 GMT",
-   "vu_le": "2026-12-31T11:30:36.357910+00:00"
   }
  ],
  "erreurs": [],
