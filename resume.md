@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46635.94 EUR, jour -0.46 %, soit -0.1 sigmas (1 jour sur 1), mois -15.11 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46770.71 EUR, jour -0.17 %, soit -0.1 sigmas (1 jour sur 1), mois -14.87 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -332,6 +332,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Bourses mondiales : des gains en 2026, mais à géométrie variable - La Tribune
+- [Rachats et fusions] Amazon Could Buy Viasat As AST SpaceMobile Tries Rival Bid, Satellite Consultant Says: Musk-Bezos ‘Cage Fight’ Looms - Stocktwits
+- [Résultats d'entreprises] Rose Parade Postponed as LA Faces Severe Flooding Risk - JournalArta
+- [Crypto] COIN Stock Is at the Center of a Bigger Crypto Market Story - 24/7 Wall St.
 - [Anthropic (FR)] Action Anthropic à 144,70 $ : fin du lock-up sur 303 millions d’actions mardi - FinanceFeeds
 - [Bourse de Paris et Europe] 2026 : le petrole a repris le pouvoir et l'Europe a battu les USA ! - France Bourse
 - [Bourse de Paris et Europe] Les gagnants et les perdants du CAC 40 en 2026 - Bourse Direct
@@ -442,7 +446,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] RDDT Stock On Track For Worst Single-Day Drop Ever — Analysts Cut Targets Over Google Search Traffic Concerns - Stocktwits
 - [Pays émergents] No stock market high for over 2 years: Will Sensex finally break the bear grip to hit 1 lakh in 2027? - The Times of India
 - [Défense, énergie, matières premières] Tom Lee Says Wall Street’s Buyer Strike Is ‘Largely Over’ As Chip Stocks Post Best 2-Day Rally In 24 Years — Warns Against Playing Defense - Stocktwits
-- [Crypto] Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year - Yahoo Finance
-- [Anthropic (FR)] Anthropic Is Up 74% Since Its IPO While Amazon Has Barely Moved. Is Amazon’s “15% of Anthropic” Being Ignored? - TIKR.com
-- [Marchés mondiaux] Wall Street Analysts Believe IRHYTHM HLDGS (IRTC) Could Rally 25.25%: Here's is How to Trade - Zacks Investment Research
-- [Intelligence artificielle] AI chip boom drives South Korea exports
+- [Crypto] Nvidia,

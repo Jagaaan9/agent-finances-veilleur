@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T17:00:35.216536+00:00",
+ "mis_a_jour": "2027-01-01T17:10:34.884599+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46635.94,
+   "prix": 46770.71,
    "devise": "EUR",
-   "jour_pct": -0.46,
-   "mois_pct": -15.11,
-   "volume": 71.16663749,
-   "volume_relatif": 0.4,
+   "jour_pct": -0.17,
+   "mois_pct": -14.87,
+   "volume": 72.99980283,
+   "volume_relatif": 0.41,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.15,
+   "sigma": -0.06,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourses mondiales : des gains en 2026, mais à géométrie variable - La Tribune",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdjRYLW1paGhBNzhhc3BnTVhmNHJIYWduS0hzMmtQUUN4aTExNkRtSFItWDBtNVJmN3ZxQ09mUmI5aC03Ykt5WGhBa0JIREdibXBRWlNDWFdRWjFuRk1QbnhqWXdGdGVHai1RRWtMMWFOakNjdjhudWxlNWF4YzZ5TEpraHpWSGVhQmFDT0Q5REVNR19saWh2N1QtY0dtMVpwWVVkckdabDVVamJKbkZkaXBCSElxZXBxT3pPWWlhYnRISXBReGF3azlkbUxjWUh4Wm9oejIyc19hNWJFRDdr?oc=5",
+   "date": "Fri, 01 Jan 2027 09:59:37 GMT",
+   "vu_le": "2027-01-01T17:10:34.884599+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Amazon Could Buy Viasat As AST SpaceMobile Tries Rival Bid, Satellite Consultant Says: Musk-Bezos ‘Cage Fight’ Looms - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQc244aXBETjB1SmNJRzNUWXp4QmdlQjk4SUk1ekxZcmgtdXJnWmgwNTVBRG8zdmxNQ2RKWjBCUlVmN2JOTmlPb2tLVkUwOUNwa2RQLWVkOFRiTWZ1aC1uMnFmS1NodXZ6dEw0cjc0cl9OMHhEQS1jTVkxLXVxNFdjODdLY1Q0TmstYU5mNWoxdlAxNjB4M0VWNGwzakFiWlVIeFljUmNZbU5JcjZBb2JSRTVOZGxqUVlwMk9abzBzNVR6c0NFUGJremQ0ZEVsMWhNeHg2bHNWaGplb2dQTUFmTXFXWTVTMTZQeWV2MU9xeElLNTZVd1hMRVpqZF9CVnlYeXpxSEIxQW8?oc=5",
+   "date": "Fri, 01 Jan 2027 06:12:22 GMT",
+   "vu_le": "2027-01-01T17:10:34.884599+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Rose Parade Postponed as LA Faces Severe Flooding Risk - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeENwc0twbTJLNlpTcnRHNm1tT2pBWWhwYWV0aS1mVlQ2RUdLcXQ2bjZURHYtSUdRdWZsWWQ3VjJRZXllV2dndmpGSjlsVHFpWlc3QnE2UUlNaVRJTERBd3Z1Qm1sVlR6YnJTajhoQmd1ODZydnpodmZtSHl4YmpOWHZUclBFeXJuQmVhblRHUE9rVWM?oc=5",
+   "date": "Fri, 01 Jan 2027 16:57:11 GMT",
+   "vu_le": "2027-01-01T17:10:34.884599+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "COIN Stock Is at the Center of a Bigger Crypto Market Story - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTh6aUpEX2pyZm5DMFAtN2ROUENrRUpMTDgzdjNWdUZJSzZPRTNmcG5UOFZCOGxrYlJNSmRNMjcyTWJrWWpkUEU3dHBPQndlNTRlc3VYTVdXZms4XzBpOVcycHhCcjJZZzJXaTZhSWJmbDg0dHEyNlo5U0tZdXdfbjZDVGQ2emU3aVFxU0thNHFuVE84YmlZOE5xTzktU2VUeEUxM2x3?oc=5",
+   "date": "Fri, 01 Jan 2027 17:04:00 GMT",
+   "vu_le": "2027-01-01T17:10:34.884599+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Action Anthropic à 144,70 $ : fin du lock-up sur 303 millions d’actions mardi - FinanceFeeds",
@@ -6429,34 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeVdWX1VSelF3aS02T19DcTB5UWNlX0xZUWJTVkdHTHNzckp4dDdzU04tbkxNa0ZkZ3YtY0tSSV9XaTVBbDNrUGV2VTFsMkxYRGhzUW5GR2p0X3hSNzBxYUJUM2VVRi1MZkhHa0lIaFNzeGdLN2g2Y2RBR2ZXVVRocXIwcUZFRTlIWDhoWmluelMzcHo3cEpySDlrN0I4aUIyemE5TWJXSnUtd0tNSVFPanYyUktKOEJETklBU2dTOU5EVjNOTl9WLVBqaHEzWEVoZmdpWm1nQ3FaQUhTZVM4a2dwTVFvSUVOTW1OLS04ZTV6eUIxU2fSAfsBQVVfeXFMTWZ1RVRkbEJPajJNb2NjaVRhTDBLVXVMYmFXU1FkVVhzSW5aekpLYk1QeUNrcGxxQVh3bzhjSGg4SHBxTFcxd0hDUjRad05SMUtHUEUwblJnakg5UFFJQWpBekJhbWpNZlZaOU1NOWpkRTRKTE41SDloaHloWjJVSWdNS1JRWm9MQ1hscE83c0pYdEl0UlRtUWtuWVN6U1duRU1lTEhKRko3MmVvQ2dXN2p2dzZEbUROSGRiNUM2eW9YMl9IVFlBWTFEOWZDcWZmQUxUMDE0UHh0amNtckMzS0EwMTlNSVVMRG8wcVVtUEJNSkFKR3JkVXFZZmc?oc=5",
    "date": "Fri, 01 Jan 2027 03:58:35 GMT",
    "vu_le": "2027-01-01T04:20:35.932353+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India could be in a better position in 2027 as AI trade fades, earnings improve: Helios' Samir Arora - CNBC TV18",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYUVlUF9wcUhMOG15ZTR3STdGeGR3QWJmenNzZ1BuUkhac2djTzBiTVBSOEo5dWowOURmanVKZ0tuNGJaX1U2Zl9MakZ4X2Yzd0RoazR4S0tXZmZwdG1qVF9sMWc1NE5McERWLV9fbFZPc0w1QUVabm9lWk9UVlNKTkxrVDIyVWlsclMzMXMySDV6ZlV4UndJV3NPcGI2N25CVHlMOXY5aFowdjRVWHdScFlsUGRVX29ST1pMekRSUGxDY2RFbWJHc01HSHlXaFZSWFljTExIb3hGUDlxTms4dUtzQjlYd2Z2LURxVFFqOU01d9IB9wFBVV95cUxNTDZrdWJRVnRCb1lfelZBRXJIXzV5SERhOERLMjM1SHhsSXZKU2Vibmo5TW5ZZENzelNNV0VPWVpZaG5vZWk0MElwZnV0cWpTWEdHa2dSYTU1YzhWbGpDTHphbDkxREJoeUI4a0Izc1lSYzNMWm40U0U5TmkzMF82UVdyd1JlV01RS0phX0psc0lqSFBYaDVscmJoWEN5R19wWEJ3ZjZ0ZFNvWVpKdFBQYjhJVUI5dkFuRmZBTmdmYklubjJybHgzQWZhalZNX1JQWF9tQ3ByRHQ3NnpFc25OU01DNk1rTnZ1RFJRTjVQYll3dnVQazlZ?oc=5",
-   "date": "Fri, 01 Jan 2027 04:07:46 GMT",
-   "vu_le": "2027-01-01T04:20:35.932353+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOX0EtaHNlaFVnc25MdWRKYXVuRlVpWG42WGVRRDgwUzRNbHpSRWxpenZlQ1U3alVqTFJXNkVGeTR6TktadVRBMTdkY21PRmRBTk5sSmozREdPRXNERkNRR3hCbHdjTUxnbHJqOVR2dlRPSEJHQ282MGtndXN1SGlreTFzTlNGRHM5ajNyYVVmUmU1eTJGZ2thTEVJaEFZWTNmT2xiWjBrdGVQRDRyNkxocTRjb3pTQlI4UWM5b0JfQmpxTFF1UllWZXZFVVl0aDU2LWtVZTVrOTdjTUd5TnF4OGdfZjJNTE9Qc2dkZFpvV2VkMjRx?oc=5",
-   "date": "Thu, 31 Dec 2026 09:21:50 GMT",
-   "vu_le": "2027-01-01T04:01:13.551354+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "10 AI Stocks to Watch in 2027 as Nvidia Stumbles: Broadcom, Micron, Palantir and Big Tech Face a Big Test - International Business Times Australia",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnNYdFBFcGFNQWkwemRrNXFQYWcxT3h2N3NSbDdZN2lUX21iUXZKNHZPZDNfSUhRSXYtbHJfeFF1R1ZVODFkaTVackFWOVFUNWw2MXNDWURxaDd6M1BkNWtHMDBzTktQbGlzc2VwTVNxbmNsTkplMWRsX0VGeDlPMw?oc=5",
-   "date": "Fri, 01 Jan 2027 03:06:18 GMT",
-   "vu_le": "2027-01-01T04:00:35.040846+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "TONT: Graf Global Corp. filed SEC Form 8-K: Entry into a Material... - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcExRTjJfSkJfRGM1dFhrRW9fVFVQVkVWb3lSQ3ZhQmVYbmpyX3V5cE5MM0R2dFA2QkpnT1lyR1M2VW1WckFBY2tTVjZCTG15eHhhNE1FdVh2NUJSQTdVekc0LVRVa2MwLXZYdXRCUUtoRnZZMHhyQ2hxd04yOUd3TV9UN3gyUFFaRmc5bHFCWTc2OHFtOGc?oc=5",
-   "date": "Thu, 31 Dec 2026 21:50:15 GMT",
-   "vu_le": "2027-01-01T04:00:35.040846+00:00"
   }
  ],
  "erreurs": [],
