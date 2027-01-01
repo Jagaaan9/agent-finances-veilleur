@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46351.03 EUR, jour -1.07 %, soit -0.3 sigmas (1 jour sur 1), mois -15.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45954.68 EUR, jour -1.91 %, soit -0.6 sigmas (1 jour sur 2), mois -16.35 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -332,6 +332,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic to audit data practices, vendor ties after privacy incidents - BNN Bloomberg
+- [Bourse de Paris et Europe] Une année 2026 mitigée pour le CAC 40, des risques pour 2027 - Bourse Direct
+- [Banques centrales et taux] Le Fed examine les risques économiques liés à l'IA - Brief IA
+- [Défense, énergie, matières premières] Cathie Wood’s ARK Invest Adds Kratos Defense, AeroVironment Stocks As Pentagon Bets On Drones To Drive Future Warfare - Stocktwits
 - [Marchés mondiaux] Wall Street Analysts Believe IRHYTHM HLDGS (IRTC) Could Rally 25.25%: Here's is How to Trade - Yahoo Finance
 - [Marchés mondiaux] SPY, QQQ, DIA Fall Amid Tech Decline This Week As Chinese Stocks Hold Up Among Asian Peers - Stocktwits
 - [Crypto] Prediction: Could Bitcoin Reclaim Its $2 Trillion Valuation in 2027? - 24/7 Wall St.
@@ -442,8 +446,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Wall Street Ends 2026 Lower as Oil Prices Surge - Peradaban.id
 - [Intelligence artificielle] US chip curbs on China set to become law, risking renewed trade tensions - Reuters
 - [Intelligence artificielle] Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail
-- [Intelligence artificielle] Huawei’s Ascend 960 AI Accelerator Progress Exceeds Expectations, With Multiple Versions Ready Three Quarters Ahead Of Schedule, With 2x The AI Performance - Wccftech
-- [Rachats et fusions] Yum! Brands Agrees to Take Controlling Stake in Food Concepts as DPI and African Capital Alliance Exit - HedgeCo.Net
-- [Défense, énergie, matières premières] Best Defense Stocks To Keep An Eye On - January 1st - MarketBeat
-- [Bourse de Paris et Europe] Bourses mondiales : des gains en 2026, mais à géométrie variable - La Tribune
-- [Rachats et fusions] Amazon C
+- [Intelligence artificielle] Huawei’s Ascend 960 AI Accelerator Progress Exceeds Expectations, With Multiple 

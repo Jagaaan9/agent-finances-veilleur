@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T21:00:56.151158+00:00",
+ "mis_a_jour": "2027-01-01T21:10:35.022837+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46351.03,
+   "prix": 45954.68,
    "devise": "EUR",
-   "jour_pct": -1.07,
-   "mois_pct": -15.63,
-   "volume": 80.45200756,
-   "volume_relatif": 0.46,
+   "jour_pct": -1.91,
+   "mois_pct": -16.35,
+   "volume": 82.85086601,
+   "volume_relatif": 0.47,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.35,
-   "rarete_1_jour_sur": 1
+   "sigma": -0.63,
+   "rarete_1_jour_sur": 2
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic to audit data practices, vendor ties after privacy incidents - BNN Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaTBuQ3BkZzVMNkZocTgxYnZCWWZsSDFDQ3JqVDdycHU2SnBxMlBPT2Jsa3p1ek01RGlvZjFsTUpyemRHcXdUdVVRbk9Ebktrc0h2NEtOME5hZDRucWktUHdlWFJkUW9BblhGU01UcUFWQ2RfZUI3WENvOUxqQ3JjNnI4eVNhanNoeVc4NXlQX1dINTI0NVpXUU5KTU9HUkdiWVNTVUlvR3hLUGNvaE5fVVhJWTlQb1EyVmRDckpfQV9YZ3BwYUlPMzBEMA?oc=5",
+   "date": "Fri, 01 Jan 2027 14:58:39 GMT",
+   "vu_le": "2027-01-01T21:10:35.022837+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Une année 2026 mitigée pour le CAC 40, des risques pour 2027 - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPX0ptaXRGOUlybF9RWWhJajB0Sk9iWVRtX2ZQYjJHNUp4cTZQX05nSTVxRC11UGV4aUhrc0U3S3E4N3JaZXpRcVN5S21xQ3lFbjNmOE5VQ1NrSDVMN2VqY21XeHcwa3g4MDNobGdsSWJzQ0xHMjV1NWpqRDZOSXo3QnZhV0hPZXF6LXZDbWRVTnpXSjh5cnVIMG9FdGJNNlJTLWZLdm1rY3hVSmsyZGVZdVpIMEJGYlM4QmdvYmhmNzgxQzlva2lKQzlWM0ctZ3VpOUI5Y09ieFdBRnF2a2M0RkpKbnpNRGJUeHFMdlp4RURVSmRMR0lfdGNrZUJPOUFNMlhqUEVuMWN3el9OYXBmT19oTzYwb2ItcENGR3c3WENkUDVmaWc?oc=5",
+   "date": "Fri, 01 Jan 2027 11:41:00 GMT",
+   "vu_le": "2027-01-01T21:10:35.022837+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le Fed examine les risques économiques liés à l'IA - Brief IA",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS3FwY2liZmN2S2FPQnY5Ym9RUmk4aW9ZeXBINURIVkZFdXloSHlZb01zN01PQTd6MzZUNk5mcmpYU2pXYXU4dG15Nm9PbVM1cEdBVUF1dmVVUmhNV3VpUmxFT2NDM0NUUEFlbXlZcDViVTJidFZteFl1amlFYnJjZzFSazFRWkRP?oc=5",
+   "date": "Fri, 01 Jan 2027 01:04:59 GMT",
+   "vu_le": "2027-01-01T21:10:35.022837+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Cathie Wood’s ARK Invest Adds Kratos Defense, AeroVironment Stocks As Pentagon Bets On Drones To Drive Future Warfare - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQRFBRQ3BGbDJ1MnVfOG9ySFJocDR5dTRtaFFtQnlVX0QtNldJN0pORlNJWmFKdjFIeUJ6bUVQMl91bXhCVFQ3dWRGcUNpRU0yeHY3THJrdkxjOEQ3ckp1NUlNUVJ6MVBKMDdkNlJfVEZUdXRlelBleEstbTAzb0kwSGxxaFRIMVkxakF0TkRnQktGLVoyOXlKZUFVUkNrQTdWcU4wSGd6cmFtZGYwVV9pODFxSHFMQnl1VzBHZ21IQW5uSlFhVG9CNmNsajJ5RXI5b2YyMkpDcmkwRllGVW13NnFQeHFKSEZkMVplTTU5SWkyT2NIZ3dyQVZMY05pbWxWV0dDZy1lZmcxQkMydlE?oc=5",
+   "date": "Fri, 01 Jan 2027 07:12:34 GMT",
+   "vu_le": "2027-01-01T21:10:35.022837+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Analysts Believe IRHYTHM HLDGS (IRTC) Could Rally 25.25%: Here's is How to Trade - Yahoo Finance",
@@ -6429,40 +6457,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS09ZbXFDSV9DT3MwZFZ2V05WSUtzTW1FS0xKeUp5YWUzRDBZLS1iTnpnNS1SYW1Eck9CS3gwY25lanNVTTFTUHkwc3lHa1dHMi1WZUJHQlE0RGZ1ZUdwWWVSel90M2kwNWhKNjIyeGJhWklTMVVFbnZZczlpOHJZdVhyNE1USGRVT3Q5cFctcHk5bUlEODFNRG5XTkN5NTlfYVHSAaIBQVVfeXFMTWdjaHpVM3NEOG1FbnFpdnhqREdLaWNyUzFVOWE5aWhqdDhDZklMY3F4NEUwUzJxY1Jma2tzTnFUaHlVZVExSTB2XzNjU21RLWVsdWE3eGxaOHlUVktJcmlzMXp6SlZTc3J4Sy10bFhRRHhMWUNWVFRYNTVBNmxKeG5UX29tN0tySnJwalFKQklsOHJjS1JSUU44LTBNYlhLVjJ3?oc=5",
    "date": "Thu, 31 Dec 2026 23:15:22 GMT",
    "vu_le": "2027-01-01T09:00:36.744207+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chip Stocks vs. Washington: Why the Worst May Already Be Priced In - Zacks Investment Research",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajNEWTdJNGQzWDRYcUI0UTVSX29GWlUxdFc4MW85cWdnal90R05DVkI1WFpPOTlYQ21ENE1VWHZ4cmpXdUp3WWtfX1hDQWdoMk9pNU5lMi1rZUdZMUNiNl9QZ1JQN2NISXNXZWRXal9FQ2lyRHBvMVRzaDB2MDhSOE9SOEh2SThWZDRrTTJkTF9sNkp5dHhpMkQ2eTJ1Ykh4enR6VFQyZnA?oc=5",
-   "date": "Thu, 31 Dec 2026 14:04:08 GMT",
-   "vu_le": "2027-01-01T09:00:36.744207+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNT2tqYkYtVXVyRFZxNjl0bHJEVU9wbm1OY0RaSXVlNUwzRnV0TXR1MUdkNm1CVG02NjFvVjJDam0zUXdOQURHQW12dVdEQjRBMUsxeHVqWHphSG5XZ0Y5cHl6cjdETUFtbFVvYUpfQWVCYVFhcktXWF85TE9VWlUtZjlCRmttZ2xrT0xNZW1PRkZlSm5xN0FrZkd4dTlzejZEZDZtcW1sZDFRSHBZSVBsZFZXNEJLZ3IzV2Fucm5STExyb2JEem5rX0N1M2NxQmlkQXFEdndwYnNoZW4tM1E2SjFHb2R5TGJBQlJKODh0eFdWWUdjYzd3SEFFSEdLZw?oc=5",
-   "date": "Fri, 01 Jan 2027 08:43:03 GMT",
-   "vu_le": "2027-01-01T09:00:36.744207+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI-assisted chip matches 458,752 reference values, researchers report - Superpower Daily",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdVVJOUlrSzZ1TW50REE5YXUtaW9CcURBMWtkODVBUW50SWxwOTh4MjFENk8yTXVQNVRxZkc3YmE3dDIwNGI1YXVJcWdNM2VWRlZHNnRfV2hGTmxJaDNpRUZ3endGQ2JRR1VNeWVNNnl3bTN1Q1hEaVY3VGxBcEN4X1NFUE5TM3hyMVJ3SDBfaWtlQnhqNk5NX2gzZElEXzFsTDB5TQ?oc=5",
-   "date": "Fri, 01 Jan 2027 08:51:58 GMT",
-   "vu_le": "2027-01-01T09:00:36.744207+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Energy-driven inflation to moderate in 2027, particularly in second half: S&P Global - https://www.indiagazette.com/",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUmdVelByVlJwaFBEZFZKTm1LMVVzWFA5RkowTU5YSl9wdVgxVXVINlY5RzhXd2NrbHdWQVBOcFRTczJzZmJIdWVoelhIREhmSEU1YVpoc29TbzFjLUN5NHlIbDZ2dnhnQlR5dHE4YWxaOW5fOUl5a3RkdlUtaXRnN1IzNlJCM2lEYWxlM293MVBQM2FsYnNCNTI5OE9jUVdpWkgzVkNFZU92RjktLXVOcTRJT3V0ZENpZS0teks2NHAwaFU?oc=5",
-   "date": "Fri, 01 Jan 2027 04:08:00 GMT",
-   "vu_le": "2027-01-01T09:00:36.744207+00:00"
   }
  ],
- "erreurs": [
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
