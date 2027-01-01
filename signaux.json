@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T19:10:36.517491+00:00",
+ "mis_a_jour": "2027-01-01T19:20:37.505609+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46496.85,
+   "prix": 46545.78,
    "devise": "EUR",
-   "jour_pct": -0.76,
-   "mois_pct": -15.37,
-   "volume": 75.51038068,
+   "jour_pct": -0.65,
+   "mois_pct": -15.28,
+   "volume": 75.69998692,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.25,
+   "sigma": -0.21,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Dow, S&P 500, Nasdaq Futures Climb As Tech Stocks Get A Boost From Anthropic IPO Listing: SOFI, BB, PYPL, CLS In Focus - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONUtWNEZySmZNeFc3b1dHSHljbWxwRFRQaVZhenZOaDgwMHV1TzJNSzBHQkRHQW9qSzN1Ym1UcE5pVkxpakRCcXZjUEhqVWk3NHNvLUVxVHJPS0pLUnczYTlUYVh3ei10dXVra3FLeXhuU01oak4zNGg0YkZ2eE85NG10Y3c2akZpZmM5LW44ZFhaUzNjRTJQbVlMd1JLNlFIeW5qcmdhbndaSGR3dFZOVmtWZGt5SUtEZllkVURpVFZnbTJVb0ZiR2JpUDZxZkM2MkpMNThhRVJnT25rbXdjampqdGFVN0E0SmUxenpxenl5bVBRZEJIZEt3TVNnOXBZYUE?oc=5",
+   "date": "Fri, 01 Jan 2027 10:44:14 GMT",
+   "vu_le": "2027-01-01T19:20:37.505609+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOWE8yTlc3RUtZcU5YMGQxbEtaTXIyVEs0WnBBc0g4UGNpOEVnMnFMaVFTajl2TmMxSS1ub1Z4Nk12aXRsbGhpM1NjZks4Qk5OamZTd1JjNkZrYVItQnRCcm1IVEt3U19VeGJ0VkRZWWN5NWlTZTBKcVlhQXFOSXo5Z01GNE96ZUtqcEVNNExxM25sbHVkLVk1NFZvZG04TnZWekNNUGMyRXg0LXpoank5RGNwR3BGMTJyMG43c2k0eEJMZE9yRmFHMElfcXlCVHdBU1NnMnJtbEJtNlNnZ2w0MWItLVdCa1o2U21WZjB0OER2VmpJOUtKaDRYTHJZWFI4cnlzSC1icFViTG0wbHZMUDJfdDRqRDdFVDNvSHNQZ0VkM2M?oc=5",
+   "date": "Fri, 01 Jan 2027 11:48:07 GMT",
+   "vu_le": "2027-01-01T19:20:37.505609+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Audits Data Practices After Sending Claude Data to Sift - ClashReport",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQczJaM1VDcWRna05aYmRtYjJCc1NMR0pBaE53Y0FxM0UyOVJLTDhxU2Z6YmRWNTNYMGVyRnZqdWp4MGpUeG1GZDlzYTZJelpXRm84RTliczc2WXF6d21KRUVsZlpWa0kzZ1FiTGZ5RGM4X01WN1EzSk4tLTJ0ZlZjRExxc0JKc0toT2c5UXdGRmFkQ01TbkVtOXM1bjVnbWdMZ09tZFExVXFib2E1VmV3Q3BlVXZuUUJIWGI2ZzFlSE8tUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 05:41:00 GMT",
+   "vu_le": "2027-01-01T19:20:37.505609+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Key facts: Anthropic fell over 7%; plans audits; Claude allegedly shared data with Sift - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbExweE9RYlJ4cng5UDJ5em5YUHpLdHp5R2lCYUdpNTl6SXFvMTNfU2hZSHB1QUFtYThOM3MzN0E2cy1DYkpGTGI2aHdKMU9yRFUzRlVSNXV1NjBTUVROdG9yRnR1YmstTWNxTzNpVmhid3BJT1VGSEhHWEdmbnIwN3I3N1B1ODltdzJHc3FMT3ZadnNCNnduVUhRUEVBdDdOa3RhdXpLemxYLWRjQ3gyTmN2eXNObVpIUjFYbDcxUWExVTdhVkxJa3RlRWFBZThYN3Q4MC1kYk1sZDRkQnc?oc=5",
+   "date": "Fri, 01 Jan 2027 08:00:00 GMT",
+   "vu_le": "2027-01-01T19:20:37.505609+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Democrats eye Trump administration’s no-bid contracts as they prepare oversight investigations - Washington Examiner",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc2lKZjg1S0dfTVRUUG5oZFAwNmhuRklucS1JRDFWRWstdXZzalZhb21Ma1F6NU4wbDZSUmU3LTJJeUNFb2Z4STNEVFdTYTFHeDl5OXFmQVJRRDdYRGNXdmhpZ0dqeWRkcjJWc2taN3hCRUQxaUJYa0xtZTFfNk1Xdk9tck1PZ2RzYTJmVURQMjJIaEZCVXQzamE1ZU5rbkdxRGMwWVVFN1FsV29KZm44U0Uyd3ZnWkl0ZjNyX1NWVlhZZHZPUnRhb0hsdTB3ZWdQbTBXa01tOVloc0YzZ3p1NXl2QXZHbHlvNGJxNGJn?oc=5",
+   "date": "Fri, 01 Jan 2027 10:00:00 GMT",
+   "vu_le": "2027-01-01T19:20:37.505609+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Retire on Dividends Alone: The Super-High-Yield Stocks Boomers Never Sell - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS0FiN0F0cjctSnkyS0VOSHZKZENnZjdVYjJuemRCbXpDUllqeXpHel9aSXNKQkVXVTBUTU5aeVk2Zy14U2JoOTBvT05CSVJyWlh2bnkxMWhRWno0cEtpNXVsWmlQZXBLOC1ldmw3SkR0eERyWGNtZlpVUW9UeFJ5eWQ2SEdCTlV0Zno3dUhqVkxiX3YzTEFrUWMyUlRmY2pyMi1QTGxPeE1xd3drQ0h1V25CUzhZY28?oc=5",
+   "date": "Fri, 01 Jan 2027 19:09:00 GMT",
+   "vu_le": "2027-01-01T19:20:37.505609+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Innovative Industrial Properties (IIPR) Stock Looks Undervalued On A 70% Five Year Fall - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONkp6dW1Idl9Bd2R0U1BGU1RGc3U5eUFQUUx0ZUxoazhlbmR2NDR4TTJ6cTRFeHVyQTFZVXZRWWxSTGZPSmVIWndPdzh4cHRpVnNBLUx1dzdsaE5tT1E1aGcyVTB6VlFHSzVfMm13YnVFcTJuZXRHVVFUNnUxRTE5OE85YnUtN1pjbm1fNzJyS3FqTm9EZzJOWVpvSzQwUzBiWlhrUm85VGJMdEJld2tvdU9Ycnh4bXM1bkd3NFJMUzE5NXVJY0pqaHh1czN3N3lMQ1JwN0t6dVVRUWZKWTNaVTdhSk9KeHPSAewBQVVfeXFMTkJiMVhRSGJpQnpjVTYyTUJmNFM4ZkRweWYxQXhFMTRGV0VsWDdiMGpWcF9HTnZENjJYUzlFZHN3XzRxemE2Z096UTh3cndHLVBoOVZ0UmkyQzhWYUtGa0pzMUlGbGppLWpPVFVnbzVFYlhYSlFBTzlnRmtaYWZORDlKbVRBNjg0UUc3SGRRQnFSVkZrTXNrdHhKTnBibVpEdFk2ekdyUmdfbC1oOUFscUVPUlQxcHl4d0tieE1Fc2RCTU9YamNrUkpGY0plVXNVUEJ2ZDB5bXowaHV0V2tqVlYybGNCYWF0aV8zYXY?oc=5",
+   "date": "Fri, 01 Jan 2027 19:09:25 GMT",
+   "vu_le": "2027-01-01T19:20:37.505609+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Century Aluminum (CENX) Stock Climbed, What Is Driving Attention Now? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLUdPVmVpZGhOT0YtTTJQYlFEcjVpdS1oVDRWczR1RGdsUk5kUVZzallrS2tkX3JqWFZ6d0FteXhwQ19uMXQxTzkwYmlIZzBHTWVRUUhuYXlCM2pNWUJFQXhLN1Mxd2VweFVtdDJNYTUtLTVCU2lpaUxqeDFXWjFfX3RCeGpEMzlqTU1Tc1dDaEtXT0ZaOWlfVEJIdzF6RmJrS2FtWGRLQnAxcHgtMTJZWGUyU21aaGV1QW9OSlNJMlFRZjBQNXg0ZVRITDdXSm8waWfSAdcBQVVfeXFMT1h2bHJzVU0xdWVjRnNhODlkU0cxY1U2SUEwb0FhWVZDRWRBazBac0l6ZE9Hejd2ZG04cHY0c1pnQ2ktdVd6MnFONTJULUtDMGZGM2tRdnp0MGhfVmFYSU42XzV4bDk1Y25sbUhkZko4Q2l4bEQyLVFNMm56QTZ5SzJ4R0VJelRaYVp0THRIMXJWekctaS1kNXpIS3FNNUF1aDJWMmVkbktXdmV3MF9lV3dZbWxLUWw3TWJ5UU9sY1VIMTNhaXhMLVd5UVdJbm40eDBSMmJuTDA?oc=5",
+   "date": "Fri, 01 Jan 2027 19:08:44 GMT",
+   "vu_le": "2027-01-01T19:20:37.505609+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "SpaceX CFO Questions Anthropic’s Data Center Ambitions Ahead Of IPO – Says There’s No ‘Magic Wand’ For Compute - Stocktwits",
@@ -6400,63 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSlVOc3BqLU5faUgtMnJlMWxDRmlhNXJMR3RUVlV6UEZqWHFObzJZZ3dVVVdHcm9iRkJSYU1zLWRPczlrdl93NFVsU3FGczJaQjFPaEtoUmlmZHhqMFN3cVRaRExXajZkU3JxN3YyRWNscHZKSzNwMUlyWklSd2tVX3QtR2lfY3dHRFVFWHkyQjFWZlhiSHAtM1lBVXhFRlJ0MGNvdnB0YXVsemNNaTlYQmlxcTJnNFBLTV9Rb2toWXdkQ2c4c2liRlk1dkcyUzlyRms5T2VSc0N4cmQxWkM4QWJTNEMteU0wVmZ6RHdpbUg?oc=5",
    "date": "Fri, 01 Jan 2027 02:38:05 GMT",
    "vu_le": "2027-01-01T07:30:35.231755+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Emerging Markets Finish 2026 Higher Amid Oil Surge - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNmpVV1RMSURkdkdhZ0FNVEwwRllnSHBZMlVNTTUzTG96VnRnZDg5NVJ6b2tYNlNsZExrS1REMC1fc3ZweEthMGdadWV3a0hUdmdYamF0MGwxdGVoVmVNUWltalQ3MkktZjlyN052c085bl9hV296cjdDWkNLMThxbDJqbkg0VEpINzdwbllqb3VOQQ?oc=5",
-   "date": "Thu, 31 Dec 2026 19:15:00 GMT",
-   "vu_le": "2027-01-01T07:30:35.231755+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "‘India offers big opportunities for long-term investors’: Kailash Kulkarni, CEO, HSBC Mutual Fund - The Financial Express",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUWxkcnUybndIZnM3eTE0ZXFmNm9ZRUh2aWZzb0Q1RnR1a0R5VnBGYjE0Mzl1U25kTWZGeHVqZmdlNGZ0UFc5alJ5b3otX2x2Q1ZZeTZQWXlIZnU1Y1h6UXRZODBQZTRzNWFPQUZIa21QcDVLeEhOb0c2NkU3M0NBenNMNG41LXZtaHNUd1djMjJCZk9kVzZpSGtMTWQzcWFoeVdDMVZJc1JXRi13RnRQRXVPdXVaS1BMNy1JaFFxbE9xTllDQXhBNVo1Q1lBWW1oR1g4SlFOT0VjaE9ITHh0ZHJ30gHoAUFVX3lxTE5fWkhERDl4Y2JOQzRzUzBsdHQzaUczck1uRi1aQVoyMFM5RmZUQXlCS0UyU3pJOWRtdVZISGNFYTk5T3lsTlVFVjk2SGE5Vjc5NW5ISmMzVkJPSEIxUjROaE13RmZGVFBBM1djLVBSVHVaZG54QnNkWFlqN2tsT0hlRDdTWmZ2N0hIWXB2cTlQb0M3b0s0Ym5TNk5aeGVLbzVNNmVvX05aSHNQM2hFZkZ3a050NzAydnBrUEo3dl9YYVhJTHVWWGI1d3J5alhWME1JU1VUcUJ0bzFQU0FXRjdqYmRscTFJR0Y?oc=5",
-   "date": "Thu, 31 Dec 2026 12:54:18 GMT",
-   "vu_le": "2027-01-01T07:30:35.231755+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Horizon Robotics Drops After Saying BYD to Boost Stake in Chinese Smart Driving Firm - Yicai Global",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbHZXaDg1UzVCLTN4SzBPNzAwcndFaHoyamRMN0IzU2VCdWxSdzZERGMyTHZXd2JmbVJwRkZBcTJpLU1Odm1feFJwOE9mRzIyVnZvdUFQY1BvZjNDcEV0UHE5U1BiMkNlSWdwaHA0YmtMSW5reTl6emVNQXRaVmhMY2lvX2x1SUczY0R4SkFvOWxmTHRheGJZZVN0UFNRWS1WdWJ0cTM4UGcyN1ZEbjl1WFppa0hyWmhwUUVCOGhCVk5CcnFHVktwcUJ2a0oxaEZleDBpQzY4Rlh6NUt0SXFrUVc0S3A?oc=5",
-   "date": "Thu, 31 Dec 2026 16:20:47 GMT",
-   "vu_le": "2027-01-01T07:20:35.103598+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMWJIaFFqdDZPcE9VRTZxc1dRSDVYNGJvdzBicGRQR0NhSVcyMmRpZWlPR0ZXM2tLY0lFMmhGVWZ5WlJLT295bWs3MENySS1GMWRQWFFpZlQ3eFM3MVY5WFBwVGZoRk5aT19ZSlM5cUQ0dW02dHY1S3VUR1ZsNE1uSFYtanZtZWF5djNQVnlFRXdZSE9jQ0VRX0lyS1ExLTNCMFdCNWlfWDUxOVRRTFJIZ2ZwRHMzZEs4T3hEQWlKajJBOE9raW55RXVrSEhXX3NweENDbDRVY2ZNNDRydjdUZ0YtQm9qOUZ5dHlfMnBn?oc=5",
-   "date": "Thu, 31 Dec 2026 20:24:02 GMT",
-   "vu_le": "2027-01-01T07:20:35.103598+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Market outlook 2027: Can cheaper oil, easing yields revive Indian equities? - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMWRYOGZzd0o1NW9hNzlYc0R1bWowMHI5alRicUJTRzJfeUdrcVRnQjBOV3NJS2k3VVlZSG1RcXF1ZXotQXdaSDE2aDhseURuNHVXSWNnbldYRjFWbkFUQThPMWFJc2t6YldCM2dPS2RjMVZpMjAzcXVxdVRjZG9NbFlxejc0Rk95eG92MHJoZ0phMnFmODJ2S3FDRV9lZ0c1ZHB6SjU0MHNYUHlIUzZtSVNCM0VENlUxSVQyMTd6RnFNcXpMM3Z4dV9McUJOLUpfTmFIM3Rn0gHbAUFVX3lxTE1VZC1CZEhfRjRHQjY5NW5NUjcwM0hzTzR5bjhtc2UzZktOaC1KYTBocWVIaUdUNC1FRG9PQzFpeG9lWTVmNnZVSmo1cVVPdV9fZWpZZGFJeV9fUmNmVFpORVh4VnY3Y1ZuTzFSUHBLbUVpUXZ3SmNfTVozTmJhMGw0d1BvaGFLb3NiWHBqa2hUTWVkMl9UZ2R6elNLVmZ1b3RwbDRmbXY0Mkx1UHQ0c09UMTU0dEpNTXlFQ0JmQVlqdVgxdV9JZE1XVmVkaFNXZmRDN01yNWJob0xGSQ?oc=5",
-   "date": "Thu, 31 Dec 2026 14:10:37 GMT",
-   "vu_le": "2027-01-01T07:20:35.103598+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock $144.70: 303M-Share Lock-Up Ends Tuesday - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTldsVWwyZ3B5NkRjMGk0UVRwOWdCem9kQXJVd1pSTV9mOHo1Y25WdkdmeUtTeUIySmlrbG1ELWJGT204SzhremI1SXF6NlU4ZkZMWHB0YUhfOUtYQW9oZ2ZXOUVma2ExZDBGODVuVzItSzJEWXVSQ2hhbG1LNUNHSGlaX0ZLV3ROMlNTUUZ4THByS1E1VF9SaUgwOFpJUGVicnYxRmFGdF9vZw?oc=5",
-   "date": "Fri, 01 Jan 2027 06:59:53 GMT",
-   "vu_le": "2027-01-01T07:10:40.322090+00:00",
-   "a_lire": true
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "What are the 5 Hong Kong IPOs highly anticipated in 2027? - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcUc0QTBWN0VsWHhZTGtKZkx6WHlocC1wMFNFb3hRX3FlelVaZVY4NVhxdjhrU3ROeEVzQ2J3N3VLeWxILXRlSlFicjlIaUpmYXVxTTNLS1ZKLXl4R1RqOGhDS3BaWGQzeHNldTVGLWw3ck5fdl9WdUxoaTg0R3pzUEc5d3RsdFBacG9xUk5xd0dsS3ZsZVV4M1JETm9HazY2TTFWSmFlZzcybHJVUlNOS9IBsAFBVV95cUxQcUc0QTBWN0VsWHhZTGtKZkx6WHlocC1wMFNFb3hRX3FlelVaZVY4NVhxdjhrU3ROeEVzQ2J3N3VLeWxILXRlSlFicjlIaUpmYXVxTTNLS1ZKLXl4R1RqOGhDS3BaWGQzeHNldTVGLWw3ck5fdl9WdUxoaTg0R3pzUEc5d3RsdFBacG9xUk5xd0dsS3ZsZVV4M1JETm9HazY2TTFWSmFlZzcybHJVUlNOSw?oc=5",
-   "date": "Fri, 01 Jan 2027 05:11:10 GMT",
-   "vu_le": "2027-01-01T07:10:40.322090+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar australien trouve du soutien en Chine, mais les anticipations de hausse des taux de la Fed freinent les acheteurs - www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0R4b1huMnFSQnRJNU5BSEk0SDhLVUJMVnk1RmFnQklnMUE2OUxEOUxPQlR2VFNzOE82anI1UDVCc1dSLWZsc2hYdWJILXNWZVd5cFdLSUZzX3BsOUkzWHU4cm5qM1hrX1pmdndOS09TekYxZEtkMmlJUm9LNUM5emxQc1VFN25zTWFHYWpmNDNmSnhYcUxrU01CdW1Sem4zMy1NLXFPY1U5WDV2Wks0TUZnVlpvTkNRNmJlOEl3eE42UDltb3Y3THh5dnlieGJvQVNxNGNfTXJQN1U?oc=5",
-   "date": "Thu, 31 Dec 2026 13:04:05 GMT",
-   "vu_le": "2027-01-01T07:00:35.012651+00:00"
   }
  ],
  "erreurs": [],
