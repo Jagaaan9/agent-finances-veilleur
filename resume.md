@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46454.77 EUR, jour -0.85 %, soit -0.3 sigmas (1 jour sur 1), mois -15.44 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46470.98 EUR, jour -0.81 %, soit -0.3 sigmas (1 jour sur 1), mois -15.41 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -49,8 +49,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498876071.1596, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498808, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300315, PER None, volume x2.84 la normale
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400009, PER 47.6, volume x1.37 la normale
+- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795673.48479998, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974316, PER None, volume x0.63 la normale
@@ -65,7 +65,6 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - ARS Pharmaceuticals, Inc. (NASDAQ:SPRY, secteur Health Technology) jour -10.55 %, mois -10.79 %, prix 3.265 USD, capi 328225225, PER None, volume x1.02 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - McBride plc (OTC:MCBRF, secteur Consumer Non-Durables) jour -0.84 %, mois -6.12 %, prix 1.765 USD, capi 287815532.6529, PER 7.9, volume x355.91 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 333727714.76940006, PER None, volume x151.18 la normale
 - Wynn Macau Ltd. (OTC:WYNMF, secteur Consumer Services) jour -4.61 %, mois -11.18 %, prix 0.4402 USD, capi 2332542914.63781, PER 6.5, volume x90.15 la normale
@@ -75,6 +74,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 253125000, PER 103.8, volume x45.68 la normale
 - Extendicare Inc. (OTC:EXETF, secteur Health Services) jour -3.14 %, mois 6.94 %, prix 21.58 USD, capi 2048234805.1297998, PER 22.3, volume x39.3 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 736467517.0376999, PER 8.5, volume x32.19 la normale
+- Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 458341606.2018, PER None, volume x28.89 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 8.33 %, mois -57.24 %, prix 3.25 EUR, capi 358675432, PER None, volume x0.57 la normale
@@ -296,7 +296,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.46 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.45 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -331,6 +331,17 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic Sinks 6% as Musk Ships Grok 5 Beta and Amodei Makes Security “Its Top Priority” - TIKR.com
+- [Bourse de Paris et Europe] L'Europe clôt dans le rouge, le pétrole pèse sur la dernière séance de 2026 - ECONOMIE - L’info du jour - Journal Chrétien
+- [Intelligence artificielle] These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - Nasdaq
+- [Intelligence artificielle] Why can't China make its own Nvidia? The four big challenges holding back its AI chip ambitions - Livemint
+- [Rachats et fusions] AI-Related RWI Claims - Reuters
+- [Rachats et fusions] Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid - European Spaceflight
+- [Rachats et fusions] LIND Shareholder Alert: Lindblad Expeditions $41.00 per - GlobeNewswire
+- [Rachats et fusions] Atlas Technology Group - yespress.io
+- [Rachats et fusions] First Mid Bancshares (FMBH): Evergreen shareholders to receive $5.20 cash and 0.4081 FMBH shares - Quantisnow
+- [Rachats et fusions] ENDRA Life Sciences (NDRA): Merger deadline pushed to March 31, 2027, cash floor set at $2.45M - Quantisnow
+- [Crypto] Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake - Yahoo Finance
 - [Anthropic (FR)] Le rendement des bons du Trésor à 10 ans atteint 5,17 %, un plus haut depuis 2001, alors que les craintes d'une guerre avec l'Iran ébranlent Wall Street - CEO Economy
 - [Anthropic (FR)] Anthropic bloque une cyberattaque similaire à celle visant Google - Linformatique.org
 - [Banques centrales et taux] Taux de change du dollar américain le 1er janvier 2027 : le prix du dollar américain dans les banques augmente avant les fêtes du Têt. - Vietnam.vn
@@ -434,14 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Impôts : le site impots.gouv.fr suspendu jusqu'au 4 janvier, quelles démarches sont concernées - Le Revenu
 - [Intelligence artificielle] Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - The Globe and Mail
 - [Rachats et fusions] CCC Intelligent Solutions Stockholders Approve GTCR And Elliott Deal At $7.75 Per Share - Pulse 2.0
-- [Petites valeurs en croissance] META_TITLE_SECTORS - Yahoo Finance
-- [Banques centrales et taux] Fed Rate Outlook Includes Two or Three More Hikes in 2027, but AI Could Disrupt Plans - TradingView
-- [Chine et Asie] China's Xi says he hopes Taiwan will promote peaceful cross-strait relations, "reunification" with mainland - ANI News
-- [Intelligence artificielle] Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - Yahoo Finance
-- [Rachats et fusions] American Industrial Technologies To Go Public In $450 Million SPAC Merger With SIM Acquisition I - Pulse 2.0
-- [Pays émergents] 2 Textile stocks more than doubled in a year. One aims to double sales by 2028 - The Financial Express
-- [Anthropic (FR)] Au troisième trimestre 2026, OpenAI a perdu 13,5 milliards, soit plus que les pertes cumulées de son concurrent Anthropic depuis sa création. L'entreprise prévoit de brûler au total 45 milliards en 2026 - Developpez.com
-- [Banques centrales et taux] Stellantis vend sa part de StarPlus Energy - Le Revenu
-- [Intelligence artificielle] Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks - Yahoo Finance
-- [Rachats et fusions] Blueport Shareholders Approve $1.2 Billion SPAC Merger With SingAuto - Pulse 2.0
-- [Défense, énergie, matières prem
+- [Petites valeurs en croissance] META_TITLE_SECTORS - Yaho
