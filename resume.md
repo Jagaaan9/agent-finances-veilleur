@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.1 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.9 sigmas (1 jour sur 86), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.3 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46691.53 EUR, jour -0.34 %, soit -0.1 sigmas (1 jour sur 1), mois -15.01 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46765.5 EUR, jour -0.18 %, soit -0.1 sigmas (1 jour sur 1), mois -14.88 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -25,7 +25,7 @@ POSITIONS ET INDICES :
 
 PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; ce sont des mesures de risque, pas des conseils) :
 (fourchettes à 80 % depuis la dernière clôture ; P = probabilité à 5 jours ; « commun » = trop peu d'historique, modèle appris sur les autres marchés)
-- NASDAQ:ANT : sigma 4.46 %/j, vol an 70.9 %, commun 28 j ; 144.7 le 12-31 -> 1 j [137.32 ; 152.48], 5 j [127.96 ; 163.64] ; P -5%:28.5% +5%:29.4% -10%:13.2% +10%:15.3%
+- NASDAQ:ANT : sigma 4.42 %/j, vol an 70.2 %, commun 27 j ; 153.37 le 12-30 -> 1 j [145.62 ; 161.53], 5 j [135.61 ; 173.46] ; P -5%:28.5% +5%:29.4% -10%:13.2% +10%:15.4%
 - EURONEXT:IWDA : sigma 0.71 %/j, vol an 11.3 %, normal x1.21 ; 132.57 le 12-30 -> 1 j [131.45 ; 133.7], 5 j [129.81 ; 135.39] ; P -5%:0.5% +5%:0.7% -10%:0.0% +10%:0.0%
 - SP:SPX : sigma 0.97 %/j, vol an 15.4 %, agité x1.42 ; 7265.6 le 12-31 -> 1 j [7181.6 ; 7350.6], 5 j [7079.4 ; 7456.7] ; P -5%:1.3% +5%:1.6% -10%:0.0% +10%:0.1%
 - NASDAQ:IXIC : sigma 1.18 %/j, vol an 18.8 %, normal x1.15 ; 24493 le 12-31 -> 1 j [24146 ; 24846], 5 j [23695 ; 25318] ; P -5%:3.1% +5%:3.7% -10%:0.1% +10%:0.2%
@@ -198,8 +198,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 3497247544, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1194832133, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1225593004, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3730469225, PER 14.0, volume x18.84 la normale
@@ -334,6 +334,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street Analysts Issue Robinhood (HOOD) Stock Price Prediction for 2027 - CryptoRank
 - [Intelligence artificielle] SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? - The Globe and Mail
 - [Banques centrales et taux] Paris et Londres attendues en léger repli après les Minutes de la Fed... - Fortuneo
 - [Rachats et fusions] American Water and Essential Utilities Proposed Merger Progresses... - Quantisnow
@@ -442,4 +443,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] actualites ANTHROPIC PBC (1ANT) - Action | US03703U1079 - Cotation XETRA - Bourse Direct
 - [Anthropic (FR)] Le récapitulatif du soir : l’or vers sa pire baisse annuelle depuis 2013, le bitcoin réduit ses gains - Invezz
 - [Pays émergents] Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook - WTVB
-- [Anthropic] Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro
+- [Anthropic] Claude users sue Anth
