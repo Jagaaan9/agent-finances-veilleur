@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T20:00:38.510871+00:00",
+ "mis_a_jour": "2027-01-01T20:10:56.975475+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,11 +214,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46610.93,
+   "prix": 46609.83,
    "devise": "EUR",
-   "jour_pct": -0.51,
+   "jour_pct": -0.52,
    "mois_pct": -15.16,
-   "volume": 76.00441687,
+   "volume": 76.13410864,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Enedis coupure : 550 000 foyers sans électricité après la tempête Eric - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOVJ5QTJJT0pDREcyX0ZxbUt3OHZPc3BWUTkxWGcyREZNOFhhbEtQcWg1Q0llMHNlMDRXT3NUYU4wTnY3ZXpXMlFfR0RiMDhQZk9DemQ0WGlmQ2dfUWpzMzU1SHVycjZDekNaZ29jYXJNWDdwWU03X01DQTFuZzRQcXJKWnpUSFdIV3FJSG1jdC15Rm9jMmpfbk9sOEZUNUF1QnFhODF6c2RrWGxiaU9wYmkyM2tVTGxhZmM1UU9FUUllLVp0UzJrY0hucUhHa0lvN2pneA?oc=5",
+   "date": "Fri, 01 Jan 2027 19:55:00 GMT",
+   "vu_le": "2027-01-01T20:10:56.975475+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Jan 1, 2027 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS0dhOEVfU3BnRTdLRWluU3plenViMXM1cXBYbmxJVmNWSDJqN2FFS05HZHg5LTF6YzJfdjlFTFl3SmV0OUtUVjdfbTZibmxfdXZDTHRQckNEak5YN0J6NnRnR1A3cHZERDQ5VDdoTkpQNHJqakVpamRXdFk1cklsWUhGaG9yNGV1VzJMdm51N1FZeS1xQkV0SEtPbGk5ZUE2czN5WE9uZE9acExG?oc=5",
+   "date": "Fri, 01 Jan 2027 20:03:49 GMT",
+   "vu_le": "2027-01-01T20:10:56.975475+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "How crypto VC changed in 2026 and how liquid funds traded in a bear market - The Block",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUWVfTl9Wd0VJTkNtNnk2V1dGSUR1X18wYTg0VVBQYktuMWlGeXpDdVExek5pMGdjLUU2T3hYbWszTldXUXE5N3lDdmZZTTZiVDhVZVVpYjZJbkx4QmxaVFZVTzNpWmZNQmd1T3FXX3pFNG5yS1M0RHl1Y090by1FWHVna0ZOZlRsNlc1Z0s4SHJUZkVWVGx6Q1NvWndwbC02Y3pRMklHS3FhbUJEblRFSDFsVmpqZi02aXcyamNocjhyQlJzTFE?oc=5",
+   "date": "Fri, 01 Jan 2027 20:04:02 GMT",
+   "vu_le": "2027-01-01T20:10:56.975475+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Jan 1, 2027 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWk1kekpvcnFmVjFqU0Z4VDc2eWJGMEtPQzVwcjhWWVNIc3VQbVdDaEJrbmhpdjRSVkVzZHdCR0g5MlFhUHhGVDdZVHhaampEcGJHbEttVXFKZGVoZWRGLTh0bE9aZHJwLXd1YVo4SVJYeFlzSEw0N2xlV1lSU2NfR0M2U0JqanJqMXdoYjZKd1g2b2lzbGc0bzVuX3ZqY1lBcDZRWkxQdHk3WDBG?oc=5",
+   "date": "Fri, 01 Jan 2027 19:05:40 GMT",
+   "vu_le": "2027-01-01T20:10:56.975475+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Fell 6% in 2026’s Final Session, Closing Below Where Jim Cramer’s Trust Bought In. Can ANT Stock Hit $175 in 2027? - The Globe and Mail",
@@ -6428,37 +6456,11 @@
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzVaM09qQnpqRHVmX2g1S3JjWmd0M2FaZXZZS1RDcHFCWlBscjI5dFRFVnhCcUpfYUp2T3hOcC1PaHhURTZQSlN5M1VSVGg4RWdyOGZRSUVjRFBqc1BUWlNZcjlfbmRFZmJmbXl3S1RWa3drcURzeW9jY01oWjBDYTlvQXZiSlFRdFJzd1JPMWF2RGYzdzI4clBXT283dw?oc=5",
    "date": "Fri, 01 Jan 2027 07:53:00 GMT",
    "vu_le": "2027-01-01T08:10:37.849627+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "OpenAI Reportedly Asks Employees To Target Revenue Over User Base Ahead Of IPO - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVnM5V2xKQVlyV1U0Qktab0ZMS2drTUM5dU1IcTY4Ym96NWZzRVIwaW1hbXVsaHhhQkg1T2szelkzdjd6OUNDdkpxYVA4RFN6ei0tZG5mZHZPMnZxZ3pkekl0V3p2dDNabmFwNEppeWt1eGtKSkhBZU00YTJkeEJ1R1JDUDY3enZ1X0RjeEpJLTFmT3psQkhQNkR4TTdpMDl0S0dZZ1VuTzJKenVIT1hyMkVFTk54V05jekc4dk9vWkhtZVhHb0ZYVy1ZOExITFZlUllPOURyT3BsUXc?oc=5",
-   "date": "Fri, 01 Jan 2027 01:51:16 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Egypt's Stock Market Sees IPO Revival, New Trading Tools And 36.1% Growth In Market Capitalization In 2026 - Forbes Middle East",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONlBrcG1MM2k4akJTbUZjVGotdnFBM2k0TFVlZ3BIcGlrYm9INmtTSXY2ck12aUozaTRva2Q0SVE2cFp4cjlMMjM3cHU4SHJHTDF6WGl0LThlVUJKT2dwd0tTYWRtTWpZRWVVXzBPWGllc2pCYkMyQmdiNVctQ2Ywcnp3NlhmRUs2MWJ5VXB3Z3o3MUlWanZrcG1fWWNjYmp0S1BYVVZxamRSQVRIaGVLcHBXUjVyNWtodHQ1QjV3N0xLbzllY2FIV2NROGJGRUNwampJY2RraERValFiN2c?oc=5",
-   "date": "Fri, 01 Jan 2027 05:02:11 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Korea’s IPO market suffers its worst year in 12 years, with just one Kospi debut - KED Global",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zQnNQY3pKdkxjMm1PdDdsUWltWUFsY1hoeGdVaWU0cmx4M1BBX0tzdWR4WVpjcmJYTGZUOUhnUk1LOV95Y3EzYkhWWlFKcDZVYUhtMGJ6Z2xCVHRVRGFodWRHdTdUUQ?oc=5",
-   "date": "Thu, 31 Dec 2026 18:13:25 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Patton Financial Advising: A Historic Year for Mega IPOs. - exploreClarion",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2RvbS1PeEE3WWdraW9iMEVXMl8zeldDaWhyWDI4anlUc0dRWGNwV09rN3Zlc1BsdjlIODRTVHBJbGxvRmRKcFAxeGVMUFI0WjZwS194QWZCMVFONWIxc0haOWRnWm9kTEJMUnd1LWV5eUJrMzNlQURHX2Nja0d6Umlmd2xkeGs3TkxHaTh1S1ZnUXBYYk1fUkxSTkp6NUtLOHhRUDBmRUFnNVliMGFNMUFwQTZCZw?oc=5",
-   "date": "Thu, 31 Dec 2026 20:02:27 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
