@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T11:50:35.815832+00:00",
+ "mis_a_jour": "2027-01-01T12:00:36.185073+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47007.98,
+   "prix": 46973.58,
    "devise": "EUR",
-   "jour_pct": 0.33,
-   "mois_pct": -14.44,
-   "volume": 36.55479735,
+   "jour_pct": 0.26,
+   "mois_pct": -14.5,
+   "volume": 36.6239306,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.11,
+   "sigma": 0.09,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Dow futures crash over 290 points: 5 things to know before Wall Street opens - Invezz",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYUt4N2pYUTVCRTVLSUJVSTU5Q2pjTzhPNWs2Y1RBUzdxWjRJd0ZFdUVHQTZSMkw1dkljWHNJdHRhN1FXX1B4TE9TdVRLMmhpTXJGUkI5b25LNlhlX1BfSGh3dzB2YkFzVzZ6X21pcnBJbktSSlFGUkFEWlJUSDRqOEtuQWJwYlZ0SWdwbmVjRnN6ck01VTlETS1GaTRycEFxSDdnYWU2QWdvTjV0LTVOZ0RsMHA?oc=5",
+   "date": "Thu, 31 Dec 2026 12:00:40 GMT",
+   "vu_le": "2027-01-01T12:00:36.185073+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cybersécurité : la NSA désigne les algorithmes de chiffrement à remplacer en urgence - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWmJaM1lma242Z0lOVlBzWDZVdGw5aTBiR1Vwc2hBdXBuYVg4c1h1eFJxUUpCM3dSNGtuN0RhRG96SlExWm1qUUlBZmxpbkgxcmtIYm1rM3ZEdTVFU2ZfcTBLUVNFdnl5MThraVAyM1hXXzFNdFpBUUo3TERTMGxrV2tWR2huaXA4SjFaMHRyRER0akl3Mnl2ZUI1VE5lY21iN0ZnbmdNU2ducWhCWFFqc0diVERiRUs1bmhCdVo1QV9Hd1hyMGhvR2paNXQ3aGVf?oc=5",
+   "date": "Thu, 31 Dec 2026 12:35:00 GMT",
+   "vu_le": "2027-01-01T12:00:36.185073+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Binance Market Update | Copper Miners Rally on Trump Tariff, Bitcoin ETFs Draw Inflows - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaEU1dlo3ZU10QUduVFNhX3dsS29nYUFGYVNzd1hsQzNkcGVFZTBYZk5EQnFpc1dneUZxZE9FdWM5V0lWVmg1ZHBqSEpQRkNVNmc4SDNWWXVmWWxfVjktMndudTdfaGZRTGpsTVd4bHFBYlhHQmdjazZxYWJtaXdpa3BuNms1UVByV1JDazU2Q1VpU0FxaF96WEdlQWdJNktJZDNQTU5CMDRSamRrS2ZnSzBuMURvRmxvcGw2R2lJc0p6R3M3TzY5cWlCWXV1aWRIYWpGVVJXeS1qellHMzBj?oc=5",
+   "date": "Thu, 31 Dec 2026 13:29:23 GMT",
+   "vu_le": "2027-01-01T12:00:36.185073+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLWRfcGMzdnN2UzRGX0ltQ3VlVlFaMUw3LWdWeDVteUVHcy1OUVFQU1BaU2xaVEtxSkZfcjFOR2s2QUJ4Y1E0b3RuOExQLXYtZW5wcVFnMXRjeUU0YWwwUS1yeGtRODNqN3dYYmlRWE5IM2JWZ1BBZUNsRUdwZHZxQW1Ka0U4Wl9zcW1jU21Kb3ZvUnJxM183STNtRVlIMFlIRFI3WnhnOVV2Vmx2MmZiNnRaMm8yOFRWRHVLbTVGQkI2U0Q1TTZGYmRwOTVGQnVlS0plUmZ3ZUx1THpzSWx4NHo2LXR3UQ?oc=5",
+   "date": "Fri, 01 Jan 2027 11:48:01 GMT",
+   "vu_le": "2027-01-01T12:00:36.185073+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "3 Korean Chip Stocks With Low P E Ratios and Pricing Power - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHZLMmVxTXU2bHdFS0hXM1A4S3ZiRWQyWDRBV2VzdFJrNDVZdkxrdG1pZDVqejNVdEtYNnRJZmkwWGM5dXVoX2pnVkJqMzY1UkVwN1RVVFZ2MkRIQU90by1mVjQya3E0T05la1p4WHUtTFF5TlJlbXE0WW1vR0JkUHcyLUNnYmlpLVozdE9KcURMX3c?oc=5",
+   "date": "Fri, 01 Jan 2027 10:08:03 GMT",
+   "vu_le": "2027-01-01T12:00:36.185073+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Binance Wallet suspends crypto relay services after security incident - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1A3Z243Z19fU0Q3N0sxd0FCZ1NsZHVLcEkzOE54c2RDWFRGNEhDbDZ1bHFZZkl6bUtjM19MRmZZNFpDVm1ycm1YbFQxVU5SXzRZVFo4WV9kaFczclh6VEU4R1E4UFFBRFN5OFltN3ZPLUkwODcyQ3YtZkRkaU5xekJycnRFRTAxbWpyR0RiQ2dhMFY4N0Q1SGRkNy1xNlNtcU9WTjJtWmdDbEF6ZWdQNHBEUzVlQ2V3T2lDXzN4OA?oc=5",
+   "date": "Fri, 01 Jan 2027 11:54:25 GMT",
+   "vu_le": "2027-01-01T12:00:36.185073+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "'Mysterious' Crypto Whale Scoops Up $4 Million in Tokenized Gold—Betting on a 2027 Bullion Comeback? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeXV0YlBKYVhDLV9hMDBHczVscVR2LWI0OWpPbmd0Q3VMdnJRQUtZRVBkeW1TenZEZ3dCNVZodkFSdDh6Q19zX0wtZEQ5bEtzenlhR2lhOWZHaW9zUlVuT3V5VVFxTGdMcm5RTHV5a0lEVHVxclVYd3I3ellsQUl4Uk1ZLW1ZRTctVlRQaExlRHhIZkhYcGNhWTM1aVJHUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 10:45:04 GMT",
+   "vu_le": "2027-01-01T12:00:36.185073+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "AI 2027, ce qui s'est réalisé et l'état de l'art fin 2026 - Pasquale Pillitteri",
@@ -6408,55 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yenNzMnprcFFXbXBGWHBFRjF5Y0RVLXM3WDlaYUNrN0ZxR1hHVXltTWdyMW9xbEpXbE4ySHZHeDB2UDRZd2pDaHpRd2RZWlFmbThPQzRjZWZtR2hMaHBQdW95ZXk3MXdJYXd5a1FuRW82NU0?oc=5",
    "date": "Thu, 31 Dec 2026 17:30:37 GMT",
    "vu_le": "2026-12-31T18:20:57.110687+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "After a Brutal Year-end Selloff, Wall Street Sees Micron's Stock Regaining Its Mojo in 2027 - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbk9keFhwQ0kyckp4OFVVa2p2MDR1OV9SbHJZR3pfYkhPRFJ5UU90bU9VWTFobzYzaVRkSzE2aHJ4U1FoN2NsbVp4bVpVemJ6WFlOTTMxVkJrZTVub0RlcnFUbFU4YmpUYlNXYVc4dkVKWVBxN2JrRnAxYWxyOWFCaEhkNjJETFpIaFdUcmJHSFQ1V3Jsb2xLQ3JFT2NmSFp2?oc=5",
-   "date": "Thu, 31 Dec 2026 14:45:41 GMT",
-   "vu_le": "2026-12-31T18:20:57.110687+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Goldman Sachs names 3 stocks poised to rally in 2027 - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZElvbmU5Y2c5TmlFa0lFaWJGbmVTVlEtUmZPSk5vT3RUMzJ5VmtpTlU2SWgtS3dHOVdMdkF6bWw1ZWdLcWNMdFRHbG92RWFxZlU2YkN0VTNEeW02ci1ELUFPS2xWcElVZHFlZXJCN3FpLXdsdlY5bkVPeENYSzB1NlV6aE5idVkzZzBaUno1VzFOWTVfdEE?oc=5",
-   "date": "Thu, 31 Dec 2026 18:11:08 GMT",
-   "vu_le": "2026-12-31T18:20:57.110687+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRm51M01nV0xEUGZtY3VUemlRc0JERTlBb1FrOWpOMnp3SGp6UTRldVB2UmNseE5nMGw1SEwzeVlHa2NlUmhVN3Q2MjRaY1daRnhhRjBzaUY2OGJvVjBJREpaUFcwY1ZzTVk2OHpjTndqRm1ZYTI5VmVWZGJ1QjQ2SnZUYkZfaU1tTlZEWTMxeXoyVDE0QW5sRi1R?oc=5",
-   "date": "Thu, 31 Dec 2026 15:45:06 GMT",
-   "vu_le": "2026-12-31T18:20:57.110687+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 31, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOTJZaWMwVjlhSVZMTVpuQ09iQ2pwN3N3bEl2Z0huSVZSREdNazNPTGdPYzJQdWk5LVpXS2NOZENYejQ0cW92RWdwUzBaQ2d3cld1Y3Z0OWlNeExFX2UtUEhGcG0xbnZWWnR5QnlHZzB3Wk9MS0xoQWdXWGFhWi10NjctMkxjclVLa0NhMzlLQWsyVWtORWc2b1I3SHFIanM4NFJpdDM3ZDJYQlVNSVE?oc=5",
-   "date": "Thu, 31 Dec 2026 17:05:29 GMT",
-   "vu_le": "2026-12-31T18:20:57.110687+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "U.S. stocks opened lower in the final trading session of 2026 - Oninvest",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRmkxRklKQnE5NTdGS3NjNkhnSmIzdDJCVHI1UE05Z1lURlR5RDg4MWU4MENIQkg2ZFEwSmZ2b0pvNmUzTWl1OE9reXNYSlAzYWwzM3hkdlFudllZWUVpZ0JiMzBIdEVhNVdNZEZ3d1pUQ09DUnJsWVRCdV8wUjlIN3NJMG1OMTRPS1Nzeko3RkNKMlJaY1ow?oc=5",
-   "date": "Thu, 31 Dec 2026 15:13:55 GMT",
-   "vu_le": "2026-12-31T18:10:35.320966+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les craintes d’une hausse des taux de la Fed entraînent l’or vers sa pire perte annuelle depuis 2013 - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRVhQNVdJZE1qUVZ2VE85ZngzQlhSamE2OFdvR0lWZXY2SS1uNVdvYVRlTWoxT2JsVXFDMXN3QmpqcTJFb0N1eWdRZk9DbXdYRXpQSkZIQlRnVDNENlNJdVNwdEExSXhPVXRBVlNDMWxJdkdiZVg0cUxwWTVLb3lJbm8tMmw1N2RBWUMwNWkwQVlrZFNrYkU3QlhvNUtxRFpGNThFLTlMMWlvOENqdUtjNjREN2FZYTRMaWs1cGU1Qms1N3VHYW9lOE1qRGYxbmF2YWpOaUlJQ3E4T0VYVnhrS3ZveE1JRVAzejhBN1Bldw?oc=5",
-   "date": "Thu, 31 Dec 2026 13:44:14 GMT",
-   "vu_le": "2026-12-31T18:09:08.245760+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims - CBS News",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43ZU1GdTVNdExZTjVDbkEycndxTEtJamR2T3l5UnhSNWY2V1VoTFdOZkdSMUhUaE1WbXo2b25SZlo2TWZMUlJxaEpKZDBFQzRNdThHLUFhYlRURldaRDIzTEo4VUhGZk4xR1lOWHFIMTg5NXJmOENVTXVmaW5HUQ?oc=5",
-   "date": "Wed, 30 Dec 2026 19:42:00 GMT",
-   "vu_le": "2026-12-31T18:00:38.506934+00:00"
   }
  ],
  "erreurs": [],
