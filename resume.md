@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.1 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.9 sigmas (1 jour sur 86), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.3 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46682.64 EUR, jour -0.36 %, soit -0.1 sigmas (1 jour sur 1), mois -15.03 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46687.52 EUR, jour -0.35 %, soit -0.1 sigmas (1 jour sur 1), mois -15.02 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -51,9 +51,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 429660496.79968, PER 0.0, volume x16.5 la normale
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1503216236.4156, PER None, volume x0.94 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 842828896, PER None, volume x2.84 la normale
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9398038288.844389, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 256235997, PER 47.6, volume x1.37 la normale
 - Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 228644618.44349998, PER None, volume x1.63 la normale
+- Hudbay Minerals Inc (NYSE:HBM, secteur Non-Energy Minerals) jour 13.05 %, mois 5.36 %, prix 20.44 USD, capi 8017704692.3379, PER 14.2, volume x3.42 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 710934452, PER None, volume x0.63 la normale
@@ -198,8 +198,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 3497247544, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1194832133, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1225593004, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3730469225, PER 14.0, volume x18.84 la normale
@@ -299,7 +299,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 683558333, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1614079959482.2095, PER None, volume x0.46 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1614079959482.2095, PER None, volume x0.45 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8598073105, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 285600076, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4779113800, PER None, volume x0.51 la normale
@@ -334,6 +334,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal - TradingView
+- [Bourse de Paris et Europe] Cac 40 : Freiné par la chute du luxe et l'incertitude politique, le CAC 40 a gagné 2,80% en 2026, une performance qui fait pâle figure face à Wall Street et aux autres places européennes - BFM Bourse
+- [Chine et Asie] Wall Street Extends Losing Streak to Four Sessions as Oil and Copper Surge; Treasury Yields Jump - TradingView
 - [Intelligence artificielle] Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027? - South China Morning Post
 - [Intelligence artificielle] NESDC flags trade war, AI Chips and cyber risks to Thai growth in 2027 - Nation Thailand
 - [Banques centrales et taux] Procès-verbal de la Fed : signaux d'une poursuite de la hausse des taux en 2027 - IDNFinancials
@@ -438,9 +441,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] L'analyste le plus optimiste sur Anthropic vise... 300 USD ! - Bourse Direct
 - [Anthropic (FR)] Wall Street creuse ses pertes avec la chute d'Anthropic - Boursier.com
 - [Intelligence artificielle] AI dreams take stage at CES exhibit but fears lurk in background - Yahoo Finance UK
-- [Marchés mondiaux] Does Broadcom Inc. (AVGO) Have the Potential to Rally 25.93% as Wall Street Analysts Expect? - Zacks Investment Research
-- [Crypto] XRP price at Dec 31, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 31, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 31, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal - BeInCrypto
-- [Marchés mond
+- [Marchés mondiaux] Does Broadcom Inc. (AVGO) Have the Pote

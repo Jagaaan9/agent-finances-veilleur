@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T01:20:34.961070+00:00",
+ "mis_a_jour": "2027-01-01T01:30:45.238537+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,11 +214,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46682.64,
+   "prix": 46687.52,
    "devise": "EUR",
-   "jour_pct": -0.36,
-   "mois_pct": -15.03,
-   "volume": 4.72415786,
+   "jour_pct": -0.35,
+   "mois_pct": -15.02,
+   "volume": 4.74579552,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -345,20 +345,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9398038288.844389,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -384,6 +370,20 @@
     "capitalisation": 228644618.44349998,
     "per": null,
     "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
+   },
+   {
+    "symbole": "NYSE:HBM",
+    "nom": "Hudbay Minerals Inc",
+    "prix": 20.44,
+    "devise": "USD",
+    "jour_pct": 13.05,
+    "mois_pct": 5.36,
+    "volume": 11407642,
+    "volume_relatif": 3.42,
+    "capitalisation": 8017704692.3379,
+    "per": 14.2,
+    "bourse": "NYSE",
     "secteur": "Non-Energy Minerals"
    }
   ],
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 34440633083,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1614079959482.2095,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLVZGbzltekE3OWFucUR2TXM3VG9lVldObmZtR1h5UkVqSGRVWC11Y0c5bmRtMnZYc2k3UDQySGw0UlV6YU9KTVk3TkI4Ni0ydFVrdjdtcDc0OTJiUFZMRVhOY2xJX2F6Y0k4MlI1X0hYQmFJVFhCOHFJZThEM1NfTGJkZ1dIOWN1ZUoyVkNuTVhMemVSOXlpMTJWVjRrbjItRjU1aU56cS1ZMVFNTk9yQTRNZEZZVk1Pd2thV3JERUtYZw?oc=5",
+   "date": "Thu, 31 Dec 2026 20:10:59 GMT",
+   "vu_le": "2027-01-01T01:30:45.238537+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Cac 40 : Freiné par la chute du luxe et l'incertitude politique, le CAC 40 a gagné 2,80% en 2026, une performance qui fait pâle figure face à Wall Street et aux autres places européennes - BFM Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOeXhOaThQLUhFX0dXWG9rZVpMNm51eXo3Q3lfVnFHcTFqbWs5ay1GU2YzeDhrN1FPRnZRenU2cnBQUFZHbDJjbEdFRVQ5U3N2MUdjemNscWd1SExqUTFMMXVtcTBNYjVVUERNZEt5UEdPRTM4WHBoX0dqdVdyS2dDYWtoNmVvQ3l5X05kWU5lcENCQVFocXpsc2tSbUNOSXowVUJ3Sm1WVUJXQXFxd29wN3pCM2QxYTE1a1pmV2hMNlYxRmZsR2xWdkpmckVLdUJPSkVCdmhEU190aUVQSks0NXljcGdiMGN6RXJadGpPdlBYREx5aXJodkVOVXJRcnp6dWw4OTU1aWd1eUVWcENxV1pOTUV6MjZYZ1JjUjFqZ1dyX1BLSDY4LVgtYVZycEZxdUhSeDV3WUJsU0xfQVctOVgzTzRMblphQ1R6Z3NjTFVFRWVjSUlwbnJJTFdZMHB6cWNsVnRrOTQ5b1U?oc=5",
+   "date": "Thu, 31 Dec 2026 13:08:10 GMT",
+   "vu_le": "2027-01-01T01:30:45.238537+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Wall Street Extends Losing Streak to Four Sessions as Oil and Copper Surge; Treasury Yields Jump - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaTBOUTRJcjh1VzRNcnZUaWY5d0tUUHZBTmJiUHZkeldaeHNpLTRZSFhjS1NzelNQc1AzU3hKNWw4bEVnTkIzVVZudmN4Z2MycEZqUDF5b1JGeklCRGV2eVpGNlc3RW1Kck1aYUstYVYxWF9Mbk44VDNkWlRDMHpCdDd1M21HVnZTWW5sSC0zN3paNlJYbWlUeG9YNFpCcWxTbkdLbkx2Y2p6dVFqUXFUbVRLZHhRUmFacW45Mm9ueEtoVmNCaTdUNTROSlhJZS11WEltN1h4RFE2NkZjd242bW5SYTZveHFONFBLU2lZdw?oc=5",
+   "date": "Thu, 31 Dec 2026 23:58:13 GMT",
+   "vu_le": "2027-01-01T01:30:45.238537+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027? - South China Morning Post",
@@ -6438,30 +6459,11 @@
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRE9MdjZkdEkwa0VtQ2pJQWNHVGt6S1lxNWtFaFFLUmhnRFhFWkxpdUpsbFByUEZwVjR3RHdaT1NxUEZaOV8zcUhiVmJKYjlqUVBFM1FuREt6eHM3LVhlZFhBRjR3QWZlUTlBcDQ5SzRaYnRNSXVjYUdRMTRxRDlOczF4OTkyQWJtMEFzejBLUHJia2ptd3dSUVkyNmpYU3c0czcxamVhRUdwNkg0Y2JoUENTd2EySWRtWkY0dXlR?oc=5",
    "date": "Thu, 31 Dec 2026 08:16:35 GMT",
    "vu_le": "2026-12-31T09:50:39.904101+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRk4yaTNQWDFQakZLOC0tclRpV3d1UkQ5anp3dWszVnU0am9uTmFzc1UyTlIzZTV0VFM1U0tlTzQ3QnFuY3ZMbnl4eWJGUmxCQ3BaY1hnckNHNTFNWThzNVpYdTVZYUhBQ3N3UnpWZVlPcV9NZnlPelp3ZzFucHU3Z0FqdGhzc055R3pWZTZsbHgzajgzMWpqdVZvU05fXzVuWk9nTHBvM1R0aFRKUVJGaDdxYTZJQQ?oc=5",
-   "date": "Thu, 31 Dec 2026 00:23:37 GMT",
-   "vu_le": "2026-12-31T09:50:39.904101+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "What to expect from industrial stocks in 2027? - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSy1UcFhFejB5OW85dFJRQUp1MWJ5NndhemNuSlRscy0wdDFRNXVjLVRUZk81M0p2bjFybDVoQ1ZGRjdJZklaZ1otbktLWUpwMjY2ang1V3hCNld2bThMWENNSFdxN0JKdy10US04T1dRYVJPZkFDUm9YRGptbHBMeEtlN01XS19SRWxMcQ?oc=5",
-   "date": "Thu, 31 Dec 2026 05:14:07 GMT",
-   "vu_le": "2026-12-31T09:50:39.904101+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Stock markets rebound in early trade on buying in banks - The New Indian Express",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNDg4SllCbUdxdDRDcW42VGpORFM0bV9NRjdCbTQzM0tSZy1wNm5HOVM2YWdKbmJpOUlubm9xbXRFMW9IbGU1Z1k0WFd6OGtMTGNfUWd3MTBJSG5EcGxPSHlIaThjbjdVNlVxZjBYSFR0Vk5rMG4temdKdGtReks4V1JpTk10ckcySDZNcDNLemdSVlNZTG1nM3lOaTFPMTYtdjBBVEFMcFdmeHZHUEdMadIBvgFBVV95cUxNakZlZTFMSWxrRUhMTjJER3dlSXBvWEVDRUtVZUs4cm56dTlzRkVZWE9seDlEaXZMM3RwS19OSUFaTDRkTVlvRk05YTBzZVpLTDZCcXFhQkJDR1MwSEh1UnEwVzU5WTRtMEVmdXdVeDI2RDJEV1g3VFZaN3hsUldhTjJJTl9SN3E4YzBzMUhBUlk0ZjNPVEpldDJoRnZKQXBCUWRWSC0wRUd2aDhGNVJmeENRa0tSUTBDVXFBQkV3?oc=5",
-   "date": "Thu, 31 Dec 2026 04:53:39 GMT",
-   "vu_le": "2026-12-31T09:50:39.904101+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
