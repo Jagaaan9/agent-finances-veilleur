@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T11:30:52.974021+00:00",
+ "mis_a_jour": "2027-01-01T11:40:35.552345+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47049.83,
+   "prix": 47016.18,
    "devise": "EUR",
-   "jour_pct": 0.42,
-   "mois_pct": -14.36,
-   "volume": 36.17155611,
+   "jour_pct": 0.35,
+   "mois_pct": -14.42,
+   "volume": 36.53145514,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.14,
+   "sigma": 0.11,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Clôture Wall Street : en forte baisse avec Anthropic... - Fortuneo",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRzBEam1wSlByVEVUcXdwdDhFZVpNenFjNDJfQnlrM1YycHl1NXU2VnFPRTJMU2tjdm9RNFhtVG5PTEJGQ1FBTTZCOGRHRnBJQjBmYWZkYUJzeUsxbWMwZVFwVWp5amhMa3lSNDU1cFh5b0RzSkN0SDRuTG1QYmtFVGxjMkJtQVBfUnBBVllJd1RRa1dqS2VkM2cxT3HSAaIBQVVfeXFMUG95VE9BZDBsWXgzbmFCUnp5dzZkNEVUU1luaUNjNDNaMmNDSkpyVGFiNW5DY2NNd3EwdGFKLXc1SlhjRnZIV1k3NWh5REk0aTJnM05HNE5QLU9LenNLTFlrdXU5OW9KVXNtWV8xczZXamZtYVRMRm9qTTJKalRmeVJuMUo0bDZqQTJhWnd0VTBCcXVQZ0lyRHktc3ZUNWs2ZUt3?oc=5",
+   "date": "Thu, 31 Dec 2026 21:30:00 GMT",
+   "vu_le": "2027-01-01T11:40:35.552345+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ0tHWXJMQnJ5ZEVnYUE1aXZ3UllIYWo2RHR1N1A2RUxvb214WTdmdkpsU1pzZFNYU1ZRNk1zSU1hUTNUSDJwUmVBX2djQVFkVDMtdWNlbjBKcTlMblpSNGYwalk0RFRBbkpRV0J6aC1Yd29rX29VX0pOMndWX2d4UmV6aUdLcmVFZFY5NzUydWNpUzNQUjZLanVnTVNFTEdOdWJvZkdLZVlDU05nV2ZUY3RXQm5pc0VDYXJGVTZWZmNLNUZITWFZag?oc=5",
+   "date": "Thu, 31 Dec 2026 21:10:03 GMT",
+   "vu_le": "2027-01-01T11:40:35.552345+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese court declares Evergrande onshore unit bankrupt - Financial Times",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkc5WVdVNE1aSFI2ZVJkR3JtRW1yLXMyanJqZk9DcUVsSXk0WWFUS3JEalBCd3ZSS3N6QnFVMHhtb2ttWGc2VVQxWFZTWmRIMmk5ZkdZaTFqb3BUNlBVbG1vV2JjSTNJNV9Yd1RRaUtEcHZJdEktUU1Cb2Vwd3NleHlocDU?oc=5",
+   "date": "Fri, 01 Jan 2027 08:16:17 GMT",
+   "vu_le": "2027-01-01T11:40:35.552345+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "How Investors Are Reacting To MongoDB (MDB) Raised Full Year Guidance - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb3VlNzNwQ1VFbFlXZEhQVmhhSnlaN2ZIQkNlWjVSSFZHMWZsWWkwR1NVTmVMM3lkdUZPQUNRTWhiYlpJNko2MzlURzBrM2VtdjA1QlJxUC0xVWFzYTllMHlWem96SjRRdkhMSTgxUGExR3hERFVDdFRhcUZ5d0lvVnE5aU1ScU5FUk5FUVFzX3o5YkJnYkZQcHlDYXZkM2FjSW03Yg?oc=5",
+   "date": "Fri, 01 Jan 2027 11:06:22 GMT",
+   "vu_le": "2027-01-01T11:40:35.552345+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Real REMAX Group (Nasdaq:REAX) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkpTbFlFRUJVZkt2UHJvZjdQTWh2Z2IxSHVjSFNjNERNTHZYMEx2REp2RHZQNkpUaU1maUNRQ3V2MElJTmc0Nm5XejVwYmpsRVBHZ2xTSHk2aF9nQS00ZGxvTUpMMjFGRHJWZ2dHcTMtN2M0REt4Tl84bFVMclVEWVEyTklXRWlBMWZXWFdwZFJJSzlCV1psVV9Qb0xUTkhU?oc=5",
+   "date": "Fri, 01 Jan 2027 05:13:13 GMT",
+   "vu_le": "2027-01-01T11:40:35.552345+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Embraer (BOVESPA:EMBR3) Stock Sees Modest Fair Value Lift As Analysts Rework Pricing Views - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjVIQVR3RnY1TUlFMDlUY3B3MENjd0VxWE9JakJXelctcUtpUnhIQ0FqaDZoa21XMGFubDR4QVF5dHFqblpBZm1YMHlzUXd1SFA5bkZkT1NYSW4zRk1PN19HVkZDTEJldlhHTlZaTHhpemhNYzJOSXFEWnZjZFlGX011eHQ1eXAyZjdVRHV2cmpha3Nhc2dVS0NBR2lLQQ?oc=5",
+   "date": "Fri, 01 Jan 2027 08:09:52 GMT",
+   "vu_le": "2027-01-01T11:40:35.552345+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Dubai Stocks Outpace Abu Dhabi After Sharp Year-End Rebound - Forbes Middle East",
@@ -6415,55 +6457,9 @@
    "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOblE4dTYtTy1Xbk1scWJFMlZQMlVhVmFtaEZlbTE2QWFjanJvYWlySVBQdEh2U2ZvdGdrbGJzc1E0dDEtbnhrM0JfV1VDeTV6SnN5TG56aFNUWENPSlR1bUdKU1h6U1lKYmdaTjltTzVsQUN5MzJXRWQ4SzdfeGFMYUtFdVQwRTI1WWlPd3ptX0RyWDhFcWJsc1o1WFA4V1dGWDU4cmRTYXhmLXdFYmFWdXdsTmhXYWJ0SnB6bzhlNHIzZmVvanhLVzhiUHpWNi05UGlJRXVYX2RRQS1zcl9NRjZhVU8yQQ?oc=5",
    "date": "Thu, 31 Dec 2026 11:34:13 GMT",
    "vu_le": "2026-12-31T17:40:38.569166+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Standing firm at 30: HKSAR’s next chapter starts right now - chinadailyhk",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kYlZTcDZTUHE2TXZiTkRFTEJSY1FnTloyT0pDWnFyU0lpM3U4YzYyT0hzWnExQ0tmMVhmZ2tYQWhZcGhNcGdpajc0S2xxYXM4dndXREt3?oc=5",
-   "date": "Thu, 31 Dec 2026 00:12:00 GMT",
-   "vu_le": "2026-12-31T17:40:38.569166+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27% - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEhjN01XUmdPbnlxQUdjNzFhR2huYWJNUC1sajk4WEltZ1lpRGJibDdmU0cwdm1jcHVPRDFKVjY5a0Vib19JZVNuc1Ftb2ZxWkVhU0tyb2lDc21PZ2RhMC15WkNKZThsN1JaTUNHcERXcmlSU3g2dzkyS1Q2RzBmR0tVbUpUSXFHWjIxa050X0VXaV9YbGtnWDdVd1Z6SkRBLWQ2eS1JYk0yWFZqNWRIRTA0UkhPUUpjNnRLaU91c2VxMjFGeVp0b0M2eHIza0p6LWhVeA?oc=5",
-   "date": "Thu, 31 Dec 2026 17:32:00 GMT",
-   "vu_le": "2026-12-31T17:40:38.569166+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Prediction: This Tiny AI Infrastructure Stock Could Be a Big Winner in 2027 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONUlDRWpjMWNiSENEZFhFT0pTYmJhazM2SWNJblFERHNuTGpXVlRuWDE5QUpzNDBaRkVrcmxGd1VfV3hkVWJiMlRyZy16V1U3VVNiaUVEUTZQcDZhakhOeUdESVBvZ2djdmhfZDlMc01nRmVmTl91NHA4V3BnNGNBbDlWdExiRUlGQ0k5S2hfbXU0TXU5MmRvM1ByZ0pleE9va25NaE9LYW1NSkZSSVNv?oc=5",
-   "date": "Thu, 31 Dec 2026 17:33:00 GMT",
-   "vu_le": "2026-12-31T17:40:38.569166+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourses mondiales 2026: Le SMI signe une quatrième année de hausse, à +13,85 % - Bilan",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUgtZjJ5T2NSZWhGUTgzc2JPOV8tOXpZZm5kcnFfZ0VBRUlFRHktNm9OMUE0c3F2M0tRMHlxOWdtTmxKTUh4azZNSDRuVTRzUFFqSWs2dEVYM1dlbEtVeWJuRTVfOU1QRTNqR0FVWUJkWlN2YVNrVXRoQjFVZTNFR3hQNUdqaldleVF3VklRcnczUQ?oc=5",
-   "date": "Thu, 31 Dec 2026 16:41:06 GMT",
-   "vu_le": "2026-12-31T17:30:40.098167+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "SDHI: Siddhi Acquisition Corp filed SEC Form 8-K: Entry into a... - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZUpsd1I3OUJUcEJqa1h2aUw5MzdRNGdnMWZibHZZUlVndkhRMl9LNS1raEFNZFUyd001cGpTY1VEY19yc0RzajgyU2d5a1dvQU10aXNELUNGX080Y0V4UldkX01wQWh0TkdNOWxIR05XMkp3Y1VpbktpZkgwU1VxOVp4VnpmbTJXcVlMY2kwbFZWLTc1aS1HX2tTYkJReWs?oc=5",
-   "date": "Thu, 31 Dec 2026 11:20:15 GMT",
-   "vu_le": "2026-12-31T17:30:40.098167+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "SIMA: SIM Acquisition Corp. I filed SEC Form 8-K: Entry into a... - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVllHOEloMEhCeEV6WGFhbDlzRzQxSE1ReExGazdEZnJWLWRhQWJuOVcwS0RoVzhXSnItanlUX1lmTk9UOHo3VkNzanpvQjAxVEMzSDJrZ1NKaDdtNk1NVXhGOThDXzVLcmtieEx5MDk2ZXdvdDF0M0x5QnRtak1ray1ocFVJRFZoSV94Tkc1X3l0em9Va0NHS2JYYw?oc=5",
-   "date": "Thu, 31 Dec 2026 01:33:13 GMT",
-   "vu_le": "2026-12-31T17:30:40.098167+00:00"
   }
  ],
- "erreurs": [
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests",
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
