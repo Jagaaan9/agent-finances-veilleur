@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 144.7 USD, jour -5.65 %, soit -1.3 sigmas (1 jour sur 6), mois 37.95 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45174.26 EUR, jour -3.58 %, soit -1.2 sigmas (1 jour sur 5), mois -17.78 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45406.68 EUR, jour -3.08 %, soit -1.0 sigmas (1 jour sur 4), mois -17.35 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -332,6 +332,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] 5 événements qui façonneront le marché mondial en 2026 : un retournement de situation pour les puces d’IA, des introductions en bourse record et une chute vertigineuse du bitcoin. - Vietnam.vn
+- [Anthropic (FR)] La fortune des 500 personnes les plus riches du monde a augmenté de 617 milliards de dollars. - Vietnam.vn
+- [Rachats et fusions] Graf Global Amends BIG3 Deal Terms, Adds $5M Interim Financing - kalkine.com
+- [Crypto] Can Stellar Stay Above 10 Cents After Another Losing Year? - Yahoo Finance
 - [Anthropic] Anthropic Stock Forecast 2027: How the Rally Could Shape an OpenAI IPO - FXEmpire
 - [Anthropic (FR)] Celui qui allume la flamme de la connaissance. - Vietnam.vn
 - [Marchés mondiaux] Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - AP News
@@ -442,9 +446,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Stocktwits AI Roundup: Meta’s Capex, Lam’s Supply Warning Hit Tech Stocks As Netflix Disappoints - Stocktwits
 - [Petites valeurs en croissance] Realty Income (O) Stock Still Looks Cheap On Its 18% Rise - Simply Wall St
 - [Défense, énergie, matières premières] Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24% - The Economic Times
-- [Défense, énergie, matières premières] Large-Cap Segment Sees Mixed Performance Amid Defensive and Cyclical Divergence - MarketsMojo
-- [Crypto] HYPE price on Jan 1, 2027 at 12pm EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] How Aussie shares measured up against the world in 2026 - The Australian
-- [Crypto] Has Buying Bitcoin on New Year’s Day Historically Paid Off? - Yahoo Finance
-- [Marchés mondiaux] Goldman Sachs names 3 stocks poised to rally in 2027 - Invezz
-- [Banques centrales et taux] Le Dow Jones perd 447 points, Wall Street clôture 2026 sur une note m
