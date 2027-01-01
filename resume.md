@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.1 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.9 sigmas (1 jour sur 86), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46820.73 EUR, jour -0.07 %, soit -0.0 sigmas (1 jour sur 1), mois -14.78 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46814.27 EUR, jour -0.08 %, soit -0.0 sigmas (1 jour sur 1), mois -14.79 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -198,8 +198,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 3497247544, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1194832133, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1225593004, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3730469225, PER 14.0, volume x18.84 la normale
@@ -334,6 +334,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic va auditer ses pratiques en matière de données et ses relations avec ses fournisseurs après des inci - Boursorama
+- [Marchés mondiaux] CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA
+- [Pays émergents] Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct - Livemint
+- [Pays émergents] Top 15 Low-Price Stocks In India To Buy In December 2026 - Samco
 - [Pays émergents] Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct - Livemint
 - [Crypto] HYPE price on Dec 31, 2026 at 11pm EST Crypto Prediction Market - Robinhood
 - [Crypto] XRP price at Dec 31, 2026 at 11pm EST Crypto Prediction Market - Robinhood
@@ -435,8 +439,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Is Nvidia Stock a Buy Below $145? - The Globe and Mail
 - [Crypto] Bitcoin Fell Below $50,000. I Still Think It Will Top $100K by the End of 2027. - Yahoo Finance
 - [Intelligence artificielle] Watch AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera - Bloomberg
-- [Intelligence artificielle] Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips - Yahoo Finance
-- [Rachats et fusions] Vicapsys Life Sciences 2026 Reports: Merger, NitroMist deal and VICAPSYN update - scanx.trade
-- [Petites valeurs en croissance] Inox Wind (NSEI:INOXWIND) Stock Looks Below Fair Value on Earnings - Simply Wall St
-- [Anthropic] Anthropic Stock Falls 6.9% After CEO Amodei Says Security Must Come Before Speed - BigGo Finance
-- [Marchés mondiaux] Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year’s market rally - The 
+- [Intelligence artificielle] Broadcom (AVGO) Customers Face Up To Two Year Wait

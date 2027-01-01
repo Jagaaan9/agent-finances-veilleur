@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T03:20:57.427911+00:00",
+ "mis_a_jour": "2027-01-01T03:30:36.982354+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,11 +214,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46820.73,
+   "prix": 46814.27,
    "devise": "EUR",
-   "jour_pct": -0.07,
-   "mois_pct": -14.78,
-   "volume": 11.77545575,
+   "jour_pct": -0.08,
+   "mois_pct": -14.79,
+   "volume": 11.87222418,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 34440633083,
     "per": null,
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic va auditer ses pratiques en matière de données et ses relations avec ses fournisseurs après des inci - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNM1F2NGFHWG96NDNiZWc2aEtqUFhWcENrLV9tbmI1akpVbFR2d1prNU1ISVRBbXczTUZfSGxDcVNiZTFsRlJxZG9lU29KVmgyOENWaktjVjFGVG16cnRZVXRaUGVTNlA4X2trZV9xVjBmNGRTU25PNXpKYTlianZ0MHJWMllHczBnMXRsa01DWUJZTXZSekNCcVVlR0NuSDZmNFlzWEEyMHlaNHkybHJfSW5SREVfZWlHdXNtdjhwcUNBQTc3NlRVTkc1SG1icmdJejVGTllzZDh0bW40R2RoZ2d1U3lhVzIxSl92UEp0cDZiZmZrUmd4c3NqRVNSWWZVSjlSQy1Rbm1ULUNaWGFnMlFfYlI0MFQ2aE9lMVY4WHAzTUVZc3lYUk8zSjNWMDJjOFp3ZFVfZ1Q1VWVfUktnN0xHZFZ0R1NCZjk4YWc0b3LSAdYCQVVfeXFMTllvODNGV3BFYlljYWotUlJ5T0pXYmhoTE1tRlZOd2JKbHI5eW1MdzdDdzdqNHZzaUw1UGktQWM4V2lQempSVHVjb29KblE3Y1V3cUZJVjFsOEw0elAzY0Z6VXZtdkNRVVpZSE5uREhYc3RDQkhHLVVTXzc2NlpuejV3MS1URE1GNWxrUU9aQm1nMXJ5M1RKYXk3QVJzUnNkbHVkUWlWZFBPNElhWHZqOU8wSUVlYm82RXZHU3V0eXZkMGVGUDJZTWtpY3VUUVQ4N0I5Mnh2WlZTWlNXc2dfbDQ3UGZFNTR3dG1GSm9tUGVoWmJZWEppTWtWZUhlamFyWGNmSmVmUmVCUy1ZblFpSHJnY3p3VV9nTDVGdjRheE1ha2VkQWpiUHFhWWd6VmxjQkJsamQyT1ZpeldTU0hIeGE2MlVCdmZNR1N3Mkx5X1Z5Z2NoNkJn?oc=5",
+   "date": "Fri, 01 Jan 2027 03:12:25 GMT",
+   "vu_le": "2027-01-01T03:30:36.982354+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSFR3bkwxVzFoV29BdFFDeVZMYkdJcHdGWl9nUm04bVM2Q2ZaVHpXUExEeWtOWl9YR1J3QnQ1X21uT3J1VlJhWTNMbENwMnR0ejR1ZS1lOGFqdG1VWDRia3B1YlJVM0ZXM1dWYzViYlZ6a0F6eFN4MDdwRExtSGE5cUh6YVVXd21qUFZhWWRKajktS2s1LXhBTDhNQU1xdEJiRkxTUFNCTDlzaDlTX3NnZ2lQeC1xejh2YkdUTXF4UUdud1ZYQ1k5TGNRa3AxNXktRmZHczJNaElVYTR1NkszR1BMU1dKbC1NT2FkZkRrUkl4X3Qy?oc=5",
+   "date": "Thu, 31 Dec 2026 11:07:49 GMT",
+   "vu_le": "2027-01-01T03:30:36.982354+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORnNISzl2MlpsUVRZMi1NZ1FHR1ZNNUtXUVBYQzRqRlZaWF9yWWJiQnphOF93WXh2Y0JISDRHcXhxR3l5cFpkVFprdkxmOU9jSENBUTJ4ZkFKWUtVX1hORnUyTEotVUZIRmc5US1TaThwQVFMalpnSWt2QWU5VGg1ZWZ6ZVFnZzU1SWJha2YxWW9NQnFLS0VqbHkwZTFrUllZX21sbkk3TGdNV19SOGhMOEFzYjJwUGhGc3E1Ymw2Vl90Uk1zelZpT0RvaXloanBZQURQbzlfek5wbUlrWWlVQnFiNU02ZlQ1YUt2cjBYWHhIMzFKZEVqWHdTTmU4Um1YQmdWZkROdDg5VWdQUXfSAZMCQVVfeXFMT2NIZ3BDTTI0a0xaS2hlS05ocnNUdDlaRWZvTHNLdlhWWmVKX2tHdk5vdkd6VjQ0c0NFbXdTZEFGU0gycnNFLXp2cV9RYWNyV1lHS2pOb2VGcDloTFJ1aXdUUGhMUllQcWp2OWFoTXZ4ZlFJSl9oakNDdnNXUUpuU1doZFRZc2hmNVQwU3RLcG56Um9MOWpQa1hTbDhtcnBuVnZJdnRsSFBUeE1yNk1PaTB2X1RURE9EQmZEa2VWM1lFNHFYUHM1eFhJdlNNWXZTVG1lb1ZHSE5jOGRyVGc5RnU3eGZYdXZycWFXSW1TTFRlU2tCYjE2RHpPRVN2RUFlTnphTk1BNG43Mm5IaEt1c2FtUTA?oc=5",
+   "date": "Fri, 01 Jan 2027 02:53:28 GMT",
+   "vu_le": "2027-01-01T03:30:36.982354+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top 15 Low-Price Stocks In India To Buy In December 2026 - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGN1MTZSOXVGTTdPYmlrSl8zMWdmNFV5RVhaVnNBQzdvM2o4MUs3WHhoZ0VzdEF1a2lUX0xYQmh0VnJTZ3RLNFplTXN1MzF0SnM0N3dNeGdsOUtYMVVsRnJwSTQ3dEhtem5wcTNMTm80QzM2b3hvck5BNUdiTFRLNld3?oc=5",
+   "date": "Thu, 31 Dec 2026 06:51:19 GMT",
+   "vu_le": "2027-01-01T03:30:36.982354+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct - Livemint",
@@ -6431,52 +6459,9 @@
    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcm15WE5ZbGZfQlg2Y2pnQ0dYcDk4LVFBckxHb2xIMlZQVGpaY1ZZTWJHYUxrN2s0RmsyNTRqWld3UlZCUmtSNTdlR3g2V1lyWkxPSE8tTnl0cS04MWpsdkZOVHlYeE5acUNmRmdRVjdCUWdwRlVhMUNQNXp0N25XUkJzSVU3Y3czNjA4WDdxOE1QQ01CVjg2OFlWNmxwdjVLZ2N2NWF0dmlCTHZGRWRiUzczM3RfNHd3MmROaUJ4dXZ4SV91bjJSMF9XOEhQcmhE?oc=5",
    "date": "Thu, 31 Dec 2026 10:27:13 GMT",
    "vu_le": "2026-12-31T11:10:52.819952+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Better Buy in 2027: XRP, Solana, or Bitcoin? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3FTMXc0LVk3NmpuRGVDa29vZlhwdjE2Q2NZMlRBVURFWUZGUHBaX0FOdWt0THg5WFl3MEdLQ1FDUW5NZjA5NzAxdmMxaTgtUUdwb0JXRV8wTFlMYmZDZzdXTmw2TGhsZUxXUmpfWHgwZXNDc0lHOThYMk1WSFpuMTRZOU5IajU5ZHdV?oc=5",
-   "date": "Thu, 31 Dec 2026 11:02:02 GMT",
-   "vu_le": "2026-12-31T11:10:52.819952+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le CAC 40 se prend les pieds dans les cotillons - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVl80U1BYczlrdDNRczNNdjJMaFdJU081SzFUT3k4X3h5TEk5dmV6UVlLakNVTEtYUnFid1hTMXRHWEpyYm5vM21ILWJOd3pzLXJwYWZBb09Ka1lJWmM4d0pDNDBYMWlCcjgxMmNCQmJ3T0ticGpFX2YzMmJxSEx0N000X2wzOVZjMG1GekpMaFJ5alZlak1taFNYR0NBRnRlYVNieHEzYTFZaU9BVjdadzhvTFdUc212N1k1MkJ2ZE1mWDZMRDliUVJZVkgxd2lBNDg1OTVoN0xYcjZUaVBQWG5GNHdDMlpIcUxaX1M0SWVKWl9xczlvLXJLRXJWSjBGWnRObVlkYlhSdkFq?oc=5",
-   "date": "Thu, 31 Dec 2026 10:02:00 GMT",
-   "vu_le": "2026-12-31T11:00:43.907710+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L’Europe monte en attendant les minutes de la Fed - EcoActu",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wejBNN0lRQTVkb2s2M3J0MTNBWE1CQlpGMEJDNWZadWVLbmx4bGVIZzRUTFFadmlJOXNsREZNYThSbTJzZjE0MXlRUFJVZ3BoS0R6VF8zX3g3dGpLZDZfOWN4djhUejA5REE?oc=5",
-   "date": "Wed, 30 Dec 2026 12:34:52 GMT",
-   "vu_le": "2026-12-31T11:00:43.907710+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNckF1VDlqUVZwRHE3RHNKU3RWT2pLTUh1bXFwVTEtR2FJOUh6UDduZU8xUkNOY3BuSDY5MHJwc1NJdmFjSUphY09Wc2MxY3pkTnBnNkd5bjlWWmJLZDFfWlJMbkFVbEo0LUp2WW53a3FlOEtURldwdGpVQUozVURzYmpJNk9ka2xjTWRXdG9id2Vzend4VmZ1MkdfSzExeGF5ekM0Tlo4VnN3enk2dEt2akg1RnNUbWhIVUFNLWdUd2c5b2NRaC12U0hjQTNScVJxR3FQZG13?oc=5",
-   "date": "Thu, 31 Dec 2026 10:51:11 GMT",
-   "vu_le": "2026-12-31T11:00:43.907710+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
