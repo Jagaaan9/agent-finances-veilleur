@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T02:30:38.292758+00:00",
+ "mis_a_jour": "2027-01-01T02:40:50.538816+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46718.76,
+   "prix": 46765.39,
    "devise": "EUR",
-   "jour_pct": -0.28,
-   "mois_pct": -14.96,
-   "volume": 8.09481477,
+   "jour_pct": -0.18,
+   "mois_pct": -14.88,
+   "volume": 8.3429194,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.1,
+   "sigma": -0.07,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 34440633083,
     "per": null,
@@ -3656,6 +3656,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Blueport Holders Approve $1.2B SINGAUTO Merger - StockTitan",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0ZBNUQ3ejhYMHRqNXByXzdKZFhfUUZNWEVjZHg5UWR2QjBkejZmck9ZbmRHTXRtVUMwYldocE5xbFFRZDZ5dTdxMU9GMlowWmN1T1llMXFqaTcxc3VGTk9XMEkxcUlJV0ctS0hCV3pSaTdsczRVeGE0SmdyUC0xMl9NNURrcVl2bWVoQURtQU9hMkE0Qy00LXJGLTgtWjhKQVlfb0FRSDdiX3F5bFlBS3hROA?oc=5",
+   "date": "Thu, 31 Dec 2026 11:05:06 GMT",
+   "vu_le": "2027-01-01T02:40:50.538816+00:00"
+  },
   {
    "sujet": "Défense, énergie, matières premières",
    "titre": "Cuba Strike, Japanese Yen, And Butterfly Effect On S&P 500 (DJI) - Seeking Alpha",
@@ -6452,16 +6459,11 @@
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmRTMWt0NnZTVW1raGc1QVpaSHVVYWJGbnZYakFzMy1HaHY1aWFDbTI3OThhWF92YmN0ZDBITnlGX09PU0RLbE1KZ2wtZExRbjNNb1Z0SGlhMUMzWE1XSUEwTWlJdkIwWTR4V3BYSFRPVnRnTHg2T2FyWUpueHB6YzZZNDJwbHZ2T3F1NE1PTFF0Y1MtWTc4?oc=5",
    "date": "Thu, 31 Dec 2026 09:35:24 GMT",
    "vu_le": "2026-12-31T10:30:39.309069+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "How India’s top fund managers are positioned going into 2027 - CNBC TV18",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONEhBZjlKYU8yYTdrR2pKVE1kSk83Sk52X0VaekotMUtsT2FZOUxZcmZfQjRjT2gtUnBoSG9vajNpclBBazRwemdIX1d4WlhLWUt2LUx0WGpHaGxiNktjLWpaSDV6VEJJT1J2bHEyMHA1VDlIaThMY2huMXM2Y29Rdm1HWE9BM1ZRUUFmY0hYWDJtb0lDY29tWFUyUdIBoAFBVV95cUxNSjJtMGM5aXo5aXJoMXhZaUEtY1VfY1lMYTJ4QXdVVkJ3Yjl0bVYwNVNDMkdaLXVMdVdMaTJlVm1qNXNyblRsTEJKS1J1SlBpT2dKb1ZvZXpaTVlWLWJnOVFqbzBOdHhTLWRRUFdzOUlPYlI3eU5fMlZkUnFVNUtfTWNTVzZRRzVRMDN5alBaeUQxbzBLQzMtTEl0OTJEZmZG?oc=5",
-   "date": "Thu, 31 Dec 2026 10:22:43 GMT",
-   "vu_le": "2026-12-31T10:30:39.309069+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
