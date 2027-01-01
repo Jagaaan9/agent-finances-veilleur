@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T19:00:35.122848+00:00",
+ "mis_a_jour": "2027-01-01T19:10:36.517491+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46513.17,
+   "prix": 46496.85,
    "devise": "EUR",
-   "jour_pct": -0.72,
-   "mois_pct": -15.34,
-   "volume": 75.48243683,
+   "jour_pct": -0.76,
+   "mois_pct": -15.37,
+   "volume": 75.51038068,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.24,
+   "sigma": -0.25,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "SpaceX CFO Questions Anthropic’s Data Center Ambitions Ahead Of IPO – Says There’s No ‘Magic Wand’ For Compute - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ0s5V0N1dS1qR2hOV0NpZXlzaFUwTFRGYjAyQ1ZVaEw5em1ELU1Ud0hnWWJ1VG94M2RJOUNiblFhbXZJREhUZ1JHcDNnTjFOU2JnNUVqN1Iwajczd21Kd1o4OThoM1pNaUFvVnVtbUtLWVNRTTdTdGpKUTZ2NmNUbmhQSVNlZWhiOHBhYTdLelV5WktsMEtWN3U1dFNPQVVPMlZ5VElfZ2k4YVBQZnNuTnM3Yl8xeTRFSWVhOXBmZmliSGRVQ1JhRWtNZEtsSnBROVpPNGh3?oc=5",
+   "date": "Thu, 31 Dec 2026 22:45:31 GMT",
+   "vu_le": "2027-01-01T19:10:36.517491+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic sued over ‘Umber Finch’ hidden tracking tool in Claude Desktop that could log keypresses and mouse moves - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTTRuclQxYnQtc3NUck04QjlaT0hEVDRveXE2MWdHWXRyVEE3X1VnVUU5YnBmMmV0THl3cHZMdFdTTjc2U1NZbjR1SWp2cnc3SF81aFBoQ1hBeFdsOUNKZUQzMHVuRXAwUGdORkRhTmF4VXZLekNQZXJIZ0dTb3hKX1JtNkFBSURwZXhxcU5IeDN0ZGo0WUxrVUI5NGJVdVVpZ0dteHQ0WWF0UVNyZ1dXREZEeUd2ZGI3dm5NSTczMnRTWUo5cHRPYUFxcHZLdm45cUNNT2xfeU5UdWVsSVc0azVONmtvUXAxcHlwV3RYcWYxS1FLWC1qYjRDWDZBT1VxdkE4Y2pNNjJRd9IBjwJBVV95cUxOMHVmTTZ0RmVnbW5pa3M4dEUtbDF4MmJsS3ZLS0kwUjFuTGdZRXRTX19Kczhpek1RVGRPMWsyWmZJeDNzLWpZUTI5S3FhTlJrbG5xUTZVSUxLM2VhQ0FralJqRDhWd0FXQlZiVTRYZE5TVHM3OVdfYzhnZEhrRWRCQUFVTlBnX0YwRmpHbkg2S0lRZlc0elBCQ05DMHFwRzNJMjN5RWVmNjI4M0FBZGh2aVYzX0JxdTFtSmpIREZjRHd6bk9kbElFUk9fYlhyZUY2VEliNE5vZFp1Zl9EOGF4QjRpSkFBazVDelhlcUlOQllvYTE0bDV5ei1fS05BU1pKZGF6UUVFRzlHV2poUTU4?oc=5",
+   "date": "Fri, 01 Jan 2027 10:20:04 GMT",
+   "vu_le": "2027-01-01T19:10:36.517491+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Shares Shed $144 Billion as Claude Data-Sharing Claims Escalate - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tZWk4TVBGTmJRRlpfcDhFc29wTEd2b09BSk1TZWZuaFVWU1pUY1RJTTh5djY1OUE0WThtcnJxZ0NacVg2aGRYSm9GT1I3cGJYOWlSa25SNVVJamk1OU9GZW1HVDBRYlVZTjdWUXlXcElKN3h1eHc?oc=5",
+   "date": "Thu, 31 Dec 2026 20:25:00 GMT",
+   "vu_le": "2027-01-01T19:10:36.517491+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "ChinaVest - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5mNExPaGNqM3NIVXZLamQxa01ScE9UU3VPNGduRng3TVJvaDV3R3VRNmRJSEZaVlNJSk1zdnNfRk82b1U?oc=5",
+   "date": "Fri, 01 Jan 2027 17:34:18 GMT",
+   "vu_le": "2027-01-01T19:10:36.517491+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong tourism hits record 55.49 million visitors in 2026, official says - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWm1VZnRmVkEyREtDMUx0aDBWRHlHSGh0UVhfa3o4dGItQjRnN1NsN1h1WTBiQWp3RTJwUTRtWnI0WVdTSEpXMUJvdy1sVWJwbGRuVEZfbWRUMVRlcXJfVXhQeGd6aW15dDZFSlo3NzJCTzFaM0dFbHA3T3M1Z09KMmxDekxkanhESDFVc0dqTzh5N01Pb3c4OXNvXzVacmhN?oc=5",
+   "date": "Fri, 01 Jan 2027 06:15:00 GMT",
+   "vu_le": "2027-01-01T19:10:36.517491+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian Stock Market 2026: A Year of Volatility, resilience and reality checks – what lies ahead in 2027? - Early Times",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWXVxQUdSd0pxdndETlJoVDRtZWc0RUl1UEgxN0MyT1JRTGZsbGxlNk5GS3p1NG1JZ3NqclJpUWlDeWxPSUhaOUlNdlBhdm5SUlhNeU0xSDZWcER4aU1CY0RhWHp2OGhLT3FoUV9qVmdLek5NYWRLSU8yZDVhcEpKSDVoMnpCMUtGR25GS0JnMlVTRGdpenZSVFliM3Zja3k1?oc=5",
+   "date": "Fri, 01 Jan 2027 18:30:29 GMT",
+   "vu_le": "2027-01-01T19:10:36.517491+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Industrial Stocks To Follow Today - January 1st - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYlZFNEw4VnBIZXV0NDd1Q2RTcVo4MmFTRVBDQ0J6TXFtMVktZ09jcDVIVlV6ZHFBcElkNkpEMkE2RFRYSVlGNjlaNk80dmI2dFVpbVVScGNPa1huVGtHaDZ3ekRXM2ktaDNVdk1tSUZOY0g3emd5S3hnc0stTUdsQmZzZDM5MkZ3OGFpeU9KTVNYOGItd0pOZDFzNWpNNlIwRFFzQWhWaw?oc=5",
+   "date": "Fri, 01 Jan 2027 18:13:44 GMT",
+   "vu_le": "2027-01-01T19:10:36.517491+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Jan 1, 2027 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeWx4aTRCUmU2VmFvWE1LclIybEFVR3FQd3NMSTlYNFlTLTVQNnhvVHdUdmJIUzc0VFBXVWQ1ZTItdzVTX09QTVBaMVhtVEVPY1cydWtxSXlvZWloS2htVEhfWEhPdkZ6ekdkNWlKSmZnOWRoMGhxVFd0WUNkTjhScXRabGdQaTg5Sl9wRkloMzNsQmhkUThuM1VLNTBzZGxGVjFxOElCUWtvYmQ4dHc?oc=5",
+   "date": "Fri, 01 Jan 2027 19:05:40 GMT",
+   "vu_le": "2027-01-01T19:10:36.517491+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic's 20X Sales Valuation Makes Samsung And Hynix Look Like Bargains, Warns Dan Niles - Stocktwits",
@@ -6401,62 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0R4b1huMnFSQnRJNU5BSEk0SDhLVUJMVnk1RmFnQklnMUE2OUxEOUxPQlR2VFNzOE82anI1UDVCc1dSLWZsc2hYdWJILXNWZVd5cFdLSUZzX3BsOUkzWHU4cm5qM1hrX1pmdndOS09TekYxZEtkMmlJUm9LNUM5emxQc1VFN25zTWFHYWpmNDNmSnhYcUxrU01CdW1Sem4zMy1NLXFPY1U5WDV2Wks0TUZnVlpvTkNRNmJlOEl3eE42UDltb3Y3THh5dnlieGJvQVNxNGNfTXJQN1U?oc=5",
    "date": "Thu, 31 Dec 2026 13:04:05 GMT",
    "vu_le": "2027-01-01T07:00:35.012651+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "South Korea's December exports hit record high, annual growth largest in 53 years - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNczVFRUdGdjRTaFZKRjk5X1g2bUd2TUlMOW9zZEFrTmdQeWJ3Y2dLY1RQVWpNdDBQSEJDUUE0YmZjNDkxRmhOVXhHTUhZb0F0c3ZBdExQVjZvVXhJWFg0aW11S2Y1anV2blU3U0c2c3ExeG1ZMEdyVmQ0OU9nd2IyUmNFUkxxMEFlNzZ6bWZPai1PTk83OTlBNFNzNkltcms?oc=5",
-   "date": "Fri, 01 Jan 2027 03:49:44 GMT",
-   "vu_le": "2027-01-01T07:00:35.012651+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong security chief picks 'innovation' as bureau's word of the year - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOEl2MjZUWFR5M2p3cUJoM01VNS1qLTBWLVNsUlhBSE5pa1dKUmxVUFNfS2VpbHQzODhObFFWNXQ3dzNTVW9naFlQM0FhZ1hHWjJlcVFnVTlKN1FfNm1PX1ZsOVBhYzVEWlJUTHRESjEweFRPcFNCVlJkZFBVQTZzM0cyT3huMFhOdEVCYS1VMWxYQzQ4ekhSN1NJLXNCN1h4?oc=5",
-   "date": "Thu, 31 Dec 2026 14:31:26 GMT",
-   "vu_le": "2027-01-01T07:00:35.012651+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Opening Bell: Sensex Falls 292 Points, Nifty 50 Slips 134 Points as Rising Oil Prices Weigh on Markets - Dalal Street Investment Journal",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX0pOUTRZUm5hWDgxcDZ0TVUwcF84czR1N0tBcVNXem5kTEw0VlBza3lmYTNNQkVKVDNjazA5WXVKMDFsUTdINnNNSUFCeWRfUlNSaXZKNEdLMTljMzhGc0tDY29zTi1FMVZyc1VNSDhpMVRMdlVIbGtoY0F3Z1p0Yl9TeVh6b1QtWDF4M1VkcEZqWnJER2paeU4xc0NfblBsQ0JucWtuaHM0ZmZEcVhMR2hXaE9QUVQ2cmk5dXdBTUx5Z3IxR2o3bzNpSkxyX2xUY1RPR1dPZzRIWUoxUG5lWFV4NA?oc=5",
-   "date": "Fri, 01 Jan 2027 04:05:18 GMT",
-   "vu_le": "2027-01-01T07:00:35.012651+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Sensex rebounds 784 points from day's low, Nifty tops 25,300; markets end decade-long run of annual gains - Fortune India",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUVRqQ0NSb0hGRjlqRzZrb09wc1hmRUdXQjVFdXZrYlN1WVNDQnZXMXNLdTJlQ3hkaUx6SjBVTEtCSFRxR2dfdmRDeXhWeTJUUTE5blhibHpwMm9KS2NvMUhMdFFjYnZoU09lSWxMVWhleG52M3o3a1dsN1dxR1hYNF8xb2J1VTF5S3BVcVBVUGNQR3JCUzdPb2h0cW9wWDh2ZzlQdVBJQl9jZ0JIWi1hWGExQ2tGRlp3ZGMxWGM1NURmZ1NpQWZZQ2R0WG5oMk9EdXJsX0tnMEt3c3RxWENVY1VRUnhFQdIB8wFBVV95cUxQXzQyaVM0TEJZcXpNRjdjV25GVE5CbDVfNTgybDVvQ2xlSDlwTktFemN4dGhITks4eTdLVEpnX2Y1MW1xaTM4cHVtdjV1OHRvYjhWVXFmeDd5alJIRFhSLXc4eFJibkQ3SldXclcyUlBtSmpid0JPU0NRYkp0dFN2Rm5hczhMNzV6S045aGdVcUdGVzA0RUkxM2I3UWdrQ0liU0U2aGFINDZRVTEwdnFhNU9JaVhiOWNCdDZvV1g5dEZIOWItWjQ2MTlNVG9tc3h2OXJQQU5mbE15ck5GckVzYTNaYW5TQmpsWXFkckdIU0V2QXM?oc=5",
-   "date": "Thu, 31 Dec 2026 11:11:36 GMT",
-   "vu_le": "2027-01-01T07:00:35.012651+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "‘Never Seen A Threat Environment Like This Before’: Palo Alto CEO Warns As Cybersecurity Stocks Rally On Rising Attacks, AI Fears - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPbFhDQUloSV8taXdNbmZUQjAyVHN4Q050RjVPbDIzREl5VlBMR2pabFpMOHBlb1g4bkRaZnhDM1hGVllSdVJoV2ZtbUhhN3J3cVE4N1p0UnhsalNoZUppaDRCNjZubDBvaUVHU2ZWZUFFTkVUMUtlNFJUbG5wZUU3Q3lBaWdxZm00QXpLMTRHbUJSWEM3aWFZS3BhQjRpQWdSZlNidDE0aC0yUHhZVWZ1amNEZTM3cHhmTXBLeDhaNHA4eTFWZDNmODBuY1gwUzBPeDluNW9ZRDdpY0F6RlViSnVrQnd4N00wTFZuc3dBc01FdGlyazA1azRXb01ZVnZUNHVaQ0MzTTcySEJPaUNnMG5ZdGVXX3Ez?oc=5",
-   "date": "Thu, 31 Dec 2026 20:05:52 GMT",
-   "vu_le": "2027-01-01T06:50:34.764892+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Réserve fédérale présente une trajectoire de hausse des taux directeurs jusqu'en 2027 - 재경일보",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OQzdHRkM2WmlTMU55V3R4M3hBaDFkT1BDOVd2VWdOa0s4ZWJhZUo5Qkw2N1VNdlh4Q191Y3hjMlV3RGUyc2dpZDNjNFFGSUtIN2gxY1NRWmxSS0NZSG1lSQ?oc=5",
-   "date": "Fri, 01 Jan 2027 00:05:12 GMT",
-   "vu_le": "2027-01-01T06:50:34.764892+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI Chip Financing Seen Reaching $350 Billion in 2027, Morgan Stanley Estimates 135% Annual Growth - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EaU4tN1hkZ2pFYXM5RXFBLXpUbk1Rb093aHg1VjBhUTZwNGI5ZkU2RVlXSlplS25UZ2swUFpiVWg4Y1F6aUVUZGp6SlBvM2FPLWl2QmZpTlQxeGhKSG5VMm9DMVZlTVJoRmNidEFnTVBtZkwtV0E?oc=5",
-   "date": "Fri, 01 Jan 2027 06:35:00 GMT",
-   "vu_le": "2027-01-01T06:50:34.764892+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNRFhpN2pPTkFvczlsVU5IU2NxRnNVT1plRlRNTktyWk0zOU9UbENSR3BuaFJQQ2hHS052N24xS2lnS3kzRHdLQ1kxVWIyeGFfV1A4RjMxMDRmUVJxZHZOc1k2TUJZNEpsYWpsSVBqSjlvN0h5V2psMk16eTlIOGo4V1lZdm51V3dhZzRMY2ZjcDdXTnV4WlRyVVM5bmo3NVYwdGppRGw3akpSeDFJOWItX3V3UjV0Vi0wOUNhemQ3ZW5rN1NQUk1YVzRoaFpSMDlHTnprU0N2SEw4cmVaZEtkaUc4VFJfOHI1R1p0ZVFJRUlTVlAyaV9BdVhtVExNVVN1UUx3S2Uybw?oc=5",
-   "date": "Fri, 01 Jan 2027 05:03:45 GMT",
-   "vu_le": "2027-01-01T06:50:34.764892+00:00"
   }
  ],
  "erreurs": [],

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46513.17 EUR, jour -0.72 %, soit -0.2 sigmas (1 jour sur 1), mois -15.34 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46496.85 EUR, jour -0.76 %, soit -0.2 sigmas (1 jour sur 1), mois -15.37 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -196,8 +196,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -297,7 +297,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.46 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.45 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -332,6 +332,14 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] SpaceX CFO Questions Anthropic’s Data Center Ambitions Ahead Of IPO – Says There’s No ‘Magic Wand’ For Compute - Stocktwits
+- [Anthropic] Anthropic sued over ‘Umber Finch’ hidden tracking tool in Claude Desktop that could log keypresses and mouse moves - Livemint
+- [Anthropic] Anthropic Shares Shed $144 Billion as Claude Data-Sharing Claims Escalate - BigGo Finance
+- [Chine et Asie] ChinaVest - yespress.io
+- [Chine et Asie] Hong Kong tourism hits record 55.49 million visitors in 2026, official says - China Labour Bulletin
+- [Pays émergents] Indian Stock Market 2026: A Year of Volatility, resilience and reality checks – what lies ahead in 2027? - Early Times
+- [Défense, énergie, matières premières] Industrial Stocks To Follow Today - January 1st - MarketBeat
+- [Crypto] HYPE price on Jan 1, 2027 at 3pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic's 20X Sales Valuation Makes Samsung And Hynix Look Like Bargains, Warns Dan Niles - Stocktwits
 - [Marchés mondiaux] Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - 24/7 Wall St.
 - [Crypto] South Korean Police Investigate Bithumb Over Alleged Illegal Crypto Lending - Yahoo Finance
@@ -440,10 +448,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama
 - [Bourse de Paris et Europe] Wall Street termine en baisse pour la quatrième séance de suite - Investir Les Echos
 - [Banques centrales et taux] Le problème de l'inflation pour le nouveau président de la Banque centrale européenne. - Vietnam.vn
-- [Chine et Asie] European Stock Markets Outperform New York Markets for Second Consecutive Year, Benefiting from Lower Exposure to AI - news.sbs.co.kr
-- [Défense, énergie, matières premières] Samsung Electro-Mechanics, Samsung Life, Celltrion fill void left by shipbuilding, defense and nuclear stocks in Kospi top 10 - 헤럴드경제
-- [Crypto] Is Bitcoin Too Cheap to Ignore at $49,300? - Yahoo Finance
-- [Bourse de Paris et Europe] CAC 40 : Paris recule face aux tensions avec l'Iran - Bourse Direct
-- [Chine et Asie] Nvidia’s China Chip Restrictions Could Ease As New AI Generations Arrive, Says Scott Bessent - Stocktwits
-- [Chine et Asie] Dan Ives shares view on chip stocks heading into 2027 - Invezz
-- [Intelligence artificielle] Cathie Wood's ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December - 24/7 Wall S
+- [Chin
