@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T01:40:55.760630+00:00",
+ "mis_a_jour": "2027-01-01T01:50:39.020955+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -58,7 +58,7 @@
    "devise": "",
    "jour_pct": -0.96,
    "mois_pct": -0.3,
-   "volume": 6003702982,
+   "volume": 6003704352,
    "volume_relatif": 0.77,
    "capitalisation": null,
    "per": null,
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46680.47,
+   "prix": 46706.25,
    "devise": "EUR",
-   "jour_pct": -0.37,
-   "mois_pct": -15.03,
-   "volume": 5.10114893,
+   "jour_pct": -0.31,
+   "mois_pct": -14.99,
+   "volume": 5.19491284,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.14,
+   "sigma": -0.11,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9398038288.844389,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 461474642.90304,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3097,7 +3097,7 @@
     "volume": 2923926,
     "volume_relatif": 3.4,
     "capitalisation": 467457869,
-    "per": 115.0,
+    "per": null,
     "bourse": "NASDAQ",
     "secteur": "Commercial Services"
    },
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1614079959482.2095,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Dubai Stocks Outpace Abu Dhabi After Sharp Year-End Rebound - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaDdKR1VfOTNBeHRzdHc3Z1FaVlNkWDRrYW5QQTQ3MkpnaC1ZOU1aMno5OExuNmhxYVhuVVphTmdRMmFWQzBmb3ExSS1QSFEyb3JEbGVibmxocGZBSzZhTzQxejNybzlFSVdiMDZDREI4YVhYVGZ6SElLcjVjbDEwTURiTi14b0N5eG9uWHpDN1ZNT1pfcmhwSmhjelNwVXF4T3dCYnlPWEhKcUUxdmppNkpNdWVzeEJNR1lpWjlpb1J0QTNuZkxpTA?oc=5",
+   "date": "Thu, 31 Dec 2026 10:10:28 GMT",
+   "vu_le": "2027-01-01T01:50:39.020955+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Latest drop in US stocks dims ‘Santa Claus rally’ hopes - Bilyonaryo Business",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONmRydjd2b3VYS2YyRjlWTzVnNVYwaG9qTjJQUnNjcGd6Y3BnOGZmZk1pQk5qYzhXclJKdUcxbDNsajRGbHNSMzJUdzBrd1gyaGZ2Z0pIekVmRUhJdTRkZVJISFlxamFxM1hPcmN3Rklrb1Y5dm85ZnV2SjRQNTBoQ2x5QQ?oc=5",
+   "date": "Thu, 31 Dec 2026 03:08:36 GMT",
+   "vu_le": "2027-01-01T01:50:39.020955+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Futures Fall as 2026 Trading Year Nears Close - cwibc.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0ybUJ3XzZiZ3lmSmk0ZVlqc21Rc2puTGZjNHZpSWlXcktJazVTVmhoZFN6OHU0UkNtVHNzQ1BfLUdfZWVwVG53UG5vVV9Pb0lXS3hFc05HZUZQdDBYWHItajJTb3JkdlA5S2Z3?oc=5",
+   "date": "Thu, 31 Dec 2026 12:31:11 GMT",
+   "vu_le": "2027-01-01T01:50:39.020955+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Wall Street sous pression avant les minutes de la Fed - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPT1hGZkJFcGhQQ3JuSm01ODJrVnlBVkEzMk1vZjI3VUN4aVNjNUlSX1JONGFENkJaWGg0M0k5SHlrWUFoTE9ZbzlTQzA0c2U4ams2RkFjSjNGWjJFdUdsZ3puSks5RVl1MnZGS01EZzlSLWVnazgyT0hkNGtjTFpJZmZLbFRscjkteFZ3cnNJYXhrNTUtbGZTU2Y5ZnExbGl0UENVVzNmZUdqQWU2eUlvdGZZTFpYUjJYaG53UF9kVUxuRkxzTkg1by1KVFZtSHppWHM5QmttQXlMZGZkWXRJamtBNTA4bURHVlRtT0otbU9GM0swMkVUWi11M1F0N1ZkX3B0eldIaE5EU25CVl9NMThJQzE?oc=5",
+   "date": "Thu, 31 Dec 2026 15:20:00 GMT",
+   "vu_le": "2027-01-01T01:50:39.020955+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Why OpenAI’s IPO Tax Boost Could Come Later - The Defiant",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVkZscTdPd1hnaEtKb2hXWThrQ1BrWlNHVWd1Umg1UWxWelI2TWlHTjlKRm0yYzhKUnR3MFJ3NTdEVEw0TUJlVllHdWNGaklnTnQ5a2ltMmNZTFVEOU1UTnZoWVA1MEc2Uzc0MV9oU3hMdmM0UW51M3RRT3NpcE56OGR3Yw?oc=5",
+   "date": "Thu, 31 Dec 2026 03:43:42 GMT",
+   "vu_le": "2027-01-01T01:50:39.020955+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "How Investors Are Reacting To ConocoPhillips (COP) LNG Expansion Optimism - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaC1yb0FGVXFlUEx4NUpvd2Y1T0NQTDh3Zk54UTVFNXNSdVRJOVEtam9JcHZaVUNmLUd2ZXBFS1djY19xVkNIUnpwNjktRkxlUDVfbjF5M0hHV19vT2dUcmtPbGFZb1hWTmZncFZCbnFtWFJoNFVQTVliMjJQdXkyU2h2Y2daZHB6c0Npa0tEcmoxLTczaHFBWTZpcFAzY1U2cWt0V3NrUlFFbklPTFNpQzJvT0xzdVBLUFlTSTQ0RmJlN3ZoRWo00gHMAUFVX3lxTE5tV3pNczlIYnI2STk0VV9tYjA2X0l0UDdTQzB0ZTJLcW4yX0xETm8yRF91SUs5cVlRaXdOZzAxY3UyT1ZhLWhiU2cxenh6X0NvNkdkZlpyUFA5YWNVcVpSd2ZmZ2V4X1p5amdpcDhLQWdlSnA5T0NiYzNtanZPMHpSWXFlOVpCYzNNTTRuaVRoZGt2QmU5LVZOdzlQUkJJNmRnMmF5RW83ejFQVXVVcGl1WDg1dVRsQ0EydnptR3RsZGVZZ21oekZjRDhnaQ?oc=5",
+   "date": "Thu, 31 Dec 2026 21:09:50 GMT",
+   "vu_le": "2027-01-01T01:50:39.020955+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Which Altcoins Could Lead the Next Crypto Bull Market in 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc1ktekVGcGFZZmtFSng0Q053VXJydFFDLVlKYVFEZFdXdTM0NEtzVHJuTU0xTUkwdTZWaGQtNzdtVXM5MFVqdm83SnZiZjJlN05zaEpjS1hmS3BXYjBfZ1hvbERsUXBWaS04WGRuUHhualpOSFk0dlJrWnNicFF4bWRUY2xyb1N1MVVzaGFlQzBjWE45RTg3aWxaRW5Cd1RCcjBIWHoyQW1KTXdMYUR3NVpDazlUVWN0NXZqVg?oc=5",
+   "date": "Fri, 01 Jan 2027 01:43:00 GMT",
+   "vu_le": "2027-01-01T01:50:39.020955+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal - TradingView",
@@ -6410,73 +6459,9 @@
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdkozVmdXa0lDUWV6aUVPSG5BdWFVV3dsaWxRY1BCTUh3UEExWWxKMk5lZksyVTBpc01LOFJkOWVhMnpFb216azhtbmgydnlmYXctdGlOOUdyUTAwa1BSZG92bGQwcFMxR1J0S2cwLUNLYmhmQ05JWDJCTThNdVVKbVByQXY0VUs4NExkd04wR1RBT1hGeXloN0xwMTRlcm8?oc=5",
    "date": "Thu, 31 Dec 2026 02:30:01 GMT",
    "vu_le": "2026-12-31T10:10:52.884431+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzFualE2czRXU25yT29qbkRGWG1taGk0bkVOV0w2akIzR21IaWpDcld1dk1YYVJvTEhPeW9QM3ZqNGhTczdwSDlKU0paOTQ3MGNEWU93bFdHWmNCUnZMTW5FWW9tRnRpSHNpZjR3X095M0JoMG84djhUb3lsZVdrcFE4TXFNUFZQWjZ2QmlORjUyTGs?oc=5",
-   "date": "Thu, 31 Dec 2026 09:17:36 GMT",
-   "vu_le": "2026-12-31T10:10:52.884431+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 31, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVk9pMng3TTFyamlOenZPTDMzc2xUQUQwWWRIMno2OV9hbEVDREd6YkxaUklqTkZ0WVJEX0FpaHVuZFF4OC0tOEtWcnVJaXdDWTRWUUlGVkcyeFlpY2hhQ2ZibklGeTZEX3lXd19MY1FZNXhFRFVtamhwc1YzZDN4a0xxTk55YWtUY1EwZlRiMlNac29OSXdqLUxTblg3SzN5TXA5QmxpWG96WENDQ3c?oc=5",
-   "date": "Thu, 31 Dec 2026 10:02:33 GMT",
-   "vu_le": "2026-12-31T10:10:52.884431+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourses européennes : Paris ouvre en baisse pour sa dernière séance de l'année, Londres stable - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNR1d5eTZ4bzVhcVkxNDZodGlsQUk0bmpQTWpiTnFPekYtTE5uempBTW5ndGRYa2cyMlc2WlVSdzVpNVlxckl4dW1jaHdJOEhVMmFtTnVrUVhpb05qdU92Nko2dVJ2TjVodUlaaGZkZUM0ZW1WdzV4Yms2SDd1czM0M1hzT2loRnptRm1pUHJXZk9SUGlOUU9hY0xHbXNKMHhwekphZmhiZDBuUUNYRUNqa180TXVCTm4zcHAzNmZxejRubkJ0Sl9FSTNLb0lPbnRiRS1UWHhVLTRYYjIzSnhBYmFLMlE3UWtYZGkxaDlsYjQwQmV5ZVFXYmM5cnhHdVlKckpDcWUxMFVFa1hPQmpzV1M0ZUtNSHBsQUE?oc=5",
-   "date": "Thu, 31 Dec 2026 08:35:00 GMT",
-   "vu_le": "2026-12-31T10:00:37.461034+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Indian Defence Stocks Beyond HAL and BEL: Index Gains 26% - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYm1hdzkwMWZVNWRqM0NxVE1QV0ctcVBlaE5DWVdfUnkzR3p6V0QyM1QzbjZmMG9vNUpCamtDbEp5UmV4cHpRWlpKODhTWldUMlpwbm9xQlp2WHRJMXVic2FURWIwbWxYbXlkLW5FQzVoenVNM0pnV3lkMHBFOUhoeEN3?oc=5",
-   "date": "Thu, 31 Dec 2026 08:00:41 GMT",
-   "vu_le": "2026-12-31T10:00:37.461034+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le concepteur des modèles Claude, Anthropic, vole de sommet en sommet, surpassant désormais les 2.000 milliards de dollars de valorisation - Investir Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQVXRUamV0UV9mc1lYUS1CeFFvaVRYSG5wbG9FdDYyQ1l1M3dJWUwzaGNXUEFLN3QwbzR3Ul85b3ZDSTQyZmFUVExZTlNjcUV0TXlmZFdwUmZnOU92R0t6ZG5ZYTN0WjQ4SG5oaFhGSVoySzRlOURPNGs2QlpQWFFKLW1pU1V2QTVxZWNXOTlSUEJMcWw3Z19PS1BsZkdHMFhVcHZUSUR1N3UzdFVtWTN5YTNibWhNM1pLUjFUQTQ2dk1fYm01a29faXVIT3I3eEJaMmJnSDRqQUw2SzRaOWFFdE1VbTJZbl9PTkJfS0tWRmZ4QnVkQTg3NzlBTHlJb3dvX2tuZE9YWDBYMUhjUlZwaE90RWlnMFp3TlZVbUY0M2FsbHIyYjc4alVMclFkYl9K?oc=5",
-   "date": "Thu, 31 Dec 2026 09:18:49 GMT",
-   "vu_le": "2026-12-31T09:50:39.904101+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "SpaceX : l'affaire Grok-Anthropic refroidit les investisseurs - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSG4tTnZTaHFyM2xiZndubkYzUW9tWGZfNkF0NldKbVpMeDZ1R201OVZNb3hXM016YnA3ZmYzaHZjUWpBdXhwZEhQbGhiM25iNW15M091akszemFVLWQyZkM2MW9taHhDM2NYLUpMR2hMYmp1bUlXNTktZHktWi0zdlRsYUpGelBKRXFUU2lqZ2tmQTdQbVQzZ1lxZ1htYzRkR1FGVHZNdk80UW56TE16Y01vY1B5SjZKaEE?oc=5",
-   "date": "Thu, 31 Dec 2026 09:47:00 GMT",
-   "vu_le": "2026-12-31T09:50:39.904101+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Europe ouvre en baisse, pénalisée par le pétrole - Investir Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRE9MdjZkdEkwa0VtQ2pJQWNHVGt6S1lxNWtFaFFLUmhnRFhFWkxpdUpsbFByUEZwVjR3RHdaT1NxUEZaOV8zcUhiVmJKYjlqUVBFM1FuREt6eHM3LVhlZFhBRjR3QWZlUTlBcDQ5SzRaYnRNSXVjYUdRMTRxRDlOczF4OTkyQWJtMEFzejBLUHJia2ptd3dSUVkyNmpYU3c0czcxamVhRUdwNkg0Y2JoUENTd2EySWRtWkY0dXlR?oc=5",
-   "date": "Thu, 31 Dec 2026 08:16:35 GMT",
-   "vu_le": "2026-12-31T09:50:39.904101+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
