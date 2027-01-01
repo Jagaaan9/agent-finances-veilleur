@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T10:20:52.271001+00:00",
+ "mis_a_jour": "2027-01-01T10:30:35.515600+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47019.24,
+   "prix": 46952.04,
    "devise": "EUR",
-   "jour_pct": 0.36,
-   "mois_pct": -14.42,
-   "volume": 33.53726805,
+   "jour_pct": 0.21,
+   "mois_pct": -14.54,
+   "volume": 34.06321431,
    "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.12,
+   "sigma": 0.07,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -2690,20 +2690,6 @@
     "secteur": "Utilities"
    },
    {
-    "symbole": "NSE:HIRECT",
-    "nom": "Hirect Limited",
-    "prix": 660.1,
-    "devise": "INR",
-    "jour_pct": 19.99,
-    "mois_pct": -25.42,
-    "volume": 5490857,
-    "volume_relatif": 57.92,
-    "capitalisation": 19507553353,
-    "per": 67.8,
-    "bourse": "NSE",
-    "secteur": "Producer Manufacturing"
-   },
-   {
     "symbole": "NSE:SHYAMCENT",
     "nom": "Shyam Century Ferrous Ltd.",
     "prix": 5.35,
@@ -2760,26 +2746,40 @@
     "secteur": "Process Industries"
    },
    {
+    "symbole": "NSE:HIRECT",
+    "nom": "Hirect Limited",
+    "prix": 656.65,
+    "devise": "INR",
+    "jour_pct": 19.36,
+    "mois_pct": -25.81,
+    "volume": 5490857,
+    "volume_relatif": 57.92,
+    "capitalisation": 19507553353,
+    "per": 67.5,
+    "bourse": "NSE",
+    "secteur": "Producer Manufacturing"
+   },
+   {
     "symbole": "BSE:HIRECT",
     "nom": "Hirect Limited",
-    "prix": 659,
+    "prix": 655.45,
     "devise": "INR",
-    "jour_pct": 19.79,
-    "mois_pct": -26.75,
+    "jour_pct": 19.14,
+    "mois_pct": -27.15,
     "volume": 165667,
     "volume_relatif": 30.56,
     "capitalisation": 19507553353,
-    "per": 67.7,
+    "per": 67.4,
     "bourse": "BSE",
     "secteur": "Producer Manufacturing"
    },
    {
     "symbole": "NSE:RBS",
     "nom": "Ramdevbaba Solvent Limited",
-    "prix": 67,
+    "prix": 67.2,
     "devise": "INR",
-    "jour_pct": 17.54,
-    "mois_pct": -15.19,
+    "jour_pct": 17.89,
+    "mois_pct": -14.94,
     "volume": 145600,
     "volume_relatif": 4.16,
     "capitalisation": 1367940150,
@@ -2788,18 +2788,18 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "NSE:DHARAN",
-    "nom": "Dharan Infra-EPC Ltd",
-    "prix": 0.07,
+    "symbole": "BSE:UJINPHARMA",
+    "nom": "Ujin Pharma Limited",
+    "prix": 221.55,
     "devise": "INR",
-    "jour_pct": 16.67,
-    "mois_pct": -46.15,
-    "volume": 16375056,
-    "volume_relatif": 0.35,
-    "capitalisation": 993464065,
+    "jour_pct": 16.09,
+    "mois_pct": 34.23,
+    "volume": 2480390,
+    "volume_relatif": null,
+    "capitalisation": 14614335723,
     "per": null,
-    "bourse": "NSE",
-    "secteur": "Finance"
+    "bourse": "BSE",
+    "secteur": "Distribution Services"
    }
   ],
   "Inde : plus fortes baisses": [
@@ -2904,10 +2904,10 @@
    {
     "symbole": "BSE:MKEXIM",
     "nom": "M.K. Exim (India) Limited",
-    "prix": 34.5,
+    "prix": 34.62,
     "devise": "INR",
-    "jour_pct": -14.18,
-    "mois_pct": -31.04,
+    "jour_pct": -13.88,
+    "mois_pct": -30.8,
     "volume": 179223,
     "volume_relatif": 36.88,
     "capitalisation": 1622763422,
@@ -2918,10 +2918,10 @@
    {
     "symbole": "NSE:MKEXIM",
     "nom": "M.K. Exim (India) Limited",
-    "prix": 34.5,
+    "prix": 34.61,
     "devise": "INR",
-    "jour_pct": -14.14,
-    "mois_pct": -31.97,
+    "jour_pct": -13.86,
+    "mois_pct": -31.75,
     "volume": 320431,
     "volume_relatif": 12.56,
     "capitalisation": 1622763422,
@@ -2930,70 +2930,70 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "BSE:DNAMEDIA",
-    "nom": "Diligent Media Corp. Ltd.",
-    "prix": 1.85,
+    "symbole": "BSE:PRATIK",
+    "nom": "Pratik Panels Limited",
+    "prix": 2.85,
     "devise": "INR",
-    "jour_pct": -13.55,
-    "mois_pct": -21.28,
-    "volume": 100926,
-    "volume_relatif": 3.03,
-    "capitalisation": 251895165,
-    "per": null,
+    "jour_pct": -12.31,
+    "mois_pct": -3.72,
+    "volume": 116538,
+    "volume_relatif": 0.68,
+    "capitalisation": 207670120,
+    "per": 14.7,
     "bourse": "BSE",
-    "secteur": "Consumer Services"
+    "secteur": "Producer Manufacturing"
    }
   ],
   "Inde : volumes anormaux": [
    {
     "symbole": "BSE:AVIVA",
     "nom": "Aviva Industries Limited",
-    "prix": 79.5,
+    "prix": 79.38,
     "devise": "INR",
-    "jour_pct": 1.99,
-    "mois_pct": 8.19,
+    "jour_pct": 1.83,
+    "mois_pct": 8.03,
     "volume": 3957955,
     "volume_relatif": 7995.87,
     "capitalisation": 2533296994,
-    "per": 12.0,
+    "per": 11.9,
     "bourse": "BSE",
     "secteur": "Process Industries"
    },
    {
     "symbole": "NSE:BAJEL",
     "nom": "Bajel Projects Limited",
-    "prix": 141,
+    "prix": 140.38,
     "devise": "INR",
-    "jour_pct": 11.67,
-    "mois_pct": -6.62,
+    "jour_pct": 11.18,
+    "mois_pct": -7.03,
     "volume": 62479336,
     "volume_relatif": 352.86,
     "capitalisation": 14569020578,
-    "per": 66.4,
+    "per": 66.1,
     "bourse": "NSE",
     "secteur": "Industrial Services"
    },
    {
     "symbole": "NSE:STARCEMENT",
     "nom": "Star Cement Ltd.",
-    "prix": 162.48,
+    "prix": 160.89,
     "devise": "INR",
-    "jour_pct": 10.85,
-    "mois_pct": -4.49,
+    "jour_pct": 9.77,
+    "mois_pct": -5.42,
     "volume": 41165644,
     "volume_relatif": 289.78,
     "capitalisation": 59232641773,
-    "per": 19.4,
+    "per": 19.2,
     "bourse": "NSE",
     "secteur": "Non-Energy Minerals"
    },
    {
     "symbole": "NSE:ADROITIND",
     "nom": "Adroit Industries (India) Limited",
-    "prix": 171,
+    "prix": 172.44,
     "devise": "INR",
-    "jour_pct": 11.95,
-    "mois_pct": -1.48,
+    "jour_pct": 12.89,
+    "mois_pct": -0.65,
     "volume": 13327589,
     "volume_relatif": 92.03,
     "capitalisation": 6853435186,
@@ -3018,38 +3018,38 @@
    {
     "symbole": "NSE:HIRECT",
     "nom": "Hirect Limited",
-    "prix": 660.1,
+    "prix": 656.65,
     "devise": "INR",
-    "jour_pct": 19.99,
-    "mois_pct": -25.42,
+    "jour_pct": 19.36,
+    "mois_pct": -25.81,
     "volume": 5490857,
     "volume_relatif": 57.92,
     "capitalisation": 19507553353,
-    "per": 67.8,
+    "per": 67.5,
     "bourse": "NSE",
     "secteur": "Producer Manufacturing"
    },
    {
     "symbole": "NSE:WAAREERTL",
     "nom": "Waaree Renewable Technologies Ltd",
-    "prix": 598.3,
+    "prix": 608.55,
     "devise": "INR",
-    "jour_pct": 9.77,
-    "mois_pct": -22.36,
+    "jour_pct": 11.65,
+    "mois_pct": -21.03,
     "volume": 16483862,
     "volume_relatif": 57.41,
     "capitalisation": 56881456698,
-    "per": 13.4,
+    "per": 13.6,
     "bourse": "NSE",
     "secteur": "Utilities"
    },
    {
     "symbole": "BSE:SHAHLON",
     "nom": "Shahlon Silk Industries Ltd",
-    "prix": 24.9,
+    "prix": 24.89,
     "devise": "INR",
-    "jour_pct": 4.18,
-    "mois_pct": 3.75,
+    "jour_pct": 4.14,
+    "mois_pct": 3.71,
     "volume": 500504,
     "volume_relatif": 57.27,
     "capitalisation": 2134328571,
@@ -3060,14 +3060,14 @@
    {
     "symbole": "BSE:BAJEL",
     "nom": "Bajel Projects Limited",
-    "prix": 142,
+    "prix": 141.65,
     "devise": "INR",
-    "jour_pct": 12.79,
-    "mois_pct": -5.68,
+    "jour_pct": 12.51,
+    "mois_pct": -5.91,
     "volume": 704408,
     "volume_relatif": 56.51,
     "capitalisation": 14569020578,
-    "per": 66.9,
+    "per": 66.7,
     "bourse": "BSE",
     "secteur": "Industrial Services"
    },
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Asian Markets Rally as Buyers Return, But Nvidia Drama and US Jobs Data Loom Large - Vocal",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOV81WTJzTHpKdkJia3lPc2N2WmtsOE45MjU1TlZjUFVPZUhSMC02ekRIVldZU1dIYmk2SDFsa0x1X3gtSEJ4ZXFCa2poREtoVE9VdFltTTNMYVFxejdTQlE4cnRlNXlsOFNjN3RJS0FkRE50Wk5lNENMWWE5MnRNU0lVclNhWTRMVkRnNlQ0d0NTUkpSeHpIdDFQNTJFd29JbXdYN0Yyaw?oc=5",
+   "date": "Fri, 01 Jan 2027 08:46:18 GMT",
+   "vu_le": "2027-01-01T10:30:35.515600+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "NVDA: Nvidia Sheds $2.5 Trillion in Market Value from Its Peak. Can the AI Giant Rebuild? - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTXpCMUlDc0NWdGlqZ0FTcElQM0hIWExRLTV2Vm5INWEwZm9PczNFMXhGLXZGUU1LLUJzR2t3alRGY0J6c1FLV21BUmQtUTY1TElNQWQ4T0hFYTBQal80enJWY1VlTVpsUDRVRm4xeWtVR2ctMnVaSlhxT0pPNk0wdHNzb1N3TGxWNU1xUmstRVJULUkzRDVMaUx2M3ktV1VnUVZiRGtja0RxMWtlNlBGelZLSFl3WnpnQno4bzVmTUM4RjMyNWYxWXZ0Mmw2Z0hUYjZoVmxYMVRiY2VncDZqNw?oc=5",
+   "date": "Fri, 01 Jan 2027 09:48:17 GMT",
+   "vu_le": "2027-01-01T10:30:35.515600+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Geopolitics, AI trades weigh on stocks, bonds, commodities - The Times of India",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWUs1dm5rZHI2SnZNSUZiTk9lWlVjMUE2VE50OEF1UVREejVNWTlBMWNma0JiUFcwM1cwOFJxc2Jaaml5RW1iTDhycEFoRG4wcnQ5R3VFYlRrcFZWal9JVG5oMkxDRFFOZk5taGxEWVY3QXI4VndiclUwMk91TjJOR0d0LVJVN1NYREVHZEJmWkY5MDYwNVhPOWx5ZkRuSGdRTmVmVWZQWm14VDBpMEJHaXZubWdVQ2RQekl2aU9VRXBPVmZqMTlGczA0NVZmbHRDNURsWXB4TGLSAd4BQVVfeXFMT0NQS21XaFdsbjgxdUVDc25sRnZNTUIwY0FWa0o2TEJ2ekltOWhiaXI5RkxSQjZlREhjMFVFeFlkNnFKRUU3VnhoOW4tVWlEbEpkLV9tZFhRcGtib1ZZNURFR1lSZzNQdGI0c2R3bl9RcWV2R3B4Q3M4M1RXRFlxVTNnNTc1TWo4WTZySXpVYmpNZjhfTW1KYU1zTzdkMGg1bzJFQ0RUZ0tsMEpBdGhzeUhqSjBQZTdXdnRQVUpleHlwNjhPZmxjSFZlVGVtUFNEUDY5M2tvaktfeUVSTmVB?oc=5",
+   "date": "Fri, 01 Jan 2027 10:16:00 GMT",
+   "vu_le": "2027-01-01T10:30:35.515600+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Le dollar reste stable après la publication du compte rendu de la Fed - agefi.com",
@@ -6437,34 +6458,9 @@
    "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUJKTk9wczBDM2c2Q1hZWlF3VDBiOElaOVR0NEVwUGlkaGcyWVVpQzR2ZFVSUnVzeHJlMk5xNzFFUzdYTDcwTElFRENXNkVDa3RlT3M0aldZNGR6bGtkRHBnNjd0V05pWEt2YU9iMG1nYUFzV2RPR3VlRkIyNExEVHU5elVTZmR3cEZmdHY2NFZIcmdlQWFoWFV6YVlYazAwTUVIeE8tXzhGUGF2RTlTbWwwT2xjRzBrQWpJYWQzczJsNHAyUGo3RXFqLTZFeFNybDZsWUZlYXRzOXBLa0tWaVNZRWREZw?oc=5",
    "date": "Thu, 31 Dec 2026 16:05:45 GMT",
    "vu_le": "2026-12-31T16:20:50.024913+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 31, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSFZnckVQN19zeFUzcF85NjNqR1VmUHl6RWs2RE1xZUlFd2JqZ25sNkh3OUFaeGNUMnpPZTg1YTR0NEpmaDNZWTBXdEp2MTRoWFl2emtGUHVuTnQ1Q25jcnZjZzh2dDE0ZEFYelRlRVNXZmpvVkhfNXZxQkZnYkFncVphVV96cDZ6M0FzWDdRdXdJVUZLXzlPQ05faUFObXd2S3dLVHRHU2FDaXRQU1lR?oc=5",
-   "date": "Thu, 31 Dec 2026 16:03:13 GMT",
-   "vu_le": "2026-12-31T16:20:50.024913+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV08zOElVVE5DMXhkVWMwd0F6THZTTGt1SGtCeTZlWG9xTXEtbGxwMzJYenpmRVZaX0ZyMGdYRHdaeFpBMVEyeUIzV0FQTFZHbG9mUkJobmpLeVVMVVhrSzBDbXFIRzEyaW5kb3NQbHJGaDg3ZzhiOE13eHdUSUtCTlFQckQzQV92RTdZZzRkQWJHdGFOY0tYRDZrck1OM3BpczROdkpYR015aE1zUDRzN2tDeHBBNVFaYWQtR25FVHVzSzZ0?oc=5",
-   "date": "Thu, 31 Dec 2026 16:02:11 GMT",
-   "vu_le": "2026-12-31T16:20:50.024913+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock is off to the best start of any giant US IPO since 1999 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUJsWmNTbENnUDQ0cjFIamxlM0ZydG1BbXNkR1pIRk5ObDBXNFY4Z3FXZG8zMDFJeXpUU0hQSmFIcHlXVUwzc2QtZndxVU1RV3NSR29DcVNuYzNjcklVaG9Gc1hxSGsxd0N5N3lXa3R4SkVyb3JFQzRQWERPWlN5d3lIaVZNUzNMSU1hUUQwWTZRQ1N5N0hVazNOaGVLdk1yYzIwaVpOV3BUZkdmWWdCNmR2SE9qcTV4SHA0TXFyMjB6YlV1eEFB?oc=5",
-   "date": "Thu, 31 Dec 2026 15:54:08 GMT",
-   "vu_le": "2026-12-31T16:10:52.419938+00:00"
   }
  ],
- "erreurs": [
-  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
