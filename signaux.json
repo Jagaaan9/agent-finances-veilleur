@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T05:20:34.960240+00:00",
+ "mis_a_jour": "2027-01-01T05:30:38.025501+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -160,7 +160,7 @@
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.53,
+   "sigma": 0.65,
    "rarete_1_jour_sur": 2
   },
   {
@@ -176,7 +176,7 @@
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 1.11,
+   "sigma": 1.02,
    "rarete_1_jour_sur": 4
   },
   {
@@ -192,8 +192,8 @@
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 2.88,
-   "rarete_1_jour_sur": 86
+   "sigma": 2.07,
+   "rarete_1_jour_sur": 23
   },
   {
    "nom": "Euro vs. US Dollar",
@@ -214,11 +214,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46658.81,
+   "prix": 46652.85,
    "devise": "EUR",
-   "jour_pct": -0.41,
-   "mois_pct": -15.07,
-   "volume": 14.26665353,
+   "jour_pct": -0.42,
+   "mois_pct": -15.08,
+   "volume": 14.3947974,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 461197314.39167994,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2668,7 +2668,7 @@
     "devise": "INR",
     "jour_pct": 20.0,
     "mois_pct": 5.49,
-    "volume": 130562,
+    "volume": 130574,
     "volume_relatif": 13.65,
     "capitalisation": 16661386909,
     "per": 985.5,
@@ -2682,8 +2682,8 @@
     "devise": "INR",
     "jour_pct": 19.96,
     "mois_pct": 13.83,
-    "volume": 196009,
-    "volume_relatif": 3.05,
+    "volume": 216009,
+    "volume_relatif": 3.36,
     "capitalisation": 948413216,
     "per": null,
     "bourse": "NSE",
@@ -2696,8 +2696,8 @@
     "devise": "INR",
     "jour_pct": 19.91,
     "mois_pct": 13.63,
-    "volume": 112521,
-    "volume_relatif": 12.29,
+    "volume": 121469,
+    "volume_relatif": 13.27,
     "capitalisation": 948413216,
     "per": null,
     "bourse": "BSE",
@@ -2710,7 +2710,7 @@
     "devise": "INR",
     "jour_pct": 16.67,
     "mois_pct": -46.15,
-    "volume": 4686066,
+    "volume": 4867809,
     "volume_relatif": 0.1,
     "capitalisation": 993464065,
     "per": null,
@@ -2718,87 +2718,87 @@
     "secteur": "Finance"
    },
    {
-    "symbole": "BSE:CUPID",
+    "symbole": "NSE:CUPID",
     "nom": "Cupid Limited",
-    "prix": 230.4,
+    "prix": 231,
     "devise": "INR",
-    "jour_pct": 15.0,
-    "mois_pct": -46.86,
-    "volume": 14498791,
-    "volume_relatif": 5.85,
+    "jour_pct": 16.58,
+    "mois_pct": -46.74,
+    "volume": 101513773,
+    "volume_relatif": 4.52,
     "capitalisation": 396674926147,
-    "per": 186.6,
-    "bourse": "BSE",
+    "per": 187.1,
+    "bourse": "NSE",
     "secteur": "Consumer Non-Durables"
    },
    {
-    "symbole": "NSE:CUPID",
+    "symbole": "BSE:CUPID",
     "nom": "Cupid Limited",
-    "prix": 227.86,
+    "prix": 230.65,
     "devise": "INR",
-    "jour_pct": 14.99,
-    "mois_pct": -47.46,
-    "volume": 97690398,
-    "volume_relatif": 4.35,
+    "jour_pct": 15.12,
+    "mois_pct": -46.8,
+    "volume": 15772648,
+    "volume_relatif": 6.37,
     "capitalisation": 396674926147,
-    "per": 184.6,
-    "bourse": "NSE",
+    "per": 186.8,
+    "bourse": "BSE",
     "secteur": "Consumer Non-Durables"
    },
    {
     "symbole": "NSE:HIRECT",
     "nom": "Hirect Limited",
-    "prix": 628,
+    "prix": 629.9,
     "devise": "INR",
-    "jour_pct": 14.15,
-    "mois_pct": -29.05,
-    "volume": 1828371,
-    "volume_relatif": 19.29,
+    "jour_pct": 14.5,
+    "mois_pct": -28.83,
+    "volume": 2521667,
+    "volume_relatif": 26.6,
     "capitalisation": 19750443943,
-    "per": 64.5,
+    "per": 64.7,
     "bourse": "NSE",
     "secteur": "Producer Manufacturing"
    },
    {
+    "symbole": "NSE:WAAREERTL",
+    "nom": "Waaree Renewable Technologies Ltd",
+    "prix": 616.6,
+    "devise": "INR",
+    "jour_pct": 13.13,
+    "mois_pct": -19.98,
+    "volume": 3710970,
+    "volume_relatif": 12.92,
+    "capitalisation": 59010788945,
+    "per": 13.8,
+    "bourse": "NSE",
+    "secteur": "Utilities"
+   },
+   {
     "symbole": "BSE:BAJEL",
     "nom": "Bajel Projects Limited",
-    "prix": 143,
+    "prix": 141.8,
     "devise": "INR",
-    "jour_pct": 13.58,
-    "mois_pct": -5.01,
-    "volume": 378341,
-    "volume_relatif": 30.35,
+    "jour_pct": 12.63,
+    "mois_pct": -5.81,
+    "volume": 393223,
+    "volume_relatif": 31.55,
     "capitalisation": 14204505594,
-    "per": 67.3,
+    "per": 66.8,
     "bourse": "BSE",
     "secteur": "Industrial Services"
    },
    {
-    "symbole": "NSE:BAJEL",
-    "nom": "Bajel Projects Limited",
-    "prix": 143.15,
-    "devise": "INR",
-    "jour_pct": 13.38,
-    "mois_pct": -5.2,
-    "volume": 22375247,
-    "volume_relatif": 126.37,
-    "capitalisation": 14204505594,
-    "per": 67.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
-    "symbole": "NSE:WAAREERTL",
+    "symbole": "BSE:WAAREERTL",
     "nom": "Waaree Renewable Technologies Ltd",
-    "prix": 616.4,
+    "prix": 612.95,
     "devise": "INR",
-    "jour_pct": 13.09,
-    "mois_pct": -20.01,
-    "volume": 2842309,
-    "volume_relatif": 9.9,
+    "jour_pct": 12.48,
+    "mois_pct": -20.5,
+    "volume": 198469,
+    "volume_relatif": 5.34,
     "capitalisation": 59010788945,
-    "per": 13.8,
-    "bourse": "NSE",
+    "per": 13.7,
+    "bourse": "BSE",
     "secteur": "Utilities"
    }
   ],
@@ -2810,8 +2810,8 @@
     "devise": "INR",
     "jour_pct": -20,
     "mois_pct": -33.9,
-    "volume": 122000,
-    "volume_relatif": 2.45,
+    "volume": 122500,
+    "volume_relatif": 2.46,
     "capitalisation": 11361452090,
     "per": 35.8,
     "bourse": "NSE",
@@ -2824,8 +2824,8 @@
     "devise": "INR",
     "jour_pct": -20.0,
     "mois_pct": -31.32,
-    "volume": 1372802,
-    "volume_relatif": 0.81,
+    "volume": 1863146,
+    "volume_relatif": 1.1,
     "capitalisation": 29889827133,
     "per": null,
     "bourse": "NSE",
@@ -2838,7 +2838,7 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -33.03,
-    "volume": 1121234,
+    "volume": 1121474,
     "volume_relatif": 0.82,
     "capitalisation": 31052349623,
     "per": 57.0,
@@ -2852,12 +2852,26 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -34.87,
-    "volume": 11967211,
-    "volume_relatif": 0.63,
+    "volume": 11987033,
+    "volume_relatif": 0.64,
     "capitalisation": 31052349623,
     "per": 55.5,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "BSE:AONESTEELS",
+    "nom": "A-One Steels India Limited",
+    "prix": 323.35,
+    "devise": "INR",
+    "jour_pct": -19.99,
+    "mois_pct": -31.2,
+    "volume": 114383,
+    "volume_relatif": 1.45,
+    "capitalisation": 29889827133,
+    "per": null,
+    "bourse": "BSE",
+    "secteur": "Non-Energy Minerals"
    },
    {
     "symbole": "NSE:TECHNOCRAF",
@@ -2866,8 +2880,8 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -34.97,
-    "volume": 953687,
-    "volume_relatif": 0.63,
+    "volume": 968676,
+    "volume_relatif": 0.64,
     "capitalisation": 15715738628,
     "per": null,
     "bourse": "NSE",
@@ -2894,8 +2908,8 @@
     "devise": "INR",
     "jour_pct": -10.0,
     "mois_pct": -48.58,
-    "volume": 1859594,
-    "volume_relatif": 0.14,
+    "volume": 1951114,
+    "volume_relatif": 0.15,
     "capitalisation": 57617519142,
     "per": 25.4,
     "bourse": "NSE",
@@ -2908,7 +2922,7 @@
     "devise": "INR",
     "jour_pct": -10.0,
     "mois_pct": -48.5,
-    "volume": 454975,
+    "volume": 466183,
     "volume_relatif": 0.28,
     "capitalisation": 57617519142,
     "per": 25.4,
@@ -2922,40 +2936,26 @@
     "devise": "INR",
     "jour_pct": -10.0,
     "mois_pct": -38.48,
-    "volume": 1144175,
-    "volume_relatif": 0.15,
+    "volume": 1223676,
+    "volume_relatif": 0.16,
     "capitalisation": 11581059856,
     "per": 7.6,
     "bourse": "NSE",
     "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NSE:BLSPOLY",
-    "nom": "BLS Polymers Limited",
-    "prix": 202.37,
-    "devise": "INR",
-    "jour_pct": -10.0,
-    "mois_pct": -26.4,
-    "volume": 1341180,
-    "volume_relatif": 0.39,
-    "capitalisation": 13733848436,
-    "per": null,
-    "bourse": "NSE",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "Inde : volumes anormaux": [
    {
     "symbole": "NSE:BAJEL",
     "nom": "Bajel Projects Limited",
-    "prix": 143.15,
+    "prix": 141.67,
     "devise": "INR",
-    "jour_pct": 13.38,
-    "mois_pct": -5.2,
-    "volume": 22375247,
-    "volume_relatif": 126.37,
+    "jour_pct": 12.2,
+    "mois_pct": -6.18,
+    "volume": 24787758,
+    "volume_relatif": 139.99,
     "capitalisation": 14204505594,
-    "per": 67.4,
+    "per": 66.7,
     "bourse": "NSE",
     "secteur": "Industrial Services"
    },
@@ -2976,58 +2976,44 @@
    {
     "symbole": "BSE:BAJEL",
     "nom": "Bajel Projects Limited",
-    "prix": 143,
+    "prix": 141.8,
     "devise": "INR",
-    "jour_pct": 13.58,
-    "mois_pct": -5.01,
-    "volume": 378341,
-    "volume_relatif": 30.35,
+    "jour_pct": 12.63,
+    "mois_pct": -5.81,
+    "volume": 393223,
+    "volume_relatif": 31.55,
     "capitalisation": 14204505594,
-    "per": 67.3,
+    "per": 66.8,
     "bourse": "BSE",
     "secteur": "Industrial Services"
-   },
-   {
-    "symbole": "NSE:ZYDUSWELL",
-    "nom": "Zydus Wellness Limited",
-    "prix": 440,
-    "devise": "INR",
-    "jour_pct": 4.09,
-    "mois_pct": -2.65,
-    "volume": 4200778,
-    "volume_relatif": 24.9,
-    "capitalisation": 131941248482,
-    "per": 56.9,
-    "bourse": "NSE",
-    "secteur": "Consumer Non-Durables"
    },
    {
     "symbole": "NSE:HIRECT",
     "nom": "Hirect Limited",
-    "prix": 628,
+    "prix": 629.9,
     "devise": "INR",
-    "jour_pct": 14.15,
-    "mois_pct": -29.05,
-    "volume": 1828371,
-    "volume_relatif": 19.29,
+    "jour_pct": 14.5,
+    "mois_pct": -28.83,
+    "volume": 2521667,
+    "volume_relatif": 26.6,
     "capitalisation": 19750443943,
-    "per": 64.5,
+    "per": 64.7,
     "bourse": "NSE",
     "secteur": "Producer Manufacturing"
    },
    {
-    "symbole": "BSE:ONEINDIG",
-    "nom": "Oneindig Technologies Limited",
-    "prix": 121,
+    "symbole": "NSE:ZYDUSWELL",
+    "nom": "Zydus Wellness Limited",
+    "prix": 439.7,
     "devise": "INR",
-    "jour_pct": -2.42,
-    "mois_pct": 3.29,
-    "volume": 112800,
-    "volume_relatif": 17.74,
-    "capitalisation": 1354595840,
-    "per": 12.0,
-    "bourse": "BSE",
-    "secteur": "Industrial Services"
+    "jour_pct": 4.02,
+    "mois_pct": -2.72,
+    "volume": 4275059,
+    "volume_relatif": 25.34,
+    "capitalisation": 131941248482,
+    "per": 56.8,
+    "bourse": "NSE",
+    "secteur": "Consumer Non-Durables"
    },
    {
     "symbole": "BSE:ADCOUNTY",
@@ -3050,26 +3036,12 @@
     "devise": "INR",
     "jour_pct": 20.0,
     "mois_pct": 5.49,
-    "volume": 130562,
+    "volume": 130574,
     "volume_relatif": 13.65,
     "capitalisation": 16661386909,
     "per": 985.5,
     "bourse": "NSE",
     "secteur": "Utilities"
-   },
-   {
-    "symbole": "BSE:AVONMORE",
-    "nom": "Avonmore Capital & Management Services Limited",
-    "prix": 6.6,
-    "devise": "INR",
-    "jour_pct": -3.37,
-    "mois_pct": -38.95,
-    "volume": 468417,
-    "volume_relatif": 12.76,
-    "capitalisation": 2243368736,
-    "per": 10.3,
-    "bourse": "BSE",
-    "secteur": "Finance"
    },
    {
     "symbole": "BSE:SHYAMCENT",
@@ -3078,12 +3050,40 @@
     "devise": "INR",
     "jour_pct": 19.91,
     "mois_pct": 13.63,
-    "volume": 112521,
-    "volume_relatif": 12.29,
+    "volume": 121469,
+    "volume_relatif": 13.27,
     "capitalisation": 948413216,
     "per": null,
     "bourse": "BSE",
     "secteur": "Non-Energy Minerals"
+   },
+   {
+    "symbole": "NSE:WAAREERTL",
+    "nom": "Waaree Renewable Technologies Ltd",
+    "prix": 616.6,
+    "devise": "INR",
+    "jour_pct": 13.13,
+    "mois_pct": -19.98,
+    "volume": 3710970,
+    "volume_relatif": 12.92,
+    "capitalisation": 59010788945,
+    "per": 13.8,
+    "bourse": "NSE",
+    "secteur": "Utilities"
+   },
+   {
+    "symbole": "BSE:AVONMORE",
+    "nom": "Avonmore Capital & Management Services Limited",
+    "prix": 6.66,
+    "devise": "INR",
+    "jour_pct": -2.49,
+    "mois_pct": -38.39,
+    "volume": 468668,
+    "volume_relatif": 12.77,
+    "capitalisation": 2243368736,
+    "per": 10.4,
+    "bourse": "BSE",
+    "secteur": "Finance"
    }
   ],
   "États-Unis : meilleures performances sur 1 mois": [
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Ondas (ONDS), Why Is Its Latest Update Drawing Fresh Attention? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMEtjVjYwZFJSaGRUUUtJSkszNFM4cEEwWi13empPbERZNVFDcFZiQUQwWnJuT19Hc3I5dU9saV9QWl9WcXdtLWV0VlJqdWJic1hibFFEYUh1NTVOMW9JTnp3R2hIbWVEeVBWd1JBZFpfZU1hMklyd3J3QkJFT0ZlX2NfTjhrSGYtY0dzWmZPUHFORkFqMXpHNzRyOEdSdS1sX3lmdk5haU9hbklFRUlGeEdlZG1qTDN4d3ZDMnNR0gHDAUFVX3lxTE9YenBiNzdnRFNmNVlTa1lLZGllenc0a2hyTXM1OUtVTFFVMFdZYWdDajJkeDlwZXdCcGtLcnVfYm94N1BJMVBEbkhMQjNLWUMteDdWN2d2UlY1U21wMlowRGp2YkZYYU9JWHlZQWpkN3ZDRHBia0MydTJXeUhaQlo2cFlKXzBZQUlkNmkzQVRFS0VGVlNZTFJKbVhBdXUweTZlMlFTcEhuUVU5aU0xczR5RVFjV1hodnRNeHVNR081eEd2Zw?oc=5",
+   "date": "Fri, 01 Jan 2027 05:11:45 GMT",
+   "vu_le": "2027-01-01T05:30:38.025501+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Best Stocks to Buy for the New Congress - Kiplinger",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR0JCQ0ZFaDMtc0NNMjBoZHREcnRDTWVqOXhSMjlDeXBwSEJJcWZuSmRfOG1FNFdOOUhRSEZxUFJ1MDlrY1c0SEJlRWd3Sk56VGZzT2ZUNTZaWHBqMVF3Zk9fZEktSlp1TGlKTThRQnpUTk9zVE5ZWXlRYkphSDRvWDNyMFM2RUk3NlE?oc=5",
+   "date": "Thu, 31 Dec 2026 17:41:37 GMT",
+   "vu_le": "2027-01-01T05:30:38.025501+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Could AI Crack Bitcoin's Oldest Mystery in 2027? Franklin Crypto Says Yes - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3ZzTXEzQUlZRzdxczFTQUQ3QVA4MFQ2enVSb1dyRUJPY1kxRUNWOGcyeHhMWHd6S3U2ZV9OQ1hxaUhtZmNnOUVLSEZ5Q2JTYTN4UXd4MHY3R2ZoRUxGSUZoeVpidzEzUE1Zck94S2J4Rk9EQ0NXT3BpekFHWUNRdGI0YkJnY1dTcFl1ZXhWXzkwTF81NWZ6ZWotbw?oc=5",
+   "date": "Fri, 01 Jan 2027 04:47:00 GMT",
+   "vu_le": "2027-01-01T05:30:38.025501+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Memory Wins Despite Stock Halving, Nvidia Falls and Apple Smiles - 조선일보",
@@ -6437,27 +6458,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMmM3aHpKSEtNSnVTaEFMLUFXWUY4cVM4c2FZYVhELUtmOHV6Wjg1U0pxQWtyNHNEZzRyNWV4SlBoWm5zRndDSGFjenZPY2RQcGljR29YeUdSTTZ2WkFiYUp5cUIzckxkYnFXVC1YRk14eVlsMEZJUFdmdmVVcnVXWmY0eTQwQlJycEMzbE5nN2g0M2daelZHV1VDVnBqUUVnQU10MGpfVkwwTnFBbDlWNlZBcXE4LVJvWkM3cE9xb1RwMkZLQ05CeVlB?oc=5",
    "date": "Thu, 31 Dec 2026 06:59:41 GMT",
    "vu_le": "2026-12-31T12:20:38.438417+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZHVqQzdLNnN4ZWJHWE9rUUJ1Y3U1SDY2Sy1SRDEwT1RMbVBRdTFTWTZ3eFRNeDJKTlZ3M3RDNHp4QXl0aVEtZ2xPeDhfa2doNWhZT3BOdEc1djdkd3FZSHJ3TFJPYk1DeVRfeVg2OWs1ZXp4YWMzZ25QajFRaFU1OTdsLUhGVGRJRG5SRDl5bDdfSTkyRS1aS2pDLUJjbmdzdlFNYUdHbjVPakNldk5lYnhOeTZIWm9ldzJ0a3BqOU5vVm1jcU9kcWJBXzdaRGMxS1Mzd21LRERkNTA?oc=5",
-   "date": "Thu, 31 Dec 2026 10:23:04 GMT",
-   "vu_le": "2026-12-31T12:20:38.438417+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite - WKZO",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkJpcHZMOThFVDZrVXI0X2NZbnhoVHM1bnUyc016YV9iYXJnTUhRUjZCV2ZzU3F0aU9tOTJkOXJKLVptbWlKNDVVZlFqRnFrc25CYkpzNy1kTXpfTE9zc05NQUI2MXlsQUluLU14dV9RZG44M3c5WlplYlpoOW40Q0ljZzZhVGI1aEoxMGJ6cUpOeFE5UWlJU2xNS0ZSLTBmdzFtR004Q0tMU2M?oc=5",
-   "date": "Thu, 31 Dec 2026 12:10:03 GMT",
-   "vu_le": "2026-12-31T12:20:38.438417+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Cardiff Oncology (NASDAQ:CRDF) Will Have To Spend Its Cash Wisely - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTlBzejJlbkZwOWJGWVdIRlJBdS1UOUFDQXBPNHI0S0lib24ta0t3WFdINkRjb0N2WElwM3VTdFpWWVdGd2hWSHNGblFJVlMwemJOelZrY2J6MTVYTHQtSkVuVFFMYWRGVFFZbnBRenZnUWlmaEdtUFBGLXp0dUdVMFUyc3oyVllqR1pSZFZJLWlQZWg5YzdQNVRPbVVKVW1SZGdhcE9ETUR4NkFGNE1zREh2R2gwYnA5UFNwOW94ZGplbENtNHlXZEY2NFhOV1ZUMXkxY3MyZUw1UmdUOFBYOUswM1k?oc=5",
-   "date": "Thu, 31 Dec 2026 10:53:21 GMT",
-   "vu_le": "2026-12-31T12:20:38.438417+00:00"
   }
  ],
  "erreurs": [],
@@ -6472,12 +6472,12 @@
    "sigma_jour_pct": 4.47,
    "vol_annuelle_pct": 70.9,
    "fourchette80_1j": [
-    137.3131,
-    152.4843
+    137.3124,
+    152.485
    ],
    "fourchette80_5j": [
-    127.9445,
-    163.6498
+    127.9476,
+    163.6458
    ],
    "proba_baisse_5pct_5j": 28.5,
    "proba_hausse_5pct_5j": 29.4,
@@ -6534,7 +6534,7 @@
   },
   "NASDAQ:IXIC": {
    "nom": "Nasdaq Composite",
-   "base": 24493.16796875,
+   "base": 24493.169921875,
    "base_date": "2026-12-31",
    "modele": "propre",
    "jours_historique": 500,
@@ -6542,12 +6542,12 @@
    "sigma_jour_pct": 1.18,
    "vol_annuelle_pct": 18.8,
    "fourchette80_1j": [
-    24145.523,
-    24845.8183
+    24145.5273,
+    24845.8179
    ],
    "fourchette80_5j": [
-    23694.9293,
-    25318.2979
+    23694.9352,
+    25318.2956
    ],
    "proba_baisse_5pct_5j": 3.1,
    "proba_hausse_5pct_5j": 3.7,
@@ -6683,70 +6683,70 @@
    "modele": "propre",
    "jours_historique": 504,
    "degres_liberte": 5.4,
-   "sigma_jour_pct": 9.49,
-   "vol_annuelle_pct": 150.7,
+   "sigma_jour_pct": 7.75,
+   "vol_annuelle_pct": 123.0,
    "fourchette80_1j": [
-    15.8501,
-    19.7435
+    16.1727,
+    19.3497
    ],
    "fourchette80_5j": [
-    14.2894,
-    21.8998
+    14.7492,
+    21.2171
    ],
-   "proba_baisse_5pct_5j": 36.9,
-   "proba_hausse_5pct_5j": 37.6,
-   "proba_baisse_10pct_5j": 25.1,
-   "proba_hausse_10pct_5j": 27.1,
-   "regime": "agité",
-   "vol_vs_mediane_an": 1.48
+   "proba_baisse_5pct_5j": 34.8,
+   "proba_hausse_5pct_5j": 35.5,
+   "proba_baisse_10pct_5j": 21.7,
+   "proba_hausse_10pct_5j": 23.8,
+   "regime": "normal",
+   "vol_vs_mediane_an": 1.21
   },
   "TVC:GOLD": {
    "nom": "Or",
-   "base": 3533.60009765625,
-   "base_date": "2026-12-30",
+   "base": 3596.699951171875,
+   "base_date": "2026-12-31",
    "modele": "propre",
    "jours_historique": 501,
-   "degres_liberte": 11.1,
-   "sigma_jour_pct": 1.31,
-   "vol_annuelle_pct": 25.1,
+   "degres_liberte": 11.3,
+   "sigma_jour_pct": 1.43,
+   "vol_annuelle_pct": 27.3,
    "fourchette80_1j": [
-    3476.8434,
-    3591.2833
+    3533.8969,
+    3660.6191
    ],
    "fourchette80_5j": [
-    3398.387,
-    3674.1929
+    3450.7627,
+    3748.8091
    ],
-   "proba_baisse_5pct_5j": 5.0,
-   "proba_hausse_5pct_5j": 5.8,
-   "proba_baisse_10pct_5j": 0.2,
-   "proba_hausse_10pct_5j": 0.3,
+   "proba_baisse_5pct_5j": 6.0,
+   "proba_hausse_5pct_5j": 6.8,
+   "proba_baisse_10pct_5j": 0.3,
+   "proba_hausse_10pct_5j": 0.5,
    "regime": "normal",
-   "vol_vs_mediane_an": 0.84
+   "vol_vs_mediane_an": 0.91
   },
   "TVC:UKOIL": {
    "nom": "Pétrole Brent",
-   "base": 87.02999877929688,
-   "base_date": "2026-12-30",
+   "base": 90.33000183105469,
+   "base_date": "2026-12-31",
    "modele": "propre",
    "jours_historique": 501,
-   "degres_liberte": 6.7,
-   "sigma_jour_pct": 1.8,
-   "vol_annuelle_pct": 34.4,
+   "degres_liberte": 6.8,
+   "sigma_jour_pct": 2.5,
+   "vol_annuelle_pct": 47.8,
    "fourchette80_1j": [
-    85.1818,
-    88.9183
+    87.6739,
+    93.0665
    ],
    "fourchette80_5j": [
-    82.3212,
-    92.0082
+    83.7245,
+    97.4566
    ],
-   "proba_baisse_5pct_5j": 11.7,
-   "proba_hausse_5pct_5j": 12.7,
-   "proba_baisse_10pct_5j": 1.6,
-   "proba_hausse_10pct_5j": 2.3,
-   "regime": "calme",
-   "vol_vs_mediane_an": 0.67
+   "proba_baisse_5pct_5j": 18.5,
+   "proba_hausse_5pct_5j": 19.6,
+   "proba_baisse_10pct_5j": 4.5,
+   "proba_hausse_10pct_5j": 6.0,
+   "regime": "normal",
+   "vol_vs_mediane_an": 0.92
   },
   "FX:EURUSD": {
    "nom": "Euro / dollar",
@@ -6822,7 +6822,7 @@
   }
  },
  "calibration": {
-  "couverture_1j_pct": 86.0,
-  "verifiees_1j": 50
+  "couverture_1j_pct": 82.7,
+  "verifiees_1j": 52
  }
 }
