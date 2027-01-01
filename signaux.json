@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T11:10:35.187113+00:00",
+ "mis_a_jour": "2027-01-01T11:20:40.237614+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47105.15,
+   "prix": 47101.74,
    "devise": "EUR",
-   "jour_pct": 0.54,
-   "mois_pct": -14.26,
-   "volume": 35.73062622,
+   "jour_pct": 0.53,
+   "mois_pct": -14.27,
+   "volume": 36.03360678,
    "volume_relatif": 0.2,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.18,
+   "sigma": 0.17,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -2605,7 +2605,7 @@
    },
    {
     "symbole": "TSE:7781",
-    "nom": "HIRAYAMA HOLDINGS Co.Ltd.",
+    "nom": "KEDiX Holdings Co.Ltd.",
     "prix": 848,
     "devise": "JPY",
     "jour_pct": 1.31,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,76 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China’s stocks lag global markets despite $150 billion rescue - Korea JoongAng Daily",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanZpUnUxdWF5YmJicTVFSi1yLUF6REtOcjV2RE15VUdTcFFBeGFhSWNTNXZJRjBfemVqUzJoNHMyYXVUaDBGRVgxMzlnNVkwZWFsWUJhSWZaa21TV2RfUnpmQk1ZMUg1NzNKOS1rWjI3ejRpY0s0anhTNFRVOFZJRmlkTEpYUU1RWVRxUDdlamkyaTc4cjZNeWtlVG5oQU4xTmtVcnJmaWpJQW82YWc?oc=5",
+   "date": "Fri, 01 Jan 2027 11:05:04 GMT",
+   "vu_le": "2027-01-01T11:20:40.237614+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Global AI boom fuels South Korea's fastest export growth in 53 years - Euronews.com",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelJfMVBZSDFCTHI2UXhVeTVsVFdSMnotMHpGWXBzNWgtNnA2SGp2MExEYWJ6ODgwMjdGN0lhN1hCdC1Bd3NTR3BxVVQ4a1BKSzFGeUpQVmVUcWhHVVBvZFZHQVJXVkxHWGRkZGZ0TUVHVF9mR0JvQjl6SHJzeE1NYkdzeUYxTHFkZGY2NjZ0NVJkVklUM0F1cXprOXRHRmlJQWI5TzlB?oc=5",
+   "date": "Fri, 01 Jan 2027 10:53:41 GMT",
+   "vu_le": "2027-01-01T11:20:40.237614+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Man United finally agree deal with Real Madrid for JJ Gabriel: 16-year-old yet to play a senior game signs three-year contract with significant sell-on clause at Spanish giants three months after walking out on Old Trafford club - b-c-e.us",
+   "lien": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQb0MyN2t3aHYtTXYyNVBMeDlCYmQ2WDNuQlpIeFIzMDdPYTctRVhJZkEzNEVJZ2ZtN1BJZUl4U2REaHZXcm5Ia3NGeXFvVWltZjJNZGNfNWJXcHNuYmVBWjVmSE5LWmxFV0RWRWtkdEI5WEZsblJSRXpXTURUcmt0WTRpdUpBd2hjV2J2VFNwQUhSNmhnZ3cxMVRldm02VmZhY0ZXeDRDT1FIRVUtd1RsbTJ0WlRoZ0FJY3hJcWRXVnlXVXZOeVlLcFJSTVRYYzBpc1k3QWg5X085bFI1a1A1LV8tdzNkTGhBQ2Z0UHBqTUZ1RzR6ZzgyM2Q3TzlIV0dUNVdfc00xaGp4T0xmT2tFLXgwcm8tcGMtb3VBSGQ4c2hHRTk0eGhubU5QYUhlNUZnX1FGU2pxOTVIUEhmUDBRYXdvTTA4UEdncWVUR1FrWGRLeU9DOWd6aXdmMWw0RWpDM0cyUmlTNk5jb0lvaVRoellyZGdzX05DRG9MS1huUXNCd0dOQVE?oc=5",
+   "date": "Thu, 31 Dec 2026 17:06:00 GMT",
+   "vu_le": "2027-01-01T11:20:40.237614+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "NDRA: ENDRA Life Sciences Inc. filed SEC Form 8-K: Entry into a... - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcUlfMW5zVWk3VThLZzdqZVZMbWE1Vi1sTkRaMElxdzlsZ29Ba203dHlha0xLU2lNVnp6S3JZTURUcVBNalpDSWJmRmVMWUh4S1BrMzEyeTB5c3VCNUdSZFZtbktxTFlEZG5oWEFMS1ZoTGtFZDNJOUpmMjRBeC1zU0NuWHZsUEhzbWhMbHdoeDBIcUVwTVJhWDFsSjY?oc=5",
+   "date": "Thu, 31 Dec 2026 21:25:15 GMT",
+   "vu_le": "2027-01-01T11:20:40.237614+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "AEMD: Aethlon to merge with North Immunology in deal pending approval - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2lvUGVRcFN2dVp3UThSMHB4RkQyWGdaN29jNE1NcHFpWExoemlUQlVKZHJDSW16ekd0LVBJdm9zbi1RS1lUbjlhcU5IUDFOWHdIclRGbldhRWlHeUNMUHVRd2JLMEc0RVROcTVpY3NObGVTMWVucE1UR1U5WVFSSExnd0RrMGpHZ1JRZGRsUU9KMTd2aG1BOEZRTQ?oc=5",
+   "date": "Thu, 31 Dec 2026 19:35:15 GMT",
+   "vu_le": "2027-01-01T11:20:40.237614+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "What Is Driving Fresh Attention Around XPeng (XPEV)? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdF9YZnYzSC1sNWxJZmRGbmNrM2JxMUZHU2ZSeTRzNWpzaExMZVB4S1liTUFpYUJ3eGpObjc1a0l6WHF2OUczclJQaXRYWnMtS29rLTFMaTV4aEZqNEVFbC1yeU01bVNMYXI5OVdFX2VFWmRuS09qSlQ4dXVTUHBGOEZVYnNMMXdWWVExa2ZiejJGclFuaDJobVdVQzV4c00tWGxpUjFwQkcyZVFVR2gweEFueDTSAboBQVVfeXFMUFdFQ09SZW1VdUJLcEhVYlNwMlZQOThaaWJPMkFRYlpkNnFOeGZ0SUdXeWJlWVlyemp0UTYwcVc5V2tmTVpvd1pYdjh1UnY5aFMwWmcyZnJxV2lpRUxzQmJ1SE11WlRxTU5CZEdQSjVBX3RGOTVTaFBKNHNwVXN4SzNYMTlkLWtrLXNqaVBXNmdvRXdwTGZnY3psbGlaQlQtWXo0RjhpMVE1eTQ1dTdEX3dCNDlZVjFvTXdn?oc=5",
+   "date": "Fri, 01 Jan 2027 11:08:30 GMT",
+   "vu_le": "2027-01-01T11:20:40.237614+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "What CME Group (CME)ʼs Single Stock Perpetuals Freeze Means For Shareholders - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUjJsR3dfUDNVS0dwSlRWSEwzMHVfd0tVMTVpS3FIODcxb2NLcVlLcm45U3JrNU9JZUN4YTFaekdETE1FeEpVcWMxb0NFNG5rYWladGtQWm0zVmRlWDd4OW81UkktOUtoWlItb2NhdGdBcjdJR005M1JwbkgzcHdIVVozOUNqTmMzR1JGenh1RkhlbGZ5M0JvVzZ3QWZQd1JienBEVFozQm0tdEtXdFBhNE92Rk1xSy1hSkJtazgwUkJ4OTdhS0ZUUjhGdjI3amQ1NG50dFVIUng?oc=5",
+   "date": "Fri, 01 Jan 2027 11:09:02 GMT",
+   "vu_le": "2027-01-01T11:20:40.237614+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Infosys (NSEI:INFY) Stock Still Looks Undervalued On Its Earnings Case - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdi04b1p1ZGhVbmYxZWMwMU80alpMRDIyejJZLWtKVXA0WUUyZzNpTXpQSUl3MkwzZlVXcjZVRWpfUDREcWI4VDl5Wk1CcnphTTVPXzNLbVFrQ1dKcVlIVWZtWjIyYVFTSzRVZUVRaFBJY2xKcTA3UThlTC1vdHNPTnVUZkFSTFRYTVlfQlpEdWxBbjM3ZXZLS3M3aUdWZi02eUZoT1ZJQWx6OVNQUTBwNUtmcnZEcUFsR3dCd2FtOTJTQ3ozTWlUdEdn0gHPAUFVX3lxTFB0dHJTU0xCNkt6Q1k3M1RMM01IMkVsQ0NSOUp3M2ZoemtMSDh4dUdmbGpMS3RBcFhlQ3Njbl9oUm8wejQ2UHdyNlQyLXpoN0s0TDBSOVhCWFlab21ZSktfRnJCVDdad1VNRmpqNG9TdjUteG5xTldEeEFGaGpnYjJqYWh3cFZtanp2Sm12THl0ZENCak9XU0dtVExZUFgySzZ2d25nZUNNVk00SldMR09VT2FvSlFkWUkySmpCVXBQcEJLYm5hRUtkRUdVSWY1Zw?oc=5",
+   "date": "Fri, 01 Jan 2027 11:09:31 GMT",
+   "vu_le": "2027-01-01T11:20:40.237614+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Jan 1, 2027 at 7am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMWdGYmMwTDl0WFFxR2RoZ2lsejEtVkxFVmVvUkpxNmttdFVudlZIM1ppdHRhZkZRSUtGZzVzWWJUM1RkbUdzamdURHcxQmJvSlZ0MGJfbWxDOWlCSEZaaDJRTDFqSlNsMXNQbzVLRU1lcl9wUkdQNUxTOTh6SGh0aGgwYlQzc3ZhTDNXejl1NFMtSF9wWS1zOFNOZEM3X3pQRTloZmdscy1SRDNw?oc=5",
+   "date": "Fri, 01 Jan 2027 11:06:31 GMT",
+   "vu_le": "2027-01-01T11:20:40.237614+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Why is Pi Network price rising today despite a falling crypto market? - Crypto News",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96Z19iN0NZeE9neHRtY0djZ3gzdkpJSVpGWV80ci1pVG9od1hfeUM2N1RJM0FfYXpRaTVQQm4wYVo3R0dJRDVwNGM0QmFRSm9TbXdmVUw5R29kYzdRS3owaHJZRE42bEF1?oc=5",
+   "date": "Fri, 01 Jan 2027 11:17:04 GMT",
+   "vu_le": "2027-01-01T11:20:40.237614+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO - 740 The FAN",
@@ -6387,82 +6457,9 @@
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWEZrcENLVFRVV19PdzNCSmtjLU1NRl9uVTZBNjltc0lyVmlKVmM1bEJCRzJRYjZmNmEtQUtYTlFFRzRLSER1dEZGTl9PQWJSYXBJaDJWZmVPWjhVRHlOc1piQTBhMTRwckkyS1g5bVpEeG51b1J2RDZxbGNVWjlmRUNaZ3hveTRxeEFLc25mU0x0cG8?oc=5",
    "date": "Thu, 31 Dec 2026 15:30:00 GMT",
    "vu_le": "2026-12-31T17:20:45.449551+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Israel’s AI Boom Has a Taiwan Problem - Middle East Forum",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00WWk5a1NsdnJkeHJPY1JrbFhEWEc4MG1mMlJFaWF2UHFuVVVMdUQ3dEtWbVVFM1lyellKX01PWXZ5dXhlMkRCRkpyTWo1ekVzaGFZbzJ2cUJEd2E4MnQ0U0JWc0Z2Q3M3bWtrd2UxSTZOck9rZzVJMFlXSQ?oc=5",
-   "date": "Thu, 31 Dec 2026 17:05:59 GMT",
-   "vu_le": "2026-12-31T17:20:45.449551+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0V6WEFuQ3Y0SkNhcUhGbHp6M20zd2Z5Q29YeUk0WGhVTlhQRzQ2UWxkXzBOZEhpVEVxNXhSRFdGSEdNTmQ2VmFaQkk1aFE5Ym54RFhfeTFGcmU5TC1FQnNORE9fSnRYSzliOTBoZnpmdEZNUFVPbnh2Sld0UjFiWGxQX1NfZm5iZkhGUVRycWFLaGNJbklTY1ZSdlhYZ3ZCbnlWdDhYMll6akk0cmFjTTdGV3hyUQ?oc=5",
-   "date": "Thu, 31 Dec 2026 16:14:13 GMT",
-   "vu_le": "2026-12-31T17:20:45.449551+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Best Defense Stocks To Watch Now - December 31st - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFRxYXJhbkFTSXBla0RSYTJpNDNNUU5wa3g1ZjdVU3JSOWpLMHFaTkJWR1JhQ3kzWkhvamFYOWRSSmpjN19HYUx4RU0xX1pxb3VuaXowV0N5NjJMTDBkdnpwN2Y5N3pEWmplS1lIOXVOZl9QOUIyTTIybTdvYU9YeXdtWWo4cVhaM2lZRlg3dXlhZ0FVbHY2Wm1mcWZvWTczUVlCcHNxUnE?oc=5",
-   "date": "Thu, 31 Dec 2026 17:15:18 GMT",
-   "vu_le": "2026-12-31T17:20:45.449551+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Falls Below Wall Street's Average Target: What's Going On? - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTG9BQmQtQWk2UTA5eWNiWC1VaXA4cXcxeFBSa3MyUFNtUzF2MEJvTGdOczlRZnZrcVRYOHhrV2ZVdFNYTVlCV2hxcDd0eXJvNFhEWGRJdzVQbWlvZTNHaEI0WE9TUDRzSjRIeHpFUGVFMXdkRzFSZGdzWkF4NElnUHdva3REdjVVRjZEdUpPMFlJcjBkWXl6bFZGYjV0dmI0Mm92UFZ1MEI1V2NuVE5QVk9DX3U3TWgwSjItN0hMUDBuWTdMaDlIWFJhQQ?oc=5",
-   "date": "Thu, 31 Dec 2026 17:02:27 GMT",
-   "vu_le": "2026-12-31T17:10:36.594010+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Top 4 Gaming Stocks to Buy in India for 2025 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fV3RWMlktSy1CYXhrNllianc3TDI4b2FMZWpzNk91OXpiRXNFQVRFMUpCUm1SUU9qQXFkYjdPakVhVkJZNmt4NFAzQXdTOHhURzVkRTlzNTBNWXBFZXVVMU9Td1h2aFd2LUt2WDhB?oc=5",
-   "date": "Thu, 31 Dec 2026 06:51:27 GMT",
-   "vu_le": "2026-12-31T17:10:36.594010+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "8 Best Drone Stocks To Buy In India For December 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GWkNrYml5YmhUSVJ2Y2pDNkFZYmg5dTJwOGxoYjczRGptT2dFeTFzQmczeFNXeXBLNm5OeWkxYjBaaHp6SERLVlg3cXhXS0dkYnJNTkV2M0cyNkxybVBrc283WlBMMlFUSmJlVWhvX2F0UVFu?oc=5",
-   "date": "Thu, 31 Dec 2026 06:51:09 GMT",
-   "vu_le": "2026-12-31T17:10:36.594010+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Top Defense Names Ace Contracts As Bases Take Shape - Investor's Business Daily",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFFkeVpzdk9XQTRjNGdXel9kSlpVN3pWUEJzTzZyVFZrbGY3Nk9tbWEwTDlvZ2R1SGdnYVZPeXJpR2dlTnJEWHI5c1plTlVHQTU5dHdfUXB6alZfT280LXRfY0N6YXZrT2lES1huVUJ0a043RVNSQjJMTTB1THFoWDhvMzNIV1RYbjZxci0wRFF4Q3kyaDZUYVlfRkNYQQ?oc=5",
-   "date": "Thu, 31 Dec 2026 14:49:00 GMT",
-   "vu_le": "2026-12-31T17:10:36.594010+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally? - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNamxIWnV2amFZck82Z0JjUVZOYkYtT0lCQm0tYnJqdWVVTEFMYUpyYlZNbTdmOUZLM0FDZ0lBSDJXSzliVllUaGhGR3RCMjZDSVFpdmRRa21SbHZTcFFROV9WM0NUY2NVV1JvR1QwMkxfUE5FRmQ0X0lsZzR4Tk9GUlI4VlY1Q29tMTk4QWlLYkctUU5PRW9UN2xjNHVrZUJNbDJnSk01UkctWWZsLUhRQ0VFdTRMaVlPSXZ4UGVpaEtsdE9FZnJRMHJpc19VelVfcS1yRzhleVBFbDJiNDEzbw?oc=5",
-   "date": "Thu, 31 Dec 2026 13:34:22 GMT",
-   "vu_le": "2026-12-31T17:10:36.594010+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Red Cat Holdings, Inc. (RCAT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXdGYwam5URkJjMi1jdm02NHpHcWc3WjdRd2ZlYmsyQmR1Njk0a3FIQm92TW4tcHU3MnhNVWRXZ1NFV0hMT0dDRmxkUFJRYmhiYWdiSzhhaEFzaHVzTnJLYUFB?oc=5",
-   "date": "Thu, 31 Dec 2026 11:32:38 GMT",
-   "vu_le": "2026-12-31T17:10:36.594010+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Can Korea's Retail Investors Get Back to Even in 2027? Wall Street's Targets Fall Short - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CN1RTWWFpeG9pZXR4bWdOMDJhdnR0RVhkSGVnQ1lPU0std3E1VGZNd05PVkU1ME04RGlRc0ViUXdVTHVsMkdULVhCY1Nqb0drMXdza0RkUDd3RENfRXR0djR1NWxSR24tLXZ4SQ?oc=5",
-   "date": "Thu, 31 Dec 2026 16:10:27 GMT",
-   "vu_le": "2026-12-31T17:00:36.624352+00:00"
   }
  ],
- "erreurs": [
-  "actu Pays émergents: HTTP Error 429: Too Many Requests",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
