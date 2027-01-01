@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T13:00:36.965068+00:00",
+ "mis_a_jour": "2027-01-01T13:10:35.369431+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46881.01,
+   "prix": 46999.99,
    "devise": "EUR",
-   "jour_pct": 0.06,
-   "mois_pct": -14.67,
-   "volume": 39.52508414,
-   "volume_relatif": 0.22,
+   "jour_pct": 0.32,
+   "mois_pct": -14.45,
+   "volume": 39.64119751,
+   "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.02,
+   "sigma": 0.11,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3658,6 +3658,41 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOck1rczFSRFcxWjM5RW82ZWZUbWZWUkUxTVQyNVJmQlVzcGRlZnFaS1YxeFR2Ymw2a2dvU0luclhJMkJfWW41a0EtQkpCcnNrYmRSdGlMMWVJUjFqMlNhUC04ZEd1RkhfVUxzU3RuanEzaGNNTVlkbXp1eWtfclZaRHIyVF9DdGQ1aXFIY2UyUnl2bWRfM1lOck80azlmVFIwMm9fSHhNRHVNb0d5b0g5djl1OA?oc=5",
+   "date": "Fri, 01 Jan 2027 12:58:00 GMT",
+   "vu_le": "2027-01-01T13:10:35.369431+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "‘I Cut Them Off,’ Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here’s What It Means for a 62-Year-Old With $150,000 in Anthropic - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ0hjMEhOSUU1TUotTzhiSzMxQXZtSGhLYkw2cXNvU0tOcmljWFlUNFRUZjdJSm83UnljclFaWnQ1alFpV0hKSkR0OFhUdnFsVGJuSVZEN09hSkp5LWFUb3BoejJpbWJUSm9rZjRpR25FaGo3WFNBSWdSTmVjWmJfaDczSkhPNDQyZjhkZVNOblo?oc=5",
+   "date": "Thu, 31 Dec 2026 14:11:46 GMT",
+   "vu_le": "2027-01-01T13:10:35.369431+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "SanDisk Was One of 2026’s Best Stocks. Our Model Sees 51% More Upside - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRVdOTE5ldW12Zm1ackR0ZFcydjZZMDNQNVpENUtNakMzMG9OZ21sdzFjSDBON2I3U2NXYzh6MGdTMFhrVXFtc3Q4dUc2QU90cEpPVGdDSnkzU0otOGxfd3Y2aVFXMy1SUzhCUEtCa3FFcnZvXzRPN1R6VERIR1NZSXJ5ajViRjJmaGdBRkxoWUh4WktjcVFfOURJT1JvbjRWRnJtOURIOXk2aVJwamRJ?oc=5",
+   "date": "Thu, 31 Dec 2026 15:03:00 GMT",
+   "vu_le": "2027-01-01T13:10:35.369431+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Tom Lee Sees Fed Moving Away From 'Max Hawkish' Mode, Fueling Stock Market Rally in 2027: 'Full Year Gain of Double Digits' - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVGl1c2VHdkJVanZDbGdnNUJuYThsSlRKVzVXR3Q5TE1DWFFkNHk4azZMRlFibjYxYlZ5ZkJUUF9QT0phSklqMlFoREU2R3JkYnl0YWFGdjltc2k0UzFaN1VNeUtNOWxRN2gyODhtX0lhQ2hsSllfLXlMRGVCWENtb09tNlJjaUw0eGhEbGxCYVRfRWVPaldQaUR2ZEVZaGtUY1ZrT1QwVUw3ZFo0aGQtel92Y3VMd3cxRWpWU21DTTFfdzhLQmxVZTRXS1BoMFQ3N3JQb3VQdmdBTTJyQUVJektFcktaUjgtRk9iLUdXUHlCMXFGRFVXUENWWlFkcElvY0Fn?oc=5",
+   "date": "Thu, 31 Dec 2026 13:34:25 GMT",
+   "vu_le": "2027-01-01T13:10:35.369431+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Jan 1, 2027 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX2JXMlZ5aUFBaWh5TnBUV0dkWXJ1cU1WSm1FRlFLZE1jdFRrTGRKbGhGdE9ENHptLW00UEgxb19VSVhZWVFxdGIycUd0dG92NlBNRHI1aFJjZ2o3YVVOaFdMc0NMTlB2VGtsZTJOdDJHOWE5VV9aS05zV1gyZC1WYUk1LXI2cHdfM01EaG12bDFHZVlHT2o2M1ktYWhOLUc2OVh6Rm1jaDZaQV9F?oc=5",
+   "date": "Fri, 01 Jan 2027 13:06:49 GMT",
+   "vu_le": "2027-01-01T13:10:35.369431+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic faces class action in San Francisco over hidden device checks - The Pioneer",
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSDlGRTVJVE1GNlNRMWpHbm03VkY1U3NyMUNYMHE0TW5xVmhUNDZ6WGozMmg3TF8zLVQ2MUtGOGh0Y0tRbmZqVXd6Wld1QlNwNHkyM3Y4RkY1U0pyaWU0SFBnSFNGQXNXUzU2eUk4RHFZMXdObUhZWTNPSjV6eEtzLS1JZVhlbXpOTk5RTllFcE4xT0tHVi1oRTdXZVJVSUEtYkx1MXp2QmFGMknSAbgBQVVfeXFMTl9Vb2JlY0lPSnVCSm9yRjd1MmljeTdyXzZqS2w5RkVVdE1wMWtjWm9MZXczaXJyQkhkLWlzcG9uMzU1VURWQTh0aWVDQkNFMVQySTJOeURfR2t1VTdZaW1mRjMxUThCUU9hOWdpbVZXUWJIcmc4cEVxZ0pGT0hWU1d3V2tUU3RyQmxYZzlYWG1zc1BQNTV4Y0xtSllZVGdpd2MyNW9fU0dkQW1ncmJsTWxHTkNFWnBWRg?oc=5",
    "date": "Fri, 01 Jan 2027 12:30:02 GMT",
@@ -6421,41 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEN5UzNPQ01xclVXMXpmUU8zdUdtZkJTRC1BMnFvSEkwWUw0Vkd6eWRrX29uYVBRNUtfeEczR21iZkRnQmFpbkJDc20xVHpaamJYc2hJYlpnX09LV3dXMEJ6OVZOYmswZm91Zkozemx1eWpBa0N0TFhtQXk4V2dxLUhPU0FzT0U1UW9ibTUtX1VDMkZSS2FyX2xsMGVpeXJHc0xmcGJLOFUycjlLcXBrWm9SM1RUcU4z?oc=5",
    "date": "Thu, 31 Dec 2026 16:00:00 GMT",
    "vu_le": "2026-12-31T20:20:51.269646+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI dreams take stage at CES exhibit but fears lurk in background - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN0k2YnhhQWxwSF9lUE1vVWxrUWlkVWJmZC02eXowU1FoM0lmME9lamtFeUdPM1RaRzBhWFFrQnFyblpBcGpwSXV0UkRHTWdVaFVfSElKYXFzSHRMN3dFbWR4STZnX3cwdnFQbzRyYXA3NVpyRGlfYnV5LThaMXIwbTdB?oc=5",
-   "date": "Thu, 31 Dec 2026 20:14:46 GMT",
-   "vu_le": "2026-12-31T20:20:51.269646+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Does Broadcom Inc. (AVGO) Have the Potential to Rally 25.93% as Wall Street Analysts Expect? - Zacks Investment Research",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS29WNklZdHc5ZTQyZ2U5bUFoZHJKaUQzMnJQZmdLNWFCcnp5UkkwZi0xMWFmTGZyVTdQYlJNRFA0QnREU1lScjQ3bHFiRmpNR1RPamZrWWtRRVN2UmJqNzdBQWtPdkVKUjdsYUphaUhwYW9SVXllM1ZWNmNJdEQwbno0dXZpN2g1WUZqMWNGaU5CejlxSG5yczhqYV9CZ3pmNVF6Ui1QQTZaWE1PUWhfRVRKSmxWeHZHa0FnQlIyU0g4Y3VrRmc?oc=5",
-   "date": "Thu, 31 Dec 2026 14:04:08 GMT",
-   "vu_le": "2026-12-31T20:10:36.463718+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 31, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQVBWUmJ3SXVhbkliYXBSd0JoUG83YzdlM05LUjVHN09Vemd4T3psT3FXVG5YdVNlSExHd3hnQXNpX2VSTThXR3FyUHNMakpWNUl3RWQ0ZjF0ODNGT01HMjV2R2M1cGVKM25taGtxUm5XaXZrRFUxUFlwelNfYTJXRmdiT1FhYkhOclJxUjQ2SWNxTUhNX1RxWkcxTVJDOFBMendzSXhRNERGMEY0ZlE?oc=5",
-   "date": "Thu, 31 Dec 2026 20:08:10 GMT",
-   "vu_le": "2026-12-31T20:10:36.463718+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 31, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZDF4cHpDN1M0Tzk3SHJGTklFSHpLMk9kWVlTZ1FEY3JMbHV6YUg3VXdOc3pmRUZ6aVc4Qk9aT2UwZ0RSdFFOR1hJLWNUVDdVQVRWU3hTcDg1R19KZGdRLTFoU201dFNrNHVwaGF1YmlDODlHNGEzNUppc1I3WjNid0hocFNvQ0VYWWVwMWt2THU5S1NDRVdoTF8zV2ZxTTY5QWJydW0tQ0RHYzhTU3c?oc=5",
-   "date": "Thu, 31 Dec 2026 20:08:10 GMT",
-   "vu_le": "2026-12-31T20:10:36.463718+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 31, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTI5RXBwa211ei1VOWRHblYteGpxSEUtSldfZGc0d0dDX3d6VHFEc0lQVkVVd2NrS0gwckl4LW55OFFTZ3cyc2NXeWFZU2wtUEZwQzZOdlUycnB3LVlCQXpKOENEOXF3Q09SWWU1YVY1eWpRby14NUxfZHdMSnFqM2tlaXVTUy1uSlhRY2RGUUlDNFU0N1ItbkhqOHhvaERWTTVmYUhLb2Q2S2pQZDhaMUhTM2I?oc=5",
-   "date": "Thu, 31 Dec 2026 20:04:08 GMT",
-   "vu_le": "2026-12-31T20:10:36.463718+00:00"
   }
  ],
  "erreurs": [],
