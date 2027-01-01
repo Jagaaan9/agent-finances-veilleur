@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T18:50:35.607798+00:00",
+ "mis_a_jour": "2027-01-01T19:00:35.122848+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46565.56,
+   "prix": 46513.17,
    "devise": "EUR",
-   "jour_pct": -0.61,
-   "mois_pct": -15.24,
-   "volume": 75.20745247,
+   "jour_pct": -0.72,
+   "mois_pct": -15.34,
+   "volume": 75.48243683,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.2,
+   "sigma": -0.24,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic's 20X Sales Valuation Makes Samsung And Hynix Look Like Bargains, Warns Dan Niles - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ0xrNGQzbVRLekFhSUpyZXBQeGFkQy1wSXozdktSMjlMVlNwYXYtZ050bGxpbHVsRGhPbmVUM3RNSEQwaGtncDFZTVZMemtMUG9hV05oMXlYOHVqbFZ4Rzc4WlIzSENOVmlRMkp3QWdDRTlFMmVDWU42eUFIaVJXbDhJZXFCRUhia0hhZVA3Q2NsZS1zSDVtU25lRXJsa0tZQXRCLUdWUHhEVU1mMjIwdXVLWVF2SnZHOXI0c3RCYUcxb3ZDWkNXdA?oc=5",
+   "date": "Fri, 01 Jan 2027 06:08:32 GMT",
+   "vu_le": "2027-01-01T19:00:35.122848+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcS04X0UwX1dSVTRQb1R4UzBHeDg3QWg1RUpNd0RxWXB2UjZoRGlCRWJ2WFZHQlhaUndId2xkTjBlNzRHZ09xNUZ4cVo4MFRhWV9kem90RVJBWUdLZEJzbWIzUHBCUy1yVnVDaldrSGZaejB5djN1ZGlRT0pSTEtjXzJYUG9ZLVFiaUs1YThONmJBeEp5ZU5rYWY1SHNuZC1kelRQTkVSMVA1UUc2bFB1SVI0TEFmWHdpX0E?oc=5",
+   "date": "Fri, 01 Jan 2027 14:37:00 GMT",
+   "vu_le": "2027-01-01T19:00:35.122848+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "South Korean Police Investigate Bithumb Over Alleged Illegal Crypto Lending - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNWZqSUpXa3pBREJ1OE1ZWGN0Vk1sRWM3Q190M1lVT2VoWFBUM3dmZUQ0Tm5TOEZUWkdkV3FkVl9DMFVoYkY4QTZjTVhaYkRST0pGSkh4dnNTNlk5ZHI5RkZxTzdaSlpzY1RUUVo5TklLZUYtVmx3dkJ2XzZQVHMtcDU1UWRJbzktdy1vM3BObk5fYVRyeHdLOWQ4eWF4TmFVeWlDemtmcw?oc=5",
+   "date": "Fri, 01 Jan 2027 18:32:00 GMT",
+   "vu_le": "2027-01-01T19:00:35.122848+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic to audit data practices, vendor ties after privacy incidents - Moneycontrol.com",
@@ -6436,27 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNRFhpN2pPTkFvczlsVU5IU2NxRnNVT1plRlRNTktyWk0zOU9UbENSR3BuaFJQQ2hHS052N24xS2lnS3kzRHdLQ1kxVWIyeGFfV1A4RjMxMDRmUVJxZHZOc1k2TUJZNEpsYWpsSVBqSjlvN0h5V2psMk16eTlIOGo4V1lZdm51V3dhZzRMY2ZjcDdXTnV4WlRyVVM5bmo3NVYwdGppRGw3akpSeDFJOWItX3V3UjV0Vi0wOUNhemQ3ZW5rN1NQUk1YVzRoaFpSMDlHTnprU0N2SEw4cmVaZEtkaUc4VFJfOHI1R1p0ZVFJRUlTVlAyaV9BdVhtVExNVVN1UUx3S2Uybw?oc=5",
    "date": "Fri, 01 Jan 2027 05:03:45 GMT",
    "vu_le": "2027-01-01T06:50:34.764892+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "How Financial Institutions and Technology Providers Create Products Using Digital Assets - The Tuscaloosa News",
-   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQOHp3UzViNk56UUFDSThBblhrQzhFdGIySEViN0kySzgzUDE5U3c3dl8zWVU4d3gxaV80YTU3YjlVUnhVQnBRMTBCcHkwTmlsM29WTTJsWG1MTk9yR0IxQ1l6cFQ2eFFJT1RBUUxCUHJsdVEwZUVERGtvRWoyRnFzM3Z4dTRXQzQ2S2xFbDdVRnRBU0FaT1lKQ0hrbldNWkg4X21HcUZuempUNml1elIzRFlOUXlVN3NVYUVVNlVtZVdUS1VGd3FoX0E1a0VWcEJkQ3ZEWS1KR01DaDBJUDM3LXVoQUp6VUt3WkpOTFBQRmh0a1FrNU01ZEZKalNHY1RHTWl3TmotY1k?oc=5",
-   "date": "Thu, 31 Dec 2026 23:40:00 GMT",
-   "vu_le": "2027-01-01T06:50:34.764892+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 en 2026 : +2,8 %, Paris à la traîne en Europe - business-times.fr",
-   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5reV8zclBYZmZBRUVaNGVzOUI3QmFieDNBckxNZ1VsTlZveXI5eVcwcVRUNnV1N0NLTlhDWHNtaXFMQXoyVnI3Zzk4MzF6UkFIa3JiMk4xZnNKTTl6dXZiOU9BZlg?oc=5",
-   "date": "Fri, 01 Jan 2027 06:34:00 GMT",
-   "vu_le": "2027-01-01T06:40:35.991854+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Dow Jones Futures Fall As Oil Prices, Yields Jump On Risk Of Fresh Iran Attacks - Investor's Business Daily",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3FYaWtuQ0FJaDJqQ19IMWpPRGE2d0QyeUhodzRST2x2QW1PMGFRQUNJX2RJZWNJVG44ZmhCbF9oRi1hSDFDUG93aU1ZVVl1T1lLTVFZWlpyZEt6MVlkMEtRbjk5MExMVTZROF9YbHRoRU5EajI5Z0FkYmMyU000eUpHcXF4WGY3UUQ1OExrN2FRNWdmWjBEeVh4b2V5ejJxWmxNemJlY1g1MjByS0JQbmZENFFQMHp4NzhEXzNHRQ?oc=5",
-   "date": "Thu, 31 Dec 2026 13:02:00 GMT",
-   "vu_le": "2027-01-01T06:30:36.631446+00:00"
   }
  ],
  "erreurs": [],
