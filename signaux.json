@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T12:10:36.951082+00:00",
+ "mis_a_jour": "2027-01-01T12:20:36.356514+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47001.08,
+   "prix": 46932.78,
    "devise": "EUR",
-   "jour_pct": 0.32,
-   "mois_pct": -14.45,
-   "volume": 36.69378197,
+   "jour_pct": 0.17,
+   "mois_pct": -14.57,
+   "volume": 36.99420241,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.11,
+   "sigma": 0.06,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Fed Rate Outlook Includes Two or Three More Hikes in 2027, but AI Could Disrupt Plans - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQnpPZHNyczFTYV9aQzdQMWd3SHdSR3ViQWlDTDNvaXYxODJka25kRDlva3hIekxSclh1cTMwS2ZZUVppNWktVjY0Um1lano2elFrTXRjdmItcEFwWWlOeTJ6ZDBobHdYY0MxZXRoNGs2MHlJODlRSmNjSnhvQ21ZSS13cXBVU19xOWlPcy1Fb0Y3OFZmMHl1b1FQakZuM0VmN3hVY3pNSHdRaEw2WmktVldnVTF2bVFNOXZ3ZmNEdnBYemxPbHZLc0NMNllvRXF2Umk0YTlMRl80N0JRN0pB?oc=5",
+   "date": "Thu, 31 Dec 2026 14:33:50 GMT",
+   "vu_le": "2027-01-01T12:20:36.356514+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China's Xi says he hopes Taiwan will promote peaceful cross-strait relations, \"reunification\" with mainland - ANI News",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRG9PUnV3U0pnekU1RzF5UGk2cXpMZFhrNW05eU9CbzVGWGtsdjQ1TW5UZ3hmUUZMZE0xZXBMTkxLNVRhd2RxZnIwdjJZRjZXd3pROUh1NjduOHkyMGVONFM0TjFOd0xCaHBmaW90QWlHZjVXeEtGby14VlEzNGtYZXlLZ3dQR3Fvd0o2SDZoMmhPNTY1ZzFXcHlhaGhkbGFESVAtSnRSMVhMdE9rdFJERERock5PX1R1OF95QjlrTGFQSGhNMDRXTXczS0VFeUNzdTNFbDVjVWl5TnRRRFhZZVFlaFVCbmVxMHJkVnh3?oc=5",
+   "date": "Thu, 31 Dec 2026 13:15:00 GMT",
+   "vu_le": "2027-01-01T12:20:36.356514+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUUVnWTVTNzYwM0xQbUNLdkxLYXBmd2wxMTRzMl9HT1NWUDJSR1dMSUNZX1NlQ1lvcFVWdlE1eHl1ZVliNW1nZlcySUd5Ukx2OTM1UlQ4cTBqeEx0MDNydm56UHVjRnZNd0k3Rng5Zk9ZLUo0TUlxdkZ6QzB1eVc1d1JrN1RVUjNnZmNlWUN3Tjg5N1JmRnpV?oc=5",
+   "date": "Fri, 01 Jan 2027 12:08:01 GMT",
+   "vu_le": "2027-01-01T12:20:36.356514+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "American Industrial Technologies To Go Public In $450 Million SPAC Merger With SIM Acquisition I - Pulse 2.0",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNWw2MkdTSVdQdkVoX2FrRFU4QU16THdCUk5oMFlEbUhHbWZDRDNPclNiVTlKaDcyNDVjUWpuTWVVOG0tNDV3Yi1PVmk3UXkwQ1ptc2RKQXR0cVVQbWV2YXAyeXVweGNVQlhvaUVKdms1R3BYaTM0VTZ3UW10TDgza0xLVXY5ZTFUcDFKWVR0ajZ2LXg3bnVYNDZQZEVBcGdyMHdJN2tCcWMyWF80TmpKdGlPZHVQUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 12:16:32 GMT",
+   "vu_le": "2027-01-01T12:20:36.356514+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "2 Textile stocks more than doubled in a year. One aims to double sales by 2028 - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcHJvTkRINUZIemxleE9WZmtCcUlscGY4UGNyVXBvMnNzeU1xMnBFc2s4ODlvZVFBN2NKRGpmblcyZWpLcmZzaFFVbkhyQ2pDWVBhNk5WMlkxMUFvOUxiQVFhZnV4dVNoaGdQTEpJeU1zT1ZfVlNEczl2ZExMUDNPREdnRnN0aUZrRE4wQlk0Ti1RMzIxVHk3Q0dRc2FwWkVtVDBXenBOR1RyYkV0aFN6ODN2Q2FnR3hSeUlMX3UzWFR1NEttY1JENFRoc0ZYajd5V1VYeTZwMmbSAd8BQVVfeXFMTnNyQ2JFTzhocndMT3BnYzBZcGswNVBReTZ1X3FBd0hhUk9zc0dnVDl4eWJUNHlzVGpscnlQNlhZVDJPVTFXNkFkb2tGdzRhMVJmOGQ1RWd3d0VPZWZjR0RHRVdhT2VMOURaUlJUTnZWaWxzZElyOGlKYjVWOGFYRU9EOUg1alFDS2QxaHZrRFpFUG1VZF83ME5DNllvX2JkQmlIMzdSQ20wTEgycFItRktNYmlpdWdZM2hnaTNMM1k2ZWpocVhXcE9Gd0tOUXdtLXNxdHpwV1B3X3ZvNUdMTQ?oc=5",
+   "date": "Thu, 31 Dec 2026 23:50:00 GMT",
+   "vu_le": "2027-01-01T12:20:36.356514+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Au troisième trimestre 2026, OpenAI a perdu 13,5 milliards, soit plus que les pertes cumulées de son concurrent Anthropic depuis sa création. L'entreprise prévoit de brûler au total 45 milliards en 2026 - Developpez.com",
@@ -6422,41 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnVncUVLUFNMZ1hpQ3NoTlFJUWlGOTFWRXFQNDdRUGhtbHlfMVM3NnpGZVVYVHFKSzlCWERFaUVQdGtSdS00Yno1MEt2R3R6aGtXUC1SWEp0cU81N3g0cTNFWjVEQkJGWm1sNklfZm1hNVROOWxPV3MtVUJGYUlfTnVuYnRZRGpiU3ptNktaVUdra3g0VnRYZ21mWC1wYkVD?oc=5",
    "date": "Thu, 31 Dec 2026 18:59:44 GMT",
    "vu_le": "2026-12-31T19:00:35.850760+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXRsUlV5cVU4WEljc0djUm5ZTnNGdFlhQXhmeDBxWHBObTRHZHhSMEpUNjZhQnpjbXZiTTRQTFJOX2wtU0lYcHpfV3N0WjUxZkpTWVo1TUF5RUswMTloZ01CVTRVek5leXhKNm1CQ0ZFWXZEX3Y5TGg5RC15RmVrOGJ4WmZRNGp6dGtTLXcxeldlOW1KYk1BdUtsYkVyR1cySnVz?oc=5",
-   "date": "Thu, 31 Dec 2026 12:45:31 GMT",
-   "vu_le": "2026-12-31T18:40:38.844209+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Celebrating 40 years of innovation in equity style: How Russell set the standard for measuring growth and value - LSEG",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQREVuMEloTHFSbEpKQXNNUldDTGtJZ0RSMG1vdlp1NGYzTkZQRndyaFBqQk5yYTJKR2g0Vm5hZGZkY0cybm9CMjBDYVZRcXhpUXJvMUo3ZGo4b2JRTVdUZ0xvTmtnekVmMkpNbGo4OFdteDlEemlsUHpxZEprSV9GLVhQYkp4V2V5ZFJVZVdkWUVJQ2lEd0hIVXVPTms?oc=5",
-   "date": "Thu, 31 Dec 2026 14:56:08 GMT",
-   "vu_le": "2026-12-31T18:40:38.844209+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Value Crushed Growth in 2026. History Says Don’t Count on an Automatic Snapback - RealMoney Pro",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2pDMGdUcmRtRV90V1dXcTVFNGVfcDFZNDZRd0syQXl5c3BFZVZDU2xheVh3M2dad01kRjM1cTYtdmlnUEt0VFlteGg2Vm8xTGJKaW1reG1JUXVTSUJYRmMwa0Jjb25NUHFxdXg3aWxHVFNJT1JBa295allYeWJEOUNNUXo0OENYdU9uOVhFYmtEVHZaNU1sc1UxUkdJWGJJR1dtYjI3bEhQUXctRjBOYndRaFMwNU5hNlM3RjRR?oc=5",
-   "date": "Thu, 31 Dec 2026 15:05:00 GMT",
-   "vu_le": "2026-12-31T18:40:38.844209+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "The Unlikely Driver of Value Stocks' Dramatic Outperformance This Year - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV3hzUW9CZEM5R0xQc0RaVmRPbkx3SDZlV0h6VmZPdmVmVGp4Sk5BVE9WaVh2QWhHamptOHAwenhSdkhiNnU5REIwdkVBVFlvdWV4ay1YRVNTRFVvUVN6X2RwN2Ntb19oZXZTa2QzWEF6YWZmcWtoZTlDMWpfbzYxdXBjMy1UNHQ2T2x1YzJHMkg5N0Nic01ueDA4clhxeGlzSzlacXh6OUNaN3RMMWM1V1o4VQ?oc=5",
-   "date": "Thu, 31 Dec 2026 13:00:49 GMT",
-   "vu_le": "2026-12-31T18:40:38.844209+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Buy These Goldman Sachs Mutual Funds for Solid Returns in 2027 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVlTQnpNVDNqSVhoY0RNNjdPcTJWSkhZa0k5YkltSF8xRGFRWGVEb2t2cDFJNnN4NDdmdEJqTkhrcFdfV0JmbTFXWmVLblRxSkktTUd6c3h0SEFGWkpFM251dEdnZGwwNDFPREZVTXA1MTc2YjNiNUtBRmstVm5EUlA2OTZJcEI0MHQtaEFRRlYxZzFpeXFrejJyRTNSZEdUbkFOS3cwdlZTcEthN1pYdGw5bGNud21NUFE?oc=5",
-   "date": "Thu, 31 Dec 2026 08:43:00 GMT",
-   "vu_le": "2026-12-31T18:40:38.844209+00:00"
   }
  ],
  "erreurs": [],
