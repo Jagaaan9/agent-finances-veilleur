@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T22:10:35.913911+00:00",
+ "mis_a_jour": "2027-01-01T22:20:36.058176+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45392.77,
+   "prix": 45474.38,
    "devise": "EUR",
-   "jour_pct": -3.11,
-   "mois_pct": -17.38,
-   "volume": 119.68371679,
-   "volume_relatif": 0.68,
+   "jour_pct": -2.94,
+   "mois_pct": -17.23,
+   "volume": 125.52002458,
+   "volume_relatif": 0.71,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -1.04,
+   "sigma": -0.98,
    "rarete_1_jour_sur": 4
   },
   {
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Wall Street ouvre en baisse sa dernière séance de l'année - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaHVlMG1QbEtlZmFwOTBWZHBwel80NHdJeEkwZ0twM0hmX3I0bnJxQkFwb1hsYUhnT1RRSU1uQzZucG5IZWpfbWVmcWhZcWVOZHRLNnc3aTJWTmhGM29SdjNJbVRsRnpvM1lsS21SRXd0OVQwM2FNcWRLOV9Dc0ZSeGF0VDJLWDhocGJ3Z2VyeDNfRUlMekFPZFAyUDE1MldPT3B4Nl9UV29jamlZdHJuMVhSdnNUcWgwX2ZTc2l6YnpBeDZNdXo4LWtUbmNtYTBZYkVZTHl5SmpHY21COURRVXpiU0EtRHdET0NRUg?oc=5",
+   "date": "Fri, 01 Jan 2027 19:45:00 GMT",
+   "vu_le": "2027-01-01T22:20:36.058176+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Prévision du prix du Bitcoin en 2027 : ce qu’attendent les analystes - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd1pJbVhTekk4RUJTTktDSHptaWRVc1pKaGFFaERqaWRER05jRVpjQW1CMmlodTl0ZGxuYVpDSHVpVzJlajAwZDJGZG03OWMxRFlRa28xSVN3QnpFblQyck9hek1YU1lGX29Ya3dCR3RScFV0ck01aGNETi1WbjBTbmNWRm1ZMDdTNkxv?oc=5",
+   "date": "Fri, 01 Jan 2027 19:00:00 GMT",
+   "vu_le": "2027-01-01T22:20:36.058176+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Actualité crypto : Trump taxe à 35 % les autos du Canada, le bitcoin reste calme - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZmhPMVFtMXlxNkMwWlVOTWJwRWtXNG9qem9LV1BRbVJtdmJpdENQR2N1cndWb3piVXA0RkJpcGYwT050dGdDSm80LTN4QnJMend3bE5DbVlPbWhQRGc0Y2s5cy1RdGZkVWd6eWpJV0pISXVWRUpjVm1rNmhzdGJoajRmTEF2dE9NQXJJ?oc=5",
+   "date": "Fri, 01 Jan 2027 01:36:49 GMT",
+   "vu_le": "2027-01-01T22:20:36.058176+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong Customs busts three drug trafficking cases at airport, seizes 18kg of cannabis - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUVvZ3dDdG5rb01uVHJfWkdUVlEyXzlXTEItR1BrakhaVW9tRUUwVkxXdG5ySGt4Y19nZnJmUG9pTThjdjRaTGVEZ3NOLUdSeFpCQjAyRFFiV21faGNIbGFzVm54QVI1YkVFR0FRZlZaTDJKNDFQajNWQl9Jam1uNUhnMlN2OXN5djl0a2tuZExPOW9MZXFiZDdmZV9oWGdP?oc=5",
+   "date": "Fri, 01 Jan 2027 14:34:00 GMT",
+   "vu_le": "2027-01-01T22:20:36.058176+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcUZDSEMwU0hhYkozQXpqTEVJbDRjR1lEY2NIS0kxZnNTdnpmUlFKODZrUmU4aEVpSy1HdXRKb1VSbVFmcnlMTHBwSHgzSVJYTG5Kb1hidTFkS2ZWeUZfQ2NYTG51ZXU5NTktanh6V3Z5MjhWdGlpRFNDdlAxZUhLZEswQXFHeXR5UndESndycjlwWXBLZUthTVA5QnVCQTJucjNqRw?oc=5",
+   "date": "Fri, 01 Jan 2027 19:00:08 GMT",
+   "vu_le": "2027-01-01T22:20:36.058176+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT2VFdl9HQ083Q2NZT3NlM1JzYi00VjRCVGRVMGJGb3lJVkFCcHJaU3hGQ1lUN1VXT3dGYUtpazNoT3puMnFSTUpSWF9HbmNTOXY1dkRVN0N2b3p1UFJHT1l0OEg3WWcxeWVHWG5oTzVoR2NvdlZPc3ZuaU9WU1NIOXJMQU1UTWF5bXpDR25aV3JwVm8?oc=5",
+   "date": "Fri, 01 Jan 2027 16:27:38 GMT",
+   "vu_le": "2027-01-01T22:20:36.058176+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRjdPUWZoVi1ObFg5bUJwaGpJdlNlOXZjUnFWTy1ZMmNpLU9KcTVTRUF4UkhrRFVzUnJ6RnZuclRlNW9Hbm54OF9KLWVYYk1yVE1sT1JDTEg2UUVJUjVUNGF0eVFYNm10VlkxbWw1QlB6RUtJd0dxWVdEbVY4Sk5JUGxoT3VoZG0zWS1qS0pRbmV6eGpQ?oc=5",
+   "date": "Thu, 31 Dec 2026 22:39:21 GMT",
+   "vu_le": "2027-01-01T22:20:36.058176+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Elon Musk’s Grok Predicts Dogecoin’s Price if Bitcoin Hits $100,000 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0RINHpWVXB3MWlxWkFodVRGSGd5Z2xScTRnWC1xUHJwYXBnMHlUbHptZ2JCQjJsbS1vQi1zdl9ucUtEQ2wyU3JnS1p0WWRPdDZ1Qll3c1ZJRTJWQjVPRWVnYXhOV3ZJNUd1X1JqOVBoQU9ZUGtqeGxFUzFEcFp5YnNabzZ2bk5za21NcHZWeGhmdlhFSGhRb1lfVkhkdw?oc=5",
+   "date": "Fri, 01 Jan 2027 22:02:08 GMT",
+   "vu_le": "2027-01-01T22:20:36.058176+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "China drafts bill to fight foreign curbs on AI firms - Taipei Times",
@@ -6401,62 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTXpCMUlDc0NWdGlqZ0FTcElQM0hIWExRLTV2Vm5INWEwZm9PczNFMXhGLXZGUU1LLUJzR2t3alRGY0J6c1FLV21BUmQtUTY1TElNQWQ4T0hFYTBQal80enJWY1VlTVpsUDRVRm4xeWtVR2ctMnVaSlhxT0pPNk0wdHNzb1N3TGxWNU1xUmstRVJULUkzRDVMaUx2M3ktV1VnUVZiRGtja0RxMWtlNlBGelZLSFl3WnpnQno4bzVmTUM4RjMyNWYxWXZ0Mmw2Z0hUYjZoVmxYMVRiY2VncDZqNw?oc=5",
    "date": "Fri, 01 Jan 2027 09:48:17 GMT",
    "vu_le": "2027-01-01T10:30:35.515600+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Geopolitics, AI trades weigh on stocks, bonds, commodities - The Times of India",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWUs1dm5rZHI2SnZNSUZiTk9lWlVjMUE2VE50OEF1UVREejVNWTlBMWNma0JiUFcwM1cwOFJxc2Jaaml5RW1iTDhycEFoRG4wcnQ5R3VFYlRrcFZWal9JVG5oMkxDRFFOZk5taGxEWVY3QXI4VndiclUwMk91TjJOR0d0LVJVN1NYREVHZEJmWkY5MDYwNVhPOWx5ZkRuSGdRTmVmVWZQWm14VDBpMEJHaXZubWdVQ2RQekl2aU9VRXBPVmZqMTlGczA0NVZmbHRDNURsWXB4TGLSAd4BQVVfeXFMT0NQS21XaFdsbjgxdUVDc25sRnZNTUIwY0FWa0o2TEJ2ekltOWhiaXI5RkxSQjZlREhjMFVFeFlkNnFKRUU3VnhoOW4tVWlEbEpkLV9tZFhRcGtib1ZZNURFR1lSZzNQdGI0c2R3bl9RcWV2R3B4Q3M4M1RXRFlxVTNnNTc1TWo4WTZySXpVYmpNZjhfTW1KYU1zTzdkMGg1bzJFQ0RUZ0tsMEpBdGhzeUhqSjBQZTdXdnRQVUpleHlwNjhPZmxjSFZlVGVtUFNEUDY5M2tvaktfeUVSTmVB?oc=5",
-   "date": "Fri, 01 Jan 2027 10:16:00 GMT",
-   "vu_le": "2027-01-01T10:30:35.515600+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar reste stable après la publication du compte rendu de la Fed - agefi.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVF9yUlU1VXMxQVUwenVSckhHLXVMdWtDOXVtejkzc3IxU1R0dzhZZkw5eEN5RlU2MmkzSXFOTFpkSU5ldHdIT2E4b1JEN1Z1QnBJX0k2andhSmh2VzdtOGlxMUpxMGRKWmxEOXhuai1pSGw1VmJ1UWhwYVlMUzBlTUhjOXpJRl9pYmloX0pXMDllV09EUW5ONXYxNFRnMDNzSjVfZ2xKMzUxQQ?oc=5",
-   "date": "Thu, 31 Dec 2026 12:31:00 GMT",
-   "vu_le": "2027-01-01T10:20:52.271001+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Wall Street set for weakest year since 2022 as AI jitters and rate hikes weigh - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVU96NzlablBKZ1VHLU12MXZnU0FLZzJCVXh2YWN2djVRazhpTm1ET0JOdTB5NG9LZ3d1cEItOTVKcXBtWFAxVHZaWnJrVWM3QnVIT3FRSHpFREJfRl9JZjBUbE95UVEwUmVHdW1fVWVPNXhYNWN5Q1BPUl9yajZfd2ZoQWNjVkJRVThHaXlBLUJmTGtiOGlta0VFWmNrRjQ?oc=5",
-   "date": "Thu, 31 Dec 2026 14:36:30 GMT",
-   "vu_le": "2027-01-01T10:20:52.271001+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin pinned below $50k as 2027 heralds more rate pain - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM1ZmNkY4RFAxUTJVbFlZUThjclREa0c4akFxNGQzZC1TX0tidjJOWjNzT2FGQ0FURVJEOVdpOFVqdl9qTE5xQ0tLLUZCUGhJQTVPZXljUWhaUjdxWUViZG9meUlCUklXcWtlQ2RvWUZVMXFzb3pqWld0TUo2ZmoyZEpUY19nWXBjRDA1cnN4bGYzOFhqbkRiai13?oc=5",
-   "date": "Fri, 01 Jan 2027 09:22:26 GMT",
-   "vu_le": "2027-01-01T10:20:52.271001+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Drops 5% as SpaceX-Grok Controversy Raises New AI Risks - Coinpaper",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMHJlN3VRY0RtZUx2N21IcmNMOTVsdUx1ZDNVTEZoYl9sUUdxQ3RBTTlCZll0c1NWby0zb0dvNkdmWHp2b0w0REwyX1FjS2YyZk9DODBuQV9EVFdZeVJrWl9nNEhpc3J5RUlQX1Ewc3d4VERaa1pJTmJ6NUNFWndOZk1Qcmh5aUxFdEV5eEQ5TGF1Nll3djdwTmZ2ZVFDWlIw?oc=5",
-   "date": "Fri, 01 Jan 2027 10:07:27 GMT",
-   "vu_le": "2027-01-01T10:10:35.175354+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic, l’entreprise qui commercialise l’IA Claude, reconnaît avoir partagé des données personnelles avec un tiers à l’insu de ses utilisateurs - RTBF",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORVNkVkw0enEzOVA1OUQ2cTJtSzNXbTdobGppb3N0b29DRFI1dHBEQ2Q4YXJ0dkJQNTVweFVCeXlTdmJaNDNWYTRrc2lrRGpQaFRFTGVHUFJmOHM5TTkzdS1jaGhOcXJ1ZHlCOGVaY1MxRVVBM3g4WjlpS3pJd2NESXVWSUJBME81YU1yNWNXM2d6SE5BVEFydlZGZ21BaFRteHhhWXQ4RFV3ZllZSHkyeVVuTGVNUVh3LWtSaF95ellaMmhfdTctZ1ZGV2FGd1BzS0d4WFdXZFk1ZHdXaUNPcnNqM2ZkSWlCUldFTnhxOUhhYmxyQlJLdXdWbVhReDdXQ2tXd0tkeG1haFZHN3c?oc=5",
-   "date": "Fri, 01 Jan 2027 09:45:35 GMT",
-   "vu_le": "2027-01-01T10:10:35.175354+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China court declares Evergrande’s main property unit bankrupt as debt crisis deepens - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOVFhYXVMbWQ0bmNMTlZRQVFyXzVEdTBkR3ZKTWhKaDVhUUtEaUNzZ29uR2FoTzR1MUN2enpLMmlUOVJxQ2hTSUZ1czFzWHhHMmM4ZzhyODdpdTB6VWgyQy1Sc282Nngya2hZRzFDS25iRFFnSVBJMWc1U2ZrSXFMYWp6ZVdsTWRZYkdEcVd5NVM0LWoyS1E1b3BIMF95SGUzR0FNT0tER0VpdDY2TVcyVXpWamE1b0UtaWozZ045NkVyRGM1dkQzNG1RNW14X3VuX0xUOXZZSmYzVHhIRG91TmpYMVI0dDZKUUEwWlJrbi1QOUhaekZCYXJ5UGFhdGl2Q2xR0gGIAkFVX3lxTFAwQXNyeXVmMU9nemo2NmtRY1JyVXA0NS0tZXZEaWhqRlZ3NDFENHBILW5jYnpGcUdZYlN6VExDUG9YTk5udHVoZUM4V0VqbUw1LTBUSHJYMHBPbGJYWEFWeElMcnVqOHcweGNXYmlVTTVVSk9rM3hlS2NuNlphLUQ2d1llYUtlVXBrRFdEMG4wT1R0cDIwTlJiRzUyOWRvVy1oU19YUk5kVGMyaVhWUlcwN0ViOUJqM1Y5VV9La3VIVzZ4LVhsMkpjbm5FZERxSmg5X2tyWFNVdHB0TDZmSHJpVHFoNVhnR1B4bU83ejVpRi0wSVE1dktFR0JpZFUxVEJFdEI1bXJNTA?oc=5",
-   "date": "Fri, 01 Jan 2027 04:11:34 GMT",
-   "vu_le": "2027-01-01T10:10:35.175354+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "GE Stock Tumbles Despite Earnings Beat As Cost Pressures Margins, Cash Flow – But CEO Sees 'Momentum' Building - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSE9lN3pXTGlGZFNCd0tyTlVJNk9jMVp4dnREYWRQcDl4dmotdGRUaVpDSzFrWFF1dVZURFB0SHFkR1p1eC1kcDhxRHZvbTZMRmxfNi1MWTNzeVFUOVZ2MjdQcEZpVWJqb01RVGlUb1JEUW1EUzVsX2VTLTBzamlHeXVuX2p4WlFRX0dZc1RyRGhCUW5RTzJuS3BLX3N6Yl9fWmVnMzVGclcwWkVBRFdoeXpPM0RqbWVCd2M4VVZOYWxHYkE1OXNraGQybkJGRXFyWDNOWjVOSEdMM3o4SHlkMFBn?oc=5",
-   "date": "Thu, 31 Dec 2026 23:59:31 GMT",
-   "vu_le": "2027-01-01T10:10:35.175354+00:00"
   }
  ],
  "erreurs": [],
