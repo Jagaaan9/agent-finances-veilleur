@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T07:50:35.006561+00:00",
+ "mis_a_jour": "2027-01-01T08:00:35.490099+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46867.35,
+   "prix": 46903.13,
    "devise": "EUR",
-   "jour_pct": 0.03,
-   "mois_pct": -14.69,
-   "volume": 18.26703379,
-   "volume_relatif": 0.1,
+   "jour_pct": 0.11,
+   "mois_pct": -14.63,
+   "volume": 18.99018372,
+   "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.01,
+   "sigma": 0.04,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 461197314.39167994,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -2668,12 +2668,40 @@
     "devise": "INR",
     "jour_pct": 20.0,
     "mois_pct": 5.49,
-    "volume": 132128,
+    "volume": 132129,
     "volume_relatif": 13.82,
     "capitalisation": 16661386909,
     "per": 985.5,
     "bourse": "NSE",
     "secteur": "Utilities"
+   },
+   {
+    "symbole": "NSE:FISCHER",
+    "nom": "Fischer Medical Ventures Ltd",
+    "prix": 22.46,
+    "devise": "INR",
+    "jour_pct": 19.98,
+    "mois_pct": -11.51,
+    "volume": 51687936,
+    "volume_relatif": 5.32,
+    "capitalisation": 12553607546,
+    "per": 92.4,
+    "bourse": "NSE",
+    "secteur": "Process Industries"
+   },
+   {
+    "symbole": "BSE:FISCHER",
+    "nom": "Fischer Medical Ventures Ltd",
+    "prix": 22.48,
+    "devise": "INR",
+    "jour_pct": 19.96,
+    "mois_pct": -9.94,
+    "volume": 4028292,
+    "volume_relatif": 6.47,
+    "capitalisation": 12553607546,
+    "per": 92.5,
+    "bourse": "BSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "NSE:SHYAMCENT",
@@ -2682,7 +2710,7 @@
     "devise": "INR",
     "jour_pct": 19.96,
     "mois_pct": 13.83,
-    "volume": 226442,
+    "volume": 226542,
     "volume_relatif": 3.52,
     "capitalisation": 948413216,
     "per": null,
@@ -2696,68 +2724,68 @@
     "devise": "INR",
     "jour_pct": 19.91,
     "mois_pct": 13.63,
-    "volume": 225311,
-    "volume_relatif": 24.61,
+    "volume": 234073,
+    "volume_relatif": 25.56,
     "capitalisation": 948413216,
     "per": null,
     "bourse": "BSE",
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "NSE:FISCHER",
-    "nom": "Fischer Medical Ventures Ltd",
-    "prix": 22.31,
+    "symbole": "NSE:HIRECT",
+    "nom": "Hirect Limited",
+    "prix": 656.2,
     "devise": "INR",
-    "jour_pct": 19.18,
-    "mois_pct": -12.1,
-    "volume": 44639352,
-    "volume_relatif": 4.59,
-    "capitalisation": 12553607546,
-    "per": 91.8,
+    "jour_pct": 19.28,
+    "mois_pct": -25.86,
+    "volume": 5037699,
+    "volume_relatif": 53.14,
+    "capitalisation": 19750443943,
+    "per": 67.4,
     "bourse": "NSE",
-    "secteur": "Process Industries"
-   },
-   {
-    "symbole": "BSE:FISCHER",
-    "nom": "Fischer Medical Ventures Ltd",
-    "prix": 22.33,
-    "devise": "INR",
-    "jour_pct": 19.16,
-    "mois_pct": -10.54,
-    "volume": 2530426,
-    "volume_relatif": 4.07,
-    "capitalisation": 12553607546,
-    "per": 91.9,
-    "bourse": "BSE",
-    "secteur": "Process Industries"
+    "secteur": "Producer Manufacturing"
    },
    {
     "symbole": "BSE:HIRECT",
     "nom": "Hirect Limited",
-    "prix": 645.2,
+    "prix": 655.65,
     "devise": "INR",
-    "jour_pct": 17.28,
-    "mois_pct": -28.29,
-    "volume": 151004,
-    "volume_relatif": 27.85,
+    "jour_pct": 19.18,
+    "mois_pct": -27.13,
+    "volume": 152367,
+    "volume_relatif": 28.1,
     "capitalisation": 19750443943,
-    "per": 66.3,
+    "per": 67.4,
     "bourse": "BSE",
     "secteur": "Producer Manufacturing"
    },
    {
-    "symbole": "NSE:HIRECT",
-    "nom": "Hirect Limited",
-    "prix": 644.45,
+    "symbole": "NSE:UJINPHARMA",
+    "nom": "Ujin Pharma Limited",
+    "prix": 224.13,
     "devise": "INR",
-    "jour_pct": 17.14,
-    "mois_pct": -27.19,
-    "volume": 4955455,
-    "volume_relatif": 52.27,
-    "capitalisation": 19750443943,
-    "per": 66.2,
+    "jour_pct": 17.68,
+    "mois_pct": 35.02,
+    "volume": 75357103,
+    "volume_relatif": null,
+    "capitalisation": 15517919572,
+    "per": null,
     "bourse": "NSE",
-    "secteur": "Producer Manufacturing"
+    "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "BSE:UJINPHARMA",
+    "nom": "Ujin Pharma Limited",
+    "prix": 224,
+    "devise": "INR",
+    "jour_pct": 17.37,
+    "mois_pct": 35.72,
+    "volume": 1909949,
+    "volume_relatif": null,
+    "capitalisation": 15517919572,
+    "per": null,
+    "bourse": "BSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "NSE:DHARAN",
@@ -2766,40 +2794,12 @@
     "devise": "INR",
     "jour_pct": 16.67,
     "mois_pct": -46.15,
-    "volume": 10690967,
+    "volume": 10959565,
     "volume_relatif": 0.23,
     "capitalisation": 993464065,
     "per": null,
     "bourse": "NSE",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "NSE:CUPID",
-    "nom": "Cupid Limited",
-    "prix": 228.7,
-    "devise": "INR",
-    "jour_pct": 15.42,
-    "mois_pct": -47.27,
-    "volume": 165540541,
-    "volume_relatif": 7.37,
-    "capitalisation": 396674926147,
-    "per": 185.2,
-    "bourse": "NSE",
-    "secteur": "Consumer Non-Durables"
-   },
-   {
-    "symbole": "NSE:UJINPHARMA",
-    "nom": "Ujin Pharma Limited",
-    "prix": 217.72,
-    "devise": "INR",
-    "jour_pct": 14.32,
-    "mois_pct": 31.16,
-    "volume": 67177093,
-    "volume_relatif": null,
-    "capitalisation": 15517919572,
-    "per": null,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
    }
   ],
   "Inde : plus fortes baisses": [
@@ -2824,8 +2824,8 @@
     "devise": "INR",
     "jour_pct": -20.0,
     "mois_pct": -31.32,
-    "volume": 3638996,
-    "volume_relatif": 2.14,
+    "volume": 3645550,
+    "volume_relatif": 2.15,
     "capitalisation": 29889827133,
     "per": null,
     "bourse": "NSE",
@@ -2838,7 +2838,7 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -33.03,
-    "volume": 1123053,
+    "volume": 1123060,
     "volume_relatif": 0.82,
     "capitalisation": 31052349623,
     "per": 57.0,
@@ -2852,7 +2852,7 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -34.87,
-    "volume": 12169605,
+    "volume": 12177347,
     "volume_relatif": 0.65,
     "capitalisation": 31052349623,
     "per": 55.5,
@@ -2866,7 +2866,7 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -31.2,
-    "volume": 219026,
+    "volume": 219135,
     "volume_relatif": 2.77,
     "capitalisation": 29889827133,
     "per": null,
@@ -2880,8 +2880,8 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -34.97,
-    "volume": 1005442,
-    "volume_relatif": 0.66,
+    "volume": 1005993,
+    "volume_relatif": 0.67,
     "capitalisation": 15715738628,
     "per": null,
     "bourse": "NSE",
@@ -2890,11 +2890,11 @@
    {
     "symbole": "BSE:TECHNOCRAF",
     "nom": "Technocraft Ventures Limited",
-    "prix": 337.5,
+    "prix": 337.7,
     "devise": "INR",
-    "jour_pct": -19.7,
-    "mois_pct": -34.47,
-    "volume": 106505,
+    "jour_pct": -19.65,
+    "mois_pct": -34.43,
+    "volume": 106541,
     "volume_relatif": 1.66,
     "capitalisation": 15715738628,
     "per": null,
@@ -2922,7 +2922,7 @@
     "devise": "INR",
     "jour_pct": -10.0,
     "mois_pct": -48.58,
-    "volume": 2462888,
+    "volume": 2477990,
     "volume_relatif": 0.19,
     "capitalisation": 57617519142,
     "per": 25.4,
@@ -2948,16 +2948,30 @@
    {
     "symbole": "NSE:BAJEL",
     "nom": "Bajel Projects Limited",
-    "prix": 143.21,
+    "prix": 144.19,
     "devise": "INR",
-    "jour_pct": 13.42,
-    "mois_pct": -5.16,
-    "volume": 48034137,
-    "volume_relatif": 271.28,
+    "jour_pct": 14.2,
+    "mois_pct": -4.51,
+    "volume": 48745765,
+    "volume_relatif": 275.29,
     "capitalisation": 14204505594,
-    "per": 67.4,
+    "per": 67.9,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:STARCEMENT",
+    "nom": "Star Cement Ltd.",
+    "prix": 162.96,
+    "devise": "INR",
+    "jour_pct": 11.18,
+    "mois_pct": -4.2,
+    "volume": 12449266,
+    "volume_relatif": 87.64,
+    "capitalisation": 58788040844,
+    "per": 19.5,
+    "bourse": "NSE",
+    "secteur": "Non-Energy Minerals"
    },
    {
     "symbole": "NSE:YOGIRAJ",
@@ -2974,30 +2988,16 @@
     "secteur": "Industrial Services"
    },
    {
-    "symbole": "NSE:STARCEMENT",
-    "nom": "Star Cement Ltd.",
-    "prix": 161,
-    "devise": "INR",
-    "jour_pct": 9.85,
-    "mois_pct": -5.36,
-    "volume": 12016486,
-    "volume_relatif": 84.59,
-    "capitalisation": 58788040844,
-    "per": 19.2,
-    "bourse": "NSE",
-    "secteur": "Non-Energy Minerals"
-   },
-   {
     "symbole": "NSE:HIRECT",
     "nom": "Hirect Limited",
-    "prix": 644.45,
+    "prix": 656.2,
     "devise": "INR",
-    "jour_pct": 17.14,
-    "mois_pct": -27.19,
-    "volume": 4955455,
-    "volume_relatif": 52.27,
+    "jour_pct": 19.28,
+    "mois_pct": -25.86,
+    "volume": 5037699,
+    "volume_relatif": 53.14,
     "capitalisation": 19750443943,
-    "per": 66.2,
+    "per": 67.4,
     "bourse": "NSE",
     "secteur": "Producer Manufacturing"
    },
@@ -3018,14 +3018,14 @@
    {
     "symbole": "BSE:BAJEL",
     "nom": "Bajel Projects Limited",
-    "prix": 143.05,
+    "prix": 144,
     "devise": "INR",
-    "jour_pct": 13.62,
-    "mois_pct": -4.98,
-    "volume": 525734,
-    "volume_relatif": 42.18,
+    "jour_pct": 14.38,
+    "mois_pct": -4.35,
+    "volume": 528184,
+    "volume_relatif": 42.38,
     "capitalisation": 14204505594,
-    "per": 67.4,
+    "per": 67.8,
     "bourse": "BSE",
     "secteur": "Industrial Services"
    },
@@ -3046,26 +3046,26 @@
    {
     "symbole": "NSE:WAAREERTL",
     "nom": "Waaree Renewable Technologies Ltd",
-    "prix": 617.35,
+    "prix": 620.7,
     "devise": "INR",
-    "jour_pct": 13.26,
-    "mois_pct": -19.89,
-    "volume": 9702336,
-    "volume_relatif": 33.79,
+    "jour_pct": 13.88,
+    "mois_pct": -19.45,
+    "volume": 10169021,
+    "volume_relatif": 35.41,
     "capitalisation": 59010788945,
-    "per": 13.8,
+    "per": 13.9,
     "bourse": "NSE",
     "secteur": "Utilities"
    },
    {
     "symbole": "NSE:ZYDUSWELL",
     "nom": "Zydus Wellness Limited",
-    "prix": 435.4,
+    "prix": 435.45,
     "devise": "INR",
-    "jour_pct": 3.0,
-    "mois_pct": -3.67,
-    "volume": 5017529,
-    "volume_relatif": 29.74,
+    "jour_pct": 3.02,
+    "mois_pct": -3.66,
+    "volume": 5033062,
+    "volume_relatif": 29.83,
     "capitalisation": 131941248482,
     "per": 56.3,
     "bourse": "NSE",
@@ -3074,14 +3074,14 @@
    {
     "symbole": "BSE:HIRECT",
     "nom": "Hirect Limited",
-    "prix": 645.2,
+    "prix": 655.65,
     "devise": "INR",
-    "jour_pct": 17.28,
-    "mois_pct": -28.29,
-    "volume": 151004,
-    "volume_relatif": 27.85,
+    "jour_pct": 19.18,
+    "mois_pct": -27.13,
+    "volume": 152367,
+    "volume_relatif": 28.1,
     "capitalisation": 19750443943,
-    "per": 66.3,
+    "per": 67.4,
     "bourse": "BSE",
     "secteur": "Producer Manufacturing"
    }
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 34440633083,
     "per": null,
@@ -3656,6 +3656,111 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "OpenAI Reportedly Asks Employees To Target Revenue Over User Base Ahead Of IPO - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVnM5V2xKQVlyV1U0Qktab0ZMS2drTUM5dU1IcTY4Ym96NWZzRVIwaW1hbXVsaHhhQkg1T2szelkzdjd6OUNDdkpxYVA4RFN6ei0tZG5mZHZPMnZxZ3pkekl0V3p2dDNabmFwNEppeWt1eGtKSkhBZU00YTJkeEJ1R1JDUDY3enZ1X0RjeEpJLTFmT3psQkhQNkR4TTdpMDl0S0dZZ1VuTzJKenVIT1hyMkVFTk54V05jekc4dk9vWkhtZVhHb0ZYVy1ZOExITFZlUllPOURyT3BsUXc?oc=5",
+   "date": "Fri, 01 Jan 2027 01:51:16 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Egypt's Stock Market Sees IPO Revival, New Trading Tools And 36.1% Growth In Market Capitalization In 2026 - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONlBrcG1MM2k4akJTbUZjVGotdnFBM2k0TFVlZ3BIcGlrYm9INmtTSXY2ck12aUozaTRva2Q0SVE2cFp4cjlMMjM3cHU4SHJHTDF6WGl0LThlVUJKT2dwd0tTYWRtTWpZRWVVXzBPWGllc2pCYkMyQmdiNVctQ2Ywcnp3NlhmRUs2MWJ5VXB3Z3o3MUlWanZrcG1fWWNjYmp0S1BYVVZxamRSQVRIaGVLcHBXUjVyNWtodHQ1QjV3N0xLbzllY2FIV2NROGJGRUNwampJY2RraERValFiN2c?oc=5",
+   "date": "Fri, 01 Jan 2027 05:02:11 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Korea’s IPO market suffers its worst year in 12 years, with just one Kospi debut - KED Global",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zQnNQY3pKdkxjMm1PdDdsUWltWUFsY1hoeGdVaWU0cmx4M1BBX0tzdWR4WVpjcmJYTGZUOUhnUk1LOV95Y3EzYkhWWlFKcDZVYUhtMGJ6Z2xCVHRVRGFodWRHdTdUUQ?oc=5",
+   "date": "Thu, 31 Dec 2026 18:13:25 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Patton Financial Advising: A Historic Year for Mega IPOs. - exploreClarion",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2RvbS1PeEE3WWdraW9iMEVXMl8zeldDaWhyWDI4anlUc0dRWGNwV09rN3Zlc1BsdjlIODRTVHBJbGxvRmRKcFAxeGVMUFI0WjZwS194QWZCMVFONWIxc0haOWRnWm9kTEJMUnd1LWV5eUJrMzNlQURHX2Nja0d6Umlmd2xkeGs3TkxHaTh1S1ZnUXBYYk1fUkxSTkp6NUtLOHhRUDBmRUFnNVliMGFNMUFwQTZCZw?oc=5",
+   "date": "Thu, 31 Dec 2026 20:02:27 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Xinjuhong jumps 173% in $103M Beijing IPO on optics demand - Dealroom",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOF9QT051TEVaeHBqSGd6VVhKMWg5TEtoajl3WjFDZTBsRWhkbUpkZDlodlctVi1udlZ3MkV1M0VxUmNQNXp6MDlRdmtsN2ZfTUprX25XdDJ4NEpMMS1kbUNySWNDVkNVZy1GYkZBMkhpaEd2OFFFQ2FJMXpKcDJLZUcxNDBWbFZHbC1STDZRbDA0MkhG?oc=5",
+   "date": "Thu, 31 Dec 2026 11:01:32 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Kenya and Ghana Lead Year of Record IPOs in Africa - Tech Labari",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEWlVoZHA1U3ZYcFdmejhza1J3N2FYZzctWDVxMkJSZGx6cUo1ZWYyblZoU2k4R0FzTVJmX3VtaUpqV09hSFBxUFMxeDFISThtX2YxZFlTQkxrQWl0bW44eWxFcnFJUUFscWZLMHcxYi1fekY0SFVKWUMyQWthVUU?oc=5",
+   "date": "Thu, 31 Dec 2026 13:20:22 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "News by CNBC TV18 on TradingView, 2026-12-31 — cnbctv:8a6c6f71b094b:0 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yN0tfU05nendfOTh4RXNGS1ZRRXpLTFF4Nm1vTkJ4NGpVaHlmenpwTTAxT05EYmZoWUFGR1B3VmpERVVBY3hQUGtDbENVd3ZweW9YRFdsWTBWV29vUUxYUEtPUk1Bc3c?oc=5",
+   "date": "Thu, 31 Dec 2026 12:39:14 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "DSE may climb to 6,500 points in 2027 as market recovery gathers pace - The Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaVlFNUV4dkJNamwxbG5FaktOQ3hZNmdYeHVfSlZRTmFXcjRuN053OUNMbnNVUy1LenktYnJuSFlrTS1yeXJ0MFBwSE5IYjV5M1JuZUgxTV9nRWlwVnl3X3diVjR2Z01vNTJzQmtnMlNOalh5ZjJKN3NrUmpRcFJWU3FIWWlRVlFzV0VSa2xsLXRfekdfeWJiRi1obS1wWE1VdjI3Z25vMEhPQQ?oc=5",
+   "date": "Thu, 31 Dec 2026 15:50:00 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZklxWFBzWWk3aEM4aVY3VVlKanlOSU5PUllUUDQ0aDVSMGtMdE4tTU1YRmtNcTZpbjFleUhHT0NXTk40bW5sLUdUVURBTFIteWhCdkJWVW9uYklJVnlxaDJWNUNjSVFLTGxVMklmRXlNV3F5bklZXzhrLTFzMlpkdjZxWkZpUXdmU0hpZWc0dUkzV2hOQzREMHF3QzBtY3ZNRjZHbjk5ZnZrbGpQcEdad1NMSUtfZThRb0hCRmF2czJ0aUJQMjg2THNFajZkckk2czRjVzBMNEdHWUk5RkVyVkNR0gHnAUFVX3lxTE1PSzhOZ3pEQW94MU5Qc2dHaEFWTXdVYnFhX3cwcUxzYXhINTN5UkM4bW5adnNXY3BvS1N4bEItN3dqM2g5dGdRWkczTE5MNnhVOFRKdHVYZXBKZ3dQUXNkYXFnVFhFVHRnWGxnMF84YnVZcEx1NF83SG9mVmNYMVNFOVJXUTUxWHVYUHh2X0hNcGRzNld2N3l4aU5uQkhNYWpzZDYyZ2ZaZUl1MkxMemkwN3JmdjFYWWJHTmczQmM1d3M3aVRrMEdoTUFzUXdjek81WjZRTUFyN0dlRHF6ODVGMVBzMF9LNA?oc=5",
+   "date": "Thu, 31 Dec 2026 12:01:07 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Cupid Limited drops 45.60% in two sessions after F&O debut - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONml4SDRPcmhIUzlINk5MOFItdkE5NDN4MEVpZjNZWDczY0c3VVY5RXg3UWc3WlVnaThlU2pYakJMVEd5M3pZbFBoLUJka3BwSlR1NzlqUlpQWHA2ZDJGd29kRjEtN1JxNUFkRGN1YjFVQ1hodjcxb2E4alhNcGNEQndyY2dYaGM?oc=5",
+   "date": "Thu, 31 Dec 2026 11:04:15 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "NSE Mobilises Rs 26.8 Lakh Crore Funds in 2026 With Record IPO Growth - Asianet Newsable",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTXFEd3AxMFAxQVpFTFBOMXdYLXpKYjFyTk1jLVVkSkJ3WVQzQVJiYXktUWdOUTItRjJ2NWN4eWtaZEI0d0xIZDJkYnFHSThYN1J3a3lQMDdhc1k3a3JwaFV6MDUyZWtSb1E1elJjUDZDLVZHVlF2MWxBbG1lcjRPMXZ5ei1lQ0FENENfczBOOUNiZUJFLU9QekwzN1NzUWFHMDU4eFQ1TUJrM3VaenNKZ0Z2Ymk5TnAweDRLZkYtSFFRcGJ3SUlFUlAtQdIB0AFBVV95cUxNcFpxRXpDenR1RkRIdzBTQ3E1cXZLaW9tX2s5NkhBSWJGcGRfM0gyd1h4NWVSTVBYR1ptUDBGZWhJY0NJZERPcUlpQ2ktYXhjRlNrR0dYZ0pZUjFNVUhaX3hSaUJnSG1lTjBPV0lLUDd1LUZsNTh2Z2Q4dUtUV2RnUUVXdGhTWWh0VU5JSGIzajBZQ3R0ZFgxeE5DWmVBVDNFcE9ka01NY1lMQ1lab1FMUTg1WldRc2plWmlTYjlyczRsaWpyd0NuNXh0bDAtbDdl?oc=5",
+   "date": "Thu, 31 Dec 2026 17:30:03 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "2026 IPO Wrap: 5 biggest mainboard listing gainers and losers in busiest year in decades - Zee Business",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaG9UazltOER1WHd2ZlgzTGhWSVRpV3JPQ3U5VUNBNDFSaUloRVJaTVJDbFpRSU54dnB1alZjZjdDUkhNdnhQSDBhNGVEcEZJTHM4QWpiUzIzcmxkN0NRd1o5U1hrdWszRGZIdFpPT2J0bHBLYWg4YUdUN3B4NWZMNFdZZXJWeERkdG9kLVpjMjZGOVJJOWRDTUQ3STFsbWNnNkYwY1dWUlVQdTFIdm9FcDlIM29ESXBSMTlxUk9MZThtUVVNUTN0NnNjdnpNUWc?oc=5",
+   "date": "Thu, 31 Dec 2026 08:43:03 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Sensex Surges 703 Points, Nifty Ends 2026 With First Annual Loss Since 2015 - IBTimes India",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMXlpTTlvT1p2Z19sbEVRTlVaZm9LZXBkd29iT2l2V1ZhX0U3YWliRG1lNXp6R0hGc2hGUG5qd0pWR1J4UVpZU2xrSVp3VXdWR3BMRk96UEpaM00zVnBscm5RN1RwNzN4aFBlUGNTOU5Gbk1TTGp2LXo2ZHE2U1A2ZUExYzNtcVRxdGtpbC14UXM5SGdfWVhGdERjbktnazBmLTNlUQ?oc=5",
+   "date": "Thu, 31 Dec 2026 13:41:33 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzN6N29jLWJLbklzQ3dIYVJqaEU5SW9vVUl6N3RpYVJfM3VzRHpBWE9tMlkySk04TUdBenU2TzRfdEs4Qi02cVVYRmpVZF9vSHlhUDRnVDhJcjRzRnlRZGVjTmFTOFBXTWJHbVgzTUVOaGFsUTRVMnFEZmRVZTJxZXRkSU9KY0I4NzJXVFNXRFFfVzRaY3c?oc=5",
+   "date": "Fri, 01 Jan 2027 07:53:01 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin's market capitalization as a share of gold falls below 4%: Speculative logic dominates - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUzlsUW9JQzZzUkVjZlJ2cGU1bHVxTjVvRUIzTTdpMFZVanFWRG9hQWpBREZSSkJvNDJzMDdvYjhzbWY3Y1hGdzBYTHhLcENjNDRFWWFMcDhVU3g0TEo4anN6QnVUekxxM2RnZVk3ZkV5UlNDM3JlUUhtWV9PQ1pscUY5R3NEdmZiaVhQM1NHRU82cjlrMVlTZHJHX0pIQlZQMFE?oc=5",
+   "date": "Fri, 01 Jan 2027 03:04:46 GMT",
+   "vu_le": "2027-01-01T08:00:35.490099+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times",
@@ -6354,111 +6459,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3doc2J2Mk5qQ00zcS1TZE1Wbl85b1NYVlpPU2QzOEZEYmZZRHd6aEZIQ0dHUzY4Yy1uaFotdS1EcGdiYlBMbUduQndkZDUtelc5ZzJ4MklVb0xBUWlVbHBKVHEyM0FzUndJUWtuRFMybkNRNW1QRlRIZVhqdDliUWFwNWRZdHV3RUwxS3RHb1JjMjNYdVdBeFhUeXFvUkE?oc=5",
    "date": "Thu, 31 Dec 2026 14:01:02 GMT",
    "vu_le": "2026-12-31T14:30:37.044084+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Russia’s Largest Bank Opens Bitcoin and Ethereum Trading — Is Sberbank Bringing Crypto to the Masses? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2FPSE9QaW5ZTjRfN01YdURnWWdNTDBDLTNKZHZWSlFkblc2ZWhYU1lqMTl5cnRGNUJqZUpHSC04VjhONllETXhYV3pXSUVwZF84MlZ5dGI2NWNvampIUUZhUklBTWdaMjNiVWp3S2N1SzVWeU5KS2JvenA5Wk9OZ1VCVldyOXotY2RWZ1h3XzdneW5HTEdfeEpTbUh1V2c?oc=5",
-   "date": "Thu, 31 Dec 2026 11:02:17 GMT",
-   "vu_le": "2026-12-31T14:30:37.044084+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "'I Cut Them Off,' Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here's What It Means for a 62-Year-Old With $150,000 in Anthropic - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNdlFydXNoTV9UbkJ5U1kzNS1uSU1wcFRkU0RlTFdDXzNlWHJLc2hTS2VfWXh6MTZIQkVVYzZob0h6RDJnYUw4R1NlbS1hN1pZMHhJb0hGYkYwR3VHNDZvRm9OX2xSZkhxNVV5VVNZdXk2bjRRLV9Ta1lqR2VNYWFrNW8ycW1BZXY2dmtEcmVGdkJWTnZNVUZPbTdFaGg4bTYwbVAxZ3gzN1U5YkxXMDFSQnNtSFI2QTdycV9QNW1CalM4MGxqeUlpV2x1eURDV2VXdjdYQTBtcjZQM3hIZzA2aXBVNmpwSnE5aVhObG9xYmY5Ql9mdFpHNjVfSjN5RjN4UXc?oc=5",
-   "date": "Thu, 31 Dec 2026 14:11:00 GMT",
-   "vu_le": "2026-12-31T14:20:38.567787+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourses européennes : Paris ouvre en baisse pour sa dernière séance de l'année, Londres stable - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNUxkdFR4YXgyakNkWG1lR2ROd3dKUUYtZmVHNktDNmhqU3YxZ01STXFITHRuQmx4cDZadjV3RUNIS2I3czZvVHpjTi0xc2xqbGNSa3B2bE5IdGlhblZpcy1pcjQxV0lhajlJM2loYngtYU5HWnRQWTlyZzBHemRQbUl5dHlPLVNUM0tvcFpGem1rbHowZHVCdkdCbjlFRkEzUHpwa0FPM0xaWDkwNUVTYjg2TFJBZEZwNzkzR3gyUlZIdldqckI5YU84VzZtN3BnbkJmM0Q3d2FaN056NmIydE5fVFN1UzdPbkRsdzc2M2VsVXNKZWdhV0xQOVFTb1B3d1AzR0tiVDVHQmZNaEdTYnJPR2tGQVdNTW5ndnBCWTRHSXM?oc=5",
-   "date": "Thu, 31 Dec 2026 13:47:00 GMT",
-   "vu_le": "2026-12-31T14:20:38.567787+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Earnings Outlook Improves Might Change The Case For Investing In Cheniere Energy Stock - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObGFFcWcxMUhuVTZLWWhtSzluZTRQQlhkUDczOFhydGFXdGNIMWxMeDhKRWtWODFnMUdmdS02cHZaa0dieWNCLUlVb2l5MEFyYkMyUzJNMV96WlhrSmU4Snp3a0J0RWVvY0dheWFiZ0JSbi1WOFE2WGlfbUJWM1BfaF9wazRocmVnR2hHWVg3U3dIb2lFNlFxNDU1Q3lqaTl4YWMwUmJnbWR6OVdDUmYwQ0VpdGwwd2RkMmlIWll0ZVlYWWVJSjViWFdWcw?oc=5",
-   "date": "Thu, 31 Dec 2026 14:10:48 GMT",
-   "vu_le": "2026-12-31T14:20:38.567787+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Buy 5 Aerospace Giant Stocks to Enhance Your Portfolio Returns in 2027 - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdkF5Qy1iSm4xVnkzNERuRGJURTJiWnpfSWY3SGdGaU9UeVVlV3BXQ1N4ZGozbHpmRGNxbldCTXBFV2lxYkh3QUtWTVdiVGh6a3E3anBBNWNRZWtFdkJJUXJ6QVR6NGE2RFRhNURrZXBiNmdwYWsyeUdtTVMydU5vQVJ1UQ?oc=5",
-   "date": "Thu, 31 Dec 2026 12:09:00 GMT",
-   "vu_le": "2026-12-31T14:20:38.567787+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Briefly Tops $51,000 as Short Sellers Get Squeezed, Zcash and Dash Rally - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ3VDRmxiTGpkSmZQVjlhU1E5T1J4T2hrZGZna080bV83bEhjT2FfZEtsRDNlMEVpYmV6SU5xWHhHQXo5VGhmWENKWWRVYWI5cnFsRnFQWjJLcHhIU2sxMC1vVHRqT0d4TmQ4WW1FcGpjOHRiQk45YlRQM0xvSWFPTFNDSld4ZWhjdjRRbnprT3NSNk9uNkxn?oc=5",
-   "date": "Thu, 31 Dec 2026 13:43:00 GMT",
-   "vu_le": "2026-12-31T14:20:38.567787+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act? - Decrypt",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2V0WmhPWWM2TzluNDJvVW1Ia0dMVjYxaVhlR2RPYXRiVGVVWVp1aDdDc3FvWnFidS1xOTYzWHpmNXk1RVJaUlRudHJKUlZFNHhzV0JjYWFuNWZfMm1tbUZsMjFxdTdYMTktQ1VuRl9BX3IxTlRSNnlmYUhIVTZZZVBuMEJ1a2NvcjBnTWJpaw?oc=5",
-   "date": "Thu, 31 Dec 2026 14:01:02 GMT",
-   "vu_le": "2026-12-31T14:20:38.567787+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Forget AI and Quantum Encryption Fears. This Crypto Investor Thinks Bitcoin Is Going to $150K. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeWZFN2ZpMXdMQWVmNUNYdk5SUUxER1IzQUxFc3c3N2p6bTRMckRrenNXUnZuZHZ4NjhVczg4a25WeHduUFAtajI3MFVNdXJuWUVPZXF4Sk1QOU1vYUs0OV96VnZXX0RISmdDaDVQQnFrckhhRkdhSEoxTGx0ZTFPaHE3bFp2SXFFcGwwT3VBQU5IeS04OHRydm0tQUg3a2ZVLV9tOE5EX2dWdnhteGU2alZtZ2IwU3h1NmY0R0JsVDRCWEF0czBiNVl1SU5Gd2M?oc=5",
-   "date": "Thu, 31 Dec 2026 14:15:02 GMT",
-   "vu_le": "2026-12-31T14:20:38.567787+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic faces a proposed class action over Claude Desktop's hidden 'Umber Finch' device scans - TweakTown",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNenAtVHZBQWs1VkVHc2pnRFhsU1dkbUlFcDU0V3hYU214dmNrTmZxNDBObG8welIxOXMyNGd0bmNTa3FJLUpDMGd3UmVPdWtSSHc2M1FrYWlWT19xLTNyaGtpX3dwM1BFMFNrN0JNREtZN1pWd2ZvaVpGODFfWERmU2YwenJsSVNCQ2tlMXR3ci1WVld3VXlydjl0LUFfclg0bDFudkpXZGQwQXVyaUpid3lCZ1NGR2IwUUFRck9GMWJUdVg1QkxYdzg2dTdOUFdUUFJ3d2xaLUI?oc=5",
-   "date": "Thu, 31 Dec 2026 13:57:03 GMT",
-   "vu_le": "2026-12-31T14:10:40.691118+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Could Anthropic Stock Hit $1,000? Dan Ives Didn’t Say No - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLW4wWFo5MHI1a3MwRkJvc2dBU0xxTERxRHFoVTUtSTJLazRyZ0dWMlRydmRzZURDSTRLLU9qNGVqcHJRMWxjbUlsUUNVZU5rdjExVmFJMGI0cDNpdkFzdWhraFVxNEtlYTRtZEQzdzdZRmkzc3FYaXBtT3EwTEgzUXU4Ym5ndGJVQm1BTkJYZThJTTdYQUFrYWozQ0ZzZzFqNmV0clJPZVBOZzlMRlc4SXFZTWQ5WlRabksxUWhhRjVGRmxtQVlkV2lTYUhEdWZ4TWc?oc=5",
-   "date": "Wed, 30 Dec 2026 14:41:06 GMT",
-   "vu_le": "2026-12-31T14:10:40.691118+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "S&P 500 - Les actions à suivre jeudi: Anthropic, Freeport-McMoRan, Southern Copper, Strategy - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTmV3cGFyOG9pNEZwTEVpMjNXUnhnMG9rUjhNS195Q052eWJKdUI4WmlFcElqSXlHMlJXVm51UGJzeGJYV0RxRGJZbzFjVG96V3Zhaklmb1ozMVdiSVRYb0ljWm5nZ3dQME1WUi1HZlpmaVRnZzh6YTlKbFdrVm16M3cyaHRsdTR0SEkyeWlqU1U3NVZzUjJ6RllRaDVwbmhxSGs2VFNPdmN2dDBPeTBnS2RQTldva1k?oc=5",
-   "date": "Thu, 31 Dec 2026 13:38:02 GMT",
-   "vu_le": "2026-12-31T14:10:40.691118+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le Cac 40 boucle une deuxième année de hausse, mais reste à distance des grandes places mondiales - Investir Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUEJPaExZNkU0WFBGelBPOHdKM1AwbE8yOU8xVVF1dXlsU0toWmxXamRrQmFVendLLVQzZmFNVUN6LVkwN1dDVF9fOGZ5MU93UXAxdDFscHhhNC1Ybk55LVBfWk5NSGsyTFZZRVJlWlNHU1JMd2hmdkFaazZXMGc0OXVVN25tbXVFTHFVdjdRbU92d1FlR1hjWUdXQWV2X1luNnNPM25iZVF1Mjg2NjlFVUJsTTBWVVVreF9RUjJzc01VcXQ0SXhpNHBwYnF4UFBWT2VPd3FraHl6c0c1RTQ2empBUGREM01tdHVQSDdSN1h4dHJ3dXRIRnRpYw?oc=5",
-   "date": "Thu, 31 Dec 2026 13:41:14 GMT",
-   "vu_le": "2026-12-31T14:10:40.691118+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris en baisse sur sa dernière séance de l'année - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRjVidlJXQnpwa2dHY3lYYVc3a3B3dnZ4Z2d6NVBWTjB6U0JMeWRzUUM2V1VEYndZd2gtdjBNRTZtOVNDS2VRWXFSaDhnYU5wMkJMQk5zdkZqODZFUmN6LWNIZHBGMExpVWRvUkxScmpuczRORHNtUEEwRDdtWUZiTWV0V2U2YWxpNkkxUGxDRHdnNHA5eDAwRzJnRWtmQ2FnUEE?oc=5",
-   "date": "Thu, 31 Dec 2026 09:38:36 GMT",
-   "vu_le": "2026-12-31T14:10:40.691118+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris en baisse sur sa dernière séance de l'année - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbjRFRTl0MV9Tejdjbk5IbjBsOGhucWlLN2pYY0ItZ3VvRFotWVhkYm8wbzlreEV6MEE0WDFzaUpBX1dOLVRJbmJWQnE3ZmRyTzhSR09qYkx6QkFSSFFfTUJJbzlFNmlJc3loUUQwdFNuMzM1b183akk3NnVPSXZBYWFrOVM5eFpOUmU4RnpaWVVkS2FocVpwVWdzMkZKTlBRYzlRRnVDNXJDSlZuYnpCWnFCbG9Qem1obVIyVlBaSFd5UG1HUVNIZnh5ajV5V0MxTHc5bnJ2c3Z1SkpsV1BrbHNnZ21oVUV4RzlRUWFFNWNqSTg?oc=5",
-   "date": "Thu, 31 Dec 2026 12:56:00 GMT",
-   "vu_le": "2026-12-31T14:10:40.691118+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Outlook For AI Stocks In 2027 (SPY) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TNjNNbmZVWWU5Z0d0al85c2UtWXU5RXFBbkdFMXpLMlZJZW5IX0tiX1V6NXJKMTNtYlczQmJmUXpOdkpwNS1vMzNrVFpqbEZVZElaM2IwSXF4ckR4aXhRUHlGZTNWdm80dnRxei0wZ2lYSUF5MF9ObUlR?oc=5",
-   "date": "Thu, 31 Dec 2026 14:00:00 GMT",
-   "vu_le": "2026-12-31T14:10:40.691118+00:00"
   }
  ],
  "erreurs": [],
