@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.1 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.9 sigmas (1 jour sur 86), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.3 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46687.52 EUR, jour -0.35 %, soit -0.1 sigmas (1 jour sur 1), mois -15.02 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46680.47 EUR, jour -0.37 %, soit -0.1 sigmas (1 jour sur 1), mois -15.03 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -169,13 +169,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - CANbridge Pharmaceuticals Inc. (HKEX:1228, secteur Health Technology) jour 21.47 %, mois 34.09 %, prix 2.065 HKD, capi 1021246806, PER None, volume x53.62 la normale
 - Southeast Asia Properties & Finance Limited (HKEX:252, secteur Process Industries) jour -16.67 %, mois -2.44 %, prix 2 HKD, capi 473382039, PER 38.6, volume x35.09 la normale
 - Beijing Biostar Pharmaceuticals Co., Ltd. Class H (HKEX:2563, secteur Health Technology) jour 33.92 %, mois 54.0 %, prix 5.29 HKD, capi 1538872669, PER None, volume x33.14 la normale
-- Miricor Enterprises Holdings Ltd (HKEX:1827, secteur Health Services) jour 11.11 %, mois 9.76 %, prix 0.9 HKD, capi 359999990, PER 24.6, volume x15.78 la normale
 - Kinergy Corporation Ltd. (HKEX:3302, secteur Producer Manufacturing) jour 11.59 %, mois 28.33 %, prix 0.385 HKD, capi 317535712, PER None, volume x14.94 la normale
 - Transwarp Technology (Shanghai) Co., Ltd. Class H (HKEX:6727, secteur Technology Services) jour 32.79 %, mois 8.19 %, prix 22.72 HKD, capi 8166376169, PER None, volume x14.91 la normale
 - Ruichang International Holdings Limited (HKEX:1334, secteur Producer Manufacturing) jour -11.88 %, mois -11.88 %, prix 0.705 HKD, capi 400000006, PER 18.3, volume x14.03 la normale
 - Pine Technology Holdings Limited (HKEX:1079, secteur Electronic Technology) jour 7.34 %, mois 15.85 %, prix 0.19 HKD, capi 378789293, PER None, volume x13.43 la normale
 - Beijing Enterprises Environment Group Limited (HKEX:154, secteur Utilities) jour 7.89 %, mois 7.89 %, prix 0.41 HKD, capi 570136880, PER 2.1, volume x13.26 la normale
 - Kasen International Holdings Ltd. (HKEX:496, secteur Consumer Durables) jour 0 %, mois -17.22 %, prix 0.125 HKD, capi 229567673, PER None, volume x13.06 la normale
+- Wine's Link International Holdings Limited (HKEX:8509, secteur Distribution Services) jour 0.97 %, mois 14.29 %, prix 0.52 HKD, capi 207999992, PER 5.6, volume x11.86 la normale
 
 ÉCRAN Chine continentale : plus fortes hausses :
 - Ronshin Group Class A (SZSE:301231, secteur Consumer Services) jour 20.02 %, mois 13.74 %, prix 31.3 CNY, capi 1003301811, PER None, volume x1.86 la normale
@@ -198,8 +198,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 3497247544, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1194832133, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1225593004, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3730469225, PER 14.0, volume x18.84 la normale
@@ -271,7 +271,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Navkar Urbanstructure Limited (NSE:NAVKARURB, secteur Non-Energy Minerals) jour -14.49 %, mois -41.58 %, prix 0.59 INR, capi 785463219, PER 19.4, volume x2.12 la normale
 - Navkar Urbanstructure Limited (BSE:NAVKARURB, secteur Non-Energy Minerals) jour -14.29 %, mois -41.18 %, prix 0.6 INR, capi 785463219, PER 19.7, volume x0.88 la normale
 - IIRM Holdings India Limited (NSE:IIRM, secteur Producer Manufacturing) jour -13.95 %, mois -11.89 %, prix 100.8 INR, capi 8120531387, PER 28.1, volume x14.07 la normale
-- Ascensive Educare Limited (BSE:ASCENSIVE, secteur Commercial Services) jour -13.58 %, mois -27.11 %, prix 13.74 INR, capi 729033458, PER 18.5, volume x3.35 la normale
+- Ascensive Educare Limited (BSE:ASCENSIVE, secteur Commercial Services) jour -13.58 %, mois -27.11 %, prix 13.74 INR, capi 729033458, PER None, volume x3.35 la normale
 
 ÉCRAN Inde : volumes anormaux :
 - IKIO Technologies Ltd (NSE:IKIO, secteur Producer Manufacturing) jour 10.63 %, mois -8.51 %, prix 173.13 INR, capi 12005557323, PER 27.7, volume x332.51 la normale
@@ -299,7 +299,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 683558333, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1614079959482.2095, PER None, volume x0.45 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1614079959482.2095, PER None, volume x0.46 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8598073105, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 285600076, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4779113800, PER None, volume x0.51 la normale
@@ -441,4 +441,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] L'analyste le plus optimiste sur Anthropic vise... 300 USD ! - Bourse Direct
 - [Anthropic (FR)] Wall Street creuse ses pertes avec la chute d'Anthropic - Boursier.com
 - [Intelligence artificielle] AI dreams take stage at CES exhibit but fears lurk in background - Yahoo Finance UK
-- [Marchés mondiaux] Does Broadcom Inc. (AVGO) Have the Pote
+- [Marchés mondiaux] Does Broadcom Inc. (AV

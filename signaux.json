@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T01:30:45.238537+00:00",
+ "mis_a_jour": "2027-01-01T01:40:55.760630+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46687.52,
+   "prix": 46680.47,
    "devise": "EUR",
-   "jour_pct": -0.35,
-   "mois_pct": -15.02,
-   "volume": 4.74579552,
+   "jour_pct": -0.37,
+   "mois_pct": -15.03,
+   "volume": 5.10114893,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.13,
+   "sigma": -0.14,
    "rarete_1_jour_sur": 1
   },
   {
@@ -1710,20 +1710,6 @@
     "secteur": "Health Technology"
    },
    {
-    "symbole": "HKEX:1827",
-    "nom": "Miricor Enterprises Holdings Ltd",
-    "prix": 0.9,
-    "devise": "HKD",
-    "jour_pct": 11.11,
-    "mois_pct": 9.76,
-    "volume": 505000,
-    "volume_relatif": 15.78,
-    "capitalisation": 359999990,
-    "per": 24.6,
-    "bourse": "HKEX",
-    "secteur": "Health Services"
-   },
-   {
     "symbole": "HKEX:3302",
     "nom": "Kinergy Corporation Ltd.",
     "prix": 0.385,
@@ -1806,6 +1792,20 @@
     "per": null,
     "bourse": "HKEX",
     "secteur": "Consumer Durables"
+   },
+   {
+    "symbole": "HKEX:8509",
+    "nom": "Wine's Link International Holdings Limited",
+    "prix": 0.52,
+    "devise": "HKD",
+    "jour_pct": 0.97,
+    "mois_pct": 14.29,
+    "volume": 408000,
+    "volume_relatif": 11.86,
+    "capitalisation": 207999992,
+    "per": 5.6,
+    "bourse": "HKEX",
+    "secteur": "Distribution Services"
    }
   ],
   "Chine continentale : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -2939,7 +2939,7 @@
     "volume": 530000,
     "volume_relatif": 3.35,
     "capitalisation": 729033458,
-    "per": 18.5,
+    "per": null,
     "bourse": "BSE",
     "secteur": "Commercial Services"
    }
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1614079959482.2095,
     "per": null,
     "bourse": "LSE",
@@ -6462,7 +6462,20 @@
   }
  ],
  "erreurs": [
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+  "actu Anthropic: HTTP Error 503: Service Unavailable",
+  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
+  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
+  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
+  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
+  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
+  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
+  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
+  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
+  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
+  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
+  "actu Pays émergents: HTTP Error 503: Service Unavailable",
+  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
+  "actu Crypto: HTTP Error 503: Service Unavailable"
  ],
  "probabilites": {
   "NASDAQ:ANT": {
