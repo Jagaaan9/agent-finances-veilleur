@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T19:20:37.505609+00:00",
+ "mis_a_jour": "2027-01-01T19:30:51.884267+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46545.78,
+   "prix": 46599.43,
    "devise": "EUR",
-   "jour_pct": -0.65,
-   "mois_pct": -15.28,
-   "volume": 75.69998692,
+   "jour_pct": -0.54,
+   "mois_pct": -15.18,
+   "volume": 75.82813979,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.21,
+   "sigma": -0.18,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3657,6 +3657,20 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSndweGVUemJMbjZqU1ZBWTNPczByNTZSSVg5LXYtdGVjQUJZeC1yUGZ3OUdrc2dWcFNPcFRHdHJPQWJwbWFJN2EwbFRoWDhqS044dkxvR3c2bXlUd0J5WERhT2o5OW1SUjVwWDRpX3VGWW9PNHZvaXk1R2xfNHpFRUljYXNSUk9EeVE5SUFPS1Y3UGRZbVFTSVdobWVWa0ZPT0JlY1JaM3poRDF5SWM1WEJyaFNSTWRvSjA2R0RLd2xxNk1zYU1uZU1YOU1ZNlBRbUp4S1BDQjZuSC1leFBFczdNU2Jqc2Q1SUpkcjRZa0ZVbWxxRUpaRjF4ZktfUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 19:20:24 GMT",
+   "vu_le": "2027-01-01T19:30:51.884267+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K - FXEmpire",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUHF2VjZudEk2bzQwZnRTX0QyTThGbG9nSV9TUHZDTVFtbTlrRlBlOUR6a1ZrNDVYVGpuYWR3OGVCeTY5Rmk1MnBJTGd0eTBpd2E1REdzWlY4OURCTGh3WjlJZXNsMGlheVNMMURibGlrM19YNy1Gb2xIaDJDUGZTRmhjZ2RRdEN0cnVxU2pwLUhSMkc0cnQ3NXBHakxKc21pWElvVFJmT0VZc3JvTFZVNGNkVWNJS1hUdVF4RURQbWx5TE0?oc=5",
+   "date": "Fri, 01 Jan 2027 19:28:52 GMT",
+   "vu_le": "2027-01-01T19:30:51.884267+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Dow, S&P 500, Nasdaq Futures Climb As Tech Stocks Get A Boost From Anthropic IPO Listing: SOFI, BB, PYPL, CLS In Focus - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONUtWNEZySmZNeFc3b1dHSHljbWxwRFRQaVZhenZOaDgwMHV1TzJNSzBHQkRHQW9qSzN1Ym1UcE5pVkxpakRCcXZjUEhqVWk3NHNvLUVxVHJPS0pLUnczYTlUYVh3ei10dXVra3FLeXhuU01oak4zNGg0YkZ2eE85NG10Y3c2akZpZmM5LW44ZFhaUzNjRTJQbVlMd1JLNlFIeW5qcmdhbndaSGR3dFZOVmtWZGt5SUtEZllkVURpVFZnbTJVb0ZiR2JpUDZxZkM2MkpMNThhRVJnT25rbXdjampqdGFVN0E0SmUxenpxenl5bVBRZEJIZEt3TVNnOXBZYUE?oc=5",
@@ -6442,23 +6456,14 @@
    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT2Y2bjNQSk41MEw4bDVNNGlVUWk4WVphQ3lNN2RRZGVVQWRibFo5Mmk0Sl9kVWJzWlFqRzlILW5Xc0QtMlY1WTdxV2VQZ2lITS1GYnhUUjZPUVZWTGNRNWl1ZlA4U0RYZXZDakJyRFktOUs4bVBXUDZrZUpydEJ2ZnVLZ1NxT3hDYlhpNTdPZDJibEY5VlIwZC1mendCaVo5aExBcm5XR0lVSGotLWw3aUtoQlJoMWY3RjdwMWhka2Q4WUhwVHZRbi1QVUhOLVc1?oc=5",
    "date": "Thu, 31 Dec 2026 10:45:51 GMT",
    "vu_le": "2027-01-01T07:40:36.581214+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORmhKemNpTmxoLTlyYVdfV2gySDZHbF91UHdMdkJRdkVEdi1xUFo3UlFhVl9tS0hncVMxSks0ck1ieHpWOTFULU5SOXZjZHVYOXp5WTd1enNiVkhTUmRtV1ZxSnJnVlJOLVNOb0xmbXRUNUhVYm13TEQ5VzZ6MzVxTDVKcnpTWmJPNGoxemhvd1J6TEtRZGduY0V3Yndka3g3UUlOVy0xQ1ZJQjhIcEtMT2dET3d6Wkctek5ScEhB?oc=5",
-   "date": "Fri, 01 Jan 2027 07:33:01 GMT",
-   "vu_le": "2027-01-01T07:40:36.581214+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic publiera un ensemble de principes sur la manière dont l’entreprise protégera la vie privée des utilisateurs, selon son dirigeant Patil - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSlVOc3BqLU5faUgtMnJlMWxDRmlhNXJMR3RUVlV6UEZqWHFObzJZZ3dVVVdHcm9iRkJSYU1zLWRPczlrdl93NFVsU3FGczJaQjFPaEtoUmlmZHhqMFN3cVRaRExXajZkU3JxN3YyRWNscHZKSzNwMUlyWklSd2tVX3QtR2lfY3dHRFVFWHkyQjFWZlhiSHAtM1lBVXhFRlJ0MGNvdnB0YXVsemNNaTlYQmlxcTJnNFBLTV9Rb2toWXdkQ2c4c2liRlk1dkcyUzlyRms5T2VSc0N4cmQxWkM4QWJTNEMteU0wVmZ6RHdpbUg?oc=5",
-   "date": "Fri, 01 Jan 2027 02:38:05 GMT",
-   "vu_le": "2027-01-01T07:30:35.231755+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
