@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T12:42:08.031698+00:00",
+ "mis_a_jour": "2027-01-01T12:50:48.508439+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46924.54,
+   "prix": 46815.1,
    "devise": "EUR",
-   "jour_pct": 0.16,
-   "mois_pct": -14.59,
-   "volume": 37.31070538,
-   "volume_relatif": 0.21,
+   "jour_pct": -0.08,
+   "mois_pct": -14.79,
+   "volume": 39.12761182,
+   "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.05,
+   "sigma": -0.03,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Ricky Chiu - Co-founder, Group Chairman and CEO, PHASE Scientific Americas - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB4c2RYZHFPdmxpSXNVRzRMUks0aV9UbzBINlk4Z2tYS2U2bS0yaGxReTE1UWgwQ3o2Um4taDRnM3JHcXh3?oc=5",
+   "date": "Thu, 31 Dec 2026 16:43:03 GMT",
+   "vu_le": "2027-01-01T12:50:48.508439+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Opinion | US AI models are pulling ahead, but Beijing still has an edge - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa09TSDE2VkIzRG1EUkRQX1NOT0dGRGpxTUpibkJ1T2xLLWI5Si04TVBXbHI5SHVUdnVRQ1pkXzZUazFMcHFNR01QLTRrRmVySFhuQXF3NGZkLXp3cWc2el92Wkstb250RHdwdUZiRHlrRk1jYTY3TEVLR2l0RGFYSGF6aFVTSTBxYld2VE1RT3A5Ylc2TEdMS2VFbnFPZF82elRPUl9RYnhDejFmZk5lZW9R0gGyAUFVX3lxTFBhajN0cW9zRTRQb0EtRkJhT1ZoS2RJU3pnR1lGYWw0Q0xwSkNHOV9HUXo3TVppbHNLdjM4RllYbTdOWXBnNHJlSlNpU3NaSTBaeGtwb2ZENUpYZWd6c3hVc2p5Y1Z6aVZuZ3BSNkJzdW5TcUdIZmxJM3RsODI3Q19TaDY4cFc3RlhTWHFzRXZZNkJ6dVgwclFzMGZwUG9DRm9BcDNSWFE2SGVxS0FuM2V1R0E?oc=5",
+   "date": "Fri, 01 Jan 2027 12:30:06 GMT",
+   "vu_le": "2027-01-01T12:50:48.508439+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "BFA Law probes Diller's $48.30 MGM bid for fiduciary breaches - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUkxub2dJa0FTN1RpN1dFX3FEQTA4RDBzYzBhNy1kaHVvdm9WX0RnM1h1QktnNnlYazA5VkFiU1JTMmd1NlR5ZTJpUUM3dUR5X2tYSm9JeTdLRXBqN0Y5ZWtiX1RFcUpYS1VYdktsampRVEtXS19maGZFQThER3NIRWZYSkpHaUJoX0RQam5aejJlWkd5UXJXeUFieDBPTkxxdkNHNGdRbWJMenRPTGYwa0N2QnFVcnpXUUJSelN3U1NlbnlWby1r?oc=5",
+   "date": "Fri, 01 Jan 2027 11:41:08 GMT",
+   "vu_le": "2027-01-01T12:50:48.508439+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Ionis Pharmaceuticals (IONS) Cuts 2026 Sales View, But Is The Setback Already Priced In? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT3JFYVBxajlvSFBROVhtUGJXcTZDSFhyNFhEYVV4UklnaU1TQzFJa2ZKZzhUNWlXSTdYS0x2TE00Z2tDOXVrUHV2RVBrVE83d0R6WWhuQkxlelBVVm5Hc1R6SXRTWENoZ0tSeDFOMWNjSEsxQjhHblppZHljVlk5Ty1sNXkwdFJkcTRzcU9CZWZRZWNzVVZQdXl4U3h2LTJodzFXb3hBM0R4N2xjSHY5b1FlX1ZVVjNBRUNBcXZwR3RxZDA5T0lsQnZoMUVmSDlUM2dWWGJFVnhaZnhNV1hSRXZZQ2V2a2pFUm1B0gHwAUFVX3lxTE5xelZydTdTMlMzMl9JQlN4UUU5ejJiWE1teE53QmV6dTBjVEItX0duckxLR05PRGFuTV91d2lEVlVfcThySnVINlZjaUlSS3Z3YWFJcGo2bWktbEVuVThHdHlldzJVUFQ3aXVvb1JiM1ZoTXBQZk96b0NpaW5PQkRTYkFLWXB2eW9UWnQ2dzFxc0stb1FydVJ1bnltYVZSWXVDNzdtb21ESzREenFzUlppTTMzcklVSFJvdHF6NGduTjBYMUk5aG55dFBuOFpiOVQ4M3QzT3JMZ1RMVlgzazU2WVpqa28xcThpT2pyajk3eg?oc=5",
+   "date": "Fri, 01 Jan 2027 02:11:09 GMT",
+   "vu_le": "2027-01-01T12:50:48.508439+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Luda Technology Reports 20-Vote Class B Shares After Dec. 14 Shareholder Approval - The Globe and Mail",
@@ -6428,34 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNanRvZXJXcVJjalpwUnRMWHJ1Y05XVER2Z0hKZTJFdjRpSm9lODZMbHN4WnVJZWd0LUVRSjBTTjUweGNSRmVCZUFNdlJxU0JZd09EdDZkV0JLYXQzSENTZjctWUwyejZWQmtQNWtVdDRxNHJJNjZfMVcyT2llNDVyWFBLTUl1cGhMRXg0SHk5MV9mczk5V2VjaUlCaw?oc=5",
    "date": "Thu, 31 Dec 2026 05:45:00 GMT",
    "vu_le": "2026-12-31T19:50:36.115439+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Cardinal Health, Stock Of The Day, Offers Growth And Defensive Advantages - Investor's Business Daily",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUg2bDJKbUdYYUpOVUJKaDVPTHJ4bExmTVBDYVVhOWN1TzJUTXB6aTFYMHJWLUEyby1TdkM1NC1Kc1Q2TkxFY2RhalA1Uk8zVDJ5bXdFVEc1RzFmaktEZUc2MW41OXkyMDVYSmUzY0pWWmh5UzZtM0VaVGZOaE9kTUEybXVVUHhaVVhfWEVwUndrc0paREtXa3VNOA?oc=5",
-   "date": "Thu, 31 Dec 2026 17:48:00 GMT",
-   "vu_le": "2026-12-31T19:50:36.115439+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Defence stocks 2026: the winners, the losers and the reversals - Crisis Monitor",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcU5CWEdXU0ZvcXVWNWV3a1o2eWJPaUN5dUNDSEZ1eXlCVXQyMmJjM3FHZ21uLWZOMUcyYmtZaTRzYkhfTUdQcXdHLVpzVTFtUFdYcFFyZVRGdDhEVnlHQ0dsYnAtSGY3WTg3WjlVcGFJMnZ4THNETU5aWDhhMVBNV0hVelhiT3N5aTd1eg?oc=5",
-   "date": "Thu, 31 Dec 2026 14:11:46 GMT",
-   "vu_le": "2026-12-31T19:40:38.893772+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide - The Block",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMEgyQ3lzSkxaWmFucjJzTURWNF9MN1pZT1pRbHFKSlh6MTRBTzF0bUJ2WG92ZW1yTU9hVkY5TXVob1ByMUppWG4wejcxUi1YRFlMa2hndXloUGNtUHlFZlRqd3FQaVRwc2JpUFBoYXpRZnFJZTAzYmE5ZnRfRk11ZEt0eWtQRWhXdy1VUTA3RTZrVGs0UnVEOEZvRDRKYmFlQ0taX1dNRVhSOXM?oc=5",
-   "date": "Thu, 31 Dec 2026 19:31:02 GMT",
-   "vu_le": "2026-12-31T19:40:38.893772+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "actualites ANTHROPIC PBC (1ANT) - Action | US03703U1079 - Cotation XETRA - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWnRMSzVRMS11YVd4Y2VEVC1yM2psWldqSWFydEk5QzlUVVl5Wm1sWkFHdjVNdVRUc0V0R2VnaFNWdFItMFFoNk9JU1U2UUlMUVBmVF9CWXdiS1hSUWRCRUVuVEFwalVqM3FLak1veVF2WG1MT1NKUjVaUEtVa1RBcmtyNVlHa1FVcXc?oc=5",
-   "date": "Thu, 31 Dec 2026 14:01:42 GMT",
-   "vu_le": "2026-12-31T19:30:41.192081+00:00"
   }
  ],
  "erreurs": [],
