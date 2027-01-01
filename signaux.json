@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T13:20:35.228301+00:00",
+ "mis_a_jour": "2027-01-01T13:30:38.980971+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47020.82,
+   "prix": 46993.57,
    "devise": "EUR",
-   "jour_pct": 0.36,
-   "mois_pct": -14.41,
-   "volume": 39.75884141,
+   "jour_pct": 0.3,
+   "mois_pct": -14.46,
+   "volume": 40.27906007,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.12,
+   "sigma": 0.1,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa3piU3FqNTZDdnBGRlU5aTU1WU96cURkeDhCOElaYldVS3RRUTAwdEE3cl9pY3pLLTZDWFQxR0hvWGt1Zzd3MWVwTUlMeUtiMU5qOHFLbGVqdDBQVkhYQzJoSFZCbzZ4Ymd5bkxRR1BmU1VoN1pUb3BlLU1OOFFSbDZYQ1QyeHVmbFo5Mkp1MG81X043QlA3TDZXcW0yUW11b280Y2c2aVFPWjZfVmZUSk9qRGZ6N2tHS1BrYUhyZVZZUS1VU1c2VjhnamJfRU04bzN6THNxbHM?oc=5",
+   "date": "Fri, 01 Jan 2027 12:15:47 GMT",
+   "vu_le": "2027-01-01T13:30:38.980971+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "MSTR, CRCL, BMNR Stocks Rally After Bitcoin Reclaims $65K Despite CLARITY Delay - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNREJpdEdDMEZRYkZkcFF6cGNyQkxGQjlJOXdFRVZnM0RsUVN6VWZrSnYwV05PXzBCZTRkTmZoYkFxaGF6cnpwOWRfc3htVWgzMWV1OWtZam83MVQxSkV4RHJPclBiWlNHV0l1VllwczdRblA4LXRLN0Z1b1ZaR0FWTFotM1FsV0hoTjMxeVhkNWk3MVdsYWRrcXhDc3VQTlJPOFQxdndJQmlHdUNRazl3czZodERsUVdPRzA3cnEtSVk5UmdJZlZnbkJmN2lMS2I2OXBRdW9Kc3k?oc=5",
+   "date": "Fri, 01 Jan 2027 07:04:35 GMT",
+   "vu_le": "2027-01-01T13:30:38.980971+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le dollar termine l'année en hausse, porté par une nouvelle flambée du pétrole... - Fortuneo",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT2NTSWJxMzVLa3dfZU9Vd3JtdGg0OHBTa2wtc0lSNWZpaWs2b2JXdmppMG9SZW00WlJzYWdESVN0RUg5QzVJbnZ0XzNuWVFhY3hmREk3UnZTamlDcEFYRXVLNDZ2clRxV3NsZ1p6YVNIajdGVzlRM2hMb2pFSnhnRTdVcWIwTk5BZXVsTWwxMjBGNWlGVU12V0JDQXB2UXNlQ2dfc09CQ2VJTktoajhvY2IzR1R6eHdJUkVpNW5Fa3LSAcYBQVVfeXFMTjNsekp3VllpdGFBdlc3VUFaaTVlcXI5WUpqSTJQc1ItcUxiYXpsTG9wTUdPOTk3WmJWN0JCQTlzOEhkekRFMEJ4OEpMOHhkOXllTTZsMFVRQTZpb2J5Z0pBcWI1X2tXU29oSGFVNVJjVzJ5bkJ2LW5CM2RDeGNZRnd3cTl6bXBfQmxoemxDbjgzUjA3NGg1Zm9uWDlNN1gxSTRpV0dRQkVhbHhRcnFhd0lpemJyUjl0THZUN3dhTUVnTTlYOWx3?oc=5",
+   "date": "Thu, 31 Dec 2026 18:40:00 GMT",
+   "vu_le": "2027-01-01T13:30:38.980971+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Réserve fédérale américaine (Fed) injecte 20,5 milliards de dollars via sa facilité de pension livrée avant la fin d’année - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSXhzb01yaFZyM1dBeHZ6emloUWlPR2hxeldrcXJsQ1owUmZkNmdFQkktSEZJcXR3aHdmUnl0RnVnSE92b0Y4VDlPUWxGbGhMRUprZkR0cUdWbXFkb1hNdEZta1lNZjJnNEtwQXJxdURJQlB2SHczeXNTb2pkdTdmM3BybjJCaEVNOGdJTkwzZHM0bHk3bUtTdDNNcTUzOGZmSmVtYmhVSjFCTHc1Q3ZlWmNxOURnalFJam9RZ01GSFRHakRKYzF2TmJkN3FCMGhTRWNFM1RvVDdIcTdNeHBFMW5ibi03b0c1UmdPWWd0OA?oc=5",
+   "date": "Thu, 31 Dec 2026 16:03:11 GMT",
+   "vu_le": "2027-01-01T13:30:38.980971+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong private jet hub rebounds to pre-COVID levels as IPO boom draws wealthy dealmakers - Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTnQ5WnE0b2hFOFpxWjhVWVBRTElCYzJteTk1ZVNpUGV1UEttZU13RS1PU1FiN05FaVdiZUk0S2VydUVnUF8wSlBNR0M4Z2psQm5GdlYwR2VGdmZFZ2FwM3dSdTdvbjJfUUtNeVItb280dHJQcGtfbFB0LWswQUZRM3pFeGpqU29SWkt4eFBHMkU?oc=5",
+   "date": "Fri, 01 Jan 2027 05:30:00 GMT",
+   "vu_le": "2027-01-01T13:30:38.980971+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Oracle (ORCL) Stock May Be 41% Undervalued Despite Fresh AI Chip Financing - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR2Ntb0ZSbkZfSExmcnAySGEzV1RHY3RtTkxTVXV6b3YtUjEtN2tXbDNwTl9iNlZDcnFfTDVuUFVoWVZ3NDdMRlM4d21JUHVSRy1ibzNzbFIzTGFxdm1KSDVXM3VIcW5iMnJ3UzJ1N00tblF4VXpoelg0MEhIN0xtbHV2UHpadWZTRDluREFGNjRDS1U?oc=5",
+   "date": "Fri, 01 Jan 2027 13:07:07 GMT",
+   "vu_le": "2027-01-01T13:30:38.980971+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and select consumption stocks - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQcDFpeFVUVVhKS0huWjVsTFRDM2U2eWQxY19sVzJmbC1NTGljN2ZqeTlSXzB4eWU0SHFCY2tNNUpUc0RaSGxOdDJJQXBtZGRJTVhmb0pjQ3MzaDFzcHM2bHJDTTE5djRiaTBWbHVlWWZWUGtxMWQ4Y3UtNmN2d05pRHZWWjFVQ2NPZW93azJlZU9ETEpUaFZIdkJTbkZOellPZHo5Y3ltRVNXQlhjRE8zdXhVQU5yWE9TTFZGOE05bkZueXhNZ1hrSlB6aGVUNUFvajd6YWRRdTNUdlBmTkEwOWZVbWVXS1lGS19HWFBzdHk4aEFoUFRYVXdrbkFod1NyVC1GYm81SzV1bEFsNXVr0gGUAkFVX3lxTFBtUVQ0NHd3UDI5dUpnRTcwWXBPMkpCU3U1QmFMOVJ0RmtjaGU1WVVsMUlQMDlkZXV3YzJFOE8xQzJUZ080MWxTSzE2N2RYeXQtdXBQZGgtVkNrVUY4U2dobDVVeU9rVmxlLUx3UldfRzJXUWt6V3gzMHdPN3Q4cGZjMXd6ak90Rm5LMl85VWQ3QTRocDZONU1iWlhfcG83UzJfLWRaMzVYVXBVQ0xSakU5MTcwMzk1bG1ITHdCbEswYTFPZDBZMHdCb05GNVJfdHFCLXFJdHE2SncyeHh2a1pkTkVvLTlXRUdkVWJvZEFvd2Y0aTFkZlRtVk53Sk1BOHpVZ2dwRTlkcVc0NkJzQjBhYmpuUA?oc=5",
+   "date": "Fri, 01 Jan 2027 13:23:05 GMT",
+   "vu_le": "2027-01-01T13:30:38.980971+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "SpaceX se serait servi de Claude pour améliorer Grok, Elon Musk conteste - L'Éclaireur Fnac",
@@ -6407,55 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkozNkRNdi0tWXh4WUkyM2dRcnhPd1dJQzRyckFSazA3OWRoNXh1LVFsLU5RZjV4bkhSclRMTlJZVEVxQVoyeDhDMlR3NWhyQVlrQWZ5YjlrSXdyc0N0YVdndGNva2JnTDlCQW9wZTZfQjNCTGk5MFN0dHpuOHJ1REYyN1BPYnB4MEtOcTNnTktuNmNhWVY4aGl0OGotN1Y2N0VTazJMaGVTc1JJNi1OOQ?oc=5",
    "date": "Thu, 31 Dec 2026 06:43:00 GMT",
    "vu_le": "2026-12-31T20:50:39.322199+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The Case for Selling American AI Chips to China - Reason Magazine",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaUtTT2dUZVo3Qzh4bFFldGJXWXFfTDRMbEthdmt2RGVZaVlkOC0yMWkzRmJjMHZPdzZRc3lzSUZ5c2QwYjlMR2pMcGpnTEphd01meEhKdUl1VHRkZzhKOExDM1JtdWVxbl84LVJtNnotZDl5LWpCZFhyLTdfYWxGejJNcDQ?oc=5",
-   "date": "Thu, 31 Dec 2026 20:41:55 GMT",
-   "vu_le": "2026-12-31T20:50:39.322199+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZHBpenY3X1Q2RnVuNGRCUHczaE1CcUs3QUpueXpzNml0TGFRZy1uMkFNTXJhc1pydjVoWEllRjhmTEdUSFd6WWtkcWhpZU5sdEE2Wno1WEFscHduWnhuRFVjalNaX1FsZGRHTmx3aF81S0hxdERGcUlNcjA2bS1nUFhNamx5NlVzT0pucXFBMUpvMllIRy1QbGpLZDE?oc=5",
-   "date": "Thu, 31 Dec 2026 18:00:43 GMT",
-   "vu_le": "2026-12-31T20:50:39.322199+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "After a Brutal Year-end Selloff, Wall Street Sees Micron's Stock Regaining Its Mojo in 2027 - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVFKX0FCSi14cTVFY3ZmMnh4bVJVMkpmaTd0NUt4RjJRRTBaQUlfRExZUlpUMmlsYmF0MWJYRmJvdTlMbUNSeWEtV1A1YkV4U1RIck1Va1lNWE5IU1JPNDNONmJGV19JS3pyVHRnYWhlalQ2SmRYcUZUbUEzQkZVbXNtNkdUa3AzVWhGYUtiRnpZeTJHbUJ3M2VkZEJzVkR4NUVpaQ?oc=5",
-   "date": "Thu, 31 Dec 2026 17:53:21 GMT",
-   "vu_le": "2026-12-31T20:40:34.801437+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "10-year Treasury yield hits 5.17%, highest since 2001, as Iran war fears rattle Wall Street - CEO Economy",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0pDZHBkcGQ5Y2kzUWV2OWFIeElYMTJtQ0k3cDF3dDhnOW1SdF9ncEpwbWpxSFlTVHZRTy0wUWQzZ2I3S1A4UXRmbHFVYkZhZ0E0aktzSlhNN2VGS2gxNUgwT0p0ejJJV2FkcE5KZE0zbld4el9RWndNYUlNaGtoRER1MXhqWUJTYzJXaWhucWF5ZXo4c05XcGZIaS1Nc0h0eWc?oc=5",
-   "date": "Thu, 31 Dec 2026 20:25:34 GMT",
-   "vu_le": "2026-12-31T20:40:34.801437+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Figma (FIG), Why Is The Stock Getting Fresh Attention? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNi00SjVrcnZjNDlOYTc3TUp0WVpIajdwOXRLalN2OTdNeEhQX0xiUVNRNy1rLXRENFpZQTVtRkI1M09TS2hrbDBhS1pNaWNIN1hTdU5FNm10SmdJek1YV3BXVHluNnkxOExzeTFDMEZYVVBSdHpRR1FhV2hEUndJTFhiVl9uRVV2ZDFuaktyc2VXdk90cEdJR3RPVnhIaVZiRGlzYS1jOS1rT0dwclhuddIBtgFBVV95cUxPc2hneDZZM0QwaWNZMFM5UFhzNXZ2Ym5YbjRZTVVuMTN0ZnVSSUprTTZhU1F0cmdOS0ZDTkNhTHVRSWM4bTh1TkxXUWptOEQ0UE85amtxTW9Za0J5SjJ1RW9fRktDVDBYSkpqZm81VElHSzFxSFpZS2x5bG85Rm1HRnp2TXRsUDF5MlNXSjFIQ3VlVzBxQ01wSXBZcDhjTlV5UzlwRVphVzhTdGVEeWMtNU9ZbW40QQ?oc=5",
-   "date": "Thu, 31 Dec 2026 20:11:24 GMT",
-   "vu_le": "2026-12-31T20:40:34.801437+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 31, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOUlpVHNZT1VtMWs3alZfNVpEOTlyMVBpZU5LSlhqVkl1V0NRREpGSnpHa0VkVVQ3T0dvVkQ5LW1NUXJaZVFWSHNuQlk0V2hVVlVfb0dWUWdRZHpubDl2TWVYcS12VVRTeVUtcFZ0dHBzWlZsOHE3SWNjU3lfaG5QWnM1b1dOS1Y4MEhFNHZWemNjdUdpV1FzWUY0TUtkMjlYRnYxWUJvUUNpVzZIdVE?oc=5",
-   "date": "Thu, 31 Dec 2026 19:03:49 GMT",
-   "vu_le": "2026-12-31T20:40:34.801437+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSlE4SXdrUWpZSkJtcWNRY25MbFhTdFlySGx3WWwyR0JRMHYtajZVa2FLUERsZFdJdVByMWxmOUQtNVN6aUYyNTR0NmRjZ05QRFpXUF9ocGFJRFlqSHVpX2F0YVA4UGxNQ3kwejJSNm9UTGtOVENzdUg3OFEwSU41TVdXa3VaZlkwT2VEWlVldE1KYXNKcWRRd05vbGlDREU?oc=5",
-   "date": "Thu, 31 Dec 2026 19:42:31 GMT",
-   "vu_le": "2026-12-31T20:30:39.887290+00:00"
   }
  ],
  "erreurs": [],

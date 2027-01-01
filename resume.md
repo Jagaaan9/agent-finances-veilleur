@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47020.82 EUR, jour 0.36 %, soit +0.1 sigmas (1 jour sur 1), mois -14.41 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46993.57 EUR, jour 0.3 %, soit +0.1 sigmas (1 jour sur 1), mois -14.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -65,7 +65,6 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - ARS Pharmaceuticals, Inc. (NASDAQ:SPRY, secteur Health Technology) jour -10.55 %, mois -10.79 %, prix 3.265 USD, capi 328225225, PER None, volume x1.02 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - McBride plc (OTC:MCBRF, secteur Consumer Non-Durables) jour -0.84 %, mois -6.12 %, prix 1.765 USD, capi 287815532.6529, PER 7.9, volume x355.91 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 333727714.76940006, PER None, volume x151.18 la normale
 - Wynn Macau Ltd. (OTC:WYNMF, secteur Consumer Services) jour -4.61 %, mois -11.18 %, prix 0.4402 USD, capi 2332542914.63781, PER 6.5, volume x90.15 la normale
@@ -75,6 +74,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 253125000, PER 103.8, volume x45.68 la normale
 - Extendicare Inc. (OTC:EXETF, secteur Health Services) jour -3.14 %, mois 6.94 %, prix 21.58 USD, capi 2048234805.1297998, PER 22.3, volume x39.3 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 736467517.0376999, PER 8.5, volume x32.19 la normale
+- Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 458341606.2018, PER None, volume x28.89 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 8.33 %, mois -57.24 %, prix 3.25 EUR, capi 358675432, PER None, volume x0.57 la normale
@@ -331,6 +331,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail
+- [Marchés mondiaux] MSTR, CRCL, BMNR Stocks Rally After Bitcoin Reclaims $65K Despite CLARITY Delay - Stocktwits
+- [Banques centrales et taux] Le dollar termine l'année en hausse, porté par une nouvelle flambée du pétrole... - Fortuneo
+- [Banques centrales et taux] La Réserve fédérale américaine (Fed) injecte 20,5 milliards de dollars via sa facilité de pension livrée avant la fin d’année - Zonebourse Suisse
+- [Chine et Asie] Hong Kong private jet hub rebounds to pre-COVID levels as IPO boom draws wealthy dealmakers - Fortune
+- [Intelligence artificielle] Oracle (ORCL) Stock May Be 41% Undervalued Despite Fresh AI Chip Financing - Yahoo Finance
+- [Pays émergents] Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and select consumption stocks - Livemint
 - [Anthropic (FR)] SpaceX se serait servi de Claude pour améliorer Grok, Elon Musk conteste - L'Éclaireur Fnac
 - [Marchés mondiaux] Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices - OrissaPOST
 - [Marchés mondiaux] US stocks post slim gains in worst year since 2022 - Financial Times
@@ -439,12 +446,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Le dollar reste stable après la publication du compte rendu de la Fed - agefi.com
 - [Chine et Asie] Wall Street set for weakest year since 2022 as AI jitters and rate hikes weigh - China Labour Bulletin
 - [Crypto] Bitcoin pinned below $50k as 2027 heralds more rate pain - Yahoo Finance
-- [Anthropic] Anthropic Stock Drops 5% as SpaceX-Grok Controversy Raises New AI Risks - Coinpaper
-- [Anthropic (FR)] Anthropic, l’entreprise qui commercialise l’IA Claude, reconnaît avoir partagé des données personnelles avec un tiers à l’insu de ses utilisateurs - RTBF
-- [Chine et Asie] China court declares Evergrande’s main property unit bankrupt as debt crisis deepens - The Economic Times
-- [Résultats d'entreprises] GE Stock Tumbles Despite Earnings Beat As Cost Pressures Margins, Cash Flow – But CEO Sees 'Momentum' Building - Stocktwits
-- [Défense, énergie, matières premières] AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade. - AOL.com
-- [Anthropic] Is Anthropic Stock a Buy Below 170? - Nasdaq
-- [Chine et Asie] Xi hails resilient economy in New Year's Message - 香港電台新聞網
-- [Intelligence artificielle] Indonesia denies Nvidia chip re-exports amid US scrutiny - ET CIO SEA
-- [Défense, énergie
+- [Anthropic] Anthropic Stock D
