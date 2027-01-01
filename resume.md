@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44696.34 EUR, jour -4.6 %, soit -1.6 sigmas (1 jour sur 9), mois -18.65 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44805.42 EUR, jour -4.37 %, soit -1.5 sigmas (1 jour sur 8), mois -18.45 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -196,8 +196,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -332,6 +332,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times - The Economic Times
+- [Marchés mondiaux] Chevron Posts Highest Revenue In Four Years On Energy Rally – CVX Stock Heads for Best Month Since October 2022 - Stocktwits
+- [Banques centrales et taux] Salaire minimum allemand : 14,60 € au 1er janvier 2027 - Admirals
+- [Petites valeurs en croissance] Cenovus Energy (TSX:CVE) Stock May Trade At A Discount As Fusion Interest Builds - Simply Wall St
+- [Défense, énergie, matières premières] Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don't Have - 24/7 Wall St.
 - [Anthropic] S&P 500, Nasdaq, Dow Begin Week Higher As Anthropic IPO Filing Rekindles AI Enthusiasm — MSFT, AAPL, CART, VZ In Focus - Stocktwits
 - [Marchés mondiaux] China's Chip Giants Are Still Overvalued After A Brutal Tech Selloff. Their Troubles Could Last Until 2029. - International Business Times
 - [Marchés mondiaux] Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices - DD India
@@ -441,9 +446,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - Nasdaq
 - [Résultats d'entreprises] The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead - 24/7 Wall St.
 - [Crypto] XRP price at Jan 1, 2027 at 3pm EST Crypto Prediction Market - Robinhood
-- [Bourse de Paris et Europe] AlphaValue initie le suivi d'Exosens, le titre grimpe - Bourse Direct
-- [Intelligence artificielle] Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - The Globe and Mail
-- [Crypto] XRP price at Jan 1, 2027 at 12pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Buy Coinbase Near $95: Users Are Fleeing Binance, Giving Patient Investors One Reason to Size In Slowly - Yahoo Finance
-- [Intelligence artificielle] Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - The Globe and Mail
-- [Crypto] Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K - FXEmpir
+-
