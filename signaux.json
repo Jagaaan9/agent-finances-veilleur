@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T12:00:36.185073+00:00",
+ "mis_a_jour": "2027-01-01T12:10:36.951082+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46973.58,
+   "prix": 47001.08,
    "devise": "EUR",
-   "jour_pct": 0.26,
-   "mois_pct": -14.5,
-   "volume": 36.6239306,
+   "jour_pct": 0.32,
+   "mois_pct": -14.45,
+   "volume": 36.69378197,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.09,
+   "sigma": 0.11,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Au troisième trimestre 2026, OpenAI a perdu 13,5 milliards, soit plus que les pertes cumulées de son concurrent Anthropic depuis sa création. L'entreprise prévoit de brûler au total 45 milliards en 2026 - Developpez.com",
+   "lien": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQZVJxN1Vrb3pBczNCb2pBNHBnaW9CSm1KUlAzcUZaV1Z0Y3YzU2ZfLUtubndfdUp2UVEwb0VjdUtKel9ncFBrV1VmZUFKY2hDVzliaEFqMjB1R0x2OUZ1ck92dzUxOU1fNjlPTjVkS2VZMnktRTJmRnBYNFB5cHFVQzB4dUk5Y2NaOUtUY1pFZnJQMEp4azVhYkFBQTcwdzlXSlZkTm43OGRpaTJuUGVFUFF3dmVVbXMxUWZ3ejN0Yk1XR0RuQUozbHF0ZC1uUVBtRUxKZ3lyVEtjaEFmZzJ4am5SM3lYdHE5ZTdKdlByYnNRWWJZTVVsMkNSbnRSOFoxSjNCQ0YxRElUSzl1ZllIMV95OVVWZ215aVhsTmozNUlNdlJzUjZ5Q0tRWF9sTmZMOVZkRzNRTGZRZ2JvQXJUcXZYTUNEc3ppUGxvbTVwOHdPSWQweG1LT29wS3ZpUnk5OThpWFd5SlFyNm1Yb18zR3FQYVhFOFBs0gH-AkFVX3lxTFBBTk1vcDZ1bk0yWk5hb3drWnZIcV9IczNReVFkYm9yVmU0ZnF2Y2V5Smg4bkROTW5xTkdBT3pXVlpBU2NidEFVMEpRQTlVS1dfSXJlb3VfNmNETWpWNVNvanNqS3NYa0xYOFJ2TUpNUlJnY0pqREZ4eGQyTExzWFc3NlVaQXNxRjI4OUNYUUtZUTgxZVJLM1BBc2YwdW9YT3ozSXZCYnM1OWc1TWcyYjdoSDdQQmlrc19VeWpyeHZvN0xXeGpUREk3azlna0pRT0JkNWZUUXd3eC01QVZJdDd6LTNBVk9YbF9SRlppQzlXMnhSOWV2dVhqZHFTcFN3d0MxMGFNQk0yRXBvc3FCVjNxbDcwWXZMQldnMDZHTF9BYll0N2ZRU2JiQUpUMlZ5ZTFtVlB6bmZoeHhvLVNfWXIwS2FaRU1hNXVzUTZKTG1yQUlkMUxmdW5mWjFmTm0tVThEOVVid1g2QnBqZlRXemEwZ0VEV3g2M2RNN3RBMmc?oc=5",
+   "date": "Fri, 01 Jan 2027 11:49:00 GMT",
+   "vu_le": "2027-01-01T12:10:36.951082+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Stellantis vend sa part de StarPlus Energy - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMEFaY1kwSDJCRWIyMGVuOC16eEh3akZQN0EwcDN4U2xaOXV0aUlNN3VDckw1TGhDMFAzMEc2cWpiRmlaMUozM2FlWWxHZGxsNGpCVGdsdXpLVTRuZUg3VnNWaDB2aUZtNDFkdHp4Q0lWOEJNYmRNeTQ5eW1IMHg2NzA5X1Q4WnI3YjlaMTdYaHVOQkFhOFBhc2l1aV9RR3AtZl9QSTNrYVR1d3hTcWE1Z3BlSmVodGZwWkIyS1dHSHNBZw?oc=5",
+   "date": "Thu, 31 Dec 2026 15:12:00 GMT",
+   "vu_le": "2027-01-01T12:10:36.951082+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGtISkp6czMxUHBXWjZKM2dpN3pCb2pIdkdsNFdOUHpLMFpoWl9mNk5ZZHY4R2t0cDlQM1V1S2NjODJNUFhydVdldl9WdFFJX0xBXzkxaERHUjItcXprYTVtaWthRDV4OVhFOTlVSW9nWXM4ZEFoTVRyQTRnR1JNM0NCR1JSZUlHT1lxVC1tQ0RsUU44TE1vSEY0RlVTZw?oc=5",
+   "date": "Fri, 01 Jan 2027 11:37:18 GMT",
+   "vu_le": "2027-01-01T12:10:36.951082+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Blueport Shareholders Approve $1.2 Billion SPAC Merger With SingAuto - Pulse 2.0",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmxjOWVqOUsxd1dCLUlQWk1OVDhmS3RvNmg4NldOcUNDQzZ3UFVDZWxhQjhSa1FNdzFsZU9jOVRmQm5PNExoZXQyN3h5RVd4NjVYUm5fYUV6bGxTeFM1WXRYanpQSmRqakI3MDVXZFkyQWpDZWlSbFlFSndvakZMM1pHY1NlSjNReGRSVEF0eW8?oc=5",
+   "date": "Fri, 01 Jan 2027 11:59:52 GMT",
+   "vu_le": "2027-01-01T12:10:36.951082+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Buy 5 Aerospace Giant Stocks to Enhance Your Portfolio Returns in 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbDFMWkdSdzZVMFpKNGFaTHlrZ3ByOXJIQ0tCaHJtb1p5RXRvQnpuNnZGNWgxa2djYWZRQW9CbWhBMmV3bFkxLVdYSmFpcThuZlRTYW9ObVB2QWItaHVsb3g4cHhTRTl2RkppU0NfQWJVQXF2a1NNVHBaeHBqRDFBVGRvMmFkZFJSdkYtYnNEd2xjdjFtYW1VeTNfb3dtR3VYbkhGVlhKZ2ZiRXpqR2dLVlppN05XTklFTWFkNW9icklLRGlJZVJqV2JPcURLZERvTFJERl9zck9teUJ4eGMwWWR6bnpfelpIVlB3MQ?oc=5",
+   "date": "Fri, 01 Jan 2027 02:41:55 GMT",
+   "vu_le": "2027-01-01T12:10:36.951082+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Jan 1, 2027 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjktckhnM3RmbWtZMUdhMXVRam9tR1hKRU80T2tyaDNFa3JDRnFHcFBWdEVzcEE1enFVclJ5VUZ1VDZjQ1JwTWRMellqcG1lNDBseVpvNllDV1MycWpvRElOOS1vSGdpV3lITTZic09hNkdmWFVwSEJUbUNVMml4MFIzSC1yeGlHRVI0eFVEamJwWjc0azk4M2FqMThCSDZfaXVDd0REZlNSTWQ4?oc=5",
+   "date": "Fri, 01 Jan 2027 12:02:39 GMT",
+   "vu_le": "2027-01-01T12:10:36.951082+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Jan 1, 2027 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0VIQk94bHVqclMxampjMmFNY0hhS0NYdWRQWi1INUduQ0pOcmRGWFMtUGwtNTdleFotb1lud1ZLRjA0bXZpRU10S1ZicEVlb2ctX1FXNVpwelVYN3RTaDZqdzM3cVhKMVVLRDBvNnFSRFlQS2ZERlRSZk9TUEhFREplVG9RLS1JYzFTTUtUZXFHaHBsbnJ0QWZUQWNrd3A2WXozdlo0ODVpTUJj?oc=5",
+   "date": "Fri, 01 Jan 2027 12:02:40 GMT",
+   "vu_le": "2027-01-01T12:10:36.951082+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Dow futures crash over 290 points: 5 things to know before Wall Street opens - Invezz",
@@ -6408,55 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVlTQnpNVDNqSVhoY0RNNjdPcTJWSkhZa0k5YkltSF8xRGFRWGVEb2t2cDFJNnN4NDdmdEJqTkhrcFdfV0JmbTFXWmVLblRxSkktTUd6c3h0SEFGWkpFM251dEdnZGwwNDFPREZVTXA1MTc2YjNiNUtBRmstVm5EUlA2OTZJcEI0MHQtaEFRRlYxZzFpeXFrejJyRTNSZEdUbkFOS3cwdlZTcEthN1pYdGw5bGNud21NUFE?oc=5",
    "date": "Thu, 31 Dec 2026 08:43:00 GMT",
    "vu_le": "2026-12-31T18:40:38.844209+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "The Gabelli Global Small and Mid Cap Value Trust (GGZ) Down 3.1% - GuruFocus",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMFdNZm1hVlp0bnU4azRlTVFPSVFrUmFVSENEMmtQSXoyQWI4SEhtLWg5TGQ4WVJpcWU2OXk5alNIVi1Pa2hVZWNSMEI2S3QtLUR5ZU9qUVVRUDE5T3QySXZpY3Z4VkNRRHNlVExtb2dldHd0Tzd2NDJfLWk0WXUtYnJaRzB0RnpLTF9qeWVpcDFkeDB6OTNUaV9lNUdPTFRr?oc=5",
-   "date": "Thu, 31 Dec 2026 02:30:25 GMT",
-   "vu_le": "2026-12-31T18:40:38.844209+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Lagos, Harare beat NSE dollar returns - Business Daily",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY2dVTzhRTzNTaTRQUGxqZWQxWklPN01sTjZZcGZnN1dkaFFReEJrR1RyR1UyZlZibzF5RjR1SE9fdzRlUEpsdmp5N2p4SnNpVkFIT0FRaWdRd2JxbXdpMi0zQ3NrN2ZDSGxES181YkxGVzdKSXFsTWtNdG9VOFU2ZF9OaW9NZ1czekFINkF2Y0xkWHRNcjF3YlBsUUJTdEUwX3ptSFh0TXZZSU1R?oc=5",
-   "date": "Thu, 31 Dec 2026 18:30:00 GMT",
-   "vu_le": "2026-12-31T18:40:38.844209+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Strategy vs. Riot Platforms: Which Bitcoin Stock Has the Edge in 2027? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObFdOdVZBNzZmdFZuamltTXM5VEJHcGFKUUFqYTZoU0g3TFhCZElSSW9ua0xzZ3FMd3FWVmpkVGU0ZjhuMzZYdWVxNWI4UmdYTkxfbDJZSVZpNlVPMVVWSWFxSGhvcnBJRmd4S1Vpc01CUV9EMWpxdUEzR3ZuajZRM1BhMEl5TjR1UWlmOFU0RDVTZ1NfNm1R?oc=5",
-   "date": "Thu, 31 Dec 2026 12:22:00 GMT",
-   "vu_le": "2026-12-31T18:40:38.844209+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Cathie Wood's ARK Owns About 1.6 Million Anthropic Shares. Today the Stock Is Falling 7%, Cutting Into Its 34% One-Month Rally - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUGFzdlZsU0YyYk80bzViRXdaazJISzNSd2o1STZWRWl1ekJoMmFMZE9iVEJYcjlXOXVjMEE1U3hQcHR6ZjRWbDkzT0o1bmJtN3p2dkVxMnVCOHZ6MFdiUjU1a1lLQXhDenVrLTJ6WWpnRGpOUHkzV3Y1Tk9JaTFBX2E5TkFqbTlUZkMtYTRISWtUWmRESXg4MTZGcm5zM0o5WlpjTGQ3cjgtVlNoZmpkczA2alFMdzdEaFFFbDFVU3c1WFhGTTN0aFU1SXhXTjlhVGdXU3NtNFZBaERVYm9POE5kX3NOdE1PR25adjduM1pybnBTRl83OQ?oc=5",
-   "date": "Thu, 31 Dec 2026 17:54:00 GMT",
-   "vu_le": "2026-12-31T18:30:41.638286+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine l'année 2026 en modeste hausse et à la traine à l'échelle mondiale - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQdHUxMVVzWlVTWFlIMU95RHYtZ2lqOEZ6Q1o2RGpXVUtaNlA1TzVBaXNoa1I4WXd1SFJSWS1ZNVVSN1BpZzh0OUlJYnhwcWdGN0M4NVJVcWhVUE5TT1V0Nnd6UTdITC1IbmJzTFhuZXBZWC13Y2JWc0FjY2ZKejRTWGlMQXR2YldBc3dBSnFub3hkZDR4c21aWmVCZFk4a19DaGZjemtucTZ1cnBhYnF0T3V0dDMySGZqODJ3Qkh3WXVKc0JOYVFJeG1KN0JBVGdYOXAwLS1YYnpYOUVCa1dQUWgwZWJRdGlyaVdyWjZjSE9pQzZUZ0lrTTdHQmFBZWdxQ25XdVZ4eks3WDNGMGpVdWVxWTNrcllfZkVMdQ?oc=5",
-   "date": "Thu, 31 Dec 2026 13:44:00 GMT",
-   "vu_le": "2026-12-31T18:30:41.638286+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les traders anticipent trois hausses des taux de la Fed d’ici à juin, alors que les risques inflationnistes augmentent - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNW4zQ01UbnJ0T2JHbHB1dkZmRzkzRFFrNjdFN1Y2cmttbFh5NHpLV01VT0lXRUlZUTdVMEFjbjBqdnY4YjBNa0FIZElIMXRDczl3R2ExUXdlcTdkVFFsdjY0V3UtRHBwODRWWDlTYnVZdnZUVXlvWUI5M201YV9lN3FYRG16WFBKWk5lSVVMVVgzVm9fYXpDc2s1SlhMYk9sU2Jwbk1CVTcwMHNNc21Yd3NpMzhuVG42X09qcmdZOTJXVXpTcU8wNjN6SGI3aG1sSksxRldpaDVsNWNqNFROcExUREt6VzljQU1peTNWMA?oc=5",
-   "date": "Thu, 31 Dec 2026 18:22:14 GMT",
-   "vu_le": "2026-12-31T18:30:41.638286+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic's New Year's resolution: Slow down AI if needed to stop hackers - CBC",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yenNzMnprcFFXbXBGWHBFRjF5Y0RVLXM3WDlaYUNrN0ZxR1hHVXltTWdyMW9xbEpXbE4ySHZHeDB2UDRZd2pDaHpRd2RZWlFmbThPQzRjZWZtR2hMaHBQdW95ZXk3MXdJYXd5a1FuRW82NU0?oc=5",
-   "date": "Thu, 31 Dec 2026 17:30:37 GMT",
-   "vu_le": "2026-12-31T18:20:57.110687+00:00"
   }
  ],
  "erreurs": [],

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46973.58 EUR, jour 0.26 %, soit +0.1 sigmas (1 jour sur 1), mois -14.5 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47001.08 EUR, jour 0.32 %, soit +0.1 sigmas (1 jour sur 1), mois -14.45 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -50,8 +50,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498876071.1596, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498808, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300315, PER None, volume x2.84 la normale
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400009, PER 47.6, volume x1.37 la normale
+- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795673.48479998, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974316, PER None, volume x0.63 la normale
@@ -332,6 +332,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Au troisième trimestre 2026, OpenAI a perdu 13,5 milliards, soit plus que les pertes cumulées de son concurrent Anthropic depuis sa création. L'entreprise prévoit de brûler au total 45 milliards en 2026 - Developpez.com
+- [Banques centrales et taux] Stellantis vend sa part de StarPlus Energy - Le Revenu
+- [Intelligence artificielle] Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks - Yahoo Finance
+- [Rachats et fusions] Blueport Shareholders Approve $1.2 Billion SPAC Merger With SingAuto - Pulse 2.0
+- [Défense, énergie, matières premières] Buy 5 Aerospace Giant Stocks to Enhance Your Portfolio Returns in 2027 - The Globe and Mail
+- [Crypto] XRP price at Jan 1, 2027 at 8am EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Jan 1, 2027 at 8am EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Dow futures crash over 290 points: 5 things to know before Wall Street opens - Invezz
 - [Banques centrales et taux] Cybersécurité : la NSA désigne les algorithmes de chiffrement à remplacer en urgence - Le Revenu
 - [Chine et Asie] Binance Market Update | Copper Miners Rally on Trump Tariff, Bitcoin ETFs Draw Inflows - TradingView
@@ -438,11 +445,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] South Korean trio demos hybrid AI chip design, but CUDA, efficiency claims leave gaps - digitimes
 - [Intelligence artificielle] I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - The Globe and Mail
 - [Résultats d'entreprises] Robinhood Warns Fading Profit Tailwinds Could Reshape Markets in 2027 - JournalArta
-- [Pays émergents] India Market Cap 2026: Growth Slows to 1.3%, What Next - Univest
-- [Intelligence artificielle] I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - The Globe and Mail
-- [Pays émergents] AI Bust Insurance? Why Global Investors See Indian Stocks As The Hedge For 2027 - NDTV Profit
-- [Anthropic] Weeks Ahead Of Expected Anthropic IPO, DeepSeek Launches Autonomous Coding Agent To Take On Claude Code - Stocktwits
-- [Banques centrales et taux] Le cours de Bitcoin et d’Ethereum en janvier 2027 : 4 dates à surveiller - BeInCrypto
-- [Banques centrales et taux] Banques centrales: Les hausses de taux que l'on n'attendait plus - Boursenews.ma
-- [Banques centrales et taux] Les cours mondiaux de l'or devraient augmenter de 50 dollars l'once d'ici la fin de 2026. - Vietnam.vn
-- [Chine et Asie] BABA 
