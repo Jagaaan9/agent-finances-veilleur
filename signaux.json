@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T23:40:35.469344+00:00",
+ "mis_a_jour": "2027-01-01T23:50:35.272102+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44805.42,
+   "prix": 44960.78,
    "devise": "EUR",
-   "jour_pct": -4.37,
-   "mois_pct": -18.45,
-   "volume": 166.95042532,
-   "volume_relatif": 0.95,
+   "jour_pct": -4.04,
+   "mois_pct": -18.17,
+   "volume": 168.82810162,
+   "volume_relatif": 0.96,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -1.47,
-   "rarete_1_jour_sur": 8
+   "sigma": -1.36,
+   "rarete_1_jour_sur": 7
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Deborah McDermott - Founding CEO, Standard Media Group - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0NEpfNm5jZUk4Q2xBV0NHY19UM19SUkJadlRqNUNhYW1aLTdtWl83RmJQSG1ENmtMUnpaVmtfZmhVSG10MldSay0wOEg1UQ?oc=5",
+   "date": "Fri, 01 Jan 2027 23:45:19 GMT",
+   "vu_le": "2027-01-01T23:50:35.272102+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Quantum Computing (QUBT) Stock Dropped, So What Is Driving Attention Now? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSzNjejhoXzlOUEdkVmZBMXJVck5xOXZIZDBJZ1dSa3N2b3k3RnRqdEtUTS1Hd0pkX1VfSDVpMEZaTVlyTF92M0UxRXAyNDNoYW1oLTJobWRfNlk2VHk3ZkVWTzVEX3hERE5DUld2ODJaSk1tYThCYno4UDZHZXhwVEV3cVExV2V4Y2kwck9kdkwxcUNWVlZBNGIyY2FjX25YT214OWlmNkwxdnhaVTlEaUd5OGFPckQ4d2t6bzFTb05EU0VlNWlLaFZ5ekvSAdIBQVVfeXFMT1J2dll3bG1ZaWQyZzhyNUtnVU9fam00WXdqa21vVEFzbGJZVkNyVTZuVlBmbXNXOEcyM092TXYtbTV1czRZZjJlSzVzLWktbzBtRGtVWHVvNVhBVzR4U1o4ay1VVGZobnkxT25mUmNVSWp4bmhJQ1Zqb2hTcTNmV2RpMDZBTzltbDJ4T3JSQl82YWpOa3M2U1RJQzJ5dFZYUEJyOVNJZEpUZE9Za3d5dFg1bEFjczlCVlFvNXE3X2k2bFhZUUF3OHpvNTVIRFdJcmtR?oc=5",
+   "date": "Fri, 01 Jan 2027 23:11:55 GMT",
+   "vu_le": "2027-01-01T23:50:35.272102+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times - The Economic Times",
@@ -6443,23 +6457,11 @@
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZExDdnpwQWpxT25oaHhUVWJJcDhqQmE3Nlg3bDN2X3BsZy16RnZhWm9nZlRUT2M1dTJTYUZBLXFmR3FpbDkwQWhnbWZ3VzlwZ19qY3I1Z2JNLWlIRi14VW5aQ2ZVWGJrSGs1dXRqM0hfQnM3RllQUDZfTldGVnYzcnkyN19rQTNGWjdXSlczNzhadDZ4YzVGOXdLSDNISGdoVEszMlp5NWJjbW5wVHduZDB2X0UyazZkeC1mUDNEa2I0OWc?oc=5",
    "date": "Thu, 31 Dec 2026 22:10:58 GMT",
    "vu_le": "2027-01-01T11:30:52.974021+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le prix de l'or en 2027 reçoit une prévision inattendue de J.P. Morgan - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVjg5N1BNZGFBZUdsM2FMS0V0V0hkVXJNelNqWHhUWndfb0FESW9tZlBVWnE2VUM5NDlhbElnRTR5Q1pjaUF1dTZ0aUQ1bFc0SmhrNWVfOXdVQWxFM3k0QWVQN0VLdkFyaU5MSFQ5YXVoQ1dtZUNiMDFVMGdfd1daNUhuMTJhaDVldmVzS09OS05ranMteURjUzRSY3RNLUU?oc=5",
-   "date": "Fri, 01 Jan 2027 03:56:07 GMT",
-   "vu_le": "2027-01-01T11:30:52.974021+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "How to Select U.S. AI Stocks in 2027? Morningstar’s “Undervalued” List and Forbes’ “Underweight Magnificent Seven” Portfolio - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcXZyVTY1cmlpbE5lRVBfNFZKeVhfdUc2cWNlckRPRzJ2dHQxdnN2OERSVzd4c0pYYzNXcTlHRUNmZWJJTGVGTzRkNHpqX1FnWXVmTTdqQW40MTF4aWlsYWtOOWlSMW9rU0ZPUmxuSkVYVW02SWh1RTB4U1RVdktVT0c1RHhIQVR1QkJiRV9qc2FBT05FY3dZ?oc=5",
-   "date": "Fri, 01 Jan 2027 11:10:19 GMT",
-   "vu_le": "2027-01-01T11:30:52.974021+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
