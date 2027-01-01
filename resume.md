@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47029.58 EUR, jour 0.38 %, soit +0.1 sigmas (1 jour sur 1), mois -14.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46908.86 EUR, jour 0.12 %, soit +0.0 sigmas (1 jour sur 1), mois -14.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -65,7 +65,6 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - ARS Pharmaceuticals, Inc. (NASDAQ:SPRY, secteur Health Technology) jour -10.55 %, mois -10.79 %, prix 3.265 USD, capi 328225225, PER None, volume x1.02 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - McBride plc (OTC:MCBRF, secteur Consumer Non-Durables) jour -0.84 %, mois -6.12 %, prix 1.765 USD, capi 287815532.6529, PER 7.9, volume x355.91 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 333727714.76940006, PER None, volume x151.18 la normale
 - Wynn Macau Ltd. (OTC:WYNMF, secteur Consumer Services) jour -4.61 %, mois -11.18 %, prix 0.4402 USD, capi 2332542914.63781, PER 6.5, volume x90.15 la normale
@@ -75,6 +74,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 253125000, PER 103.8, volume x45.68 la normale
 - Extendicare Inc. (OTC:EXETF, secteur Health Services) jour -3.14 %, mois 6.94 %, prix 21.58 USD, capi 2048234805.1297998, PER 22.3, volume x39.3 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 736467517.0376999, PER 8.5, volume x32.19 la normale
+- Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 458341606.2018, PER None, volume x28.89 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 8.33 %, mois -57.24 %, prix 3.25 EUR, capi 358675432, PER None, volume x0.57 la normale
@@ -296,7 +296,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.46 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.45 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -331,6 +331,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Bourse américaine : bilan d'une année 2026 vertigineuse - Boursorama
+- [Banques centrales et taux] Inflation à 3,8 %, taux en hausse, Bitcoin à 48 500 $ : 2027 commence mal pour la crypto - Cointribune
+- [Défense, énergie, matières premières] Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035 - The Motley Fool
+- [Crypto] Crypto Crystal Ball 2027: Can Crypto Make a Comeback? - Decrypt
 - [Rachats et fusions] EigenQ & SVAQ Merger Makes Pubco A Public Company - Quantum Zeitgeist
 - [Bourse de Paris et Europe] La Bourse de Paris privée de cotillons - Investir Les Echos
 - [Rachats et fusions] PLMK: Plum IV to merge with Controlled Thermal Resources in $3.15B deal - Quantisnow
@@ -441,8 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Charwood Energy : les actionnaires ont jusqu'au 5 janvier pour vendre leurs actions à 4,10 euros - Le Revenu
 - [Banques centrales et taux] La Réserve fédérale (Fed) injecte 20,5 milliards de dollars via sa facilité de pension avant la fin de l’année - Zonebourse Suisse
 - [Banques centrales et taux] Wall Street : trois risques à surveiller en 2027 - Le Revenu
-- [Banques centrales et taux] Donations familiales : jusqu'à 70 000 euros exonérés et un taux de 6 % en 2027 - Le Revenu
-- [Banques centrales et taux] Le prix de l'or reste vert le premier jour de 2027, les experts prévoient de nouvelles perspectives - Laodong.vn
-- [Chine et Asie] Alibaba and 5 Other Chinese Stocks Ready to Rally in 2027 - Barron's
-- [Rachats et fusions] Perion shareholders approve $420 million sale to India's Affle after rival bid collapses - CTech by Calcalist
-- [Petites valeurs en croissance] 3 UK Stocks Tied To The EV Chargin
+- [Banques centrales et taux] Donations familiales : jusqu'à 70 000 euros exonérés et un taux de 

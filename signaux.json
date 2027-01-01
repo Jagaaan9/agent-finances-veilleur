@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T14:00:37.291392+00:00",
+ "mis_a_jour": "2027-01-01T14:10:36.817062+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47029.58,
+   "prix": 46908.86,
    "devise": "EUR",
-   "jour_pct": 0.38,
-   "mois_pct": -14.4,
-   "volume": 42.55155558,
-   "volume_relatif": 0.24,
+   "jour_pct": 0.12,
+   "mois_pct": -14.62,
+   "volume": 43.60880594,
+   "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.12,
+   "sigma": 0.04,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Bourse américaine : bilan d'une année 2026 vertigineuse - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT2V6MkN6SUZuMkZ1a00taHJscFNaeDJaX0d2c1hoX3FZWUxEc3JYdE1na2ZQdzJGVndjVkF3VXBvNnNGYkJwdjd4d1E1Unh6TjVrbTJHb0hKQWJBczlUbElOX2Q5bTR4NGw4R3N5NTZBQzRsWVV6N2ZPRk5xbTRCNkJsZEM0QVpfUzRtVG9PS2gzS1JYNEhGOXg2YmdXcUhCTVk0Qy1lTzFIRVdBOW5sb0IwaHExaWQ5NklyaG5Bcm4zN1lGdWVpQW1pUdIB0AFBVV95cUxOckVWLURHVzlrY2xvR3VYa3dkRFljZkZBUGpJcnB3WV9tUjZPU1llU1FRanlkU1Vqd3Q4Nk9rX19UbkdybjhRaFJoTjk4S3ZKSzFxbmp6Uk5wNGtwemk4WW9QazNhZ3lvTmxTMGdWZkxnQ0htSHBUcm1xdzMwaFBqZkdIdWNKT0xoUm1HODFnVHB3VkpXNS01bFh2S21OSGU1a2hOSUNLRWFnQ2ZUeVJoU2lBQS1jdGFsbTBmYXk1MGJvaDVYNGVXekljWW8xOTBH?oc=5",
+   "date": "Thu, 31 Dec 2026 21:48:39 GMT",
+   "vu_le": "2027-01-01T14:10:36.817062+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Inflation à 3,8 %, taux en hausse, Bitcoin à 48 500 $ : 2027 commence mal pour la crypto - Cointribune",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT05sYjBIeWNIRS1Ldjd2ZzAyZzEzMHFwSzMtdHpyMkdRNDg1czZyd3hOZ3pkbkkwSVNHSG5uMkIxRTJpOGczR3F4M3p1Vk9KX0NkQXZJamQ5UFVZX19rY3BLajdKM2xrYjBiQnZYNmtjRnluRGhNOFBXVXQzSENGVW90QkxncjB3cmxKTkFR?oc=5",
+   "date": "Fri, 01 Jan 2027 14:02:46 GMT",
+   "vu_le": "2027-01-01T14:10:36.817062+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNejEwX0pSR1dCVjNOZ0ZDOHVKTWliTmgzZ3J2bzBaN2JGQk5XR2pNVW1XeEljc0M5dzdYamEtZFZSS0hZR01ZSFQwYjl1V3lSSjFyQUl6dnNnUVQ1c2doMHJFQkhuOERVR1ZvbXV4SzFka1hPQ3AxNG42NEg4QkdTRnFEaVFQckNKeXh4SGRySW10UXhUMmRhUFVIb29TWHFwWEhnNWhsdXpVRENrQTZBVEVPaWJVdV9aa0FjS0w2Y0VkZENUd0pfVXJqV1RUWm9mdUE?oc=5",
+   "date": "Fri, 01 Jan 2027 14:00:02 GMT",
+   "vu_le": "2027-01-01T14:10:36.817062+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback? - Decrypt",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcF9vU2IwajdWcGNzUk5BeExLeXdLcHlMSXpOVjYtcFppT25DY3pVN1N6bEFlWXEzeXd2aGpsRmhweHVPRmUwUC1hTmNZaFBuYUlacXFiYzB2ZnVrRVJXLTJRMWUzTVpOd241NVpVX2xjNVRSOUlSWXFKbVI4dWt4QQ?oc=5",
+   "date": "Fri, 01 Jan 2027 14:01:03 GMT",
+   "vu_le": "2027-01-01T14:10:36.817062+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "EigenQ & SVAQ Merger Makes Pubco A Public Company - Quantum Zeitgeist",
@@ -6428,34 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaGtxc2dSZWhkZTE1OER5ZzZ5MWNEaGpjbHlhS3JGYndmZlI2RWh2LWdCZ2toMVA0R2Y1UHB6Xzl3STVLWkcwX0QtZWJPYlNNMTYxck10d3JTTGt2R2N4a2pYNmxkQjdmdUdhQ1VycHltZEZHeVJER0tPTUpYQXV5Q05Qdk5zZDgyX2xKRmlPR3FWZENtaXgyUUV1VE1Ub3E4?oc=5",
    "date": "Thu, 31 Dec 2026 20:56:45 GMT",
    "vu_le": "2026-12-31T21:20:35.484547+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Bourses mondiales : une année 2026 dans le vert, mais à plusieurs vitesses - SNRTnews",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWnBHSVZOQ0N4emNiWWJ6elR5M3RLb2N5Q2h4TXdGMDNSekRxNndLZWtlWFljVThZMVY1X3NlbDF3LVd1TldKY3IxU1JySFZXakg4S09xRU5tQ1FzOW0yVVFxRkFOZGdvajFLRGtTRjR3aEE0RnZMWUFmMlBiZlliYnBpaXFvX0JTelB0bUg5c1BjOW9neGtzT1hJR2dDQjUxaGsxZ1hndmdVb1VnbElN?oc=5",
-   "date": "Thu, 31 Dec 2026 15:04:00 GMT",
-   "vu_le": "2026-12-31T21:10:35.165427+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "RTX Has Paid Dividends Since 1936 but L3Harris Offers Retirees a Higher Yield Today - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzJwWXh1X2VuUUdwdHEyNjk3YXhwN2lsOUhrLVoyMmlaNzZnbXVPUFRDTVlYNV9XOEhIYUF6ZW1IT25tSFYzenU0S0docnBxQWE4dVpnM05SSGRGT05aVHVUNUdMZ2xEcUNpRE9XaHFuQ1ZwbGtFZW5Xd1l4S2tPMF8xRGNIZVJNTGZqZ3hBUGVoc1Y2aGpCS3Jn?oc=5",
-   "date": "Thu, 31 Dec 2026 20:47:36 GMT",
-   "vu_le": "2026-12-31T21:10:35.165427+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "The S&P 500 gained 6% in 2026. Here's how stocks, the dollar, oil, bitcoin, and Treasury yields fared. - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1FpTzV3WVhhRUFEVVBOSndPUXZOVUdQV0lIeTF1WjItWllua3YteXl0QV9xQ3FhNmlIcG85SXVWRkxIeElyZWxPU2J1SU41RUpaSXo0LXdmRDNsX1ZGQXM4dGtXeFdsd0xmMXNnNGNXYmZtT09MNlh0dl9xOXhFNzZORlBDSWtvMW1kU2lRcE5hX0o3Yk1yYlFYMmRDMms?oc=5",
-   "date": "Thu, 31 Dec 2026 21:01:00 GMT",
-   "vu_le": "2026-12-31T21:10:35.165427+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Fell Below $50,000. I Still Think It Will Top $100K by the End of 2027. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZzJlMWIwSWg1aGdDa3RCa1JTa3IwQ1dIQ0JvRTdqbnh1aHB4VnNTVnhTTEpnTVA0ZlhjYTJjVVZrUHJQdTZoOW92N3lsNUU3YnNPQThfSXdMbkRLX0hNX29xaVFVUlRWQW8xeUR4elNKcnhKbHNfbHJLMDBhRFRzUm9TR1R4R3MxOThVNjZHem53bTdzXzRUNEczNGs4dWVKUm1IcXdUbVNpWUJySmZDY1pRMF80U0pnMVhyQ2NibHN2dw?oc=5",
-   "date": "Thu, 31 Dec 2026 21:00:02 GMT",
-   "vu_le": "2026-12-31T21:10:35.165427+00:00"
   }
  ],
  "erreurs": [],
