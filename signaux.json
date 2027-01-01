@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T17:20:34.954832+00:00",
+ "mis_a_jour": "2027-01-01T17:30:36.369229+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46786.19,
+   "prix": 46761.79,
    "devise": "EUR",
-   "jour_pct": -0.14,
-   "mois_pct": -14.84,
-   "volume": 73.21375876,
+   "jour_pct": -0.19,
+   "mois_pct": -14.89,
+   "volume": 73.73756317,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.05,
+   "sigma": -0.06,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Stora Enso dans le vert, des propos de broker en soutien - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPRW1DbWVhWUl5dndCclhmRHh0Y2NsTzBJVVhYaGJILXVmRXcwYVp5ejVNTHlJSUVEcXBOempWb1JObTRzX1JkVzY0cVl0azZVS2VWeF9VRmFpZEZldTRTd2puQ3NlZzIxTURNcXptdVh6SWFNRE9WemF4S20tU0s4NURwak8xV1U3MUFRNkFuM2EyUnNocWtGX2w2UDZHTUdRdmRKV0ZZZnhfRUlyeGRLdGhmaEkzT0JwOEVHX3BzSlpkM080eHQyYkR2Z1JVcmRwbFhyWHFOTnNIR3F3LVBiemRLelp1alBlbW5rdmFhTHpINnB4N1ZhWEdVcmwzU1ZJNXpTaVo5cm53c1ZqYmFXeXZ1bDBsOFdpSDUtcjVvbDRLU25aWW1MOHFqMldubTFBdHNZUXBmdXg?oc=5",
+   "date": "Fri, 01 Jan 2027 02:51:00 GMT",
+   "vu_le": "2027-01-01T17:30:36.369229+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Inde: les actions reculent de 0,1% - ABC Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZN0JlWE9VVG42dVluT0hJUkN3RWNiLWVUcmdwdjJwYWpnTkMxOVhPenNlcGc0OERlY1NfS0hjeXRTVlBaUERJS3VzNDJCTHM4STMtNnJxdVo2YUdKTlQzcU9WazdYUGQtcjFpYlF0WVFyQkdjbWhYX3pXWkhldw?oc=5",
+   "date": "Fri, 01 Jan 2027 10:35:55 GMT",
+   "vu_le": "2027-01-01T17:30:36.369229+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Le géant chinois CATL fait du breton Entech son relais français, la Bourse salue - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNOHBoVTZQM1hPSVlQNGtJS3BYREUxSEwyZTVDMG01S3dQN2xhcWRkcDNrYkVrbXBGSmZqRm1oTzRUaElZYnI5c0Jwb3QxeG9mY00tV3lQVHdHSjNXWVJ6M1dVaDFaT01jUWtrMUszdmhvOUlYNTExLWI3QnNDV09ldkw0U0hPVW9rdmFhTm1VS2ZxejdGeGJickZPb2RNdDcwYnVtcnRMSGE2Qm1kT1RFRFRjYjdGU1dBSmhXeDhkalQ0NjNuVVB1Y3VfNEVyUUNXVVBLdjBlRV9ER0lxYlNSRU5sZFh5NWluWnRHZ1ljY2o2c3BnSlFLdmtYZ3FoUXIzaDRXOTZtSlJMcFVOM2pyMFk3aWRNOS1lb3AzZ1RMREVvNThNX185ZHJYaFJ6azdycXd4WjJsQXcwT0llZ2E4bHItOEphNXRXUUVEdE5kX3BPWmRhVVNTSg?oc=5",
+   "date": "Fri, 01 Jan 2027 04:15:00 GMT",
+   "vu_le": "2027-01-01T17:30:36.369229+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "L'Agence européenne du médicament accepte un dossier de Medincell - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxONUlORHVLWUlfZWdMb0h0OENaeEhXcnlSRTg2eVRSUWhFNEp5MXlRMHZiMlV5Z2tPQVhsTnZtMkhRZ2thcmFZVmMzV0VIdmVwbWxlMTBlcEl4VlhfQ2hUV0xzLWRLdUpNeWhZcmtZYWlRaHNpVWxpZk1SZWtfdkxYUDZIem5ySlFWY0dwdVhBZkNSSHROdlZlaXJIMEhTR005dzhGb05kT3MxNFNqQzNxMVg5eUhKSTJaNDBodUE4bjY2U19sWVYxRzNXN2luQk9TaFF4SUFLLWdHN1paelVXX0lvWExwRmswQzdCMGpZalB6N2VGdUlxTXp2MHVGNkNNMDUwdEx2MUYzT1NVUDcxVGZiRVk?oc=5",
+   "date": "Fri, 01 Jan 2027 11:41:00 GMT",
+   "vu_le": "2027-01-01T17:30:36.369229+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Bitcoin : Peter Schiff prédit une troisième année de baisse en 2027 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtWjl5Y3hXeUpWRzNHYndfN291V2JSSmJMQThvSEJiTXVyVnlmWkdLZENYZjZxZXFvQW1UbzEwTFlvSnpvOUd3NUkyWWdXLUU3NTBXcVZ1Tnl1M0ZZZ3dfV24zUFNvb2NsR285Yw?oc=5",
+   "date": "Fri, 01 Jan 2027 17:00:00 GMT",
+   "vu_le": "2027-01-01T17:30:36.369229+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "PYPL Stock Crash: Mizuho Highlights Three Key Risks For PayPal After Stripe, Advent Reportedly Abandon Takeover Bid - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTzBBdlVOV0EwS0stNDl1SWxfVmhhajlTNjNIVkw5ZEhVbnpYRkxmdzFRcmNTRTc4aUJrTHZiQmJfRzJORFNjRTI3bUc3dzdBeDg3R3BuY3pzRGozRTM5dHp3Tk1wbm8tdFAtT1o0Y0w1Y3VpNG53c1FhZGdfc0V6bmoxX2s0VzdkVmFBSm5xamhiNGIwOF9naWVOSUFNZGl5Z1k2emJFSlM1OUFBaUd4NnlBam1FdElpLXYxaVJwTHdmX3dQbEZJTV9RX3VPQ1VnaUYzSW1xTEo1NHp0ZXlpTUlGZ2hTUjlBYmN5cVZQZjlBdG1GTUFUYXR5cTloUnlieE9hVDFJNzlLZw?oc=5",
+   "date": "Fri, 01 Jan 2027 03:59:36 GMT",
+   "vu_le": "2027-01-01T17:30:36.369229+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "COIN Stock Is at the Center of a Bigger Crypto Market Story - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQU53OGh2bERwbWRKNFowdkstZ2ZuOUp6RlMyQnZ1MTNIOHZ1OGFhLWRIeUEyWVRQckJsVmRGZlZ4ZjBDb19MM1VpX0lIQ19SaW1jTy14c3ZVak4zVHc2TFVtNTRBOVVtY21tNGhsV3A4X0ZxV08zTW94QWRJX1JwcU9WQkFGaFZtUklUY3RxcXdTYUkwR3VWZmFHQlE?oc=5",
+   "date": "Fri, 01 Jan 2027 17:04:26 GMT",
+   "vu_le": "2027-01-01T17:30:36.369229+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "MacBook Neo, forfait Free Max, agents IA… Voici nos 7 coups de cœur tech de 2026 - Numerama",
@@ -6408,55 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84NWpsMFhFbl80M1F6SzF4ekZORldyMjVlcnh5MjhERHoybm1XaTl6eTF4WFlEc09uekhGc2FvemV5RlBUVGdQYXhBR1RCN0VqaHQyTXZIT1F4anpYTUIxOVpfSTUtbnc?oc=5",
    "date": "Thu, 31 Dec 2026 09:17:01 GMT",
    "vu_le": "2027-01-01T05:00:35.792160+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Ends 2026 Down 28% While Micron and AMD More Than Double as AI Chip Trade Splinters - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QbEdNaWU1cHNEWnFjbWJDZkZkR1U2SWdGQzVqb0llbm5pOGVwVVEyMmtOem54U19EcGxxN2N3TmZtcHVRaWF6UkRFdnYwY1NsVmJ6Z1RqcW5SVzN4UU93LXRLUXNBRHlJRHFhR2EtbFVTQkRkMUE?oc=5",
-   "date": "Fri, 01 Jan 2027 02:55:00 GMT",
-   "vu_le": "2027-01-01T05:00:35.792160+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Sotera Health (SHC) Stock May Look Pricey Given Its Earnings Valuation - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQVVYSVoxcmlWZXVDanp4M3BWeGRXU0tsQlVTd0FFdEwyLTBVSVp3MGxBc0IwcUxkdDVGTGFUTlROLVJFUVN1TkJtMTNmSnFtM05mbFlwYXd2dmVBRXBhRFJZWFhrM0lkTWx1LXFYVXBwQXJmUHlNc3Q2cmE5dUM0MEFid0NuZ3NyZ0pMd1VhYlduSHVqU3V3?oc=5",
-   "date": "Fri, 01 Jan 2027 03:15:00 GMT",
-   "vu_le": "2027-01-01T05:00:35.792160+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India could be in a better position in 2027 as AI trade fades, earnings improve: Helios' Samir Arora - CNBC TV18",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYUVlUF9wcUhMOG15ZTR3STdGeGR3QWJmenNzZ1BuUkhac2djTzBiTVBSOEo5dWowOURmanVKZ0tuNGJaX1U2Zl9MakZ4X2Yzd0RoazR4S0tXZmZwdG1qVF9sMWc1NE5McERWLV9fbFZPc0w1QUVabm9lWk9UVlNKTkxrVDIyVWlsclMzMXMySDV6ZlV4UndJV3NPcGI2N25CVHlMOXY5aFowdjRVWHdScFlsUGRVX29ST1pMekRSUGxDY2RFbWJHc01HSHlXaFZSWFljTExIb3hGUDlxTms4dUtzQjlYd2Z2LURxVFFqOU01dw?oc=5",
-   "date": "Fri, 01 Jan 2027 04:07:46 GMT",
-   "vu_le": "2027-01-01T05:00:35.792160+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto VC funding fell 40% in 2026, with fewer but larger deals - The Block",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelBRbDlta1FnRnhHUVlRblpBdktxNzBfTGF5TUQxTGFOc1U1UmltRFM1ZmFEUkxzdnZ1RTgxQ3NjVXh3VWFLOVhqRnB3VHdGYzVneVp5M2FqN1JtYzM1LTJNc09fb0RNSFpMSllHeDYtb2Nfa1hLcGg1NVFzc0FFaW8yMWczOTkxSm1lUlZ0VThpcjEzUV9IZUJFQy1Bb0JsTWtPRjFPRE5ycE44VVRrQ1pYdFk?oc=5",
-   "date": "Thu, 31 Dec 2026 22:32:13 GMT",
-   "vu_le": "2027-01-01T05:00:35.792160+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "RKLB Stock’s 2-Week Rally Is On The Line — But Cathie Wood’s ARK Is Loading Up As Wall Street Sees 55% Upside - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSXNQamVMUFlpd1Jqb28wLWVPYzRTVklzYVlZY3JEVG1HWl91bXlfSUthVWpneDlWUmczd0g0RGtXVVkzV2ZWWjNhZVAyQXdrU2lxV3VwaUpHUmhiWW1SdzBMZEVCeG9tc3ZPdU9VRlFiZ2c2Skp4dEhZTV9HM2lBXzhkeG5WWlNPU0p0QWVjUmRyWjF0bEtZdUx1TmVhQWlGV083THBjdFc1NmJiZnZpamY4aFNJUGlpVV81cQ?oc=5",
-   "date": "Thu, 31 Dec 2026 20:44:39 GMT",
-   "vu_le": "2027-01-01T04:50:35.378232+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Intchains Group Limited American Depositary Shares (ICG) Stock Price and Data - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4QUM0emJuS28yQ3lYeGVMYTM3Y1k0ZjJ1dVBkU0NlN3UtUk1TakhxcDBMVlBsaEtRZHJtak5Ec3BLeUEza1FPVXhxai1DOWtta1JmTXpFR3B5R0JIR1NhVktnUE5tamM?oc=5",
-   "date": "Thu, 31 Dec 2026 21:15:01 GMT",
-   "vu_le": "2027-01-01T04:50:35.378232+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Prediction: This Tiny AI Infrastructure Stock Could Be a Big Winner in 2027 - AOL.ca",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDIyM0xTaFNLX0FmRXhiMzQwb1pYUVhhSmo4SEk0YmY4a3gtaEJrWWoyUHJ1SkZURUFSRVhPb0dBMk1zWTZadEJKaTBScHpyZnVlNFFVelRtQVU3Wk8xbVBEWUQ5d29kcjlrYzlfMmxXdE5NYURMNlJ2enltb1BSSGtmTWsxMzM1eUE?oc=5",
-   "date": "Thu, 31 Dec 2026 17:33:47 GMT",
-   "vu_le": "2027-01-01T04:50:35.378232+00:00"
   }
  ],
  "erreurs": [],

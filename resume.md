@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46786.19 EUR, jour -0.14 %, soit -0.1 sigmas (1 jour sur 1), mois -14.84 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46761.79 EUR, jour -0.19 %, soit -0.1 sigmas (1 jour sur 1), mois -14.89 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -332,6 +332,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Stora Enso dans le vert, des propos de broker en soutien - Bourse Direct
+- [Bourse de Paris et Europe] Inde: les actions reculent de 0,1% - ABC Bourse
+- [Bourse de Paris et Europe] Le géant chinois CATL fait du breton Entech son relais français, la Bourse salue - Bourse Direct
+- [Bourse de Paris et Europe] L'Agence européenne du médicament accepte un dossier de Medincell - Bourse Direct
+- [Banques centrales et taux] Bitcoin : Peter Schiff prédit une troisième année de baisse en 2027 - TradingView
+- [Rachats et fusions] PYPL Stock Crash: Mizuho Highlights Three Key Risks For PayPal After Stripe, Advent Reportedly Abandon Takeover Bid - Stocktwits
+- [Crypto] COIN Stock Is at the Center of a Bigger Crypto Market Story - Yahoo Finance
 - [Anthropic (FR)] MacBook Neo, forfait Free Max, agents IA… Voici nos 7 coups de cœur tech de 2026 - Numerama
 - [Chine et Asie] Asian markets mixed; Nvidia downgrade weighs on tech - scanx.trade
 - [Chine et Asie] Wall Street Ends 2026 Lower as Oil Prices Surge - Peradaban.id
@@ -441,10 +448,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] SpaceX, Tesla Form Independent Committees To Explore Merger: Elon Musk Says Deal ‘Not A Certainty’ - Stocktwits
 - [Pays émergents] MSCI India Index - How Nifty, Sensex and 12 other indices performed in 2026 - The Economic Times
 - [Défense, énergie, matières premières] ACHR Stock Rises Overnight: Archer Aviation’s Defense Ambitions Have Barclays Turning Bullish With 69% Upside - Stocktwits
-- [Défense, énergie, matières premières] 3 Best Stocks with 115%+ Upside to Buy in January, According to Analysts - TipRanks
-- [Défense, énergie, matières premières] BA, NOC, RTX Secured Billion-Dollar Deals This Week But One Defense Stock Stole The Limelight – A Look At This Week’s Contracts - Stocktwits
-- [Défense, énergie, matières premières] Kratos Defense shares drop more than 3% amid negative trend below key moving averages - Traders Union
-- [Crypto] Prediction market mania: Where do they go from here? - The Block
-- [Banques centrales et taux] Rendements des obligations américaines supérieurs à 5 % : quelles conséquences pour le marché en 2027 ? - Vietnam.vn
-- [Chine et Asie] Taiwan’s Lai Urges Firmer China Deterrence Citing Hong Kong - Bloomberg.com
-- [Pet
+- 
