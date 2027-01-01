@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T11:40:35.552345+00:00",
+ "mis_a_jour": "2027-01-01T11:50:35.815832+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,11 +214,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47016.18,
+   "prix": 47007.98,
    "devise": "EUR",
-   "jour_pct": 0.35,
-   "mois_pct": -14.42,
-   "volume": 36.53145514,
+   "jour_pct": 0.33,
+   "mois_pct": -14.44,
+   "volume": 36.55479735,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "AI 2027, ce qui s'est réalisé et l'état de l'art fin 2026 - Pasquale Pillitteri",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWUNTRUJ3RFVSVUhYRGtEa0tqd1ZZTGhFWDJBSW85SzhrSzNtYlB2Z2dGS2M3OWZYbFZFOFVLSXUwYzNZMG1PcGV0aU9lT2VGVkxHbV8zOWFDQUVvSHBZZkxGS2xqaERiRU5Vbkc4TkNaQUdoaWNJSHVIYzNUbWpXMXJlLUQzY1hfc2JYazViSQ?oc=5",
+   "date": "Thu, 31 Dec 2026 13:48:22 GMT",
+   "vu_le": "2027-01-01T11:50:35.815832+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le cours de Bitcoin et d’Ethereum en janvier 2027 : 4 dates à surveiller - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPamVzb3Fpd2hFWkdlektHcVcwLVJWdDU3eWUzUlFDbkZfaDYtN2x1dEJCaU8yN2NNeEN4dVMycG5XQXJRLTAzUW9Wc1NQV3VQNDJXRjNDdWo3Zkw5V2ZLZ0k2VE9NUlBSTXJfLTV4NkM0dFBmZFJHY0RWT2tfVlM4MU05LUEwcWEzQlhoNVZMWmo?oc=5",
+   "date": "Thu, 31 Dec 2026 23:57:00 GMT",
+   "vu_le": "2027-01-01T11:50:35.815832+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Actualités par CNBC TV18 sur TradingView, 2026-12-31 — cnbctv:a7e8dfa41094b:0 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hbzlVMmxqdEExVmctWFRwclExTUhsMmtqdUlGYXlBbl9jODRWbDJYWjV1SDVjMHkzcEVuNl9ET2s1S042R2tKV0tUNF9FOVU3T010cnBPakltcks2T294YjJlMDUydw?oc=5",
+   "date": "Thu, 31 Dec 2026 15:08:09 GMT",
+   "vu_le": "2027-01-01T11:50:35.815832+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOWRCckZHQWM5R25YVlRIdjhWZGJfcFd2elZDM3E3SGktSE5Pd1ZQZlhqUEtOVlhJT2tsU3lPNzh2RXlnY3h1ZzdDR2h2WDFPY3UzNGU5Wl80Y21kRHlMSC1NYUNTS1ZFM3hZV0F2cmwxMGc2WENMVUYzTDZuU0J0V2VJVzFCd0RXdHdEQjNzQUkyOU9Wd0dRQ0lxbmtYLWs?oc=5",
+   "date": "Fri, 01 Jan 2027 11:16:33 GMT",
+   "vu_le": "2027-01-01T11:50:35.815832+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Closing Bell: Nifty Falls 34 Points, Sensex Declines 95 Points on January 1; Realty and PSU Bank Stocks Lead Losses - Dalal Street Investment Journal",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVW1hZ19FZm92eHplVlZPWmNhMXhnTU5UNmZySkptVC1uaEpzMnRJZzBpWXBjbWc0QmJSZFJoazNzOUx4YXNjMFRobXlPMXNPOGVDY3lWUTJYRXBZcE9HZlJwU3k2eHFDa19qNVRRQlRreUhsQzR5UmdxdGNqU0RZeUtFNXRVUkw4NzV5NXViVkF0cHBGeDB3aEF0aUJkb3lZSnQxb28zZWM1NDV0c2JoS01ON21Oa00zMkY3YmZ2b0QwUDFLNnF3U2wxMndhQUpiWEM5cExTQXIxTi1tZ1ZSTkkwc2pEMGNiU1dTT3k3dmRTTk0?oc=5",
+   "date": "Fri, 01 Jan 2027 10:35:59 GMT",
+   "vu_le": "2027-01-01T11:50:35.815832+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Clôture Wall Street : en forte baisse avec Anthropic... - Fortuneo",
@@ -6422,41 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43ZU1GdTVNdExZTjVDbkEycndxTEtJamR2T3l5UnhSNWY2V1VoTFdOZkdSMUhUaE1WbXo2b25SZlo2TWZMUlJxaEpKZDBFQzRNdThHLUFhYlRURldaRDIzTEo4VUhGZk4xR1lOWHFIMTg5NXJmOENVTXVmaW5HUQ?oc=5",
    "date": "Wed, 30 Dec 2026 19:42:00 GMT",
    "vu_le": "2026-12-31T18:00:38.506934+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "US critical materials to go public on Nasdaq with $750 million SPAC deal - The News International",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWnlWX0ZGOVJuOEdNcElDbDU0cGltVWxUTU5YWEZ0aHlSUDN0ZG1sTE1qalRoZmNnUXU5aEQ2TUhEczY1VzRKMmJIbmhzU3pDMlQxaUxWaGtYTnRPRjFsMFJEX3RQeU10VUJFUXB3UlpyY2RXM3V0Q29lOUtpMktGb3NfbzFqeEpNOS1VRmdCQm55ZmxyazdZMUdVdEVZYm04dkNQTE9lUHlfV0RWa1RrYWhDa9IBrwFBVV95cUxOU3BxUHczZ1RRUGJUdG9TS2oyWkVKZXo4a0YtQ0ttblFQQTlucDEybUlta1dXUTB0U3RBVzRRaDl2ejVnRGctY0VNRWtpUFBKdUY2bXhvV2d0bWpXaWdiamhkV1dhajhPSE1EY3Znd0tpbHFJbmMtSEk2OE51ZWNld29Ic3JRUVNVekotdFZhWDVVQTJ6bWFWcUQtNElxd191Z19tamZ4SEwySDdHT1FF?oc=5",
-   "date": "Thu, 31 Dec 2026 15:46:00 GMT",
-   "vu_le": "2026-12-31T18:00:38.506934+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SX3NRVjlyRTBQa0pZaTJhOUIyZllpRjNtek1SQ1hzSjE2WkdHb1FWNmFIVUtiSlFWdHhENkIxVlByLWxUWmNfb2dkM2d2NlJKSW1EMThZYWVuWFliN0pocTFEY0l2U3RaTnFEZl9mRlRGUTFPRHdqRQ?oc=5",
-   "date": "Wed, 30 Dec 2026 18:17:39 GMT",
-   "vu_le": "2026-12-31T18:00:38.506934+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourse : pourquoi le CAC 40 affiche une progression bien inférieure à celle de ses voisins européens en 2026 - Europe 1",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWHRGQ0UteEJZa29GLWpVQllQX0dlN1FlTGg0c0VwejhheDhrR0pSa0JiX2xxSk43UDZrY1U1Y3ZKZlRvdGpvdnNEcGlSSFo0U3YzOVBmcnNYWktsQTVVZGhQT3VWeERFUjhwY1lKZ3p6MlRFOVVfVnhaN1pLaGVFWUpDSnE2WDI3Qm9VNTY2a0hiSDRJR0FmcThmWU15RzRobHpBY2hJcTRwbDcyMjYtLVhYSVhIV0ViWGQ3TU9lOGRQQVhkdWt4WXZleGVtTHcyZ3dicS01WnJGcWpkYnIw?oc=5",
-   "date": "Thu, 31 Dec 2026 17:38:32 GMT",
-   "vu_le": "2026-12-31T17:50:41.161185+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin gets some year-end relief after a historically brutal 2026 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeF94RDhXcjJwLXgwOFoyYzFiWUpYZVh6aWpxMTBtazRVRGd6VkV6T0VmejdqVTFQQ3hrdnIxX3pvck9WbFVYb0ktaWQ1eTVBakNkYlBqbkpVS1BVUVFWeldCaGYtZTRPdVduclF2b05oNlBoZmdOa25Tb2F5TmJ3UkpUMHY1RXp2bFRCRGk2Rllub0M1eGpSX0pUNDhsT2JMVmdibmVMd0JpcGpBM210SEVyMGNJLWQtQWNGcUgzUmpwWjc0MGotbktR?oc=5",
-   "date": "Thu, 31 Dec 2026 16:24:32 GMT",
-   "vu_le": "2026-12-31T17:50:41.161185+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Major U.S. and Canadian indexes drop as bond yields jump amid oil rally; copper stocks surge - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOblE4dTYtTy1Xbk1scWJFMlZQMlVhVmFtaEZlbTE2QWFjanJvYWlySVBQdEh2U2ZvdGdrbGJzc1E0dDEtbnhrM0JfV1VDeTV6SnN5TG56aFNUWENPSlR1bUdKU1h6U1lKYmdaTjltTzVsQUN5MzJXRWQ4SzdfeGFMYUtFdVQwRTI1WWlPd3ptX0RyWDhFcWJsc1o1WFA4V1dGWDU4cmRTYXhmLXdFYmFWdXdsTmhXYWJ0SnB6bzhlNHIzZmVvanhLVzhiUHpWNi05UGlJRXVYX2RRQS1zcl9NRjZhVU8yQQ?oc=5",
-   "date": "Thu, 31 Dec 2026 11:34:13 GMT",
-   "vu_le": "2026-12-31T17:40:38.569166+00:00"
   }
  ],
  "erreurs": [],
