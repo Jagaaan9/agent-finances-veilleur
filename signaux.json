@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T21:10:35.022837+00:00",
+ "mis_a_jour": "2027-01-01T21:20:47.739587+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45954.68,
+   "prix": 45585.37,
    "devise": "EUR",
-   "jour_pct": -1.91,
-   "mois_pct": -16.35,
-   "volume": 82.85086601,
-   "volume_relatif": 0.47,
+   "jour_pct": -2.7,
+   "mois_pct": -17.03,
+   "volume": 89.76027144,
+   "volume_relatif": 0.51,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.63,
-   "rarete_1_jour_sur": 2
+   "sigma": -0.9,
+   "rarete_1_jour_sur": 3
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVVozNjNod3FnZ1dhR01iaUxfbDhmenFNbHlMTFJQODB5U04xcmtxRjR0Y3pXVTMzU29pSXRsdHlvdUtMcUR6TjdUU09UeDBpWmZ1ZC1LSHVqaVFWcWJacVBYcW9JdTVmVm55Nnh3ck9vaWFhZWhURHFVN0ZET2QtV0JRX2ZKTWIzOFRzQTdVYzM1RG5HT09JZ2FPNi1UMnhkWHltZm1FVkUta3YzXzdURXZPMWVCYUFDaXV4RW1qVkRhUVFXd2x6MTJHaTZ6UnMzOHpoOGllQklKZkRxLU1HZXdDR2lYOE9HRUJKREFBR3kwczBnQkIwT2pRV1VuemNFRGVsbFN3WDFuQnJjSE14ZEVXVzhlLUx0akEtMmtMeFFaSGs?oc=5",
+   "date": "Fri, 01 Jan 2027 19:03:30 GMT",
+   "vu_le": "2027-01-01T21:20:47.739587+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdTJfc2s4emxJOGgwbTh0Z0lxTDg4cjY2X1M3VU9DOEY5VFdBaFhhaWJXc0xyZU45TDRndy1TaFRUc0FtUk9sU3NSNmlmWFJWNGowaEJNUjh6aFZBdmxXQl9hNFFkNlBxRFVJLVZ1aXIwQXlYU3JJdnJTWWdDZjczeW1EcVdWZmlWS0hmczljdU9GSkl0ZFNHVklUOGQ3c2xXUHBuRldxZHhFbFI5R21kUHZJNTlXb3c4ajdVRW1TWW1JTWx2RVBha19wTC0zN3JNTGhWRmRrOXE0WVU?oc=5",
+   "date": "Fri, 01 Jan 2027 12:11:46 GMT",
+   "vu_le": "2027-01-01T21:20:47.739587+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris termine l'année 2026 en modeste hausse et à la traine à l'échelle mondiale - Arab News FR",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU2FrR180TlluWkhtRlZZWDB2TGdINUEzczNHTUpLQ3hhNXdzeU5sTGt3QXNqQVhmd3ZSa3JTM0lURW14NURmNmY2MDhnck54SWZoRkRFSGNpRHpRV0hYOUtQbFRrYTNlUVdyRHczZC00TFVVZDBXWVNfUV9ReUhHVkR3Z21TeTNiWld4Z3Z0UG1qMWUxeWhCVTY2TjJ3Y096eTVBWFMzWF93T3ZDOWVKemVfa2xkcHJPdEU1QkdJOTdhNVhTM0hueVVxTXFyQi1ORWxuLTRoT0ZMa3NTaEhJbzVDcnF0akk?oc=5",
+   "date": "Fri, 01 Jan 2027 08:05:02 GMT",
+   "vu_le": "2027-01-01T21:20:47.739587+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "L'Euribor atteint son plus haut niveau depuis 2024 - The Portugal News",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeDZCQy1lWkZKLV9rZjdZamRfZFVhd0tUVEc5ZkU2Rm4tYUJ4ZjBCM3JyeGJzY1hiTzBOLU9VZTY3R0hZb3B4ZldQMGIzSkJJSnRJNXhMMFVja1NKN18zVTZ3RjAyRkw3VUpEakEwWUtuS1MtTEY0eUdzS3dtX05OSVpZZ3ZQblgyYnRDNU13LXFySXplVmlKcjJzeU03NWRhblh6bjhvbUZWZU41ZHU0?oc=5",
+   "date": "Fri, 01 Jan 2027 09:27:04 GMT",
+   "vu_le": "2027-01-01T21:20:47.739587+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMmEwUVVNQ0YtUVFNSFBKdzdWRUxuM19lSkZ6aXk4cFB3Q1lmR193WkhlaGtidG44a2RfTmMwMTd1bGZrV1lJdFQ4czRDNGdSRHpILWViMk94VGwwa2d1MDhCTnBOXy0xdUVmakdBdFUyZTVIcDBhTTJzNVVmdzFmS3REcHF6TzFNNjdLaTM5cERwN3M2T1lySl9URmw2TGx1UnhmY1lhM0RLX245RWc?oc=5",
+   "date": "Fri, 01 Jan 2027 16:00:03 GMT",
+   "vu_le": "2027-01-01T21:20:47.739587+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic to audit data practices, vendor ties after privacy incidents - BNN Bloomberg",
@@ -6422,41 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVORXVkS0djU2NtVElCakpjODNRWllKRTExcjhaOC1hdFExTmoyMWZDU0tFSGd4cW5Zenh6cEx5cllCX2NVcldFcUpFSUJON0VlNXI1ZmVoX0MwbGRYVC1jYzdRSjhoS3p6eGdRcEFiQWgwTFN0eXBOdGhhUzFZTVBMem83c3FtZVJiZ25qNVhDNUhFSnpGSk5uM21FMUxFdVM3RnlIQXpiTURaNHRqSURJZG9TWEhJVkdKQ0U5akxwclVUWGhRRC1oV2lvQXJ4SmNJZm9XLWlDZWgzaGtwYg?oc=5",
    "date": "Fri, 01 Jan 2027 03:09:00 GMT",
    "vu_le": "2027-01-01T09:20:34.817683+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Stocks Fall as 2026 Gains Narrow - Limapagi",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FdDNBa2dxYjREaldXWi0tUm9ZdFdfeTFFaVdZekxyZXl1T3lqc0phRF9jWXRfVjRaMi0tSS02dTF5UWpjR3doTDBnV3pHUDNxVS0xd1REVE40WlRHV0ZTY2E4aTM2dw?oc=5",
-   "date": "Thu, 31 Dec 2026 16:25:13 GMT",
-   "vu_le": "2027-01-01T09:10:35.259586+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong restaurant business sees best holiday season since pandemic, lawmaker says - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeW5Sck5rNGRwRE9Qcm5DVHpjN1Uwbkl0LWxRMFIxcmRSMG9ONWhuYW5NcFhGQTZKNnJqWWNNTGR4WWdBcWM1U08yaTl1WkxVOGlGeHNlQUd4X25HQ2dsNTJWdUlGdkdPN2xLQUx1TmpiTzY3R2M3RW1aZnlRMjFoYzM5UEdZVWwtenQwdEl4VnZWMHl6MjBIakw1YVh4RDA?oc=5",
-   "date": "Fri, 01 Jan 2027 04:49:00 GMT",
-   "vu_le": "2027-01-01T09:10:35.259586+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWkNvRHVZSXJKZnVEa01LNExVR0ZET2RSOGNVd1g4X3V5bEI1R1N0LWpMT0g1bUI3ZnEyQzlRZzQ2dmJ0Q3JGNHZGaXY0aHdSZXVNOHFYczBfQkdzazR6Y09obnltY1ZkVkpjZVZaYm83OTlKalEwVEFTS1VkLWVFRi1nLUVzaUYzZ2Y2TnVHSGJhNUY2Y2ctOFJEcGF6cG1UYzdMQjRCLTNOTGRSSklxQnVCb1VYMERFdGM2X2VIaEJ6c0ZqX2hkbjQ2RDNTYU1hSE1XNEhTRGZiOHFoUFZPZU1VZmxDSHY0Rk5XSTBOb0tzckxiZVFsTw?oc=5",
-   "date": "Fri, 01 Jan 2027 08:44:01 GMT",
-   "vu_le": "2027-01-01T09:10:35.259586+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Cuban envoy condemns US military action against Havana, says Cuba will never accept foreign interference in its sovereignty - https://www.indiagazette.com/",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS0JXalRzVDdaRVBKTC1lVEE5aXFkc1lwUktFYTBSUUt0MWJCbVpLczNRNnd6dW5xWFZyN2xLOWlMNDhjRkV2YjJjNjJVZXloZ2FFNmRxblBWdFNMaW9vdHBmdUhHdlJTUjdQeWtvLUFRN3diNFdsTUFYVklOU25EeDFhc0JLTnVBWkRmN0xvb014dlhLSlk2Zk9BbnNNVVVSV2RzY0s2UjE3TmNuT2hYWlJ5bjl6al9iNnhMbFNjTkV6N3NkUGFaQkprZWR0QUhFb01aQjN3c1ZRQkFFMDFwb1J3OUdxRVpVbEFDaE1UdWxjSlRwWVJpVWtn?oc=5",
-   "date": "Fri, 01 Jan 2027 04:08:00 GMT",
-   "vu_le": "2027-01-01T09:10:35.259586+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Editorial | As Hong Kong welcomes 2027 with hope, prepare for the unexpected - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS09ZbXFDSV9DT3MwZFZ2V05WSUtzTW1FS0xKeUp5YWUzRDBZLS1iTnpnNS1SYW1Eck9CS3gwY25lanNVTTFTUHkwc3lHa1dHMi1WZUJHQlE0RGZ1ZUdwWWVSel90M2kwNWhKNjIyeGJhWklTMVVFbnZZczlpOHJZdVhyNE1USGRVT3Q5cFctcHk5bUlEODFNRG5XTkN5NTlfYVHSAaIBQVVfeXFMTWdjaHpVM3NEOG1FbnFpdnhqREdLaWNyUzFVOWE5aWhqdDhDZklMY3F4NEUwUzJxY1Jma2tzTnFUaHlVZVExSTB2XzNjU21RLWVsdWE3eGxaOHlUVktJcmlzMXp6SlZTc3J4Sy10bFhRRHhMWUNWVFRYNTVBNmxKeG5UX29tN0tySnJwalFKQklsOHJjS1JSUU44LTBNYlhLVjJ3?oc=5",
-   "date": "Thu, 31 Dec 2026 23:15:22 GMT",
-   "vu_le": "2027-01-01T09:00:36.744207+00:00"
   }
  ],
  "erreurs": [],
