@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T17:50:35.250092+00:00",
+ "mis_a_jour": "2027-01-01T18:00:38.163820+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46740.37,
+   "prix": 46690.09,
    "devise": "EUR",
-   "jour_pct": -0.24,
-   "mois_pct": -14.92,
-   "volume": 74.67851832,
+   "jour_pct": -0.35,
+   "mois_pct": -15.02,
+   "volume": 74.73512721,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.08,
+   "sigma": -0.12,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Goldman Sachs names 3 stocks poised to rally in 2027 - Invezz",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGw1MTU0NnMxR040cGYtbjNVNHU2VVQ3V1dadTlzWnN2bjlKMUhJVW1BY045MjRuank4Z3Q3aDZGQlRxRzBXaXhiSFhSU0ZIb3NUWWtfNGdyZ1h1Q3A1UWJwSEI5ZnRMenNIMk54N1k4ZkdKaW1WS2dFNTkxdmJxWEhiMVI4MGptckdfbnlpeFBkenJhY3c?oc=5",
+   "date": "Thu, 31 Dec 2026 18:51:15 GMT",
+   "vu_le": "2027-01-01T18:00:38.163820+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le Dow Jones perd 447 points, Wall Street clôture 2026 sur une note morose - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sQzFzdVh1c3F5SXZvQVhvSHl2d0h3eDUydmZVbjJ2blBoZVN6MmhHUHo5M1J3dzY3X2pZcWVEUEtZbGR6NHJsTWNjcExMTXBzQWZPNmNVLVJpMXlCY1JNUXpFZ29Xdw?oc=5",
+   "date": "Thu, 31 Dec 2026 21:17:55 GMT",
+   "vu_le": "2027-01-01T18:00:38.163820+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNcnRpLTV5b2pDSTB0aGtYNVBoWElEekp5QkpNQU5rb0JPenYzWlZUbUcwaklrckZ6aEZMUVlsY1dDZFQ4SnJjYUdRVHNZRHZoUnZXZmdxTm1yeHJwVVdaMGxMX0hyYkM3Sy1MZXo4Y201U01xVzlCSUFkU0FxUWlOXzNlX3c2Yk9ONmYzQm9ZQnZJRTJxRTJvMWY1di1XYVNjQnZHb005LWZKX0YwbVoxbE53UFo1TlZOUThpSTdzZzlPcEJFby0wNmJKLW1ZU3RBQlJ2NVdIalRwVzBDdjRucUVXRDNVczV2R1RLbWhTNmtpbmFqR0lIVFY3djdxT3dodmZFdllqVE52UzdGWHc?oc=5",
+   "date": "Fri, 01 Jan 2027 17:20:49 GMT",
+   "vu_le": "2027-01-01T18:00:38.163820+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "LMT Stock Tracks Best Week Since Mid-August: CEO Calls Defense Demand ‘Permanent’ As $300M Texas Expansion Takes Shape - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMkZFMDA5NTBYNXNrVU1aMmxSOFBvUHNMY0NQNE5VbnJrQjFJdzdBTE4zdVgzLTVMZmYxellPbVJmTTV6UWdmOVQ4LVg4VUNrTWFYcU5lZTJoLXl2cGdjUThka2dhOWNrNDBvRWxjeWFnVHpSb29tV21HdEJhMU9BbnlRSEgzbXFyNmxXLWw4T243eXdlUm9FclJBYTVjbDFGLWw1eFNzM0o5X1VBejJKb3dGc2sxZ1ZNQ3lkRmtsVkk4WmFEYmtUVVhITzNWZW9icWd2OWIzbXljNk93ZXNHdVpmbXoycDdvU0poejZweFVwU2QzUENaQUtBWDcwX05TaGlWckxrTEQxbk0?oc=5",
+   "date": "Fri, 01 Jan 2027 11:22:47 GMT",
+   "vu_le": "2027-01-01T18:00:38.163820+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Forecast 2027: BTC Will Make a Comeback This Year If History Repeats - FXEmpire",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdVNWcU9rNFc1STk4aG5GUnJaMVVZc2x4azNGRk9EMklLWEhMNHNpbmd1alk2R0MzWXpYWXF2VXMxdXZXMHlxWlZDSnlzZnV6MVNWYU1aVmZuM2hoVXR0V2M1MHJSalZLY1hOS0dmelloQ0U2anBqSUJkeHRGeGpkOVR3ajFUbWhIUzhyMEk3TVlGd2pZSzZRZEJ1ZTJXVWZtZHBobHhEazlmcFRpUzRHREQzYXlfRFB4WURTMVYxRW14V19h?oc=5",
+   "date": "Fri, 01 Jan 2027 15:32:32 GMT",
+   "vu_le": "2027-01-01T18:00:38.163820+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Falls Below Wall Street's Average Target: What's Going On? - NewsBreak: Local News & Alerts",
@@ -6422,41 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMEtjVjYwZFJSaGRUUUtJSkszNFM4cEEwWi13empPbERZNVFDcFZiQUQwWnJuT19Hc3I5dU9saV9QWl9WcXdtLWV0VlJqdWJic1hibFFEYUh1NTVOMW9JTnp3R2hIbWVEeVBWd1JBZFpfZU1hMklyd3J3QkJFT0ZlX2NfTjhrSGYtY0dzWmZPUHFORkFqMXpHNzRyOEdSdS1sX3lmdk5haU9hbklFRUlGeEdlZG1qTDN4d3ZDMnNR0gHDAUFVX3lxTE9YenBiNzdnRFNmNVlTa1lLZGllenc0a2hyTXM1OUtVTFFVMFdZYWdDajJkeDlwZXdCcGtLcnVfYm94N1BJMVBEbkhMQjNLWUMteDdWN2d2UlY1U21wMlowRGp2YkZYYU9JWHlZQWpkN3ZDRHBia0MydTJXeUhaQlo2cFlKXzBZQUlkNmkzQVRFS0VGVlNZTFJKbVhBdXUweTZlMlFTcEhuUVU5aU0xczR5RVFjV1hodnRNeHVNR081eEd2Zw?oc=5",
    "date": "Fri, 01 Jan 2027 05:11:45 GMT",
    "vu_le": "2027-01-01T05:30:38.025501+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Best Stocks to Buy for the New Congress - Kiplinger",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR0JCQ0ZFaDMtc0NNMjBoZHREcnRDTWVqOXhSMjlDeXBwSEJJcWZuSmRfOG1FNFdOOUhRSEZxUFJ1MDlrY1c0SEJlRWd3Sk56VGZzT2ZUNTZaWHBqMVF3Zk9fZEktSlp1TGlKTThRQnpUTk9zVE5ZWXlRYkphSDRvWDNyMFM2RUk3NlE?oc=5",
-   "date": "Thu, 31 Dec 2026 17:41:37 GMT",
-   "vu_le": "2027-01-01T05:30:38.025501+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Could AI Crack Bitcoin's Oldest Mystery in 2027? Franklin Crypto Says Yes - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3ZzTXEzQUlZRzdxczFTQUQ3QVA4MFQ2enVSb1dyRUJPY1kxRUNWOGcyeHhMWHd6S3U2ZV9OQ1hxaUhtZmNnOUVLSEZ5Q2JTYTN4UXd4MHY3R2ZoRUxGSUZoeVpidzEzUE1Zck94S2J4Rk9EQ0NXT3BpekFHWUNRdGI0YkJnY1dTcFl1ZXhWXzkwTF81NWZ6ZWotbw?oc=5",
-   "date": "Fri, 01 Jan 2027 04:47:00 GMT",
-   "vu_le": "2027-01-01T05:30:38.025501+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Memory Wins Despite Stock Halving, Nvidia Falls and Apple Smiles - 조선일보",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnozLXJVM245NHo4cDdtNTJXR2lBQlF3aGdSUl9adlBuLWZkb0ROUlZyT01tdW4zQ0ZicUhxNG5oSDdSUmsxZzJCWjRnMlNLZ2lfQWxWb1kxT1ZoaEFOWmgxZWdJbHBlNnJpcUFJWTc4dW9DOHdZMktWaDdQZktRZmgxX0IzNGpE?oc=5",
-   "date": "Fri, 01 Jan 2027 04:31:41 GMT",
-   "vu_le": "2027-01-01T05:20:34.960240+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Weekly Markets Wrap: Stocks Lose 2.37% as Real Estate and Communication Services Fall - Morningstar",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVERlNkMtR25aSWhRQmswcTB3eTJhMkhWWnFNd2RqMGRxMnh2OUdWZ081UTFYVExDblRBcUI1aTlObG9vNGZ3am9uNzVYUEdCRU5VZlRpTU12bXhaQ2J2aXBhS2tGRTlDZ3dmQVRDMmt3dHNuZDh1VTJpdDBLOTMxOUNoTW9ObHIyZ0dnUVdtQXd1Zzl6NEtSRTVmbXZJWUxUelhzSFRlUS1ETWI4enJubQ?oc=5",
-   "date": "Thu, 31 Dec 2026 21:39:42 GMT",
-   "vu_le": "2027-01-01T05:20:34.960240+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Markets Rally, But Datamatics Global Services Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1BxVXJzdEFMdDhsR2xTdmJEdWFhN2ttQ2poN0RtQ0hoQ05NSVlYVlNhZUZPV2dqbXctc1BqUkxsV0szN0hRQ1BrVmNKMXA3NGMxa1VNQ3JaaW5MSzJVWldTLXRmZF9lakRwWWdWOGJ6LVlORXlwYXNibUJZVkFCRUFuZHlsSC0wMW1VM3UySXlzaF9CZDJac0ZBNVZxRFh1d09iMWRJcG81U0VyaFJTNTQzbVMzX3h1TUFaRA?oc=5",
-   "date": "Thu, 31 Dec 2026 08:35:58 GMT",
-   "vu_le": "2027-01-01T05:20:34.960240+00:00"
   }
  ],
  "erreurs": [],
