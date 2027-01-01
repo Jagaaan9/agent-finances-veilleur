@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T15:00:38.137314+00:00",
+ "mis_a_jour": "2027-01-01T15:10:35.462597+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46608.5,
+   "prix": 46566.88,
    "devise": "EUR",
-   "jour_pct": -0.52,
-   "mois_pct": -15.16,
-   "volume": 63.33538627,
+   "jour_pct": -0.61,
+   "mois_pct": -15.24,
+   "volume": 63.64915573,
    "volume_relatif": 0.36,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.17,
+   "sigma": -0.2,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,90 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Zhitong Hong Kong Stock Short Selling Statistics | January 1 - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW9UMkNaUlk0cXhmMUlsX1ZMRVpKUU5HNDQ2QnNlSkoxYmJwbDJIWGxpaHpMV0I5WkZLSUE1Q3BvTkpPM3hvMHJDLTNFV1dvamk1SEloYzJmN2R3QW50N0puMGdaendoUmxVSkg0YzdRSzBJSWVsdFV1VmtIREtxTHYyVjdKd25zZXh1MGlGNlJKM09uNFRtMXMwVWJjWXVfV2pzeQ?oc=5",
+   "date": "Fri, 01 Jan 2027 02:07:01 GMT",
+   "vu_le": "2027-01-01T15:10:35.462597+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "BYD Company Limited (1211.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Tc1h6cWg3T3BQUHlTN1lKc2lwdENoQTJaa3dmYXA5N19OcW4xeHJkcmtsNW9Sd0hyRmJScDdsV19fTHZkNzdvbFJGaG1zeWVjZU0yekRR?oc=5",
+   "date": "Fri, 01 Jan 2027 01:22:34 GMT",
+   "vu_le": "2027-01-01T15:10:35.462597+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "NIO Inc. (9866.HK) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CeE1UeHRRQ19uc1BodWxtT0NXaHZvcUlSN25lLWdRV2tqYk5kNFpuUWh3UmNKbDNMb3BXaXVheG83ZVBUTmp1MkFUU3dTbUZ5UV9JY2NB?oc=5",
+   "date": "Thu, 31 Dec 2026 21:54:55 GMT",
+   "vu_le": "2027-01-01T15:10:35.462597+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1g4UURKSktjLXMyZmVaaEtncW5SMnJvZEdMYnlhbmUtdDQ0amxJS1Q0eG1MSGl1RG0tWG9KeFRxNHRKZWZjaEVzWjdyX1ZOTnJRcGdUVVFSWGRfOUgzeWprdEtNZ2NLaDhkMFoya1M1XzQyUnVSM1FxTzgzajJkYU01VGphZ25Pd05FVTlTb2hUVlRkMTlGYjJuT3lyMm1tVUVaWTdXcWRLVXZVT090LUJySXRyOGNMOFE?oc=5",
+   "date": "Fri, 01 Jan 2027 15:00:02 GMT",
+   "vu_le": "2027-01-01T15:10:35.462597+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Cathie Wood's ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRndDRnBYdFdRaDlodk41ck81T3U1RlpTZUxfMHBkdDlOSk9zLV9XOG8tQWZ2X3RSWHdIc2FURDBzUnBYRnhkaFFVVDczNmlSNHQxUVQydEJyWEdUMzhsM0xKOXhwR2NvUlgxeTVwWVpZcmpXUEgxSk1Hd0tESHp4NmhsVVVFLWhPVzhEN0ZYN09hX3M5R3VYVER0dGNMbzAtX0xDcWJPeUpqOEJrWmgyRDJfT0x3d3ZmZHdXbTZmUVpTcWlFUlFuRllMcE80WXdYZjUtQkl0M1dzcHU3Q2JjSTZ5OUhfLTdtUU4zSERyUWE4LXQtSS1Lb2tBdlI1THc?oc=5",
+   "date": "Fri, 01 Jan 2027 15:05:00 GMT",
+   "vu_le": "2027-01-01T15:10:35.462597+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "SpaceX, Tesla Form Independent Committees To Explore Merger: Elon Musk Says Deal ‘Not A Certainty’ - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdE0wTllrSTdISVlyQlMyZjlqbTNEaDRib0NSTGV0NTVkaHhzZ0d0aTg5TjR2NkV6aVBVRzVLYXRuYlNfbTFXVWgtd1hMWl9DXzRiVEFwcGhOT2FURVVHWUU3ZnNaU2xRVFl3cW5CdnlROUo5eGxOdGxWN0tiM3Q3U0NfU0hRUzdyQXdaQ1NjWHVtYkw3SzN4UUV0VlEwMEJqdmpJcGxSejdCSEphcF8td1dZQjVJMEFTbXh2TEdmekZlODRYallja3dCRXlRTW9VN0kxelBvQlhSdU85UE5na3RKWUFPM1lVcWNDTmJfZkI?oc=5",
+   "date": "Fri, 01 Jan 2027 05:20:28 GMT",
+   "vu_le": "2027-01-01T15:10:35.462597+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "MSCI India Index - How Nifty, Sensex and 12 other indices performed in 2026 - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONGZ5UGRRY2s2VUlmVWRQcVl5VzlVSTRJYm1IQ3pCaDV6cXNIVkZpTW1jdk01YkI0TWo2ZlVWNThtZ0V3d21HR24tdlU5N3ZpMUJTcnlRN3A0bm94VGVuOS1UTEZNMjZIUEZOM2tLaUstZTZ6OE1vTTZYNUlfTFdnTE9xeXZpR1RaZkJVMmdZV0E5N1ZyNWRjVVROOVVkU2tmU0NSVGNuTTJhaFRZZExRYWY5dWV0UUNsNjVwUjdZaDZtQ20wajRUOVhic1Y5aXBDVGg3ZDU0eERWNGJH?oc=5",
+   "date": "Fri, 01 Jan 2027 14:04:25 GMT",
+   "vu_le": "2027-01-01T15:10:35.462597+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "ACHR Stock Rises Overnight: Archer Aviation’s Defense Ambitions Have Barclays Turning Bullish With 69% Upside - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYUU0dUxsY3h1WURjWFRNOHVHUlpNZE96NUNGVTlPV0ZMejc1dHRHZVRBQVpfdk1kczJZUjNiODNneUctZkFUN0lzSDRTbWFrZ0JZVnlhYTd2d0gzRktiSjA0bWxPZzJFVW5jclVQQzRBN2NjeW9Hd1hUOUlIQndSSHJnTGpvWXQ2Yi1xQjNjZjU3WlJfLUhnNTJJUk1zdlVuOXQzN3hWeFVNdEFaVVE5cmdQQVVzWUlNME9HSTlnYmF6YnplaFBUcTBlT0diQklyVjdGdE5MM0gzYXNoNlpJY3ZTZHFrZTN1V1VHR0VWZU03eDFrUXNiRDhyTHJWRkM1?oc=5",
+   "date": "Fri, 01 Jan 2027 07:44:26 GMT",
+   "vu_le": "2027-01-01T15:10:35.462597+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Best Stocks with 115%+ Upside to Buy in January, According to Analysts - TipRanks",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRE1vaG1nRjAyU2JoTGY2YkstVTcxVjZpc3BGTnJKdUV4QkUtN2ViZjBrNHVuQzNFdl9tcXVLT21hcXhCZ19BZ3A4SS1aNU1YM2NjRXNyQndIUlZsTmg0U3FNeGZaZDlkbVBzd05vVEo1VWJWREgzT2ZXaDJ4SUMtQllzTWM0d1RPZ3BLal9hbnQ5STd0NjBQWnpQZTM1UmlyYUdJMlZaTEJjbXc?oc=5",
+   "date": "Fri, 01 Jan 2027 05:09:22 GMT",
+   "vu_le": "2027-01-01T15:10:35.462597+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "BA, NOC, RTX Secured Billion-Dollar Deals This Week But One Defense Stock Stole The Limelight – A Look At This Week’s Contracts - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMEwwMTN1M3FzOUhld0dCNjd2cVBDcG5tLW85VUhjSkE0bDlXeFlab0F4UUQzUXVrOTkxNVlVZ2pvTS1rUHVpTEcxLWw5dTNaSmE5ZU5uMkZWdXBvcldVMmVjZjlCdjlQUkxITDlWbzV4ZDdnOHNFZVFEdHFqcUVlN0hOcjBJNkg1UF9YbEtsS0hHRENzc21WV0JyVEVQWWoyWWdFZnhoRWdENzVlQWFscnRyUGdNQWxwMVo2SE13VUpESFpJMlF1UnhQWmhFeUtIUWJmeXRwMnFkOUl1Y3ZndVBvbGM5WjJJTElnUmd4Mi1CNWVNYmhTbHUtVFpxbm9ic05EWWdtXzFaazNyYUxSQm84NVB3QQ?oc=5",
+   "date": "Thu, 31 Dec 2026 22:40:39 GMT",
+   "vu_le": "2027-01-01T15:10:35.462597+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Kratos Defense shares drop more than 3% amid negative trend below key moving averages - Traders Union",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObVBDN1dDYldRQkJDU1pGTVhneTMxNDJhSDdubzI0OWRkY0M1VTl0aVVQcXNkZ0NCbk5rdDZRS09ZTDM1Yk9kdzdqZnlLZmtBWkZSTXZ0UFdYSFVwUmE3WjRoUXh6X1NSUTBzZ1B1dmpDM256VzRnVXRLYTUzS1lxTDZxYmFLb0lWek14S2IzWFh4am5T?oc=5",
+   "date": "Thu, 31 Dec 2026 19:50:45 GMT",
+   "vu_le": "2027-01-01T15:10:35.462597+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction market mania: Where do they go from here? - The Block",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSnhTMkVFWUZkNExuUjVMZU9JZ0I4RVoyM2lBdS1WRU9OT3lEN21oZTUwcW56emlLYWg4eU45RGdaZlVlakNMbHg2YW9oRlh4S19MQnFpX2hYbzJSdm1IaXZCdzZDN2tWc0lZa3dia2tWemRKSlpaRlk5U2dWVlhsUDFTUGh6SGo3cVJpZEtoRzRfTzVLa3NMNUxSUDNheGJHdDRhbWNlNHFYZmFE?oc=5",
+   "date": "Fri, 01 Jan 2027 15:01:02 GMT",
+   "vu_le": "2027-01-01T15:10:35.462597+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Rendements des obligations américaines supérieurs à 5 % : quelles conséquences pour le marché en 2027 ? - Vietnam.vn",
@@ -6372,90 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMFlOVzMteWRxcTZDVlRWekVEVmNGQVItX3paWG9tV3VYOWxYQUFPUWUwRy13S19IUy00SVpYaDZER045aVFWYmh0WFI4bmJnNjk0ZTFieUpqQ3ZfWTFfNTJERjFUR1Z4VWZMcHk1aXZqWEkxVWIxaWxKd3ZHV1F5MXEtY3ZkUm9LTUhwSnZILVlpdjY5d0VPcEJQR0VQeEpOV2NaV18wWHJjYXBEancwYzZSTnNvajZRYW5lWEZDR0dEMi1SS1lENDRydUUwZ2ZTaHc5M0FUTW5NT0U5TTV5RUpn0gHnAUFVX3lxTE16VEJBaVBReUFtOS1JWWFfdUpXQXFVR3h3VDRNdElZc29ob3pqY2d3c2o2RmM0WThrNGw4VXd2Q2F1dXdJdllyRXJDZzF4ZGhjM3dKdzB4eFJJZnZRb1ZVX2o1OENMQWZGNjZRWmlkb3YxZmVDbmRnUDlTM01pYVlCcHRzcUFQYWdVQ3A4MVl4dEw0NzM4bjRwS0xuRkN4dlZLSWJTdE5wOEhCVE5sOVBrbzg2VDVSX1V5Qm5iVmltNkJOTVBsN2xJa1RaX0JjdVUxSHhtSjdOR1VOOXVFd1Y4bUdVeWFMMA?oc=5",
    "date": "Thu, 31 Dec 2026 22:11:35 GMT",
    "vu_le": "2026-12-31T22:30:35.852854+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Billionaire Chase Coleman's Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60% - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd212QUtoa0dQemRFUXVQYmRKVjRVM3ZodV95N2hYZ0NZLURROFlEeThqUUJvbFB2WXhDUHFxdmxQci1oMDd2ejhHUXNwMnFyYzM3Rm9ROFUtWXVMTU9WREZVeFVMbndMMHBRR1JUWmNUNmhhQUE5eUNFZU5WbklPdjF6R3JyZTRCaXJXazBlaUpYQkNXLWZSdDRJbHZFLVpDMnBWWDR4N1d6bXpjZTFzWkJJdkxxNDMyLXU2bUNRT3ltY0xackx5X2lVZmRZYTRkRjhNQjZXdEZxVE9TaWJRQkVvYy0?oc=5",
-   "date": "Thu, 31 Dec 2026 21:24:00 GMT",
-   "vu_le": "2026-12-31T22:30:35.852854+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Smugglers Allegedly Set Data Center on Fire to Hide Nvidia AI Chip Sales to China - Yahoo",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMXpyUlBUOXRDSzY4SmExRWRZTHZVN0pEWmx0UTQwOGF1UjB6YVV0akxORV9XTXlhNU15Nkd0aEtxc05SeGt2WjRWVFR3RkpLQVVVTks2R0VteDgxLXJvcTFueDFpLXBYeFJWaThmVGo1cUVweVpQRkpXcVA3UWtzRWd6ZHBndTVkT0c3Q1VRdEFRQmM?oc=5",
-   "date": "Thu, 31 Dec 2026 15:59:57 GMT",
-   "vu_le": "2026-12-31T22:20:35.731189+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Here’s How Much Amazon’s Anthropic Stake Is Worth Now - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUgzWFMzXzdFSk0ybDFIQktwa1h1OXBDd3k3SlRpUG5yc1NrT3dCSGhSb1pBRDA0SlJDUkplSkFGMUFhSUJqdS15U2pYMnRVbWNhdzRTZlY4MXdnQjdXNVNxNHJFc25odzk4U1RHTloxam5NU1cyaWJzTnUzdFFhZ1ZZNUNKVGM1Mk1oa09uM0JNUnpGbDYyOXItYS1ZZFE?oc=5",
-   "date": "Thu, 31 Dec 2026 12:27:01 GMT",
-   "vu_le": "2026-12-31T22:20:35.731189+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Proofpoint, not Netskope, is the buyer in Varonis's twelve-item 8-K - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNzRKNnZJQnoyeFE5Q1BuN1FwX29fVE9yMTQxUm9DbU5VdWxiX1E5QjdQTWJpV3cyV1hzYU5pdWNHNWVpb09QWXlFbXltU2lJcVZVLXFhRDRNbXpJNWkxcFFOUDdzZjdINU9mQ1ZFMmxxZjBvd0pWeWFHUDk5V0w5QnFwYU5lUUlhdkxOVEdlOVUxMVQxSlMycTJMaUlkWVREdlR4czk4b0VtOGduWUtN?oc=5",
-   "date": "Thu, 31 Dec 2026 13:23:40 GMT",
-   "vu_le": "2026-12-31T22:20:35.731189+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Clear Secure (YOU) Stock Still Looks Undervalued Despite Its 211% Run - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORWZDa2Z1MUJQUDAtRTNKWGU4NjUySURkWUI5TWVhcVFBOEdXZ1JZWldoQl9zeGNIeDM3bjVsR3hnNXNfdzFDRnNtQThuZjUwUmxOVFFVZlZjcy02eE5tWmtQLVktS0l0aEtDMGhzRFRCLXZMdEU4NnlTdnFseVFOczBnRXVfSzJTdEhfMkRUZG5WN1R3NDhmam5qZ2syLU5fWWdQNDVqdWJ0RkFiNFNZckl4X3ZYZkZmZ09XekxPR1p2cXhXa1pB0gHMAUFVX3lxTE1odHdnN1Z6OFN5a3ZmVTdvc19LSERlTnBmbFJ5eDNNaFpjTlpKcEJsTU04RzB4SG9tc1Npbjl5NHNYbk5CTlFUOF9kb1lsMURXcnI2N3NFNjB4TE9IQ3lXNUE3RnJrQzZQdUxNRHl4dGhXYVROQTAydU9RVnNSRlBFWXJaUnMtdEdoZW91NElQaWxGMEVyTER0akdOeHJyZllTbjBMUUplTTcxdEhuWlpSb2F1UWl6NFFjM0RWY0NYWUxudDlVSVVpM0FQaQ?oc=5",
-   "date": "Thu, 31 Dec 2026 22:08:14 GMT",
-   "vu_le": "2026-12-31T22:20:35.731189+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Church & Dwight (NYSE:CHD) Slips As Defensive Consumer Stocks Give Up Ground - Kalkine Media",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOamxKXzhud1pSbTljbi0tUHRVeG52VjdwVGs4cVJaWEY0VEo4RmVodUhoUE9QOFpELWs2ekM5Ylppbk5oTTFvV3J2SnljMlJiX1d2MDZDXzdXWmE0V1RZM1doQURvOUMyTlhHOFZVYmZfbDhfMFRKVGlYbUNPMlNxMmI0QnRqTE1pVmJXRjM0Y1hZTUFPNnZJeG1pa2hnQWhkUVVfVkx5bVFfNkN1VTJUbVdybjFzZw?oc=5",
-   "date": "Thu, 31 Dec 2026 18:17:00 GMT",
-   "vu_le": "2026-12-31T22:20:35.731189+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Oregon chip company doubled in value during 2026, leading all regional stocks - OregonLive.com",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYWRSQXhWSm5BV2FwbFJOVGdkTmtrd1N1bmdHbDNjUjNLNW4xRTRzY2g4dnZYY3lVSmVMM19WSjNqdWIyYVpYUVA0cVZwQ3AzY19pZEdqYmtWY1NZcTdST1hoT3VSZlV3MnpWQXZ0TG0ybFFVVHJERXN3RW52VVF6R0xCNXNTUGR5bUQ2WGdMYXBXZHFENG54bnphQzk0SDFCZ0RibjN1TG0wNm5sa2lsQUxia2JtTlhqc1NCS2k5NERReEXSAdcBQVVfeXFMT0dCczRaYzlaQV9KM0UyREtJY1IweW16WWdwbHV2LXNhaFNHd0wwQmhmZldZZExSdWY2N0RiMkc1WEFIaEVJRFdRVi1IQWJYNXA0N3JteGZ0TUtFV1lacFNFWnRNUWFwOUVwOE5kRWZUNERGRW9hTlp2ZzZRZE1peHRJZDh6WE9GeTlGb2xLblZtRktwVkVvM0dEOTF0Skp2VlRZOURTN1dKY2NfX0RvZF9LcEJ2SEZJczlObm9kRThGdmtFeEZVTUF2aTFSQjBocVYzVnFBVDQ?oc=5",
-   "date": "Thu, 31 Dec 2026 21:42:00 GMT",
-   "vu_le": "2026-12-31T22:10:39.907766+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Melar SPAC closes merger with Everli, sponsor holds 47.1% - Dealroom",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeG10M2xDMmVIR3BZVHlaUmxSQ2RTaDUwMEFDYUhzY1hKZF95U21YSXdPSUYyN2o3OFQ1QXlGODdISVBNNkQtVUVZOWxpSDlfeHQ5V2IyLWZnd3hlNklkZlJwNWtzak5pSEMzUm9XampoX0o4TVIzZXgtSWxhVllHd0xxak1vc2FzdTRPaVo4amxyeU0?oc=5",
-   "date": "Thu, 31 Dec 2026 22:02:15 GMT",
-   "vu_le": "2026-12-31T22:10:39.907766+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Three defence stocks surge as one secures a Rs 3,400 cr 155mm shell export deal - FlipItMoney",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFJvTjVyNVYtTkhGQnkxZGNvaGo0Y29mZ3dlN2tjdGpxUzl5Y0YydXRFYVRiUmRHRUUyQnhDUk1zajNTZVQ5elhEeEFtaERBUk5HS045NHBrbXdUZm5DWkREcUNwN2VadXZwcDF4Z0NWOEU3bUNxY01PSktnNkUwNllzQks1V3BKXzVGLW5GQjdnUTdpODJnYnVSQm8yYzJqSGJ1WmFreWM?oc=5",
-   "date": "Thu, 31 Dec 2026 12:54:34 GMT",
-   "vu_le": "2026-12-31T22:10:39.907766+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Claude Desktop Accused of Scanning Devices in the Background; Anthropic Faces Nationwide Class Action in the U.S. - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56dU0xZFo3VUlTSzlRaFBnWlpZOXpidllzTjF5SWdDdmhZT3RZTWZtdk80VXNLeTFaaG1qSlk0Yk9mZFFKd0t0VWoxMExxOWlzYUloM2tNbUtDUzJ1TGRaTjEwUlFscmdub1N0akxlVzlLUUplenc?oc=5",
-   "date": "Thu, 31 Dec 2026 17:55:00 GMT",
-   "vu_le": "2026-12-31T22:00:40.343276+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "S&P 500 - Les actions à suivre jeudi : Anthropic, Freeport-McMoRan, Southern Copper, Strategy, Abbott - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY2JCaVpMRzFrcng2clRKdzNsUXRIRDBaOWwzbzRmMEpBQ19wMTJON0I4Wjdla2l4S0ktbVF3ZmFRaEhCd0phWmNQVklDaG9XaTlKNkNGLUpXMHhpZHBwNnJ3dl9qUm5LUnplb0k4S3p1WEdKdXJXM0hXSWZoREhBSHptZ0NXLWFVNmFrNjd0T21NNllrOF9qcE9GQURiU2FzcWl3aTB3Ym80aFctTmt4Q1Q4N0NKTXdZOGdKM2hzczRXRGNCSkxkVHlyUWdObzNndWtxNkh2Z1FEdmZEVGRHY1o1WEhGMzVJ?oc=5",
-   "date": "Thu, 31 Dec 2026 15:20:14 GMT",
-   "vu_le": "2026-12-31T22:00:40.343276+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Dan Ives shares view on chip stocks heading into 2027 - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0xBN0pVWUI3VXg1MjFkWk90R01LQzd1RkM3dTZhbXlyWE5meXQzcWJxaUtwRGpxdUkzM2UyYXUtdjhIcEs2S1ZtVUVoOXJKMWJYVWticnRCbmdaeFM0WW1GV3pWakg4SmU1NmpTVnVlZTlZZVNqYVcyRkd3SURyeWFiRU1qWTV3SS10d2pFTXFhSkE?oc=5",
-   "date": "Thu, 31 Dec 2026 15:53:14 GMT",
-   "vu_le": "2026-12-31T22:00:40.343276+00:00"
   }
  ],
  "erreurs": [],

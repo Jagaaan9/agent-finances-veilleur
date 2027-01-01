@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46608.5 EUR, jour -0.52 %, soit -0.2 sigmas (1 jour sur 1), mois -15.16 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46566.88 EUR, jour -0.61 %, soit -0.2 sigmas (1 jour sur 1), mois -15.24 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -195,8 +195,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -331,6 +331,18 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Zhitong Hong Kong Stock Short Selling Statistics | January 1 - Moomoo
+- [Chine et Asie] BYD Company Limited (1211.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Chine et Asie] NIO Inc. (9866.HK) stock price, news, quote and history - Yahoo Finance UK
+- [Intelligence artificielle] These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - The Motley Fool
+- [Intelligence artificielle] Cathie Wood's ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December - 24/7 Wall St.
+- [Rachats et fusions] SpaceX, Tesla Form Independent Committees To Explore Merger: Elon Musk Says Deal ‘Not A Certainty’ - Stocktwits
+- [Pays émergents] MSCI India Index - How Nifty, Sensex and 12 other indices performed in 2026 - The Economic Times
+- [Défense, énergie, matières premières] ACHR Stock Rises Overnight: Archer Aviation’s Defense Ambitions Have Barclays Turning Bullish With 69% Upside - Stocktwits
+- [Défense, énergie, matières premières] 3 Best Stocks with 115%+ Upside to Buy in January, According to Analysts - TipRanks
+- [Défense, énergie, matières premières] BA, NOC, RTX Secured Billion-Dollar Deals This Week But One Defense Stock Stole The Limelight – A Look At This Week’s Contracts - Stocktwits
+- [Défense, énergie, matières premières] Kratos Defense shares drop more than 3% amid negative trend below key moving averages - Traders Union
+- [Crypto] Prediction market mania: Where do they go from here? - The Block
 - [Banques centrales et taux] Rendements des obligations américaines supérieurs à 5 % : quelles conséquences pour le marché en 2027 ? - Vietnam.vn
 - [Chine et Asie] Taiwan’s Lai Urges Firmer China Deterrence Citing Hong Kong - Bloomberg.com
 - [Petites valeurs en croissance] Sat Out Oscar Health (OSCR)'s Rally? Here Is What Holders Saw - Simply Wall St
@@ -432,15 +444,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] How Investors Are Reacting To MongoDB (MDB) Raised Full Year Guidance - Yahoo Finance
 - [Petites valeurs en croissance] Real REMAX Group (Nasdaq:REAX) - Stock Analysis - Simply Wall St
 - [Défense, énergie, matières premières] Embraer (BOVESPA:EMBR3) Stock Sees Modest Fair Value Lift As Analysts Rework Pricing Views - Yahoo Finance
-- [Marchés mondiaux] Dubai Stocks Outpace Abu Dhabi After Sharp Year-End Rebound - Forbes Middle East
-- [Banques centrales et taux] Le prix de l'or en 2027 reçoit une prévision inattendue de J.P. Morgan - Laodong.vn
-- [Intelligence artificielle] How to Select U.S. AI Stocks in 2027? Morningstar’s “Undervalued” List and Forbes’ “Underweight Magnificent Seven” Portfolio - Moomoo
-- [Crypto] Bitcoin Is Struggling To Hold $50,000. But The 'Godfather Of Crypto' Says It Could Hit $1 Million By 2037. - International Business Times
-- [Chine et Asie] China’s stocks lag global markets despite $150 billion rescue - Korea JoongAng Daily
-- [Intelligence artificielle] Global AI boom fuels South Korea's fastest export growth in 53 years - Euronews.com
-- [Rachats et fusions] Man United finally agree deal with Real Madrid for JJ Gabriel: 16-year-old yet to play a senior game signs three-year contract with significant sell-on clause at Spanish giants three months after walking out on Old Trafford club - b-c-e.us
-- [Rachats et fusions] NDRA: ENDRA Life Sciences Inc. filed SEC Form 8-K: Entry into a... - Quantisnow
-- [Rachats et fusions] AEMD: Aethlon to merge with North Immunology in deal pending approval - Quantisnow
-- [Petites valeurs en croissance] What Is Driving Fresh Attention Around XPeng (XPEV)? - Simply Wall St
-- [Petites valeurs en croissance] What CME Group (CME)ʼs Single Stock Perpetuals Freeze Means For Shareholders - Simply Wall St
-- [Petites valeurs en croissance] Infosys (NSEI:INFY) Stock Still Looks Undervalued On Its Earnings C
+- [Marchés mondiaux]
