@@ -1,4 +1,4 @@
-PASSAGE DU MATIN (avant l'ouverture de Trade Republic à 7h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 144.7 USD, jour -5.65 %, soit -1.3 sigmas (1 jour sur 6), mois 37.95 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46890.43 EUR, jour 0.08 %, soit +0.0 sigmas (1 jour sur 1), mois -14.65 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46868.57 EUR, jour 0.04 %, soit +0.0 sigmas (1 jour sur 1), mois -14.69 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -50,9 +50,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 428026479.69816, PER 0.0, volume x16.5 la normale
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498876071.1596, PER None, volume x0.94 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 842828896, PER None, volume x2.84 la normale
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 256235997, PER 47.6, volume x1.37 la normale
 - Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 227984463.63349998, PER None, volume x1.63 la normale
+- Hudbay Minerals Inc (NYSE:HBM, secteur Non-Energy Minerals) jour 13.05 %, mois 5.36 %, prix 20.44 USD, capi 7994555552.1839, PER 14.2, volume x3.42 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 710934452, PER None, volume x0.63 la normale
@@ -197,8 +197,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 3497247544, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1194832133, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1225593004, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3730469225, PER 14.0, volume x18.84 la normale
@@ -251,38 +251,38 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 ÉCRAN Inde : plus fortes hausses :
 - Ujaas Energy Limited (NSE:UEL, secteur Utilities) jour 20.0 %, mois 5.49 %, prix 179.07 INR, capi 16661386909, PER 985.5, volume x13.8 la normale
 - Shyam Century Ferrous Ltd. (NSE:SHYAMCENT, secteur Non-Energy Minerals) jour 19.96 %, mois 13.83 %, prix 5.35 INR, capi 948413216, PER None, volume x3.46 la normale
-- Shyam Century Ferrous Ltd. (BSE:SHYAMCENT, secteur Non-Energy Minerals) jour 19.91 %, mois 13.63 %, prix 5.42 INR, capi 948413216, PER None, volume x21.0 la normale
-- Hirect Limited (BSE:HIRECT, secteur Producer Manufacturing) jour 18.57 %, mois -27.5 %, prix 652.3 INR, capi 19750443943, PER 67.0, volume x26.7 la normale
-- Hirect Limited (NSE:HIRECT, secteur Producer Manufacturing) jour 18.35 %, mois -26.44 %, prix 651.1 INR, capi 19750443943, PER 66.9, volume x49.41 la normale
-- Dharan Infra-EPC Ltd (NSE:DHARAN, secteur Finance) jour 16.67 %, mois -46.15 %, prix 0.07 INR, capi 993464065, PER None, volume x0.18 la normale
-- Bajel Projects Limited (BSE:BAJEL, secteur Industrial Services) jour 14.54 %, mois -4.22 %, prix 144.2 INR, capi 14204505594, PER 67.9, volume x39.82 la normale
-- Bajel Projects Limited (NSE:BAJEL, secteur Industrial Services) jour 14.03 %, mois -4.65 %, prix 143.98 INR, capi 14204505594, PER 67.8, volume x239.22 la normale
-- Viram Suvarn Limited (BSE:VSL, secteur Consumer Durables) jour 13.92 %, mois -18.17 %, prix 5.81 INR, capi 545748754, PER 7.4, volume x0.4 la normale
-- Waaree Renewable Technologies Ltd (BSE:WAAREERTL, secteur Utilities) jour 12.76 %, mois -20.3 %, prix 614.5 INR, capi 59010788945, PER 13.8, volume x9.29 la normale
+- Shyam Century Ferrous Ltd. (BSE:SHYAMCENT, secteur Non-Energy Minerals) jour 19.91 %, mois 13.63 %, prix 5.42 INR, capi 948413216, PER None, volume x21.3 la normale
+- Dharan Infra-EPC Ltd (NSE:DHARAN, secteur Finance) jour 16.67 %, mois -46.15 %, prix 0.07 INR, capi 993464065, PER None, volume x0.2 la normale
+- Hirect Limited (BSE:HIRECT, secteur Producer Manufacturing) jour 15.42 %, mois -29.42 %, prix 635 INR, capi 19750443943, PER 65.3, volume x27.22 la normale
+- Hirect Limited (NSE:HIRECT, secteur Producer Manufacturing) jour 15.42 %, mois -28.26 %, prix 635 INR, capi 19750443943, PER 65.3, volume x50.34 la normale
+- Fischer Medical Ventures Ltd (NSE:FISCHER, secteur Process Industries) jour 15.28 %, mois -14.97 %, prix 21.58 INR, capi 12553607546, PER 88.8, volume x2.67 la normale
+- Viram Suvarn Limited (BSE:VSL, secteur Consumer Durables) jour 14.9 %, mois -17.46 %, prix 5.86 INR, capi 545748754, PER 7.4, volume x0.4 la normale
+- Fischer Medical Ventures Ltd (BSE:FISCHER, secteur Process Industries) jour 14.73 %, mois -13.86 %, prix 21.5 INR, capi 12553607546, PER 88.4, volume x1.79 la normale
+- Bajel Projects Limited (BSE:BAJEL, secteur Industrial Services) jour 14.22 %, mois -4.48 %, prix 143.8 INR, capi 14204505594, PER 67.7, volume x40.16 la normale
 
 ÉCRAN Inde : plus fortes baisses :
-- Divine Power Energy Ltd. (NSE:DPEL, secteur Producer Manufacturing) jour -20 %, mois -33.9 %, prix 438.2 INR, capi 11361452090, PER 35.8, volume x2.58 la normale
+- Technocraft Ventures Limited (BSE:TECHNOCRAF, secteur Industrial Services) jour -20.0 %, mois -34.72 %, prix 336.25 INR, capi 15715738628, PER None, volume x1.65 la normale
 - A-One Steels India Limited (NSE:AONESTEELS, secteur Non-Energy Minerals) jour -20.0 %, mois -31.32 %, prix 322.45 INR, capi 29889827133, PER None, volume x2.11 la normale
 - SBC Exports Ltd. (BSE:SBC, secteur Distribution Services) jour -19.99 %, mois -33.03 %, prix 48.38 INR, capi 31052349623, PER 57.0, volume x0.82 la normale
 - SBC Exports Ltd. (NSE:SBC, secteur Distribution Services) jour -19.99 %, mois -34.87 %, prix 47.06 INR, capi 31052349623, PER 55.5, volume x0.64 la normale
 - A-One Steels India Limited (BSE:AONESTEELS, secteur Non-Energy Minerals) jour -19.99 %, mois -31.2 %, prix 323.35 INR, capi 29889827133, PER None, volume x2.76 la normale
 - Technocraft Ventures Limited (NSE:TECHNOCRAF, secteur Industrial Services) jour -19.99 %, mois -34.97 %, prix 336.8 INR, capi 15715738628, PER None, volume x0.66 la normale
-- Technocraft Ventures Limited (BSE:TECHNOCRAF, secteur Industrial Services) jour -19.61 %, mois -34.39 %, prix 337.9 INR, capi 15715738628, PER None, volume x1.65 la normale
+- Divine Power Energy Ltd. (NSE:DPEL, secteur Producer Manufacturing) jour -19.67 %, mois -33.62 %, prix 440 INR, capi 11361452090, PER 35.9, volume x3.51 la normale
 - Ascensive Educare Limited (BSE:ASCENSIVE, secteur Commercial Services) jour -13.58 %, mois -27.11 %, prix 13.74 INR, capi 729033458, PER None, volume x3.35 la normale
 - Tourism Finance Corporation of India Limited (NSE:TFCILTD, secteur Finance) jour -10.0 %, mois -48.58 %, prix 89.91 INR, capi 57617519142, PER 25.4, volume x0.19 la normale
 - Tourism Finance Corporation of India Limited (BSE:TFCILTD, secteur Finance) jour -10.0 %, mois -48.5 %, prix 89.64 INR, capi 57617519142, PER 25.4, volume x0.37 la normale
 
 ÉCRAN Inde : volumes anormaux :
-- Bajel Projects Limited (NSE:BAJEL, secteur Industrial Services) jour 14.03 %, mois -4.65 %, prix 143.98 INR, capi 14204505594, PER 67.8, volume x239.22 la normale
-- Star Cement Ltd. (NSE:STARCEMENT, secteur Non-Energy Minerals) jour 11.83 %, mois -3.64 %, prix 163.91 INR, capi 58788040844, PER 19.6, volume x67.14 la normale
-- Hirect Limited (NSE:HIRECT, secteur Producer Manufacturing) jour 18.35 %, mois -26.44 %, prix 651.1 INR, capi 19750443943, PER 66.9, volume x49.41 la normale
-- Bajel Projects Limited (BSE:BAJEL, secteur Industrial Services) jour 14.54 %, mois -4.22 %, prix 144.2 INR, capi 14204505594, PER 67.9, volume x39.82 la normale
+- Bajel Projects Limited (NSE:BAJEL, secteur Industrial Services) jour 13.73 %, mois -4.9 %, prix 143.6 INR, capi 14204505594, PER 67.6, volume x247.71 la normale
+- Star Cement Ltd. (NSE:STARCEMENT, secteur Non-Energy Minerals) jour 11.75 %, mois -3.72 %, prix 163.79 INR, capi 58788040844, PER 19.6, volume x73.21 la normale
+- Hirect Limited (NSE:HIRECT, secteur Producer Manufacturing) jour 15.14 %, mois -28.43 %, prix 633.45 INR, capi 19750443943, PER 65.1, volume x50.37 la normale
+- Bajel Projects Limited (BSE:BAJEL, secteur Industrial Services) jour 14.22 %, mois -4.48 %, prix 143.8 INR, capi 14204505594, PER 67.7, volume x40.16 la normale
 - Sylvan Plyboard (India) Limited (NSE:SYLVANPLY, secteur Non-Energy Minerals) jour -2.66 %, mois -24.84 %, prix 42.05 INR, capi 836992656, PER 10.4, volume x39.09 la normale
-- Zydus Wellness Limited (NSE:ZYDUSWELL, secteur Consumer Non-Durables) jour 3.66 %, mois -3.06 %, prix 438.15 INR, capi 131941248482, PER 56.6, volume x29.13 la normale
-- Hirect Limited (BSE:HIRECT, secteur Producer Manufacturing) jour 18.57 %, mois -27.5 %, prix 652.3 INR, capi 19750443943, PER 67.0, volume x26.7 la normale
-- Waaree Renewable Technologies Ltd (NSE:WAAREERTL, secteur Utilities) jour 12.69 %, mois -20.3 %, prix 614.2 INR, capi 59010788945, PER 13.8, volume x25.3 la normale
-- Shyam Century Ferrous Ltd. (BSE:SHYAMCENT, secteur Non-Energy Minerals) jour 19.91 %, mois 13.63 %, prix 5.42 INR, capi 948413216, PER None, volume x21.0 la normale
-- Pricol Ltd. (BSE:PRICOLLTD, secteur Producer Manufacturing) jour -0.48 %, mois -7.24 %, prix 567.6 INR, capi 70234214516, PER 23.9, volume x18.24 la normale
+- Zydus Wellness Limited (NSE:ZYDUSWELL, secteur Consumer Non-Durables) jour 3.23 %, mois -3.46 %, prix 436.35 INR, capi 131941248482, PER 56.4, volume x29.3 la normale
+- Hirect Limited (BSE:HIRECT, secteur Producer Manufacturing) jour 15.42 %, mois -29.42 %, prix 635 INR, capi 19750443943, PER 65.3, volume x27.22 la normale
+- Waaree Renewable Technologies Ltd (NSE:WAAREERTL, secteur Utilities) jour 13.99 %, mois -19.37 %, prix 621.3 INR, capi 59010788945, PER 13.9, volume x26.5 la normale
+- Shyam Century Ferrous Ltd. (BSE:SHYAMCENT, secteur Non-Energy Minerals) jour 19.91 %, mois 13.63 %, prix 5.42 INR, capi 948413216, PER None, volume x21.3 la normale
+- Pricol Ltd. (BSE:PRICOLLTD, secteur Producer Manufacturing) jour -0.25 %, mois -7.02 %, prix 568.95 INR, capi 70234214516, PER 24.0, volume x18.24 la normale
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 3.5 %, mois 261.11 %, prix 19.79 USD, capi 467457869, PER None, volume x3.4 la normale
@@ -298,7 +298,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 683558333, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1618922158359.8188, PER None, volume x0.45 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1618922158359.8188, PER None, volume x0.46 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8598073105, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 285600076, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4779113800, PER None, volume x0.51 la normale
@@ -333,6 +333,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Le dollar australien trouve du soutien en Chine, mais les anticipations de hausse des taux de la Fed freinent les acheteurs - www.tmgm.com
+- [Chine et Asie] South Korea's December exports hit record high, annual growth largest in 53 years - China Labour Bulletin
+- [Chine et Asie] Hong Kong security chief picks 'innovation' as bureau's word of the year - China Labour Bulletin
+- [Pays émergents] Opening Bell: Sensex Falls 292 Points, Nifty 50 Slips 134 Points as Rising Oil Prices Weigh on Markets - Dalal Street Investment Journal
+- [Pays émergents] Sensex rebounds 784 points from day's low, Nifty tops 25,300; markets end decade-long run of annual gains - Fortune India
 - [Marchés mondiaux] ‘Never Seen A Threat Environment Like This Before’: Palo Alto CEO Warns As Cybersecurity Stocks Rally On Rising Attacks, AI Fears - Stocktwits
 - [Banques centrales et taux] La Réserve fédérale présente une trajectoire de hausse des taux directeurs jusqu'en 2027 - 재경일보
 - [Intelligence artificielle] AI Chip Financing Seen Reaching $350 Billion in 2027, Morgan Stanley Estimates 135% Annual Growth - BigGo Finance
@@ -435,9 +440,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Which Altcoins Could Lead the Next Crypto Bull Market in 2027? - 24/7 Wall St.
 - [Anthropic] Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal - TradingView
 - [Bourse de Paris et Europe] Cac 40 : Freiné par la chute du luxe et l'incertitude politique, le CAC 40 a gagné 2,80% en 2026, une performance qui fait pâle figure face à Wall Street et aux autres places européennes - BFM Bourse
-- [Chine et Asie] Wall Street Extends Losing Streak to Four Sessions as Oil and Copper Surge; Treasury Yields Jump - TradingView
-- [Intelligence artificielle] Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027? - South China Morning Post
-- [Intelligence artificielle] NESDC flags trade war, AI Chips and cyber risks to Thai growth in 2027 - Nation Thailand
-- [Banques centrales et taux] Procès-verbal de la Fed : signaux d'une poursuite de la hausse des taux en 2027 - IDNFinancials
-- [Banques centrales et taux] Taux du LEP en 2027 : une hausse à 3,10 % dès le 1er février ? - Le Revenu
-- [Banques centrales et taux] Le
+- [
