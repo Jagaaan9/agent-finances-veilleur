@@ -5,7 +5,7 @@ POSITIONS ET INDICES :
 - iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 131.85 EUR, jour -0.54 %, soit -0.8 sigmas (1 jour sur 3), mois 2.27 %
 - S&P 500 (SP:SPX) : 7265.61 , jour -0.9 %, soit -0.9 sigmas (1 jour sur 3), mois -1.4 %
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24493.1679 , jour -0.96 %, soit -0.8 sigmas (1 jour sur 3), mois -0.3 %
-- CAC 40 Index (EURONEXT:PX1) : 8377.92 , jour -0.32 %, soit -0.6 sigmas (1 jour sur 2), mois 2.1 %
+- CAC 40 Index (EURONEXT:PX1) : 8377.92 , jour -0.32 %, soit -0.5 sigmas (1 jour sur 2), mois 2.1 %
 - STOXX 50 (TVC:SX5E) : 6300.82 EUR, jour -0.17 %, soit -0.4 sigmas (1 jour sur 1), mois 2.95 %
 - Japan 225 Index (TVC:NI225) : 61060.24 JPY, jour 0.5 %, soit +0.4 sigmas (1 jour sur 2), mois 2.99 %
 - Hang Seng Index (TVC:HSI) : 22773.48 HKD, jour 0.22 %, soit +0.2 sigmas (1 jour sur 1), mois 0.59 %
@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 17.68 USD, jour 5.18 %, soit +0.5 sigmas (1 jour sur 2), mois -17.27 %
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.1 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.9 sigmas (1 jour sur 86), mois -0.67 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.3 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46820.47 EUR, jour -0.07 %, soit -0.0 sigmas (1 jour sur 1), mois -14.78 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46865.96 EUR, jour 0.03 %, soit +0.0 sigmas (1 jour sur 1), mois -14.7 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -25,22 +25,22 @@ POSITIONS ET INDICES :
 
 PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; ce sont des mesures de risque, pas des conseils) :
 (fourchettes à 80 % depuis la dernière clôture ; P = probabilité à 5 jours ; « commun » = trop peu d'historique, modèle appris sur les autres marchés)
-- NASDAQ:ANT : sigma 4.42 %/j, vol an 70.2 %, commun 27 j ; 153.37 le 12-30 -> 1 j [145.62 ; 161.53], 5 j [135.61 ; 173.46] ; P -5%:28.5% +5%:29.4% -10%:13.2% +10%:15.4%
+- NASDAQ:ANT : sigma 4.47 %/j, vol an 70.9 %, commun 28 j ; 144.7 le 12-31 -> 1 j [137.31 ; 152.48], 5 j [127.94 ; 163.65] ; P -5%:28.5% +5%:29.4% -10%:13.2% +10%:15.4%
 - EURONEXT:IWDA : sigma 0.71 %/j, vol an 11.3 %, normal x1.21 ; 132.57 le 12-30 -> 1 j [131.45 ; 133.7], 5 j [129.81 ; 135.39] ; P -5%:0.5% +5%:0.7% -10%:0.0% +10%:0.0%
 - SP:SPX : sigma 0.97 %/j, vol an 15.4 %, agité x1.42 ; 7265.6 le 12-31 -> 1 j [7181.6 ; 7350.6], 5 j [7079.4 ; 7456.7] ; P -5%:1.3% +5%:1.6% -10%:0.0% +10%:0.1%
 - NASDAQ:IXIC : sigma 1.18 %/j, vol an 18.8 %, normal x1.15 ; 24493 le 12-31 -> 1 j [24146 ; 24846], 5 j [23695 ; 25318] ; P -5%:3.1% +5%:3.7% -10%:0.1% +10%:0.2%
-- EURONEXT:PX1 : sigma 0.52 %/j, vol an 8.2 %, calme x0.69 ; 8405 le 12-30 -> 1 j [8351.8 ; 8458.6], 5 j [8253.7 ; 8559.1] ; P -5%:0.2% +5%:0.2% -10%:0.0% +10%:0.0%
+- EURONEXT:PX1 : sigma 0.61 %/j, vol an 9.7 %, normal x0.82 ; 8377.9 le 12-31 -> 1 j [8315.3 ; 8441], 5 j [8211.9 ; 8547.3] ; P -5%:0.3% +5%:0.4% -10%:0.0% +10%:0.0%
 - TVC:SX5E : sigma 0.47 %/j, vol an 7.4 %, calme x0.68 ; 6300.8 le 12-31 -> 1 j [6264.5 ; 6337.3], 5 j [6198.2 ; 6405.1] ; P -5%:0.1% +5%:0.1% -10%:0.0% +10%:0.0%
 - TVC:NI225 : sigma 1.26 %/j, vol an 20.0 %, normal x0.98 ; 61060 le 12-30 -> 1 j [60142 ; 61993], 5 j [58890 ; 63311] ; P -5%:4.2% +5%:4.9% -10%:0.2% +10%:0.3%
-- TVC:HSI : sigma 1.18 %/j, vol an 18.8 %, normal x1.2 ; 22724 le 12-30 -> 1 j [22420 ; 23031], 5 j [22060 ; 23408] ; P -5%:2.6% +5%:3.0% -10%:0.2% +10%:0.3%
-- SSE:000001 : sigma 0.74 %/j, vol an 11.8 %, normal x0.96 ; 3583.6 le 12-30 -> 1 j [3553.7 ; 3613.7], 5 j [3519.7 ; 3648.5] ; P -5%:0.5% +5%:0.6% -10%:0.0% +10%:0.0%
+- TVC:HSI : sigma 1.05 %/j, vol an 16.7 %, normal x1.06 ; 22773 le 12-31 -> 1 j [22504 ; 23047], 5 j [22160 ; 23404] ; P -5%:2.0% +5%:2.4% -10%:0.1% +10%:0.2%
+- SSE:000001 : sigma 0.74 %/j, vol an 11.7 %, normal x0.96 ; 3611 le 12-31 -> 1 j [3581.1 ; 3641.1], 5 j [3546.9 ; 3676.2] ; P -5%:0.5% +5%:0.6% -10%:0.0% +10%:0.0%
 - TVC:VIX : sigma 9.49 %/j, vol an 150.7 %, agité x1.48 ; 17.69 le 12-31 -> 1 j [15.85 ; 19.744], 5 j [14.289 ; 21.9] ; P -5%:36.9% +5%:37.6% -10%:25.1% +10%:27.1%
 - TVC:GOLD : sigma 1.31 %/j, vol an 25.1 %, normal x0.84 ; 3533.6 le 12-30 -> 1 j [3476.8 ; 3591.3], 5 j [3398.4 ; 3674.2] ; P -5%:5.0% +5%:5.8% -10%:0.2% +10%:0.3%
 - TVC:UKOIL : sigma 1.8 %/j, vol an 34.4 %, calme x0.67 ; 87.03 le 12-30 -> 1 j [85.182 ; 88.918], 5 j [82.321 ; 92.008] ; P -5%:11.7% +5%:12.7% -10%:1.6% +10%:2.3%
-- FX:EURUSD : sigma 0.38 %/j, vol an 7.3 %, normal x0.91 ; 1.0629 le 12-30 -> 1 j [1.0579 ; 1.068], 5 j [1.051 ; 1.0749] ; P -5%:0.0% +5%:0.0% -10%:0.0% +10%:0.0%
+- FX:EURUSD : sigma 0.37 %/j, vol an 7.1 %, normal x0.88 ; 1.0597 le 12-31 -> 1 j [1.0548 ; 1.0647], 5 j [1.0478 ; 1.0717] ; P -5%:0.0% +5%:0.0% -10%:0.0% +10%:0.0%
 - BITSTAMP:BTCEUR : sigma 2.73 %/j, vol an 52.2 %, agité x1.56 ; 47124 le 12-30 -> 1 j [45626 ; 48672], 5 j [43905 ; 50580] ; P -5%:16.9% +5%:18.0% -10%:3.7% +10%:5.0%
 - TVC:US10Y : sigma 0.97 %/j, vol an 15.4 %, normal x1.13 ; 5.2 le 12-31 -> 1 j [5.1369 ; 5.2639], 5 j [5.0645 ; 5.3391] ; P -5%:0.9% +5%:1.2% -10%:0.0% +10%:0.0%
-FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 85.7 % du temps à 1 jour (49 vérifiées). Proche de 80 % = fiable ; nettement en dessous = il sous-estime le risque.
+FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 86.0 % du temps à 1 jour (50 vérifiées). Proche de 80 % = fiable ; nettement en dessous = il sous-estime le risque.
 MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité à toi (ta consigne : confiance faible, moyen ou élevé). Si ton avis s'écarte du modèle, explique l'écart avec des faits ; sans fait, pas d'avis tranché.
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -198,8 +198,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 3497247544, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1194832133, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1225593004, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3730469225, PER 14.0, volume x18.84 la normale
@@ -334,6 +334,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct - Livemint
+- [Crypto] HYPE price on Dec 31, 2026 at 11pm EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 31, 2026 at 11pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Anthropic va auditer ses pratiques en matière de données et ses liens avec ses fournisseurs après des incidents de confidentialité - Zonebourse Suisse
 - [Intelligence artificielle] Will Chinese tech giants keep going with their massive AI spending in 2027? - South China Morning Post
 - [Rachats et fusions] Perion shareholders approve merger with Affle 3iL for early 2027 close - scanx.trade
@@ -436,7 +439,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Vicapsys Life Sciences 2026 Reports: Merger, NitroMist deal and VICAPSYN update - scanx.trade
 - [Petites valeurs en croissance] Inox Wind (NSEI:INOXWIND) Stock Looks Below Fair Value on Earnings - Simply Wall St
 - [Anthropic] Anthropic Stock Falls 6.9% After CEO Amodei Says Security Must Come Before Speed - BigGo Finance
-- [Marchés mondiaux] Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year’s market rally - The American Bazaar
-- [Marchés mondiaux] Goldman Sachs names 3 stocks poised to rally in 2027 - Invezz
-- [Banques centrales et taux] Morgan Stanley prévoit trois hausses des taux de la Fed d’ici avril, sur fond de craintes inflationnistes - Invezz
-- [Intelligence artificielle] Broadcom’s Reported $15.7B Oracle Deal Locks Out N
+- [Marchés mondiaux] Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year’s market rally - The Am

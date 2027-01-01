@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T03:00:35.213740+00:00",
+ "mis_a_jour": "2027-01-01T03:10:40.649964+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -14,7 +14,7 @@
    "per": null,
    "bourse": "NASDAQ",
    "secteur": "Technology Services",
-   "sigma": -1.32,
+   "sigma": -1.3,
    "rarete_1_jour_sur": 6
   }
  ],
@@ -80,7 +80,7 @@
    "per": null,
    "bourse": "EURONEXT",
    "secteur": null,
-   "sigma": -0.62,
+   "sigma": -0.53,
    "rarete_1_jour_sur": 2
   },
   {
@@ -128,7 +128,7 @@
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.19,
+   "sigma": 0.21,
    "rarete_1_jour_sur": 1
   },
   {
@@ -208,23 +208,23 @@
    "per": null,
    "bourse": "FX",
    "secteur": null,
-   "sigma": -1.32,
+   "sigma": -1.35,
    "rarete_1_jour_sur": 6
   },
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46820.47,
+   "prix": 46865.96,
    "devise": "EUR",
-   "jour_pct": -0.07,
-   "mois_pct": -14.78,
-   "volume": 9.53095181,
+   "jour_pct": 0.03,
+   "mois_pct": -14.7,
+   "volume": 9.64045748,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.03,
+   "sigma": 0.01,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 34440633083,
     "per": null,
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORnNISzl2MlpsUVRZMi1NZ1FHR1ZNNUtXUVBYQzRqRlZaWF9yWWJiQnphOF93WXh2Y0JISDRHcXhxR3l5cFpkVFprdkxmOU9jSENBUTJ4ZkFKWUtVX1hORnUyTEotVUZIRmc5US1TaThwQVFMalpnSWt2QWU5VGg1ZWZ6ZVFnZzU1SWJha2YxWW9NQnFLS0VqbHkwZTFrUllZX21sbkk3TGdNV19SOGhMOEFzYjJwUGhGc3E1Ymw2Vl90Uk1zelZpT0RvaXloanBZQURQbzlfek5wbUlrWWlVQnFiNU02ZlQ1YUt2cjBYWHhIMzFKZEVqWHdTTmU4Um1YQmdWZkROdDg5VWdQUXc?oc=5",
+   "date": "Fri, 01 Jan 2027 02:53:28 GMT",
+   "vu_le": "2027-01-01T03:10:40.649964+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 31, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR3dJbFBwN29zWHc3MElGT0p1T0pNVGRYT3BBVV9kclNLOTdncFdEeS1pdjNqb3haTEdkQm5NdG1uYmtJMFVWbV96ZkYzekVZVFdtVWo4WkdLeXV1NzdURFlWeFBQM2JsUzBhWm1TTDdjUUpmTjhlQnk0UE1QcXhLeGxJcnJTRTNqRGp2Y09RdGU5a19EaFdmb2kteWU5V3R3RXNTQVQ3TldGNmNxNTh5bQ?oc=5",
+   "date": "Fri, 01 Jan 2027 03:05:28 GMT",
+   "vu_le": "2027-01-01T03:10:40.649964+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 31, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmZEVXdSVlpYOS1EY21udUFrekV2Q05fWkw5WDBoWlVzNHN5bk1ZenpLTmQzVGRIcllvOXFZVW1VeWFjeC1HQ1JtVXNieUNSNUJOX1pZY29BVG9Fdm5hLUt6V1pXcF9EcmRmeGxKaHdsZVkyOUlBdWVzZjJvTjFPTGlXVXp5LTB3dDFpRHhIakMyWXN6cC1KNFJFeHFPZmNLTGp5clNGUUNDdkZLdk1V?oc=5",
+   "date": "Fri, 01 Jan 2027 03:05:28 GMT",
+   "vu_le": "2027-01-01T03:10:40.649964+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic va auditer ses pratiques en matière de données et ses liens avec ses fournisseurs après des incidents de confidentialité - Zonebourse Suisse",
@@ -6438,47 +6459,26 @@
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNckF1VDlqUVZwRHE3RHNKU3RWT2pLTUh1bXFwVTEtR2FJOUh6UDduZU8xUkNOY3BuSDY5MHJwc1NJdmFjSUphY09Wc2MxY3pkTnBnNkd5bjlWWmJLZDFfWlJMbkFVbEo0LUp2WW53a3FlOEtURldwdGpVQUozVURzYmpJNk9ka2xjTWRXdG9id2Vzend4VmZ1MkdfSzExeGF5ekM0Tlo4VnN3enk2dEt2akg1RnNUbWhIVUFNLWdUd2c5b2NRaC12U0hjQTNScVJxR3FQZG13?oc=5",
    "date": "Thu, 31 Dec 2026 10:51:11 GMT",
    "vu_le": "2026-12-31T11:00:43.907710+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Insiders Who Purchased US$932.0k Of Larimar Therapeutics Stock May Not Have Expected 10% Tumble - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZTBmcUF2X3c0YUR3OVpRXzhhSHpOSmhlRm9OV09XSWU3aEpjNl83RDBJX3pMNWcwMmJQVUpUVHkwem15MElmNERfRldGeWxXb3ZrLVhpYTNFb2ZzU2U5TGo1OHNsbmI5d1djRklMY0tqWFpCd1NGNGVHSDhYZ3piMWVoT3FnT3ZFQ1dPRGpQWF8yMEw4Y0FZUmxKaU1TOTdLNmpkWnh5Ym5vUnp1NFJsMGFpLXRxb2RzdFVwal9NeHNuc2IyVmpWcVQ4R0k3Z3hxc3lxamM5b1N1TmZtYWR2Wkswb01sakJzRnfSAe8BQVVfeXFMT1VNejZDcndjQ2Q3VnZGdG5JWG9vd21qYl94elJhUXI1X0pkQlloVll5bFdQRUt5UXF4R2kwOTZiX0x0N1JTTThpOHI1WVUxT0tfVVpWVFdrRXFxOTIxQ0YzOG5ZQVZtRDZVTmZSSUJrQ1VuREVJWWtNNmhucFNfUkt0OEk1aWpEaXR4dGE4VWc5NFVLTmlzUHFMa09LaHgwZ2Q4dS1jdkJEeXB5UjJMWkV5Vm9sdHZ4Ung0RmRSbWhWVV9CX0dqVXM4azBFenNfMmMtcXk0WUZkWFV5M0g3RWVZNHFzN2RaNC1VcHkwY28?oc=5",
-   "date": "Thu, 31 Dec 2026 10:37:23 GMT",
-   "vu_le": "2026-12-31T11:00:43.907710+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Climbs Back Above $51,000 Hours After Fed Minutes Point to More Rate Hikes - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdE5NNzNLSS1LdEpmN2RHOWg0WEtwdUVCM1VDWGI5UWxUTFZHeTFBLUk3Y2NybnhBbFowYWZLSlQ5S3hmZGxiVmJwYThubXhaVFRBVTNwVjB5eXJmRFlBUGRDUWxLRTZFLWt5MGZUd0VsQm16N2lwYTlvdXBJR0hmYWlTSC1sdDIwZGg0OXlaYmtlQkZMTDNSRA?oc=5",
-   "date": "Thu, 31 Dec 2026 10:45:15 GMT",
-   "vu_le": "2026-12-31T11:00:43.907710+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUGFGYlBxQWJINFNhTUVWakEwdlR2dzBqUko2ZWhYTEhLeDg3UUZUa2VRYVJ1cmVIYTBONGZyb2ZhVEFMTW5Ha0dhbFp2bTlpN2lNcDh6REFzOHNZblAxZVR3ODlZcHE0TDU2VUNxVmdsSVV0MDZ2aWpYeFQyLVB0MS1kTDM1dEI2bXRoMUJ6YjlVRlFNRzdvS19SLWMwcXAydlZpa2RRbzF6ejJRN0VFYUFyNzhnZldVdlFONzZwN2cxdzg5YkVYZlJGTzZzbkhiYkg0b3RqWHdadw?oc=5",
-   "date": "Thu, 31 Dec 2026 10:22:06 GMT",
-   "vu_le": "2026-12-31T10:50:36.461902+00:00"
   }
  ],
  "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
-   "base": 153.3699951171875,
-   "base_date": "2026-12-30",
+   "base": 144.6999969482422,
+   "base_date": "2026-12-31",
    "modele": "commun",
-   "jours_historique": 27,
+   "jours_historique": 28,
    "degres_liberte": 5.9,
-   "sigma_jour_pct": 4.42,
-   "vol_annuelle_pct": 70.2,
+   "sigma_jour_pct": 4.47,
+   "vol_annuelle_pct": 70.9,
    "fourchette80_1j": [
-    145.6214,
-    161.5309
+    137.3131,
+    152.4843
    ],
    "fourchette80_5j": [
-    135.6089,
-    173.4574
+    127.9445,
+    163.6498
    ],
    "proba_baisse_5pct_5j": 28.5,
    "proba_hausse_5pct_5j": 29.4,
@@ -6559,27 +6559,27 @@
   },
   "EURONEXT:PX1": {
    "nom": "CAC 40",
-   "base": 8405.009765625,
-   "base_date": "2026-12-30",
+   "base": 8377.919921875,
+   "base_date": "2026-12-31",
    "modele": "propre",
-   "jours_historique": 510,
+   "jours_historique": 511,
    "degres_liberte": 10.0,
-   "sigma_jour_pct": 0.52,
-   "vol_annuelle_pct": 8.2,
+   "sigma_jour_pct": 0.61,
+   "vol_annuelle_pct": 9.7,
    "fourchette80_1j": [
-    8351.7599,
-    8458.5991
+    8315.2789,
+    8441.0329
    ],
    "fourchette80_5j": [
-    8253.7368,
-    8559.0552
+    8211.9353,
+    8547.2595
    ],
-   "proba_baisse_5pct_5j": 0.2,
-   "proba_hausse_5pct_5j": 0.2,
+   "proba_baisse_5pct_5j": 0.3,
+   "proba_hausse_5pct_5j": 0.4,
    "proba_baisse_10pct_5j": 0.0,
    "proba_hausse_10pct_5j": 0.0,
-   "regime": "calme",
-   "vol_vs_mediane_an": 0.69
+   "regime": "normal",
+   "vol_vs_mediane_an": 0.82
   },
   "TVC:SX5E": {
    "nom": "Euro Stoxx 50",
@@ -6631,44 +6631,44 @@
   },
   "TVC:HSI": {
    "nom": "Hang Seng (Hong Kong)",
-   "base": 22723.810546875,
-   "base_date": "2026-12-30",
+   "base": 22773.48046875,
+   "base_date": "2026-12-31",
    "modele": "propre",
-   "jours_historique": 492,
+   "jours_historique": 493,
    "degres_liberte": 4.8,
-   "sigma_jour_pct": 1.18,
-   "vol_annuelle_pct": 18.8,
+   "sigma_jour_pct": 1.05,
+   "vol_annuelle_pct": 16.7,
    "fourchette80_1j": [
-    22420.453,
-    23031.2726
+    22503.6478,
+    23046.5486
    ],
    "fourchette80_5j": [
-    22059.7674,
-    23407.8427
+    22160.2791,
+    23403.6499
    ],
-   "proba_baisse_5pct_5j": 2.6,
-   "proba_hausse_5pct_5j": 3.0,
-   "proba_baisse_10pct_5j": 0.2,
-   "proba_hausse_10pct_5j": 0.3,
+   "proba_baisse_5pct_5j": 2.0,
+   "proba_hausse_5pct_5j": 2.4,
+   "proba_baisse_10pct_5j": 0.1,
+   "proba_hausse_10pct_5j": 0.2,
    "regime": "normal",
-   "vol_vs_mediane_an": 1.2
+   "vol_vs_mediane_an": 1.06
   },
   "SSE:000001": {
    "nom": "Shanghai Composite (Chine)",
-   "base": 3583.569091796875,
-   "base_date": "2026-12-30",
+   "base": 3610.971923828125,
+   "base_date": "2026-12-31",
    "modele": "propre",
-   "jours_historique": 484,
+   "jours_historique": 485,
    "degres_liberte": 4.6,
    "sigma_jour_pct": 0.74,
-   "vol_annuelle_pct": 11.8,
+   "vol_annuelle_pct": 11.7,
    "fourchette80_1j": [
-    3553.7376,
-    3613.651
+    3581.0562,
+    3641.1376
    ],
    "fourchette80_5j": [
-    3519.7494,
-    3648.546
+    3546.923,
+    3676.1775
    ],
    "proba_baisse_5pct_5j": 0.5,
    "proba_hausse_5pct_5j": 0.6,
@@ -6751,27 +6751,27 @@
   },
   "FX:EURUSD": {
    "nom": "Euro / dollar",
-   "base": 1.062925100326538,
-   "base_date": "2026-12-30",
+   "base": 1.059714913368225,
+   "base_date": "2026-12-31",
    "modele": "propre",
-   "jours_historique": 514,
-   "degres_liberte": 15.6,
-   "sigma_jour_pct": 0.38,
-   "vol_annuelle_pct": 7.3,
+   "jours_historique": 515,
+   "degres_liberte": 15.5,
+   "sigma_jour_pct": 0.37,
+   "vol_annuelle_pct": 7.1,
    "fourchette80_1j": [
-    1.0579,
-    1.068
+    1.0548,
+    1.0647
    ],
    "fourchette80_5j": [
-    1.051,
-    1.0749
+    1.0478,
+    1.0717
    ],
    "proba_baisse_5pct_5j": 0.0,
    "proba_hausse_5pct_5j": 0.0,
    "proba_baisse_10pct_5j": 0.0,
    "proba_hausse_10pct_5j": 0.0,
    "regime": "normal",
-   "vol_vs_mediane_an": 0.91
+   "vol_vs_mediane_an": 0.88
   },
   "BITSTAMP:BTCEUR": {
    "nom": "Bitcoin en euros",
@@ -6823,7 +6823,7 @@
   }
  },
  "calibration": {
-  "couverture_1j_pct": 85.7,
-  "verifiees_1j": 49
+  "couverture_1j_pct": 86.0,
+  "verifiees_1j": 50
  }
 }
