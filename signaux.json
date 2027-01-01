@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T21:20:47.739587+00:00",
+ "mis_a_jour": "2027-01-01T21:30:36.498291+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45585.37,
+   "prix": 45517.87,
    "devise": "EUR",
-   "jour_pct": -2.7,
-   "mois_pct": -17.03,
-   "volume": 89.76027144,
-   "volume_relatif": 0.51,
+   "jour_pct": -2.85,
+   "mois_pct": -17.15,
+   "volume": 90.84698433,
+   "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.9,
+   "sigma": -0.95,
    "rarete_1_jour_sur": 3
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift - Forbes",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWd2elhRdk1kdko3amowb1d1OVRGNHp6Xzhhc2hkUmR2TFMyMy1yeGFmTnBFdTdIQURycWdta3ZudFNMVGJLVDBEMVFRMGNOa3RBcm83aXRUZ3pkSzNuNi1DSkVMUXR4YWxITXRmZ292MUJBU011Ml94MzhyWG0yQzdoVUxvNHoyaVZ0bldubzhLUVhLRWJuM3A0Nm95djRoWlB3dVRteklqOXR5YmlaT096UkE4eWQ1RjBZ?oc=5",
+   "date": "Fri, 01 Jan 2027 05:05:12 GMT",
+   "vu_le": "2027-01-01T21:30:36.498291+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Le responsable de l’ingénierie d’Anthropic présente ses excuses : il reconnaît des manquements dans le traitement de la vie privée et annonce un examen des pratiques de collecte des données - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPN3dqcWxMOXZZQ0FzbGI2OGlQNzUxRXg2cWRrZGNYc2R6bk81Q09oaDlITThFTHVLRWhWU3pERU54UjhhLW5iYVdIc3N1bGxJV3lobDF5eWZSWHBjMjJkcmhwNzdJWVIwcDY0ZzB3Ulp6UVJsZnQzWDlUQlVIb2pFUnVfWmlhM1RLaWxxVUgwLXVfeEE4bVdCT2MtTVR4aXV2RFZnalNpak4yYVVJQWVQcmg4cDNOaVVZMXN6SXFIYVFXVXNwclVncHZ4TmFpa2JHUG12ZU1QTWNjZGtReXNmWTB2ejEtTWhlbG1XUUtBUExhcWtxNWhhYW9n?oc=5",
+   "date": "Fri, 01 Jan 2027 05:14:46 GMT",
+   "vu_le": "2027-01-01T21:30:36.498291+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "China Merchants Bank Stock In Focus As China Tightens Financial Rules - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSDVUOTlHMUVyUk1XajhZWURmSmd6UnNPUUdhUTB3ZjVoX0dPaDlDc3poVEVjNTNhU084TUtFR3g5N1pYVVB0aDBGc2htbWctRlBETkFrcUZ4Rm9sVHNIal9IZHZ0cV9hNE5rUEZlYTN2THlLRVdoM05CX3k0bDdhRVcyOThET2MxanhiXzMtS2lpa1ZBVG1Laklxa0hpMmtCOHIwOGxmdDQ2REtfYVJaTTZndS1BdUtnTTVRanBfSFloNkhLY3lpUEoyZFA1Q1cyaUpkUEMwdEJ0bmvSAeABQVVfeXFMT3ZCOHItdHdrWEFyOVFVMHpSMkQzVzZjYjRockdBVHpIQ2o1Z29POE42eDN5eEgwUUE1M3A5V0JQdnBuTHFMUFZzQXRvZHYzZzJjbkZhWVZGWjRhR1dCc2RnakZPNzljMDdzMWM5bXNTZUxhOTNuQTlLcWhGbV9RYldJWTRqd2NNRldfLW15VTVyWTJ4UkJzclFYRnNmR040aklhSTBtLWxKODNnNzdmVG43YU5IcVowVC1iT2VQMDdsVEdYdS12ODMwWEV2cjVOZVFBRmEyUXh0cW1YU2hOaEc?oc=5",
+   "date": "Fri, 01 Jan 2027 21:15:21 GMT",
+   "vu_le": "2027-01-01T21:30:36.498291+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
@@ -6435,27 +6456,6 @@
    "titre": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUG01MmF4VWVxV0ZsSjFBMXV4S3JlSGNFaFpTcWY5UXM2VjFxUXctM0IzNVVfdUlWWjYtVFkzdUpzYi1LdWIzaU1KRHJ0TnNIWEc2WUVCRmRDekJ2SkFuQjNtZ0VqWlp6QkhxUEluLXdjR2tZOGtfcmRTWVY3U1FfbEp4THFwVFc0alp6bmFocnBXZkNCTlpiSVhaVnBIS1huNXZfcmFQMFlybUxVdFcwTHQ2UU03c3g3dVFzM1Y5UlhPNXZlNENuZnRVUVFsYjcy?oc=5",
    "date": "Thu, 31 Dec 2026 23:45:01 GMT",
-   "vu_le": "2027-01-01T09:20:34.817683+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "BAT Malaysia raises prices of two value-tier cigarette brands as minimum price is revised - The Edge Malaysia",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54U0xBek9sa1h1WGtaU0ZlcnF4ZHNJM1lEN3h6T1hfNnVIMktpQ3lCeDJnQ0VSX0NyeUp5QmVMR080dV9hV3Z3TklXWHJUQkFn?oc=5",
-   "date": "Thu, 31 Dec 2026 23:00:00 GMT",
-   "vu_le": "2027-01-01T09:20:34.817683+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "The Bet Legal & General Group (LSE:LGEN) Holders Made - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMEZYbk1lanZiQ0x0dmZNc1RXdV9od0s5VFN5ckZEeGdBVVZ3RmVMdEpDSUpISUZMd0FRTHRsZkdGaWtxdE9TRTcxMWk1T3gtTVR3V1U5d1FVMHEwYktjTmVOam1Sb0NNaVpqYW9DZjI0LWZxZFQ3ai15VDY3Y2kzb3czSE9PVklmR2VsWjY1SEl6aER6aHhQMUctVlBPeGZvNEdTOGpmNmxseVhhQ29DeV9ycV84TjYxcUJOR0lCM3lQSGFpMEZTeHNtVQ?oc=5",
-   "date": "Fri, 01 Jan 2027 09:10:00 GMT",
-   "vu_le": "2027-01-01T09:20:34.817683+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Corporate earnings to drive Indian equities in 2027 as private capex recovery gathers pace: HSBC - ANI News",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFVORXVkS0djU2NtVElCakpjODNRWllKRTExcjhaOC1hdFExTmoyMWZDU0tFSGd4cW5Zenh6cEx5cllCX2NVcldFcUpFSUJON0VlNXI1ZmVoX0MwbGRYVC1jYzdRSjhoS3p6eGdRcEFiQWgwTFN0eXBOdGhhUzFZTVBMem83c3FtZVJiZ25qNVhDNUhFSnpGSk5uM21FMUxFdVM3RnlIQXpiTURaNHRqSURJZG9TWEhJVkdKQ0U5akxwclVUWGhRRC1oV2lvQXJ4SmNJZm9XLWlDZWgzaGtwYg?oc=5",
-   "date": "Fri, 01 Jan 2027 03:09:00 GMT",
    "vu_le": "2027-01-01T09:20:34.817683+00:00"
   }
  ],
