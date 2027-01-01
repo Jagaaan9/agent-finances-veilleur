@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T20:33:57.828490+00:00",
+ "mis_a_jour": "2027-01-01T20:40:35.390225+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46441.24,
+   "prix": 46427.35,
    "devise": "EUR",
-   "jour_pct": -0.88,
-   "mois_pct": -15.47,
-   "volume": 76.4268838,
+   "jour_pct": -0.91,
+   "mois_pct": -15.49,
+   "volume": 76.44069053,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.29,
+   "sigma": -0.3,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3657,6 +3657,20 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPSnlUMjJSTGpGYjdzWXdFRzEwelRRZkpNaU5jeHpZdWNfOW1XX3F1RFVzcF9UaGQtV2xFN1JmT2pTRkpvek83RngwZEdrTVBHaF9ldTNtNEFUSHhYTktvRG9lNXdiVlZvSjhrZjM4V0EzbWlydTJTMFQ1T3YyNk5Za001ZEVRMDltTlBjVU85YVZjZWVfUmhNbGZNT0JaQkhlZnpXb1VyaDBtNVZqdU0zTlVPanhlRHM1MlJoU256dFBEVEM2ZkNYTmV3NzhGUG9DZnYwODJLbHlBZWU1RmpSRlVHM21VZU9OdDR2eEtzWlg5cWw1eFhKbzRjb2laU1NLdFJVODZvdnNhR1U1WGN2YWRTX25VZ0UzRUh3QUplbkhVTk0?oc=5",
+   "date": "Fri, 01 Jan 2027 15:42:47 GMT",
+   "vu_le": "2027-01-01T20:40:35.390225+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "ASTS, RKLB Stocks Get The Trump Pump After Hidden Space Stock Bets Emerge - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYlgtQnFIQ21RTHhqRVMtMUF4aWNUR2w3WHo5QzFfWVRyaExWYXJDUk9WaEFDaW90THVYcHVSd3J4Nk82T3lkMVBGZnhIQW43bHpGdURhaTgxYnRlR25BYmp6SWR1cjVhUHlXZXdWSFdkNlFTekNoQXZCSXNVem1Oc0NBYXBKQXhnRnNCTTVvOU5xSEZrUlNxdzZCczQyZmdVOW1jQVRBczU4cHlpU3M3dnBWZnBjdw?oc=5",
+   "date": "Fri, 01 Jan 2027 04:17:09 GMT",
+   "vu_le": "2027-01-01T20:40:35.390225+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "The 2nd \"Hong Kong U18 Ice Hockey Tournament\" Features Three Days of Competition Among Asia's Top Youth Teams - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnIxYjRKSFRDTENYcnlkOV9RQzJ1Y2RjZ3VzV2RDM0tORW1VT2otY0NwbG5ZYTJNbTB1NWlaZXh3STJNcklwNVlVRHNYUUlaZzd5T0ZaWjhzZkRZOS1maDFqOXhvWGZLZk4xOElSeDlWcEVvbGI2N2ZOLVp5VUgweFY1b3BWaHlCNHFTRGZZeG5qMEE?oc=5",
@@ -6443,20 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZFB5WXJubmRlX0RIc2VncW90S2UwR1pOVzRmeHFCREZQYzVpX2ZjM3JuOHl1clVFS2t4aVBHaENWcHZjNEZwVUxkSmlWUjVRaHlHbEltLUdpZmtoYjVqdHVfVWZBRER0bEY0NDJjbU5UT3JjNWNieXFZbEtodW94UUctel9wTGNFd3NsWDA5RDFBbC0wYjFfYVFtSURvWkxiOWRGV09vNG9OSnJpZVBvSmhqVk0?oc=5",
    "date": "Thu, 31 Dec 2026 17:35:45 GMT",
    "vu_le": "2027-01-01T09:00:36.744207+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "South Korean trio demos hybrid AI chip design, but CUDA, efficiency claims leave gaps - digitimes",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblo0Z1pQTXFldGM2U04tQzl5aVY0NXR3YzAxcUZHRTBvUmF6czFkNmRqYnI2cVB6TEw1SGQ2a21pd2VTdHNlWGRYTEhRUjA0WDY3QWg0REsxRkxoeC1CMDdia0d3enE1Y09GSUlxdkRIZ0RsMGRJMGxXUmt4Y0wxaENpOHIzNWpBYTk4YjVUWkxSRVIt?oc=5",
-   "date": "Fri, 01 Jan 2027 08:39:44 GMT",
-   "vu_le": "2027-01-01T08:50:34.894234+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQndHX3lhYXFFZGRSRkVpOWxIV1FYN1NLYVRGQXBRZlMycVpWM20xRm9OZVZ4ZF84ckRqby1uUUtVU0lZRkNLX2lBTUFGMUp3MHlJVjllMTVrWUp6bzVMcm80UEtPQzdkSmgyUmhDaHdvbUloVDhsUWxHd1VOcHVmX1dGTlBiQUtrSHV2ZzdZM2o5WHBaZllxQ0tiLTJtcmx0aW0ybVlDalVpMmN4cFNuWnY3ejVHX3ZUSEtyYmMzOWt1MlAxWjluOGdvbUpfOUlqWmphNndXdHdtRWdVNlNiZU15VGNaNVZKUXdpQUI5UHdVaGdYVFNXODV1NUVNdw?oc=5",
-   "date": "Fri, 01 Jan 2027 08:37:24 GMT",
-   "vu_le": "2027-01-01T08:50:34.894234+00:00"
   }
  ],
  "erreurs": [],

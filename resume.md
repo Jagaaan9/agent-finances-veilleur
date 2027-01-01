@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46441.24 EUR, jour -0.88 %, soit -0.3 sigmas (1 jour sur 1), mois -15.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46427.35 EUR, jour -0.91 %, soit -0.3 sigmas (1 jour sur 1), mois -15.49 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -332,6 +332,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
+- [Défense, énergie, matières premières] ASTS, RKLB Stocks Get The Trump Pump After Hidden Space Stock Bets Emerge - Stocktwits
 - [Chine et Asie] The 2nd "Hong Kong U18 Ice Hockey Tournament" Features Three Days of Competition Among Asia's Top Youth Teams - Yahoo Finance
 - [Rachats et fusions] US Critical Materials Siddhi Merger Explained - Rare Earth Exchanges
 - [Résultats d'entreprises] Kroger Raised Its Earnings Outlook While Albertsons Withdrew Its Own. Here’s What That Means for Dividends - The Globe and Mail
@@ -444,6 +446,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Rose Parade Postponed as LA Faces Severe Flooding Risk - JournalArta
 - [Crypto] COIN Stock Is at the Center of a Bigger Crypto Market Story - 24/7 Wall St.
 - [Anthropic (FR)] Action Anthropic à 144,70 $ : fin du lock-up sur 303 millions d’actions mardi - FinanceFeeds
-- [Bourse de Paris et Europe] 2026 : le petrole a repris le pouvoir et l'Europe a battu les USA ! - France Bourse
-- [Bourse de Paris et Europe] Les gagnants et les perdants du CAC 40 en 2026 - Bourse Direct
-- [Chine et Asie] The Watchdog Bares Its Teeth: China Securities Regulator Gets Tough on Market Miscrean
+- [Bourse de Paris et Europe] 2026 : 
