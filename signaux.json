@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T12:40:34.794151+00:00",
+ "mis_a_jour": "2027-01-01T12:42:08.031698+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46931.39,
+   "prix": 46924.54,
    "devise": "EUR",
-   "jour_pct": 0.17,
-   "mois_pct": -14.58,
-   "volume": 37.310338,
+   "jour_pct": 0.16,
+   "mois_pct": -14.59,
+   "volume": 37.31070538,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.06,
+   "sigma": 0.05,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Luda Technology Reports 20-Vote Class B Shares After Dec. 14 Shareholder Approval - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUXVUZlpsakZRUFNEblVqYkhZOTZ0aFF1V2lsNjNRMTFXekRKNWRLdTdZcV92ZHd4T1JVazBOaXJJeHQ3dXNTQnJRSGZpdWdrdXNUQ0ZNaG9BcEJJUjA2VndMbk1yUW5hVFpucUdEdHVzMVpDQmdHOXB3ZUE5ei1Qc29ycjd4T05rZEkyZWdnWjFKS3Vzd01SMDAzQmM5bjRzSGN2NGI2dGxqZlhBcFdHdzQ0MENaOTFvUjRoSUVYTG85WjFxR1M0dkc0dURNMmszenBpa0dwTUdUS3hqTDhaTEFwbFNEOW1EbnZ6N183WlAwbEU?oc=5",
+   "date": "Fri, 01 Jan 2027 12:26:28 GMT",
+   "vu_le": "2027-01-01T12:42:08.031698+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Sykka Launches Virtual Card for Direct Stablecoin Spending - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbEkwVmxrZ3VmZy04YkVJVzJBUXlqNEZvY3VJTFBwV1MtVzFZTkNXVXMtRlRFdDBVZ0RyejMtSURmR2hvT1lOV3NxamcydmYtOGtlR0piNF8zRXdtTHhWZ1lzaWx1YUFDU2hUS0NVSHRvVy13d1BGY3ppN3AyR3c1d091YnpJNFlEUzItZTRhUG9OMnN3a3Q2Mi1YRDlucjFEdVNYUG41bGxfOGNY?oc=5",
+   "date": "Fri, 01 Jan 2027 10:43:04 GMT",
+   "vu_le": "2027-01-01T12:42:08.031698+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail",
@@ -6441,20 +6455,6 @@
    "titre": "actualites ANTHROPIC PBC (1ANT) - Action | US03703U1079 - Cotation XETRA - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWnRMSzVRMS11YVd4Y2VEVC1yM2psWldqSWFydEk5QzlUVVl5Wm1sWkFHdjVNdVRUc0V0R2VnaFNWdFItMFFoNk9JU1U2UUlMUVBmVF9CWXdiS1hSUWRCRUVuVEFwalVqM3FLak1veVF2WG1MT1NKUjVaUEtVa1RBcmtyNVlHa1FVcXc?oc=5",
    "date": "Thu, 31 Dec 2026 14:01:42 GMT",
-   "vu_le": "2026-12-31T19:30:41.192081+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le récapitulatif du soir : l’or vers sa pire baisse annuelle depuis 2013, le bitcoin réduit ses gains - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdm1UOXNuMHlDSE1JSk5HOUZibTI4RHRLLS1kdk9MeGJQYWFuWWtsRWg4SWd3R3g4Tkpsc213Wm1ZLVA2dVlWYVRZdWpyejhQTEFLYlNaZE9HRERlTkdneE1SUHB0ejNKQWE1eGZVNEFMYmxEY3hoTHlvblVyWGlMXzZNUkMyTTdxdkxNRTVrQTVKSE1CN0oyM1NKOXY2bWcyNFgyajN0ZkVKNzhhWlRiOWluV2ZmT1ZUVjA4NmtXcFc4YmRnNjVseXNWZ3p5YV9lUURJTDNIdmxkdw?oc=5",
-   "date": "Thu, 31 Dec 2026 19:24:00 GMT",
-   "vu_le": "2026-12-31T19:30:41.192081+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Outflows, Iran war end Indian shares’ 11-year winning streak; earnings brighten 2027 outlook - WTVB",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZU8zeDFNMGoyLVlLakk0QlJQQlB5SjhfZzRhcm9jMW5McjF5ZDlEOEhzVU51UDlveF9XXzdIYjRSVDhKZEt3MmtIR3E2OXRuY1RHNHlld2JWdDlENGRJV2QyNFNFYUs0QXhjOERrWHN6UnFBU3ZhcFN4by1BaUNIUDktQzBnWmQzMExFUFN3UXlxVlh1cFVjSUY4b0FMaTBqN2lwWktRejk2aE1CbGZxT0FEZnB1dEprS1ZlYg?oc=5",
-   "date": "Thu, 31 Dec 2026 10:58:57 GMT",
    "vu_le": "2026-12-31T19:30:41.192081+00:00"
   }
  ],
