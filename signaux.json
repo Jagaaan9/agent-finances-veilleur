@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T14:50:35.533530+00:00",
+ "mis_a_jour": "2027-01-01T15:00:38.137314+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46419.3,
+   "prix": 46608.5,
    "devise": "EUR",
-   "jour_pct": -0.92,
-   "mois_pct": -15.51,
-   "volume": 62.59588317,
+   "jour_pct": -0.52,
+   "mois_pct": -15.16,
+   "volume": 63.33538627,
    "volume_relatif": 0.36,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.3,
+   "sigma": -0.17,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Rendements des obligations américaines supérieurs à 5 % : quelles conséquences pour le marché en 2027 ? - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVRHVTZOaVVRQTczSUtpZW5fUUZSazk4dWtlMlZFLTZ0SjJhZXR1SmFXUEdFR09XMW9OZ3VUZWl3Vm9mZEVyZXdMVWZjMUs5b3phMGpTMjA5Q3pnLVViZVpVNmdjVjlPdm9DMlk5dmxFSW5TTjVaZFUtOGN0cmlSQ1ZRZ3JDZWhwWnN5SEZZYmlxdw?oc=5",
+   "date": "Fri, 01 Jan 2027 05:52:05 GMT",
+   "vu_le": "2027-01-01T15:00:38.137314+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Taiwan’s Lai Urges Firmer China Deterrence Citing Hong Kong - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1JGUEE3Rl8wWk9KTEdIVWF5c21YMTRJYzFxSHJaNjBNNE9WMzI1NllMYVpEd2xHVHRSRHAzbUVGdmVaOEFWVzlrTHRUejY0NkoxWkpLcXlnSklFQ2NXRUx2eXNNVGFndUROWDl3MU5iMUpHNzlJMHBNYTkxSjRGTHpicU5hMTJOU3RLVGwzTlJsOGZmOVhDeW1qZ0h5bnJSVnl6SjNkM1RBZl9TaG9yck5kRQ?oc=5",
+   "date": "Fri, 01 Jan 2027 04:02:00 GMT",
+   "vu_le": "2027-01-01T15:00:38.137314+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Sat Out Oscar Health (OSCR)'s Rally? Here Is What Holders Saw - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbTZfNDVxNzhUUW9CT0F2V2xXZFNDMF82X2dFZEJIRWVNcGlfanE2WjNyd20zVnZYT1NzQ3F5NXR5OUsydFVtbVBZYk5XaE5QMWprd3NCTWl5aUhuTmJCcUN2Y2RaX0pBRk50MjloR0VwTTZ2SnpKbS11NTNJLUx1X2o1NUhHaGZyR3hBWV9YelVtRE1QWDRsVy00a3VucVNRZTU5RWVsaFl6eGJpR2w0bmJLV1U1bGsyOGNMS1IzdWIxWDRBSHc?oc=5",
+   "date": "Thu, 31 Dec 2026 18:12:19 GMT",
+   "vu_le": "2027-01-01T15:00:38.137314+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035 - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVVc2UUtWbFhvU0VuWkljUjgtd3BmeGdxdEVzQk9yVXVXNV9ZcDI1TE1zSXlOVmVWTy1TVF9NZmRGRnlXdWVDQTl1RzEwam9sRkZVYUdISnN4M3ZlNGQwTlp6UVBNQU5qT2hIT3VSa0pYcnlRbmsyUElGNFBFa3FzcDBiQjlXd2xiaE9PN1EyclZKcFlBZ2JGSVlwZVV3SVBQdVZvd2NhemVWci0zQWFpZGViRVFPYmcyb2pqQTk2VQ?oc=5",
+   "date": "Fri, 01 Jan 2027 14:20:00 GMT",
+   "vu_le": "2027-01-01T15:00:38.137314+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin price struggles below $50,000 after ETF outflows - Crypto News",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWSHhmd0tGN2xwT3VEdHZJNjRiWGpuVjBOQm5OdnJ2bnhKd3pDaDBtSTgzQTBpRHZMb1B3Vnd0UmZvdkd2bTBmdGhZODlKaFBqMDlTazhuUkI2eEs5cWpsc2dPNA?oc=5",
+   "date": "Fri, 01 Jan 2027 13:49:09 GMT",
+   "vu_le": "2027-01-01T15:00:38.137314+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "US 23-hour trading fails to lure significant funds from Hong Kong, broker says - clb.org.hk",
@@ -6421,41 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0xBN0pVWUI3VXg1MjFkWk90R01LQzd1RkM3dTZhbXlyWE5meXQzcWJxaUtwRGpxdUkzM2UyYXUtdjhIcEs2S1ZtVUVoOXJKMWJYVWticnRCbmdaeFM0WW1GV3pWakg4SmU1NmpTVnVlZTlZZVNqYVcyRkd3SURyeWFiRU1qWTV3SS10d2pFTXFhSkE?oc=5",
    "date": "Thu, 31 Dec 2026 15:53:14 GMT",
    "vu_le": "2026-12-31T22:00:40.343276+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000. Can Crypto Rebound in 2027? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbm5LS0d1VzNBSWNSX0k5R21QNmJDM2RPeFlGeERWTm9wc19INHZabDBYLU5KTDJFTkYtRkpGdm1WU0dnNk1fenhlRm1tMEJuUkE0UEZDc0d5Mm5hTkZDWklINFFCZVdBbEQzMkJ1dE9iTWNOWXQ2Sm5qLUFOTmt2b3l6RUhFa25TMUt6R1c3UlR0M0pRcko5VEdoVWpwNzJQQlVKYzJyOGpkUWRWcmFWcC1SUERhZkJoQkZuX3NhMWloeHRNT3Z6ak02Z1EwWTR0UUxtSzFJMFdzMXNxZjlhVHpnVnQ2aFRLNktYSTZ5SnNGd2tkT25pYzlfTGctZw?oc=5",
-   "date": "Thu, 31 Dec 2026 21:54:04 GMT",
-   "vu_le": "2026-12-31T22:00:40.343276+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 31, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYmVzZ3VWcHFtd1RvSHJHM29VVGlBbE5mdEtJSHZhZHpObm1XLXl6bFlkQm9nLXRJX1pHdXBwZEswMjZpeWZaQmFkcjlwUXRPM29JNUZ0c0pHYlJxZXNDbFZTenRXX2hsaVN3aUxFU2pZeGs5TFNuSHNvR3Z4aTdnXzNacXQydzNaME1RTVJ6QVpIX0pyUjlIS1ZhdkRzek1KVkhBX1dEblRMVW5odmRv?oc=5",
-   "date": "Thu, 31 Dec 2026 20:04:09 GMT",
-   "vu_le": "2026-12-31T22:00:40.343276+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60% - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZk9qTzhuRTdHOWptSDJrVWlVVWNHVWUzT1NJTTNqZ1JBVVl0Z3BqRFBTWW1PVFlJUlFSM3NfRTZ3MUFlczZSd0xPU1lIemIyLTV5QnNibXJPaEZnTkdCRjBxSFNON2pTWDJkdEcxcGZsV0xsRl95c2x0S0JLWHZLZUttdUJMcFE1dFlWSVFXN0NLa091S054bWJXYk9WbTNp?oc=5",
-   "date": "Thu, 31 Dec 2026 21:24:29 GMT",
-   "vu_le": "2026-12-31T21:50:39.886218+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "‘I Cut Them Off,’ Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here’s What It Means for a 62-Year-Old With $150,000 in Anthropic - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPM014MWJNZHpxSGdVNGJJeU1zdlhrcktqU0VmaXhWOXk3RzBicjh1N01KNE0xVHlRNDMzTm5NNFQ1X3dQU2dLb0VncXFlRlViQ191Zy1VMTQ3R0xqSUZnR0dFb3N6dXJFZmQ5N3JpUXhhZUtzeGIyWHdES2VzbTNnY2ZnXzNVUlR1WDJkX1ZybjFBU09vWXAxcW9GaVRtVXIyUXh3eHBQS0EtMzgwdzZIcVhUTzhDMkRBUWY1cDV4TzlnemEtVEplSGY5NXFPS0RtWjBrMW1tQ3N5dERRUnZ2ZVhFY1RqTDg2SGFzeUZ0RmZ5V1FQSEw2R04xVnVnVUREWVF4QnBGQjRVNUw1VHp0Ylhhem5lMWhnNW1hSExhcWM3SHk2U2F2ZmJFb2RSMkY0ZF9iU01mNA?oc=5",
-   "date": "Thu, 31 Dec 2026 14:27:06 GMT",
-   "vu_le": "2026-12-31T21:40:44.090788+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le pire ennemi de Trump n'est pas l'Iran ou Cuba, mais la Fed - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPelBfZlE0aW1qTFlyaHRqWTYxcTVqWGhkVUZnVTZpTHdtT3dkZF9vUDlDTU42NlhlSmlwRzg5Y0JSSGRqMUNnUXJnMlBUNFh0bUJwcHZwdWE5QUNYTkI3OUlhdDVtNHp1WFlTcTlDQkJQUUR0cTNKTWhpT3YyeG9ONlQ4MmtCZnN3bk04Yi0wSEFmQ0hfUW44X3RBamxRRXZJdHhablFaTVEyVktwSUtyazBwV3BCMlRBQXJfcA?oc=5",
-   "date": "Thu, 31 Dec 2026 13:00:03 GMT",
-   "vu_le": "2026-12-31T21:40:44.090788+00:00"
   }
  ],
  "erreurs": [],
