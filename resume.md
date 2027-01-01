@@ -14,10 +14,11 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46609.83 EUR, jour -0.52 %, soit -0.2 sigmas (1 jour sur 1), mois -15.16 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46551.2 EUR, jour -0.64 %, soit -0.2 sigmas (1 jour sur 1), mois -15.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
+- Anthropic Faces Lawsuit Over Claude Desktop Device Checks and Data Sharing - The SOFX Report (https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2ZkR3QyYW9SZEdBU1FVa1d2Z0VWbGY3X1Jtdi1ES1l3WUhwUlRXYnZwX25lcVVKRUVIQ2lDbExlTTFaQ0JOa09jVXBhcU9aaUpJUVJsUko4OC1La0xlN0p1clRHb1pFamcyMnhnMXJmVGtmN2xJS2ZqRUtXOV9DUjNNZTMtcm55V0NkRmtFbHN1NlJ0OXhyOVJyMGI?oc=5)
 - Action Anthropic à 144,70 $ : fin du lock-up sur 303 millions d’actions mardi - FinanceFeeds (https://news.google.com/rss/articles/CBMifEFVX3lxTE1UOWJWUExOTHhlb1BPRG9rYnNvV3RKRjNPMnlxSnN6Q2dVbkFSc2tkWmUxQXZYQTZoZUFJb1RIajVkbTFobFNtb1RFU0J6RGlaelhMRWtWTVlVV2hrc1FhYkJSN0xKVDFBeU1Va0xfa25hYVNpXzZ5dHFKOUU?oc=5)
 
 PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; ce sont des mesures de risque, pas des conseils) :
@@ -49,8 +50,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498876071.1596, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498808, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300315, PER None, volume x2.84 la normale
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400009, PER 47.6, volume x1.37 la normale
+- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795673.48479998, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974316, PER None, volume x0.63 la normale
@@ -65,7 +66,6 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - ARS Pharmaceuticals, Inc. (NASDAQ:SPRY, secteur Health Technology) jour -10.55 %, mois -10.79 %, prix 3.265 USD, capi 328225225, PER None, volume x1.02 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - McBride plc (OTC:MCBRF, secteur Consumer Non-Durables) jour -0.84 %, mois -6.12 %, prix 1.765 USD, capi 287815532.6529, PER 7.9, volume x355.91 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 333727714.76940006, PER None, volume x151.18 la normale
 - Wynn Macau Ltd. (OTC:WYNMF, secteur Consumer Services) jour -4.61 %, mois -11.18 %, prix 0.4402 USD, capi 2332542914.63781, PER 6.5, volume x90.15 la normale
@@ -75,6 +75,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 253125000, PER 103.8, volume x45.68 la normale
 - Extendicare Inc. (OTC:EXETF, secteur Health Services) jour -3.14 %, mois 6.94 %, prix 21.58 USD, capi 2048234805.1297998, PER 22.3, volume x39.3 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 736467517.0376999, PER 8.5, volume x32.19 la normale
+- Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 458341606.2018, PER None, volume x28.89 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 8.33 %, mois -57.24 %, prix 3.25 EUR, capi 358675432, PER None, volume x0.57 la normale
@@ -331,6 +332,12 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock ANT Ends 2026 Falling Despite Bullish Analysts as SpaceX Dispute Raises Questions - FXLeaders
+- [Anthropic] What does 2027 hold for the Anthropic share price? - Yahoo Finance UK
+- [Anthropic] Anthropic Faces Lawsuit Over Claude Desktop Device Checks and Data Sharing - The SOFX Report
+- [Résultats d'entreprises] Retire on Dividends Alone: The Super-High-Yield Stocks Boomers Never Sell - 24/7 Wall St.
+- [Petites valeurs en croissance] Ceres Power (LSE:CWR) Stock Could Be Below Fair Value Today - Simply Wall St
+- [Petites valeurs en croissance] IG Group Holdings (LSE:IGG) Stock Stays Cheap Following Its 50% Five Year Gain - Simply Wall St
 - [Banques centrales et taux] Enedis coupure : 550 000 foyers sans électricité après la tempête Eric - Le Revenu
 - [Crypto] XRP price at Jan 1, 2027 at 4pm EST Crypto Prediction Market - Robinhood
 - [Crypto] How crypto VC changed in 2026 and how liquid funds traded in a bear market - The Block
@@ -440,13 +447,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Howard C. Yang - Chairman, CEO and Chief Scientist, Montage Technology - yespress.io
 - [Intelligence artificielle] Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail
 - [Intelligence artificielle] AI chip boom drives South Korea exports to 53-year high - New Age BD
-- [Rachats et fusions] South Korea Blocks Naver Financial Merger With Upbit Operator Dunamu Over Competition Concerns - HedgeCo.Net
-- [Petites valeurs en croissance] Slide Insurance Holdings (NASDAQ:SLDE): An Undervalued Value Stock With Strong Cash-Backed Valuation and Growth - ChartMill
-- [Banques centrales et taux] 99 000 $ en 2027 ? CryptoQuant a fait les calculs — et l'alerte n'est pas celle qu’on croit - Cointribune
-- [Chine et Asie] Roundup: China EV deliveries in December 2026 - CnEVPost
-- [Chine et Asie] Hong Kong’s 30 years of achievements since handover a source of pride, says Hong Kong and Macau Affairs Office - China Labour Bulletin
-- [Rachats et fusions] MD Global Partners - Boutique investment banking - yespress.io
-- [Pays émergents] Sensex and Nifty record first annual losses in 11 years - Goa Chronicle
-- [Marchés mondiaux] Wall Street Analysts Believe IRHYTHM HLDGS (IRTC) Could Rally 25.25%: Here's is How to Trade - Nasdaq
-- [Marchés mondiaux] Why Americans Missed Out on The European Stock Market Rally in 2026 - Yahoo Finance
-- [Banque
+- [Rachats et fusions] South Korea Blo

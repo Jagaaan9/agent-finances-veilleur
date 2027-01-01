@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T20:10:56.975475+00:00",
+ "mis_a_jour": "2027-01-01T20:20:38.480859+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46609.83,
+   "prix": 46551.2,
    "devise": "EUR",
-   "jour_pct": -0.52,
-   "mois_pct": -15.16,
-   "volume": 76.13410864,
+   "jour_pct": -0.64,
+   "mois_pct": -15.27,
+   "volume": 76.1902693,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.17,
+   "sigma": -0.21,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,49 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock ANT Ends 2026 Falling Despite Bullish Analysts as SpaceX Dispute Raises Questions - FXLeaders",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR3ZpbVdudTU2U0swLUlIaXhHU3RzUmdudktmcUZOZ1ROb2hFbjAwWThMdEJSY0hWSWZRQ1hVUVBJNWlnWmhwWU5OazVYblFjTndkRlNSMkV6S2xMVldZQ2xEVmN1aXN4N2FtaDdYdnhuQWlPRUxmWXZoTjNRNWRNWXBxUDgyZ2c3X01SeVBvSmNFYTQxWVNlSl83djZHS1Fvem9BcnZnREJ3cDdMZlNwTjREODV5bFo4MHBSZm03Mm1xSDltUGVEZFR4Y19rSWkzWFJZbzgxVQ?oc=5",
+   "date": "Thu, 31 Dec 2026 21:38:03 GMT",
+   "vu_le": "2027-01-01T20:20:38.480859+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "What does 2027 hold for the Anthropic share price? - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc3pIYVVRUi1JNGxOMEVfTjhrNVJjR2NkdThzdEg0bkF2eVZXZV84SUVlbmg5dWxRZGNPeU5hRW1ockJQNzlGWUpBenVoTWkxR25Ed3hWRmVoMm1HMWhkRmVNeDVaalRmQTN5S1ZGMWZqMXVPTGhxbnpGaUZmV2FiYUFicVFIZw?oc=5",
+   "date": "Fri, 01 Jan 2027 17:16:00 GMT",
+   "vu_le": "2027-01-01T20:20:38.480859+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Faces Lawsuit Over Claude Desktop Device Checks and Data Sharing - The SOFX Report",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2ZkR3QyYW9SZEdBU1FVa1d2Z0VWbGY3X1Jtdi1ES1l3WUhwUlRXYnZwX25lcVVKRUVIQ2lDbExlTTFaQ0JOa09jVXBhcU9aaUpJUVJsUko4OC1La0xlN0p1clRHb1pFamcyMnhnMXJmVGtmN2xJS2ZqRUtXOV9DUjNNZTMtcm55V0NkRmtFbHN1NlJ0OXhyOVJyMGI?oc=5",
+   "date": "Fri, 01 Jan 2027 19:48:33 GMT",
+   "vu_le": "2027-01-01T20:20:38.480859+00:00",
+   "a_lire": true
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Retire on Dividends Alone: The Super-High-Yield Stocks Boomers Never Sell - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaE8zcFlKazlxZkdtbDRac0VkRnhrbXVmV0JCZGJ5MzFFS04ySGh1Qm5fZktLOHVqNWlZMDdfZ3RaSloybHNQVFQ5Tlh4bHlqaUl3X1BfM1dHamtaMm45VmpHSzM2dU00dW13UWVweHN5ZmRINGQ0UlE1cmxRLTM1M3VEX3hEVTQtQjYwb3cxdmJNelJnbU9adHl5LVNZSmFHWkFuZnBUUS1VVWw0eHFhYUplVmhHX1NHMWJFRmRUSzBtRDA3ZHlKNldKcnJpUlkyUDVRejNsOVYyMmk0TEo3Zk96ZEpyUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 19:09:00 GMT",
+   "vu_le": "2027-01-01T20:20:38.480859+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Ceres Power (LSE:CWR) Stock Could Be Below Fair Value Today - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdWFhLWM2ckY2eXFpY2YydzFWTjJiTlBRUGQtaC1PRVN3T2JaUi1WYUdKN1JuZUtLSkNPN213R3NxUWg0NkVLX2NDVlVVUFV3TkdLUm1aZjd1N0NMWjhiVk1aOXlDc1hxbERyVHpfLV9XUXJwU1NPeWg0NWtPeUU3WVFERkJTekY3dEJWbDJ4OEZHMXlGdjl2b3JaanRqbUVFMlQ3VFVrVkxINjV4clBpUkt0Uzh3WVVIQ2paV2ItbXBjQndSTVlZMmU3Z19ib1dYNDhvQXQwa3RQMDDSAeABQVVfeXFMTjRvdC1YMHVjR3hfYzhoQmxjM05wUzdZdzhkTF9RazFUelVVVllxSkNWdnFMSFQ5dVJLZUdHb2VaejdZeUgtaXFUTjRPUmpVTkdETmpNbTAyMXQ3QmY3ekI3YnFoWlhSSnB5OUtURnI0WXBiNUtkVDRicm85NXBfWFphZG94b2REbjdPNXNKSXBKUGcxODVTWVpBZmlRWFRzUHA1SHN4TlFxLTlXOWllNUpWX2pGZVd3M2hLWWYzcU1ZN0s3MGpQenl4WGJfRmUxcEx5b2NBODZMNVBMWUl5YzI?oc=5",
+   "date": "Fri, 01 Jan 2027 19:09:45 GMT",
+   "vu_le": "2027-01-01T20:20:38.480859+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "IG Group Holdings (LSE:IGG) Stock Stays Cheap Following Its 50% Five Year Gain - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZk9Qc3pUTEpKdzB0RXNxai1JWlJmVTljRGZBaTVmOUFrNmtGbDFrQ1c5UG5JQTl6OEs3NU4zN0Fkd21JQmRHbUlOMHRNX2pDZ0JYR05CZkpiOGc2U3FlTXk3QkdMdE1oczhQMW43V2NxSHJVczlFT0FEaVcwMzViZGI0aWhOZS1WQmlzc3FENldOODZoVFpyMU5zV0NLY2RGT25sZmF2MFd2bmdTemZ1OUM0aTJLa2txcl85dU1ReXNLY0VVclB6cFBDSV9CUTZXOEZRME95b0FLVkVQNXRZb3pQZ2wwd2PSAewBQVVfeXFMTm1Jb21WckN2WllQcEZvWW5yaWV4Y08yeDYxMFhGMG5faUUzWm9PZEhIcUlFLVdLaFZoNDFnak9HaFhVZElpQTVLOHdFdWhOamp5UWxUOG1fQzNZMzNLVE95aVFxcG5oSHV3eFlSbmNfQzg1MXliZTB0WVJUSks3UTBrWVE4RUZSSERPd09NdnJZUWZjSTUyUTJyUHg5T0pXVTMtMzBMSEt0VVZHdjUtRGxCRHZGdjJYYVVUM20xcHJtOGJVV19pYy1vUFVwVGhhX2FteHcxODgzd0d4dTJodXp5TzZzMDh2b3pLRlU?oc=5",
+   "date": "Fri, 01 Jan 2027 20:09:46 GMT",
+   "vu_le": "2027-01-01T20:20:38.480859+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Enedis coupure : 550 000 foyers sans électricité après la tempête Eric - Le Revenu",
@@ -6414,53 +6457,9 @@
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRVFtZlB1aVpjV0I5cTNrYldoWFJPVjczUDk2ZkVFaWttcjdUS1N5WGp5SUY3bk1qV0VOT0ZVbzh1ekpSVWRVZm5Db3A3UkdraGdHVnJQSFpiZnNUVEJYa0tXZWMwVnJ1NDVIelJReTVWZEx4clRnS1pHQWR2RlQzZDBsWkc3NlN0T2tpREVObnBNOHM?oc=5",
    "date": "Thu, 31 Dec 2026 19:47:10 GMT",
    "vu_le": "2027-01-01T08:20:40.157018+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "BABA Stock CFDs: Alibaba Live Price and Contract Specs - ThinkMarkets",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12S1NIanFTWW5zOWc3YlVhd241OXl5ZEpGNEM3dm1fM3lkdmlodV9TcnNJU2hoeXV4ajVHcHdsNHUyQVloZi1yNGN1NnRYWFgtd3FWN3BBSnZjS3FOQ0tsbmtqaTIzQnM?oc=5",
-   "date": "Fri, 01 Jan 2027 05:02:17 GMT",
-   "vu_le": "2027-01-01T08:20:40.157018+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "ETFs Investing in JOINN Laboratories (China) Co., Ltd. Class H Stocks - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oeE1JaWJUYnFFNDZueGdCaE9VYVJaeUREdVFRRi1UaVdhWHFjeFBFbnNvTV80RTBiRWthc09VaUNiRWxnbm83SWhBX2g3dFdVZm5mNjF5Y3BKMmFQRXMxaA?oc=5",
-   "date": "Thu, 31 Dec 2026 15:42:33 GMT",
-   "vu_le": "2027-01-01T08:20:40.157018+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Adidas (XTRA:ADS) Stock Looks Above Fair Value On Current Earnings - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObW1fbHFHLUU1R3pLbkVzVGQzMGNqaTI1RjBZR09Qd01CYTNfamtuV0lCQko5eDd2VGJfOGU0VHdDR0toWDhLMlhJRkVvYUZDLXNsRTNLV2RVellSV29ER1IxWmpWcEFtbWhsVnRUOWxDdDRSSmRSaEJGcWZidDdlMmJSdlpGRlNIbVNJR2pEZTFtRjcyZXpmb0h5LVBjTDZiZWxDNkZLQ29xS24xTE55aWVLUGlvWWg0YVpPSEtEMGMzSzlEUS0zNm1nS3ZrTVl0dWw40gHYAUFVX3lxTE80U1JHUm9yRFpNSWQxSmZuLV9QQjd2cThiOS05SDZvdE5YcTBXUGFjQUdUYWV4d1psYWRpWW8xTTRSUHRnRlBsUEVLMXZ3OGlIRlI1WnVRb19wSWFycXEzLVFNTkE0d2tjZFRJWFg4dUhUMDlaTDVZb3hjSmNRYzhLd2dNT28yT3I5eTF4U2c3OFJDMl9UTEduclFEdjV6Tno5M3VybW53SkZtWlJqZHFxYW1vSkVDQVRSQjdSQzlxWWhEVzA4MUdVZHQtZUlycFd3ZUxzTDNEZg?oc=5",
-   "date": "Fri, 01 Jan 2027 08:11:39 GMT",
-   "vu_le": "2027-01-01T08:20:40.157018+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Uttar Pradesh beats Maharashtra in new stock market investors in 2026 - Business Today",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeFZJV05PWWVJanc5aUtuUTdud3hRMG92M2VSNnZKdl9tMmw5WnRBdnlTSlpOOGZ5aThMXy1Ba1M2QVlKWFRzZFlyZFFRd204UDEtV0ZFLXBvUVdJZ1htaTBFbG5PeEE3dUIxbDZsMUhMd3huVm9kdVhrZ2JYeTF6Zk5WLTJPNF9Vb21CcFBCdnZvZjZtMkhRMEVsZjk2RjZOWWE3Ni0tek1rV3pkTHRLOXhIcHNPaVZmLXVyb29FTEVmOG5RSzhwNHJR0gHPAUFVX3lxTE9uUjdnWnhoZjVxYVZXZ0lLcmhsLXdhRGc3SjhFUDAzQlQ1QlRTMVpVXzM2N0NWVlNGUUpES1VQbG5xLUpCWlNrLVY2dU85RFhkRzB4aklTYmh3cnpjZjhibHlHdHpqVHZjOVVvMjV0ZTNwU2ZYTFVBSUxXYzZfVElNRVRUYjVkRlB1SW9XYkpla1c3c0hHYmF6UGxtdUt5TFNuRUgyeDRhVmM1MnFPdnRtNmM2c2dRc3VEQ0dfbkxUdmkzZXZOTkRCVHB3d3RGVQ?oc=5",
-   "date": "Thu, 31 Dec 2026 16:39:43 GMT",
-   "vu_le": "2027-01-01T08:20:40.157018+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Sysco’s $29.1 Billion Restaurant Depot Deal Puts a Pasadena Warehouse Inside the Nation’s Largest Foodservice Distributor - Pasadena Now",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaFhyM3U2anRncGhwbnJHazdmTUY4d1hqSHlUWGt3RlZZZ21HQkRiNzI4NzV1Ym15MUl4TWoyU2xkTEJZQ1VuMVBQZFp1NlFPdU1IVVp1Mjhmbzl3NWFkRUdMSGx5aGVhRGkxV2o0eXZuS2YxemRDcmxKZGFwSEk3VHFSMHVEMHQwRGJ4Sld6Vk1CbDU2Ulg1ZFZpS0twRnZHWnEwQmYzT2hvVnVQMF84cXB1ZWFPOGlFOWtWU1dRdDhSbkNTWTNEc1dKa1FvSjc2aGNqMFBVV2cyNWJzUEdNU2RUMkY4Zm1XV3pnSA?oc=5",
-   "date": "Fri, 01 Jan 2027 08:00:00 GMT",
-   "vu_le": "2027-01-01T08:10:37.849627+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzVaM09qQnpqRHVmX2g1S3JjWmd0M2FaZXZZS1RDcHFCWlBscjI5dFRFVnhCcUpfYUp2T3hOcC1PaHhURTZQSlN5M1VSVGg4RWdyOGZRSUVjRFBqc1BUWlNZcjlfbmRFZmJmbXl3S1RWa3drcURzeW9jY01oWjBDYTlvQXZiSlFRdFJzd1JPMWF2RGYzdzI4clBXT283dw?oc=5",
-   "date": "Fri, 01 Jan 2027 07:53:00 GMT",
-   "vu_le": "2027-01-01T08:10:37.849627+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
