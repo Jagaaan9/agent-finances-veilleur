@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T22:40:34.878944+00:00",
+ "mis_a_jour": "2027-01-01T22:50:35.239942+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45400.22,
+   "prix": 45194.07,
    "devise": "EUR",
-   "jour_pct": -3.1,
-   "mois_pct": -17.36,
-   "volume": 133.04989455,
-   "volume_relatif": 0.76,
+   "jour_pct": -3.54,
+   "mois_pct": -17.74,
+   "volume": 146.31063981,
+   "volume_relatif": 0.83,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -1.04,
-   "rarete_1_jour_sur": 4
+   "sigma": -1.19,
+   "rarete_1_jour_sur": 5
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Devises : les records de change sur un an - ABC Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeFMxVlA5WG83RGhlNjdGV0tib0NqRHpTSFgtYkFnelM0X3dhUGNqM1NfXzF6ZWRrXzE1UnFVcWtrNWstbmM1RC1WMEFzTXJGS3FVVU4tZktSS3ZndExkMVFGdkhwVlROUnI5Z2tlVHhQUUlGa3lFQ1JXaFBBbkFJbkRNbkhZTkE?oc=5",
+   "date": "Fri, 01 Jan 2027 22:36:52 GMT",
+   "vu_le": "2027-01-01T22:50:35.239942+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Canadian Public M&A Deal Study 2016 - Legal 500",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWXhVN2pFdFV5Y0M1aUYyaVYxQVlJZ0h3ZlFacVNHdzBOV1JxSy1CQnlsdDNFMUhiTGxtd1ZwN2V2Yjh1cUd6ZmhYcks2NVAyRllMOEFpUFhXMDVkd3NnLWt3dmx1ZmZ6U29uT3hCX3RPTHNkVmNUdTFBZ1VYQzZjdTRiTEd6S294V1dQVjN6ZHZIVzBLRENUN1dvdkFlOWZfN0pJLWttOGY?oc=5",
+   "date": "Fri, 01 Jan 2027 07:11:48 GMT",
+   "vu_le": "2027-01-01T22:50:35.239942+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "An 81-year-old California widower agreed to sell his home of over 40 years for $4 million after an agent - The Times of India",
+   "lien": "https://news.google.com/rss/articles/CBMilANBVV95cUxQS3BVU3JPNzFCNnM5SENqRGdvQmZMVXFWZXhmZDU0M2tyYU8wMVBBTmlvaGxnVk1wNzgtWkMxbWpuT3hRaVFzM09LeENxYWIzcnpYTlI2MGVDRnNnUEZoRnB4dXJCdGdpTU1WZEw4cHR0QUZRX2VQVG02LWFxTll1TG1LYWxfOTM4aTVKNjg4Z2dQS2hhc2tjVC1UelZzNS10bmo4ZlRTYlZ4dUVJWURPbGNaQ2RLeFJmX3hMSmN0dmpMR2g3WENjUkpfdlg1c1pDVHd6dUpHOG5GWm5wQjIxMnA2aHhHeDBIek5lNHlFelpZVFF3eURKTEVzZjNfT2xwa0dkU3p1LVA5OW5GVEs2djB2dFZLa3JlR1hXYnV0VVN4TFczdGRqTnBjT3ZJX0kyS2hIbVVkeUc1TmRCUl9yQkpYT2kyMW9qWF9INHlsVzJ1SHlobWliYTluem94aEZkZHZqX1hLZTdwNkVhMGN6bk9LZUhjZU0zTlNlcFRqdUxuTlFDdGJFcXBsMDBfbExTQWx2ONIBmgNBVV95cUxNbVFUZC1ySzFrTnZUQUhabnNiX2dhWU9fdVJJbG12dlBOX3huSzh3S1lqM19BeTQwci1fWUhUa3oyWGtUck5yXzBZVFF5YVRSYjhhX1c0eE94bGE4RWNKTTU3XzE5N0FWNmpJaDVUSFhEeE5zMkg3d1RKd3dJMExNV1NfQXdRaDFWSnhzenFwaGVWWS1Wa1hmNkdya0hER0U2WjFra2RQZTBSUmQyTFVMSlU5Mzd5TlAwOE9lZFEwVlcyV3lIYkxpT2VwbHUtaHRabWNhZ0l0Y2dXNjFjaUc1NTBTNU9BMWt3WThUcWg2c29PRFlwNXh6X2F1SzgtWFhFVUcyX3BCT0pSSDdmeTNfN0NfdGpQVlRyc1lMUy1KdzhibWhzMWdHXzlmWmJnSkFkY3RFc3FKLTVLUTd1c3N3VUllaHhkSl84Smg0NmdHc1A2Si1zQk5XeDlmZnNINC1pVFJpa2NPbHVVOVFjZ2lTS1ZQZjhtVjNOc2phWHJoT3k3ZGxTeU8wbFlaY0lVM2tCWnpXWFozMWVyQQ?oc=5",
+   "date": "Fri, 01 Jan 2027 22:32:00 GMT",
+   "vu_le": "2027-01-01T22:50:35.239942+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Ignatious - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VOHN3Y0VKa2U0Ymx1NjUtdWJ3SndEY2gtenV5X25uUm40dlJGa3lQNk9GOGpIczZaY2lBcWNTdklucTQ?oc=5",
+   "date": "Fri, 01 Jan 2027 17:34:40 GMT",
+   "vu_le": "2027-01-01T22:50:35.239942+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP Forecast 2027: Back to the Sideways Consolidation as Crypto Regulation in the U.S. Stalls - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeGplZFllN1lVSWJHMjVNMUQ2WVpqU0EySUZJdkpqUWJxWEhVMEk4eUJiUmMtTU1UMk1XNEFHUERkQ0pCNUlJdllzNXRxV2JBOWFWS1hWLWdBX3lFbElUbXlBRWdOTHEyeHZrQUxzOERCMzdncXJDN00xNDZ0Qy16SkMwQTJvRUNoa3hadDZaREp2ODVsbHl6SU9tVDc?oc=5",
+   "date": "Fri, 01 Jan 2027 16:09:23 GMT",
+   "vu_le": "2027-01-01T22:50:35.239942+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Fell 6% in 2026's Final Session, Closing Below Where Jim Cramer's Trust Bought In. Can ANT Stock Hit $175 in 2027? - 24/7 Wall St.",
@@ -6422,41 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HM1A5X0RacWs3S2QwM3RsOV9XQWdXNzFMQnRWY19OdjdVY3ZJMlQtWTc2bkxONVNtWnRJV2hUWWZkTUZIcmxwRmtuX0h2VzAyd0pleGhxX25JbXpDVnFUYW1mM1NGREpxZDJlc3oxNA?oc=5",
    "date": "Fri, 01 Jan 2027 08:15:24 GMT",
    "vu_le": "2027-01-01T11:00:36.279072+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock (ANT) Drops 5.65% on Final Day of 2026 After Claude Privacy Leak - TipRanks",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONml4bG9ydjh2Sm1qV0ZwZHdhSS1TOEszOVhmVmk4UjdUR0doeF84enVOLWRwZ0llSWhuZ0pOMU5wMXQzZFF3LXk4VnBWbURCV3hKODlqbU45aXUyQUgzRnVpQ3EzS2VBSG5QT1U5YS1oVjNJVUxHekItMFVwX2hpa2NWSTJlZTdKQnAzTzVTUE4wWTFRNGI4YUxhSmUzN1prV2RyRmdOdjRtNDg?oc=5",
-   "date": "Fri, 01 Jan 2027 10:41:31 GMT",
-   "vu_le": "2027-01-01T10:50:35.508825+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Nasdaq 100 : Moderna écrase le classement 2026 avec une envolée de près de 800 % - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWG0xcWdiNVY2b2VQaFFFVUZac0NZVDdjODdFRzkzalR2ZFd6SE5DM1hZT01Ea2NFS3pJaVAxd1lqZDJQMHJLSmFnZnhuSFp1OHNraU9vR0FOc19tRzRzcEgzRGdRSVRjd3hqOTk2NkZ2SnJnTS1oTnhjS2xiMXV1NkcwY1haWlREdm5nelMxX29kMEctMnlOTG5QU1ZvN1JpTFA0OVRUWGN1Z1B3eXlUMGxXME8xRmtrb1A2RzFicDkzMDhaUGdfcVJXUVU?oc=5",
-   "date": "Thu, 31 Dec 2026 12:30:00 GMT",
-   "vu_le": "2027-01-01T10:50:35.508825+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "France : le budget 2027 entre officiellement en vigueur - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORnEyZkFYVHBELXliTWh0NFVXXzE1UnNkaXhJRlBCQ2NGRnJiMWtGaDZsX1JUSTBXWVB4OUdKcS1XNDJ6LVlqa29hWF9oQUVRVi1NRldXQ1lRVkNkaXpiQVNqZmNpVU1uZ0FHY3IwM0tpUWpuTWRYRDNCZEJncGs3aVVmemRRMXBfYjdodVdob3pMR1RhMnZ6SXJTd1RudVdkQ3Y1VnFRWmFnOXM?oc=5",
-   "date": "Thu, 31 Dec 2026 12:00:00 GMT",
-   "vu_le": "2027-01-01T10:50:35.508825+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Charwood Energy : les actionnaires ont jusqu'au 5 janvier pour vendre leurs actions à 4,10 euros - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdlkzTDByWDdlRnVLZnNLQnc2ZE9hY1VFUlFYcUxWcEZ0NHB2TTlrY0d4bFZ5dEczSjBwSGhJZXlpamZzTGY1TGc0d3gyMV9lMngyd05DVHJON05jU0F4eDNnQXlWTHVZXzV4ODFLNFVjYmV3MUdkbTlHNkdxM2k0SnUxLVl0dmIyZ1lVZjZiOUR5MTFONTRHZGltTktYYmZnVW9zZGFuVGEtVzlBT1hUSTBQeDBCejZsWHhuZGVfLTZOM2VUMjVGZ29VbERkRWJOVmNGNmd2QmRFRmVpbzN6UnAxbWxWX1U?oc=5",
-   "date": "Thu, 31 Dec 2026 15:43:00 GMT",
-   "vu_le": "2027-01-01T10:50:35.508825+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Réserve fédérale (Fed) injecte 20,5 milliards de dollars via sa facilité de pension avant la fin de l’année - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVURKVGp3bm9qdFRLakFUX3JKb2VfSzBxYnF4dmh2RVUzQVBCWWxjSkVvM0NxcXRYbW43NXptSGplc2JfNWVXOVg4ZE9QRGQ3TXhCZkc1SlpSeFlVanptYXFDUnRCM0NLaUt3cTZyaXB2SGpNaXdJb2RWN0F4cWI5OEVFMzA5c1UtTXM5enFpRHJtTkpfTTBQdWN4aFB2MVlXeE5URkQ0d0dDWkJUalJrS1JHWUJPYmt1ZENDU2RaU1Fmc0RPYl9GVkdJQUp2bUdEWHlpd1pLNmxHbmdtQl9iSWxDRVE4Wm5LcDhmenVB?oc=5",
-   "date": "Thu, 31 Dec 2026 20:08:12 GMT",
-   "vu_le": "2027-01-01T10:50:35.508825+00:00"
   }
  ],
  "erreurs": [],
