@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.1 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.9 sigmas (1 jour sur 86), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46865.96 EUR, jour 0.03 %, soit +0.0 sigmas (1 jour sur 1), mois -14.7 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46820.73 EUR, jour -0.07 %, soit -0.0 sigmas (1 jour sur 1), mois -14.78 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -439,4 +439,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Vicapsys Life Sciences 2026 Reports: Merger, NitroMist deal and VICAPSYN update - scanx.trade
 - [Petites valeurs en croissance] Inox Wind (NSEI:INOXWIND) Stock Looks Below Fair Value on Earnings - Simply Wall St
 - [Anthropic] Anthropic Stock Falls 6.9% After CEO Amodei Says Security Must Come Before Speed - BigGo Finance
-- [Marchés mondiaux] Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year’s market rally - The Am
+- [Marchés mondiaux] Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year’s market rally - The 
