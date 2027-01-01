@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T02:20:35.589904+00:00",
+ "mis_a_jour": "2027-01-01T02:30:38.292758+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,12 +214,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46732.31,
+   "prix": 46718.76,
    "devise": "EUR",
-   "jour_pct": -0.26,
-   "mois_pct": -14.94,
-   "volume": 6.90857544,
-   "volume_relatif": 0.04,
+   "jour_pct": -0.28,
+   "mois_pct": -14.96,
+   "volume": 8.09481477,
+   "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Cuba Strike, Japanese Yen, And Butterfly Effect On S&P 500 (DJI) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd0xwR1FjdEgtVEt6UncyZXdJcEc2OE9LOTFWRmRtcDhQbm1abGQ0dXkyc3RLR2J1YnROckp5S0FYVHpkdjdJYlY0el9IYURFRUhQN18xVjkySFNiMkdCaW1iMS1MNEpPUnJ1ZTNKbVFoZTNCcTVFUGFkRmpzb3ptSl9vT1poeE5OTUxRMFQtVGdMZDhvSDFLNklhYUdEdHQxendZ?oc=5",
+   "date": "Thu, 31 Dec 2026 13:17:56 GMT",
+   "vu_le": "2027-01-01T02:30:38.292758+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Why 2026 disappointed mainland China, Hong Kong investors – and what lies ahead - South China Morning Post",
@@ -6452,13 +6459,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONEhBZjlKYU8yYTdrR2pKVE1kSk83Sk52X0VaekotMUtsT2FZOUxZcmZfQjRjT2gtUnBoSG9vajNpclBBazRwemdIX1d4WlhLWUt2LUx0WGpHaGxiNktjLWpaSDV6VEJJT1J2bHEyMHA1VDlIaThMY2huMXM2Y29Rdm1HWE9BM1ZRUUFmY0hYWDJtb0lDY29tWFUyUdIBoAFBVV95cUxNSjJtMGM5aXo5aXJoMXhZaUEtY1VfY1lMYTJ4QXdVVkJ3Yjl0bVYwNVNDMkdaLXVMdVdMaTJlVm1qNXNyblRsTEJKS1J1SlBpT2dKb1ZvZXpaTVlWLWJnOVFqbzBOdHhTLWRRUFdzOUlPYlI3eU5fMlZkUnFVNUtfTWNTVzZRRzVRMDN5alBaeUQxbzBLQzMtTEl0OTJEZmZG?oc=5",
    "date": "Thu, 31 Dec 2026 10:22:43 GMT",
    "vu_le": "2026-12-31T10:30:39.309069+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Money Matters: Santa has skipped Wall Street for three years. Will Asia’s God of Wealth still hand out red packets? - 联合早报",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNVMwV3A5NGhFaVVCX2dhMkhocmt6bzloTlRnc0tSRlBVUWVCVE9ja182Ynl1U1JfbVRxRTZTVVpOMXJkMW9zZXZtdDR5ODR2aXd1MFBEUnQzTjRJMWFySmRnY25OQ2NtRUoxOEdtQ2hQanJ5M2x1Yzdkb3ItQi1uTHU4aGVCV04tTklKNTRza3dZY1NRRGJIbzNSVjdyYTdSaTZUX3I3ZGhjVVZQRnpMZDFKMEFrQ1k2S3M4aGVzaER4RkZ4S243ellHeWxESTA3QXh3cVhIa01BX0dMeTFZdm8xV2lkLUNDMU9IRmNWanZfRVZySzdn?oc=5",
-   "date": "Thu, 31 Dec 2026 09:18:54 GMT",
-   "vu_le": "2026-12-31T10:20:42.112551+00:00"
   }
  ],
  "erreurs": [],

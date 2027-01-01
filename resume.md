@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.1 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.9 sigmas (1 jour sur 86), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.3 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46732.31 EUR, jour -0.26 %, soit -0.1 sigmas (1 jour sur 1), mois -14.94 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46718.76 EUR, jour -0.28 %, soit -0.1 sigmas (1 jour sur 1), mois -14.96 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -198,8 +198,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 3497247544, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1194832133, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1225593004, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3730469225, PER 14.0, volume x18.84 la normale
@@ -334,6 +334,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Défense, énergie, matières premières] Cuba Strike, Japanese Yen, And Butterfly Effect On S&P 500 (DJI) - Seeking Alpha
 - [Chine et Asie] Why 2026 disappointed mainland China, Hong Kong investors – and what lies ahead - South China Morning Post
 - [Petites valeurs en croissance] Nifty at 30,000, Sensex at 1 lakh: D-Street sets sights on new highs in 2027 - The Economic Times
 - [Défense, énergie, matières premières] Indian Stock Market In 2026: Nifty's Decade-Long Winning Run Faces An End, But These Stocks Defied The Sell-Off - NDTV Profit
@@ -439,5 +440,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle - 24/7 Wall St.
 - [Bourse de Paris et Europe] Les Bourses européennes terminent l’année en léger recul - www.prudencia.media
 - [Crypto] CryptoQuant Sees $99,000 Bitcoin in 2027, but Key Factors Could Shape Its Path - Yahoo Finance
-- [Anthropic] Anthropic's IPO Surge Faces 2027 Test as Budget Growth and Valuation Collide - BigGo Finance
-- [Marchés mondiaux] Wall Street Analysts Issue Robinhood (HOOD) Stock Price Predi
+- [Anthropic] Anthropic's IPO Surge Faces 2027 Test as Budget Growth
