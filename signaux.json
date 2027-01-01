@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T10:40:34.868746+00:00",
+ "mis_a_jour": "2027-01-01T10:50:35.508825+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,12 +214,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47002.97,
+   "prix": 47011.39,
    "devise": "EUR",
-   "jour_pct": 0.32,
-   "mois_pct": -14.45,
-   "volume": 34.18009084,
-   "volume_relatif": 0.19,
+   "jour_pct": 0.34,
+   "mois_pct": -14.43,
+   "volume": 34.36167802,
+   "volume_relatif": 0.2,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -2752,8 +2752,8 @@
     "devise": "INR",
     "jour_pct": 19.36,
     "mois_pct": -25.81,
-    "volume": 5491124,
-    "volume_relatif": 57.92,
+    "volume": 5491149,
+    "volume_relatif": 57.93,
     "capitalisation": 19507553353,
     "per": 67.5,
     "bourse": "NSE",
@@ -2866,7 +2866,7 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -34.87,
-    "volume": 12630186,
+    "volume": 12634286,
     "volume_relatif": 0.67,
     "capitalisation": 28795210029,
     "per": 55.5,
@@ -2894,7 +2894,7 @@
     "devise": "INR",
     "jour_pct": -19.99,
     "mois_pct": -34.97,
-    "volume": 1051202,
+    "volume": 1051212,
     "volume_relatif": 0.7,
     "capitalisation": 16646484266,
     "per": null,
@@ -2966,7 +2966,7 @@
     "devise": "INR",
     "jour_pct": 11.18,
     "mois_pct": -7.03,
-    "volume": 62480602,
+    "volume": 62480607,
     "volume_relatif": 352.86,
     "capitalisation": 14569020578,
     "per": 66.1,
@@ -2994,7 +2994,7 @@
     "devise": "INR",
     "jour_pct": 12.89,
     "mois_pct": -0.65,
-    "volume": 13327589,
+    "volume": 13327689,
     "volume_relatif": 92.03,
     "capitalisation": 6853435186,
     "per": null,
@@ -3022,8 +3022,8 @@
     "devise": "INR",
     "jour_pct": 19.36,
     "mois_pct": -25.81,
-    "volume": 5491124,
-    "volume_relatif": 57.92,
+    "volume": 5491149,
+    "volume_relatif": 57.93,
     "capitalisation": 19507553353,
     "per": 67.5,
     "bourse": "NSE",
@@ -3036,7 +3036,7 @@
     "devise": "INR",
     "jour_pct": 11.65,
     "mois_pct": -21.03,
-    "volume": 16483875,
+    "volume": 16484041,
     "volume_relatif": 57.41,
     "capitalisation": 56881456698,
     "per": 13.6,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock (ANT) Drops 5.65% on Final Day of 2026 After Claude Privacy Leak - TipRanks",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONml4bG9ydjh2Sm1qV0ZwZHdhSS1TOEszOVhmVmk4UjdUR0doeF84enVOLWRwZ0llSWhuZ0pOMU5wMXQzZFF3LXk4VnBWbURCV3hKODlqbU45aXUyQUgzRnVpQ3EzS2VBSG5QT1U5YS1oVjNJVUxHekItMFVwX2hpa2NWSTJlZTdKQnAzTzVTUE4wWTFRNGI4YUxhSmUzN1prV2RyRmdOdjRtNDg?oc=5",
+   "date": "Fri, 01 Jan 2027 10:41:31 GMT",
+   "vu_le": "2027-01-01T10:50:35.508825+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Nasdaq 100 : Moderna écrase le classement 2026 avec une envolée de près de 800 % - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWG0xcWdiNVY2b2VQaFFFVUZac0NZVDdjODdFRzkzalR2ZFd6SE5DM1hZT01Ea2NFS3pJaVAxd1lqZDJQMHJLSmFnZnhuSFp1OHNraU9vR0FOc19tRzRzcEgzRGdRSVRjd3hqOTk2NkZ2SnJnTS1oTnhjS2xiMXV1NkcwY1haWlREdm5nelMxX29kMEctMnlOTG5QU1ZvN1JpTFA0OVRUWGN1Z1B3eXlUMGxXME8xRmtrb1A2RzFicDkzMDhaUGdfcVJXUVU?oc=5",
+   "date": "Thu, 31 Dec 2026 12:30:00 GMT",
+   "vu_le": "2027-01-01T10:50:35.508825+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "France : le budget 2027 entre officiellement en vigueur - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORnEyZkFYVHBELXliTWh0NFVXXzE1UnNkaXhJRlBCQ2NGRnJiMWtGaDZsX1JUSTBXWVB4OUdKcS1XNDJ6LVlqa29hWF9oQUVRVi1NRldXQ1lRVkNkaXpiQVNqZmNpVU1uZ0FHY3IwM0tpUWpuTWRYRDNCZEJncGs3aVVmemRRMXBfYjdodVdob3pMR1RhMnZ6SXJTd1RudVdkQ3Y1VnFRWmFnOXM?oc=5",
+   "date": "Thu, 31 Dec 2026 12:00:00 GMT",
+   "vu_le": "2027-01-01T10:50:35.508825+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Charwood Energy : les actionnaires ont jusqu'au 5 janvier pour vendre leurs actions à 4,10 euros - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdlkzTDByWDdlRnVLZnNLQnc2ZE9hY1VFUlFYcUxWcEZ0NHB2TTlrY0d4bFZ5dEczSjBwSGhJZXlpamZzTGY1TGc0d3gyMV9lMngyd05DVHJON05jU0F4eDNnQXlWTHVZXzV4ODFLNFVjYmV3MUdkbTlHNkdxM2k0SnUxLVl0dmIyZ1lVZjZiOUR5MTFONTRHZGltTktYYmZnVW9zZGFuVGEtVzlBT1hUSTBQeDBCejZsWHhuZGVfLTZOM2VUMjVGZ29VbERkRWJOVmNGNmd2QmRFRmVpbzN6UnAxbWxWX1U?oc=5",
+   "date": "Thu, 31 Dec 2026 15:43:00 GMT",
+   "vu_le": "2027-01-01T10:50:35.508825+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Réserve fédérale (Fed) injecte 20,5 milliards de dollars via sa facilité de pension avant la fin de l’année - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVURKVGp3bm9qdFRLakFUX3JKb2VfSzBxYnF4dmh2RVUzQVBCWWxjSkVvM0NxcXRYbW43NXptSGplc2JfNWVXOVg4ZE9QRGQ3TXhCZkc1SlpSeFlVanptYXFDUnRCM0NLaUt3cTZyaXB2SGpNaXdJb2RWN0F4cWI5OEVFMzA5c1UtTXM5enFpRHJtTkpfTTBQdWN4aFB2MVlXeE5URkQ0d0dDWkJUalJrS1JHWUJPYmt1ZENDU2RaU1Fmc0RPYl9GVkdJQUp2bUdEWHlpd1pLNmxHbmdtQl9iSWxDRVE4Wm5LcDhmenVB?oc=5",
+   "date": "Thu, 31 Dec 2026 20:08:12 GMT",
+   "vu_le": "2027-01-01T10:50:35.508825+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Wall Street : trois risques à surveiller en 2027 - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV3htSXp6LTRoOEhhSzlGNGw2YnRzUHhmUmU4cjBRbk1nZUFYc2FLei1EMFhYSThubjB2RlVRQ2pUTnRLQy1aa0I5cGktb1ViOWVuMm4zT2JNZ1NVeUotU1dZSS1KV1A4dGpKMTRva3dYLUJMd1lBdDI0dWJoa05Ldzh0bDZkTnI3QzdpVlJjMUxKRU5fdHFKeXowMXR4N0hneDhaUGpWN1N6ZTAxcjdlaExQQkpyVFZ4MFBkU19veFY?oc=5",
+   "date": "Thu, 31 Dec 2026 15:29:00 GMT",
+   "vu_le": "2027-01-01T10:50:35.508825+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Donations familiales : jusqu'à 70 000 euros exonérés et un taux de 6 % en 2027 - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRGFBWThHWVFFY0QxX0hOeFZ5akZBTDB2bTJFaFNMWl9sbFY2bFhKNEdpQzFPdUtsVFRYRnlsVVluMEszYldpNXRyRFduTUNjdTM1TEQyU21ZU3FBWnlqaUFTOUFNdkgyZ2hsVm80aDhUZlRJQVByZ0tzbjRDeU93MWJyRjlyT0dmbHdTTEZtUW9NVzdoNGIyM1BPM1A3QTR5Q1MyZzZhVy1uaUJWaFZ0VzFRa0tOakhVQl9CUmlTRXp1MDlVVENNbkFR?oc=5",
+   "date": "Thu, 31 Dec 2026 16:09:00 GMT",
+   "vu_le": "2027-01-01T10:50:35.508825+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Le prix de l'or reste vert le premier jour de 2027, les experts prévoient de nouvelles perspectives - Laodong.vn",
@@ -6408,56 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONWlUTXAteHUxbFMwVzZMS29fNmdTTnBBN1VnckVlWXZDNmNtX2NUTmVMcTJTbkFVanpDNGdNa0lnY2dkME9hNG93c1ZXYW1OYlRIQkI2WjBoR0l2aXVSd2FkWFdnWnUxUWhaYzhTT2dqdDVDYklRaUd4ajI5NGtGWkNtT1BydWJKY2R5M1ZaYTJzSWg4azZLbDlPWDE2dGhpTXlpbDhuVno?oc=5",
    "date": "Wed, 30 Dec 2026 20:58:52 GMT",
    "vu_le": "2026-12-31T16:40:35.868549+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "South Korea's Naver-Dunamu $750 Million Deal Blocked, Eugene's YTN Approval Revoked as Regulatory Risk Hits Year-End M&A - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82bHhhUHFjcnBTNk9wQ21BeEpQcENRbEtxR3hQRXpaM0wyOUZPMFl2S1p2VjROWXY4Q2tpaklXQTU1WjRjZVNJaURXdjdzd2pvM0s0RHd1TjZfLWd4MFhVaWhUN0FDOVNWS08zV2RJLW9RU3BhMGc?oc=5",
-   "date": "Thu, 31 Dec 2026 08:05:00 GMT",
-   "vu_le": "2026-12-31T16:40:35.868549+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "TCGX to merge with TriGemX Bio, redeem public shares - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYVhNa3ZHVWJhTklMMlpBSElRb1dXQ0NtbDlqcFdybVlfX3c0RDhEWHJUSFdfSHFJQ3ZScWI3LTM4UXg3M2U0OWl0OVdCY2xiN3NEbFF4QnRBQzZiTHhjUzRBU2hSMHN3bE1lSF9kdzFKWTd5blMtOUtock9zODhlSnAzTzlxd2dXTnUtY2w5dmdFdw?oc=5",
-   "date": "Wed, 30 Dec 2026 21:45:13 GMT",
-   "vu_le": "2026-12-31T16:40:35.868549+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin (BTC-USD) Today: What the Cryptocurrency’s Latest Rally Tells Investors They Should Watch Next - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcW1YTHJsSDA2azg2WElwem9fUFBKMkh2akNySHowTVJ2dXg2Y0E5emZDYXQ3WFJqNDBBejZFY1NOU3I5emU4emU5dWFKcWt1Qm9sUk1SNGc2d2dsSUk2WEFpUGxsWnJ0Z3l6c19QcGxYWjBXb1N3bG1xOUkwcElUNzJ3RUg1Mms1VGV1bl9GTWpUdVhrcW9hRXNEWDdURDB0YmJV?oc=5",
-   "date": "Thu, 31 Dec 2026 15:14:24 GMT",
-   "vu_le": "2026-12-31T16:40:35.868549+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street creuse ses pertes avec la chute d'Anthropic... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVEJuOG5BQXRFaExBUGtudDlhdExHOHo5d1dZc29TeDdySEpReE82THNfOEwwZV83bUl0dnVlT1pyc3hGU3MzbE4xcE1WSEU5NGJPSExrX0htUDAtZGtYakFyWE9JY01hWTJYdHFWazhHblFCbjBKYlAtTWl2cTRLcTM2QTR3a0s2YXlKWHdZNF93WS1NWjR1WW94b2g3elJSdTln0gGoAUFVX3lxTE13SUZzRkYzQVVtXzdteXFkQ292a3VQT2ZFUUpPTHNELXZ5bWJRUmV4NlRQWlVlUDdpRm9lRG43eEl3bU9FTXprclpnTzZJa1pHQkdWUFo2UjBYUDdSZUg2ZU93LVJGTG9pQWJzSWZxSXdVQUZOdjJRQ05tZGpNZTRaR3BfSHFYQzRONG9CaTBIRnYtY09mRnhKRkQyWUI4X0ZzS1A3LXRBcQ?oc=5",
-   "date": "Thu, 31 Dec 2026 16:00:00 GMT",
-   "vu_le": "2026-12-31T16:30:37.107433+00:00",
-   "a_lire": true
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "This critical manufacturer shows no signs of slowing down - Investors' Chronicle",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmVYdzI1cUEwYkd1by0wM1lVM2Y1d2c1ZUZ0UnVtSkxPMHdoUGxWNm1idXB4NVRaQUxDUWFtWDN6RnB6NGtQbHM2NlZkWE9aaF9SMUdBQXZfSk1iRVY0SEpUeV8wdDJreHg1QjY5RGJ4VWFDMDk1UHRNbkd5ZWxGZG14a25qYmZz?oc=5",
-   "date": "Thu, 31 Dec 2026 16:26:59 GMT",
-   "vu_le": "2026-12-31T16:30:37.107433+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The Stock Nobody Expected Just Delivered Wall Street's Biggest 2026 Rally - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XaEFQeFhTZ21TTjdYT3NhSUVjRzY4QkhsWkJsT2F3VFZIblpJTWJXYjBDMTFUaGpQdHFXbVJWbE5vdk5Cbm9mQVVHWlY4bXhqV3dtYk1SRWNaOXlmZGRWazhRNGhxSlk?oc=5",
-   "date": "Thu, 31 Dec 2026 14:52:28 GMT",
-   "vu_le": "2026-12-31T16:20:50.024913+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Does Broadcom Inc. (AVGO) Have the Potential to Rally 25.93% as Wall Street Analysts Expect? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREJfR3VEQ2FRNVprLWE2TGx0dkhvMHhvdUUyWGp5MFp1NW9KcU5Nc1ZLV2FJejNOMUFhZ0xnQzg5ak5VbEtYSl9RTnlrWWt2bFFaMVhmd0I1TEIxWW4xdHBVanNET0dEYXNSUkQyQmZHbVVjTTVkOWEyTl9QRjU0N2FvbFF1OWlvc2Z0YURIQlNXUUsxMFJKM0NGLUFOUWZLZk1LTWVBRFFnOWYz?oc=5",
-   "date": "Thu, 31 Dec 2026 13:55:00 GMT",
-   "vu_le": "2026-12-31T16:20:50.024913+00:00"
   }
  ],
  "erreurs": [],

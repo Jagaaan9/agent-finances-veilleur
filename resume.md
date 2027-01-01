@@ -14,13 +14,12 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47002.97 EUR, jour 0.32 %, soit +0.1 sigmas (1 jour sur 1), mois -14.45 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47011.39 EUR, jour 0.34 %, soit +0.1 sigmas (1 jour sur 1), mois -14.43 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
 - Anthropic Stock $144.70: 303M-Share Lock-Up Ends Tuesday - FinanceFeeds (https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTldsVWwyZ3B5NkRjMGk0UVRwOWdCem9kQXJVd1pSTV9mOHo1Y25WdkdmeUtTeUIySmlrbG1ELWJGT204SzhremI1SXF6NlU4ZkZMWHB0YUhfOUtYQW9oZ2ZXOUVma2ExZDBGODVuVzItSzJEWXVSQ2hhbG1LNUNHSGlaX0ZLV3ROMlNTUUZ4THByS1E1VF9SaUgwOFpJUGVicnYxRmFGdF9vZw?oc=5)
 - Why Is Anthropic (NASDAQ:ANT) Stock Falling Today? Claude Privacy Lawsuit and 303 Million Share Unlock in Focus - Stocks Down Under (https://news.google.com/rss/articles/CBMie0FVX3lxTE82UHFYVHpyNTMzTVBvcjJHbnFOUGQyMWNGS01zWHkyclJZTnJmWGdJaHhDbExaNGJsMEtDekxlSXZIelhCakgyZ1pfQWc4RmQwRXcwc3g4SEtlUDc5OVlocEJwTmxMQXpyQlZvUXZ4ZXFYcXRVOGkyRjUxcw?oc=5)
-- Wall Street creuse ses pertes avec la chute d'Anthropic... - Fortuneo (https://news.google.com/rss/articles/CBMiowFBVV95cUxOVEJuOG5BQXRFaExBUGtudDlhdExHOHo5d1dZc29TeDdySEpReE82THNfOEwwZV83bUl0dnVlT1pyc3hGU3MzbE4xcE1WSEU5NGJPSExrX0htUDAtZGtYakFyWE9JY01hWTJYdHFWazhHblFCbjBKYlAtTWl2cTRLcTM2QTR3a0s2YXlKWHdZNF93WS1NWjR1WW94b2g3elJSdTln0gGoAUFVX3lxTE13SUZzRkYzQVVtXzdteXFkQ292a3VQT2ZFUUpPTHNELXZ5bWJRUmV4NlRQWlVlUDdpRm9lRG43eEl3bU9FTXprclpnTzZJa1pHQkdWUFo2UjBYUDdSZUg2ZU93LVJGTG9pQWJzSWZxSXdVQUZOdjJRQ05tZGpNZTRaR3BfSHFYQzRONG9CaTBIRnYtY09mRnhKRkQyWUI4X0ZzS1A3LXRBcQ?oc=5)
 
 PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; ce sont des mesures de risque, pas des conseils) :
 (fourchettes à 80 % depuis la dernière clôture ; P = probabilité à 5 jours ; « commun » = trop peu d'historique, modèle appris sur les autres marchés)
@@ -255,7 +254,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Shyam Century Ferrous Ltd. (BSE:SHYAMCENT, secteur Non-Energy Minerals) jour 19.91 %, mois 13.63 %, prix 5.42 INR, capi 959021906, PER None, volume x26.6 la normale
 - Fischer Medical Ventures Ltd (NSE:FISCHER, secteur Process Industries) jour 19.87 %, mois -11.58 %, prix 22.44 INR, capi 12265620375, PER 92.3, volume x5.59 la normale
 - Fischer Medical Ventures Ltd (BSE:FISCHER, secteur Process Industries) jour 19.8 %, mois -10.06 %, prix 22.45 INR, capi 12265620375, PER 92.3, volume x7.98 la normale
-- Hirect Limited (NSE:HIRECT, secteur Producer Manufacturing) jour 19.36 %, mois -25.81 %, prix 656.65 INR, capi 19507553353, PER 67.5, volume x57.92 la normale
+- Hirect Limited (NSE:HIRECT, secteur Producer Manufacturing) jour 19.36 %, mois -25.81 %, prix 656.65 INR, capi 19507553353, PER 67.5, volume x57.93 la normale
 - Hirect Limited (BSE:HIRECT, secteur Producer Manufacturing) jour 19.14 %, mois -27.15 %, prix 655.45 INR, capi 19507553353, PER 67.4, volume x30.56 la normale
 - Ramdevbaba Solvent Limited (NSE:RBS, secteur Process Industries) jour 17.89 %, mois -14.94 %, prix 67.2 INR, capi 1367940150, PER 7.5, volume x4.16 la normale
 - Ujin Pharma Limited (BSE:UJINPHARMA, secteur Distribution Services) jour 16.09 %, mois 34.23 %, prix 221.55 INR, capi 14614335723, PER None, volume xNone la normale
@@ -278,7 +277,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Star Cement Ltd. (NSE:STARCEMENT, secteur Non-Energy Minerals) jour 9.77 %, mois -5.42 %, prix 160.89 INR, capi 59232641773, PER 19.2, volume x289.82 la normale
 - Adroit Industries (India) Limited (NSE:ADROITIND, secteur Producer Manufacturing) jour 12.89 %, mois -0.65 %, prix 172.44 INR, capi 6853435186, PER None, volume x92.03 la normale
 - Yogiraj Powertech Limited (NSE:YOGIRAJ, secteur Industrial Services) jour -10.0 %, mois -56.11 %, prix 35.55 INR, capi 871761050, PER None, volume x90.95 la normale
-- Hirect Limited (NSE:HIRECT, secteur Producer Manufacturing) jour 19.36 %, mois -25.81 %, prix 656.65 INR, capi 19507553353, PER 67.5, volume x57.92 la normale
+- Hirect Limited (NSE:HIRECT, secteur Producer Manufacturing) jour 19.36 %, mois -25.81 %, prix 656.65 INR, capi 19507553353, PER 67.5, volume x57.93 la normale
 - Waaree Renewable Technologies Ltd (NSE:WAAREERTL, secteur Utilities) jour 11.65 %, mois -21.03 %, prix 608.55 INR, capi 56881456698, PER 13.6, volume x57.41 la normale
 - Shahlon Silk Industries Ltd (BSE:SHAHLON, secteur Process Industries) jour 4.14 %, mois 3.71 %, prix 24.89 INR, capi 2134328571, PER 67.1, volume x57.27 la normale
 - Bajel Projects Limited (BSE:BAJEL, secteur Industrial Services) jour 12.51 %, mois -5.91 %, prix 141.65 INR, capi 14569020578, PER 66.7, volume x56.54 la normale
@@ -298,7 +297,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.46 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.45 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -333,6 +332,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock (ANT) Drops 5.65% on Final Day of 2026 After Claude Privacy Leak - TipRanks
+- [Banques centrales et taux] Nasdaq 100 : Moderna écrase le classement 2026 avec une envolée de près de 800 % - Le Revenu
+- [Banques centrales et taux] France : le budget 2027 entre officiellement en vigueur - Le Revenu
+- [Banques centrales et taux] Charwood Energy : les actionnaires ont jusqu'au 5 janvier pour vendre leurs actions à 4,10 euros - Le Revenu
+- [Banques centrales et taux] La Réserve fédérale (Fed) injecte 20,5 milliards de dollars via sa facilité de pension avant la fin de l’année - Zonebourse Suisse
+- [Banques centrales et taux] Wall Street : trois risques à surveiller en 2027 - Le Revenu
+- [Banques centrales et taux] Donations familiales : jusqu'à 70 000 euros exonérés et un taux de 6 % en 2027 - Le Revenu
 - [Banques centrales et taux] Le prix de l'or reste vert le premier jour de 2027, les experts prévoient de nouvelles perspectives - Laodong.vn
 - [Chine et Asie] Alibaba and 5 Other Chinese Stocks Ready to Rally in 2027 - Barron's
 - [Rachats et fusions] Perion shareholders approve $420 million sale to India's Affle after rival bid collapses - CTech by Calcalist
@@ -437,6 +443,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Sensex rebounds 784 points from day's low, Nifty tops 25,300; markets end decade-long run of annual gains - Fortune India
 - [Marchés mondiaux] ‘Never Seen A Threat Environment Like This Before’: Palo Alto CEO Warns As Cybersecurity Stocks Rally On Rising Attacks, AI Fears - Stocktwits
 - [Banques centrales et taux] La Réserve fédérale présente une trajectoire de hausse des taux directeurs jusqu'en 2027 - 재경일보
-- [Intelligence artificielle] AI Chip Financing Seen Reaching $350 Billion in 2027, Morgan Stanley Estimates 135% Annual Growth - BigGo Finance
-- [Intelligence artificielle] SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? - The Globe and Mail
-- [Crypto] How Financial Institutions and Te
+- [Intelligence artificielle] AI Chip Financing Seen Reaching $350 
