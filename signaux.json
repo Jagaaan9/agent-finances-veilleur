@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T16:50:35.360400+00:00",
+ "mis_a_jour": "2027-01-01T17:00:35.216536+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46575.07,
+   "prix": 46635.94,
    "devise": "EUR",
-   "jour_pct": -0.59,
-   "mois_pct": -15.23,
-   "volume": 69.76138391,
+   "jour_pct": -0.46,
+   "mois_pct": -15.11,
+   "volume": 71.16663749,
    "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.19,
+   "sigma": -0.15,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,70 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Action Anthropic à 144,70 $ : fin du lock-up sur 303 millions d’actions mardi - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UOWJWUExOTHhlb1BPRG9rYnNvV3RKRjNPMnlxSnN6Q2dVbkFSc2tkWmUxQXZYQTZoZUFJb1RIajVkbTFobFNtb1RFU0J6RGlaelhMRWtWTVlVV2hrc1FhYkJSN0xKVDFBeU1Va0xfa25hYVNpXzZ5dHFKOUU?oc=5",
+   "date": "Fri, 01 Jan 2027 08:05:50 GMT",
+   "vu_le": "2027-01-01T17:00:35.216536+00:00",
+   "a_lire": true
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "2026 : le petrole a repris le pouvoir et l'Europe a battu les USA ! - France Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOYVVrbFNfTWVuRW53LVNYd2dnanFyX3U3LVJZUWdadHJkbExKeTFadEFlZzBNZEEwX3hfdkRWTGFqQVBiSUtOdl9MVzJ0WE1SeXF1LV9lcmYwemNUUlE?oc=5",
+   "date": "Thu, 31 Dec 2026 17:16:36 GMT",
+   "vu_le": "2027-01-01T17:00:35.216536+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les gagnants et les perdants du CAC 40 en 2026 - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPZ2ZuTUJ6Smh5eWtlUUFsQ2UtcFJGdE5ldnV4WjA4OXM0T1VNRXhFa0hMYTFaT2hnSnNNbUxYRFdzdTU4dGdoc3ZDYzI2eHpQdW1KM1VtMnpDYldiODZMcTFCQ1lrX2lNT3hKZjRPVkFxajdGc05MVzQyZ2VoNGE4OWljMUk3MVJTOHdPN0dOSTFuQnc5NzFwemVtWFpKaDZYa2RIdURtWTJLbXZETExWX2VwejRVR1RsRWxXekU5VFNKYkVWWkQyUWdCVWFhWEpTcVlUS0xaQmFSRlI4SHF0WUNNVmVEZTdoM1JLaDlaVzNwenozSTdGaEJ4T3ZCNnZvdVlVZHY4M1pHV05hN2FhWnNGOFk0UFBqNURad1QzYVAwZDJFZWFYYWxKbG0?oc=5",
+   "date": "Thu, 31 Dec 2026 23:46:00 GMT",
+   "vu_le": "2027-01-01T17:00:35.216536+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "The Watchdog Bares Its Teeth: China Securities Regulator Gets Tough on Market Miscreants - www.citynewsservice.cn",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdE1tS1JnWmhUVldYdEYxZEZISmJBUXVPOU5PNjVyMTNhWmNjU3RnaVZGUjFQWGRwWjlvZ2FxRjl4eGpQZ01UdExFRFZhZGRrTUtudmNQNzc3QXdhV0xubHpUZjZmLUJqYy1TRnZKMTFDRVo3R21XazNIbG9OdmdORDRpZDhLNnBoZ1BKYzhpRURMUTdyOGxrM2k4bG9Memp0YjlYbUZMbDA2blVkQ0U3NElBN3Z2TjhhTXJzdE9DSHJUX2doWldCZlFNQzB1NVBESzZhdlpxZkg1R3dscFVwZ09Xc2dYTzhUc1dObTdn?oc=5",
+   "date": "Fri, 01 Jan 2027 12:04:52 GMT",
+   "vu_le": "2027-01-01T17:00:35.216536+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "GoPro Postpones Stockholders' Meeting to February 18, 2027, Sets New Record Date and Will Supplement Proxy Statement - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQVl3TW5SR1RCNVJDY3BaMlNjRUMweE5nTUJ3Z182UWYza3dBZmhkdDUwU1JxcnRBMVp0QmpVLTNVd1RXNmJHMmt6UUhVaVBva1lvUmc4LW8tNWlBOExoLU50aDhmXzdWdFNteEpYOTBWUFQ0Xzg3QnlQN3U1bVkyaE5oRjBFLXVEbElaNm94S3QtcU85aVhhQkxQWUxRNEhWeDVCbjUzVkZTNU1IT1Bv?oc=5",
+   "date": "Thu, 31 Dec 2026 21:44:00 GMT",
+   "vu_le": "2027-01-01T17:00:35.216536+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "PERI: Perion shareholders approve Affle merger at annual meeting - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQmFLcEgxel9GYTAzcjBPeFpKNnBMYUcwczdPZWVXZ3E2X2lYdmdTSjNLZ1ctT1VSRFhuVTF5aGQ2Q1lFOE50a2VsLTZBR0JEREZURTBCZGN6V25LeXRlWUhQY09uYWxuRVFiY0pKclM4S01XeE9EeW9Kc3RhTnluWFdyWUpLX2F2QWkw?oc=5",
+   "date": "Thu, 31 Dec 2026 22:00:15 GMT",
+   "vu_le": "2027-01-01T17:00:35.216536+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Grab’s 18.3x Earnings Multiple Complicates the Case for a Bargain - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTWpDcjRGLURXd29ScWoxNWlGdmxwQXc1SEpUQXZQdk1qdzFLRjZjQjV1RVdxZzhQdl9PRXNWSGpIOERpeUUtTllZVDY4THZ5bVVDczd3aDlzRnFBQVJfNk40TGVyZE1EeTFzZUNBZHBocWRLbVJ2NS11NHFTSUdnM2ZJWW9WWWVTTzF3TDkwZWg2RUtxLTVmaUFYcUNOdFB3b3FlVzRB?oc=5",
+   "date": "Fri, 01 Jan 2027 16:51:00 GMT",
+   "vu_le": "2027-01-01T17:00:35.216536+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Year Ender 2026 | When India Inc’s Profits Could Not Buy a Market Rally - Outlook Business",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdmwxYlVoZHJDMHl4bnRCYTQ3RzUwbW5weDBFWFRZQnhLZ1lHX1hnSXdWY3ZvQ3RCbV95cDhfc2ZZelRLN3dlcUM4OE9XQ3R3ZGliazlVTVBUemltUjltanB2MHZtZ0tvdUtmdVpnVWotYTJqT3FrMTZKV2FNNzB0U3V0RlhEZ0xZYVVaVjg2RmZfUTZ3SmRLZmx5R2lMakxVT2x5azltTURMblBh0gG6AUFVX3lxTE8xNE94dTZsNkdlMFE4c0hSUFl2SnRXRDdRTlFjbXBsckwteVdmSEJqS3h2b3B3UmNiNWxPbFEyZGFxZjkwTHdaRUNHR21LSTVnekVFSUZVNUdtbXNLcUdIQlNiN3pzdXRTR2ZESTRXX1hUOHMwSkt6b0VxTzJfTk1fcTlHR3dHek9ZYmQ3QWVwNFQ1QTM4elRPbnZ3aHhzWkdpcEw5bnRIMXNGdVk5LUlGVmVxcURYUTFXQQ?oc=5",
+   "date": "Fri, 01 Jan 2027 14:01:04 GMT",
+   "vu_le": "2027-01-01T17:00:35.216536+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Sagar Defence Engineering Ltd. Share Price Live Today - CNBC TV18",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHFaNXF2UVZGRzRyYllNVjhVOE5kT1FybTAtSDZEUl94N1ZDQnNxbUhta0J1bzQwUHZqSjctODFxSGhmbWJXVkhXSGdxVTZQZEJBaWdxOFdGZllwNGJHQkk0amlETWNhSy05UEEtbWdadHI5dURudFZMWDI0cTh0cUhYVkFSVk8waFRlMC1xazVpZw?oc=5",
+   "date": "Fri, 01 Jan 2027 10:29:00 GMT",
+   "vu_le": "2027-01-01T17:00:35.216536+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Howard C. Yang - Chairman, CEO and Chief Scientist, Montage Technology - yespress.io",
@@ -6393,69 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcExRTjJfSkJfRGM1dFhrRW9fVFVQVkVWb3lSQ3ZhQmVYbmpyX3V5cE5MM0R2dFA2QkpnT1lyR1M2VW1WckFBY2tTVjZCTG15eHhhNE1FdVh2NUJSQTdVekc0LVRVa2MwLXZYdXRCUUtoRnZZMHhyQ2hxd04yOUd3TV9UN3gyUFFaRmc5bHFCWTc2OHFtOGc?oc=5",
    "date": "Thu, 31 Dec 2026 21:50:15 GMT",
    "vu_le": "2027-01-01T04:00:35.040846+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "10 Sensex Stocks to Watch in 2027 After First Annual Loss in 11 Years: Reliance, HDFC Bank, TCS and More - International Business Times Australia",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCcl82dEN1N1VLaTFEY1B4c0xoRV9zUHdfYXZIeDEyRzVBaWIxanVJTnoxWVVSeDBZOHVLS0txR1B3aTRuVThnaVVwWjA5WFZtUXZ5RS0xeVA1bjFnbDJZSmU4alp5TkxyTmVwZ3l6azVtb1k?oc=5",
-   "date": "Fri, 01 Jan 2027 03:06:46 GMT",
-   "vu_le": "2027-01-01T04:00:35.040846+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Class Action Over Claude Desktop: 2 Plaintiffs - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTI4LUZQZ2N2ZTRqSkNUM0lUa3oxelNQd1Zadjh5cjV1b0hxQkRLWFdLYzF3Q3FyeDV3Vjk4VlhKNGU5b3U4Y2pxU1lFcC1pQkJfbDIzeHU1enBoQ3dwWFNZeVRGZVZESkpnMGw5eG5oeWpXSnNPcFEzbWhhZkdYcFNPTjl0ZGJ1YWZtM25QSkFHc3B1aEZxLXpOdE9nczU5UlE?oc=5",
-   "date": "Fri, 01 Jan 2027 03:34:01 GMT",
-   "vu_le": "2027-01-01T03:40:35.332640+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Pre-Market Update: GIFT Nifty Signals Weak Start; Brent Crude Surges 7.1% Above $90 - Dalal Street Investment Journal",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORllNcWs3aHFGVUVsOS1BWXhnRGhxSUQ4bnZiUWZoOXgwSmdEOVpVMkx2TWlwV0JmeGJHZkxBQy1EakZ1NVctNGt0TC1IU1dENENWVTRPUDJ2T0FHZ2toSXlVZTRSTWtQNVBOVkFDZmxZT3V4LXduWkF4c0JwY1J6Rk90VGd5N0laMXRpT1dGdkYyQnUzcWcyWGhpSnp1MUNkTWVDYm1YdXZCRGVVRkpIcWJ4eVFETHM1ZnppcENoYVlGT2hrNGc?oc=5",
-   "date": "Fri, 01 Jan 2027 02:34:16 GMT",
-   "vu_le": "2027-01-01T03:40:35.332640+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Is Bitcoin Too Cheap to Ignore at $49,300? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRjE2a01KUkZnMkw3ajRoaE9LNDhvQ3hhWmF5S2psN0c3dFcyVjdtY3d4QUIzSW94dm5TLVdncGlkYktmdlVENjJaWUNCMmdPVWNGY0Q4YTBaZFVXbldfaFdTVmRVT2hUN210bjR3RDJQak1ZdDRiMWYyM2xOd1VZTGJwbWptQ2JwWWVKTzln?oc=5",
-   "date": "Fri, 01 Jan 2027 03:33:00 GMT",
-   "vu_le": "2027-01-01T03:40:35.332640+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic va auditer ses pratiques en matière de données et ses relations avec ses fournisseurs après des inci - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNM1F2NGFHWG96NDNiZWc2aEtqUFhWcENrLV9tbmI1akpVbFR2d1prNU1ISVRBbXczTUZfSGxDcVNiZTFsRlJxZG9lU29KVmgyOENWaktjVjFGVG16cnRZVXRaUGVTNlA4X2trZV9xVjBmNGRTU25PNXpKYTlianZ0MHJWMllHczBnMXRsa01DWUJZTXZSekNCcVVlR0NuSDZmNFlzWEEyMHlaNHkybHJfSW5SREVfZWlHdXNtdjhwcUNBQTc3NlRVTkc1SG1icmdJejVGTllzZDh0bW40R2RoZ2d1U3lhVzIxSl92UEp0cDZiZmZrUmd4c3NqRVNSWWZVSjlSQy1Rbm1ULUNaWGFnMlFfYlI0MFQ2aE9lMVY4WHAzTUVZc3lYUk8zSjNWMDJjOFp3ZFVfZ1Q1VWVfUktnN0xHZFZ0R1NCZjk4YWc0b3LSAdYCQVVfeXFMTllvODNGV3BFYlljYWotUlJ5T0pXYmhoTE1tRlZOd2JKbHI5eW1MdzdDdzdqNHZzaUw1UGktQWM4V2lQempSVHVjb29KblE3Y1V3cUZJVjFsOEw0elAzY0Z6VXZtdkNRVVpZSE5uREhYc3RDQkhHLVVTXzc2NlpuejV3MS1URE1GNWxrUU9aQm1nMXJ5M1RKYXk3QVJzUnNkbHVkUWlWZFBPNElhWHZqOU8wSUVlYm82RXZHU3V0eXZkMGVGUDJZTWtpY3VUUVQ4N0I5Mnh2WlZTWlNXc2dfbDQ3UGZFNTR3dG1GSm9tUGVoWmJZWEppTWtWZUhlamFyWGNmSmVmUmVCUy1ZblFpSHJnY3p3VV9nTDVGdjRheE1ha2VkQWpiUHFhWWd6VmxjQkJsamQyT1ZpeldTU0hIeGE2MlVCdmZNR1N3Mkx5X1Z5Z2NoNkJn?oc=5",
-   "date": "Fri, 01 Jan 2027 03:12:25 GMT",
-   "vu_le": "2027-01-01T03:30:36.982354+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSFR3bkwxVzFoV29BdFFDeVZMYkdJcHdGWl9nUm04bVM2Q2ZaVHpXUExEeWtOWl9YR1J3QnQ1X21uT3J1VlJhWTNMbENwMnR0ejR1ZS1lOGFqdG1VWDRia3B1YlJVM0ZXM1dWYzViYlZ6a0F6eFN4MDdwRExtSGE5cUh6YVVXd21qUFZhWWRKajktS2s1LXhBTDhNQU1xdEJiRkxTUFNCTDlzaDlTX3NnZ2lQeC1xejh2YkdUTXF4UUdud1ZYQ1k5TGNRa3AxNXktRmZHczJNaElVYTR1NkszR1BMU1dKbC1NT2FkZkRrUkl4X3Qy?oc=5",
-   "date": "Thu, 31 Dec 2026 11:07:49 GMT",
-   "vu_le": "2027-01-01T03:30:36.982354+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORnNISzl2MlpsUVRZMi1NZ1FHR1ZNNUtXUVBYQzRqRlZaWF9yWWJiQnphOF93WXh2Y0JISDRHcXhxR3l5cFpkVFprdkxmOU9jSENBUTJ4ZkFKWUtVX1hORnUyTEotVUZIRmc5US1TaThwQVFMalpnSWt2QWU5VGg1ZWZ6ZVFnZzU1SWJha2YxWW9NQnFLS0VqbHkwZTFrUllZX21sbkk3TGdNV19SOGhMOEFzYjJwUGhGc3E1Ymw2Vl90Uk1zelZpT0RvaXloanBZQURQbzlfek5wbUlrWWlVQnFiNU02ZlQ1YUt2cjBYWHhIMzFKZEVqWHdTTmU4Um1YQmdWZkROdDg5VWdQUXfSAZMCQVVfeXFMT2NIZ3BDTTI0a0xaS2hlS05ocnNUdDlaRWZvTHNLdlhWWmVKX2tHdk5vdkd6VjQ0c0NFbXdTZEFGU0gycnNFLXp2cV9RYWNyV1lHS2pOb2VGcDloTFJ1aXdUUGhMUllQcWp2OWFoTXZ4ZlFJSl9oakNDdnNXUUpuU1doZFRZc2hmNVQwU3RLcG56Um9MOWpQa1hTbDhtcnBuVnZJdnRsSFBUeE1yNk1PaTB2X1RURE9EQmZEa2VWM1lFNHFYUHM1eFhJdlNNWXZTVG1lb1ZHSE5jOGRyVGc5RnU3eGZYdXZycWFXSW1TTFRlU2tCYjE2RHpPRVN2RUFlTnphTk1BNG43Mm5IaEt1c2FtUTA?oc=5",
-   "date": "Fri, 01 Jan 2027 02:53:28 GMT",
-   "vu_le": "2027-01-01T03:30:36.982354+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Top 15 Low-Price Stocks In India To Buy In December 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGN1MTZSOXVGTTdPYmlrSl8zMWdmNFV5RVhaVnNBQzdvM2o4MUs3WHhoZ0VzdEF1a2lUX0xYQmh0VnJTZ3RLNFplTXN1MzF0SnM0N3dNeGdsOUtYMVVsRnJwSTQ3dEhtem5wcTNMTm80QzM2b3hvck5BNUdiTFRLNld3?oc=5",
-   "date": "Thu, 31 Dec 2026 06:51:19 GMT",
-   "vu_le": "2027-01-01T03:30:36.982354+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORnNISzl2MlpsUVRZMi1NZ1FHR1ZNNUtXUVBYQzRqRlZaWF9yWWJiQnphOF93WXh2Y0JISDRHcXhxR3l5cFpkVFprdkxmOU9jSENBUTJ4ZkFKWUtVX1hORnUyTEotVUZIRmc5US1TaThwQVFMalpnSWt2QWU5VGg1ZWZ6ZVFnZzU1SWJha2YxWW9NQnFLS0VqbHkwZTFrUllZX21sbkk3TGdNV19SOGhMOEFzYjJwUGhGc3E1Ymw2Vl90Uk1zelZpT0RvaXloanBZQURQbzlfek5wbUlrWWlVQnFiNU02ZlQ1YUt2cjBYWHhIMzFKZEVqWHdTTmU4Um1YQmdWZkROdDg5VWdQUXc?oc=5",
-   "date": "Fri, 01 Jan 2027 02:53:28 GMT",
-   "vu_le": "2027-01-01T03:10:40.649964+00:00"
   }
  ],
  "erreurs": [],

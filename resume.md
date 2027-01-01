@@ -14,10 +14,11 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46575.07 EUR, jour -0.59 %, soit -0.2 sigmas (1 jour sur 1), mois -15.23 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46635.94 EUR, jour -0.46 %, soit -0.1 sigmas (1 jour sur 1), mois -15.11 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
+- Action Anthropic à 144,70 $ : fin du lock-up sur 303 millions d’actions mardi - FinanceFeeds (https://news.google.com/rss/articles/CBMifEFVX3lxTE1UOWJWUExOTHhlb1BPRG9rYnNvV3RKRjNPMnlxSnN6Q2dVbkFSc2tkWmUxQXZYQTZoZUFJb1RIajVkbTFobFNtb1RFU0J6RGlaelhMRWtWTVlVV2hrc1FhYkJSN0xKVDFBeU1Va0xfa25hYVNpXzZ5dHFKOUU?oc=5)
 - Anthropic Stock $144.70: 303M-Share Lock-Up Ends Tuesday - FinanceFeeds (https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTldsVWwyZ3B5NkRjMGk0UVRwOWdCem9kQXJVd1pSTV9mOHo1Y25WdkdmeUtTeUIySmlrbG1ELWJGT204SzhremI1SXF6NlU4ZkZMWHB0YUhfOUtYQW9oZ2ZXOUVma2ExZDBGODVuVzItSzJEWXVSQ2hhbG1LNUNHSGlaX0ZLV3ROMlNTUUZ4THByS1E1VF9SaUgwOFpJUGVicnYxRmFGdF9vZw?oc=5)
 
 PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; ce sont des mesures de risque, pas des conseils) :
@@ -296,7 +297,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.46 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.45 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -331,6 +332,15 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Action Anthropic à 144,70 $ : fin du lock-up sur 303 millions d’actions mardi - FinanceFeeds
+- [Bourse de Paris et Europe] 2026 : le petrole a repris le pouvoir et l'Europe a battu les USA ! - France Bourse
+- [Bourse de Paris et Europe] Les gagnants et les perdants du CAC 40 en 2026 - Bourse Direct
+- [Chine et Asie] The Watchdog Bares Its Teeth: China Securities Regulator Gets Tough on Market Miscreants - www.citynewsservice.cn
+- [Rachats et fusions] GoPro Postpones Stockholders' Meeting to February 18, 2027, Sets New Record Date and Will Supplement Proxy Statement - Yahoo Finance
+- [Rachats et fusions] PERI: Perion shareholders approve Affle merger at annual meeting - Quantisnow
+- [Résultats d'entreprises] Grab’s 18.3x Earnings Multiple Complicates the Case for a Bargain - JournalArta
+- [Pays émergents] Year Ender 2026 | When India Inc’s Profits Could Not Buy a Market Rally - Outlook Business
+- [Défense, énergie, matières premières] Sagar Defence Engineering Ltd. Share Price Live Today - CNBC TV18
 - [Chine et Asie] Howard C. Yang - Chairman, CEO and Chief Scientist, Montage Technology - yespress.io
 - [Intelligence artificielle] Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail
 - [Intelligence artificielle] AI chip boom drives South Korea exports to 53-year high - New Age BD
@@ -435,16 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year - Yahoo Finance
 - [Anthropic (FR)] Anthropic Is Up 74% Since Its IPO While Amazon Has Barely Moved. Is Amazon’s “15% of Anthropic” Being Ignored? - TIKR.com
 - [Marchés mondiaux] Wall Street Analysts Believe IRHYTHM HLDGS (IRTC) Could Rally 25.25%: Here's is How to Trade - Zacks Investment Research
-- [Intelligence artificielle] AI chip boom drives South Korea exports to 53-year high - Macau Business
-- [Rachats et fusions] Laiva Gold Inc. (Formerly Edgemont Gold Corp.) Announces Completion of Reverse Takeover Transaction - Howl.Link
-- [Défense, énergie, matières premières] Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035 - Yahoo Finance
-- [Anthropic (FR)] Anthropic va procéder à un audit de ses pratiques en matière de données et de ses relations avec ses fournisse - Boursorama
-- [Intelligence artificielle] Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year - Bloomberg.com
-- [Petites valeurs en croissance] Lam Research (LRCX) Dropped, So What Is Driving Attention Now? - Simply Wall St
-- [Crypto] When Will Bitcoin Recover? Two Reports Point to the Same Month - BeInCrypto
-- [Anthropic (FR)] Bourse américaine : bilan d'une année 2026 vertigineuse - Boursorama
-- [Banques centrales et taux] Inflation à 3,8 %, taux en hausse, Bitcoin à 48 500 $ : 2027 commence mal pour la crypto - Cointribune
-- [Défense, énergie, matières premières] Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035 - The Motley Fool
-- [Crypto] Crypto Crystal Ball 2027: Can Crypto Make a Comeback? - Decrypt
-- [Rachats et fusions] EigenQ & SVAQ Merger Makes Pubco A Public Company - Quantum Zeitgeist
-- [Bourse de Paris et Eu
+- [Intelligence artificielle] AI chip boom drives South Korea exports
