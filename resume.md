@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.1 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.9 sigmas (1 jour sur 86), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46814.27 EUR, jour -0.08 %, soit -0.0 sigmas (1 jour sur 1), mois -14.79 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46779.38 EUR, jour -0.15 %, soit -0.1 sigmas (1 jour sur 1), mois -14.85 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -334,6 +334,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Class Action Over Claude Desktop: 2 Plaintiffs - shattered.io
+- [Pays émergents] Pre-Market Update: GIFT Nifty Signals Weak Start; Brent Crude Surges 7.1% Above $90 - Dalal Street Investment Journal
+- [Crypto] Is Bitcoin Too Cheap to Ignore at $49,300? - The Motley Fool
 - [Anthropic (FR)] Anthropic va auditer ses pratiques en matière de données et ses relations avec ses fournisseurs après des inci - Boursorama
 - [Marchés mondiaux] CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA
 - [Pays émergents] Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct - Livemint
@@ -437,6 +440,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] ‘I Cut Them Off,’ Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here’s What It Means for a 62-Year-Old With $150,000 in Anthropic - The Globe and Mail
 - [Banques centrales et taux] Le pire ennemi de Trump n'est pas l'Iran ou Cuba, mais la Fed - Zonebourse Suisse
 - [Intelligence artificielle] Is Nvidia Stock a Buy Below $145? - The Globe and Mail
-- [Crypto] Bitcoin Fell Below $50,000. I Still Think It Will Top $100K by the End of 2027. - Yahoo Finance
-- [Intelligence artificielle] Watch AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera - Bloomberg
-- [Intelligence artificielle] Broadcom (AVGO) Customers Face Up To Two Year Wait
+- [Cryp

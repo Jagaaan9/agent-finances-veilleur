@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T03:30:36.982354+00:00",
+ "mis_a_jour": "2027-01-01T03:40:35.332640+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46814.27,
+   "prix": 46779.38,
    "devise": "EUR",
-   "jour_pct": -0.08,
-   "mois_pct": -14.79,
-   "volume": 11.87222418,
+   "jour_pct": -0.15,
+   "mois_pct": -14.85,
+   "volume": 12.27168833,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.03,
+   "sigma": -0.05,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3657,6 +3657,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Class Action Over Claude Desktop: 2 Plaintiffs - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdTI4LUZQZ2N2ZTRqSkNUM0lUa3oxelNQd1Zadjh5cjV1b0hxQkRLWFdLYzF3Q3FyeDV3Vjk4VlhKNGU5b3U4Y2pxU1lFcC1pQkJfbDIzeHU1enBoQ3dwWFNZeVRGZVZESkpnMGw5eG5oeWpXSnNPcFEzbWhhZkdYcFNPTjl0ZGJ1YWZtM25QSkFHc3B1aEZxLXpOdE9nczU5UlE?oc=5",
+   "date": "Fri, 01 Jan 2027 03:34:01 GMT",
+   "vu_le": "2027-01-01T03:40:35.332640+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Pre-Market Update: GIFT Nifty Signals Weak Start; Brent Crude Surges 7.1% Above $90 - Dalal Street Investment Journal",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORllNcWs3aHFGVUVsOS1BWXhnRGhxSUQ4bnZiUWZoOXgwSmdEOVpVMkx2TWlwV0JmeGJHZkxBQy1EakZ1NVctNGt0TC1IU1dENENWVTRPUDJ2T0FHZ2toSXlVZTRSTWtQNVBOVkFDZmxZT3V4LXduWkF4c0JwY1J6Rk90VGd5N0laMXRpT1dGdkYyQnUzcWcyWGhpSnp1MUNkTWVDYm1YdXZCRGVVRkpIcWJ4eVFETHM1ZnppcENoYVlGT2hrNGc?oc=5",
+   "date": "Fri, 01 Jan 2027 02:34:16 GMT",
+   "vu_le": "2027-01-01T03:40:35.332640+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Is Bitcoin Too Cheap to Ignore at $49,300? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRjE2a01KUkZnMkw3ajRoaE9LNDhvQ3hhWmF5S2psN0c3dFcyVjdtY3d4QUIzSW94dm5TLVdncGlkYktmdlVENjJaWUNCMmdPVWNGY0Q4YTBaZFVXbldfaFdTVmRVT2hUN210bjR3RDJQak1ZdDRiMWYyM2xOd1VZTGJwbWptQ2JwWWVKTzln?oc=5",
+   "date": "Fri, 01 Jan 2027 03:33:00 GMT",
+   "vu_le": "2027-01-01T03:40:35.332640+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic va auditer ses pratiques en matière de données et ses relations avec ses fournisseurs après des inci - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNM1F2NGFHWG96NDNiZWc2aEtqUFhWcENrLV9tbmI1akpVbFR2d1prNU1ISVRBbXczTUZfSGxDcVNiZTFsRlJxZG9lU29KVmgyOENWaktjVjFGVG16cnRZVXRaUGVTNlA4X2trZV9xVjBmNGRTU25PNXpKYTlianZ0MHJWMllHczBnMXRsa01DWUJZTXZSekNCcVVlR0NuSDZmNFlzWEEyMHlaNHkybHJfSW5SREVfZWlHdXNtdjhwcUNBQTc3NlRVTkc1SG1icmdJejVGTllzZDh0bW40R2RoZ2d1U3lhVzIxSl92UEp0cDZiZmZrUmd4c3NqRVNSWWZVSjlSQy1Rbm1ULUNaWGFnMlFfYlI0MFQ2aE9lMVY4WHAzTUVZc3lYUk8zSjNWMDJjOFp3ZFVfZ1Q1VWVfUktnN0xHZFZ0R1NCZjk4YWc0b3LSAdYCQVVfeXFMTllvODNGV3BFYlljYWotUlJ5T0pXYmhoTE1tRlZOd2JKbHI5eW1MdzdDdzdqNHZzaUw1UGktQWM4V2lQempSVHVjb29KblE3Y1V3cUZJVjFsOEw0elAzY0Z6VXZtdkNRVVpZSE5uREhYc3RDQkhHLVVTXzc2NlpuejV3MS1URE1GNWxrUU9aQm1nMXJ5M1RKYXk3QVJzUnNkbHVkUWlWZFBPNElhWHZqOU8wSUVlYm82RXZHU3V0eXZkMGVGUDJZTWtpY3VUUVQ4N0I5Mnh2WlZTWlNXc2dfbDQ3UGZFNTR3dG1GSm9tUGVoWmJZWEppTWtWZUhlamFyWGNmSmVmUmVCUy1ZblFpSHJnY3p3VV9nTDVGdjRheE1ha2VkQWpiUHFhWWd6VmxjQkJsamQyT1ZpeldTU0hIeGE2MlVCdmZNR1N3Mkx5X1Z5Z2NoNkJn?oc=5",
@@ -6438,27 +6459,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ2toem0wZGtsVk4tTjZSOUhWcUNHQUFHQTVOMU5uMDAtdzYzRW1CUGxDb2VYbUhjenBycWdhT2hrNjMyWUZZME82ZUdLMGJBd21qcm9yWEc1RHh4bFRHbWx0bUhkVURrUnNIbU5IMTJoYklWTVQ3d3lKb2Vpd3daLTRhQVZOM3Y5VEJDM0MtMEVYeU9zal9IazZrdmE5MFQwNzdxTGY3Q21TanNoYy1pUlJvNUd1ZHQyQThLWWk4M0l0czRvUGIza1N5SGRPTFRPaV9reHNUTTFiaEZr?oc=5",
    "date": "Thu, 31 Dec 2026 11:03:26 GMT",
    "vu_le": "2026-12-31T11:20:41.125991+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Coupang (CPNG) Stock May Be 41% Below Fair Value Following 3G Capital Interest - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU2dEbGFyZnhHOVJiNTBMWU1fRTZGMm5OTFdOSzFnZjFHVXNDTzdLbnczcldJQ2dmR0ZLMWxfd1M5bmFYS3NJOHlrZHZCR3h4R1VUTHFvVl9uNGJraHZBTFhTbXgxbi0wTl80czNYa3BoVkVCa1VudUxXcHZXeTg4TTN3LVRRb0RfSlNuLXRjV3F6Z2czdUtrZUpKa1c2OXg0NTVUNDkzQWExSkU4bGk4QTRqdXVyR2Q2Y0tZaDZMd9IBxAFBVV95cUxPckJQMXpXQjNMQXlMQ091Nm4wR0Y0TXRfd1lnTlZZcDN2MHdERDMyMlQtNHRyRXlNQjZhRTl5WXVwNnF5eF9iN2o1Z1hqSUJhQ3hWLWM4aXlxUkliYlg1TFF2dzNkMzNVMklpQnhuV3lOUk4xUDBnSUhUbzJBc0NEallWQVNON0MwQ05wMWlwV2xyRmUyaUFUN1RCeDIxUl9md2NkME9CZi04eGR5QUZwemFQTmgyZnVvX1E3N3kzZmZZalVu?oc=5",
-   "date": "Thu, 31 Dec 2026 11:07:54 GMT",
-   "vu_le": "2026-12-31T11:20:41.125991+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock After the Grok Report: Can ANT Clear $156.91? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPbkpuWnM2NlpsZ2dkTTEzM0p0N21ZcDBBOEN2bC1Oc0hCeUZ5cUZyazRiOEZQSjNQMERDVy1LaEZJd2diMm5rUTFhVGlLbnB5by1vX0U3ZHgwTXRBSjZqMDlhRy1JVk1SR0NNekxfWG42Z0FEeHJaR3FIcm5wYjY4blIyY1JZR3NCemdlT1QwSjJhSTdkZjVWb0NOZzdELVVtTDFOc0syYjAtNUtLdXc5MzJfVW1ISVUxc0F0QmhTWDV1dEYyN0lTeUNnNXExenl4WDZHUWhOSER6WXItYWIxSnpneTNaRnpTbEo1N2dQYV9Ed28tbkJWaGRJbXRBUFo5bEE0Q0UxVi12ckw1N1Vuc1JDVEhreXVGMnc?oc=5",
-   "date": "Thu, 31 Dec 2026 11:01:56 GMT",
-   "vu_le": "2026-12-31T11:10:52.819952+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcm15WE5ZbGZfQlg2Y2pnQ0dYcDk4LVFBckxHb2xIMlZQVGpaY1ZZTWJHYUxrN2s0RmsyNTRqWld3UlZCUmtSNTdlR3g2V1lyWkxPSE8tTnl0cS04MWpsdkZOVHlYeE5acUNmRmdRVjdCUWdwRlVhMUNQNXp0N25XUkJzSVU3Y3czNjA4WDdxOE1QQ01CVjg2OFlWNmxwdjVLZ2N2NWF0dmlCTHZGRWRiUzczM3RfNHd3MmROaUJ4dXZ4SV91bjJSMF9XOEhQcmhE?oc=5",
-   "date": "Thu, 31 Dec 2026 10:27:13 GMT",
-   "vu_le": "2026-12-31T11:10:52.819952+00:00"
   }
  ],
  "erreurs": [],
