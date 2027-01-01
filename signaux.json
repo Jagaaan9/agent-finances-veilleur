@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T16:30:35.950734+00:00",
+ "mis_a_jour": "2027-01-01T16:40:35.733038+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46650.78,
+   "prix": 46561.67,
    "devise": "EUR",
-   "jour_pct": -0.43,
-   "mois_pct": -15.09,
-   "volume": 66.9493151,
-   "volume_relatif": 0.38,
+   "jour_pct": -0.62,
+   "mois_pct": -15.25,
+   "volume": 68.51693984,
+   "volume_relatif": 0.39,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.14,
+   "sigma": -0.2,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "99 000 $ en 2027 ? CryptoQuant a fait les calculs — et l'alerte n'est pas celle qu’on croit - Cointribune",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRmJraEljTVByTVo0WHdTNUVQNk1pVUozTFlvUm5jc2ZMajlPNnpSZWhIQU5ia0Y3Rm1HX0xPQUpFUHRURkFpdjcxY0h5SDRmQ3FZNGVROTJOLXNhSjljSmV4cVAyUGZWTzNPYjRNb0tPSEJCMWxRU3luaTVXdzd0V1VFQzRpcWlhTzJNakN3bFhCR3NqR3ZWcUZNajRqYV9qdDVQQUxoZjlRN0VQSEJ2R1NoNDVMUks2RFhNbHFR?oc=5",
+   "date": "Fri, 01 Jan 2027 15:02:39 GMT",
+   "vu_le": "2027-01-01T16:40:35.733038+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Roundup: China EV deliveries in December 2026 - CnEVPost",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yVm1fRXBnVVR0ckVILXdmUHNMVDFiVkVyN2hqMWtsUHR1Nl9RNEx6b3ZFWW10dEVPTFViaThOMjR5VHYyNFA4Vl95S2dnNlVuVG9sSFgzZlVqanp0WF9NSTV5ZjdNWTNMMHRvTzhybEhqcUwzTHk0Rg?oc=5",
+   "date": "Fri, 01 Jan 2027 07:16:00 GMT",
+   "vu_le": "2027-01-01T16:40:35.733038+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong’s 30 years of achievements since handover a source of pride, says Hong Kong and Macau Affairs Office - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORkdPbGVucDFJcG5sSE0tNWlHZ3I2NkQwai1nMG5kZW12WkY5TDB4NVFmTFFKM3NWRW5qMzVHMHpaTmVzc2NsaXZ4NjJ0cVFvSVJ5LTBRZU5KTk5CcUpsSk94dEhrR25qZW9vOW9KU015em5OMnRXWkRNOWtsUkVJZDM3VjRPaU5DdEJFVGpKWGdJWFF0X3NDRVdBYl8xRE9r?oc=5",
+   "date": "Fri, 01 Jan 2027 02:55:47 GMT",
+   "vu_le": "2027-01-01T16:40:35.733038+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "MD Global Partners - Boutique investment banking - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBVSk9LV1R2SVkwaHQybFFtaHRRTTFBNUJGN2I5d3dZaVRENFBNVUk2TmpuNTN6MUJBZU5KbEhhd3R1bDA?oc=5",
+   "date": "Fri, 01 Jan 2027 04:53:17 GMT",
+   "vu_le": "2027-01-01T16:40:35.733038+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Sensex and Nifty record first annual losses in 11 years - Goa Chronicle",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZVE5aHNsVXVWRGE2bHBDdDJBcmRyNzlCWDRPWGctSjIxb2JVN25LZEJ3S1gwVmNzY1NqQXNwZmZjMkRhenNaaFNSZlY0bVBiektsSkszTG00NDBza1FHRi1OYl85QTM1ZWg0Q1lERVdld0dnakZkSGk0aGZid3hmdWxQdVZLWnNV?oc=5",
+   "date": "Fri, 01 Jan 2027 16:31:19 GMT",
+   "vu_le": "2027-01-01T16:40:35.733038+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Analysts Believe IRHYTHM HLDGS (IRTC) Could Rally 25.25%: Here's is How to Trade - Nasdaq",
@@ -6421,41 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNakxseUtRYktHdzVQZTRCME9ERXh3cmtOM3YzOUxnWjlGMXVsNlFhZVlEZjA1enJIVmZrWmNJbGl4RzJWYm1FSm5lUk50Yi1xM0s1TDNHZ1VnbTdUN19EMkNvRG1tb21kTk91NXRBQ0FVMW13ckFEWlh3QlVOb0FFRGs5NUlMemlYd3RENzUzeG1SWnRqSjJqd2FQcVZHMlhsU2M3Qk05aE5SQVNzcmRkZGhfcnc4b3BsOFE?oc=5",
    "date": "Fri, 01 Jan 2027 02:54:09 GMT",
    "vu_le": "2027-01-01T03:00:35.213740+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Top 30 Stocks For New Investors In India December 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXc3YnppbkVRc1M2ZmotTUFZcFQtNzg5WGt5aW1NYW1MSURkaXVRRlZCbWZMUnJpX2FCLWlWOXBTV09CRngtVHRHcGR3LW5HNHg2SWV5d1pZenFlQmZkdmxhVTE3eWJIcllWaUNUVWVhaEtodllzMV9wczhTODRkRS1LaDdKaWo0aFJReklvX0RZaUE?oc=5",
-   "date": "Thu, 31 Dec 2026 06:51:25 GMT",
-   "vu_le": "2027-01-01T03:00:35.213740+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic va auditer ses pratiques en matière de données et ses liens avec ses fournisseurs après des incidents de confidentialité - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcEhuUklrbDBQX18yR0ZOYmx6VVRyQ0hCUXB5a0p1bThNbnBFRXEwdkpUMWh2UVdkY1RreTNXbUZBVDNvZ1l1SzI3MUQ4M09hTDZGZkNDV0RCZFB2c2JsbS1lVWtuZ19aOWM5NHFSbG95TDBobzIzb2N6TUtaS0ZmLXdQUUd4SDZwREZRbWRoMnB2ZGdVdEV1dERyX0FBNnZPM09aS0RoT3VEN1l6Zm5yU0ZhNDVUVU14UlZTX3FuV1pZT1ROWGdPWTktTWFTamZ4ZlRaSW5EdjRDUEpIYlRuNmEtN1NKcEI4UjZZbDdtTGFSWjQ?oc=5",
-   "date": "Fri, 01 Jan 2027 02:45:17 GMT",
-   "vu_le": "2027-01-01T02:50:35.967663+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine l'année 2026 en modeste hausse et à la traine à l'échelle mondiale - lecourrier.vn",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSWRMeGF6TFdiOG82aDlrUW91b1R1bFlaSzhTR3ZPZVdqN2hnMUZXSGVVYjRvYzk4QW5vRXFXaUFWbDNpSUxwdUVKYWJKNXp4aEdMNVphcEdXY19VVEl2d1ZyeHl2UTZpZTYtY1RQUE5OOENhbmk0dlRfYnhQZmRJNXFRVk05bDIxWFBHZk9rcDdzYk9KNjloeExkdXJCM0lTb3FRaEMzbTBLOTNsNnBkMFZGNXhYNGRPRjhSMm1sU1ZyNjlf?oc=5",
-   "date": "Fri, 01 Jan 2027 02:41:00 GMT",
-   "vu_le": "2027-01-01T02:50:35.967663+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses? - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUXJCNnlUM2FTNEtrTFExNjJiV1FDV016eFpOOGZ5b19aNnFiTDZiejR4X0NNazdQdVdZQjRZdFdZazdNVUJuTGtwVWVRMXN6NnNQNzI3RFNsYmVjRWFhYUlCM3NIaEVLQURKNkJXTUxuMHVZeEtiM1VnUzMydDh2TGFkRWNuMWJCRzlBcDc1YVkzUkhuQ01NbUhwSlY1S3EtYm1fajUtZzBIUlo0SW9ZZDdQVFdwWG40OWxxT3Y0bzA4T2t2WF9LM1JCakxlTnU2aXFkOTg1RnRTMjZ5cy1kNWo0d0JYY1dqVVdtTTBRVHFQOE1zS1NlVU9vdFFoYlhrckHSAYcCQVVfeXFMTzYzV2xxSFUyMG9xQ1U4T05DVnpXeXFaVkg0NkJ2VEU0ZjlFZGdhc1JZcldZS0hkQ1RoSXIzVkNCXzdIQWFEVTV0NVF6dXBKY0MtX0I2STlMak44ZG9qQVgyZGxQWWJxa0stZ2plNnkyX3lRalRNSHRWb05CdDNFdnNjWlVqVTQ3TVdpWWJJTWJrTWFTd0JvUUNSUWtsT0hIU1lQdUNGRkxCbDY4Z0hiMkhOV1VwNFRkdy1ncVd3eHVHbEgwQWhxTUl1dnFhby1rTnFpMlNEVnh5Mkw1R0pRMjJUQTZIb2laNHZqLTM0UlVuVE1MOVBUeWpxRDV0eDlQbk5ESXhubms?oc=5",
-   "date": "Fri, 01 Jan 2027 02:37:11 GMT",
-   "vu_le": "2027-01-01T02:50:35.967663+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Affle 3i Limited Says Perion Merger Approved for Early 2027 Close - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQU5nck9yNHotQnlTZnpMWkxwMVYzNUtiVE1WRGh2UTRMQ3Jhcl83OV85d2h4TzF4ODZEZTVYSnFaWUVuNmU1U1VFOW1sRnJ2cUlERl9XMzBON1dNbkF1OHJqQkxyd1pHaHF1RkhLdGJhbFBkNHdEUHV0dlFJYU9QQmlveGNWcDVXYXc?oc=5",
-   "date": "Fri, 01 Jan 2027 02:39:14 GMT",
-   "vu_le": "2027-01-01T02:50:35.967663+00:00"
   }
  ],
  "erreurs": [],
