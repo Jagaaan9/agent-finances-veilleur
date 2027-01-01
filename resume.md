@@ -10,11 +10,11 @@ POSITIONS ET INDICES :
 - Japan 225 Index (TVC:NI225) : 61060.24 JPY, jour 0.5 %, soit +0.4 sigmas (1 jour sur 2), mois 2.99 %
 - Hang Seng Index (TVC:HSI) : 22773.48 HKD, jour 0.22 %, soit +0.2 sigmas (1 jour sur 1), mois 0.59 %
 - SSE Composite Index (SSE:000001) : 3610.9718 , jour 0.76 %, soit +1.0 sigmas (1 jour sur 4), mois -0.91 %
-- VOLATILITY S&P 500 (TVC:VIX) : 17.68 USD, jour 5.18 %, soit +0.6 sigmas (1 jour sur 2), mois -17.27 %
+- VOLATILITY S&P 500 (TVC:VIX) : 17.68 USD, jour 5.18 %, soit +0.5 sigmas (1 jour sur 2), mois -17.27 %
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45474.38 EUR, jour -2.94 %, soit -1.0 sigmas (1 jour sur 4), mois -17.23 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45373.93 EUR, jour -3.15 %, soit -1.1 sigmas (1 jour sur 4), mois -17.41 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -23,7 +23,7 @@ POSITIONS ET INDICES :
 
 PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; ce sont des mesures de risque, pas des conseils) :
 (fourchettes à 80 % depuis la dernière clôture ; P = probabilité à 5 jours ; « commun » = trop peu d'historique, modèle appris sur les autres marchés)
-- NASDAQ:ANT : sigma 4.47 %/j, vol an 71.0 %, commun 28 j ; 144.7 le 12-31 -> 1 j [137.31 ; 152.49], 5 j [127.94 ; 163.65] ; P -5%:28.5% +5%:29.4% -10%:13.2% +10%:15.4%
+- NASDAQ:ANT : sigma 4.47 %/j, vol an 71.0 %, commun 28 j ; 144.7 le 12-31 -> 1 j [137.31 ; 152.49], 5 j [127.94 ; 163.66] ; P -5%:28.5% +5%:29.4% -10%:13.2% +10%:15.4%
 - EURONEXT:IWDA : sigma 0.57 %/j, vol an 9.0 %, normal x0.96 ; 131.85 le 12-31 -> 1 j [130.96 ; 132.75], 5 j [129.56 ; 134.18] ; P -5%:0.2% +5%:0.3% -10%:0.0% +10%:0.0%
 - SP:SPX : sigma 0.97 %/j, vol an 15.4 %, agité x1.42 ; 7265.6 le 12-31 -> 1 j [7181.6 ; 7350.6], 5 j [7079.4 ; 7456.7] ; P -5%:1.3% +5%:1.6% -10%:0.0% +10%:0.1%
 - NASDAQ:IXIC : sigma 1.18 %/j, vol an 18.8 %, normal x1.15 ; 24493 le 12-31 -> 1 j [24146 ; 24846], 5 j [23695 ; 25318] ; P -5%:3.1% +5%:3.7% -10%:0.1% +10%:0.2%
@@ -32,7 +32,7 @@ PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatil
 - TVC:NI225 : sigma 1.26 %/j, vol an 20.0 %, normal x0.98 ; 61060 le 12-30 -> 1 j [60142 ; 61993], 5 j [58890 ; 63311] ; P -5%:4.2% +5%:4.9% -10%:0.2% +10%:0.3%
 - TVC:HSI : sigma 1.05 %/j, vol an 16.7 %, normal x1.06 ; 22773 le 12-31 -> 1 j [22504 ; 23047], 5 j [22160 ; 23404] ; P -5%:2.0% +5%:2.4% -10%:0.1% +10%:0.2%
 - SSE:000001 : sigma 0.74 %/j, vol an 11.7 %, normal x0.96 ; 3611 le 12-31 -> 1 j [3581.1 ; 3641.1], 5 j [3546.9 ; 3676.2] ; P -5%:0.5% +5%:0.6% -10%:0.0% +10%:0.0%
-- TVC:VIX : sigma 9.05 %/j, vol an 143.6 %, agité x1.41 ; 16.82 le 12-30 -> 1 j [15.148 ; 18.676], 5 j [13.672 ; 20.692] ; P -5%:36.6% +5%:37.2% -10%:24.4% +10%:26.5%
+- TVC:VIX : sigma 9.49 %/j, vol an 150.7 %, agité x1.48 ; 17.69 le 12-31 -> 1 j [15.85 ; 19.744], 5 j [14.287 ; 21.904] ; P -5%:37.0% +5%:37.6% -10%:25.1% +10%:27.1%
 - TVC:GOLD : sigma 1.43 %/j, vol an 27.3 %, normal x0.91 ; 3596.7 le 12-31 -> 1 j [3533.9 ; 3660.6], 5 j [3450.8 ; 3748.8] ; P -5%:6.0% +5%:6.8% -10%:0.3% +10%:0.5%
 - TVC:UKOIL : sigma 2.5 %/j, vol an 47.8 %, normal x0.92 ; 90.33 le 12-31 -> 1 j [87.674 ; 93.067], 5 j [83.725 ; 97.457] ; P -5%:18.5% +5%:19.6% -10%:4.5% +10%:6.0%
 - FX:EURUSD : sigma 0.37 %/j, vol an 7.1 %, normal x0.88 ; 1.0597 le 12-31 -> 1 j [1.0548 ; 1.0647], 5 j [1.0478 ; 1.0717] ; P -5%:0.0% +5%:0.0% -10%:0.0% +10%:0.0%
@@ -196,8 +196,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale

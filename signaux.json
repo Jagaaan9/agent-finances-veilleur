@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T22:20:36.058176+00:00",
+ "mis_a_jour": "2027-01-01T22:30:38.048522+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -160,7 +160,7 @@
    "per": null,
    "bourse": "TVC",
    "secteur": null,
-   "sigma": 0.56,
+   "sigma": 0.53,
    "rarete_1_jour_sur": 2
   },
   {
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45474.38,
+   "prix": 45373.93,
    "devise": "EUR",
-   "jour_pct": -2.94,
-   "mois_pct": -17.23,
-   "volume": 125.52002458,
-   "volume_relatif": 0.71,
+   "jour_pct": -3.15,
+   "mois_pct": -17.41,
+   "volume": 129.63954661,
+   "volume_relatif": 0.74,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.98,
+   "sigma": -1.05,
    "rarete_1_jour_sur": 4
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -6471,12 +6471,12 @@
    "sigma_jour_pct": 4.47,
    "vol_annuelle_pct": 71.0,
    "fourchette80_1j": [
-    137.3095,
-    152.4883
+    137.3081,
+    152.4898
    ],
    "fourchette80_5j": [
-    127.9439,
-    163.6506
+    127.9397,
+    163.656
    ],
    "proba_baisse_5pct_5j": 28.5,
    "proba_hausse_5pct_5j": 29.4,
@@ -6677,27 +6677,27 @@
   },
   "TVC:VIX": {
    "nom": "VIX (peur des marchés)",
-   "base": 16.81999969482422,
-   "base_date": "2026-12-30",
+   "base": 17.690000534057617,
+   "base_date": "2026-12-31",
    "modele": "propre",
-   "jours_historique": 502,
+   "jours_historique": 503,
    "degres_liberte": 5.4,
-   "sigma_jour_pct": 9.05,
-   "vol_annuelle_pct": 143.6,
+   "sigma_jour_pct": 9.49,
+   "vol_annuelle_pct": 150.7,
    "fourchette80_1j": [
-    15.1484,
-    18.676
+    15.8496,
+    19.744
    ],
    "fourchette80_5j": [
-    13.6724,
-    20.6922
+    14.2865,
+    21.9043
    ],
-   "proba_baisse_5pct_5j": 36.6,
-   "proba_hausse_5pct_5j": 37.2,
-   "proba_baisse_10pct_5j": 24.4,
-   "proba_hausse_10pct_5j": 26.5,
+   "proba_baisse_5pct_5j": 37.0,
+   "proba_hausse_5pct_5j": 37.6,
+   "proba_baisse_10pct_5j": 25.1,
+   "proba_hausse_10pct_5j": 27.1,
    "regime": "agité",
-   "vol_vs_mediane_an": 1.41
+   "vol_vs_mediane_an": 1.48
   },
   "TVC:GOLD": {
    "nom": "Or",
