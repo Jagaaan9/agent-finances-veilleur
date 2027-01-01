@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T00:00:36.353295+00:00",
+ "mis_a_jour": "2027-01-01T00:10:39.193803+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -8,7 +8,7 @@
    "devise": "USD",
    "jour_pct": -5.65,
    "mois_pct": 37.95,
-   "volume": 107713229,
+   "volume": 107736952,
    "volume_relatif": 0.59,
    "capitalisation": 2050041861816,
    "per": null,
@@ -58,7 +58,7 @@
    "devise": "",
    "jour_pct": -0.96,
    "mois_pct": -0.3,
-   "volume": 5948849170,
+   "volume": 5956753692,
    "volume_relatif": 0.76,
    "capitalisation": null,
    "per": null,
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46852.76,
+   "prix": 46889.05,
    "devise": "EUR",
-   "jour_pct": 0.0,
-   "mois_pct": -14.72,
-   "volume": 0.04047262,
+   "jour_pct": 0.08,
+   "mois_pct": -14.65,
+   "volume": 0.46645381,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.0,
+   "sigma": 0.03,
    "rarete_1_jour_sur": 1
   },
   {
@@ -267,7 +267,7 @@
     "devise": "USD",
     "jour_pct": 36.36,
     "mois_pct": 19.21,
-    "volume": 733511,
+    "volume": 733523,
     "volume_relatif": 10.5,
     "capitalisation": 264762974,
     "per": null,
@@ -295,7 +295,7 @@
     "devise": "USD",
     "jour_pct": 24.18,
     "mois_pct": 13.41,
-    "volume": 23434443,
+    "volume": 23434723,
     "volume_relatif": 8.89,
     "capitalisation": 2123987520.8172,
     "per": 49.3,
@@ -337,12 +337,26 @@
     "devise": "USD",
     "jour_pct": 16.67,
     "mois_pct": 0.82,
-    "volume": 8054195,
+    "volume": 8060060,
     "volume_relatif": 2.83,
     "capitalisation": 842828896,
     "per": null,
     "bourse": "AMEX",
     "secteur": "Non-Energy Minerals"
+   },
+   {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9398038288.844389,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
    },
    {
     "symbole": "NASDAQ:ELRY",
@@ -351,7 +365,7 @@
     "devise": "USD",
     "jour_pct": 14.5,
     "mois_pct": -64.58,
-    "volume": 157947,
+    "volume": 158231,
     "volume_relatif": 1.37,
     "capitalisation": 256235997,
     "per": 47.6,
@@ -365,25 +379,11 @@
     "devise": "USD",
     "jour_pct": 13.39,
     "mois_pct": -5.88,
-    "volume": 3640754,
+    "volume": 3640772,
     "volume_relatif": 1.62,
     "capitalisation": 228644618.44349998,
     "per": null,
     "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
-   },
-   {
-    "symbole": "NYSE:HBM",
-    "nom": "Hudbay Minerals Inc",
-    "prix": 20.44,
-    "devise": "USD",
-    "jour_pct": 13.05,
-    "mois_pct": 5.36,
-    "volume": 11405235,
-    "volume_relatif": 3.42,
-    "capitalisation": 8017704692.3379,
-    "per": 14.2,
-    "bourse": "NYSE",
     "secteur": "Non-Energy Minerals"
    }
   ],
@@ -423,7 +423,7 @@
     "devise": "USD",
     "jour_pct": -14.56,
     "mois_pct": -12.46,
-    "volume": 237096,
+    "volume": 237205,
     "volume_relatif": 1.94,
     "capitalisation": 1169723549,
     "per": 34.0,
@@ -465,7 +465,7 @@
     "devise": "USD",
     "jour_pct": -13.13,
     "mois_pct": -23.82,
-    "volume": 36871594,
+    "volume": 36873179,
     "volume_relatif": 2.17,
     "capitalisation": 1264128618,
     "per": null,
@@ -530,6 +530,20 @@
    }
   ],
   "États-Unis : volumes anormaux": [
+   {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9398038288.844389,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
    {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 461474642.90304,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3094,8 +3094,8 @@
     "devise": "USD",
     "jour_pct": 3.5,
     "mois_pct": 261.11,
-    "volume": 2913180,
-    "volume_relatif": 3.38,
+    "volume": 2914315,
+    "volume_relatif": 3.39,
     "capitalisation": 467457869,
     "per": 115.0,
     "bourse": "NASDAQ",
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7701096,
+    "volume": 7701845,
     "volume_relatif": 1.87,
     "capitalisation": 34440633083,
     "per": null,
@@ -3150,7 +3150,7 @@
     "devise": "USD",
     "jour_pct": 5.04,
     "mois_pct": 68.92,
-    "volume": 6185422,
+    "volume": 6191093,
     "volume_relatif": 0.68,
     "capitalisation": 3219795374,
     "per": null,
@@ -3192,7 +3192,7 @@
     "devise": "USD",
     "jour_pct": -2.58,
     "mois_pct": 60.74,
-    "volume": 8897105,
+    "volume": 8897414,
     "volume_relatif": 0.79,
     "capitalisation": 18696050793,
     "per": null,
@@ -3206,7 +3206,7 @@
     "devise": "USD",
     "jour_pct": -0.48,
     "mois_pct": 59.79,
-    "volume": 1699106,
+    "volume": 1699107,
     "volume_relatif": 0.99,
     "capitalisation": 908237774,
     "per": null,
@@ -3378,8 +3378,8 @@
     "devise": "USD",
     "jour_pct": -0.26,
     "mois_pct": -4.83,
-    "volume": 15011013,
-    "volume_relatif": 0.75,
+    "volume": 15016001,
+    "volume_relatif": 0.76,
     "capitalisation": 3427268329224,
     "per": 14.5,
     "bourse": "NASDAQ",
@@ -3392,7 +3392,7 @@
     "devise": "USD",
     "jour_pct": -0.28,
     "mois_pct": -4.75,
-    "volume": 20834707,
+    "volume": 20836315,
     "volume_relatif": 0.73,
     "capitalisation": 3427268329224,
     "per": 14.7,
@@ -3434,7 +3434,7 @@
     "devise": "USD",
     "jour_pct": -1.33,
     "mois_pct": -14.13,
-    "volume": 140878904,
+    "volume": 140936912,
     "volume_relatif": 0.62,
     "capitalisation": 3280079956055,
     "per": 14.5,
@@ -3462,7 +3462,7 @@
     "devise": "USD",
     "jour_pct": -0.95,
     "mois_pct": -6.05,
-    "volume": 5365907,
+    "volume": 5365931,
     "volume_relatif": 0.67,
     "capitalisation": 818512000053,
     "per": 12.8,
@@ -3476,7 +3476,7 @@
     "devise": "USD",
     "jour_pct": -2.61,
     "mois_pct": -3.89,
-    "volume": 26693178,
+    "volume": 26699998,
     "volume_relatif": 0.78,
     "capitalisation": 789446006663,
     "per": 6.1,
@@ -3490,7 +3490,7 @@
     "devise": "USD",
     "jour_pct": -0.72,
     "mois_pct": -13.16,
-    "volume": 13939851,
+    "volume": 13944051,
     "volume_relatif": 0.93,
     "capitalisation": 589704517746.0939,
     "per": 6.4,
@@ -3656,6 +3656,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Indian stock market ends decade-long winning streak in 2026: Why Nifty 50, Sensex failed to extend rally into 11th year - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdjU3dXMwYkRwamtyQ0JRY0FHOEZZZHhWT2c3NGVmdTdIN3FycEp3SlYtLTh4U1dvY1drbU4yaXk2YTduZS0tUGFwZ0lpTXVBeDloejJFem5reUpxUmVBV2F1ZjJsOGJZaUh3ZlBOT1VFQ09RbFc4emhBbjBHQkVTVnZHelNqTF96d3BTazFqNUxvZDgzTXg3WEI5bnZfUk8xS1d2ZkFZcklkazIyeGlnMGViNEY2Snd0S0s2Y2VyUS05dDU0RWNaTjRrZVZuN3ZyRTlLVEdlb1N2VmlyYWxJLWxNelV0VXFKSXpVVzhKQzhHQVhNSmhDMVNMNXNBM2pfTGM0T0xodnZuUDJKRHVBLVFtelkzZ9IBmwJBVV95cUxNSlJXTGd6WVVJNHFBTUdjMXN6czlYbDBYTlZ1czN4eVY2enA0eWlBaGczbWttekNHZlRpZU12TmtwMUFSRVR1a19Ea1ZaSnJyN2FiOGlueXZUNm1jTHZZcDZDWkZEcC1vcl9JbEJoLXdCWng3WHg0cTlrYVBDOS1tOVJJb3dMdnlTWDRPcGlfUF9tS2NOTUZxY3d5NWs5bE1VZEx2eThEMXJNSkFyY19PaDM3Yjg4dGlJTjBQYXdsT2lPSUgzMHVxTUZSUnFmZjhTLUpZZFA1YllYZjk5N2xRNzVlS3ZiYVVEaERBOExBN0VyQnFlWkNBT2NZX1VyQjFlcGMwTDlZSzNWLW5JejdpSFBwTWRBalc3alpj?oc=5",
+   "date": "Thu, 31 Dec 2026 11:52:23 GMT",
+   "vu_le": "2027-01-01T00:10:39.193803+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "A tech giant's AI chip boom just unlocked 100% salary bonuses - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRldNQWp1ZTBqOEh0UUxtSHNGbjFLR010TWxrZ1RBaUdjdmlFZUZ2OVpEUjBLZ1NGYWRBT2F3LVNEWXVsVFFkbVdXQmRPRUpvOV8wN3hrS0hZN2o1WGxqT1BZa2wyNnZwUEMxRG8wRW9QSlR4S2tpVTJBNk10UVdPYXlNeHNabnhoMVR5eGY1TE4ydw?oc=5",
+   "date": "Thu, 31 Dec 2026 19:20:00 GMT",
+   "vu_le": "2027-01-01T00:10:39.193803+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Pentagon AI Office Reportedly Awarded Elon Musk's SpaceX a No-Bid Deal Worth Up to $2.84B Through 2031 - inkl",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN2pjTmZlSW0tYWNPUzhIeVhDdzhkeGRPYU5kX19nTWo1dUxlQmNMN1E0UjVOWTM5d1dwUS1JRl9TQW4zdDFpUDQxdF9lcXpvTTVyMzJmbENpMElRbXNfWkVaNDN0UmZzeVV0NklzbzVNbGRIVHBfcnFadlVpS1c1d21GRjlBUDhoN01TcmwtcTlEVXdCVFdBckJyVmxWck5HUlMtcjJJVFNFU1ZxdXJKXzR1dHV1RGlwb0Fxc3dEcEZOTkgx?oc=5",
+   "date": "Thu, 31 Dec 2026 12:04:44 GMT",
+   "vu_le": "2027-01-01T00:10:39.193803+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "WaFd shareholders approve EverBank merger - Jacksonville Daily Record",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVnY3eUxXQmZXY0xQdmVtQ1RxZ2EtQlNNVGRBd2FmaDNhVTY2QUhDYW5xZ0NvV0J0enliRURuU2x6dlFHOXVOZTlTNkxEcnRnbTE4aVhLZEpkbDU0QlI1Rk5qYlFuN2czSlpCWmprRUJZbHFxckx5ZkctSVlVMy1xRElkZGE3T19Qa2M0dkhMWUdfd0FV?oc=5",
+   "date": "Thu, 31 Dec 2026 08:40:00 GMT",
+   "vu_le": "2027-01-01T00:10:39.193803+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Should State Street SPDR S&P 600 Small Cap Value ETF (SLYV) Be on Your Investing Radar? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTXl6Wm9pTDRYdVhTd2hYdHozanVUZGR6d2tNYjlsWDh3UWFkcGNkbHAwTzJ1Sm9rZkM5Uk5iSlN5NWhRYWlqQXNjcGRHYzJaVFlCVlVEeUpub0VPRU9NSTNia1VwZk1SQWpfT2phNUxSZ2dpSF9HcEJMSzJfeExkYWcwb1hacnZUanp4VkphSmNCZw?oc=5",
+   "date": "Thu, 31 Dec 2026 10:20:02 GMT",
+   "vu_le": "2027-01-01T00:10:39.193803+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "DPC Holdings (NYSE:DPC) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xcHZVOVZQNElPQU9qRUMydW5ZaDZMY2ZIOE5fRDdHUUQteGw2Mm1zRWlFbVFuRjRBbU5MdXIxYkJCNWpIVkdwVzRNTV9FRTNYQ2ROOEpNbDREOWNSLU0tVlBGNnMtVGZQN1ZTX0FvYlFmWWgtcFE?oc=5",
+   "date": "Thu, 31 Dec 2026 06:10:29 GMT",
+   "vu_le": "2027-01-01T00:10:39.193803+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 31, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZnRvaXJvaS1fTzE1WFVBUG50RFhhbGgwV096dThEd1ZCTmNnQVRNdkRZYWh6VkRvTHN0M0tVTk1zT2pXN2lRamU5TlBXOUxOaFdyXzlxYmNFeDJ0emlBWVIyVW94a3R6QlAwMVFHV0xrYnpIUDdyVW0zdjZHNnNyRnVOc3ZoMndMTU5wMU9lZnBJLTd3bXF1NjAwQ0hoc1drTHZjcW1iazlMV2k5U1E?oc=5",
+   "date": "Fri, 01 Jan 2027 00:07:01 GMT",
+   "vu_le": "2027-01-01T00:10:39.193803+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 31, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUZKak4xV0ZmT2F1Vkx3cF9YRGl5d3V0WVRROXktTHlMNzJPUXZnQ2dySGtyaHl5NmQ5cDY3T3c4RnZtcnBWT0RkR3haYnR2MmhwV21Cb2JvM0tqTmRITGNPSmdfZVBReTZiVVllRE5kdzBNbDltQXZTRFVzYklLY21HaENsUEZhNDVOdDZIMlNsdGg3M0lkQ3VZWVBxOF9GMC1vb3NiZEpUMGl2LUE?oc=5",
+   "date": "Fri, 01 Jan 2027 00:03:01 GMT",
+   "vu_le": "2027-01-01T00:10:39.193803+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "L’action Anthropic recule, son cours évoluant près de son plus bas de séance dans un contexte de forte volatilité - Traders Union",
@@ -6404,62 +6460,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPNndXVGpQbHRyMlZ6a05fQmlhb1NtZ3ZzbEZmcW5ScV9BRWl5aXp5SmtpN2lmYWFaRkpSb2d0Q2E2OGNmRWlpRDJCbU9MRUlEZlVOR2VGOFZ6Q2dlSndmMUVTMGhvOWZRWnh1U1pubWEtRHk0czE1TG5HT1FGekpNYWtTTVR4bGNyMmxwUnVNWnRsUlN6ZlJpemZBQ2dWN19pRzMxV1J4YzhRempmR3Yya3A3bG9Ed21DVlNfUTQ3U3pJWTFmRGtGSGVieTV2REJ4V2dJX3BuWGtBZmpZaFdwbmhEbi05U3FkSzl2SGkzVWhzT2RVcE9IYmsxR0pUNHFTSDUwSUpUX0lDbXZBRHNtVFV0bEFBbk1kXzgw?oc=5",
    "date": "Thu, 31 Dec 2026 05:49:00 GMT",
    "vu_le": "2026-12-31T09:10:36.635018+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Musk affirme que c'est lui, et non Anthropic, qui a coupé l'accès à l'IA au cœur du différend sur les «données contaminées» de Grok - CEO Economy",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOckhPTXAyOGZzWW9iLVVhWVdIZWRjS3otZS1PMGVUQzdyUXZqMUFvVmN1Q2U2UTVCYVlzS2lQZGlkWWUzRkhVUFZzOVRFak91Rkl5Qnp4aENfWWVfTmNMWFlBaDNBb1hCY2FQMUQ5VDJseTBWcUkxT3hqSnI2VnR2OEkwaGV5cmhpODdRSkZaRzZfOTRFQkI3ZW9mU0RwT290Q0EyRFpxUQ?oc=5",
-   "date": "Thu, 31 Dec 2026 00:58:34 GMT",
-   "vu_le": "2026-12-31T09:10:36.635018+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SOITEC Cours Action SOI, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Bb1F0eERTU2FjdlYzeVZySm1sNkJyUW9PdzhwdThleXZXTTdLUVB6RnpTOFM4QnFfbW5VRDBFQ2NIUzIzM0QzTnExYzNETEF5ZXc?oc=5",
-   "date": "Thu, 31 Dec 2026 08:08:46 GMT",
-   "vu_le": "2026-12-31T09:10:36.635018+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "HK IPO fundraising hits 16-year high as tech stocks dominate - chinadailyhk",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoZVc5VTIxZFVYWEhZSDkzcGR0S3lCd21Ga255TEtCcFcwWE9BcnRxN3BLZnM5eXFJSGdOaElhSEFpY2pqM3dQRF83X2psaEpDT2hfcXpJNUE?oc=5",
-   "date": "Thu, 31 Dec 2026 09:06:50 GMT",
-   "vu_le": "2026-12-31T09:10:36.635018+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Why 2026 disappointed mainland China, Hong Kong investors – and what lies ahead - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVHBCQ1BHWnFidHdkMnJvZnFfWXNkcnREcDJQeEtROE1MUmswOVBwZEVtWHI0bXFUSXAyX2lyOUFSZlpHLV9kMEkyZ0NvRFFCZTRkWFl1bmFUazdnUV94ODctV0MtWWFPSHY4ZEp0c0JUOTBZNVAxc3owNnc4N3UxaDRCN3VMdFNHc01VSndmYzFUUERzbWs3UkN1MTRMNWczdThBU3VfV19qZ3pKQXlWZERaUWlDZjRPR1NvNjFQRmFPS1ZZaGtuVjIxNmFzX2YyT1g4cU52eU9WYlVCaVpZeg?oc=5",
-   "date": "Thu, 31 Dec 2026 09:00:11 GMT",
-   "vu_le": "2026-12-31T09:10:36.635018+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Russia Crypto Rules: ₽300,000 Cap, July 1 Deadline - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNUNXN0h2UmxneXVHNFhzOE1tWWh5aG9kcXFVdmZXSVl1MHFZYmRieVQzbDJZbUVXYlJWUTdfVVlyVlVPeGFRX3V6aFVmVi1zcm41SkFod3A4cGtHYXR3ZUlTNjQtMDNKS0U5Tkg1TW55dW1PSm5vNktPaWZUeVl1NEZ1alRxWmlXSzNCbVlIRQ?oc=5",
-   "date": "Thu, 31 Dec 2026 09:05:07 GMT",
-   "vu_le": "2026-12-31T09:10:36.635018+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourses européennes : du rouge pour la dernière séance de l’année ! - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3lLeEJVdElYZ3pMMW54WXhYbHJYZjMyWEZkSmdFckZPT0RRX2NJWjh6SVpSOUFfbzNZdVA2Ym1TaHB2Yi0ybWhYYVFuTzZ1X18zMXlWdngtS0JmY0ZQVGNsSXNrcG9vV3V4UnBGWW5tQ1VHVnpCQ2tNZS14SWx4elZpa0xBRXhLZzFXcnRvUi12MTV5azNza0dmc2Zac1N2U1d0VXRwcVhIYVhQUUZwcGp6bzhjVEYxREw0?oc=5",
-   "date": "Thu, 31 Dec 2026 08:55:00 GMT",
-   "vu_le": "2026-12-31T09:00:52.366351+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40: La Bourse de Paris attendue en baisse, alors que les cours du pétrole rebondissent - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaVNrWWRIbmZNNFJ4eG5NUkpoSnhoTjhCM3pkZUx4ZUY2VFNad0pmd19pVElWUmlsclh0ZFZHS1ZFcDFTdTJIY0x6cmZuVFBweEtDdVp3SE03LXZHZEkyZ3J0Q3YtTEdDQXRFUndKZFZHZVpYUE5hUnU0d01MdndaazV3VUprcGU3c2JycnFSRWhEYTVtclpkb3VGOTdEcDcwTmZmQlFkMEVaT3VVbDhHX3BybmZFdzF0VlNZ?oc=5",
-   "date": "Thu, 31 Dec 2026 07:39:53 GMT",
-   "vu_le": "2026-12-31T09:00:52.366351+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Europe évolue en ordre dispersé pour la dernière séance de l'année - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY2tKNkJRSkE0R2ZxeEpybDVOd3VOMzVmVnJmUERrUmVWWkpZZHQ4RXVIT3VBT2hWWE5GUGg3dUd6MUxFeDg3amI0cEg5TGdiR0hEQ0dWbmY0YXlkWTVlQTJSSmZKcE1BYzZLdE9VSTFXNDc1cjhfQ0JnVDMtemtfSmNGV2pJSmFCcTgxZklCdWN3dThlampwdzFTSFZLV2pMeHIwNnJCSjg5MGdrRHc?oc=5",
-   "date": "Thu, 31 Dec 2026 08:46:39 GMT",
-   "vu_le": "2026-12-31T09:00:52.366351+00:00"
   }
  ],
  "erreurs": [],
