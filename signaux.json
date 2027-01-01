@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T19:40:34.920140+00:00",
+ "mis_a_jour": "2027-01-01T19:50:37.623577+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46636.46,
+   "prix": 46617.05,
    "devise": "EUR",
-   "jour_pct": -0.46,
-   "mois_pct": -15.11,
-   "volume": 75.87102,
+   "jour_pct": -0.5,
+   "mois_pct": -15.15,
+   "volume": 75.90259264,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.15,
+   "sigma": -0.16,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic to audit data practices, vendor ties after privacy incidents - CP24",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTF92amp2MGhhZ25PRld6aDFhbHdTM2J3MHF6aFU3Y1Y2VlVlVklyTDdkS25lem1JT0Z3SmRyX0U4X1ZuRW14Qk5XYWhyQmFQZXRaUlEzT3JSRXRRTlBFRE9ESzNnR2NtS01HYlo1M1FwWGUxdXhOZnFWay0tanhkTEgyblNIbmtHeHk0alo4dldKazBueGlrMHh5eDBZb3BoMGFFdkdsTmctTEhrOThCWExLZw?oc=5",
+   "date": "Fri, 01 Jan 2027 14:58:39 GMT",
+   "vu_le": "2027-01-01T19:50:37.623577+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZnBMUjgtbmt5enJsZ2xnY1pTQmdjOVJvVHFJSUdTVEJ2Q3FLQ2dJXzNQbGhLWWVwQmV5NHpCX1hHNUtabEZXWmc4cXhWdUF0WE5lQTVScGJyZGJUbnQtTUE5N1A2V3hvQVNnQmpiZmM4MTZKc1RUZVFXQ0VUWGFjRWFKWmpZMklFQjlfZF83Tm1ndU8ya3Ztazd1Yw?oc=5",
+   "date": "Fri, 01 Jan 2027 19:20:00 GMT",
+   "vu_le": "2027-01-01T19:50:37.623577+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNy15eTVwdks5RDVpTGVGTF9ObVNyWTdxUkpEbFBCUGNWU0pHVUNqYXZIYThQSFM4YUZEOEdyNGthaTIwR0owX0xnd1pKY3FVQ3gtSXR4UHRBYmpJRXhLNkdwbFBYdnNvSDZmSElLTTRlQ0ptampVVFJfTUwzNWJIdDY3RjBtTnJxM1I2OEVwbDA4T0hDVWU5Q0VDTnRPOUhJQXlBY2xId1FPdENBanRsZ3NFNVlXd1RuRU1NQXpLa3JrcW9tX0hyZlpCWVRpU0VySmJjbGpIMW96bEEtcUZMU01n?oc=5",
+   "date": "Fri, 01 Jan 2027 13:37:00 GMT",
+   "vu_le": "2027-01-01T19:50:37.623577+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Jan 1, 2027 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3dqdWVabVNaaGt1Q1FHOEhEay1acWh3NUUtQVNlSERUa1pmeGlYbHNELVRhZXpXaHBKOWpVb2lUSUhrMEg1OXJPbUVLZEJjTHk3YnZQRUlYNGMyQ1N3enNKaUFaRkdtWDRkWjhTcHF3dXNGbVFFMXliUEUxTl8wdGctMTJVWkY2VmxTeW0xLWZ1a1l1MFI3WFVfZ3dIdC1DWjZHeXRucVB0Mkl2?oc=5",
+   "date": "Fri, 01 Jan 2027 19:05:38 GMT",
+   "vu_le": "2027-01-01T19:50:37.623577+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "AlphaValue initie le suivi d'Exosens, le titre grimpe - Bourse Direct",
@@ -6428,34 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaG9UazltOER1WHd2ZlgzTGhWSVRpV3JPQ3U5VUNBNDFSaUloRVJaTVJDbFpRSU54dnB1alZjZjdDUkhNdnhQSDBhNGVEcEZJTHM4QWpiUzIzcmxkN0NRd1o5U1hrdWszRGZIdFpPT2J0bHBLYWg4YUdUN3B4NWZMNFdZZXJWeERkdG9kLVpjMjZGOVJJOWRDTUQ3STFsbWNnNkYwY1dWUlVQdTFIdm9FcDlIM29ESXBSMTlxUk9MZThtUVVNUTN0NnNjdnpNUWc?oc=5",
    "date": "Thu, 31 Dec 2026 08:43:03 GMT",
    "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Sensex Surges 703 Points, Nifty Ends 2026 With First Annual Loss Since 2015 - IBTimes India",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMXlpTTlvT1p2Z19sbEVRTlVaZm9LZXBkd29iT2l2V1ZhX0U3YWliRG1lNXp6R0hGc2hGUG5qd0pWR1J4UVpZU2xrSVp3VXdWR3BMRk96UEpaM00zVnBscm5RN1RwNzN4aFBlUGNTOU5Gbk1TTGp2LXo2ZHE2U1A2ZUExYzNtcVRxdGtpbC14UXM5SGdfWVhGdERjbktnazBmLTNlUQ?oc=5",
-   "date": "Thu, 31 Dec 2026 13:41:33 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzN6N29jLWJLbklzQ3dIYVJqaEU5SW9vVUl6N3RpYVJfM3VzRHpBWE9tMlkySk04TUdBenU2TzRfdEs4Qi02cVVYRmpVZF9vSHlhUDRnVDhJcjRzRnlRZGVjTmFTOFBXTWJHbVgzTUVOaGFsUTRVMnFEZmRVZTJxZXRkSU9KY0I4NzJXVFNXRFFfVzRaY3c?oc=5",
-   "date": "Fri, 01 Jan 2027 07:53:01 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin's market capitalization as a share of gold falls below 4%: Speculative logic dominates - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUzlsUW9JQzZzUkVjZlJ2cGU1bHVxTjVvRUIzTTdpMFZVanFWRG9hQWpBREZSSkJvNDJzMDdvYjhzbWY3Y1hGdzBYTHhLcENjNDRFWWFMcDhVU3g0TEo4anN6QnVUekxxM2RnZVk3ZkV5UlNDM3JlUUhtWV9PQ1pscUY5R3NEdmZiaVhQM1NHRU82cjlrMVlTZHJHX0pIQlZQMFE?oc=5",
-   "date": "Fri, 01 Jan 2027 03:04:46 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5",
-   "date": "Fri, 01 Jan 2027 06:05:36 GMT",
-   "vu_le": "2027-01-01T07:50:35.006561+00:00"
   }
  ],
  "erreurs": [],
