@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46662.53 EUR, jour -0.4 %, soit -0.1 sigmas (1 jour sur 1), mois -15.07 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46650.78 EUR, jour -0.43 %, soit -0.1 sigmas (1 jour sur 1), mois -15.09 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -49,8 +49,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498876071.1596, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498808, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300315, PER None, volume x2.84 la normale
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400009, PER 47.6, volume x1.37 la normale
-- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795673.48479998, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974316, PER None, volume x0.63 la normale
@@ -331,6 +331,25 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street Analysts Believe IRHYTHM HLDGS (IRTC) Could Rally 25.25%: Here's is How to Trade - Nasdaq
+- [Marchés mondiaux] Why Americans Missed Out on The European Stock Market Rally in 2026 - Yahoo Finance
+- [Banques centrales et taux] Taux immobilier janvier 2027 : la hausse se poursuit - Immobilier-danger
+- [Banques centrales et taux] Séance d’information de décembre sur l’économie américaine à l’intention des dirigeants : les craintes de récession sont exagérées alors que la croissance ralentit - www.rbc.com
+- [Chine et Asie] 10 outrageous forecasts for 2027 - CoinDesk
+- [Chine et Asie] Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers - WHEC.com
+- [Chine et Asie] Cartoonist Harry Harrison’s humorous takes on Hong Kong and beyond in December - South China Morning Post
+- [Chine et Asie] China court declares Evergrande's main property unit bankrupt - Reuters
+- [Intelligence artificielle] The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP - 24/7 Wall St.
+- [Intelligence artificielle] Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail
+- [Résultats d'entreprises] SPCX Stock Keeps Falling: Gary Black Says SpaceX Still Looks Ridiculously Overvalued — ‘Don’t Say I Didn’t Warn You’ - Stocktwits
+- [Résultats d'entreprises] Kroger Raised Its Earnings Outlook While Albertsons Withdrew Its Own. Here's What That Means for Dividends - 24/7 Wall St.
+- [Petites valeurs en croissance] Cummins (CMI) Has Investors Asking A Bigger Question - Simply Wall St
+- [Petites valeurs en croissance] Learn Why The Bull Case For L3Harris Technologies Stock Could Change Following Rocket Motor Expansion - Simply Wall St
+- [Pays émergents] Franklin FTSE India UCITS ETF (FRIN.L) stock price, news, quote and history - Yahoo Finance UK
+- [Pays émergents] No stock market high for over 2 years: Will Sensex finally break the bear grip to hit 1 lakh in 2027? - The Times of India
+- [Pays émergents] US Treasury selloff drags India bonds to 2-month low - The Economic Times
+- [Pays émergents] Brazil Prez Lula speaks to Diaz-Canel, expresses solidarity with Cuba - www.indiagazette.com
+- [Crypto] If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces - CoinDesk
 - [Anthropic] Wall Street veteran warns Anthropic stock investors about Nvidia - Yahoo Finance Singapore
 - [Anthropic (FR)] Le bitcoin peut-il vraiment tomber à zéro ? Face aux craintes de piratage, ce seuil critique qui change l'avenir du marché - Bourse Inside
 - [Marchés mondiaux] Stocks rise after AI rally fires up Wall Street - AFP.com
@@ -427,23 +446,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] MSTR, CRCL, BMNR Stocks Rally After Bitcoin Reclaims $65K Despite CLARITY Delay - Stocktwits
 - [Banques centrales et taux] Le dollar termine l'année en hausse, porté par une nouvelle flambée du pétrole... - Fortuneo
 - [Banques centrales et taux] La Réserve fédérale américaine (Fed) injecte 20,5 milliards de dollars via sa facilité de pension livrée avant la fin d’année - Zonebourse Suisse
-- [Chine et Asie] Hong Kong private jet hub rebounds to pre-COVID levels as IPO boom draws wealthy dealmakers - Fortune
-- [Intelligence artificielle] Oracle (ORCL) Stock May Be 41% Undervalued Despite Fresh AI Chip Financing - Yahoo Finance
-- [Pays émergents] Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and select consumption stocks - Livemint
-- [Anthropic (FR)] SpaceX se serait servi de Claude pour améliorer Grok, Elon Musk conteste - L'Éclaireur Fnac
-- [Marchés mondiaux] Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices - OrissaPOST
-- [Marchés mondiaux] US stocks post slim gains in worst year since 2022 - Financial Times
-- [Chine et Asie] Macau gambling hub posts slowest post-Covid growth in 2026 - China Labour Bulletin
-- [Petites valeurs en croissance] Onto Innovation (ONTO) Stock Could Trade Below Fair Value On Cash Flow - Simply Wall St
-- [Défense, énergie, matières premières] Applied Aerospace & Defense (NYSE:AADX) Stock Falls 5.4% - Here's Why - MarketBeat
-- [Anthropic] The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500 - 24/7 Wall St.
-- [Anthropic] ‘I Cut Them Off,’ Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here’s What It Means for a 62-Year-Old With $150,000 in Anthropic - Yahoo Finance
-- [Marchés mondiaux] SanDisk Was One of 2026’s Best Stocks. Our Model Sees 51% More Upside - 24/7 Wall St.
-- [Marchés mondiaux] Tom Lee Sees Fed Moving Away From 'Max Hawkish' Mode, Fueling Stock Market Rally in 2027: 'Full Year Gain of Double Digits' - NewsBreak: Local News & Alerts
-- [Crypto] SOL price on Jan 1, 2027 at 9am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic faces class action in San Francisco over hidden device checks - The Pioneer
-- [Marchés mondiaux] IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail
-- [Banques centrales et taux] L'or se dirige vers sa pire année depuis 2013 alors que les hausses de taux et la guerre en Iran frappent. - Quartz en Français
-- [Banques centrales et taux] Le prix de l'or devrait grimper à 4 500 USD/once malgré le marché morose - Laodong.vn
-- [Chine et Asie] Exclusive | Golden hour: HKGX chairman on plan to bridge mainland refineries, global firms - South China Morning Post
-- [Chine et Asie] Ricky Chiu - Co-founder, Group Chairman and CEO, PHA
+- [Chine et Asie] Hong Kong private jet hub rebounds to pre-COVID levels
