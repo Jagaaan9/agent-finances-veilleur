@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T15:50:35.665093+00:00",
+ "mis_a_jour": "2027-01-01T16:00:36.508773+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46470.98,
+   "prix": 46596.78,
    "devise": "EUR",
-   "jour_pct": -0.81,
-   "mois_pct": -15.41,
-   "volume": 65.23546157,
+   "jour_pct": -0.54,
+   "mois_pct": -15.19,
+   "volume": 65.32168498,
    "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.27,
+   "sigma": -0.18,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC 40 : Paris recule face aux tensions avec l'Iran - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU2dsdDJRUXBPWlVlZTFfQkN3c195Y0t5TlBzVUNZTThEOUNDRFMwd0lIY0l1eEVCVlpVLW5LM3ZRcDlndlV2czdnVnVzdGRRVU11ZTJZb0xsMXBYdElidE9BX2c2ZEdBU18tOEVPdlBQTllXS1dkbFVucDgySmtiNmRROUNBU3NhUktWNmVvMzIzOFUza1R5bHdjVFFSYVo3V3hJdDdZZXUyaDF1UVZYLWJhU2J6WF9YSWlsRkQ0aDJmV0x3cm0tZmFzTXgyd3dGcWdObllGMDUxSG8yUmdmS0RDbUh0SlRGUnNV?oc=5",
+   "date": "Fri, 01 Jan 2027 11:41:00 GMT",
+   "vu_le": "2027-01-01T16:00:36.508773+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nvidia’s China Chip Restrictions Could Ease As New AI Generations Arrive, Says Scott Bessent - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRmM4Z0FGRnBxNXpaaVlwTmJaYVNKdUt4d3J2UFdmTDhhWURUeHVLQmtkU1dCVS1JeFlBRmpQMDVaaVNPTG8yeEN5VGFOdG5VQy0tazVkUnFhX0ZnSVdKWFU1bHR0cVVLUFp5WEhGM3h2X1FFaGFSVjRpVlE1RHlTbU10aGpMTVFyOEF4Y0pxVnVDY0Y3dkNQamMtTjczeUVCM1JOMXkta1JWcVBXOUI0?oc=5",
+   "date": "Fri, 01 Jan 2027 06:10:02 GMT",
+   "vu_le": "2027-01-01T16:00:36.508773+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Dan Ives shares view on chip stocks heading into 2027 - Invezz",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWENkaEM4QUNFQ2Z2MmtSS3hBX3RXVVM3aGdjWERvMGY5VFdVUHJEMGYwME04SkdMS2ZfY1M3ZGx0YXFKdWxjWDVjX1Vfczh3clEwRlotQ2U0WTRHeUl4TVQwYy1ka05SektwMHRid2h6aHNkMkg3YTEzN0ZOYXllSm9Va1VBMDc4dk1qc2xoRlN5Zk5sTUZITTVydw?oc=5",
+   "date": "Thu, 31 Dec 2026 16:16:12 GMT",
+   "vu_le": "2027-01-01T16:00:36.508773+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Cathie Wood's ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNazRGT2FncDNsc2lmVHhHZF9fNTZBbXNVWWJQM0RNaHB1ZEU3bFNhYUJDcVJsYkQ1b1hZbWhvUWZWOUFHLWV2RVBvTDVTdXI3dnotV3pPeWlJMTJLbTJBdTdKeGc2X0FWT0ltZjNBc19hUFRVdXRvenVCX195dXpsdkY2V3dlZEQ1NGxCZ3NxSlpMbmtjdVBvY2tUYmhYenV1a1h5NWtUZk5HWDFhT09HXzdQX043LXpoYWJabmt6bGE0UlhPYmNHaGJjOFlsYW55elR4MnBCSk1RTGtHOHA0T04xd1p4M05JbzI4ZUNKTDZaUEdSQTFhZ0JaWmRGRk5fdzR1TEdlNFhqRlVsV3hzRG96ZGRFemNSNDFrX0FkSVNMaWxYVmNDZWl1WWlhUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 15:05:00 GMT",
+   "vu_le": "2027-01-01T16:00:36.508773+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "United States dollar - Cardano (USD - ADA) price chart - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aZHFKSnVDLTg0OHN5NUZRZEhQRDdPZ2J2WkU5T2hfVkhFbDRIUW9NeXQ2clVTZDF0dmpoSnpoMF9abjlLT2JYWDlIbFJkR1B4U0lDVUw4VUN5MG9leEN1OElVeGk?oc=5",
+   "date": "Fri, 01 Jan 2027 14:45:53 GMT",
+   "vu_le": "2027-01-01T16:00:36.508773+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic Sinks 6% as Musk Ships Grok 5 Beta and Amodei Makes Security “Its Top Priority” - TIKR.com",
@@ -6421,41 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNkxZUEx2QTU5cE1jamdKcHoxMUtKN3JRVWpqcUlxcm03bTlWSFllb1F1aHkwVEw3WUZzY3V2bXJlQXlfb0MtZ3lmUUIwQ1pvc3lXQzRIZEsyNVZnYjFXRmpxeXR2VnRFQ21xZDhWZ0pXcXNvZkFiRU04XzMzRnlOUzBiZXhiY0N2a3BqbnFpUFhuZ2RibE1oSUxnOG9XSG5kbFp0RGltUWxmX3BkZDJSclh5YWtjTkVIVXBuUER1T19rZnhBQzNnUGdNSlVhbEw3TjV4LUY4QzR0amRaajJYeWhpalpGUmpQeXNNVDA4M1VDUWRLMHJhTXVSQnRKdUV6a0E?oc=5",
    "date": "Fri, 01 Jan 2027 00:12:35 GMT",
    "vu_le": "2027-01-01T00:50:36.312642+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Paris et Londres attendues en léger repli après les Minutes de la Fed... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeE1TR2wzaWVhVU9LbHhURndzcHM1ZTN3NU1QWEdVcEh5TXNENl9Kd0NEWmkwM0tLOUstVU00dmFiVS1oMlg3blpab3M1N3RKVjRrVWY4NGU5OG81ZFctRlp1cUtVNTdhLVNQMDNTZjRhbmoxcXFLYldsOFl5Qm53X2F1T1lrdnlrMDY0LVBRVWFuTjZ0cDZYTjM4UVR6bUxQcGd2TkQ5dGdDTnk0ZmdJQXRoSUwyQdIBuwFBVV95cUxQMENkamV3NnFQSmVoS0FFVEJXeEF5b0JfMjRyZHdLOWZ2TFZJYnQwVmRxUGNLcmI1WWU0M09OVklzRWI1VGRQaUctdEdEXzJTbG9QNnVrRnNaUndSSjRPOG5FWHRLTFBRVmE3bG00cWJ1Y2UzR1VXdFhMOFlYMktWdk1WUlNvRjRUR2NPT3BwZ3BJd2RmeU5Nc0JySGlYRjZsSVVFVFI3WElrQzdjT1otdlFVY00wNlZzb0pB?oc=5",
-   "date": "Thu, 31 Dec 2026 07:08:00 GMT",
-   "vu_le": "2027-01-01T00:40:38.698812+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "American Water and Essential Utilities Proposed Merger Progresses... - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd21odWxlc3dZMEF1S3ZubjJVQ2J5WE1NdFhyX2E0NTg1VDlOM05uQkRveEhYZDBIQmR3U3NYWFNqb1JXWEV1YW9yOTVpclhCaGRfWU1qLXptOFpfTzJoZ2JZYjFMS0tSd0U0cEFUVzRRQkpqcDdMcXcxS3diSUotdVBSaExLSVl3MXdoa1JPUnhidkswTGdTM3BUNl9vUEtVbXF6ZjVmdVd0S1ZVRld0NWZ5djlWV0lMMDhHMlgxZw?oc=5",
-   "date": "Thu, 31 Dec 2026 22:37:53 GMT",
-   "vu_le": "2027-01-01T00:40:38.698812+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "D-Street ends decade-long winning streak in 2026 - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOajZ0STZ4VWdPWENVNUt3MXB5ei1wVUdmLUFUQVNZX3RkQWdKOHhWZHpuRE9hbEM0Qlg2cXpzUllZajF2akRtU0ZTT1l6bFU4OFRxOEtHU0dKMmQ5R0NlMGNZTlhweEJmZEt6QzMxUHlYYi1Uc1hxTWhGdlI5VkpLeTA3bmxrUEpHdkt6YjhITFMzZS1QTUtRX3FuemhHTFNULU13anFNVGF3TFg4Z25RSTJjWEVSYlZnbm5xUlVwa9IBxAFBVV95cUxPb0U0dTZ1TXg1WDZja2lFT3p0T0FYRFZ0UGl5bmt2YjlwTE02ZjVSU2NhOEhTdDdrOEI2VXdsZ1lQTTc5MEMtb2V0cDhQQ2RBMUZtMG9neFRoc3B6cjNtbFRHVllzaWJwVUFUMkVJY2s2c3RjdGVTU1JTVXhRbVpjNGtkTEtqXzZxMUIyYlJldnFSWERmU3RjYWxtY0tjOTljQndweDZ4YkVNR2JRV0RRNllYWUhKcG8xTlFEOUZMTFN5VmpU?oc=5",
-   "date": "Fri, 01 Jan 2027 00:27:55 GMT",
-   "vu_le": "2027-01-01T00:40:38.698812+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les minutes de la Fed pointent vers d'autres hausses tandis que la demande de Bitcoin s'affaiblit - Cryptopolitan",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5keFU5UXZ3WU4tcWx0RzNWd3RYYXJObnVscDJFMWR6bGRHeDJwc05sRFJIZ2JjX3VBay16XzZoa0FTbFhaUzZScHgxaXFPdEN2WVl4QlVsUXE3V1B1aGpad1hXZVd0RTJwVU8tR3FxTGwyYzJuSEZULXEtRGJrSUU?oc=5",
-   "date": "Thu, 31 Dec 2026 19:46:45 GMT",
-   "vu_le": "2027-01-01T00:30:45.728048+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese stocks cap bruising year as AI boom fades, spending lags - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRV9ZRHdzZHF4OFpNc2lZM2JPLTdzN0Uwa0hQcVJqWHFvU2dnRTJNemNsdWdjTUhaLUFpREpYR05mb3VZS3lqdDY2Z2paWC1FaUU0SzN3YWNCLWpFRFRTUFRQU3c1MEhCTTZkSmhwVk9yQ0Y5S0x4eVdDQnlGN1FldU5jX1lIa0pRZmRqVWNFNHFtTGlXd0hqNTE4N2lMdG1fR3lYVFByTG4zb0ZFb2VnOVlYQVE3VjFCYkFZX2M3Y21fUi0xR1JfYWQ5UXJpX1U?oc=5",
-   "date": "Thu, 31 Dec 2026 03:31:11 GMT",
-   "vu_le": "2027-01-01T00:30:45.728048+00:00"
   }
  ],
  "erreurs": [],
