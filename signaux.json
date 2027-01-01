@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T20:40:35.390225+00:00",
+ "mis_a_jour": "2027-01-01T20:50:41.587908+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46427.35,
+   "prix": 46442.99,
    "devise": "EUR",
-   "jour_pct": -0.91,
-   "mois_pct": -15.49,
-   "volume": 76.44069053,
-   "volume_relatif": 0.43,
+   "jour_pct": -0.87,
+   "mois_pct": -15.47,
+   "volume": 78.9332891,
+   "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.3,
+   "sigma": -0.29,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "SPY, QQQ, DIA Fall Amid Tech Decline This Week As Chinese Stocks Hold Up Among Asian Peers - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1AyeUs3aDhJSEdQbWdYa3kzVkZJZzNzMWw0TUtnM0F6WDdoQW0yd21mam5NVWduUTVYbnpnVUEyelZuTEU2anBrNDRHZHBrd2NVYXE0NzVxZzE3NDd4VE92UWdMZHE4bE5aMkx3UFB2QS1hWFdONXBDYjJ3c0hmVlBiUV9RTDZkZG95b3llaEFBcWVhV2UxNFlFMlBkd2p6blY1eHNsY3E4d1dEX0RsTVFlTXk?oc=5",
+   "date": "Fri, 01 Jan 2027 09:22:43 GMT",
+   "vu_le": "2027-01-01T20:50:41.587908+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction: Could Bitcoin Reclaim Its $2 Trillion Valuation in 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeGtpRktCTVNnMTlBYW1JT1BJR2JqWHBodi1iMWgwdndpcG9nT1ZxYjZCNVVkMHJfaHRqcUNWVFRvWVpMVWk0YldkNm1aT1JTUUlpVjEyZFhzMXJSaGlXbGY2dldsR0dwWGFsaHlVSDhObjc1NFUtT05aS1JJcFB4eGZpck1VRGFyUDFrb1BKeWdyTDJ1ZmFucTlITzRZX1BYaEczeEQ3bzhmWkRKQjM1cXlmU0MwXzN2UjZiWGZZcHh0Zw?oc=5",
+   "date": "Fri, 01 Jan 2027 20:41:00 GMT",
+   "vu_le": "2027-01-01T20:50:41.587908+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Forecast 2027: BTC Will Make a Comeback This Year If History Repeats - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzloOTRJcEVlbDRrNHdmSm5FYlZjSnF0ZG5yNXlKMTFTb0RRay15VEpKVVl5SjRfVXc2R2U5eGhYRV9pRlJXWVVnUGVsb1B3dEhCLWx5S2hoaWFmQ3NqekRZbS1ZQ3JIT0dhSHBlREExWnZYcENjTjdlcFlxZHpiUnlReXUtY3UtQ0xqcjlyR3B3MndYUFZSeUV6ZWVPWUla?oc=5",
+   "date": "Fri, 01 Jan 2027 15:32:32 GMT",
+   "vu_le": "2027-01-01T20:50:41.587908+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
@@ -6435,27 +6456,6 @@
    "titre": "Year Ahead 2027 | India Wants Foreign Investors Back But 2027 Will Test Their Conviction - Outlook Business",
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNjBLMGhTbU1rb1U5V3NzNEd1M0hWUGFYa0dQVlpCQjBpNTdHUWtiMXhPdlVJNDRHUWU5aGh3Nk5RVWtxdGV4RVRwVDBFVVJCM18xWkpUbTM0Zlk4SlUyVFlXZktNQ3o3dXN4bnVuQnBZOURDMHFnQVlHYkphY0pCU2daV3J2cVo4UGgxWUZvcllERzZORGVkMlpoekxnVkRTN2p1NGJ0R1pFNkhPUWNDd18tWktkVUhGeWJlMzM4d3pTZzhR0gHSAUFVX3lxTE82VHpydkZpeFQ2S3lRVUlkRkllaDdxaU1tQ2pmQUlTRnBzMkZqQ2FuQlpUX2lGOGZXMWs2QXY0a00yMFZfNkRTT21ucWgyUm5RRnJiV1dMWTN4RGFtbUt4UWNRYjNZOWM5TGtBVU8yNlFoR1lfQjRmZzZMS3FNWlg5SWNqUlZiRU1LV0pOdHN4Z25maXU1MlZnd2NlRUZVaVhsNEJfXzF0V1ZJejdwSk9kaF9tMTdNZF9PZklBNkxyQWxFZWlZZmVOODNsU285RkFldw?oc=5",
    "date": "Fri, 01 Jan 2027 04:50:50 GMT",
-   "vu_le": "2027-01-01T09:00:36.744207+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Opinion | Six AI Models, 20 Stocks Each: Can Chatbots Pick Stocks That Will Make You Rich In 2027? - NDTV",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeW1hWmFRdzhaendTNlNZUVJvS3Y4UUpXZ0p5Y0d4TnhuX180dE1TcnU0MzBWVWVMQjBUejFfenZFU0x0MVJLSTZxVzVGaEE5RXpQY25QQkE0Vlh3eWNmSURfdVN3M09hMDlFU2dFS0V2NzhjeEZPQW9DWm81cDdReU10amxWUmtUWk1aaFQta1lWVUNDa3hLUF84MDlRSHpfTC1IS2RWNVBjWmYwblNUVjFjUjIzdnFBMUxxbVg0Xzg?oc=5",
-   "date": "Fri, 01 Jan 2027 07:33:22 GMT",
-   "vu_le": "2027-01-01T09:00:36.744207+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Stock Market Outlook 2027: Check Nifty Targets Set By Top Domestic And Global Brokerages - ETV Bharat",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOF9KZmFBdEI4VGlERnFsS1U3ZUl2dmRxRTd4Rk9nUGNtdTM2eVlyU2tnRjIyMjAwOFlTVnE0UkNXVUVMTDlWUktZYXdpcDBsTF9CSTFlMVVVX3Z6dlRiancxaWJqZ1E4elAyVkZkLXItajhDSFR4cXFrNC1jSTJoWTBiZlBkYWtmbjlLRTYwcmc4Zml2LUd1MWpORnQ1OVJ3UzFJNGl4aDFSWTFFRFdTVmtiRUhyNS12U1BncWpjNjlQUWdyNlJkRFMybDM0NERnNWpPZ05Jb9IB3AFBVV95cUxQT2Zidk9Sc1M2TGNPdWtfZWp0TDhFRnhBazUwWFZoMUJCa09xWXRoNmYxdHAwN09DUTlYN1dnclR4MWJqU0pwSlRWRFlkeXhHdDV0c0ZjSTZhMkRvQTVDdTNpNjhmZUpLdm5kSDdORHVjWnNlV0tTcTZTNlE4SmRfNFJUdXRrZXRkUy1EajFGaGFfSm9WQ3pYTXl2b2ZBcUZQOTJWbmxROEFHRTQxNEhUekc0bEhlZG54TVF2Z0VDN1NtcWxtQUZ0T201UXFUQjhRZTFEZ1k2RmkxSE9T?oc=5",
-   "date": "Fri, 01 Jan 2027 07:57:41 GMT",
-   "vu_le": "2027-01-01T09:00:36.744207+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Form 4 Emerging Markets Equities Fund For: 31 December By Investing.com - Investing.com India",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZFB5WXJubmRlX0RIc2VncW90S2UwR1pOVzRmeHFCREZQYzVpX2ZjM3JuOHl1clVFS2t4aVBHaENWcHZjNEZwVUxkSmlWUjVRaHlHbEltLUdpZmtoYjVqdHVfVWZBRER0bEY0NDJjbU5UT3JjNWNieXFZbEtodW94UUctel9wTGNFd3NsWDA5RDFBbC0wYjFfYVFtSURvWkxiOWRGV09vNG9OSnJpZVBvSmhqVk0?oc=5",
-   "date": "Thu, 31 Dec 2026 17:35:45 GMT",
    "vu_le": "2027-01-01T09:00:36.744207+00:00"
   }
  ],
