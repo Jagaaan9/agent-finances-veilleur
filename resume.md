@@ -2,10 +2,10 @@ PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'ana
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 144.7 USD, jour -5.65 %, soit -1.3 sigmas (1 jour sur 6), mois 37.95 %
-- iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 131.85 EUR, jour -0.54 %, soit -0.9 sigmas (1 jour sur 3), mois 2.27 %
+- iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 131.85 EUR, jour -0.54 %, soit -0.8 sigmas (1 jour sur 3), mois 2.27 %
 - S&P 500 (SP:SPX) : 7265.61 , jour -0.9 %, soit -0.9 sigmas (1 jour sur 3), mois -1.4 %
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24493.1679 , jour -0.96 %, soit -0.8 sigmas (1 jour sur 3), mois -0.3 %
-- CAC 40 Index (EURONEXT:PX1) : 8377.92 , jour -0.32 %, soit -0.5 sigmas (1 jour sur 2), mois 2.1 %
+- CAC 40 Index (EURONEXT:PX1) : 8377.92 , jour -0.32 %, soit -0.6 sigmas (1 jour sur 2), mois 2.1 %
 - STOXX 50 (TVC:SX5E) : 6300.82 EUR, jour -0.17 %, soit -0.4 sigmas (1 jour sur 1), mois 2.95 %
 - Japan 225 Index (TVC:NI225) : 61060.24 JPY, jour 0.5 %, soit +0.4 sigmas (1 jour sur 2), mois 2.99 %
 - Hang Seng Index (TVC:HSI) : 22773.48 HKD, jour 0.22 %, soit +0.2 sigmas (1 jour sur 1), mois 0.59 %
@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 17.68 USD, jour 5.18 %, soit +0.5 sigmas (1 jour sur 2), mois -17.27 %
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.1 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.9 sigmas (1 jour sur 86), mois -0.67 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.3 sigmas (1 jour sur 5), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46892.85 EUR, jour -0.55 %, soit -0.2 sigmas (1 jour sur 1), mois -14.28 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.3 sigmas (1 jour sur 6), mois -2.88 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46852.76 EUR, jour 0.0 %, soit +0.0 sigmas (1 jour sur 1), mois -14.72 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -26,11 +26,11 @@ POSITIONS ET INDICES :
 
 PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; ce sont des mesures de risque, pas des conseils) :
 (fourchettes à 80 % depuis la dernière clôture ; P = probabilité à 5 jours ; « commun » = trop peu d'historique, modèle appris sur les autres marchés)
-- NASDAQ:ANT : sigma 4.46 %/j, vol an 70.8 %, commun 28 j ; 144.7 le 12-31 -> 1 j [137.32 ; 152.47], 5 j [127.96 ; 163.64] ; P -5%:28.5% +5%:29.4% -10%:13.2% +10%:15.3%
-- EURONEXT:IWDA : sigma 0.57 %/j, vol an 9.0 %, normal x0.96 ; 131.85 le 12-31 -> 1 j [130.96 ; 132.75], 5 j [129.56 ; 134.18] ; P -5%:0.2% +5%:0.3% -10%:0.0% +10%:0.0%
+- NASDAQ:ANT : sigma 4.46 %/j, vol an 70.9 %, commun 28 j ; 144.7 le 12-31 -> 1 j [137.32 ; 152.48], 5 j [127.96 ; 163.64] ; P -5%:28.5% +5%:29.4% -10%:13.2% +10%:15.3%
+- EURONEXT:IWDA : sigma 0.71 %/j, vol an 11.3 %, normal x1.21 ; 132.57 le 12-30 -> 1 j [131.45 ; 133.7], 5 j [129.81 ; 135.39] ; P -5%:0.5% +5%:0.7% -10%:0.0% +10%:0.0%
 - SP:SPX : sigma 0.97 %/j, vol an 15.4 %, agité x1.42 ; 7265.6 le 12-31 -> 1 j [7181.6 ; 7350.6], 5 j [7079.4 ; 7456.7] ; P -5%:1.3% +5%:1.6% -10%:0.0% +10%:0.1%
 - NASDAQ:IXIC : sigma 1.18 %/j, vol an 18.8 %, normal x1.15 ; 24493 le 12-31 -> 1 j [24146 ; 24846], 5 j [23695 ; 25318] ; P -5%:3.1% +5%:3.7% -10%:0.1% +10%:0.2%
-- EURONEXT:PX1 : sigma 0.61 %/j, vol an 9.7 %, normal x0.82 ; 8377.9 le 12-31 -> 1 j [8315.3 ; 8441], 5 j [8211.9 ; 8547.3] ; P -5%:0.3% +5%:0.4% -10%:0.0% +10%:0.0%
+- EURONEXT:PX1 : sigma 0.52 %/j, vol an 8.2 %, calme x0.69 ; 8405 le 12-30 -> 1 j [8351.8 ; 8458.6], 5 j [8253.7 ; 8559.1] ; P -5%:0.2% +5%:0.2% -10%:0.0% +10%:0.0%
 - TVC:SX5E : sigma 0.47 %/j, vol an 7.4 %, calme x0.68 ; 6300.8 le 12-31 -> 1 j [6264.5 ; 6337.3], 5 j [6198.2 ; 6405.1] ; P -5%:0.1% +5%:0.1% -10%:0.0% +10%:0.0%
 - TVC:NI225 : sigma 1.26 %/j, vol an 20.0 %, normal x0.98 ; 61060 le 12-30 -> 1 j [60142 ; 61993], 5 j [58890 ; 63311] ; P -5%:4.2% +5%:4.9% -10%:0.2% +10%:0.3%
 - TVC:HSI : sigma 1.18 %/j, vol an 18.8 %, normal x1.2 ; 22724 le 12-30 -> 1 j [22420 ; 23031], 5 j [22060 ; 23408] ; P -5%:2.6% +5%:3.0% -10%:0.2% +10%:0.3%
@@ -38,15 +38,15 @@ PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatil
 - TVC:VIX : sigma 9.49 %/j, vol an 150.7 %, agité x1.48 ; 17.69 le 12-31 -> 1 j [15.85 ; 19.744], 5 j [14.289 ; 21.9] ; P -5%:36.9% +5%:37.6% -10%:25.1% +10%:27.1%
 - TVC:GOLD : sigma 1.31 %/j, vol an 25.1 %, normal x0.84 ; 3533.6 le 12-30 -> 1 j [3476.8 ; 3591.3], 5 j [3398.4 ; 3674.2] ; P -5%:5.0% +5%:5.8% -10%:0.2% +10%:0.3%
 - TVC:UKOIL : sigma 1.8 %/j, vol an 34.4 %, calme x0.67 ; 87.03 le 12-30 -> 1 j [85.182 ; 88.918], 5 j [82.321 ; 92.008] ; P -5%:11.7% +5%:12.7% -10%:1.6% +10%:2.3%
-- FX:EURUSD : sigma 0.39 %/j, vol an 7.4 %, normal x0.92 ; 1.0629 le 12-30 -> 1 j [1.0578 ; 1.0681], 5 j [1.0511 ; 1.0749] ; P -5%:0.0% +5%:0.0% -10%:0.0% +10%:0.0%
-- BITSTAMP:BTCEUR : sigma 2.73 %/j, vol an 52.1 %, agité x1.56 ; 47124 le 12-30 -> 1 j [45630 ; 48668], 5 j [43908 ; 50576] ; P -5%:16.9% +5%:18.0% -10%:3.7% +10%:5.0%
+- FX:EURUSD : sigma 0.38 %/j, vol an 7.3 %, normal x0.91 ; 1.0629 le 12-30 -> 1 j [1.0579 ; 1.068], 5 j [1.051 ; 1.0749] ; P -5%:0.0% +5%:0.0% -10%:0.0% +10%:0.0%
+- BITSTAMP:BTCEUR : sigma 2.73 %/j, vol an 52.2 %, agité x1.56 ; 47124 le 12-30 -> 1 j [45626 ; 48672], 5 j [43905 ; 50580] ; P -5%:16.9% +5%:18.0% -10%:3.7% +10%:5.0%
 - TVC:US10Y : sigma 0.97 %/j, vol an 15.4 %, normal x1.13 ; 5.2 le 12-31 -> 1 j [5.1369 ; 5.2639], 5 j [5.0645 ; 5.3391] ; P -5%:0.9% +5%:1.2% -10%:0.0% +10%:0.0%
 FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 85.7 % du temps à 1 jour (49 vérifiées). Proche de 80 % = fiable ; nettement en dessous = il sous-estime le risque.
 MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité à toi (ta consigne : confiance faible, moyen ou élevé). Si ton avis s'écarte du modèle, explique l'écart avec des faits ; sans fait, pas d'avis tranché.
 
 ÉCRAN États-Unis : plus fortes hausses :
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 51.67 %, mois -14.73 %, prix 0.0091 USD, capi 2406253432.5, PER 17.3, volume x1.34 la normale
-- SS Innovations International, Inc (NASDAQ:SSII, secteur Health Technology) jour 36.36 %, mois 19.21 %, prix 1.8 USD, capi 264762974, PER None, volume x10.48 la normale
+- SS Innovations International, Inc (NASDAQ:SSII, secteur Health Technology) jour 36.36 %, mois 19.21 %, prix 1.8 USD, capi 264762974, PER None, volume x10.5 la normale
 - Hesai Group Class B (OTC:HSIGF, secteur Producer Manufacturing) jour 32.1 %, mois 32.1 %, prix 2.14 USD, capi 2612714817.24748, PER 59.4, volume xNone la normale
 - Trekor Metals Limited (AMEX:TGB, secteur Non-Energy Minerals) jour 24.18 %, mois 13.41 %, prix 7.19 USD, capi 2123987520.8172, PER 49.3, volume x8.89 la normale
 - AHTS Group Ltd (OTC:TTBKF, secteur Transportation) jour 23.11 %, mois -87.34 %, prix 0.39 USD, capi 429660496.79968, PER 0.0, volume x16.5 la normale
@@ -300,7 +300,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 683558333, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1614079959482.2095, PER None, volume x0.45 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1614079959482.2095, PER None, volume x0.46 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8598073105, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 285600076, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4779113800, PER None, volume x0.51 la normale
@@ -335,6 +335,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] L’action Anthropic recule, son cours évoluant près de son plus bas de séance dans un contexte de forte volatilité - Traders Union
+- [Défense, énergie, matières premières] Beyond HAL & BEL: 2 defence stocks with Rs 4,211 cr in orders. One’s Q2 profit jumped 59.6% - The Financial Express
 - [Anthropic (FR)] Dario Amodei, patron d’Anthropic, mise sur la sécurité : sa prochaine IA est déjà retardée - Martin Cid Magazine
 - [Bourse de Paris et Europe] Les valeurs à suivre à Paris et en Europe (actualisé) - Boursorama
 - [Chine et Asie] China Down, FXI Net Position Down Sharply - S3 Partners
@@ -438,6 +440,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Top 10 Account for 90%, Long Tail Under HK$1 Billion: Who Is Truly Dominating Hong Kong Stock ETFs in 2026? - Longbridge
 - [Pays émergents] Foreign Investors Withdraw $11 Billion, AI Hits IT Giants! Indian Stock Market Records First Decline in 11 Years - Longbridge
 - [Crypto] Crypto Hack Losses Tripled to Record $10 Billion in 2026 - PYMNTS.com
-- [Intelligence artificielle] EXCLUSIVE: Hedging Nvidia Chip Costs on Kalshi Is ‘Pure Gambling,’ AI Cloud CEO Says - Yahoo Finance
-- [Petites valeurs en croissance] Celebrating 40 years of innovation in equity style: How Russell set the standard for measuring growth and value - LSEG
-- [Petites valeurs en croissa
+- [Intelligen
