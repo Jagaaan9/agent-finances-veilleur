@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T03:40:35.332640+00:00",
+ "mis_a_jour": "2027-01-01T03:50:36.502326+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,11 +214,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46779.38,
+   "prix": 46785.47,
    "devise": "EUR",
-   "jour_pct": -0.15,
-   "mois_pct": -14.85,
-   "volume": 12.27168833,
+   "jour_pct": -0.14,
+   "mois_pct": -14.84,
+   "volume": 12.5159562,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -345,6 +345,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9398038288.844389,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -370,20 +384,6 @@
     "capitalisation": 228644618.44349998,
     "per": null,
     "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
-   },
-   {
-    "symbole": "NYSE:HBM",
-    "nom": "Hudbay Minerals Inc",
-    "prix": 20.44,
-    "devise": "USD",
-    "jour_pct": 13.05,
-    "mois_pct": 5.36,
-    "volume": 11407642,
-    "volume_relatif": 3.42,
-    "capitalisation": 8017704692.3379,
-    "per": 14.2,
-    "bourse": "NYSE",
     "secteur": "Non-Energy Minerals"
    }
   ],
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9398038288.844389,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 461474642.90304,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 34440633083,
     "per": null,
