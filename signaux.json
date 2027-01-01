@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T23:20:34.413589+00:00",
+ "mis_a_jour": "2027-01-01T23:30:34.533426+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44984.04,
+   "prix": 44696.34,
    "devise": "EUR",
-   "jour_pct": -3.99,
-   "mois_pct": -18.12,
-   "volume": 159.53818504,
-   "volume_relatif": 0.91,
+   "jour_pct": -4.6,
+   "mois_pct": -18.65,
+   "volume": 163.95248429,
+   "volume_relatif": 0.93,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -1.34,
-   "rarete_1_jour_sur": 7
+   "sigma": -1.55,
+   "rarete_1_jour_sur": 9
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -3657,6 +3657,13 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "S&P 500, Nasdaq, Dow Begin Week Higher As Anthropic IPO Filing Rekindles AI Enthusiasm — MSFT, AAPL, CART, VZ In Focus - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQlROLTgwWWkwd2VoREkwSThXOXBhMmxHaVRuVWFxSGJRWklrRFI1emtOdEd1R19EWmxyLVkwb1pfeEtralhlOTJsTENSZmFmWlRjQXJmOGRCOEg0cFJsYXRGdm9wOUFlN2JnaF94bXFHQUllVGxHRFZ5bWxMSDd1bXJvYzhMU2ZWYi1zeXZxRzdzeG0tc0xKcFpLNGxQYW92S0xJVlBFRnoyb1JSR0hsOE1kMHNwb1pQMzBZV09qa19nVFlvNVNqcDZaazVWWWpoRkJkYUs2aWVZei1VVXpGVmptLTB1VE9nbmhrM0RtT3VmTDNwQXJJSkpqbXk4a2hZNU40ekhxT2s2cmM?oc=5",
+   "date": "Fri, 01 Jan 2027 11:19:50 GMT",
+   "vu_le": "2027-01-01T23:30:34.533426+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "China's Chip Giants Are Still Overvalued After A Brutal Tech Selloff. Their Troubles Could Last Until 2029. - International Business Times",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjJ3SVBhamFOWjJBUGdtYnFUejd1WG1zSjgyWmFMMzRIQzNrVnUxZnBrdW56VTB2X1N3T0RqVDJJUzFpLWowby1icEFEZUtJbTBZQVVOV0V0Vk96dFZzWWp6cTh0QlN2YmFIcHIwQ2ZMaTlOWXp3djJWdWVSSkdkcmNNaTZyZFdxR25LT0VzU0hnR3hBV19Z?oc=5",
@@ -6449,13 +6456,6 @@
    "titre": "NDRA: ENDRA Life Sciences Inc. filed SEC Form 8-K: Entry into a... - Quantisnow",
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcUlfMW5zVWk3VThLZzdqZVZMbWE1Vi1sTkRaMElxdzlsZ29Ba203dHlha0xLU2lNVnp6S3JZTURUcVBNalpDSWJmRmVMWUh4S1BrMzEyeTB5c3VCNUdSZFZtbktxTFlEZG5oWEFMS1ZoTGtFZDNJOUpmMjRBeC1zU0NuWHZsUEhzbWhMbHdoeDBIcUVwTVJhWDFsSjY?oc=5",
    "date": "Thu, 31 Dec 2026 21:25:15 GMT",
-   "vu_le": "2027-01-01T11:20:40.237614+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "AEMD: Aethlon to merge with North Immunology in deal pending approval - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2lvUGVRcFN2dVp3UThSMHB4RkQyWGdaN29jNE1NcHFpWExoemlUQlVKZHJDSW16ekd0LVBJdm9zbi1RS1lUbjlhcU5IUDFOWHdIclRGbldhRWlHeUNMUHVRd2JLMEc0RVROcTVpY3NObGVTMWVucE1UR1U5WVFSSExnd0RrMGpHZ1JRZGRsUU9KMTd2aG1BOEZRTQ?oc=5",
-   "date": "Thu, 31 Dec 2026 19:35:15 GMT",
    "vu_le": "2027-01-01T11:20:40.237614+00:00"
   }
  ],

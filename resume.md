@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44984.04 EUR, jour -3.99 %, soit -1.3 sigmas (1 jour sur 7), mois -18.12 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44696.34 EUR, jour -4.6 %, soit -1.6 sigmas (1 jour sur 9), mois -18.65 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -332,6 +332,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] S&P 500, Nasdaq, Dow Begin Week Higher As Anthropic IPO Filing Rekindles AI Enthusiasm — MSFT, AAPL, CART, VZ In Focus - Stocktwits
 - [Marchés mondiaux] China's Chip Giants Are Still Overvalued After A Brutal Tech Selloff. Their Troubles Could Last Until 2029. - International Business Times
 - [Marchés mondiaux] Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices - DD India
 - [Pays émergents] Trump says - https://www.indiagazette.com/
@@ -445,5 +446,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Jan 1, 2027 at 12pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Buy Coinbase Near $95: Users Are Fleeing Binance, Giving Patient Investors One Reason to Size In Slowly - Yahoo Finance
 - [Intelligence artificielle] Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - The Globe and Mail
-- [Crypto] Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K - FXEmpire
-- [Anthropic] Dow, S&P 500, Nasdaq Futures Climb As Tech Stocks Get A Boost From Anthropic IPO Listing: SOFI, BB, PYPL, CLS In Focus - Stocktwi
+- [Crypto] Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K - FXEmpir
