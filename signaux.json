@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T13:40:35.398960+00:00",
+ "mis_a_jour": "2027-01-01T13:50:36.729328+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,12 +214,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47046.43,
+   "prix": 47053.63,
    "devise": "EUR",
-   "jour_pct": 0.42,
-   "mois_pct": -14.37,
-   "volume": 40.79387989,
-   "volume_relatif": 0.23,
+   "jour_pct": 0.43,
+   "mois_pct": -14.35,
+   "volume": 42.38653903,
+   "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris privée de cotillons - Investir Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEM0ZDBtWmNPdF9xS3NzT3hrNlVxeHM4MVFiZXp2UTgzSU85b2ZFdHVRWVlaMk43ZEpONTQtU3pybERENEN5UDVqampCVjlJS0pBSjNIWkZvSmd3RGtlWDVHbTBkaGpuSFVXcllDN2pJWm1vTGppTWxFWWxxT3RBdWV6dE5HQ1ctMWRaRXZWVW93QXo2NVprZFVNWmNjSG5GR1VodU1wWk9yX1hRWEE?oc=5",
+   "date": "Thu, 31 Dec 2026 17:29:32 GMT",
+   "vu_le": "2027-01-01T13:50:36.729328+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "PLMK: Plum IV to merge with Controlled Thermal Resources in $3.15B deal - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSmk5ekhIUmZ0TzZ1YVd0cDR0N3pxb3BZeGhueUNsNkhBTHN1ckgzaTZ2SVJ0VGhVRUdTSlVEX09weGQtYzZmOHV2V0RWbXZUVmlNSzd4OFBkQmtmYkFQMjRWQWllOS1LcFBrVERYOG5DMUlLWkp2ZHRKMEVBWkx0djBQWl9KaU5zelZMa0I3dVM3NVU?oc=5",
+   "date": "Fri, 01 Jan 2027 02:56:35 GMT",
+   "vu_le": "2027-01-01T13:50:36.729328+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Oil Stocks To Watch As Geopolitical Tension Lifts Energy Prices - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjhiVERUMXE3akRRRmcyN0NvOUl1UzFocjNuRUNhYWNDV1MxTVg2b1c3VEhNc2JSQW9wc1RnMTFrTlZwWTdVOTVWYWE0S2dXcVdRZkgwMTVNazRwajBRQ203dTFRX2VEMEZVbGs4c0dSTkFiY2FvbHQzRnMxYWhONnlyeVhvNGtLVVNINVY0em1CYUpzNHJnVkNvQ1FoMzctOVNOMXJmQzQyeldydnFRQ0N5UDlIYzBRRU14MXlXWXB3UlB40gHKAUFVX3lxTE9GM3NSZWZRa1RLQnpoQlZpMEdYQjZEQVprUXZZZWJRYWRSVEt2QWJPQ09wSkdmX3hueDNWLXBFWldqcVM0VV9wTGpYa0FJRGd2eXBmTkRac0tNd0tHQS1QbDUxU3RCUVhDdDNNZ1QtRkhIVllPNXV2T1ItQmgwNkxnS0luSVNxNTkyVHFTOWkySDE5UV9Udjl1VUY1Vm9BSEJWSWh3OGcwRXF4UF9JVWowM1Z5ZUJYaERacjB3b2ZGWnFGbUk0ck92MFE?oc=5",
+   "date": "Thu, 31 Dec 2026 23:14:42 GMT",
+   "vu_le": "2027-01-01T13:50:36.729328+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis - Bloomberg.com",
@@ -6435,27 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb2NXZHhNaVhzcmxhLU5mQk5abjJ5U3A3alBXakN5cG42d3AyNWRURXhNQUdyR2lMNm05T0pCOVJobTg1Smw1bkktSU4tNlRJVW82Sy1hbmQ5TGFRU3ByZ3dIQ09UQklPd1dISFRiaWlnZWE4bGpsRmhIM1FVM2p4dnVsc1BHd1VvTGpQdHpWOEhVREdNdXhPRjNUaFpYRE9Kam9jS0J5M3lyT2dwS2dvY3BMMDF1Q1NnMzlOTFVnYU1RclAtMUxF?oc=5",
    "date": "Thu, 31 Dec 2026 20:56:00 GMT",
    "vu_le": "2026-12-31T21:10:35.165427+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Bourses européennes terminent l’année en léger recul - www.prudencia.media",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVV4M2dWOXY3U3pHWlRDVmhLMHZiVk1zMkdQOEtsUnRlQ3gwV29JWEYxVGNodk1hY2hvSmE3RWh6QkNlNFJKNVk4UjNlNS1sMGdlbEdnV0lDQUpHMXh4Y0RBLWlqU2p5UFZpX1BtWExuZ0pvTFNNSEFVU0tWUUMzdTI5THgzb3N1Z01WT1hiQWxmMlZzNmt3b0FjQTZpOWNrUVJ2Qw?oc=5",
-   "date": "Thu, 31 Dec 2026 17:13:50 GMT",
-   "vu_le": "2026-12-31T21:00:37.112986+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "CryptoQuant Sees $99,000 Bitcoin in 2027, but Key Factors Could Shape Its Path - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZWRfald4SW50V203M3NNWmFrU0VBZlBWY2hjU0hLZ0JES1RLc0FFeW5OcDdLV0hyeU9lRU1CWTVoZDEwa2dvaVkzaUlCdHB5NEhqeU1WOGRqRVZMT1hFQTZmaXNtbFVaM29nZllYVmZqUmo4MjN2ZDNrYld0dnNWeEotUFdNeG1WZGRiYjZ3Z3lMdTFfXzZhaWlIMjY?oc=5",
-   "date": "Thu, 31 Dec 2026 19:19:00 GMT",
-   "vu_le": "2026-12-31T21:00:37.112986+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic's IPO Surge Faces 2027 Test as Budget Growth and Valuation Collide - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16ZVZUQ0hHakctck00dDhsRnZzZU1Zc1VkMDFEQVZyOFFnWmM0cWdDOEpiczVXUThUTHcxY2lWcWVZZDg0NEVyWDRGa1BKVWROdWVFSGZZV0R0aUJremN0eFNSMzZiNHllS3VZNHFuRUwzSnQwRWc?oc=5",
-   "date": "Thu, 31 Dec 2026 18:15:00 GMT",
-   "vu_le": "2026-12-31T20:50:39.322199+00:00"
   }
  ],
  "erreurs": [],
