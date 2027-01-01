@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T19:30:51.884267+00:00",
+ "mis_a_jour": "2027-01-01T19:40:34.920140+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46599.43,
+   "prix": 46636.46,
    "devise": "EUR",
-   "jour_pct": -0.54,
-   "mois_pct": -15.18,
-   "volume": 75.82813979,
+   "jour_pct": -0.46,
+   "mois_pct": -15.11,
+   "volume": 75.87102,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.18,
+   "sigma": -0.15,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "AlphaValue initie le suivi d'Exosens, le titre grimpe - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZHhpYTgxU2V5a3ZpUkM5Yng2bmppaUl5emY3Z0pmVnJ5YS10NnZwaFY4bEpMRmdGSThrLVVDZ1FEbi1kTzFyWElmeUlTdFQwNU9DWXlwX1lMOEpHZGpuMDNzdnZPU3EyenlfR19SXzFjNEg3RUFTdmRPUXdPMHZnaklmcDVGTmZjc0JsSXNsVjUwbHlIaUJUNmxaVGhjSTFDY3BQTW9Qa1JLdGZfVVZKQ2pFbU5oZENwZHl2dFgzX1MzUjVRbEpLdW1aLVByYTRObmJEM001cllnUmFNc3ZTdC1tY1ROcTh3NmhfVHNwUnNfblIyVXVyWExWSUdnc3A0UXZsZGRfSnE0ZE9OcEg0Z3RtMTNoYzFwQVFGRmUyQ1BNQ3V1RldwVW9vR0ZWS2h2Q2pWTA?oc=5",
+   "date": "Thu, 31 Dec 2026 19:58:00 GMT",
+   "vu_le": "2027-01-01T19:40:34.920140+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb0cyN3JCdFRsZHcxMDFYaURCQzJVc2JVb21XSFVUZjA4SG1jM3ljeFBQSVRCVnFCd0FCZkMwemJrX3NueFZEVVZzNkpCZURLMmFtSGgxTUd4SEh5RkY3azB5QmN3NmwxR0c3djVSNGlrS2VkSDVTTVJ5T2RMZktWYWpJZ3Ryd1ZDaGl2TFZyYVdzZmJxQ2xKZGdGbEx1NVNPbEt6NEpkS29ZOHVfZnIxMkgwcFU0UU5pZ2Q5bElMc3A4Y0NnUjF3a1JDMHZIT09MUHlCRVRtd1c2Y1loWkhjaVdxLVAxSURJdTdYWHg4NGxUZw?oc=5",
+   "date": "Fri, 01 Jan 2027 19:32:25 GMT",
+   "vu_le": "2027-01-01T19:40:34.920140+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Jan 1, 2027 at 12pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0lFejFlbV82SjdhTktkM1lERngtYl8xazVyQ3E0dFJoUGZWYnFBTW9wNkQwSGhyaDR5Z2dPaU5FRDU5aG14RW5zWXRvaDFDakRvR1lGVWdhcnRBT0RaZ3NzS2g4MG9RN29jU3E0bDJUdnRHbTdyVkZudlZQY2d3eElwUjY0Yjh6MEdxN0N1aUdnWmI0TG82SFJhNGZsVU1MOEM2NmdMamxGZENNa3c?oc=5",
+   "date": "Fri, 01 Jan 2027 16:05:24 GMT",
+   "vu_le": "2027-01-01T19:40:34.920140+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Buy Coinbase Near $95: Users Are Fleeing Binance, Giving Patient Investors One Reason to Size In Slowly - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXBXT2FGRmxKakdVVk9RZUJoclFrRGhKMlJkYTJKOW1DZFcwRUcya2toNjhtLXpyTkFYVlI4ZE9UVUNyUk05cXF5V2oxUHFuVV9iNU9ONFcxdjZOdkZTUUFQTW5VczhrMTdubFZfUTVfRWQyV3ZiZFBqejg1Y25EMjJlY190VHpyNTc4bGZFUDNGVTJEY2c?oc=5",
+   "date": "Fri, 01 Jan 2027 17:57:58 GMT",
+   "vu_le": "2027-01-01T19:40:34.920140+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - The Globe and Mail",
@@ -6428,42 +6456,9 @@
    "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5",
    "date": "Fri, 01 Jan 2027 06:05:36 GMT",
    "vu_le": "2027-01-01T07:50:35.006561+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Energy Stocks Investors Are Finding Through Oil And LNG Supply Risk - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNejFZTGJKQktLSHhac2tCYmlLbmFOR09RTGNtYzBhT08wbEg2aGozTXVaXzQ0YV8xMXhqSE9rcThyU2tIY1FDTU1DTU9JSDVLcHk5OWVJbU5qVUFnWnZaX09leVNTQWZpVkUzY092MVpGZXpOM1BMQmNQcDFrN2N0M3hILTlzSW9XN1l0bHVscnp4VnAy?oc=5",
-   "date": "Fri, 01 Jan 2027 07:06:37 GMT",
-   "vu_le": "2027-01-01T07:50:35.006561+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "ONDS, AVAV, KTOS, RCAT, UMAC Stocks Rise Overnight: Pentagon Maps Out AI-Driven Defense Shift With Autonomous Warfare Command - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOajhhMkdFeHFBVFA0Vk1tRmdUVVRJY3k1ZWFycTdNNDNwOFYtOFEySElmamJMdjFMa1pFeXBEN0lYdWFaZ3RsS05qeEExVG95YWlFVzBYYURFZGJsRG9TNENfLUZZd2h3bmhueXMyaFJFRFd1MWs2ZmNmdS1adndnaGdvbFJUUkZ3VWt0UzlDaDh1ZjdKeXFwSEhWTElxX1VDUlNFWnlmYTlfUGY3aG05c1ExTWNWZE9ZcXZacTAzMXNGcGxIMzhuMDNGM1czS2VkNDBhOG0taGdHdkR3cGhMNHVRTW9iaHVlNHRJRWh4bFFTVllhQXhCZm9iUG8tSDkzVzlmLTMyZXAyT1FzcHdaQ0hn?oc=5",
-   "date": "Thu, 31 Dec 2026 23:16:55 GMT",
-   "vu_le": "2027-01-01T07:50:35.006561+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "In search of growth in Europe: Five stocks to watch in 2027 - Oninvest",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdjl0bHczWWhjZXhyM1JXN2loQkFZWjdyVm1JS2JMLVRCOUJYalVkTENNWEZCZm42ZWt5ZnNkOWZjQS1rX2pMZGJyYjdNNTVtUW13VW82WXhWa2hRQnFMY1QtWnh6a3VfWjVIRklSWG5MM2RWWjlOYXZIRjVtTjJUY0JMdU1WODRTZHNCYnlxc1pibUVi?oc=5",
-   "date": "Thu, 31 Dec 2026 16:45:00 GMT",
-   "vu_le": "2027-01-01T07:50:35.006561+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L’or progresse lors de la dernière séance de 2026, mais la fermeté de la Fed limite la hausse - www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT2Y2bjNQSk41MEw4bDVNNGlVUWk4WVphQ3lNN2RRZGVVQWRibFo5Mmk0Sl9kVWJzWlFqRzlILW5Xc0QtMlY1WTdxV2VQZ2lITS1GYnhUUjZPUVZWTGNRNWl1ZlA4U0RYZXZDakJyRFktOUs4bVBXUDZrZUpydEJ2ZnVLZ1NxT3hDYlhpNTdPZDJibEY5VlIwZC1mendCaVo5aExBcm5XR0lVSGotLWw3aUtoQlJoMWY3RjdwMWhka2Q4WUhwVHZRbi1QVUhOLVc1?oc=5",
-   "date": "Thu, 31 Dec 2026 10:45:51 GMT",
-   "vu_le": "2027-01-01T07:40:36.581214+00:00"
   }
  ],
- "erreurs": [
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",

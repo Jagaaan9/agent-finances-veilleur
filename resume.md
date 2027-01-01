@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46599.43 EUR, jour -0.54 %, soit -0.2 sigmas (1 jour sur 1), mois -15.18 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46636.46 EUR, jour -0.46 %, soit -0.1 sigmas (1 jour sur 1), mois -15.11 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -331,6 +331,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] AlphaValue initie le suivi d'Exosens, le titre grimpe - Bourse Direct
+- [Intelligence artificielle] Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - The Globe and Mail
+- [Crypto] XRP price at Jan 1, 2027 at 12pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Buy Coinbase Near $95: Users Are Fleeing Binance, Giving Patient Investors One Reason to Size In Slowly - Yahoo Finance
 - [Intelligence artificielle] Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - The Globe and Mail
 - [Crypto] Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K - FXEmpire
 - [Anthropic] Dow, S&P 500, Nasdaq Futures Climb As Tech Stocks Get A Boost From Anthropic IPO Listing: SOFI, BB, PYPL, CLS In Focus - Stocktwits
@@ -444,8 +448,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Franklin FTSE India UCITS ETF (FRIN.L) stock price, news, quote and history - Yahoo Finance UK
 - [Pays émergents] No stock market high for over 2 years: Will Sensex finally break the bear grip to hit 1 lakh in 2027? - The Times of India
 - [Pays émergents] US Treasury selloff drags India bonds to 2-month low - The Economic Times
-- [Pays émergents] Brazil Prez Lula speaks to Diaz-Canel, expresses solidarity with Cuba - www.indiagazette.com
-- [Crypto] If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces - CoinDesk
-- [Anthropic] Wall Street veteran warns Anthropic stock investors about Nvidia - Yahoo Finance Singapore
-- [Anthropic (FR)] Le bitcoin peut-il vraiment tomber à zéro ? Face aux craintes de piratage, ce seuil critique qui change l'avenir du marché - Bourse Inside
-- [Marchés mondiaux] Stocks rise after AI ra
+- [Pays émergents] Brazil Prez Lula speaks to Diaz-Canel, expresses solidarity
