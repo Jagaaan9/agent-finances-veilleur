@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T14:40:56.342669+00:00",
+ "mis_a_jour": "2027-01-01T14:50:35.533530+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46467.32,
+   "prix": 46419.3,
    "devise": "EUR",
-   "jour_pct": -0.82,
-   "mois_pct": -15.42,
-   "volume": 61.42603993,
-   "volume_relatif": 0.35,
+   "jour_pct": -0.92,
+   "mois_pct": -15.51,
+   "volume": 62.59588317,
+   "volume_relatif": 0.36,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.27,
+   "sigma": -0.3,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "US 23-hour trading fails to lure significant funds from Hong Kong, broker says - clb.org.hk",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeVJnUi10WDMyMzI3YzBCMTlKdk5GTHAxWng3RVJzV2JpOWJEcE51TmhQcDV1aEZ2dkJmRUI3VFd4VHFVOGptWkZJMTVNX2toWFFwdVlnNjBUM2JTaXNQTi11bWQ1U3hhXzZ3TWVBcElNM29KRERydm1MN3MzYUtnVnFnN3dJQlBWMXZNUHpGbGFidEpXMFZoUFpjR3AtZlE?oc=5",
+   "date": "Fri, 01 Jan 2027 11:44:12 GMT",
+   "vu_le": "2027-01-01T14:50:35.533530+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "RDDT Stock On Track For Worst Single-Day Drop Ever — Analysts Cut Targets Over Google Search Traffic Concerns - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWXU0NnNtM2lkZU5NRXN4ZVFiTmdHeFpYVzQ5MU80RTNOOE1XdU9SdEJJaGV6X0pxbF9PUTkxV3hrby1IcXBEREJURHV2VzE4VS1iRWlDbnRwa2t0cXpwYzlVVEZmZXZoUmd4RF9Gd01KT2VBaVRLeVZDVzJicHdRWnZJMWM1MmNmZUdqVDN1cUQ1ZkVwSGpEY0FmS0gyaXVDMmpzbWdUTWllLVVrbHV2WktSQnJaSllhaThSZzBXVENkeXRpMk9qRWt6clVQeExRMUJhZ0hSdDNVbTZQektaSThMRHJZWG5IMDRkUnlINVZnQV9nUlFsZG5sTTNCRDht?oc=5",
+   "date": "Fri, 01 Jan 2027 04:59:14 GMT",
+   "vu_le": "2027-01-01T14:50:35.533530+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "No stock market high for over 2 years: Will Sensex finally break the bear grip to hit 1 lakh in 2027? - The Times of India",
+   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWkZOcFEyVkhTMUlCYmdaejBfMlZPeVVUcnNqblo1SU1NNHpJRERJZmJuX1NtZTlKLUVVd1NLTF9NWVBUS3Nlc1Q5bnVibHNsLTk3Ym05VDBNcEdDR2x2ZWoyRFpGQmNuN0NpLWpEXzBGckh0eDZzVV9kSm8wNlNuZlNwTnBzUTFmSF95NVRlYjlQU0ZqVGxrdXNfUUNaaGdOQW9uQmU0YkVXRGZHR1pxeHVoX2xMNlFOVmxlWmlnaGZ1ZWpRLWlCWjd5SjJKREdsaTQzM3duY2RuME9RT0dmaTF4c2Nkb3ZUcUFiVjBZV1BBQk1nUnkwTnFDYmFPU3JtN2thWkx2LUlGaEt1YVhCRlpMTdIBmAJBVV95cUxQa25DNUZHOEZPYU9jNjMtNHJkYTVzSXNzbHk0MXhaRlg5TlR3dTdNY2pDZVYxdTJNQVNrMnRMdURTdEVBSThFbjJ4Z2JOalV6Vk9BSFFKTEx0MGtSNC1yUnBsYnk0ZVNfMDZYZm1oMFp1TWx6Q1FRYmRGRG1pRUFncEJFY2MzcVlCY0tDRGhiYkZveHByZDVJdy1VSzRwV3FtSHZXcGx6ajdYUFJuMW1TdkpZUEhTSU1iZVMwM2Jfd2F3Y2ExM0JCMm50Slg2eGVwSlluTlRabGtoQ1hCYmJyM2Y4Ylc5ODZGdnJ0Tm93d2swd1ZxVmIxek9fUzlNemRkc1l5WjRCWnZKV01iWVRXNndDVXpmZ19y?oc=5",
+   "date": "Fri, 01 Jan 2027 14:41:00 GMT",
+   "vu_le": "2027-01-01T14:50:35.533530+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Tom Lee Says Wall Street’s Buyer Strike Is ‘Largely Over’ As Chip Stocks Post Best 2-Day Rally In 24 Years — Warns Against Playing Defense - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ2hWanV4ZHR6NmRfN3ZOVTg2LTR0bGE0QkdZbDRsWF9GY1psX3dEbVdudHJKUzVVWFNsRnF1YW85R2pxc0s1dVJZSjFRWTgySzdMRDBaNzhWbVlmTWdIVnVnU0tKcG1pM1QwU0l6d25VQjh5YndXOUo2dVN6d2tvTkQxSk5ONzB6WjR3Y0pfdTZRYnZUMVU5R2J1bkZXM0NWUkpqZGxaN0xYb0c4QzdtQUhYRnhvNWkxNTh6NU40dDdyVjAyd0xVVnNSLWtUQTU1d3lv?oc=5",
+   "date": "Fri, 01 Jan 2027 04:40:14 GMT",
+   "vu_le": "2027-01-01T14:50:35.533530+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNEk2ZG1aTG44SFhlZml2Rk5kSDVnWkZyNm1sWlhzMUtVWEZtUG50d0U3TUZ5T0N1R3FScl9DeGtkWWZlOFdEMmxzY0g1TUc0OHE2a0VUS3h1UF9QQmEyQWQ1WVczNWNoQ2E2bmFrVDVVTWowU2ctSVVmdG9fVHdXMDg2YWZPOEZXejNrVHBZQnlqNjdMeWZvdERFeDBrSVVhWTc4V1Y1d2F5ckQ5MXpaUHVJcjB6c3RVRnlIQVUxNEcwQXpoX1FGTWVvOGo0Z0NUV0w0?oc=5",
+   "date": "Fri, 01 Jan 2027 13:00:00 GMT",
+   "vu_le": "2027-01-01T14:50:35.533530+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic Is Up 74% Since Its IPO While Amazon Has Barely Moved. Is Amazon’s “15% of Anthropic” Being Ignored? - TIKR.com",
@@ -6421,47 +6456,9 @@
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPelBfZlE0aW1qTFlyaHRqWTYxcTVqWGhkVUZnVTZpTHdtT3dkZF9vUDlDTU42NlhlSmlwRzg5Y0JSSGRqMUNnUXJnMlBUNFh0bUJwcHZwdWE5QUNYTkI3OUlhdDVtNHp1WFlTcTlDQkJQUUR0cTNKTWhpT3YyeG9ONlQ4MmtCZnN3bk04Yi0wSEFmQ0hfUW44X3RBamxRRXZJdHhablFaTVEyVktwSUtyazBwV3BCMlRBQXJfcA?oc=5",
    "date": "Thu, 31 Dec 2026 13:00:03 GMT",
    "vu_le": "2026-12-31T21:40:44.090788+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Is Nvidia Stock a Buy Below $145? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTEh0QUNLOVVtS3NsSzBfdW93a2lMdDI5dGJjNlJ0NUdyWWdPU1pUUjNLU2gyZy13eGRlS29BQ1FGVTFIOEtleHRLemRRVmY5dEVRb3R0NFlMYi1hSExpMTZHNlJnU3dDbXhSWkFfVDl4NnAycnlUMmtZdWJrODlYRGVYYWU5X0VfQ1lsRnhDYkdUM2I4QkMxUHBXQm5DSExIT05ZX1Q0ZW1rTzVhY1NIYVlHRzRsYlE?oc=5",
-   "date": "Thu, 31 Dec 2026 15:52:55 GMT",
-   "vu_le": "2026-12-31T21:40:44.090788+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Fell Below $50,000. I Still Think It Will Top $100K by the End of 2027. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMVJQQkhBMkttMERldi0yeFRqSjlkRkc3am1JdjdQbGZTU0lJeVRyTnNHM2NCWVBzNVdWVDZCbkhRMmd3bm5lZkhadm40dThMSzZmVEd1ZGxxdlp2NVJXc3dzRUdTNVFfRGZ3d3ZnbzhpbE0wRElqY1JaTFVILXNHQlJUVlZ3dDVBU1RGZXBDeHE4ZFdu?oc=5",
-   "date": "Thu, 31 Dec 2026 21:20:02 GMT",
-   "vu_le": "2026-12-31T21:40:44.090788+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Watch AI Chip Supply Constraints May Persist Through 2027: Sandra Rivera - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUmlPdmZ6bWx1dklHa1hQUFpkU0VsVmFzQ3ZzcnZ2bG10NENJZ0UwNEFrUFlwWnRNTExKRUExVzdtMEE4ZElUU2sxQmVUQ2dCMTY2Y2lDcUU5VGlmcUhIVFlaa3VXcm9kZkhUWXZqUEV3cDVNVjJDd0pyQmtId1FEUWxIbUVLWXhuMm5JUmNNUmdRVTFyTndpRzRhVlVhOEh2U2hJUWlFdGpzVG4yRmpz?oc=5",
-   "date": "Thu, 31 Dec 2026 21:18:23 GMT",
-   "vu_le": "2026-12-31T21:30:38.464236+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN3YtdEJBVExqRGN3ckFVeWt1QjVPaDBpRHF4eDk5Ul9WUGZETi1nSWpEWGJqbHMwUUUySWtZaWhRY3FGaHFuR0prYldtRm55ckdDdGlpVkxVbkpSbG1ubk1DR20yb3I1TFhTa2phX0pLZlhBbnpnQzcwQUxFOW0tdDJsTzB4TExZb3c0dFlHQkU3U1lEZGh6a084WHM?oc=5",
-   "date": "Thu, 31 Dec 2026 21:07:56 GMT",
-   "vu_le": "2026-12-31T21:30:38.464236+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Vicapsys Life Sciences 2026 Reports: Merger, NitroMist deal and VICAPSYN update - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNGN3VXlzbDRFX1p3di11V0hEVGFuZWo4OUVvUnBTWmtjWlF5WVhOX21sVURoWXFWdGlLdWF4ejRBU3B4T3hPeVFsYWl0OUhaX2lRMTZPWXhmT2NHOVdpLUdmb2pQcmpGUkxYaEZkQzJTVVo2U01OZEZoTjZsVS0yYjg4TXBaQklfTERmV2tReUo0U0U2VDNBSzdGSnZCdWpTUmpta19uYXdGQmRXMnpVaTE0REljQUFqVlN1WFFHUGc?oc=5",
-   "date": "Thu, 31 Dec 2026 21:27:17 GMT",
-   "vu_le": "2026-12-31T21:30:38.464236+00:00"
   }
  ],
- "erreurs": [
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
