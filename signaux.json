@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T10:50:35.508825+00:00",
+ "mis_a_jour": "2027-01-01T11:00:36.279072+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47011.39,
+   "prix": 47071.8,
    "devise": "EUR",
-   "jour_pct": 0.34,
-   "mois_pct": -14.43,
-   "volume": 34.36167802,
+   "jour_pct": 0.47,
+   "mois_pct": -14.32,
+   "volume": 34.85300715,
    "volume_relatif": 0.2,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.11,
+   "sigma": 0.15,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "L'Europe ouvre en baisse, pénalisée par le pétrole - Boursenews.ma",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2ZJNUI2OEZnLVdsNUc1VURqSE9mbjJrWjE3YklkWmxLSW4wekN3ZDZRX2tWOWJZTGtsYlJqMWs3X0l6SnZGTzlOejdEQkdkZ0tCNVFrejE3MXpQNE5xeXZOellBY19zQ1BLMFd6Ym5mWEZHWDBkMkgwTmU0MHNiNjZreUtrZkY3WVBwY21ucw?oc=5",
+   "date": "Thu, 31 Dec 2026 14:47:55 GMT",
+   "vu_le": "2027-01-01T11:00:36.279072+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed devrait augmenter les taux de 2 à 3 fois en 2027 en raison des préoccupations liées à l'inflation - KuCoin",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzlhWGUwYWhDVzhKZGVXbkVmMUtWNlZOT2FWVlVNWlBhQU1BY1RMTWQzZUZTN2pjU2staDc1Q21lSFVfSl8zLUw2SG1oMjctaHZGOTVqajFRR3FHUm9ObTlfMDJ5dURyWDh2MjBqR1FVVjFkbzRvM2VtYVBNMW8wcHNENFlOQjhTcEdESlJuOHZWaTYwazM3QXg0ME4xekMzUHRLelRTQ1o?oc=5",
+   "date": "Thu, 31 Dec 2026 14:58:15 GMT",
+   "vu_le": "2027-01-01T11:00:36.279072+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO - 1470 & 100.3 WMBD",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGpfLTJlUnlOZ1Y1cl9RY25fODlfdjZsejVnM0hRRks1R1A2cFRDemxjMG5vWU9lWTR0VjVSVHROWWRSNXg3Y3c2U3ltWFFidTVIaXVZZm55MF9UdnYyY1JoOWd5NVd5NzNDM05ueHN0cWtDbjlVUDZObnVSUjZGcWNkOGlfZFdqcVVxaWhLYVgtSTF3Q3RNTmNYZ203Z1ZvVmh6VHprbGg?oc=5",
+   "date": "Thu, 31 Dec 2026 11:53:36 GMT",
+   "vu_le": "2027-01-01T11:00:36.279072+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "BYD Electronic executive in custody; firm says not related to business - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3YzcU9lWDE4VE1MOVVwSUQ0b09lY2otdGRDMk9xaDdPM3lodWRvRHRPNndqT0RZTWQ1NDRMd0l6UW4tRmxVTU9Uc3AzekdzTDg3YXJ2ZGd6YlVSd1VGcXFQbjJJRWRqUHNSTnNRTDVKQU44QW9EQmVCdEx1Nm5jZWY2UE9NQkVHOXlzTlhtSXVHOGplOFBNZU1BcnZjeFJwcVo5WlQ5UHd2djBENlczNmVQMndwN3hZX3A0clFnb9IBvwFBVV95cUxNZ3YzcU9lWDE4VE1MOVVwSUQ0b09lY2otdGRDMk9xaDdPM3lodWRvRHRPNndqT0RZTWQ1NDRMd0l6UW4tRmxVTU9Uc3AzekdzTDg3YXJ2ZGd6YlVSd1VGcXFQbjJJRWRqUHNSTnNRTDVKQU44QW9EQmVCdEx1Nm5jZWY2UE9NQkVHOXlzTlhtSXVHOGplOFBNZU1BcnZjeFJwcVo5WlQ5UHd2djBENlczNmVQMndwN3hZX3A0clFnbw?oc=5",
+   "date": "Fri, 01 Jan 2027 08:01:50 GMT",
+   "vu_le": "2027-01-01T11:00:36.279072+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Rich Chinese expected to increase investment in overseas assets: report - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaG12cGRiYTlWUGRJZjFXcUVFTmpaWkxtc1RmaDVmZF84YVNrQ0xOclVja3d0UWFsUXI5b0ZXZmRldWctQmF4M3FGUkdQSFFrYXQyZ01BZm5SNmF1NzFoLVRsZmNMNzE3WlJlTWpqRF9IWUx6WkFnUDlEUnZRLUoxVWlVUktjdF85RHpRZ1pxZHprYWo3UW13LWF5R3RLZW5IZ0FrTDhxeDNZSVpfNklBdE9YZ05fTUZQZ1NLakQzWHFyZUNfaFdNcU85aFFRUdIBzgFBVV95cUxPMFJfNG8yWlg5el8zTXduRjBNQVczNmpwY2NrbURCRWdFa3J5THdwdnhoX3J1ZDdHZWdlTmxXb3NBVXlJSTRBMk5yTGFpSlNtdnVWSjc2eFNhNGFZUHJuSXZ3NzU0dUVhb0RUNHg1a09MQzFlbmRySFpGMFp4MDRNdTk5R3pvdFA4dWFPOFV1ZUJMdDF6TnFMdkpTOThpQUlYMzdjR0FtUnZCNFZ6LU03ZUtxbHJfWEFxRXQ4dlJ2OTBNam1ibExkdWVfTkI1QQ?oc=5",
+   "date": "Fri, 01 Jan 2027 02:00:26 GMT",
+   "vu_le": "2027-01-01T11:00:36.279072+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Nomura - Stocks to buy: Top recommendations by brokerages to light up your portfolio in 2027 - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTHNXeVNPcWszZ1JNWVpVdDV3T2ZZcmVzTXJZbTh4X1V5RWhUZlZRdU1hNTlJZ0JMRkptRnhHN3dna1dNSF94R2QyZnJfT00xUThWc2dNX3ZZS2VPbnFWWjhxX2dSYS1wQUVnTWhwdl9jOTFqV0trbVgwVkJFWWNiUmlCUEl2VTFQSUloR1JJc3RoeFZxWURfamkwd1VrMHVka1cxNW5kZVc5V0dZeXZ4c3dGTTdvY3hMalFSNkdxdkpZekY3aHYyZWFKbUlJSko2NG00RVdPdVdtemlyWUY2RUtOM2JSTDNJclVWRjBvTXU3azA?oc=5",
+   "date": "Fri, 01 Jan 2027 05:35:58 GMT",
+   "vu_le": "2027-01-01T11:00:36.279072+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Could AI Crack Bitcoin's Oldest Mystery in 2027? Franklin Crypto Says Yes - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HM1A5X0RacWs3S2QwM3RsOV9XQWdXNzFMQnRWY19OdjdVY3ZJMlQtWTc2bkxONVNtWnRJV2hUWWZkTUZIcmxwRmtuX0h2VzAyd0pleGhxX25JbXpDVnFUYW1mM1NGREpxZDJlc3oxNA?oc=5",
+   "date": "Fri, 01 Jan 2027 08:15:24 GMT",
+   "vu_le": "2027-01-01T11:00:36.279072+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock (ANT) Drops 5.65% on Final Day of 2026 After Claude Privacy Leak - TipRanks",
@@ -6408,55 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYThVdXhMRmFtWVpyWW9OcjRaYllRNzZPdHRHQ1Q5T1pnS2Y5a3YxdXpwbjlUMVRLOWFpS2Rvc29pRnhWQ3lWbTdGS2ZvMDVpNzl0S1U0Y19mNm1nUXMxMWw0YjVpNTg5Q0RDSW1Kb0FfR0JsR3M3VC12dVlDUkJsMnYya21yQjZidS13dFdjMUEyak41LW4yWW85elhMbS0yZ0xtMzNOaUszb1ZDY2ZfaEQwSEhmN1RSNUxEUkt3UzlnaG1fS2lwX21iMjRLYkpMVmZ4dVpB?oc=5",
    "date": "Thu, 31 Dec 2026 16:15:06 GMT",
    "vu_le": "2026-12-31T16:50:40.058842+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 en baisse, ce qui est attendu en 2027... Le Journal de la bourse du jeudi 31 décembre 2026 - MoneyVox",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcUhEMGNJUzJJWlhGVkotdnIzOV9GMDgwTVFjdVFadzRYVkdyOHc0VV9MZmhiajkwa2NMLXNDYzdwZXNIRU5MNUFPNjhESmdTUDJMSXgwLUtYWS1vc2NEekliSGNZSko1LTd5a3htUmltMmJCSHBSWkNSVHRZZHhEbWN3N3FIZ0hpU0dwVVVlY3J5Z0U4VndHdkp0eG94cTNfVzNsV3pwa2dyNHF5dXdwNnJna2RlbWNzeWVDZzY5TG5rd3hadl9tREQ3dHZiQ3RvRmVUTURYOFpOQQ?oc=5",
-   "date": "Thu, 31 Dec 2026 16:37:02 GMT",
-   "vu_le": "2026-12-31T16:50:40.058842+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourses mondiales : une année 2026 dans le vert, mais à plusieurs vitesses - France 24",
-   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQNUt4NFZpaWVIclFIVEJ6WENPak5SQkdpTHU1U1o1d1VpQTNURVp1M0h5RmZFdXpGaGg4V0txblVmWDNuelF1MlhDMDJ3MS10ODZRUkU0dFJ6WmZacXpZLXVURjV0Y2EzY2dQX2liX3RyU2Zzb05JVUUyWHNOekVKN0g4a0RuZFladVVmeE5QVDlBZmhFWmg2eVFsZ25WQjFRaG56ZzhtSlFuZG1wX1RHaEF5c1Y3ZDVyTWtIZDVYd1NjcldSYmZuVDJGbDh5ZnRDc2hRcnZvWllJb2tocno2TVJfNHBJOTU3WU1LdU5kM2o3OXBBdWpYR05aOTZOUQ?oc=5",
-   "date": "Thu, 31 Dec 2026 09:10:15 GMT",
-   "vu_le": "2026-12-31T16:50:40.058842+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Nvidia : une réalité dérangeante se cache dans le compte rendu de la Fed - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XNV9icXdueHNySU1iVnpKNFRrdlN0aExQdU5FMGVFZmVoemdKNnNmXzcwMk1iQ1AxQnEtZ1lEdkxHRXhPUVJrVFlxUWh5TUJaNV84VW5BTm1OTDlXZk83QnczSmlHUQ?oc=5",
-   "date": "Thu, 31 Dec 2026 08:12:49 GMT",
-   "vu_le": "2026-12-31T16:50:40.058842+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "U.S. defense stocks slip premarket as Trump notes ’extremely good’ Cuba talks By Investing.com - Investing.com South Africa",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX0RoYkRqeE1falRNN2g4RWVoSkpYNWE2T3VFX0ZMZ0JJcnlQRmJmTEtRWVJjQVJTaklUcG4xemc2cmM3LWRHQU9MOHlPeVJDaTBja0p1a0tNUGF2WEF6RkdiS2NvblE4Q2N3c3l0V0c0Z05RV0k3S1JRQzJOd1RUZWZLNkpiNl9xQm9WbTJiQjhIbjBaaHduWVJISm1ueU1CRVBqQW5zTEVLWTFyOUdlaUxOajNmRVBsQVpnQ3hZSVphOGZIOEJQUQ?oc=5",
-   "date": "Wed, 30 Dec 2026 20:19:47 GMT",
-   "vu_le": "2026-12-31T16:50:40.058842+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Dollar may wrong-foot bears again in 2027, say investors - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMVVwbWxpWWZDdkU4S3BTdDB3NHB2YjBsTl9pWEdnekZWXzBkTWQ3LUlpUEZ3Q0UzclNEcFNLdmE0bHp4N3Q1b1BzTjM0MUJaY3dJNzE5ZXFDZzE1ZjQ5cHo2V29qQmFrcWJHejR2cUJhay1lWHg5WXMxSG5uRW5mUGdJTEtUSV83bkhMUnFHbEdHci0wRjc5RnpSbzltdUpoYU9YY21jVmFIZl9ZbEx3RXpSanhKdG8tU1JQVWNkZWtJeHAwRnV3QXdmM3nSAdIBQVVfeXFMTnh1MzhCWlZEcnR1VlhmOVRSU20tTDh6SmdhLVBjeW9qUnZ4dWFySm8wQUhjXzJZMlFBbF9ueldQZHhmTTJleTNDblpwOTlrZXAzU1pJeEFnTnVpSlRzcUVEOXVhU3ZhYy1jOHVUYzZSVUtEdFZ6ZFZ2c1ZJYnNYUGV1Uno1eE9GWl9UMVFiYVdveWhoUkw0TjNheVVqV0Q1emU0cThVX3dlMmhEZThTazBmTFBVaHNndEtTeTJfVG9uY1VPd1p5eXEzX1djcFFyODVB?oc=5",
-   "date": "Thu, 31 Dec 2026 15:07:10 GMT",
-   "vu_le": "2026-12-31T16:40:35.868549+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "My Top 3 Under-the-Radar AI Stocks for 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORXJIazI3U2M1TG1QRHVLMnFTOFVoeGJSTGhvNHFwQkNKVDFtMk5pZDUyQ3doMW5UblFsRWZfbkJWc3RDZFVHaFVtenpITzRIT0lST05IaFVvd0t5V0J2Vno3ZUlGRXR5Z0Z6bEgxUWg5dTN3cEsyS0VGWlZiTnZSMDZ2WFFGbGs4eDl5QQ?oc=5",
-   "date": "Thu, 31 Dec 2026 16:21:02 GMT",
-   "vu_le": "2026-12-31T16:40:35.868549+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Great Outdoors Group Formally Launches Tender Offer for Sportsman’s Warehouse - SGB Media",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONWlUTXAteHUxbFMwVzZMS29fNmdTTnBBN1VnckVlWXZDNmNtX2NUTmVMcTJTbkFVanpDNGdNa0lnY2dkME9hNG93c1ZXYW1OYlRIQkI2WjBoR0l2aXVSd2FkWFdnWnUxUWhaYzhTT2dqdDVDYklRaUd4ajI5NGtGWkNtT1BydWJKY2R5M1ZaYTJzSWg4azZLbDlPWDE2dGhpTXlpbDhuVno?oc=5",
-   "date": "Wed, 30 Dec 2026 20:58:52 GMT",
-   "vu_le": "2026-12-31T16:40:35.868549+00:00"
   }
  ],
  "erreurs": [],
