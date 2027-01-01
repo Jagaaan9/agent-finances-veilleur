@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T12:30:35.720033+00:00",
+ "mis_a_jour": "2027-01-01T12:40:34.794151+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,11 +214,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46930.08,
+   "prix": 46931.39,
    "devise": "EUR",
    "jour_pct": 0.17,
    "mois_pct": -14.58,
-   "volume": 37.28709153,
+   "volume": 37.310338,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWXZxaWtiUjZZU29QOTJDdVpUajJ5eGhBWUFObEt1WEQ0Mk1IRWtTWDZqMzBmUFBWSUJnZzRSLXFzaVdRQUtNQ0xxdndEZkxmUmloTjNOQUsxZ0VTTl9nSENGTWYtRHJSVWZaLWEtelRzWWxmR0pmM3E3bGFHbHI0c096TUdURjZJUDVFVU1jRF9nRzhnRW4yeER0Mm55d1Z6dWNYdFJqamYycC1RQzVXVmxkUVhiR0U4WGhzWGk1MnM1ZEk4eG02ak5NdzJTN2FjZEFfdDh5c284T28?oc=5",
+   "date": "Fri, 01 Jan 2027 12:16:43 GMT",
+   "vu_le": "2027-01-01T12:40:34.794151+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWmZleGl0UTRjMmlwUDNYTF9UcWpVQVV1R24yOGlyN0I2b0NnaU1XcEVuQnFQWHBFU0VsUkhHd0V3bE4yZFRaRHdQd0JhSzZXMHBoN3FYM0trd3hHWjBGSW16bS1UaDBhR0w2dEJJVXU2SlBDUm1URzZwMkR3c0NWcDZfTHJoSHFOUTZNd3dJblRJa0JkclgxR0dhZGhXbGdEY3VvSVlfU2FjMnktWDJRLWVsSXhwb0pVQUhjY3NlNkpXVkhzSmN4bDdsQkdNdkRiQTRyNk5fNzhrUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 09:47:17 GMT",
+   "vu_le": "2027-01-01T12:40:34.794151+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Santé 2027 : fin du remboursement des ordonnances des médecins de secteur 3 - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYzBkQkFMSFAzQVRMNGJVX18tY1NxVi1FNHp3Q3JRVTFjUFotaVVLWnJuQmlDejU4eGJ3QUFYU05SN0dudW5LenlqOWJlU0hCTmd5S2pUUHRFVUtuNUxvT3E2bmpYN3hKMnJPRE5yV0x4ejZBUGhWX2FCeTRBeUlUZDEzZUxVSks4aFBfUlpxbVlDSl9CcEhGQXNTUnhaZDQtQWFJVGQ3Qi1MMUNFeGpueEpNQS1PVUlZMzlnbzhkM2xkRlNOajM2ZUoyMVNmaUtTYVpEY0lfY24?oc=5",
+   "date": "Fri, 01 Jan 2027 08:17:28 GMT",
+   "vu_le": "2027-01-01T12:40:34.794151+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUdsSkxhamVVek9DNVVhckhwckVBQnJXdXJBSElwZWlkS2JiUUpNbzRpeTQtMmpzNkEwSEVvWEFqM2RsS2JzSkJyRVBYazl4NDI4Z2otMFdEZzNBa0RfVXJQS2ZVQTR5RGx4ZmwzRFJWLTBweDd5aE1OT3F1VGRyb3VCSnAwUDNqbG1jSE1wWG5OLXBQMUFJUzczT08xS253MUwzNmxWTnJxeTNzRlJ2c1pSQmVESk5SVV9aUGQtMA?oc=5",
+   "date": "Fri, 01 Jan 2027 12:08:00 GMT",
+   "vu_le": "2027-01-01T12:40:34.794151+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Alphabet expects to match Nvidia's AI chip production capacity in 2027, Reuters reports - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORVh6OUxYVS1mNU1lRlp1d0tpLU1YcHlNTVcyX2VsMEt3bUk3MFlkaFp4dDZKcng4VjZOMzJsbUhFRmVHYk45Mnc0dE1mdjJzamtQMFE4WHlEQ3Mtbmt2dU52MzNSZ2tiaEZReHdqc2ZRY09JUEZSTnhzcXgyODRsNmlQaW80b3hpRDE4NUtidlBjZndHeV9XaVRibzhuSDFjc1BJOU1NYk1MTzRxOFZuOA?oc=5",
+   "date": "Fri, 01 Jan 2027 12:02:18 GMT",
+   "vu_le": "2027-01-01T12:40:34.794151+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUzA1WjcwNkZnVmFaNUZPV05tSnRoSndpdmRSc0JLSUVxX0NHQnJpOFRuX1lyMV9IZkVGanRwc3lyZ3Q2ZjZ1T2F4VXpVUUJiUXJpQXE2LW14SmxUZ2VtMFZQZWQ1LWZHUEZuOFdXYVBhbENLRTV1NUx0aUxYTWpLdjNBOUVOM0VrdjdSbUpqQ3drbDdMUkZocFhTckxrekpzUFAwdk02ZTBWRW9QdEk1aFBiNGNGTDFsRVd3Q2lxYTVnTlE?oc=5",
+   "date": "Fri, 01 Jan 2027 08:15:01 GMT",
+   "vu_le": "2027-01-01T12:40:34.794151+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Wall Street finit 2026 en baisse : les puces reculent, Anthropic perd 5,7 % - InformatiqueNews",
@@ -6414,49 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZU8zeDFNMGoyLVlLakk0QlJQQlB5SjhfZzRhcm9jMW5McjF5ZDlEOEhzVU51UDlveF9XXzdIYjRSVDhKZEt3MmtIR3E2OXRuY1RHNHlld2JWdDlENGRJV2QyNFNFYUs0QXhjOERrWHN6UnFBU3ZhcFN4by1BaUNIUDktQzBnWmQzMExFUFN3UXlxVlh1cFVjSUY4b0FMaTBqN2lwWktRejk2aE1CbGZxT0FEZnB1dEprS1ZlYg?oc=5",
    "date": "Thu, 31 Dec 2026 10:58:57 GMT",
    "vu_le": "2026-12-31T19:30:41.192081+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27 - Tom's Hardware",
-   "lien": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORU5ZUDkyYkprcjl6Z3FkdENpWUlnMm5Vb2FPUVJyeng2a2E3dkd2eVMwVW9kVG1Tc3dpRmJVU3lpdHFjRjJmZnpNSzFqVHNib256OTJZQmltdG5KR1FRZWotN1A3eUE0aGkyYVAzRmpLV1c5WkhQd0RSLUdOaUdCOUROdnZvYXZwb093YWt0enI0YVhUU3ByckxrWHNyNnNQeG5sZi04WFhTcDRHZHVrQTU2VlBhWnhra2lFTHFmUHZHaTNQbHFnVnRqRjBWcUVmOVFjOFR4Y0ZsMzN4U3E5NEtMamZfWnF6LWcxb25hNVNGNGkta0djUENOMGhheHR5WHhvTlRyX3Zzamk5Y2ZHME45cXNzclBYbFQwTHJaVnVIWTFZTkNDeVIwcFFGZXJZWmlXMjFmamYwSTVsbDJoZE9vQjJuaVlCeEd2OHYwVzR5RUN6QjhDLW5FN0dXTHpOblFSZWp1MERsTVN1?oc=5",
-   "date": "Thu, 31 Dec 2026 17:32:23 GMT",
-   "vu_le": "2026-12-31T19:20:39.428438+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Billionaires Quietly Loaded Up on These 5 Stocks Before the Sell-Off - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXNqdlpQV3B4NVcySkVRLVdzTW1saTloSFo5a01UWjJhaU9peVJOellkd2g5MzRHOU51VGlSRkZLOHlKMmg3a1E2SllGRF9aY3ZfLXpQYnlzLUE2MG45anljYkJ2cjBpRDV6LU1rMkhKZi1JYmRQMHM3WWx2dVhSUkFzVDJUVXdVYlFzVDctaTJUMHVLeVRxWDRHTld0YUNFNFFV?oc=5",
-   "date": "Wed, 30 Dec 2026 20:42:05 GMT",
-   "vu_le": "2026-12-31T19:20:39.428438+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "20 Best Large Cap Stocks For Long-Term Investment In December 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd0hKU0pJNUFHMTNOZmxNTldFWEtOR2pKUWtQS2t5YXpRd3g5S1JhSHhTRHRnN09kYjBncEZCSjNnUFRtcmtCVW50bnR4eVhnLWI4cm9rbXg4YlM3ZFFLQnpVRjZ0MTlJMXlOVmpOeWxUTGlfSTBnZzNjT05jdXEydmlRMFdzOWVfMXZBeXdsWmhfaXVYTlE?oc=5",
-   "date": "Thu, 31 Dec 2026 06:51:10 GMT",
-   "vu_le": "2026-12-31T19:20:39.428438+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why Is Anthropic (NASDAQ:ANT) Stock Falling Today? Claude Privacy Lawsuit and 303 Million Share Unlock in Focus - Stocks Down Under",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82UHFYVHpyNTMzTVBvcjJHbnFOUGQyMWNGS01zWHkyclJZTnJmWGdJaHhDbExaNGJsMEtDekxlSXZIelhCakgyZ1pfQWc4RmQwRXcwc3g4SEtlUDc5OVlocEJwTmxMQXpyQlZvUXZ4ZXFYcXRVOGkyRjUxcw?oc=5",
-   "date": "Thu, 31 Dec 2026 16:34:28 GMT",
-   "vu_le": "2026-12-31T19:10:35.156194+00:00",
-   "a_lire": true
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORUR6YW1GcGw1ZTEzOEZtNWxaZHU3cTRYT3kxOVN4WGhxY2F4dVJmZFVFNUFSdjh1WFFsNUY1MHlaRDI3ZDlTRjZPaW5SNWtaNHZnVTB0UmQ0dXNXOE9jSDRKQXRqNXdoS29RQ0V5Zk8tdEdPYklFT0dUYnR0ZF9Tek94eVkxSXZFMmkxZ195XzdaZ2NfWkJSdw?oc=5",
-   "date": "Thu, 31 Dec 2026 17:30:02 GMT",
-   "vu_le": "2026-12-31T19:10:35.156194+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite - WHBL News",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcHNkWUxkazZDQi1YdWlxTWl6NFpGWEJlZEFTd0RpSTVieWVyWmVfNEZ2SmZjNmZqcU5KdXVGRjVPRGVhZnN6S0VfZXhnYzNiTkdrLTk3ejdSZmNlUjFvdHI1RFJiNDVoeG5tNTNJMEl4VzhaMEhSdjBVcVFWdzFKV1duQjlXLTJoMkpPcnkzdUFUUlIwcVZBSWx0d2JwN2RUWkZxQVc2dEh2cEE?oc=5",
-   "date": "Thu, 31 Dec 2026 13:52:38 GMT",
-   "vu_le": "2026-12-31T19:10:35.156194+00:00"
   }
  ],
  "erreurs": [],
