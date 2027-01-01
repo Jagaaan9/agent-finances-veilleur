@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T18:00:38.163820+00:00",
+ "mis_a_jour": "2027-01-01T18:10:49.589484+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46690.09,
+   "prix": 46657.37,
    "devise": "EUR",
-   "jour_pct": -0.35,
-   "mois_pct": -15.02,
-   "volume": 74.73512721,
-   "volume_relatif": 0.42,
+   "jour_pct": -0.41,
+   "mois_pct": -15.08,
+   "volume": 74.826234,
+   "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.12,
+   "sigma": -0.14,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "How Aussie shares measured up against the world in 2026 - The Australian",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXBEQllud1U5RlNocXRpNUhBRGJqZjR2OWxNdnlTY3A2YWpWQmVoZ0dWN05KMGl2Nm9JajNRYkRkbENnb2JsTW1JOVM3YmhScnhYS3FNRGtDVXhvZlZtNERsWmktVTZaaUU3RlZ6YmpTNkl6YmdWbXh0N25EbVMxdEcyTEVSUElIRVpaUV8xcGJUMHNWMlVPdmlPcDZFRWswRG9aM3ZKcW9sazdSbEhhMC15UWI5eHJuMnFSNC1ZY19sT1hiMEEwc3Jndkh0WjMyMGR1UjFkSm8taFVFaTh3Mg?oc=5",
+   "date": "Fri, 01 Jan 2027 18:00:36 GMT",
+   "vu_le": "2027-01-01T18:10:49.589484+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Has Buying Bitcoin on New Year’s Day Historically Paid Off? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOGRLVGlXOU9wWUZldVB2bXN0S0tYdXRadDlzYWJ4QTVZZzFvcFdfRnBkOE9EZVNXdHQxVUFSSVBlV1AtMnNwU1FiVFBSVUFNRmtUZVNiRXNFdDRnRlhZSWJUQmJTaUhJRGFmOUIxNTZWbGNXRFVFcXNPYW0wa1p4R0xpWlRkdmpNMzBxdmtodTE2UEs4YTJ4WmRSZ1VoWjluTW5r?oc=5",
+   "date": "Fri, 01 Jan 2027 17:29:32 GMT",
+   "vu_le": "2027-01-01T18:10:49.589484+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Goldman Sachs names 3 stocks poised to rally in 2027 - Invezz",
@@ -6443,23 +6457,12 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLWtMeVZpcHVkYXQyd2lId1h4ZnY4dmQycmJYNGdGcm85cnl3SHBwYzF4WDdSUEtSb0VQM3lLQS1nUFk4X1BiYXd4d0ZMRERDZm5JTGd6OWlkQnlyRlNLbXpOU2Jwd00zT3F0TEdpcFFnNDlaZXJLT1p6eG04d1hXNGhzTlJWSWhiNU5DeXNFS0dhQmlt?oc=5",
    "date": "Fri, 01 Jan 2027 05:19:00 GMT",
    "vu_le": "2027-01-01T05:40:49.655923+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Oracle Reportedly Seeks $16B Loan To Buy OpenAI’s AI Chips After Saying No More Capital Raises Till 2030 – ORCL Stock Heads For Worst Year Since 2001 - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZVFscVAzaHJMSFNSUF9QQnpWeTVrQmhBUTQ3MDlyQTRXaThnekh6MGlHWnNVWFFUbzNhV2NRcDFqV1JsTmpJb3pSa0NSa0RvemhVTWdIcFpPeUg4V0FXVW1EeDl3X1VMMy13RThzSlJ5Y21NRmNiN0w1cnpLUmFUSG1SVjZLanVzSkFRM2VsVHBycTN0cFl3aDd1N3d0RFBkdXEzNzVZU28yVUlIUmpKZC1OZ3o0QWUtZUFnaA?oc=5",
-   "date": "Thu, 31 Dec 2026 23:42:04 GMT",
-   "vu_le": "2027-01-01T05:40:49.655923+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Ondas (ONDS), Why Is Its Latest Update Drawing Fresh Attention? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMEtjVjYwZFJSaGRUUUtJSkszNFM4cEEwWi13empPbERZNVFDcFZiQUQwWnJuT19Hc3I5dU9saV9QWl9WcXdtLWV0VlJqdWJic1hibFFEYUh1NTVOMW9JTnp3R2hIbWVEeVBWd1JBZFpfZU1hMklyd3J3QkJFT0ZlX2NfTjhrSGYtY0dzWmZPUHFORkFqMXpHNzRyOEdSdS1sX3lmdk5haU9hbklFRUlGeEdlZG1qTDN4d3ZDMnNR0gHDAUFVX3lxTE9YenBiNzdnRFNmNVlTa1lLZGllenc0a2hyTXM1OUtVTFFVMFdZYWdDajJkeDlwZXdCcGtLcnVfYm94N1BJMVBEbkhMQjNLWUMteDdWN2d2UlY1U21wMlowRGp2YkZYYU9JWHlZQWpkN3ZDRHBia0MydTJXeUhaQlo2cFlKXzBZQUlkNmkzQVRFS0VGVlNZTFJKbVhBdXUweTZlMlFTcEhuUVU5aU0xczR5RVFjV1hodnRNeHVNR081eEd2Zw?oc=5",
-   "date": "Fri, 01 Jan 2027 05:11:45 GMT",
-   "vu_le": "2027-01-01T05:30:38.025501+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
