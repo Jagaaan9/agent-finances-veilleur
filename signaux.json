@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T12:50:48.508439+00:00",
+ "mis_a_jour": "2027-01-01T13:00:36.965068+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46815.1,
+   "prix": 46881.01,
    "devise": "EUR",
-   "jour_pct": -0.08,
-   "mois_pct": -14.79,
-   "volume": 39.12761182,
+   "jour_pct": 0.06,
+   "mois_pct": -14.67,
+   "volume": 39.52508414,
    "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.03,
+   "sigma": 0.02,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic faces class action in San Francisco over hidden device checks - The Pioneer",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSDlGRTVJVE1GNlNRMWpHbm03VkY1U3NyMUNYMHE0TW5xVmhUNDZ6WGozMmg3TF8zLVQ2MUtGOGh0Y0tRbmZqVXd6Wld1QlNwNHkyM3Y4RkY1U0pyaWU0SFBnSFNGQXNXUzU2eUk4RHFZMXdObUhZWTNPSjV6eEtzLS1JZVhlbXpOTk5RTllFcE4xT0tHVi1oRTdXZVJVSUEtYkx1MXp2QmFGMknSAbgBQVVfeXFMTl9Vb2JlY0lPSnVCSm9yRjd1MmljeTdyXzZqS2w5RkVVdE1wMWtjWm9MZXczaXJyQkhkLWlzcG9uMzU1VURWQTh0aWVDQkNFMVQySTJOeURfR2t1VTdZaW1mRjMxUThCUU9hOWdpbVZXUWJIcmc4cEVxZ0pGT0hWU1d3V2tUU3RyQmxYZzlYWG1zc1BQNTV4Y0xtSllZVGdpd2MyNW9fU0dkQW1ncmJsTWxHTkNFWnBWRg?oc=5",
+   "date": "Fri, 01 Jan 2027 12:30:02 GMT",
+   "vu_le": "2027-01-01T13:00:36.965068+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFZ1eEFWQnNLRDl4UGx0U1ZPU0Jlb2U4Nl93UWhfYnZQWmRDTXVsZ3QzajVGVmozRkt4MUhwdGtDcDZReEJaTk9IaTlxNkhXLTRXSlVYSWpacHZVRWpmTmdBemY4UUJQYUNWSXBWTGRoLUhuRVVPNG5LRkFWSFBjZjUwUEpIZFJZTnIzTHBkemJRbFVObTZHTTBVWlJjTUlFMi1tejhhdm5EclV2M3BuYmxzQk5fWjNaUmRWUHhYNGt4bmtRd2cyU3djZDdkMVJOMXRnZjZleWc?oc=5",
+   "date": "Fri, 01 Jan 2027 12:40:45 GMT",
+   "vu_le": "2027-01-01T13:00:36.965068+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "L'or se dirige vers sa pire année depuis 2013 alors que les hausses de taux et la guerre en Iran frappent. - Quartz en Français",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02UzhfR1V6aENiU0V3TjNTV2Z1MERTOHRYbVEySEp3NndGVTJWUGpNcE9zaXdoSXZhT2JTV1dBMGVVeU1tOXBWczVLWU5makdrNERMZ3F3Xy1ma3ZMcy0ta3J2eHktdXVZNWdLREdhX29nYVVrdmNMZHJHWQ?oc=5",
+   "date": "Thu, 31 Dec 2026 13:10:58 GMT",
+   "vu_le": "2027-01-01T13:00:36.965068+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le prix de l'or devrait grimper à 4 500 USD/once malgré le marché morose - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbWV2dGRzdmpibGNYNUladXA3UHl6UVpJOWJCVm1jZEwtRGVMdG14Slc2cnp5VnRrM2ljYzUtb3VPWFUzb0FMMGRzWXhKcG5CLUd4eUJjeUxsb295bW0xUUJReVVuQWIwbEd1a1pjMFVJMGV5UzhsV2lGWWM3dHZzQWR6eEFUa0RhWmplSGp4MzhjWWJiSWRaSk1lMF9lYVRKd0IyZkVNNTFUT2tYdUpra2I3Q3ZWZEZTbGJaSkRGeVk?oc=5",
+   "date": "Fri, 01 Jan 2027 02:57:41 GMT",
+   "vu_le": "2027-01-01T13:00:36.965068+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Exclusive | Golden hour: HKGX chairman on plan to bridge mainland refineries, global firms - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRXpjRU9FSm13LUhOVElCSE1aSTRBclRsOXlXcjZPUkZwNlJoZEZHUXJERFpxZzBGN0QtVHBJMjZUNlZ2MVdnekd0WUtCSDBnSnJOY2M4SW5HZVVyUVBpUVV0RU5FaXBsWlhnclByZG9nZkxtWlpBbEJCcVFrYmZ2R2JiZmIyVTZFbWZERDBqeGpOMGpldVF0WXdoVGdJbDZmZDdsR2dmWXYwdjlXaTY2b3owXzZyS0gzcHBWdjlFcnpvQlhPeldpajU0SVF5eWRkV2tqeW9ya0fSAdgBQVVfeXFMTUV6Y0VPRUptdy1ITlRJQkhNWkk0QXJUbDl5V3I2T1JGcDZSaGRGR1FyRERacWcwRjdELVRwSTI2VDZWdjFXZ3pHdFlLQkgwZ0pyTmNjOEluR2VVclFQaVFVdEVORWlwbFpYZ3JQcmRvZ2ZMbVpaQWxCQnFRa2JmdkdiYmZiMlU2RW1mREQwanhqTjBqZXVRdFl3aFRnSWw2ZmQ3bEdnZll2MHY5V2k2Nm96MF82cktIM3BwVnY5RXJ6b0JYT3pXaWo1NElReXlkZFdranlvcmtH?oc=5",
+   "date": "Thu, 31 Dec 2026 23:30:08 GMT",
+   "vu_le": "2027-01-01T13:00:36.965068+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Ricky Chiu - Co-founder, Group Chairman and CEO, PHASE Scientific Americas - yespress.io",
@@ -6421,41 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaTI5RXBwa211ei1VOWRHblYteGpxSEUtSldfZGc0d0dDX3d6VHFEc0lQVkVVd2NrS0gwckl4LW55OFFTZ3cyc2NXeWFZU2wtUEZwQzZOdlUycnB3LVlCQXpKOENEOXF3Q09SWWU1YVY1eWpRby14NUxfZHdMSnFqM2tlaXVTUy1uSlhRY2RGUUlDNFU0N1ItbkhqOHhvaERWTTVmYUhLb2Q2S2pQZDhaMUhTM2I?oc=5",
    "date": "Thu, 31 Dec 2026 20:04:08 GMT",
    "vu_le": "2026-12-31T20:10:36.463718+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3bzNISExtVFFiaGJhRGtnQXpkeHVncm1EeElpQWNXS3NydHh2eks5TzBXbEdJWUJLdDdSQUdNdUN0dl9BeGZzLWZ2OWFZX3RMclVCOXN2XzM4cFlMbFJuSlhlQkNYNE4xd3ZySko3eTJSVW0w?oc=5",
-   "date": "Thu, 31 Dec 2026 16:10:27 GMT",
-   "vu_le": "2026-12-31T19:50:36.115439+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Latest drop in US stocks dims 'Santa Claus rally' hopes - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ1VZc0F3a2ZUZldiV3VyVU5WNjVsclBiVUZzazU0anhtTWxWQmllMW5mMEY2MnpZT1hiNGpzOVI2TmhsZGVNbTdrQ0tycUhhaGlZWXJQRGIwN1lhcnF3QU5zMjk5UjlUMkZQeE90NW50M1ZGcVlwMzFyTUUzQkRIMV9tdElVQXo3X0k1Nm9ONmFWLXVKMkNUVFdFWTJQV3RRM29aM0hfUQ?oc=5",
-   "date": "Wed, 30 Dec 2026 21:24:32 GMT",
-   "vu_le": "2026-12-31T19:50:36.115439+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le resserrement de la Fed voue l’or à sa pire année depuis 2013 - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcDhWTmhSaXBFUnVDV01EUFRYaXVldnRINTR1RWJoLTJsdGEwcDFtRkVXNlJjN09ObnhkT3A3MUJSajFrUGtlWkNBZi04Mk5yUGRMd0tFZHpVTHM1dG54VVR1VWtpQ1pjTEo2aXpBWTFWR1pyc29kYTVUMDVJYkJCdUxQLXJkOHh3WlJvaXFUcFRwM0huWmJMem1fYWJjNjdia2hwRFVsRm5xb2tIcEEtc2QyNlNzcTUwbGpEcUNzMm90ZWJqcHF6T2ZqOGZxMjZ0ZkVjQXo2VXBDaTdaYWc?oc=5",
-   "date": "Thu, 31 Dec 2026 09:21:17 GMT",
-   "vu_le": "2026-12-31T19:50:36.115439+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Rocket Lab (RKLB) Stock Looks Undervalued Following Its Very Large 3 Year Run - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR1NxWXhJZllJSmVBMkh0MVhXX0oxOVZ0MXMyREF1TjdLcHFmS20tcmZrb3pfT3V0NG9xYlFfRGh1bnF3SG9fbFdWVVlvREctMGw2QXowR2VBVFhQblBSNjdqNkQ5ckplWF92ZS1XaU1PMUVacjhKM3JfSHU3SEg3SUJ4NHRiejBVYlhKMjZ2VWFmS0wxbUZLN0tMQmhmYTFYdmpyQlVBMWxCODdfdUpuVGJYQTBjU29BYVdxRmtTdGJ6SWRXSlBfeWZWUmQ1MEnSAdQBQVVfeXFMT3N4eGo3VkZLSzc5bTRMVXp4cm45QTZaZlc5aWpLbzRENFJKc05XVTBwN2dTSnJDaDMtWDlDQWVyWnZtbmcxbGJ5NVFBWUhuTjdoZHhQSXRIM1RJczJ4WUxWdmZhR3NjYzVhQ21DUkloYkw3NmVPLTJrZER1UE1UX0JISUpJcDhZWGtETmRFZ1BLaUtERDlTN1pONnJybFZBeXhCZXcxOWtMNFo0YkhLeXpxLXFCVkVRazhXWnc4M2oyc1NhYnBvTFhiN2V3Umhtc1hPVEs?oc=5",
-   "date": "Thu, 31 Dec 2026 19:12:03 GMT",
-   "vu_le": "2026-12-31T19:50:36.115439+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "MGV: Vanguard's Mega-Cap Value Fund Had A Very Good Year (NYSEARCA:MGV) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNanRvZXJXcVJjalpwUnRMWHJ1Y05XVER2Z0hKZTJFdjRpSm9lODZMbHN4WnVJZWd0LUVRSjBTTjUweGNSRmVCZUFNdlJxU0JZd09EdDZkV0JLYXQzSENTZjctWUwyejZWQmtQNWtVdDRxNHJJNjZfMVcyT2llNDVyWFBLTUl1cGhMRXg0SHk5MV9mczk5V2VjaUlCaw?oc=5",
-   "date": "Thu, 31 Dec 2026 05:45:00 GMT",
-   "vu_le": "2026-12-31T19:50:36.115439+00:00"
   }
  ],
  "erreurs": [],
