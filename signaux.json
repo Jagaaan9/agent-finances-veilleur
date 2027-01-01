@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T20:30:38.131039+00:00",
+ "mis_a_jour": "2027-01-01T20:33:57.828490+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46412.83,
+   "prix": 46441.24,
    "devise": "EUR",
-   "jour_pct": -0.94,
-   "mois_pct": -15.52,
-   "volume": 76.40062104,
+   "jour_pct": -0.88,
+   "mois_pct": -15.47,
+   "volume": 76.4268838,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.31,
+   "sigma": -0.29,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "The 2nd \"Hong Kong U18 Ice Hockey Tournament\" Features Three Days of Competition Among Asia's Top Youth Teams - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnIxYjRKSFRDTENYcnlkOV9RQzJ1Y2RjZ3VzV2RDM0tORW1VT2otY0NwbG5ZYTJNbTB1NWlaZXh3STJNcklwNVlVRHNYUUlaZzd5T0ZaWjhzZkRZOS1maDFqOXhvWGZLZk4xOElSeDlWcEVvbGI2N2ZOLVp5VUgweFY1b3BWaHlCNHFTRGZZeG5qMEE?oc=5",
+   "date": "Fri, 01 Jan 2027 05:30:38 GMT",
+   "vu_le": "2027-01-01T20:33:57.828490+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "US Critical Materials Siddhi Merger Explained - Rare Earth Exchanges",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FTU5ZSlpVcFhJY0F1UG1tVVB2ZzFHbHAtd0xsY204QmNmdG1Va080RFhwOWk0RWdyajU0MHMtZ1RSUEtxaHNUNEh6NEVpbW44azRMYU5BTEY4a25RbDNZdGJyalNGY1p6R2FITmxzMXdoeDd3TUZtNmZXNjY?oc=5",
+   "date": "Fri, 01 Jan 2027 20:15:30 GMT",
+   "vu_le": "2027-01-01T20:33:57.828490+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Kroger Raised Its Earnings Outlook While Albertsons Withdrew Its Own. Here’s What That Means for Dividends - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxORmtieF9fVXNJMzBlX1ZUS1gzSFAwNm9fenhYNGRlRjMzVmNZczdNSnRZXzUwVzZzdzI3ZlNvVE96eVI4dFA2Zk80OG82R3JZMUxLU2xzR09DemNKVTY5MTNmLWFUalRZRXI1RWZsbnpSdERVWWxyaFNCTk5pTTdJbG1JTEdRUUt0bC1xamd2WmVkakVpQ2c4ODBXaWFIaGRLVjRmdndfMkE2UEI3aHNKbVhzQ2tUMjVXeFJYd3ZKT1lrMW9GY2lYbHNRUkNzUVRRYkJhTmU5Q2VzSnk5UTFFc3VBQlFnNjByR0FSNVRKV202Z3JRdDFXQkZJUUp5U1FBMF9HZTJhazVNUktxVF8ycEJPcm9HQQ?oc=5",
+   "date": "Fri, 01 Jan 2027 06:31:45 GMT",
+   "vu_le": "2027-01-01T20:33:57.828490+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500 - Yahoo Finance",
@@ -6436,27 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQndHX3lhYXFFZGRSRkVpOWxIV1FYN1NLYVRGQXBRZlMycVpWM20xRm9OZVZ4ZF84ckRqby1uUUtVU0lZRkNLX2lBTUFGMUp3MHlJVjllMTVrWUp6bzVMcm80UEtPQzdkSmgyUmhDaHdvbUloVDhsUWxHd1VOcHVmX1dGTlBiQUtrSHV2ZzdZM2o5WHBaZllxQ0tiLTJtcmx0aW0ybVlDalVpMmN4cFNuWnY3ejVHX3ZUSEtyYmMzOWt1MlAxWjluOGdvbUpfOUlqWmphNndXdHdtRWdVNlNiZU15VGNaNVZKUXdpQUI5UHdVaGdYVFNXODV1NUVNdw?oc=5",
    "date": "Fri, 01 Jan 2027 08:37:24 GMT",
    "vu_le": "2027-01-01T08:50:34.894234+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Robinhood Warns Fading Profit Tailwinds Could Reshape Markets in 2027 - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMS10dG1EX29Takxhc290QTVraDJ6VHhHQnhfM1VSSVg2dVhaNVA1cVp3UWJaRHFySG5yVDlNY1NhMTZjX01VbEpYOHR2TW05NHpSUGZwN3ZsUmlEUlFUeDFZbGp6ZFctSDM0MWZ3MHpLZWx6ZWl4ZWFndUZFTTZWOXhQV3RaaVRzRi0wemtIYk0xeThXN09zZksxSHFPbzZFQWtROVFVQjZNM3pN?oc=5",
-   "date": "Fri, 01 Jan 2027 08:38:59 GMT",
-   "vu_le": "2027-01-01T08:50:34.894234+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India Market Cap 2026: Growth Slows to 1.3%, What Next - Univest",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbkRYQ2x5OFpjQlJqMkdvWnp0T0w1LWlZdEhUaXVvU1dnblhDdHhHc2gzMThLMEstaGhhT0xiWFM5OS1SVk1hb1Bmc0JkMXIzXzdkbnpWWmhPc1MwQjgwUXhmRVJNZ3NnMzN1cEY5c2pGMC1QUHRoelZBRG1OeUFSTDJyOGhMN29ROUdwbDAyc1FGZHJNdlBud3l2Z3BvM2hWc3hiUXFhT1BXZEgwdnhiOTZmZ3ZrNDJDZUFQRHVjajR4M2VvSlhzSlgwdm1iVVNnZW5CRmo4aTNMckU?oc=5",
-   "date": "Fri, 01 Jan 2027 04:50:00 GMT",
-   "vu_le": "2027-01-01T08:50:34.894234+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOYTlvRlJiTnNJdE5NTF9LRWUwNFdyVnp3UGFpVlJhLUQ5VWl6M09MdkpTbENDS1NHbndHLXRHdUNsSTZYX1M0Y3VjZnJMdEVHdm1aN1ZuRGJKaHlWdmZVMGg0RmdlOGJOeXlBQUVXeUxKaWFJMzdSNkw1SER3bFFxV0NGcTMxaEpWWWRCNkMtOXRlblByWDVtQUtxTzk0amZfVzNINkoyb3ZGM0xvNFMwNnVaZnFueHFGUkRsZkp6NllTbzByYVhjYmk5dHFLY0tiSmk4ZEdfZVItN0g4YnJXa2tDVjFiblJiZ3N3ZW03NkVrdDF1b3FDYTU3VFNGZw?oc=5",
-   "date": "Fri, 01 Jan 2027 08:38:00 GMT",
-   "vu_le": "2027-01-01T08:40:35.646904+00:00"
   }
  ],
  "erreurs": [],
