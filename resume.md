@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46582.13 EUR, jour -0.58 %, soit -0.2 sigmas (1 jour sur 1), mois -15.21 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46565.56 EUR, jour -0.61 %, soit -0.2 sigmas (1 jour sur 1), mois -15.24 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -196,8 +196,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -332,6 +332,15 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic to audit data practices, vendor ties after privacy incidents - Moneycontrol.com
+- [Anthropic] ‘Dean Of Valuation’ Aswath Damodaran Trims His Anthropic IPO View, Flags ‘Fragility’ Of $1-Trillion Revenue Target - Stocktwits
+- [Banques centrales et taux] La BCE rémunère les banques à 2,75 % : que devient votre crédit avant les 8 réunions de 2027 ? - Actual Immo
+- [Banques centrales et taux] Le dollar américain termine l’année 2026 en hausse - Les Affaires
+- [Intelligence artificielle] Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail
+- [Résultats d'entreprises] Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit - The Globe and Mail
+- [Défense, énergie, matières premières] Telstra Group (ASX:TLS) Draws Defensive Buying as Investors Seek Shelter - Kalkine Media
+- [Crypto] New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge - The Block
+- [Crypto] Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows - Yahoo Finance
 - [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
 - [Marchés mondiaux] US stocks stumble to end 2026, down for fourth straight day - Reuters
 - [Banques centrales et taux] Bilan crypto décembre 2026 : cours, piratages, perspectives - CryptoTicker.io
@@ -437,14 +446,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Cathie Wood's ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December - 24/7 Wall St.
 - [Crypto] United States dollar - Cardano (USD - ADA) price chart - Business Insider
 - [Anthropic (FR)] Anthropic Sinks 6% as Musk Ships Grok 5 Beta and Amodei Makes Security “Its Top Priority” - TIKR.com
-- [Bourse de Paris et Europe] L'Europe clôt dans le rouge, le pétrole pèse sur la dernière séance de 2026 - ECONOMIE - L’info du jour - Journal Chrétien
-- [Intelligence artificielle] These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - Nasdaq
-- [Intelligence artificielle] Why can't China make its own Nvidia? The four big challenges holding back its AI chip ambitions - Livemint
-- [Rachats et fusions] AI-Related RWI Claims - Reuters
-- [Rachats et fusions] Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid - European Spaceflight
-- [Rachats et fusions] LIND Shareholder Alert: Lindblad Expeditions $41.00 per - GlobeNewswire
-- [Rachats et fusions] Atlas Technology Group - yespress.io
-- [Rachats et fusions] First Mid Bancshares (FMBH): Evergreen shareholders to receive $5.20 cash and 0.4081 FMBH shares - Quantisnow
-- [Rachats et fusions] ENDRA Life Sciences (NDRA): Merger deadline pushed to March 31, 2027, cash floor set at $2.45M - Quantisnow
-- [Crypto] Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake - Yahoo Finance
-- [Anthropic (FR)] Le rendement des bons du Trésor à 10 ans atteint 5,17 %, u
+- [Bourse de Paris et Europe] L'Europe clôt dans le rouge, le pétrole pèse sur la dernière séance de 2026 - ECONOMIE - L’info d

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T18:40:53.513314+00:00",
+ "mis_a_jour": "2027-01-01T18:50:35.607798+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46582.13,
+   "prix": 46565.56,
    "devise": "EUR",
-   "jour_pct": -0.58,
-   "mois_pct": -15.21,
-   "volume": 75.17151009,
+   "jour_pct": -0.61,
+   "mois_pct": -15.24,
+   "volume": 75.20745247,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.19,
+   "sigma": -0.2,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic to audit data practices, vendor ties after privacy incidents - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNb0wzVkZhYW11SXhDM0lrLVNnUGVnaWF4allkUFJrZk5MT2ZzQW1pOWJyWXVIX3VQNUd0UFZDOFRSLTN5NGhZSHh4NkNHQk9UQm5tRVJvUWMyOGZUVUQwM0JNV21EcUpVMl9oT05JSFd1SkE1aTN2MnRfNS1tbm1pYlBTODJTNlljUmc3TmtyaWpqRXVFNDVxSWdRMmZFMk5fYTg3dGkzazMyTktrV1NQQW1OZlVfeDg2YnVfZmp0UnVRcTFvMlRzd3RWTUEzLUdBbzUzbGxBYVpRX0JNMlczYWdB0gHiAUFVX3lxTE1vTDNWRmFhbXVJeEMzSWstU2dQZWdpYXhqWWRQUmtmTkxPZnNBbWk5YnJZdUhfdVA1R3RQVkM4VFItM3k0aFlIeHg2Q0dCT1RCbm1FUm9RYzI4ZlRVRDAzQk1XbURxSlUyX2hPTklIV3VKQTVpM3YydF81LW1ubWliUFM4MlM2WWNSZzdOa3JpampFdUU0NXFJZ1EyZkUyTl9hODd0aTNrMzJOS2tXU1BBbU5mVV94ODZidV9manRSdVFxMW8yVHN3dFZNQTMtR0FvNTNsbEFhWlFfQk0yVzNhZ0E?oc=5",
+   "date": "Fri, 01 Jan 2027 05:46:17 GMT",
+   "vu_le": "2027-01-01T18:50:35.607798+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "‘Dean Of Valuation’ Aswath Damodaran Trims His Anthropic IPO View, Flags ‘Fragility’ Of $1-Trillion Revenue Target - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbzdRWUdGN2VYR19MOElwdUF1M2pSRHNDMzgzNDhnNkZQUmRVQkxZOUwxQmlGWjVRdG11TGJucFBNZE9jUE51c05LSV8wQTBwRVVzTzU4YlFKRDhHTlRuejhBbXJMMUtjcWpzemFfUGd1Q0szWE85TUJVWm4xMC1aemdwNjNsdU1pR2VLd3lIOG5FWUJ6VFlzUTVHZi1RWlE1ZHdKNjBidWNVZEpvcmlOMWY2eDVRV2w2RGNHRk9EZnhyQy1semNjRnBlWXFObVdCd2ZOYjhwRU8zVkNLQWlVT29VWmRvajhjX25JbW03UkNKS01KbG1mdUNGdm9QTTUzaFE?oc=5",
+   "date": "Fri, 01 Jan 2027 01:14:07 GMT",
+   "vu_le": "2027-01-01T18:50:35.607798+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE rémunère les banques à 2,75 % : que devient votre crédit avant les 8 réunions de 2027 ? - Actual Immo",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9waEI2MkJuV29xemhCVFdWQVMyTlZRSE5VNXhUQWhOclVMdXZoRUszaW5vWGNPeVV2WW9OS3FFQkRkOVV1MHRqZVhVakhfMHRaUXh3MF92YWREQQ?oc=5",
+   "date": "Fri, 01 Jan 2027 18:25:00 GMT",
+   "vu_le": "2027-01-01T18:50:35.607798+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le dollar américain termine l’année 2026 en hausse - Les Affaires",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObXVtTGxtQU1Ed3RUaTNSaEhqcURkYzIybDYyWmdyd211Y0YtZjhYcFdpZzJ0eFl3TkhqcUhDN3FGRDdVZUNpckVTUDg4UHdGQ2ZYV1BQTzdxZE03UF9Wb3FGbllPRmxmZHpTRmpZR3E0Q0N1akRXbjA1TEYxX0NYbmxDTEdKQV9ma2dUdnF6c1VHYU1uVXh3?oc=5",
+   "date": "Thu, 31 Dec 2026 22:11:20 GMT",
+   "vu_le": "2027-01-01T18:50:35.607798+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMF9tOU42RU8zY2UzX09lWGRjTlRhTmZhOVBwcmVMMUNUdzlqYmVaUi1FMGNxa3FZc0tjazd0eXA1Q1ZCaEJzSHVfUnpfeW5MLVRlTjZ6N0VHN0VYRnJOdlVSc01vQmtXTG9tUU5makRDalpYT3EtQkQ2NHZYSndGbUxIbGJ3QUdpTWFWNlM3UU1NVjFjUGs0NVpyUjBvOU9TSV91SHhWdW84eTZXNTUtR0RhUWZTLTVFcWJlMkEtdGNheTl4MUNwTjFEaFJZS1IwODVsMHltZ0pVQURCUE1BNEM4QUo1NEE0?oc=5",
+   "date": "Fri, 01 Jan 2027 16:29:47 GMT",
+   "vu_le": "2027-01-01T18:50:35.607798+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUnN6VkY2UDh6VVZ4VVZlMnhKOVZKZWoybmd3eHp1Ukp5UWg4cW9weHlWTFVtb3hMUC11UzVGOEk0Ti1jTl8zN2FEYmJPemZJcllwMU9OWjMza3RtZy1DNXZ5LXgyU2FHQ08wQnE1bHJnaWlMVml6cVU1N2RscTV6R3kxcEZZUkZsNmdFcHVOcTh6TlRPTjJEbExFNjhJdnU2cTh1ejBwWi1vTU91dGtFYlJYcFFHcDM3eHNpTDJlY19qS0YtVWtrcHpEMWJmbTVPUVAxeTl3eWQzakhacnF3X0paS1VsZ3lPeGFnc2VoQ0pjVVY4QUlMTTJGVFBCeGlEX2R4QnNSSXpjdVBDTEE?oc=5",
+   "date": "Fri, 01 Jan 2027 17:26:59 GMT",
+   "vu_le": "2027-01-01T18:50:35.607798+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Telstra Group (ASX:TLS) Draws Defensive Buying as Investors Seek Shelter - Kalkine Media",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNkMxSGZfZnVnNHpKMXFGb3FlT3BVOGNWcEdPRDE2Q1BwaUREOE5wai1HQmVjMENPRzZUNHFaZkZhNVJpX002OUpaM3A0Wm94RU81LWFycEV4NC1nMkI0c1JpdEVtZnBuY1JIb1NGVTQ5SXg0dHJiMWV6aDlMbXdqb1UwUF9DeVZRVFlJSjRfd3MxYjQxOGFJd0hDbFh1Q2hxeDdNbUMwTzRUeERjcjhaMjh6QQ?oc=5",
+   "date": "Thu, 31 Dec 2026 22:00:00 GMT",
+   "vu_le": "2027-01-01T18:50:35.607798+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge - The Block",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV3NfcmxIYnhYQTRNamVDd1F4Q2FTZUlKanBpSVZ2QnFnYjFYRnNLbDN2NVpGb3J1ZE5kTDNSRnE0Q0ZON284enlGZHQ3dFZFSVJRRzdWTG1vYkRPQy1XTkpUNEMtbEsyWmlpNG84d2ZCU2IyV3RqQmJxdHY1anVvTUxYRGZKYlZfTEFtMG1zOG4zci1fTFFHdkF4N2NPSXpiNTlrSllLZzVzMmg2THRrVnBOMU45NGRVd29VV19fWEg0UW1ZczJfQ2pOMA?oc=5",
+   "date": "Fri, 01 Jan 2027 18:01:02 GMT",
+   "vu_le": "2027-01-01T18:50:35.607798+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM01VNzRza2tnMXh4Q2lCQlliaUlLUkN4SlFvb3FUeUdSUkhIRndMemxpQmNuWmhZbzdKUVdKVlgzSVJhbE5WNEc3Y19tSG9pd010MGNpeWV5NENob2JXYTJUTzJWT1lvbTJoNVpINzlqX2lua2lydHF2c293Wlo0eHB2ZkhPTXdsNHFaek5uU3NmRXFMYV9nOWxR?oc=5",
+   "date": "Fri, 01 Jan 2027 18:33:00 GMT",
+   "vu_le": "2027-01-01T18:50:35.607798+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
@@ -6394,87 +6457,9 @@
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3FYaWtuQ0FJaDJqQ19IMWpPRGE2d0QyeUhodzRST2x2QW1PMGFRQUNJX2RJZWNJVG44ZmhCbF9oRi1hSDFDUG93aU1ZVVl1T1lLTVFZWlpyZEt6MVlkMEtRbjk5MExMVTZROF9YbHRoRU5EajI5Z0FkYmMyU000eUpHcXF4WGY3UUQ1OExrN2FRNWdmWjBEeVh4b2V5ejJxWmxNemJlY1g1MjByS0JQbmZENFFQMHp4NzhEXzNHRQ?oc=5",
    "date": "Thu, 31 Dec 2026 13:02:00 GMT",
    "vu_le": "2027-01-01T06:30:36.631446+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Zscaler (ZS) Agrees CrowdStrike Deal, Is The Stock Now Too Expensive? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWppaUY0dUxtMzVEUzAzcks3Rk9PQkhqUnJtdUZXUGFad2JwMlNRbjJJanktOGVkR2VMR3lEdjhWa0dPMFdPM3gzSU9TSkFGWVg5RFV1T2lpNWhYUzE4bENfTE8xb3RZcTBhcHgxZndPNG9aTWozTkRoX0V3aEVGWnhJelJGOGp4dGg1OGR4bFZzN1Fadk1HVnc1TW9LRVFY?oc=5",
-   "date": "Thu, 31 Dec 2026 13:07:59 GMT",
-   "vu_le": "2027-01-01T06:30:36.631446+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24% - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPRVlGS2gyWVhoVE83bVJRWU51VFl5OXdoODZrazNOelVoVG04WnJmZEpqU3VPQjJaOEtjYkJWUGxnOWxkVlA3Rlk4dUcyZU5Galo2bmdpQndyTy1vZGNNNUlaX2FQVTBZQnZXS0RWcG9qTzRyV0Nic3dxNHFoY0xCY3g1NXBpcUdUNDdlRmFpMVZBYTBuVFVtZ0tTOHNRd1d0U01zbW01VEdraWpud24zMUstalIxVC1tc0kwUjg1WTNkc1ZILXFpWVRCUEVUbXhzbHJZWEZuMGwzckFwYW1pY3R0SUI3V0R0X2Yta2c4NWhCblFXOTB1V3ExNEs0N0RGaXk0c0ltU3prREI3b1pKWA?oc=5",
-   "date": "Fri, 01 Jan 2027 06:04:37 GMT",
-   "vu_le": "2027-01-01T06:20:36.123398+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin and Ethereum in January 2027: 4 Dates to Watch - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOUFHczN1LUpPZkNSMXQ1ZWNXN3VkbG5LY0dXdXktdzNvXzlrTFVlWXc0QVJGZUQxbkxLNkZRV3J1elFDc1RwMXJFTWxqaXNPdlVqS3hrei1BSHhkSlFQZ1ZTVWxERG5fdnJ6a3JhZVZ0YTBFdF8tMTZLTkh4QWJRWlZNcWlqbHlhWlNPOXNjU0NpNXhWcHBhNUNUY2Y?oc=5",
-   "date": "Fri, 01 Jan 2027 06:12:15 GMT",
-   "vu_le": "2027-01-01T06:20:36.123398+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Robinhood Battles Rival Brokers To Secure Retail Allocations Ahead Of Anthropic IPO - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSWdLUFo5ZURERnQ0b1h1d3VZU2ZtUXFvMmt4LWRHMmZaUE1mUThzTEF5eUxZbVAwM2ZLX2Viak1hSXV0UXc0a2VZc2R3YzBWSF9wcnN2UDMwNEFlYWZ2YnlleFVvTzgxdjdYeGVXai1ZT2xJb0xjUFg3cjZJeC1yWWFWbE1vbkdNZTRfa0UzeXpPZ0NMNjJQZFdOd1k2dVJfQXRIbE1vcTkxaDZCYzdTN2RfdTFYXzVudllXX05ORzlCZjNCYmx2OGlnMmpveFdTVDhfYS1RU3VRWVBRZHRuRg?oc=5",
-   "date": "Thu, 31 Dec 2026 19:17:17 GMT",
-   "vu_le": "2027-01-01T06:10:34.539575+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Fed indique qu'elle continuera à relever les taux d'intérêt en 2027. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUHhuOThwWlpyckpjRElrLU9sV2pDZ3M1VkN3WkM4eGxVR3B2cmtZOHA4UFJFQ3ozNnFNU1RtX2g4eUlOLWRNcU04b1Q3bC01eU5tNXhHTW93TGJFR0M1R2lNVFZPZkR3a3VydFBlOE9JSE5LTjMzU1J6b2FwcXFhcU1KZTMyNzVf?oc=5",
-   "date": "Thu, 31 Dec 2026 09:07:24 GMT",
-   "vu_le": "2027-01-01T06:10:34.539575+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L’euro s’achemine vers sa pire année depuis 2015 sur fond de perspectives de fermeté de la Fed - www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ1FDTXFqTXRMb2tpcEZvN2ZISTJBNDVfb2Q5clI0YVJkV1VHR0ZQek9NclhUalhXQ2ExT1JtUV9lWFpRa3BFV2kxWTVZUU5TN0JKSmFSSnpacWlVUU1mM1Nid3o4ME1OUm5fRlIzdGp3Qmhfa3FjWUZOa0dOd1dyMVQ2RUs0VzFhclJRNnhBUGhCTHNyOVZoLVg3cHdoUW5HdUJQV2k0S1N0Y3RPaW55TEJicnljT3NEeFVDYmlmWTZsUmZFRmc?oc=5",
-   "date": "Thu, 31 Dec 2026 14:02:17 GMT",
-   "vu_le": "2027-01-01T06:10:34.539575+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Lee outlines 2027 roadmap for HK in New Year message - chinadailyhk",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tMzBCYjAwQk5EeVlLVXJJUkZQU09FbkdHRS1xN05yOVNaMzlDNHBLZnN6aDJBMC1tZ1NDVXZsdU1MUnZ5U2ZQTlMtYWh0U19SUWEwbTFhRUg?oc=5",
-   "date": "Thu, 31 Dec 2026 09:56:00 GMT",
-   "vu_le": "2027-01-01T06:10:34.539575+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Large-Cap Segment Sees Mixed Performance Amid Defensive and Cyclical Divergence - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNkg2YXBNa2otdG50Q1F2YTRZUHdzNTN5NXpOa2FPSEl5Qk03RFdxMHVmWWtjYWJBelJDWHpYTzNjTVBxZFNqMkVibTBHMVl6em4yRnh1Y21raFFGMGtTSTVtTGkyVHUxMjBFNk53UVM0bWpUQlFjeGpXQjMzSllQUEx1NGlpYjNNNWQ2dkRpOEZEX3BlX0Yyak51eFNlenk1VHZsTXFmOE5mU3RhQ3hVMUJfY3NmQWpHNnpMTWFCQmQ3TFhFZGhTSE1xWmdUcVZ2a0pBRg?oc=5",
-   "date": "Fri, 01 Jan 2027 05:30:06 GMT",
-   "vu_le": "2027-01-01T06:10:34.539575+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Jan 1, 2027 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjhLSlRBQkJaQ1Y1ZjJTTWwxcjg0LThUeFVTMW9BQ2M5dXdydG1lSVlXUjhpVTV0cGQ1MEZhY1VNR2pxcm5GQVVZQzBZQ3B2Qld6dklMX250RHY5bmZRVkZ6MjF2ZUp2MHk2RFBXOVhEVm42bHE0dndBc3VKaXpET3hXalNqVVpkQ1JqVW94N0pQMW91bTd6MmwxLUpmc1R2RnFoVTFhTjNXdXRN?oc=5",
-   "date": "Fri, 01 Jan 2027 06:09:23 GMT",
-   "vu_le": "2027-01-01T06:10:34.539575+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
