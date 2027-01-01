@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T14:10:36.817062+00:00",
+ "mis_a_jour": "2027-01-01T14:20:38.712168+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46908.86,
+   "prix": 46883.27,
    "devise": "EUR",
-   "jour_pct": 0.12,
-   "mois_pct": -14.62,
-   "volume": 43.60880594,
+   "jour_pct": 0.07,
+   "mois_pct": -14.66,
+   "volume": 43.80350184,
    "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.04,
+   "sigma": 0.02,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic va procéder à un audit de ses pratiques en matière de données et de ses relations avec ses fournisse - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPTEtJaEYwYkpkMXNmblA4eHdIOG03RUdDZ3R6cjk2OEhNY2RHcVpGVFFBaENUWWFnYnR0RE1kUE45RU83YjNHNEZTNFFuZXRMdlN1bi04RWEtWVJyQ3I4YVVET2FiTnZhVFVpc2VmQ1hRQ1l4UXVNbml6ekhrLVNDRmhrdlFTNlhhTmhxY3A3QXZTQUU5RS1WcHhqMElmSGYxcFQ4cmdQX3hXMlVoVW5hTVo3Ri1sSFhwNkxkcFRTT05mYXlPVGNfVEIycUJNa2taRV9wM3ZEUngxQjk2SWVKZ2J1TTU1RE5CY0dOMFRub2huM3lUc3I1WnJOaGRiUk50c2tXSWJIQXRRdk9uN0pjTTdCMjM5d0M3NlJ6QnJuWXRHbXVmak1xWXpmbGp3alhEVlJ6ZW91SU5WVEUzc2pfczF0QmowWkktUDQwMC1QckloSVY1akJMaFEyNko5VzhPRzhZdmpVangwR3JH0gHyAkFVX3lxTE1TTFJfMUFnR0QwS1gtTHdPa0JjeW4xVGFZc0FackFqclROcUhsQUF5NUpZRFkyblhzMXV4TE9hLXExYlB0cWF5Y3cxbXRyUEZyaEl1WnVjUjZBdmpRNFgzdUJDclYzaS10V3dhTmJTR1hhaW5SV2FOZWJ4ZUdsY2dGdHBIdE5lRlVwTUZsR1dUcXU3eVdkVG9PVEN6X0JCMVZpclh2aEJ4UDJDNmNQY3dTWXpzZXg5RUIzbi1vOXBIUUFoSXJUZ2FtdERFUlZtNmVXRzdiNXR3NUJnX3k4SWF0bXlWbGNUSUNIa3IzenN1YjFNcmpnVG50NlJjZlFodF9MTmdxYlJoVmFPcDF4c0t2UFp0VHJ1M1hsUS1IMkM3SVRweXRwdFVKcFVVRWJLd0VmS2xVR2d2Uk1nNlU4YVR5NFd5cFFJWi1qTzM2cHI5Q2FjX3Q3MHkzYnJkaEdZRDVneEhkLWdUd3A2Rkh0cHEwd2c?oc=5",
+   "date": "Fri, 01 Jan 2027 14:06:28 GMT",
+   "vu_le": "2027-01-01T14:20:38.712168+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJId2lFd2xHZnVCUnRuU3RVUWJSekhQN3pkMVQyVV9yaWVYS2gtWDFFLWFra3R5dE51TE8xd1RsQ0dtRkdYekh3Qmh0RHZqSkVFem1aQ205WmtQcXQwSTQ5MTdKVWdlZGx2cEU5WXhiN0JGLUg1MVNlUFRJNUZPTGtXVllON19lTlVVaXdoV0tvY0Q5RlNZdGxWSW9xYTYtaWw4LW93YTdOODJzWkJUMQ?oc=5",
+   "date": "Fri, 01 Jan 2027 13:00:17 GMT",
+   "vu_le": "2027-01-01T14:20:38.712168+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Lam Research (LRCX) Dropped, So What Is Driving Attention Now? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSXZhNXdBVUx3UXZoVnR5eDA2TWU5ZFExRGU1R2tuM0FuYlpsSUxGc2lnbzBMbk55TjRCTlZ1LUpfZHQ2UVdJcTJVQzkxY3JoVUg3czEyOEVRYTc0MVEzaU5IS1ZvTWFpUjRKQzNXaW1PNXpJcDg3SmFzM2dxaURxRzYxT1U4YXU4cFlEN1NwSDNfYkZGd3AwLThwTWUyVl9Td3otV213TXAwQWFUSUdDbERGMi1VSDhycWlvaDhtMEI5OFFhWU91cFBFcmhHUV9M0gHWAUFVX3lxTE5JN0Z0RGZfRXlwS0pZTGw1NDB5eVIybUk0a0pvX2FRNzlMR3NIOGVMbFE0RFRWMjlWb3lld0dkUHpzTWJwdGRuQVE2T1ZDa2dqQVdyQUU3MnpCRENSSmpjWW1xbzc0bFA4U1Vxdi1yWjFIRTE3MUROWlgzcWlSNHdmSW9pVjV0SkdzQU9WRkxyeEJYQ21xVUpNSVdsbFdCOGZhbkZuS3lJTThLS3d6dDllblhFaDBad1padjJRQkFwVVZYbjJBb1MtS3VaX1hxVE9BRVVDT0E?oc=5",
+   "date": "Fri, 01 Jan 2027 08:12:48 GMT",
+   "vu_le": "2027-01-01T14:20:38.712168+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "When Will Bitcoin Recover? Two Reports Point to the Same Month - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxYllqZWsxd1NEZkwyMktXZERVVkFfdUJmWHoxTnpMQnl0TlZpRW52YnhpSWlnYW5wTlNPdGdLNVYxeERzc01hNTBLRGtpZ2w0YVd3OGNXZWxfd1BNTGgxSWlHZThvQi13M1pCNUJEcktHUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 08:15:24 GMT",
+   "vu_le": "2027-01-01T14:20:38.712168+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Bourse américaine : bilan d'une année 2026 vertigineuse - Boursorama",
@@ -6427,34 +6455,6 @@
    "titre": "Morgan Stanley prévoit trois hausses des taux de la Fed d’ici avril, sur fond de craintes inflationnistes - Invezz",
    "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMUtDaGh2NV91Q2Y0LWlici02T1dxT1NuOHQ2MnBvSXU1RmVwVXFCaXFuQ2lDVEE4RE5UZEl6cngzcDBkX01KbWRuNldEOE9DQ3BHb3E1LXNNQnZXc1B4ZzZXbklObjNSaWtXMWZmb3hjc3dTNjdvZ1hqUFczZW85aWhYcnA5RDFCU0JtOGduN0xkc29SalVVR1hMZkpubmNobnloTF9fMDJPUUJVV0dNc1RHc2kyU0M2OHBubUhXRjZXdEJScjI2UWozZmlPam54MFc2WGU0dUNrZUVrbXlITUhR?oc=5",
    "date": "Thu, 31 Dec 2026 21:10:00 GMT",
-   "vu_le": "2026-12-31T21:20:35.484547+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFJjSjlvendIMzhhR0JXQV9mdTF5ZU9LQnh6a0pZUWt1UUJRQ2N4NkpXVmdoWURUUEt3VVhRLVZwbjNEcHJHbS1OZk83dUkwUWh3dXpJZk9fUlRNbHZPeVcxMFpfWkhrUkQwb3JTMkxZQmxEUkpQRkp0bHRORG84Tzh5STBWNUgtMFhuazdRcXhQTnpTSDNlTXo3NGhHMXFBakExTzA5YjBmdlRkYVJNVFNsenhkak0wZlRoMENOdDdDazJlbVdlNA?oc=5",
-   "date": "Thu, 31 Dec 2026 17:55:00 GMT",
-   "vu_le": "2026-12-31T21:20:35.484547+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Laiva Gold Inc. (Formerly Edgemont Gold Corp.) Announces Completion of Reverse Takeover Transaction - TMX Newsfile",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV1FiSEJtZ3BjenpSMWh2OVV3X3BLaUFqZEM0UlZCc091M3R5Mmtmek1VUnBZUXNaV3YwbHliLTQydlhnNUVOLTJGX01hSW1MYndWOUVDSE1pN2RTYWdpa245MDVZSDc5OF94SlNIQktSVEZvNVIyVUdLQ1VldG1HZTZtUmt3Rk4zZXB4cm1EbVlud21Eak00eWZrLXhUUUFaWVpHY1ZLWWRIcjEwZ01Idk1uMGpSYmpHMWlYZDBtb3U0RHc2cEIzLWhjWjQwVGFtR2JScl9USUQ?oc=5",
-   "date": "Thu, 31 Dec 2026 18:23:00 GMT",
-   "vu_le": "2026-12-31T21:20:35.484547+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Comfort Systems USA (FIX), Why Is It Back In The Spotlight? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObkFNQlV5TFBFclhuX0dPeGdwa1FuT3V3cUxXcUx4WGNjdzF6UGZRZGktcl85d3Y0dEhrNlN4V0tNWHFNUk92TEtNTFE2VXFSbGI4aUJKenFlaEZtQXluc3hhRVdGNlplMGlQVjdUeXFRa3EtTzZqd2lRMXMwcHRNWW5IR0ViMjg4TWFiWld2NWFNZURWTW1ManlHZllvQWI5MjIzNjBzWHZRc1pwV21xbmE1d2I1aXJJRTVYNDg1WERNRnJ3SXU5TDh1dHZ1N1Rq0gHWAUFVX3lxTE05ckVjOWc5UXNhY3NJRjRmSUZ2aXdoTmlsRTBSb3I4Y2pCTXI2cjM0dy1LdU0ydks0dUNDRW40ZlVaUDJZTVg0enJYdmRoTHl6OHlqTEVMRFVGY2VNQ2pUWFFZY2VaZC1kbmhVcHlyaU1LdHJQV3FxWnI1alZCTExlVWJPci1QUEhqSjNsaUhyaVBIVjBpanVORmNxcXRubTZXeThBN0xQRF9ITlRsVWRKd2hJTVJYQkY3cjY5X0pyQkszYjlnem91M3lLTFhLUWdLTGcyZkE?oc=5",
-   "date": "Thu, 31 Dec 2026 21:09:41 GMT",
-   "vu_le": "2026-12-31T21:20:35.484547+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaGtxc2dSZWhkZTE1OER5ZzZ5MWNEaGpjbHlhS3JGYndmZlI2RWh2LWdCZ2toMVA0R2Y1UHB6Xzl3STVLWkcwX0QtZWJPYlNNMTYxck10d3JTTGt2R2N4a2pYNmxkQjdmdUdhQ1VycHltZEZHeVJER0tPTUpYQXV5Q05Qdk5zZDgyX2xKRmlPR3FWZENtaXgyUUV1VE1Ub3E4?oc=5",
-   "date": "Thu, 31 Dec 2026 20:56:45 GMT",
    "vu_le": "2026-12-31T21:20:35.484547+00:00"
   }
  ],

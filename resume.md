@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46908.86 EUR, jour 0.12 %, soit +0.0 sigmas (1 jour sur 1), mois -14.62 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46883.27 EUR, jour 0.07 %, soit +0.0 sigmas (1 jour sur 1), mois -14.66 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -49,8 +49,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498876071.1596, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498808, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300315, PER None, volume x2.84 la normale
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400009, PER 47.6, volume x1.37 la normale
-- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795673.48479998, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974316, PER None, volume x0.63 la normale
@@ -331,6 +331,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic va procéder à un audit de ses pratiques en matière de données et de ses relations avec ses fournisse - Boursorama
+- [Intelligence artificielle] Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year - Bloomberg.com
+- [Petites valeurs en croissance] Lam Research (LRCX) Dropped, So What Is Driving Attention Now? - Simply Wall St
+- [Crypto] When Will Bitcoin Recover? Two Reports Point to the Same Month - BeInCrypto
 - [Anthropic (FR)] Bourse américaine : bilan d'une année 2026 vertigineuse - Boursorama
 - [Banques centrales et taux] Inflation à 3,8 %, taux en hausse, Bitcoin à 48 500 $ : 2027 commence mal pour la crypto - Cointribune
 - [Défense, énergie, matières premières] Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035 - The Motley Fool
@@ -442,7 +446,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic Stock (ANT) Drops 5.65% on Final Day of 2026 After Claude Privacy Leak - TipRanks
 - [Banques centrales et taux] Nasdaq 100 : Moderna écrase le classement 2026 avec une envolée de près de 800 % - Le Revenu
 - [Banques centrales et taux] France : le budget 2027 entre officiellement en vigueur - Le Revenu
-- [Banques centrales et taux] Charwood Energy : les actionnaires ont jusqu'au 5 janvier pour vendre leurs actions à 4,10 euros - Le Revenu
-- [Banques centrales et taux] La Réserve fédérale (Fed) injecte 20,5 milliards de dollars via sa facilité de pension avant la fin de l’année - Zonebourse Suisse
-- [Banques centrales et taux] Wall Street : trois risques à surveiller en 2027 - Le Revenu
-- [Banques centrales et taux] Donations familiales : jusqu'à 70 000 euros exonérés et un taux de 
+- [Banques centrales et taux] Charwood Ene
