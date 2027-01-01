@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T02:50:35.967663+00:00",
+ "mis_a_jour": "2027-01-01T03:00:35.213740+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46795.08,
+   "prix": 46820.47,
    "devise": "EUR",
-   "jour_pct": -0.12,
-   "mois_pct": -14.83,
-   "volume": 8.49336684,
+   "jour_pct": -0.07,
+   "mois_pct": -14.78,
+   "volume": 9.53095181,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.04,
+   "sigma": -0.03,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 34440633083,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1614079959482.2095,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic va auditer ses pratiques en matière de données et ses liens avec ses fournisseurs après des incidents de confidentialité - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNV3FxZjA0ZVpKVkFCMHliRERrd0w5QmlDU3YydGp6Ui04N1dpQTdaQVg4VVpHMXB2dFlId0xPdDdjSV9WalJLODlXelFfNTJyVU5IMkFma2g1SzBrZWhsVUdlUk1wRnE3VlJ0dEZMLUdGci1tMDA2Q0VSQjBvNDdZTm1TOGVOY3JQMVhWVFdrV1RXSC1GNGY0Q1ZOU3VXR2t3SVk3aVlwdm8zUDRjeUhrYmpxbkoyeXFYWXhxdzB1T0ZRc3ZwcWxDWkVhWS1pTEExOGl6aWp2TWRudTVVN2twWndhOTlMaHM4VnB2aENIcjA4QQ?oc=5",
+   "date": "Fri, 01 Jan 2027 02:45:17 GMT",
+   "vu_le": "2027-01-01T03:00:35.213740+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Will Chinese tech giants keep going with their massive AI spending in 2027? - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYkw2UnhzalRJWUcwNTF1MWM0TzJtWk1mT21jMXZLZGpxLTlhRjN1V1JpSV9iSWl5dzh0QXNvYXVVSlE4UVREejBpb3V1c1VobU1vZldzZFpBRWt1VnR3ZW5RQjdVMlZQMzhXMENSZFVXZm5kOHROSXRyT3RIeVJQSWxUMTNTcXdMbFE2SkM2SVoxajBPa1BlZUU0YkxiOS1mSHgtT0F0ZDZxaWZJZktTeXRBME9QTTlJRE9wVUluQ0RDSHFVRDh2V9IByAFBVV95cUxPMGp6X0RZdzhSTERveUtFTXVXQVo4dGh3UWE3S3pPRHp5WjhlYThEanJWMFBIcVZnRDE1Y29ZSWV3VlZnTGF5YUFmcVdfYkZTdDd6bFRKTlNTOHBhZGZrMk9YUUxsSnp4S0UtXzJJRFFiSjV1TWREUFBlX09IN3Jwem9YXzVQa3JvMHJaMi1NbUxGbmdpclRqSGVjNVlPSjJZNlItM0JTdzRkcndUV3RuTW5vbENDd09tbXVXX1dNZ0ota3AxOFVWQg?oc=5",
+   "date": "Fri, 01 Jan 2027 01:00:12 GMT",
+   "vu_le": "2027-01-01T03:00:35.213740+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Perion shareholders approve merger with Affle 3iL for early 2027 close - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNakxseUtRYktHdzVQZTRCME9ERXh3cmtOM3YzOUxnWjlGMXVsNlFhZVlEZjA1enJIVmZrWmNJbGl4RzJWYm1FSm5lUk50Yi1xM0s1TDNHZ1VnbTdUN19EMkNvRG1tb21kTk91NXRBQ0FVMW13ckFEWlh3QlVOb0FFRGs5NUlMemlYd3RENzUzeG1SWnRqSjJqd2FQcVZHMlhsU2M3Qk05aE5SQVNzcmRkZGhfcnc4b3BsOFE?oc=5",
+   "date": "Fri, 01 Jan 2027 02:54:09 GMT",
+   "vu_le": "2027-01-01T03:00:35.213740+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top 30 Stocks For New Investors In India December 2026 - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdXc3YnppbkVRc1M2ZmotTUFZcFQtNzg5WGt5aW1NYW1MSURkaXVRRlZCbWZMUnJpX2FCLWlWOXBTV09CRngtVHRHcGR3LW5HNHg2SWV5d1pZenFlQmZkdmxhVTE3eWJIcllWaUNUVWVhaEtodllzMV9wczhTODRkRS1LaDdKaWo0aFJReklvX0RZaUE?oc=5",
+   "date": "Thu, 31 Dec 2026 06:51:25 GMT",
+   "vu_le": "2027-01-01T03:00:35.213740+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic va auditer ses pratiques en matière de données et ses liens avec ses fournisseurs après des incidents de confidentialité - Zonebourse",
@@ -6431,34 +6459,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUGFGYlBxQWJINFNhTUVWakEwdlR2dzBqUko2ZWhYTEhLeDg3UUZUa2VRYVJ1cmVIYTBONGZyb2ZhVEFMTW5Ha0dhbFp2bTlpN2lNcDh6REFzOHNZblAxZVR3ODlZcHE0TDU2VUNxVmdsSVV0MDZ2aWpYeFQyLVB0MS1kTDM1dEI2bXRoMUJ6YjlVRlFNRzdvS19SLWMwcXAydlZpa2RRbzF6ejJRN0VFYUFyNzhnZldVdlFONzZwN2cxdzg5YkVYZlJGTzZzbkhiYkg0b3RqWHdadw?oc=5",
    "date": "Thu, 31 Dec 2026 10:22:06 GMT",
    "vu_le": "2026-12-31T10:50:36.461902+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Up to 303 Million More Anthropic Shares Can Be Sold Starting Jan. 5. Here's What the Stock Did After December's Batch. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxObkNZWW14RGtESWFlVHNmRzBwSWNMOVRlLXdINGY2TDhGX2xjemszUjQ2a253UlFkN1dIZjZWY013b2xXUUphZUd4Tk5KRWo0eEdSaGtYa1RfYzBza0YyZVFUdVVyY05CTVZqdXdVYWp6c1IzRnJwV0lDeF9kaHJsRzNiWWNzcURGYjRjZ0tEUWdKbXJ2cFRoRTZ1Z2F4bXRMZnZwQkVGaEJZcjNVYTU4Y1c5cW9qczBUWFFBQ2lKQW96X1lhSTZJc09BZHdjTUZ4R0RxUHRRcWhXclZsczdUa2x0cDZ3U0NzdFRoa2JxQURKYVJxRFFfUUozQ05iX1RTQlZkNFRWekxxaHUtZDNoQUxEZWI1bTJoQlFBRF83NmtNbWxRanB3MmZR?oc=5",
-   "date": "Thu, 31 Dec 2026 08:58:38 GMT",
-   "vu_le": "2026-12-31T10:40:40.496836+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Des responsables de la Fed envisagent de muscler les hausses de taux contre l’inflation - L'Echo",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTUVsZ1ItNEFmRWlFYy1BNG5YdGNySldVcGo1X1pzNkhmdHhHYXFiWFJfc2VZR3h2Ry1vZjdIeFRpazJvVGw3ZzhEbWJpZzl0NFdIWW9LV1p5LVExZGtldDUxT3ZRSUZ6WjRJMWZ2NFFQbDRZTDY4OGQ2dk14TUF4Q0hkT1IxVE85WUpIemR3REdBaWg0WFpuWnNOQ0FMcVV5d0RTRVpfUFUxbExMa3QtVFQzTk1rdEZybkV6VC1DNU52V1hJV0FyX2toTTYyc2JCTTFGZkNFMkVCNU93ZXdTRA?oc=5",
-   "date": "Wed, 30 Dec 2026 22:15:59 GMT",
-   "vu_le": "2026-12-31T10:40:40.496836+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYlVEdkd6b3JfYnNXTEVQRHdyUEV0NkFHdEl1WmxPMzU1WUNSUUZPQmk0Z0s4SjlEdzRGVldsWnlXdEhfMzFYN05CMTZCSkgxX0gtbGgta2daZElzZzd3VTB0MmQwWUpxb21ZXy1pZFgwUE1oTHBsYU15UGtqakt2aWJZS2dKeVlGWDF6OVlQYV9LdEpkT0lheFhRc1JHa0EyU0pqN1lydndTTXN2UkpCMGRPMjg3akJzc01GWmh1UWlZdTA2TWhLenY0UjRncjY5clRrOGRMWXA3WFk?oc=5",
-   "date": "Thu, 31 Dec 2026 10:31:39 GMT",
-   "vu_le": "2026-12-31T10:40:40.496836+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "2026's Mega IPOs - SpaceX & Anthropic: The Better Pick for 2027? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbThJODIxbWJXUnRGYlp6SW5BVGVpQnJET3poeHZMUFlEQ2hjWEdSMWJ3aXkxbjV5ODc3N1BjajFCYTZOSURYcWpkeUFzdFFYQXFJOXhKNUxTa29ldzhnVG5sLTRjUTdXRkNGZnFCX2w5VElOeEN0UGh1a2FkNUhueG12UF80NzdjY3NfbnZfNWdPRUU0Y25oMjZ4UTlIQ0gxeDFqaWRJMWVFeV9ocmNZM1p0bw?oc=5",
-   "date": "Thu, 31 Dec 2026 06:02:27 GMT",
-   "vu_le": "2026-12-31T10:40:40.496836+00:00"
   }
  ],
  "erreurs": [],
