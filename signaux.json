@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T20:50:41.587908+00:00",
+ "mis_a_jour": "2027-01-01T21:00:56.151158+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46442.99,
+   "prix": 46351.03,
    "devise": "EUR",
-   "jour_pct": -0.87,
-   "mois_pct": -15.47,
-   "volume": 78.9332891,
-   "volume_relatif": 0.45,
+   "jour_pct": -1.07,
+   "mois_pct": -15.63,
+   "volume": 80.45200756,
+   "volume_relatif": 0.46,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.29,
+   "sigma": -0.35,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Analysts Believe IRHYTHM HLDGS (IRTC) Could Rally 25.25%: Here's is How to Trade - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR0pROWdFQ1c3emhKUWtCT09YclgtMFpUa0RGcWo5RFg3eU5yV1RxTVFCR0J4bWNtLVVGYmhSVGpNZkJRTHJpQVFQUFR4ZXVTUDZWZlpFT09xR29nLTZpTEtjN0FEM0JFRng3cTVLUmhqLWYzMFhNYklEc0xPS0hEcHVSZGFvUnVxZHVXM0YtcUNjU2VqaFNVQVhjNDVjMXFZazM0?oc=5",
+   "date": "Fri, 01 Jan 2027 13:55:01 GMT",
+   "vu_le": "2027-01-01T21:00:56.151158+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "SPY, QQQ, DIA Fall Amid Tech Decline This Week As Chinese Stocks Hold Up Among Asian Peers - Stocktwits",
@@ -6450,16 +6457,12 @@
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUmdVelByVlJwaFBEZFZKTm1LMVVzWFA5RkowTU5YSl9wdVgxVXVINlY5RzhXd2NrbHdWQVBOcFRTczJzZmJIdWVoelhIREhmSEU1YVpoc29TbzFjLUN5NHlIbDZ2dnhnQlR5dHE4YWxaOW5fOUl5a3RkdlUtaXRnN1IzNlJCM2lEYWxlM293MVBQM2FsYnNCNTI5OE9jUVdpWkgzVkNFZU92RjktLXVOcTRJT3V0ZENpZS0teks2NHAwaFU?oc=5",
    "date": "Fri, 01 Jan 2027 04:08:00 GMT",
    "vu_le": "2027-01-01T09:00:36.744207+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Year Ahead 2027 | India Wants Foreign Investors Back But 2027 Will Test Their Conviction - Outlook Business",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNjBLMGhTbU1rb1U5V3NzNEd1M0hWUGFYa0dQVlpCQjBpNTdHUWtiMXhPdlVJNDRHUWU5aGh3Nk5RVWtxdGV4RVRwVDBFVVJCM18xWkpUbTM0Zlk4SlUyVFlXZktNQ3o3dXN4bnVuQnBZOURDMHFnQVlHYkphY0pCU2daV3J2cVo4UGgxWUZvcllERzZORGVkMlpoekxnVkRTN2p1NGJ0R1pFNkhPUWNDd18tWktkVUhGeWJlMzM4d3pTZzhR0gHSAUFVX3lxTE82VHpydkZpeFQ2S3lRVUlkRkllaDdxaU1tQ2pmQUlTRnBzMkZqQ2FuQlpUX2lGOGZXMWs2QXY0a00yMFZfNkRTT21ucWgyUm5RRnJiV1dMWTN4RGFtbUt4UWNRYjNZOWM5TGtBVU8yNlFoR1lfQjRmZzZMS3FNWlg5SWNqUlZiRU1LV0pOdHN4Z25maXU1MlZnd2NlRUZVaVhsNEJfXzF0V1ZJejdwSk9kaF9tMTdNZF9PZklBNkxyQWxFZWlZZmVOODNsU285RkFldw?oc=5",
-   "date": "Fri, 01 Jan 2027 04:50:50 GMT",
-   "vu_le": "2027-01-01T09:00:36.744207+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
