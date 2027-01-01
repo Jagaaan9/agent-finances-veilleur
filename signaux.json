@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T12:20:36.356514+00:00",
+ "mis_a_jour": "2027-01-01T12:30:35.720033+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,11 +214,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46932.78,
+   "prix": 46930.08,
    "devise": "EUR",
    "jour_pct": 0.17,
-   "mois_pct": -14.57,
-   "volume": 36.99420241,
+   "mois_pct": -14.58,
+   "volume": 37.28709153,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Wall Street finit 2026 en baisse : les puces reculent, Anthropic perd 5,7 % - InformatiqueNews",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05NGR5SnpjbHhaeFNIeWJCVm1rTmdGSDE3S3Y2Z2dUQ2lsT0ZTNGZXN2pXTnBBNTdnQjhhQ0EwckhET1BKc1picVQyUUVENktUb0FObnYyb2tRNjZWWFZIRXZQTHMwN0FFNkRWUWNveVFtcEpYck5Ia2o5RQ?oc=5",
+   "date": "Fri, 01 Jan 2027 12:28:03 GMT",
+   "vu_le": "2027-01-01T12:30:35.720033+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQzdFYXNtdUp6Sno5dzNSaWl6NVZUSFJJSUF3RjRWSzZtenk5eXZubVdUUlZHNnBlcFZGTXlyMHY4eUIyaG16RFdiTlE4ZnJPNERYbXZDQnc0X1dIM2Y5c2U4MnQ5d285eDhzVXZNdDIzME1PWmlJTm1VbUh6VHhwUEs5N2hEM3JDVzBhTDdZbmdjNzAzajRjcVc0MlhhQmFhM1VBTFBOY1ZVbG90Z3A5MDdxSFRLZGE1OTNnaFNfUWN0cTZJNjBJWmhvOFA4WTJwZm82X0J1a2I?oc=5",
+   "date": "Fri, 01 Jan 2027 12:09:56 GMT",
+   "vu_le": "2027-01-01T12:30:35.720033+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Gaz et électricité : quelles hausses des factures attendre en 2027 ? - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVl9seWwxZHMyTkxYMVBRS1BJMFNKa0FSeDFjVDctekJSbWZWMkU1Si1IV25GcTZCOV8wdFRiVjU0X2xxREFQVHZkS3Z6d3ZEcVNhdm9UN0ctYzVfX2dBdE5MRWdGSFQySWhfN0lnZUJiTFAtRWdxUW1vN25EMmJmSFR2dlcwLWRGYkQ3ZmNBWTdrUnkyWHU2VXprNVQzUDB0eVEtV3BFd0lJdkdaOW5UUTRFS1lSOVVWempKcWpwU2xBYUk?oc=5",
+   "date": "Fri, 01 Jan 2027 06:45:00 GMT",
+   "vu_le": "2027-01-01T12:30:35.720033+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Impôts : le site impots.gouv.fr suspendu jusqu'au 4 janvier, quelles démarches sont concernées - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcHBGZXpWZVdHTGRQQ2R5Z19ReWt5dExOV1JOM1kxSTVzVEsySkEzUTJhS0NXWmtMd05Cc1kwYmc5aHpvTkhKZ0xXUkQ5UzRjVDhhWWhQYUpXeWZNOFRpZWdIQk5vOFZDNFZRZkU4cThZOTNKSnIwbXk4X1BNWmxkX0owbzVQd1BfMTZBUVB1US1UWl9xbUtQU24xUDdQSEw1dG1qSFBmVGJPdzRqS1M5d0pUX1ZWT2V2dFdfdlE1V29SVmNOR2ZRcS0xRlh2SHR2bjNQRzA5U2Z6SVBZeGRNQ3M3a3FObGM?oc=5",
+   "date": "Thu, 31 Dec 2026 16:38:00 GMT",
+   "vu_le": "2027-01-01T12:30:35.720033+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPQklhRmJiemNVTmVlYkZPMlpZOWNrZTJFWVJCOTk2Qm83RVR4S3kzS1E0dGh2NTlTMmswWC1mWlF4TjBZb3dpb0draF9tQWRZeExZMDZGMktXbXNBZFRNOGpjb3lKVlhoVDl4akRYZlNqYkF6M1JoRWZLSjI5emxYbXFvRWdIRjdpWXBxTnkxOVdsY2RWMXI4Q2MtX3VRcFdWV0Fmd2taX000Y3o3Ym9FLV82N2dRc29ic0tiS1hxZGFVZ0tZLUt1RWN3eXJmQTJjRUpLOUJINm8wdG5qTklTNHRqVXMyLVBFQ25rWTFVUVgxRE9hNlItc2VEYldOWVJqVHU4NXZ0UWpqd1RBZGx0dXA4QmU1UWxyNkFnT2FR?oc=5",
+   "date": "Fri, 01 Jan 2027 12:17:13 GMT",
+   "vu_le": "2027-01-01T12:30:35.720033+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "CCC Intelligent Solutions Stockholders Approve GTCR And Elliott Deal At $7.75 Per Share - Pulse 2.0",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaTdOT0lmQzQ2UUpqcWd0dnBzbHV6enVpa1R6dGFlaE53S3d0ajNWbTNfQlJvM1BSR1J5LXRWTENyT3pQVVVKcW9RRnRxSnA0dEJoSEVBTG1waU5NZXc0YjlEUEVwOGFudzZ4T0UtYi12UHNVUWZ1STB0WWJCUVVKVVpZSDB6TlE2bG01ZFd3ajhoXzVreXVrZnJJX0p0Wld5OERiSVF6R0w3Zw?oc=5",
+   "date": "Fri, 01 Jan 2027 12:22:47 GMT",
+   "vu_le": "2027-01-01T12:30:35.720033+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "META_TITLE_SECTORS - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lQ0FHQUVPQTd3ZEV5R1pXZVZqWl9PNEdMX2ZYenh1MUJNNjVVZmQySFBUZE1SQ2dLVldubVlKWHRQRWRCTER1Mk9aRk5ha0VaODFCWjZvb29PUnhtMTZsT0dMMA?oc=5",
+   "date": "Fri, 01 Jan 2027 00:40:18 GMT",
+   "vu_le": "2027-01-01T12:30:35.720033+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Fed Rate Outlook Includes Two or Three More Hikes in 2027, but AI Could Disrupt Plans - TradingView",
@@ -6408,55 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcHNkWUxkazZDQi1YdWlxTWl6NFpGWEJlZEFTd0RpSTVieWVyWmVfNEZ2SmZjNmZqcU5KdXVGRjVPRGVhZnN6S0VfZXhnYzNiTkdrLTk3ejdSZmNlUjFvdHI1RFJiNDVoeG5tNTNJMEl4VzhaMEhSdjBVcVFWdzFKV1duQjlXLTJoMkpPcnkzdUFUUlIwcVZBSWx0d2JwN2RUWkZxQVc2dEh2cEE?oc=5",
    "date": "Thu, 31 Dec 2026 13:52:38 GMT",
    "vu_le": "2026-12-31T19:10:35.156194+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Prediction: This Tiny AI Infrastructure Stock Could Be a Big Winner in 2027 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLVNVWWZ6NUNVOWh5a0tRdXZ0VUh1VmZUa0EwNnFHTTBhOGFaNWlLalpvRVZyVUNVaHozQzMwMDlaN3Z1RHpCdGUzYnViWTBrSDhEclY4bjhfZ2tjU21vb240N3dRX2dqNVFYT21xdnlERXU1djNwZzNTYXlycFhraERjYmhaRG9tMEFxTEtoYmFEUDJsUWZmdXZEbVFpeXNDZkJrblVFdms4aDhmdnl1TlRJUzVIMG5pbEtwTm1NV0I0aVMzOGUyVzRKSml0UDVsT1Z2blA1TE9HMnl1Rnc?oc=5",
-   "date": "Thu, 31 Dec 2026 17:33:00 GMT",
-   "vu_le": "2026-12-31T19:10:35.156194+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments - The Block",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMzNiUUlQLXg2YkhFTEJ5U2FQV3VHOE1HWTBSNi14Mkc3NWxzbmJUQno5b2R5dWtXTjF0anc1cGNmUGZGeDZjTUtDX0wyZ1p3VmZ4RzNuZmVKWFBxblVPMzhoaXhveUFWeEs2SWozNFFVaU4yeGRXaGl6UnVUdFRkX0NlU3pJQnM1X0phSmxoSVR3Nm1URk54bW8yX1RGLWFZdVlFUlFZandPeG45cGxBRGp1YUVMVmVyeUtOejFVeWtpUDRESjBQMEduTWNNM0xPWVR6d21qYjVHbnN2amt6NTkzaFpQdw?oc=5",
-   "date": "Thu, 31 Dec 2026 19:01:38 GMT",
-   "vu_le": "2026-12-31T19:10:35.156194+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "BlackBerry shares explode in a major year-end rally - TheStreet",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ2RITjlUbkQ0U0RrUjFtbFdKLVM2MDIyZ3NNaFRMQmxVb3dVVHVUWnVOYVBpdmd5LTF3ZnRfYjg0RWN3bkxKMEFjWFVra2NDOTd2NEl3X0xsbnZXNDBSNW0xV1pYVTdHR3dhSVU1V1F6WURDWVhaOWxNMkRnWE42b2FUMVBKeWZScWZyTkxKWXdxMXRXUTNwZzhudXRIWHhjb2pQUVhKUGN3RGJxc3RxcnRBMkNpRWVNTllFcHJuLUJ5LWsydDVub0lFQUQzLVU?oc=5",
-   "date": "Thu, 31 Dec 2026 18:07:00 GMT",
-   "vu_le": "2026-12-31T19:00:35.850760+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Goldman Sachs names 3 stocks poised to rally in 2027 - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2xmNnVydDVKaEVDQXZmSFo3TENaVVF6QzlDbnViV2FZdWhOSUFNci1vRWpaSjRveFB4dHVOdWJDY2kzZUpFSk9TZmEtOVdYalFpM0VpaGJfOXFXMGdOQkRxVEw5M3NJdkFfZkV6Y3BxQWxzbFY4ZzVqOWhuUklYc3pMbzZES2IyZlVvS3BHR0VvUQ?oc=5",
-   "date": "Thu, 31 Dec 2026 17:56:04 GMT",
-   "vu_le": "2026-12-31T19:00:35.850760+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Top 10 Account for 90%, Long Tail Under HK$1 Billion: Who Is Truly Dominating Hong Kong Stock ETFs in 2026? - Longbridge",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80Ny1Ic1lZcTV5UGFfN1RUbDhsVEdPTmlXbXYxSDdxSTltcHNqd1hzWUluZjdNaFU4VENpRVVLbHNvcTFTYVZSZkF2YWJXa3NFcnc?oc=5",
-   "date": "Thu, 31 Dec 2026 18:47:09 GMT",
-   "vu_le": "2026-12-31T19:00:35.850760+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Foreign Investors Withdraw $11 Billion, AI Hits IT Giants! Indian Stock Market Records First Decline in 11 Years - Longbridge",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUeFhpOUliV3lIRUdhMXFiNjZrdWJrMWR3Y1QxTmFJNS03clQ1dUh3cDA3WDFETVk1T2ZYSTJuNjNmdjNJQ2RUZ2xGb2FJb1RZVmc?oc=5",
-   "date": "Thu, 31 Dec 2026 11:46:04 GMT",
-   "vu_le": "2026-12-31T19:00:35.850760+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Hack Losses Tripled to Record $10 Billion in 2026 - PYMNTS.com",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnVncUVLUFNMZ1hpQ3NoTlFJUWlGOTFWRXFQNDdRUGhtbHlfMVM3NnpGZVVYVHFKSzlCWERFaUVQdGtSdS00Yno1MEt2R3R6aGtXUC1SWEp0cU81N3g0cTNFWjVEQkJGWm1sNklfZm1hNVROOWxPV3MtVUJGYUlfTnVuYnRZRGpiU3ptNktaVUdra3g0VnRYZ21mWC1wYkVD?oc=5",
-   "date": "Thu, 31 Dec 2026 18:59:44 GMT",
-   "vu_le": "2026-12-31T19:00:35.850760+00:00"
   }
  ],
  "erreurs": [],
