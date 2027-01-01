@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T02:10:35.716929+00:00",
+ "mis_a_jour": "2027-01-01T02:20:35.589904+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46694.3,
+   "prix": 46732.31,
    "devise": "EUR",
-   "jour_pct": -0.34,
-   "mois_pct": -15.01,
-   "volume": 6.76273239,
+   "jour_pct": -0.26,
+   "mois_pct": -14.94,
+   "volume": 6.90857544,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.12,
+   "sigma": -0.1,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 34440633083,
     "per": null,
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Why 2026 disappointed mainland China, Hong Kong investors – and what lies ahead - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVTQwc0ExWk5scTVNOFBxMVRYM3lMLWU4bWNiR21NcmxQZ0F6U1RqOVk1QUJwWU1teGxyLUR1TDdOWTQtT1JzbXZSYW1RTHM0QVA0SVhCcEFsSW1oV0NXWXdkSUd3Skc3RG5NMjBwUjh6WXdFMkNfVU1oUDBiZWxFOG9HUXg0eTJIbE5kSEpjNW9sWFFSQzdBcDFCSGswUzJpUjR3WUdxc1V5SVBuSjhtUjRnUWZSczRtbjU4V0RaVG5SQ3Vqc25uSXBOTm9SRXVXYnAwYnpPbjhXVTh5eWdNYdIB4AFBVV95cUxQVTQwc0ExWk5scTVNOFBxMVRYM3lMLWU4bWNiR21NcmxQZ0F6U1RqOVk1QUJwWU1teGxyLUR1TDdOWTQtT1JzbXZSYW1RTHM0QVA0SVhCcEFsSW1oV0NXWXdkSUd3Skc3RG5NMjBwUjh6WXdFMkNfVU1oUDBiZWxFOG9HUXg0eTJIbE5kSEpjNW9sWFFSQzdBcDFCSGswUzJpUjR3WUdxc1V5SVBuSjhtUjRnUWZSczRtbjU4V0RaVG5SQ3Vqc25uSXBOTm9SRXVXYnAwYnpPbjhXVTh5eWdNYQ?oc=5",
+   "date": "Thu, 31 Dec 2026 09:00:11 GMT",
+   "vu_le": "2027-01-01T02:20:35.589904+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Nifty at 30,000, Sensex at 1 lakh: D-Street sets sights on new highs in 2027 - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTTZnNnAyeTVMUzgyb3o5d2NmT29YLU5lTlFWaURzZDZXdVFjbkF2UUZDRXRybkRIVHFvOEdwUEtDeFhkZG5BLTF1Y2xqWmR3a3BFb1BEcHY5eFRsaVNILUhTZHE4eGZLRzQwdDdRdmhWazlkZGlnSmFkNjI4M3h5ZDFuSHZnemdqSERaZVpvN0R1ckJQd1poVjJ1QUR5MkhpTTUyOEtGaXRsbkhzaWlRZllJX0dCWnJ5a1EwSngtcUNaWUxt0gHKAUFVX3lxTE5oSnZDUFI0TGdQYjk4NTZIX0RoczBoYVNVT2Y1RXJpWV82eE9STlB3SjNFZFl6M2RVZzR6U0xTckZsZWU3dHBKZjRyRXp1VkN4RHl3Tm9DTHVWaE5rMkpiRTdXTlhqZFFIVkZUZWFfTS14TEZIcE9LazF1aHRnandraDY4T3hqRTB2eHE0NHAzVlpZUzhfRHBUWDMyVkU0YVdFU2NqSG00SFdRMElETWw2UHc3WFNMNDBqTEY0NUpGVlc4QThjdEZFSWc?oc=5",
+   "date": "Fri, 01 Jan 2027 01:11:44 GMT",
+   "vu_le": "2027-01-01T02:20:35.589904+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Indian Stock Market In 2026: Nifty's Decade-Long Winning Run Faces An End, But These Stocks Defied The Sell-Off - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPTVRHSzljSkYwd3JVbldDVkdIYzgwR0VkenpyaVJZN21KbmVQckFQUElyeWF1cXFoZk9lUkJ2OHA5d1BndmVVS205Y3BaUmhxZ3RKWVVlYkpIR2JGSzRnR05ERy1vNTE2QldmMmdyMW1RVHVRcUc5Rk1NVkJfRElJd2FCZEJsVlFNcDdSMXlOU0RJN0lGMWMxclhsTnB3c2pqSy1qVENaMzdIaEVJVmhNNFFneW1QODk2RFBSalJLU3lHeDY1bWQ4TVhXaHRvY25oMW8tU2ZScmtrVzZpa3dtTkZsU2tSam1CaHl3Z1lkV0JRalZleWtyZnFxNW1VOTBoeVNnUUNkb214MnJITE1sS3NQNVFuZ3lKcUNIUmtyWdIBpwJBVV95cUxPTTJPV3NqbmRuUWVYZmNVSDJjWFk0M3ZkTjJQR05VaFJNbk9jLUczMHk5OVluVThSTDhfMnNHX1dqWkVBcWhDNFlIUGFmR0ctY29pcFBwVXprWTRYWU4wVXR2U0oxbUVqUjY2TmU0Mk9SS0xpUkUtZFM3VmoxM1FvSlc0RUZmTkVrQkdnZElrUGJ5Q0xlLUg3R1N4alRHREhGWEI3MGZBMzJwTFNnRV9sZUFwRzdTWmhrS0dwMEFQdklROFhJOGpadmlyNGhNcjRiZ3lqWm5OSjZCTkNCdHllRnA0RFBWRkRfREphMlpMYUoydEY2LW0xeFlhMkhUUUpfckpuQW1PM0ZSN2dIbHlKLU9mcGxuLS16RzFMMmpuV3ZIajVwOXJr?oc=5",
+   "date": "Thu, 31 Dec 2026 03:27:33 GMT",
+   "vu_le": "2027-01-01T02:20:35.589904+00:00"
+  },
   {
    "sujet": "Défense, énergie, matières premières",
    "titre": "Buy 5 Aerospace Giant Stocks to Enhance Your Portfolio Returns in 2027 - The Globe and Mail",
@@ -6437,27 +6458,6 @@
    "titre": "Money Matters: Santa has skipped Wall Street for three years. Will Asia’s God of Wealth still hand out red packets? - 联合早报",
    "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNVMwV3A5NGhFaVVCX2dhMkhocmt6bzloTlRnc0tSRlBVUWVCVE9ja182Ynl1U1JfbVRxRTZTVVpOMXJkMW9zZXZtdDR5ODR2aXd1MFBEUnQzTjRJMWFySmRnY25OQ2NtRUoxOEdtQ2hQanJ5M2x1Yzdkb3ItQi1uTHU4aGVCV04tTklKNTRza3dZY1NRRGJIbzNSVjdyYTdSaTZUX3I3ZGhjVVZQRnpMZDFKMEFrQ1k2S3M4aGVzaER4RkZ4S243ellHeWxESTA3QXh3cVhIa01BX0dMeTFZdm8xV2lkLUNDMU9IRmNWanZfRVZySzdn?oc=5",
    "date": "Thu, 31 Dec 2026 09:18:54 GMT",
-   "vu_le": "2026-12-31T10:20:42.112551+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Xtend AI Robotics (XTND) Stock Still Looks Undervalued Despite Its 71% Slump - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMTlLUml5S0x1VHozNmJHeEVSYkREOUNFcGY1RmNRQ092UEFOUV93a0ZVWHdOUWc1a3c4ZHRiaUhVMS1QRWdYVHRjbVc5ZGZOUURwcERlTDlYMzU4ZkR1c25ZcTQwOUNfZnJYNUc3Q2xObmJGNVlpRzNWdFM3RnNKd0JBbG5XUlRoTzZtTkMtR3FUQXBycnRLbU1jTEUwQU1BMTh5TWhNOHNwUkk4ZlpRdll5QzAwTm45UWJ0N3dfSGhvdmx4WHBrTF9kX1BXTkxxSXpjQVZn0gHbAUFVX3lxTFBsYmFMTEdDOFVoSlZHekItSTB4UUtaVEVRSksxSFFsMUhQaDhaZllTQ1hUTTk0N1RPOUNaOEo1aG9wclNKVzBEZWJaTEtvU3NONmd4UndJN3Nnc0V3V09DSG1vcWttd2JQOG01UDRwYkNkU1lOVEQ2Q3FySnE3bnNpZnZaTUdxWnU4ejlWdkV6M05lTVVOZ3llYWpjRnJfczR2c3VNT3lJQVBnYmpfYWRSNGhraHlVZjVFdmlzTnk2cXJOV0xBZnZvVmpreGJ5MHh3by1PRVJoTm8tVQ?oc=5",
-   "date": "Thu, 31 Dec 2026 10:08:06 GMT",
-   "vu_le": "2026-12-31T10:20:42.112551+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "3 Copper Stocks to Watch as Higher Commodity Prices Test Mining Margins - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWWZ3Tk1GdndYd0gyb1RYbW1jdWowYmJ6akQtazluQ1huME9zWS1YSHd0Y3JuQ0FPM1E0UVRHcnAwY0dSS0RzTktCd2g1NjRVQnpwUjVyRU1pRjlNTXlEZERidkl4SXVvbTRSYl9TckJlUWE4UURYXzNsaTZaa3UwLXZKVjNHbllJU0ZLbHNsb0U5RzlseG1MdUxCbTZ3alhZc0tsOWdTMW5mXzBGUDFvZDFRelI4UVVJWVpDV05DUE9xUGNiQXNTTFFIVjBTd9IB0wFBVV95cUxOTDI1eHdLcHBubWsxZnF3WGswVElrQVR2S2pLTHdoeW1JN3pFTGhmcGlhN3g3MGdtVTRNeWZ6ZnZCNzVhckdPZXhsWlRkRmxoY2RhVmhTSW9ieDF2b0swel9OWWtrWFVEU3BfMEU5V2dQZEN3bkFLWEo1aW53VEVNVUMweDJtNlV0LVNLM0haRzJPYmFyb2h6TmJiUlFaWEZvdFpidkFJdFNsSzZjZS1PdzBPME01YkpaejJIeEtOMjdCam0xdzVBZnB5d3RaZzNhYy00?oc=5",
-   "date": "Thu, 31 Dec 2026 10:09:16 GMT",
-   "vu_le": "2026-12-31T10:20:42.112551+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Five Below (FIVE), Why Is Its Latest Update Drawing Attention? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUGRnbzQ0bS1PN0JxMFlCMlRMZFRuX011ek1RUGpGbWVSMzRrSlVWNXVnVHZ3ZGJYQV9rckhNTTRnSXJLQ2pReTh2ZlRBY3BvUlg3REZ2VDB3TXc2Z2dNYzQtVXNZZWhrX0pCSGtOMXhxR0tNUXlYYy1Ca0VSb09haWo5TUNPX19vUGN5Tk5QTjd6OW9wazVkTU1ZRHZvMjNadVNTejBuREZGenBZaHk0VDlscVVzUlNyemVYT2FneXMxQUk?oc=5",
-   "date": "Thu, 31 Dec 2026 10:08:04 GMT",
    "vu_le": "2026-12-31T10:20:42.112551+00:00"
   }
  ],

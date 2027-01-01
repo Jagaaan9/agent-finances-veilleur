@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.1 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.9 sigmas (1 jour sur 86), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.3 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46694.3 EUR, jour -0.34 %, soit -0.1 sigmas (1 jour sur 1), mois -15.01 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46732.31 EUR, jour -0.26 %, soit -0.1 sigmas (1 jour sur 1), mois -14.94 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -334,6 +334,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11250499798, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Why 2026 disappointed mainland China, Hong Kong investors – and what lies ahead - South China Morning Post
+- [Petites valeurs en croissance] Nifty at 30,000, Sensex at 1 lakh: D-Street sets sights on new highs in 2027 - The Economic Times
+- [Défense, énergie, matières premières] Indian Stock Market In 2026: Nifty's Decade-Long Winning Run Faces An End, But These Stocks Defied The Sell-Off - NDTV Profit
 - [Défense, énergie, matières premières] Buy 5 Aerospace Giant Stocks to Enhance Your Portfolio Returns in 2027 - The Globe and Mail
 - [Crypto] HYPE price on Dec 31, 2026 at 10pm EST Crypto Prediction Market - Robinhood
 - [Crypto] XRP price at Dec 31, 2026 at 10pm EST Crypto Prediction Market - Robinhood
@@ -437,8 +440,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Les Bourses européennes terminent l’année en léger recul - www.prudencia.media
 - [Crypto] CryptoQuant Sees $99,000 Bitcoin in 2027, but Key Factors Could Shape Its Path - Yahoo Finance
 - [Anthropic] Anthropic's IPO Surge Faces 2027 Test as Budget Growth and Valuation Collide - BigGo Finance
-- [Marchés mondiaux] Wall Street Analysts Issue Robinhood (HOOD) Stock Price Prediction for 2027 - Cryptonews.net
-- [Banques centrales et taux] Crainte à la Fed que les anticipations d’inflation élevée ne s’ancrent - agefi.com
-- [Intelligence artificielle] The Case for Selling American AI Chips to China - Reason Magazine
-- [Crypto] Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin - Yahoo Finance
-- [Marchés mondiaux] After a Brutal Year-end Selloff, Wall Street Sees Mi
+- [Marchés mondiaux] Wall Street Analysts Issue Robinhood (HOOD) Stock Price Predi
