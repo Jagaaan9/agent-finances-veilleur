@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T16:00:36.508773+00:00",
+ "mis_a_jour": "2027-01-01T16:10:35.375694+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,12 +214,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46596.78,
+   "prix": 46591.51,
    "devise": "EUR",
-   "jour_pct": -0.54,
-   "mois_pct": -15.19,
-   "volume": 65.32168498,
-   "volume_relatif": 0.37,
+   "jour_pct": -0.56,
+   "mois_pct": -15.2,
+   "volume": 66.49447093,
+   "volume_relatif": 0.38,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,104 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Wall Street veteran warns Anthropic stock investors about Nvidia - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGVuNm9WejFOMmc5VS1pWHZKWWNTSnRRcWpNbWR1MGUxNXUxMjVyME9CVHU5X29YMldybVVvdHoyV0Exa3BsQ0p3SEt2WkpQN29uVWM0S3hXMEhub0I4blJJY2x5ZXNvZy0xLXVleUFFanZ5eDdDWmNUTU52bDhYazlIYzR3WTRfTFVzRw?oc=5",
+   "date": "Thu, 31 Dec 2026 19:03:00 GMT",
+   "vu_le": "2027-01-01T16:10:35.375694+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Le bitcoin peut-il vraiment tomber à zéro ? Face aux craintes de piratage, ce seuil critique qui change l'avenir du marché - Bourse Inside",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdGFrMjBPSjIyUHZoSGFOeFdoY25GRnBaSThiWEM2RXJuQTQxUVF4VG1pc0VNTmVINUpvN250bVRiXzVZLXNMWG5KbTVYWXBzVDI1WHlTMl9hZ1RjaEpTakdHSHJNRWdXemV6N3hYczlyWGh1NU1RRVNFSVVHYkpWYm1NeDJwa3JmaVVQWnVleU1nZHlaWjNxOEVNdmdaNFFadEpnTjV1UW9LUWtSWVpKcnE2QlpjSmhyNExSRkMyOE4tUmFLd1NvS3pUNm5lMDRUZzNuUy1ubFJUdUMxYks4d0tFaVU?oc=5",
+   "date": "Thu, 31 Dec 2026 22:06:57 GMT",
+   "vu_le": "2027-01-01T16:10:35.375694+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks rise after AI rally fires up Wall Street - AFP.com",
+   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWc2NUS3g4YUt3bnV4aW5MelNMcUpOeWdaQTc5dmlMdnRiTDdWSE5pTVFVbE84eFVDa0NYTmZaQXpMbXJoZlhmeUZzdw?oc=5",
+   "date": "Fri, 01 Jan 2027 14:36:30 GMT",
+   "vu_le": "2027-01-01T16:10:35.375694+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Why Americans Missed Out on The European Stock Market Rally in 2026 - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Yc21HUzZVd3dTTGVkeFBSNURwRDYwdE0tMHhHQ21KVGdRY0RORXpUeV9oY2tCMFZRNEpOQ3pQcjMyVk1ZM3hGR1lUOHRIMnA0STR3TzlUWExnVEFrY0NpZ1hJblYwU25FNnQzZjExTXFSdF9I?oc=5",
+   "date": "Fri, 01 Jan 2027 09:22:16 GMT",
+   "vu_le": "2027-01-01T16:10:35.375694+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "GETLINK Cours Action GET, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SbDFSTFRKRkFzeXFKRmNOTWc1RFFraGQwZEpDakRZdG0zcjhjRU5IWHlaOUJRMC1wODBvVDJ6MkV6ZFFibk5BUTRPdFhvX0hLS1E?oc=5",
+   "date": "Fri, 01 Jan 2027 10:22:49 GMT",
+   "vu_le": "2027-01-01T16:10:35.375694+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ERAMET Cours Action ERA, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1haVF6Z2RiVmxSd2lPVWdrVXF5bHk2WWFYakk2T183U3EyUUZiMkFuU0ZqUzRRZk45Wkg2VVFJWkx1NmtBOFhZeV9jRHJyeGEwTVE?oc=5",
+   "date": "Fri, 01 Jan 2027 11:55:50 GMT",
+   "vu_le": "2027-01-01T16:10:35.375694+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris termine à plat pour son avant-dernière séance - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNU1IOENmajNWTGFMekRnSXhOTUJfVDZwM0RMTXhBR1lER3gzZEY1UGxoc09WNldPZldock1qT0s3TVpBblZHakhvYTE4Z1RqTVZDTTRYeGtieDlxZXM3RmlYaFRIMTVjN1IyT0Uxb2U2cktCdWM3blZmUWJfLTZkdjNEUmF6ZGtZRFBPelhKTjBYekJqTUhiWlRjWEZlZ01JVjh0cHpST0xsMVpNZkpfTU54ZHBaWDRHNzdQLWdwUkswT05PazdoR28zaXFpSFRwQ0d3ZUoyMEVuNjluamJHb20yU01sZVN4d1JCSS01NTdXTVIwa1NRTVVqTXJZZTQ?oc=5",
+   "date": "Thu, 31 Dec 2026 19:26:00 GMT",
+   "vu_le": "2027-01-01T16:10:35.375694+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
+   "date": "Fri, 01 Jan 2027 10:12:46 GMT",
+   "vu_le": "2027-01-01T16:10:35.375694+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
+   "date": "Fri, 01 Jan 2027 11:51:50 GMT",
+   "vu_le": "2027-01-01T16:10:35.375694+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Wall Street termine en baisse pour la quatrième séance de suite - Investir Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbzVXTDBrcVBuZjdHdnI1QTNNaFdmZVB4cUFiRFBoSnBFU0pkQnVPMGE4VWswdVViel9oQ2lfNk5tV3k0LWxpU1FSN1ROQ3VzMFRwaWs1NHVPdU5lbXNlTzhuMnBIdDh4TE1aTms2UUJJRWd3bUhHV2xXbHJ0NElNdGlnbU1wdnBBTTdhN09vcWgtelF1TzlqUWNVNEIxV3hBbV9DR01MVkVRQU56M3dEZTJaTV8xYUNzMGRMUTBKbFhZbld0N3MyekR5aEIxOGs?oc=5",
+   "date": "Thu, 31 Dec 2026 21:15:57 GMT",
+   "vu_le": "2027-01-01T16:10:35.375694+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le problème de l'inflation pour le nouveau président de la Banque centrale européenne. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFVkblM5eVRmeDZ5WVlORmRZQkpQV1lqc1dST0k5VER1MGltUWhmajFBbkNHbU9SbE1oTDJiRV9Jcklnc2xtTUNHdVNkOVR5dkFXbjQydTByVkR2TVF1SmpsMUxhcVJubzBMYzJDWEdRN3ZKRldPdndSQ1VVNk40LThhUTZ0aVB0RFpOazFfbEJVYkh6a1BSZ19R?oc=5",
+   "date": "Fri, 01 Jan 2027 14:31:39 GMT",
+   "vu_le": "2027-01-01T16:10:35.375694+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "European Stock Markets Outperform New York Markets for Second Consecutive Year, Benefiting from Lower Exposure to AI - news.sbs.co.kr",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mWlYxN0pwTXp4ZW9qRGNfNGJSdHVLQXhXMFk4cGxRdHg0RW5QZlRmQUxKa0R4cEZsYXZZdVpwckJSWlUwdmVTdXZpNnJDQS1URzVKLXQydjRiQ2VPcTl4cC1mMUtTZw?oc=5",
+   "date": "Fri, 01 Jan 2027 07:43:00 GMT",
+   "vu_le": "2027-01-01T16:10:35.375694+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Samsung Electro-Mechanics, Samsung Life, Celltrion fill void left by shipbuilding, defense and nuclear stocks in Kospi top 10 - 헤럴드경제",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NeVRtRHdwNXpQek5mRmh0Mi15ZFVlRllDZ05DYmhPYmozMDNKZFc4cV9BdThfSE9MbmtZaWdKVHRxUEV2OC1uN3pxNmFxTHhQaFRDcUFXOA?oc=5",
+   "date": "Fri, 01 Jan 2027 10:40:00 GMT",
+   "vu_le": "2027-01-01T16:10:35.375694+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Is Bitcoin Too Cheap to Ignore at $49,300? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2htdW9uYUZVamRXWHR0ZWVNNEVOMVpuTFpGbGg1NHBzWDRsVXduZy1XZ2xzenRpd0tTMlN5dUJuemppMXN1UnZOQ2k4WGprbzZ2aWtaVnYyZHoxWVRiOXhjOW5vXzVZZkRfUFhLTjVtQmtMX0VndDFQV2hONnUwaktnZ29jTGtYUjk5YWpJTkI2VjVSaEZn?oc=5",
+   "date": "Fri, 01 Jan 2027 11:42:35 GMT",
+   "vu_le": "2027-01-01T16:10:35.375694+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "CAC 40 : Paris recule face aux tensions avec l'Iran - Bourse Direct",
@@ -6358,104 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLVZGbzltekE3OWFucUR2TXM3VG9lVldObmZtR1h5UkVqSGRVWC11Y0c5bmRtMnZYc2k3UDQySGw0UlV6YU9KTVk3TkI4Ni0ydFVrdjdtcDc0OTJiUFZMRVhOY2xJX2F6Y0k4MlI1X0hYQmFJVFhCOHFJZThEM1NfTGJkZ1dIOWN1ZUoyVkNuTVhMemVSOXlpMTJWVjRrbjItRjU1aU56cS1ZMVFNTk9yQTRNZEZZVk1Pd2thV3JERUtYZw?oc=5",
    "date": "Thu, 31 Dec 2026 20:10:59 GMT",
    "vu_le": "2027-01-01T01:30:45.238537+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Cac 40 : Freiné par la chute du luxe et l'incertitude politique, le CAC 40 a gagné 2,80% en 2026, une performance qui fait pâle figure face à Wall Street et aux autres places européennes - BFM Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOeXhOaThQLUhFX0dXWG9rZVpMNm51eXo3Q3lfVnFHcTFqbWs5ay1GU2YzeDhrN1FPRnZRenU2cnBQUFZHbDJjbEdFRVQ5U3N2MUdjemNscWd1SExqUTFMMXVtcTBNYjVVUERNZEt5UEdPRTM4WHBoX0dqdVdyS2dDYWtoNmVvQ3l5X05kWU5lcENCQVFocXpsc2tSbUNOSXowVUJ3Sm1WVUJXQXFxd29wN3pCM2QxYTE1a1pmV2hMNlYxRmZsR2xWdkpmckVLdUJPSkVCdmhEU190aUVQSks0NXljcGdiMGN6RXJadGpPdlBYREx5aXJodkVOVXJRcnp6dWw4OTU1aWd1eUVWcENxV1pOTUV6MjZYZ1JjUjFqZ1dyX1BLSDY4LVgtYVZycEZxdUhSeDV3WUJsU0xfQVctOVgzTzRMblphQ1R6Z3NjTFVFRWVjSUlwbnJJTFdZMHB6cWNsVnRrOTQ5b1U?oc=5",
-   "date": "Thu, 31 Dec 2026 13:08:10 GMT",
-   "vu_le": "2027-01-01T01:30:45.238537+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Wall Street Extends Losing Streak to Four Sessions as Oil and Copper Surge; Treasury Yields Jump - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaTBOUTRJcjh1VzRNcnZUaWY5d0tUUHZBTmJiUHZkeldaeHNpLTRZSFhjS1NzelNQc1AzU3hKNWw4bEVnTkIzVVZudmN4Z2MycEZqUDF5b1JGeklCRGV2eVpGNlc3RW1Kck1aYUstYVYxWF9Mbk44VDNkWlRDMHpCdDd1M21HVnZTWW5sSC0zN3paNlJYbWlUeG9YNFpCcWxTbkdLbkx2Y2p6dVFqUXFUbVRLZHhRUmFacW45Mm9ueEtoVmNCaTdUNTROSlhJZS11WEltN1h4RFE2NkZjd242bW5SYTZveHFONFBLU2lZdw?oc=5",
-   "date": "Thu, 31 Dec 2026 23:58:13 GMT",
-   "vu_le": "2027-01-01T01:30:45.238537+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027? - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYkw2UnhzalRJWUcwNTF1MWM0TzJtWk1mT21jMXZLZGpxLTlhRjN1V1JpSV9iSWl5dzh0QXNvYXVVSlE4UVREejBpb3V1c1VobU1vZldzZFpBRWt1VnR3ZW5RQjdVMlZQMzhXMENSZFVXZm5kOHROSXRyT3RIeVJQSWxUMTNTcXdMbFE2SkM2SVoxajBPa1BlZUU0YkxiOS1mSHgtT0F0ZDZxaWZJZktTeXRBME9QTTlJRE9wVUluQ0RDSHFVRDh2Vw?oc=5",
-   "date": "Fri, 01 Jan 2027 01:00:12 GMT",
-   "vu_le": "2027-01-01T01:20:34.961070+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "NESDC flags trade war, AI Chips and cyber risks to Thai growth in 2027 - Nation Thailand",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iNVgxT1B2STYzZVlxQ3lvTzNHZV9KcUM5dXJXdVlqWkxXaFlHdTFTaXdELVBJZFRzVjVwc1c2UEJpZmRXNnprZnVlWXFBeW1qMDd6ZXZUX2FzWUM3SDkxUngzcUItU0k?oc=5",
-   "date": "Fri, 01 Jan 2027 00:53:00 GMT",
-   "vu_le": "2027-01-01T01:20:34.961070+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Procès-verbal de la Fed : signaux d'une poursuite de la hausse des taux en 2027 - IDNFinancials",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVE1kd24yenNtUHRNSWJINUZZdDF2ZEVFNmM5YUZTLWtyRGRzYmJMOU4tSnpnTXlGNl9iVW12dGpPNVRXcnlETzJZUzVEaDBsYUg2OXI3VlNSQkVkc0lYV2kwWFFMVzZBRTZjdVV6SU5ocldPQ0haOENNYkhDTmZMRFBKN3JuR09odzFhci1rR2VUMjBrd2NyQVVKei16Zmh1c0pOekJEM2RkaUxQQmlNeE1MMElCWlRaTnhQMVNsT1oxTGc?oc=5",
-   "date": "Fri, 01 Jan 2027 01:00:00 GMT",
-   "vu_le": "2027-01-01T01:10:34.930065+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux du LEP en 2027 : une hausse à 3,10 % dès le 1er février ? - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU0ZPaWlTTlNsT2QtR29XQ05oTWhzYTVfeXB1NFhWZGEyU3VCR1hWY19XeVJTQUxLTTZ3eGdPNVkyT1VpdFVRSEo3NEd5NlZndWFPMEZKRllvUURIZ2czVzZjRXR4eUN4bWJlbjJ3NWhwdVNHdWU5UWVtclpTMmpmT05FNW12NDhtOEVvd3NSYWRWUkZKcjRtazR2c251eHBFMUxVNlJKVlh6ZnJGQWZUSWtoQnJRMzk0N0xvcUk5REl3Zw?oc=5",
-   "date": "Thu, 31 Dec 2026 07:15:00 GMT",
-   "vu_le": "2027-01-01T01:10:34.930065+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le resserrement de la Fed voue l’or à sa pire année depuis 2013 - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZW5lUm9kb3F6MDl0RUVrWVp0dENiM1JsQVp5QVVCQ01FTmVjek53M0U3TldrSnA5aHlnZTYtUWJ4Ykg2MC1zNjNlQlY1UnhwY2RNTlZOckVTTmVwRlY4UGd0NmtLVW1yOGJhMlUtdVpxaUhkQlZEZktpTFlOb3FYUEIwSU80WWpjOUJmV09tcTNZQkdoQnNYc3AyekRMYmlaX1pYbThxMW05SUU0dTRGMldZeGhFMXRvLXBROUlGZThyREt3MHRCRURWYk9Ybm9IQmtFWDJ5MHd6Y2Ri?oc=5",
-   "date": "Thu, 31 Dec 2026 09:21:17 GMT",
-   "vu_le": "2027-01-01T01:10:34.930065+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSVBjWFVnWkF1Z0FRUzNnR3VtQUZsSzVhYW5OcmgzQVlkREN6RE5rbm8zRmZwekV3OXJ0bW55QkpzNXY2UXBaSkgzdmw4cUl3V2gzOXNaZ0RYMGFkTlhmT0VaLUktdlBjZkFCV3hZalVvX0ZNUk9za3MtdmlQUlkwaEE5TUtkcy0tZkxHQzBTYWlPUkpyRXAwUXRaYzRkQ0J1WGhiNVMtMGlsZzBMVl8wU0pEX2RCMFlNWHliSEZ6SFdjN1o2X0Vta2EwRGhsNGhYVzFqLVdWQ1h6S0pwUk04aGwxcEVyQXhtRjJWbmtacG5vSU9QRDQ4MkhrbXpocTZfb181eTlSSjc1U0lW?oc=5",
-   "date": "Fri, 01 Jan 2027 00:07:33 GMT",
-   "vu_le": "2027-01-01T01:10:34.930065+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Capex trend: Will Chinese tech giants keep going with their massive AI spending in 2027? - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMEhSTDdzSDBzRkF6enAyb1BvVGZHa3ZRalRjMFkyQnFqc0hDcFZWbXNBbzVLMkxmLUNSQWhJaGw3b25oZWZhZktORmwweDF2NzhVU2o1ZE1WYUd4Tm5oRUdETzZzbV91RW5pQWYwVEtLUy1pWGpFeHFvN2lfc3MyWFAzMlFaV0s4Sk01Ujd6RG5wRXVNMVBMU1dLSnZIbHlXT3d4QU5acWxfWWFsWXczZmRwbUFzQWNpbXJhQ3RGd3VSU09LdmhUbUxVXzdhUFpzYkIwZmR5RWRZcVBJQVlnVjBWTE52TENUUFlTUW85YjQ?oc=5",
-   "date": "Fri, 01 Jan 2027 01:00:12 GMT",
-   "vu_le": "2027-01-01T01:10:34.930065+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Kratos Defense & Security Solutions (NASDAQ:KTOS) Stock Price Down 1.6% - Time to Sell? - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMm5RWHYwVS13cElqdk1QaTBkR0l0RWN4MGlscWhQRlcyQ1dTOEFJS0wtUW9rOWRYVVlHRm5jQTBtSUU2MzZMRXhoZ3FWS1h4WGZ4Wks1UWN5NEx0bEFHSUVuekQ0amhiV3B5MUc4QTVuRFdHSnljS25tOERaaUt6YTZXdFNQWWdEZ0E2SzZqOW5PYWtWRjRUY2ZraUQ4RWF1TUZINm9MS2FSV2RVY0ZBVGRxU05xUER5MnExdGlYSVdtYmk4X25wcWdfdndjb0ozaXdLNA?oc=5",
-   "date": "Thu, 31 Dec 2026 22:33:37 GMT",
-   "vu_le": "2027-01-01T01:10:34.930065+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 31, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFA0bnV0YmRBY3RWaURmYmdURjlzaEtBdzR0OW1ldFFDUnFlX0F2NEZVdjYzdmdVaTVCbHo0UG53NXY0R2lVVng2LW5ROHNqaEZvN3llY01sUHBMVkdET254Zmgta1gybkF0d1JzTElKUHhKd0JLNnM5cjhBMGRHb0FUazlEVlVjd3VkdGlaRDlkM2xNOEl5emFmWVNleC05UEgwaUhoOUtIbkJJeUJZ?oc=5",
-   "date": "Fri, 01 Jan 2027 01:03:13 GMT",
-   "vu_le": "2027-01-01T01:10:34.930065+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 31, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEJrRmNzcEN2VWF4b1Rfb0ZwSlVnZlhtR1NlLVlBNHoxRTAwS241NjM0d0VYRktkZFlOblNYLWlsQmRsYTJhem1ZZHRnVm5QSFBsdEFmUjB3QWIxZXVoQW9MbGhCRFZCdkFsWEM0UHNzdVd1eW9UTmlpWkszTkVNODlscndReHY5cmRUUDRfeDNPRkRLYS13ejJUZUx4TUE0V2ZxWFowbU5GQXM4M0E?oc=5",
-   "date": "Fri, 01 Jan 2027 01:03:12 GMT",
-   "vu_le": "2027-01-01T01:10:34.930065+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Issue Robinhood (HOOD) Stock Price Prediction for 2027 - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNblgtdHNzeUNJc1RTV2IzdGU2VzBoSWllNFhNVVZKY3FSZ0hfSk10a05ob3VTc2hrZGJXczVkdWRxa3RmbTZzbU1YNEplazYtVi00UUdQWldWVGJFOUlLR3FzWTlzWFM0U0FCSjdqQ2prdmVjcE1vNHdFeUdDenQySVVnSjMtYkhTaEdoWTlobWlHRmpHem5FUGRKVmdDeV9Kd2ZrYjh2blJkV2RYN01ibQ?oc=5",
-   "date": "Thu, 31 Dec 2026 23:23:50 GMT",
-   "vu_le": "2027-01-01T01:00:39.966889+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNkxZUEx2QTU5cE1jamdKcHoxMUtKN3JRVWpqcUlxcm03bTlWSFllb1F1aHkwVEw3WUZzY3V2bXJlQXlfb0MtZ3lmUUIwQ1pvc3lXQzRIZEsyNVZnYjFXRmpxeXR2VnRFQ21xZDhWZ0pXcXNvZkFiRU04XzMzRnlOUzBiZXhiY0N2a3BqbnFpUFhuZ2RibE1oSUxnOG9XSG5kbFp0RGltUWxmX3BkZDJSclh5YWtjTkVIVXBuUER1T19rZnhBQzNnUGdNSlVhbEw3TjV4LUY4QzR0amRaajJYeWhpalpGUmpQeXNNVDA4M1VDUWRLMHJhTXVSQnRKdUV6a0E?oc=5",
-   "date": "Fri, 01 Jan 2027 00:12:35 GMT",
-   "vu_le": "2027-01-01T00:50:36.312642+00:00"
   }
  ],
  "erreurs": [],

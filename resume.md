@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46596.78 EUR, jour -0.54 %, soit -0.2 sigmas (1 jour sur 1), mois -15.19 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46591.51 EUR, jour -0.56 %, soit -0.2 sigmas (1 jour sur 1), mois -15.2 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -65,7 +65,6 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - ARS Pharmaceuticals, Inc. (NASDAQ:SPRY, secteur Health Technology) jour -10.55 %, mois -10.79 %, prix 3.265 USD, capi 328225225, PER None, volume x1.02 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - McBride plc (OTC:MCBRF, secteur Consumer Non-Durables) jour -0.84 %, mois -6.12 %, prix 1.765 USD, capi 287815532.6529, PER 7.9, volume x355.91 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 333727714.76940006, PER None, volume x151.18 la normale
 - Wynn Macau Ltd. (OTC:WYNMF, secteur Consumer Services) jour -4.61 %, mois -11.18 %, prix 0.4402 USD, capi 2332542914.63781, PER 6.5, volume x90.15 la normale
@@ -75,6 +74,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 253125000, PER 103.8, volume x45.68 la normale
 - Extendicare Inc. (OTC:EXETF, secteur Health Services) jour -3.14 %, mois 6.94 %, prix 21.58 USD, capi 2048234805.1297998, PER 22.3, volume x39.3 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 736467517.0376999, PER 8.5, volume x32.19 la normale
+- Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 458341606.2018, PER None, volume x28.89 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 8.33 %, mois -57.24 %, prix 3.25 EUR, capi 358675432, PER None, volume x0.57 la normale
@@ -195,8 +195,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -331,6 +331,20 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Wall Street veteran warns Anthropic stock investors about Nvidia - Yahoo Finance Singapore
+- [Anthropic (FR)] Le bitcoin peut-il vraiment tomber à zéro ? Face aux craintes de piratage, ce seuil critique qui change l'avenir du marché - Bourse Inside
+- [Marchés mondiaux] Stocks rise after AI rally fires up Wall Street - AFP.com
+- [Marchés mondiaux] Why Americans Missed Out on The European Stock Market Rally in 2026 - BeInCrypto
+- [Bourse de Paris et Europe] GETLINK Cours Action GET, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] ERAMET Cours Action ERA, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] La Bourse de Paris termine à plat pour son avant-dernière séance - Bourse Direct
+- [Bourse de Paris et Europe] CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] Wall Street termine en baisse pour la quatrième séance de suite - Investir Les Echos
+- [Banques centrales et taux] Le problème de l'inflation pour le nouveau président de la Banque centrale européenne. - Vietnam.vn
+- [Chine et Asie] European Stock Markets Outperform New York Markets for Second Consecutive Year, Benefiting from Lower Exposure to AI - news.sbs.co.kr
+- [Défense, énergie, matières premières] Samsung Electro-Mechanics, Samsung Life, Celltrion fill void left by shipbuilding, defense and nuclear stocks in Kospi top 10 - 헤럴드경제
+- [Crypto] Is Bitcoin Too Cheap to Ignore at $49,300? - Yahoo Finance
 - [Bourse de Paris et Europe] CAC 40 : Paris recule face aux tensions avec l'Iran - Bourse Direct
 - [Chine et Asie] Nvidia’s China Chip Restrictions Could Ease As New AI Generations Arrive, Says Scott Bessent - Stocktwits
 - [Chine et Asie] Dan Ives shares view on chip stocks heading into 2027 - Invezz
@@ -432,18 +446,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] L'or se dirige vers sa pire année depuis 2013 alors que les hausses de taux et la guerre en Iran frappent. - Quartz en Français
 - [Banques centrales et taux] Le prix de l'or devrait grimper à 4 500 USD/once malgré le marché morose - Laodong.vn
 - [Chine et Asie] Exclusive | Golden hour: HKGX chairman on plan to bridge mainland refineries, global firms - South China Morning Post
-- [Chine et Asie] Ricky Chiu - Co-founder, Group Chairman and CEO, PHASE Scientific Americas - yespress.io
-- [Intelligence artificielle] Opinion | US AI models are pulling ahead, but Beijing still has an edge - South China Morning Post
-- [Rachats et fusions] BFA Law probes Diller's $48.30 MGM bid for fiduciary breaches - scanx.trade
-- [Petites valeurs en croissance] Ionis Pharmaceuticals (IONS) Cuts 2026 Sales View, But Is The Setback Already Priced In? - Simply Wall St
-- [Chine et Asie] Luda Technology Reports 20-Vote Class B Shares After Dec. 14 Shareholder Approval - The Globe and Mail
-- [Crypto] Sykka Launches Virtual Card for Direct Stablecoin Spending - CoinDesk
-- [Marchés mondiaux] IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail
-- [Marchés mondiaux] SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022 - TradingView
-- [Banques centrales et taux] Santé 2027 : fin du remboursement des ordonnances des médecins de secteur 3 - Le Revenu
-- [Intelligence artificielle] Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - Nasdaq
-- [Intelligence artificielle] Alphabet expects to match Nvidia's AI chip production capacity in 2027, Reuters reports - PrimeXBT
-- [Intelligence artificielle] I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - The Motley Fool
-- [Anthropic (FR)] Wall Street finit 2026 en baisse : les puces reculent, Anthropic perd 5,7 % - InformatiqueNews
-- [Marchés mondiaux] IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail
-- [Banques centrales et tau
+- [Chine et Asie] Ricky Chiu - Co-founder, Group Chairman and CEO, PHA
