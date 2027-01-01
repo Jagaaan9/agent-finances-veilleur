@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T19:50:37.623577+00:00",
+ "mis_a_jour": "2027-01-01T20:00:38.510871+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46617.05,
+   "prix": 46610.93,
    "devise": "EUR",
-   "jour_pct": -0.5,
-   "mois_pct": -15.15,
-   "volume": 75.90259264,
+   "jour_pct": -0.51,
+   "mois_pct": -15.16,
+   "volume": 76.00441687,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.16,
+   "sigma": -0.17,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Fell 6% in 2026’s Final Session, Closing Below Where Jim Cramer’s Trust Bought In. Can ANT Stock Hit $175 in 2027? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOSnBGQlU1d0ZsU3FNM1BLQUVGVXRPY25Fd2xkZ3k5dVdqRWFnMmxOcndhRE1EUjdNcUhjbjBURW5vUzdDUWstdDhxZWpheEJwQ243cFVjNE9hTVBEWm9ibmRPdVppTnR0czV2VmdRS0ozNWJrcDN4SlNfemhLR3ozS3NJMnhPV3dRRXp1S1psYWxUSUV6dms5R05XMTVpWG9kc2JkMXVoNG1RLW8wMldxLWt0MWtqanNDUzZfV2J1WmVSQmFXWlNwY3pQUWx6T1JaYUlwTXM5M18zMnJ0eGUxWGZsWEVXWkNpaWxFSlBWU1ZubFpudTRpdE9LWi02aGp1UW9tWUNWUmRReWtITlpNUDg4RE5PLUN5XzJma2FYUmFFU09teVp3bFBn?oc=5",
+   "date": "Fri, 01 Jan 2027 17:52:01 GMT",
+   "vu_le": "2027-01-01T20:00:38.510871+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Enedis coupure : 550 000 foyers sans électricité après la tempête Eric - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTFI5WUFXQTUycktDX1YwZi1Icjh5ckphdXhtZXlNNVFGZXBaNFhjVnVlQ3FlYUo2V082MFpHYTZkY3ZqYXFxVzg1ektBRVMxeE5OLTV3THV4X0hZVzNPOHNTU002YURpa3dieDlZR3ZlUkNNOHo2RnBycVBKdFIzTWpNUFkxX2ZsREZhRGNxUGVlbVIyajlXeHNwUTRURVotOXF4azNmck05NHZwQjYxSnFEc2tERWJzVGU2YXpQVFIzT1ZHbWM1enRLNlBuQ09Rb2w0?oc=5",
+   "date": "Fri, 01 Jan 2027 19:55:00 GMT",
+   "vu_le": "2027-01-01T20:00:38.510871+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Should iShares Russell Top 200 Value ETF (IWX) Be on Your Investing Radar? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0lnMUdVbnRDSXlOVGdoQTkzTGpNdzBmOUxRUG5VTVVtT25tb05tNEczMENIQmpScjVTbDNQczFXZzRoZ3hPNEhOdl9BM2dQWUgtaFIzeHVFeEY5ZGdVRWFTazRHXzBiamZ0dmd2U0NTRkl6SjZlRWFRdGNFUFprakVSWDFRcFAyMGRQMGhWeVRoUFBJOC1BUFBR?oc=5",
+   "date": "Fri, 01 Jan 2027 10:20:02 GMT",
+   "vu_le": "2027-01-01T20:00:38.510871+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQQVZTZWYtVnR2QWhHTjdvUXpLWmRmVnczWTRoYUVoTkxKM3d0cmdiSkpHM1Y2eUFCY29GMFZZTUxNTjh4Tm9QTXhpbnFoNVJ0Q21zV1d3UWhNdVJVVElUM3BUdm1wTkw4aWdmYkZvUURWckk1V0c1S3pVellJaWg3RlhrcnMtWk1hTXpUazRZUTZ6a0VsUVV5SFdUYTBPWUd6RDdMaUo1M2dtbmViSFBJMnJjZUVacHhQQnZEWlZTc1c2WnJhZ1FEbHUzeXYtRmlUODdHd0F0b0JQemtmWnN6SlVTTzhKT0NwNjFWMUhUTUp0MmRkSnA2UEdhMndIZExpLVBKYUhaLVRleHFYQUV3?oc=5",
+   "date": "Fri, 01 Jan 2027 16:38:00 GMT",
+   "vu_le": "2027-01-01T20:00:38.510871+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Investors are chasing small-caps, but value lies elsewhere: Where should your money go in 2027? - Business Today",
+   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeE1HeDJMdUdUTDNIN21NMk4xSlZYMEdWRVBNWWhpbHhvWmRXYVZNTkN0eDdEd0FPZ2dVMEM1c0dyQkVUSS16Zm1zV2VBZnk2dUoycF9ZTUhmTUY2b3d6V0tTckNtTXBjU2FRU1RpTUFHQ3o4VDU3MUIyNGJNNjU0WGFWZVoxenF2bDVjUDJrbTZnMUZ0cjdMT21HdVF0U0hfWi1nejdvbkZ4Y0NBZEM4Zl9nVTV0WUs0S1oxc0NzSVYtZ2R3N3piUExVN3UteVlRQ3FBMllyREY5cGJzdGN6WmduUW1teHFYZlhESXkzSWFqWGNNLWZNVVhpbVVqdlF2bm5j0gGIAkFVX3lxTE5FTUYwU2RUb2M1VC10RmxFcjJZLU16c1VhVUhvdzhta0hLWlo3dDFBZmtwb1YtODdyTU42d1FUa3JmbHZxWVVXbTdqUnM1U0JVUXQzeU1qYUNPMFo0VXRNekpoRTZjYTR3Sm1EcTBrRnFiaXZlTXlQc0JWTXA3VnRoVExxQnQ1OFZzNXNIMnpSdjZ4eFh0c0dOQ3pUbUtkU1dPaXBSc0F6U0hLTFpCNXdiQkdCT21MblVhRm5EeVBoN0xqbmdrNnlQOWUtTmphR2g3ZTFNRldmM0FfbFduUW1CdEVma0hfaUpoTTJpa0JLSkVmd1Z2dU1Gd0Z5U21RUFhtdURSWHJOcA?oc=5",
+   "date": "Fri, 01 Jan 2027 14:15:42 GMT",
+   "vu_le": "2027-01-01T20:00:38.510871+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "What Bears Saw Before Snap Slid - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSkFFbktES1BaTTJWQlEtdHF5LUgxYTB2WHM3TWFQQ0NOcUd5S3ZHWjFJUU1HU0VuUjVlNUs1aVFLUFUyZjlnenJFb0ZLUFktWGtoNnFnZVBEMTV0MkdHSl82U2tmaktMZ1VJemlka2tJYmpDMEpTb0REYi1BODFUajBscWpHUzVYVkI1dg?oc=5",
+   "date": "Fri, 01 Jan 2027 14:09:07 GMT",
+   "vu_le": "2027-01-01T20:00:38.510871+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Egypt's Stock Market Sees IPO Revival, New Trading Tools And 36.1% Growth In Market Capitalization In 2026 - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlpHODVWRGhudno3RTZZYmh2VTMySkN1TFAyS2ZFX1hjeU4zNExrVGxFc25SWVlCcUdYLWdSZHR0c1JhYmlkR3BMTmdyRFNxTmxlaEhnbkpVRm9SeWVJdTVkZ3BXTldISlpvMWdHeHc5QkJlZFJGVEozSHloRVFrem9lNlB2Zm5UVmM5SDhsVXIyTERERGNuUjl3bjJNT1ZQWnhobEhlc3MyVFNXbU5KZEs5WlRqbXFGY1Z3dFl4MEtOTzI0amJhS01OcklyNmhQazJXcld6UTN1WWdQd09wdlFPYw?oc=5",
+   "date": "Fri, 01 Jan 2027 05:01:54 GMT",
+   "vu_le": "2027-01-01T20:00:38.510871+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "49,800% rally in 3 years! This small-cap power stock hits 20% upper circuit today; should you add it to your portfolio? - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObEVpM2xuNVhabm4xbkhBa2ZuUFlBMHQyRkF0S0FHVUhKTV96ajZGam50NWx5RTNMZGRKbGNqWHp4QklldDVzMWc3aXA3Nkg3VG9YYWR6UHB1aVktcjk4aWpyTnBGRTQ2VEpxTFZOcEVQaUdzUG9QeXVVa3RoLXRFazJfS1JCZGtSd3Jlb1ZiZ0hyTmFMeXptMkZ2d3RObmRKZ2h4dDZSR1pwZHlwNVczdFNFUG9ZZ3ByRjBrTV9CMDlGRXBkYnZSekRQZS1YSUxxSUM5SHNTZndrNHdGNTdfc192VUNZdTFvQzEtQjRlZjdsQkM3VDZnT1h0NlpQSm01T1dwTkcwQdIBjAJBVV95cUxNdFFQWS11Nl9EY2tuRmtxNlFpN3F3czZScURhZHNrUWsyOFFGZEdsMi1KUVNRd2o1ZjhyRHRKRWZLTTZ6Q0s3czhRU2VCTkc3a2xFc2IyLWlhd1hVOHZlUWtVaVFQM21BeGxUSzBsRzlYb2c4X1hRRE42NUZINXNmSnJmd2NrOHdjY2NHMDVsWnJxUEJqY0RGUmFRd2tmWUpGNTBFQVZrOUtQZ1FKbEx3RkprUXNiZUx2VUFWckFTYjBLV3J1RVBBcTdqc2swVThfVnk3VzA2VnJWT3hFV2ZBS0pDMDZwY0g0Q19GeFdLVjhjQU9adFU3Y0J2U0ZKczJNaS1MRGc4ZFhLNE1f?oc=5",
+   "date": "Fri, 01 Jan 2027 06:06:11 GMT",
+   "vu_le": "2027-01-01T20:00:38.510871+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic to audit data practices, vendor ties after privacy incidents - CP24",
@@ -6399,62 +6455,6 @@
    "titre": "Patton Financial Advising: A Historic Year for Mega IPOs. - exploreClarion",
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb2RvbS1PeEE3WWdraW9iMEVXMl8zeldDaWhyWDI4anlUc0dRWGNwV09rN3Zlc1BsdjlIODRTVHBJbGxvRmRKcFAxeGVMUFI0WjZwS194QWZCMVFONWIxc0haOWRnWm9kTEJMUnd1LWV5eUJrMzNlQURHX2Nja0d6Umlmd2xkeGs3TkxHaTh1S1ZnUXBYYk1fUkxSTkp6NUtLOHhRUDBmRUFnNVliMGFNMUFwQTZCZw?oc=5",
    "date": "Thu, 31 Dec 2026 20:02:27 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Xinjuhong jumps 173% in $103M Beijing IPO on optics demand - Dealroom",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOF9QT051TEVaeHBqSGd6VVhKMWg5TEtoajl3WjFDZTBsRWhkbUpkZDlodlctVi1udlZ3MkV1M0VxUmNQNXp6MDlRdmtsN2ZfTUprX25XdDJ4NEpMMS1kbUNySWNDVkNVZy1GYkZBMkhpaEd2OFFFQ2FJMXpKcDJLZUcxNDBWbFZHbC1STDZRbDA0MkhG?oc=5",
-   "date": "Thu, 31 Dec 2026 11:01:32 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Kenya and Ghana Lead Year of Record IPOs in Africa - Tech Labari",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEWlVoZHA1U3ZYcFdmejhza1J3N2FYZzctWDVxMkJSZGx6cUo1ZWYyblZoU2k4R0FzTVJmX3VtaUpqV09hSFBxUFMxeDFISThtX2YxZFlTQkxrQWl0bW44eWxFcnFJUUFscWZLMHcxYi1fekY0SFVKWUMyQWthVUU?oc=5",
-   "date": "Thu, 31 Dec 2026 13:20:22 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "News by CNBC TV18 on TradingView, 2026-12-31 — cnbctv:8a6c6f71b094b:0 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yN0tfU05nendfOTh4RXNGS1ZRRXpLTFF4Nm1vTkJ4NGpVaHlmenpwTTAxT05EYmZoWUFGR1B3VmpERVVBY3hQUGtDbENVd3ZweW9YRFdsWTBWV29vUUxYUEtPUk1Bc3c?oc=5",
-   "date": "Thu, 31 Dec 2026 12:39:14 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "DSE may climb to 6,500 points in 2027 as market recovery gathers pace - The Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaVlFNUV4dkJNamwxbG5FaktOQ3hZNmdYeHVfSlZRTmFXcjRuN053OUNMbnNVUy1LenktYnJuSFlrTS1yeXJ0MFBwSE5IYjV5M1JuZUgxTV9nRWlwVnl3X3diVjR2Z01vNTJzQmtnMlNOalh5ZjJKN3NrUmpRcFJWU3FIWWlRVlFzV0VSa2xsLXRfekdfeWJiRi1obS1wWE1VdjI3Z25vMEhPQQ?oc=5",
-   "date": "Thu, 31 Dec 2026 15:50:00 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZklxWFBzWWk3aEM4aVY3VVlKanlOSU5PUllUUDQ0aDVSMGtMdE4tTU1YRmtNcTZpbjFleUhHT0NXTk40bW5sLUdUVURBTFIteWhCdkJWVW9uYklJVnlxaDJWNUNjSVFLTGxVMklmRXlNV3F5bklZXzhrLTFzMlpkdjZxWkZpUXdmU0hpZWc0dUkzV2hOQzREMHF3QzBtY3ZNRjZHbjk5ZnZrbGpQcEdad1NMSUtfZThRb0hCRmF2czJ0aUJQMjg2THNFajZkckk2czRjVzBMNEdHWUk5RkVyVkNR0gHnAUFVX3lxTE1PSzhOZ3pEQW94MU5Qc2dHaEFWTXdVYnFhX3cwcUxzYXhINTN5UkM4bW5adnNXY3BvS1N4bEItN3dqM2g5dGdRWkczTE5MNnhVOFRKdHVYZXBKZ3dQUXNkYXFnVFhFVHRnWGxnMF84YnVZcEx1NF83SG9mVmNYMVNFOVJXUTUxWHVYUHh2X0hNcGRzNld2N3l4aU5uQkhNYWpzZDYyZ2ZaZUl1MkxMemkwN3JmdjFYWWJHTmczQmM1d3M3aVRrMEdoTUFzUXdjek81WjZRTUFyN0dlRHF6ODVGMVBzMF9LNA?oc=5",
-   "date": "Thu, 31 Dec 2026 12:01:07 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Cupid Limited drops 45.60% in two sessions after F&O debut - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONml4SDRPcmhIUzlINk5MOFItdkE5NDN4MEVpZjNZWDczY0c3VVY5RXg3UWc3WlVnaThlU2pYakJMVEd5M3pZbFBoLUJka3BwSlR1NzlqUlpQWHA2ZDJGd29kRjEtN1JxNUFkRGN1YjFVQ1hodjcxb2E4alhNcGNEQndyY2dYaGM?oc=5",
-   "date": "Thu, 31 Dec 2026 11:04:15 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "NSE Mobilises Rs 26.8 Lakh Crore Funds in 2026 With Record IPO Growth - Asianet Newsable",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTXFEd3AxMFAxQVpFTFBOMXdYLXpKYjFyTk1jLVVkSkJ3WVQzQVJiYXktUWdOUTItRjJ2NWN4eWtaZEI0d0xIZDJkYnFHSThYN1J3a3lQMDdhc1k3a3JwaFV6MDUyZWtSb1E1elJjUDZDLVZHVlF2MWxBbG1lcjRPMXZ5ei1lQ0FENENfczBOOUNiZUJFLU9QekwzN1NzUWFHMDU4eFQ1TUJrM3VaenNKZ0Z2Ymk5TnAweDRLZkYtSFFRcGJ3SUlFUlAtQdIB0AFBVV95cUxNcFpxRXpDenR1RkRIdzBTQ3E1cXZLaW9tX2s5NkhBSWJGcGRfM0gyd1h4NWVSTVBYR1ptUDBGZWhJY0NJZERPcUlpQ2ktYXhjRlNrR0dYZ0pZUjFNVUhaX3hSaUJnSG1lTjBPV0lLUDd1LUZsNTh2Z2Q4dUtUV2RnUUVXdGhTWWh0VU5JSGIzajBZQ3R0ZFgxeE5DWmVBVDNFcE9ka01NY1lMQ1lab1FMUTg1WldRc2plWmlTYjlyczRsaWpyd0NuNXh0bDAtbDdl?oc=5",
-   "date": "Thu, 31 Dec 2026 17:30:03 GMT",
-   "vu_le": "2027-01-01T08:00:35.490099+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "2026 IPO Wrap: 5 biggest mainboard listing gainers and losers in busiest year in decades - Zee Business",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaG9UazltOER1WHd2ZlgzTGhWSVRpV3JPQ3U5VUNBNDFSaUloRVJaTVJDbFpRSU54dnB1alZjZjdDUkhNdnhQSDBhNGVEcEZJTHM4QWpiUzIzcmxkN0NRd1o5U1hrdWszRGZIdFpPT2J0bHBLYWg4YUdUN3B4NWZMNFdZZXJWeERkdG9kLVpjMjZGOVJJOWRDTUQ3STFsbWNnNkYwY1dWUlVQdTFIdm9FcDlIM29ESXBSMTlxUk9MZThtUVVNUTN0NnNjdnpNUWc?oc=5",
-   "date": "Thu, 31 Dec 2026 08:43:03 GMT",
    "vu_le": "2027-01-01T08:00:35.490099+00:00"
   }
  ],
