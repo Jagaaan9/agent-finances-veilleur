@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46751.59 EUR, jour -0.21 %, soit -0.1 sigmas (1 jour sur 1), mois -14.9 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46740.37 EUR, jour -0.24 %, soit -0.1 sigmas (1 jour sur 1), mois -14.92 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -332,6 +332,12 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Falls Below Wall Street's Average Target: What's Going On? - NewsBreak: Local News & Alerts
+- [Anthropic] Anthropic Stock Gets a $165 Price Target as Rosenblatt Turns Its Attention to AI Agents - TipRanks
+- [Bourse de Paris et Europe] CAC 40 : derrière une hausse en trompe-l'œil, cette rechute de Kering et Stellantis qui menace votre portefeuille pour 2027 - Bourse Inside
+- [Intelligence artificielle] Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail
+- [Intelligence artificielle] U.S. AI chip export crackdown bill set to become law, risking renewed trade tensions with China - The Globe and Mail
+- [Crypto] Has Buying Bitcoin on New Year’s Day Historically Paid Off? - 24/7 Wall St.
 - [Bourse de Paris et Europe] Stora Enso dans le vert, des propos de broker en soutien - Bourse Direct
 - [Bourse de Paris et Europe] Inde: les actions reculent de 0,1% - ABC Bourse
 - [Bourse de Paris et Europe] Le géant chinois CATL fait du breton Entech son relais français, la Bourse salue - Bourse Direct
@@ -442,10 +448,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] 'I Buy Bitcoin on Every Floor,' Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin's Slide Weighed on MSTR - 24/7 Wall St.
 - [Chine et Asie] Zhitong Hong Kong Stock Short Selling Statistics | January 1 - Moomoo
 - [Chine et Asie] BYD Company Limited (1211.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Chine et Asie] NIO Inc. (9866.HK) stock price, news, quote and history - Yahoo Finance UK
-- [Intelligence artificielle] These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - The Motley Fool
-- [Intelligence artificielle] Cathie Wood's ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December - 24/7 Wall St.
-- [Rachats et fusions] SpaceX, Tesla Form Independent Committees To Explore Merger: Elon Musk Says Deal ‘Not A Certainty’ - Stocktwits
-- [Pays émergents] MSCI India Index - How Nifty, Sensex and 12 other indices performed in 2026 - The Economic Times
-- [Défense, énergie, matières premières] ACHR Stock Rises Overnight: Archer Aviation’s Defense Ambitions Have Barclays Turning Bullish With 69% Upside - Stocktwits
-- [D
+- [Chine et Asie] NIO Inc. (9866.HK) stock price, news, 

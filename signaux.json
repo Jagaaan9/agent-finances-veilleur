@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T17:40:46.033416+00:00",
+ "mis_a_jour": "2027-01-01T17:50:35.250092+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46751.59,
+   "prix": 46740.37,
    "devise": "EUR",
-   "jour_pct": -0.21,
-   "mois_pct": -14.9,
-   "volume": 74.41460191,
+   "jour_pct": -0.24,
+   "mois_pct": -14.92,
+   "volume": 74.67851832,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.07,
+   "sigma": -0.08,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Falls Below Wall Street's Average Target: What's Going On? - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHF1LWRPTlp2cmg4MUNKSG9kbHFsaGJzSllscTdJSmlNSXZ2SnVBT1N4SG91Y1lRNDJhenVsVUxBbVZObkxnYkVERjhjVWJlWXE1bVplWmtTdVlEWnVZa1V4MEFaVDdVMjh6Nmc0WEx4WWgwa21xQ2N5TF9NajRlaW41Y09qLS11c3ZkSEVjc1FVcGR6c3RVMzlBbXRQZU01TDJZUWR3OVBrbFBtb2MzQTJ1MXhXUHNQSmNsVnZOTWhEV2tmeXVJ?oc=5",
+   "date": "Thu, 31 Dec 2026 22:40:34 GMT",
+   "vu_le": "2027-01-01T17:50:35.250092+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Gets a $165 Price Target as Rosenblatt Turns Its Attention to AI Agents - TipRanks",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR3pqTWE3UTFNdXo4b3NRZzJDUEx3TnRoVHdJVm43VFd1eWdmdEpJMGNHZHNUVTB2MGppcHBNNFdfbFJLQXdZa1l3LUhIWkRQVTdwUzFBMVFJcXBDclFvVTZrcFd1VWxVREp6MjZ1bTlQX1I2Tzk2cUlPR1JaaU1INi15eUxXalF1TW5XMkkwU2tWQVJ1UUdWLUJaYXFEUDFzSV90aFVIRGdKVnJQeVFCeElXU1VlWjA?oc=5",
+   "date": "Fri, 01 Jan 2027 17:32:35 GMT",
+   "vu_le": "2027-01-01T17:50:35.250092+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC 40 : derrière une hausse en trompe-l'œil, cette rechute de Kering et Stellantis qui menace votre portefeuille pour 2027 - Bourse Inside",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb3BGcDBqbGdWa1B5ZTEwc2V4MUdJSjdkbVZ0SU15OVVwOG5pS2VJQjJYMWFPUWtVVTNTNWNSZnVxQk05TENobllmRDFDT1lqTGgyOGhRT3FvUEZXNE41N3owT2xycEx0eHZlc05yMFJZU1Rwa1dWTno3emZwNGlpak5pbzd5bnhyVnAxY25LenZmTW5Sbi0zTjd4VlJLZXFvcllhWWtKQzl4SXJGUlNOTXZIUkRpWkhOcC15TGV6bGRqZzdjMnhTd01qS3hYeFhmMlRhb0JXY204UWlYUVdIVUF6TVFpNE0?oc=5",
+   "date": "Fri, 01 Jan 2027 05:26:32 GMT",
+   "vu_le": "2027-01-01T17:50:35.250092+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbkVMSDkyZVdOT3ZZX1dfSTFoTEpnZkVzeGRfQXc4MDh2NDc4RWRWMU45ZmFGVE05dnlLZi1SS0Rod21aVFByVUsxWEhLZFBGOTlmNVFTc1BSOVZvVTl2aENxTHc2eFdUeUViOEVObkxmV25Xb2pBTE9kTElIS1JwcXhkQ2xWdUJ0cFJmNExmUXlSLS1BSFE1dUxxcXBmcXlObkNfZkRQRVZiMjBDbXQ5S0pnMnlwYTFUVlBsMlR5VVQ1VUlCTE1TS1B3UlkyeHlLejZETzBUaTQ1SzF4N2QxZHdTOHBaeGI3?oc=5",
+   "date": "Fri, 01 Jan 2027 16:24:15 GMT",
+   "vu_le": "2027-01-01T17:50:35.250092+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "U.S. AI chip export crackdown bill set to become law, risking renewed trade tensions with China - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTFB5YWpkT2FsamNndFBaVFBteG1EUEViUERKVVVWYlBQRENodmVlWVBSdHBzU3NmR2hVMUVkWlJ2OFdYSkZjM3JjUWpsNXNtX2d1U0FPdUxMSEc3c2t6REpOcXNWWVFfZkliRGN2bXpKZXI0TE9pa0p3TVpybUlSX0pYSE9yZl9NSXM5WE9tbkYzdw?oc=5",
+   "date": "Fri, 01 Jan 2027 17:08:43 GMT",
+   "vu_le": "2027-01-01T17:50:35.250092+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Has Buying Bitcoin on New Year’s Day Historically Paid Off? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdmJxOU9tUkVzQXg4dWk5dzZBZW0wRmFLMkVKR3NTa3R1U2dINXFiU2JxbHRhc090cEZTV3cyTk9DY0Q3c0V3NFRSNUUtdVlCaEk3Nzd3ZlllZS1idTY4Zm9LUTBQcDNaOURQMDB2ck56S2ZtRlVKZUpuREx5QXpSS0tINmFnVmtDb1ZaZXRYZ3JTbWtBUWF1Vkh5WjBwdjJHV0ZWclZ0NXY3azVqeWlBaHl5dzJ3aE0?oc=5",
+   "date": "Fri, 01 Jan 2027 17:29:00 GMT",
+   "vu_le": "2027-01-01T17:50:35.250092+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Stora Enso dans le vert, des propos de broker en soutien - Bourse Direct",
@@ -6415,66 +6457,9 @@
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc1BxVXJzdEFMdDhsR2xTdmJEdWFhN2ttQ2poN0RtQ0hoQ05NSVlYVlNhZUZPV2dqbXctc1BqUkxsV0szN0hRQ1BrVmNKMXA3NGMxa1VNQ3JaaW5MSzJVWldTLXRmZF9lakRwWWdWOGJ6LVlORXlwYXNibUJZVkFCRUFuZHlsSC0wMW1VM3UySXlzaF9CZDJac0ZBNVZxRFh1d09iMWRJcG81U0VyaFJTNTQzbVMzX3h1TUFaRA?oc=5",
    "date": "Thu, 31 Dec 2026 08:35:58 GMT",
    "vu_le": "2027-01-01T05:20:34.960240+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "LondonMetric Property (LSE:LMP) Stock Could Be 11% Undervalued After Earnings Growth - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcjc1MVdiNUR2MnlZUG9TMlVfb1FjeUprUlpteVU0X2lmRkpXR1otS1p3Wks3N2loQkZBV2NFYmtabDc5QUZLcHdtOGJ6d1VuTzNZaU9pemhoWERiRUJRbVl2QkxvYkFiTF9neWtlNlBnc2IzVkZJbndWOTM3OVhqdlRjZzNWZlhVUExvWldKRXdocWdNczFFVy1zV1BRbnl1dnVtTzB4Zm5vMmtNSDNCbFp6R0hWVkVhWXVnbkVaV0tVUlpJTE52b0pDS3RETVJfUmhJN2dNTWRqci1iSnRN0gHkAUFVX3lxTFBlYXNYX1ZjMFF2dGNkbkJkdFdpMjd4Z0FDQXZlUjVVTGpnVEtRUng5cmlRcm5kaDNqeVZrMnpjWWtvcnZDQ1dCUFpnVFZFeVdhYVM0c3dDc25ZZkdSOWhFaElHcElXXzUzdmhENHVxOFV1ZHUtano2ZWs2Ujc2VW9mbG1xYk02eE4za3ZnYkVOVDVLQmVDTXFzRHN3NzA5YV9DSkZjcG40c2pYaGJkVm9LbUhYZHBMMk1ldXozMGxLbnVacWJJT25SMGVaZUxONV9TNzRjMm1qUDJtcTRLSlVyR0VFUA?oc=5",
-   "date": "Fri, 01 Jan 2027 00:13:06 GMT",
-   "vu_le": "2027-01-01T05:20:34.960240+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourse en direct, Cours actions et dérivés - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBHXzNQY1BSWHVKcnNBSEtMekZnSFZ0RjMtRWtfSGVsZFRxWEFqQTdfa2FVV25jLTVPTURLOWt5T3ZabkR6Y205VGxR?oc=5",
-   "date": "Fri, 01 Jan 2027 04:14:48 GMT",
-   "vu_le": "2027-01-01T05:10:35.204066+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les taux d'intérêt devraient rester stables en 2027. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95RjNEaGFZSkY1VDdsMmxHYnppMFItQzQ3dWRwcE9DZkt6TE1sbWx2dDMzdnlQdWxubGpGel9vSnBCRXowQmhDeDZVbFdGM3VlQUxuWG05NnIwT1E0UEFseVdzZWVzWnZycTRKanFDaV84SVBHTmt2UVVB?oc=5",
-   "date": "Fri, 01 Jan 2027 01:53:06 GMT",
-   "vu_le": "2027-01-01T05:10:35.204066+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cours de l'argent aujourd'hui, 1er janvier 2027 : L'argent est sous pression en raison des taux d'intérêt de la Fed. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTzJjX1BEdmN2a29CMHI5YkxvdllzaVNTVHBTMDB3QW5RRWUwQXBWWlNhNzhaWi1zMVJtbzB5OUUxUzVZZURJZ1lTeE9QV1F2cHF3ZzdrV0c4MURCcnM2M3A1N0o0TnFSV1hvcDNwUHBwdGs4U2s3V1k0S0tXV3hBMDFsUFllTGpGSGc?oc=5",
-   "date": "Thu, 31 Dec 2026 23:13:14 GMT",
-   "vu_le": "2027-01-01T05:10:35.204066+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Does Broadcom Inc. (AVGO) Have the Potential to Rally 25.93% as Wall Street Analysts Expect? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMXNUZGxhSGVhbHJISDF0YWFJOHRGT1FENXFQUERrM1lHeTlOLWZaNlBPQ1g3Sm1jUURENXdyeWNDd1h5NnF1Uk95R2FINDNQMkdnX1ZSek9sWVhsVFpZenhfNVRNQm9yOWxYNzJnTHM2bUFlaW5taVQzSHg3WlNIVXFVNlQzV2tmVldSWElCN1JXMUtLME5YOWFTWXFQZw?oc=5",
-   "date": "Thu, 31 Dec 2026 13:55:01 GMT",
-   "vu_le": "2027-01-01T05:00:35.792160+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "AMTD Digital Inc. American Depositary Shares (every five of which represent two Class A Ordinary Shares) - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84NWpsMFhFbl80M1F6SzF4ekZORldyMjVlcnh5MjhERHoybm1XaTl6eTF4WFlEc09uekhGc2FvemV5RlBUVGdQYXhBR1RCN0VqaHQyTXZIT1F4anpYTUIxOVpfSTUtbnc?oc=5",
-   "date": "Thu, 31 Dec 2026 09:17:01 GMT",
-   "vu_le": "2027-01-01T05:00:35.792160+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
-  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
