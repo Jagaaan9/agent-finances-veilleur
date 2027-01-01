@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T13:10:35.369431+00:00",
+ "mis_a_jour": "2027-01-01T13:20:35.228301+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46999.99,
+   "prix": 47020.82,
    "devise": "EUR",
-   "jour_pct": 0.32,
-   "mois_pct": -14.45,
-   "volume": 39.64119751,
+   "jour_pct": 0.36,
+   "mois_pct": -14.41,
+   "volume": 39.75884141,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.11,
+   "sigma": 0.12,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "SpaceX se serait servi de Claude pour améliorer Grok, Elon Musk conteste - L'Éclaireur Fnac",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFkyX1pUbEk2dnJUM0Yyam1ISUZCajJVUjRkUTRrakJWV1RVdF9ySzZPYW5KcmVvVWZpSDQyaVhoRXFXQm1nM2VJZTBlZVhDN05WdnBwcV9WM2pBcEdUZmRYbHJuRUw4ZGpDOUozcTkwQVZkVWNzQWtkMWtabE5CWFczUENWSFZUbXp6NVZEUm00bUc2RWhhWmpCMGJrWUtUQkItM3pkb0xnZHlSZjBLSXA0T0VxUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 08:12:12 GMT",
+   "vu_le": "2027-01-01T13:20:35.228301+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices - OrissaPOST",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdGExNnBGZFB6ODJwVEZwcG5zY0ZlOVFTUmRZVXNDdlA0REFiamw0RlpMdXlXOU5wcDZaQXU0cDFFbFRaWG1PS0liR190Qnhfek9HenY1RjFRMk9aYnR6dlEwTkpLTE9XTV81YXUyRlRfczRrd2FOdVFDdFFJTG9UNXp3TV9ZT013RVptZmgzVi02ZGRvU1lWTkVoWXlYMUx2QW50WE1rdmx5cVJrX0NOVlQzTXlkSnFRUUl5RnJ6QdIBvwFBVV95cUxPdGExNnBGZFB6ODJwVEZwcG5zY0ZlOVFTUmRZVXNDdlA0REFiamw0RlpMdXlXOU5wcDZaQXU0cDFFbFRaWG1PS0liR190Qnhfek9HenY1RjFRMk9aYnR6dlEwTkpLTE9XTV81YXUyRlRfczRrd2FOdVFDdFFJTG9UNXp3TV9ZT013RVptZmgzVi02ZGRvU1lWTkVoWXlYMUx2QW50WE1rdmx5cVJrX0NOVlQzTXlkSnFRUUl5RnJ6QQ?oc=5",
+   "date": "Fri, 01 Jan 2027 11:05:39 GMT",
+   "vu_le": "2027-01-01T13:20:35.228301+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US stocks post slim gains in worst year since 2022 - Financial Times",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTkRGdEhDR0RKdkZ1TnVZTDVVZ2xKUTVkbUtMTEtfUGh0eTgwSTJuekNTR1FrMUlJZ3N3N2tPRFlPemdqcklFbEx5cTNQbWYwMjZCN2ZVYWpHVWJVMWVKS3Y5Qy1Pa09DUWNheHlYVFdzNTdRYWFiLXRpcXdCN0NubzRRRGc?oc=5",
+   "date": "Thu, 31 Dec 2026 21:03:17 GMT",
+   "vu_le": "2027-01-01T13:20:35.228301+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Macau gambling hub posts slowest post-Covid growth in 2026 - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ0JqZ05jdkZUd3JrZHE2WEpXcC1vTE51SFV4cWdycjgwSFBVQk12aURJYlRoYUZTeXNKSkFQeWNUdFh6bXl3M2l0WWo3MGMydnBDVFpYM2dmU1hTZHdCeEpyMDhkNERFUUgzVXo5VW1iLVlRdlMzUmxGUFFwMkFjMDZRTWtxaEg3ajRRT3ZYX2JOd0d6dnAyNHk3UGc?oc=5",
+   "date": "Fri, 01 Jan 2027 11:46:13 GMT",
+   "vu_le": "2027-01-01T13:20:35.228301+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Onto Innovation (ONTO) Stock Could Trade Below Fair Value On Cash Flow - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYWVfTUpOQ3NvdGdDVlZDY1pJdXl1WHN5SU44ZVdlbEh5T0Z2ZHZpOUVIWjhOMDlZRS1sRGNQVDJfTGpSUEFIWlhHY051TFFGcGdOUlZrazREWlZndENWR3R0aUprams4a1RJUHR2YUR0bndzdFJRU2hlRkpETTZITE8tSEZDcnFMU3U5NDhQd0NUNW9keHJ6cFZjVmQ1bnlmQ0dZUnVUVzVTaFpZM1VUd1hQR2xDeGFVTngwNFJoWU5NOGgzU2JlZ0Q2OGdvME9ZZ3dLd9IB2gFBVV95cUxOeEIxTmdraG1ZSUZoUTZjOFoyeWNLM3JIWGd4MlYtNGgtZlBELVRmVk5tMHhaSktib3Y1UExsLWdXSWJGbW9Ycy1RZ2hSakhFZ2Q3SE43bGtYMHI0SFNJS25jRDBzTlN1OWxWT2xMN05wSXZnb2FPOWwtSFBIQjFnaWViNkx0QXRJLUExNGVJVHQ0b0lkMlFXY3A0aFVYdzRrLW9xRmhpZzlmVlBEek5HVUpkd082R0FUcldzdlhTUkZJMnQ4RTFaOUFCc1I3Y18zdDM0QmJuNUdWZw?oc=5",
+   "date": "Fri, 01 Jan 2027 13:10:02 GMT",
+   "vu_le": "2027-01-01T13:20:35.228301+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Applied Aerospace & Defense (NYSE:AADX) Stock Falls 5.4% - Here's Why - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWV9hYzFnYURuTl9ncnpUR2RiazhLRUNLd1lNQy1jekU1QkZNUEkwdjAxMVdiazd2M3FxcHBhZnVLWHRMRTVyd3dhNVlUdk4zVDh0bEZ1TVF0RkdJTXo2YTEwaURnV2FONGFiQzNWM0h4QTVjeGtwVE1SN19hM0FkT1pMUDVOZUVqUFllMkdiNWZvZG10em1KX2xLdkhxblhJc2Y0MTJpbnA5UFVwT2lsRE9GNTY2aXpZNFJlaA?oc=5",
+   "date": "Thu, 31 Dec 2026 17:22:56 GMT",
+   "vu_le": "2027-01-01T13:20:35.228301+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500 - 24/7 Wall St.",
@@ -6414,48 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSlE4SXdrUWpZSkJtcWNRY25MbFhTdFlySGx3WWwyR0JRMHYtajZVa2FLUERsZFdJdVByMWxmOUQtNVN6aUYyNTR0NmRjZ05QRFpXUF9ocGFJRFlqSHVpX2F0YVA4UGxNQ3kwejJSNm9UTGtOVENzdUg3OFEwSU41TVdXa3VaZlkwT2VEWlVldE1KYXNKcWRRd05vbGlDREU?oc=5",
    "date": "Thu, 31 Dec 2026 19:42:31 GMT",
    "vu_le": "2026-12-31T20:30:39.887290+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Compte rendu de la Fed attendu le 30/12 après une hausse unanime des taux - WEEX",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHBZN3A4R1pYcWZJNlViX1oyQlg1dWRtRTBvNmoxWnk2dTR1UXExSVlDbndsYnhxUzd5aGYyaHlsUVVOUjgwV1RfSEFPN0QtQVZWUTdDN21fNDJCcUFtblFFZGdSd0hTODBKeUIwQUY5MXFmajFFM3FoUnlNcFI0M05iS2p2VTluZ0M0UE5OamlWMVRzUE1RQ1BiMEU3Q2puOEtKWlhSXzY1WUhnZ2R6R2ZOVklHMTlT?oc=5",
-   "date": "Thu, 31 Dec 2026 20:23:24 GMT",
-   "vu_le": "2026-12-31T20:30:39.887290+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "RTX (RTX) Stock May Be Reasonable After $1.9B Patriot Contract - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQzdCTGpOTWUzcTZ0MlotLU1YdUpER0lmN3JfWkY4ZmNDM095UkNCczRUSmN2N2FtbWY2YUxtSXhTTVJlU2lyNThEMFBPTzRRYTdDR25ZR1FIc1RoMVdiSkpBNHJEUUJid0RyZGY1Smx3UzBfUW9MbGQ0dU9mUnI5TmtzNUtZR3hreTJFUzlQMGpicW9ySFR4dWxOV2JIVENtR1Y2UGJ0S0RkYWxtbTNnaTB6TncxN1ItQVlUdlVPa9IBxAFBVV95cUxQNWNUZkJaT1Q0bGw5RklzQkRpcnY2d3VHRWRod00tRV90d18tMFplM3VPOHZEazJidVNnWHQxM2NYY0hfQThGR0tpYmVJVmRyWWRWVUhZY1ZxWlhHWm94cURCajBJNHA2NzVlcXViclZ0UC03STBTN2Q0a2k5cjZ6OEZDVFR2QXVGMjQ4VG9zVnNranlLSmZvRUJKRE9ieWI5QmlQbWJLandoelRCOW1lU0NRRTRXM2I4Z1o5Z2NKR3JONXlf?oc=5",
-   "date": "Thu, 31 Dec 2026 20:12:17 GMT",
-   "vu_le": "2026-12-31T20:30:39.887290+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Breakeven On The Horizon For Latrobe Magnesium Limited (ASX:LMG) - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYUxwa18yZ3VMay11bWcxRWRySV9McDhraXozNWozTWxVUHFMMGV5QzVpLWlEMnpod0E1LUI0NmNpdWd0R0wxVzZnaWNLZGVBbXlNbjExU2gwTXBKZ21KQXJxd1NxMElkVHh0RzdFWUxrNHdSejJtS1UtOWMweDhtTVVhWWxIc3o3bmpaNkpjZzNOQjBBcWJtc2NJazgyR1ZQT3pnLXBhbmxNX0hZMWNqdVhmVDNIM3p5S2poNlphX0JpX0E3WTMxWDB2bGVZSDJDWlNUUUhrRdIB3AFBVV95cUxNaG1hMVFPVk5XZ0NwMEp5Rm96WXNQNzJCRlloUURNaENmdmQ3VWVQY09pNEV3eEo0ZkVBZmxvY1RvOG1hS3VhWjIxb1NoYTRWOEdOQ3FnMjZzazNRNVdYcWlnY1RmV3pFQ3lUaE1CT3pSMDJWZFBkWWhuaENoMWZfeUhOVlkwRnpDNHFLek00UEpIeXdKbUNXdUtjZkF5VVlJVm1LSmFTUEtUcmw3SThmS182SG4wcTF2Rm1fMm1TYm9xekt6aWVPdXppS2s2WXQ2Wm04Y0NtQnNZR0k4?oc=5",
-   "date": "Thu, 31 Dec 2026 20:11:41 GMT",
-   "vu_le": "2026-12-31T20:30:39.887290+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Buy 5 Aerospace Giant Stocks to Enhance Your Portfolio Returns in 2027 - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeUthemhFZGdmU1NfSG5qYlN6RWlTX0RVaW9yUTRTTnEwLXlpS3VmbXd2WTlQd05VUTVkcUZ6Ty1SdUVUUUpfYTRSYkx0dFNnelVaNWR2QURYZW5kbzl3Z0VCaXdzZnVGQXBYQWtWYzB1UFh0Uk9qcTlGLUVabnhsZE5UZUozRWVNTFZILWk5MG43Mmwyb1pISUt2cFE?oc=5",
-   "date": "Thu, 31 Dec 2026 12:09:00 GMT",
-   "vu_le": "2026-12-31T20:30:39.887290+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "L'analyste le plus optimiste sur Anthropic vise... 300 USD ! - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPaWJvOF95SHF1RzNzbVZwNU5nVlRycHRka2tWYnNfenRJQm5OV2JIN1VWVTFXOG14SGZoM0Z2REZLcko5UkxQQTExcTJCZ1V1VGFrZEMwUWl3YzBvUWhtbURyUGhhQUZVOHZmT25zTEVjUmpVcEUwVkJHSjZQOTlRenhSVW9UdG9FdG02MzVMamt6c2Fya0s2RkhFTE5WSFRyS0hUMURSYU1kTUVMS1dBSFBFR1ZsUkhXbFlyVGpaZHE3UzJaMEtwMlFvSXk3cExMUDAxSkhYXzhLNkNwRjBDelFYTXdoa0VGdHBLZzUtUktYU1F2V2xOWE9ReFF6bU5BM0FQeFd0STNJRGk4aVc0aUMxdUNVNUdJVWRuS0M0MA?oc=5",
-   "date": "Thu, 31 Dec 2026 08:53:00 GMT",
-   "vu_le": "2026-12-31T20:20:51.269646+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street creuse ses pertes avec la chute d'Anthropic - Boursier.com",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEN5UzNPQ01xclVXMXpmUU8zdUdtZkJTRC1BMnFvSEkwWUw0Vkd6eWRrX29uYVBRNUtfeEczR21iZkRnQmFpbkJDc20xVHpaamJYc2hJYlpnX09LV3dXMEJ6OVZOYmswZm91Zkozemx1eWpBa0N0TFhtQXk4V2dxLUhPU0FzT0U1UW9ibTUtX1VDMkZSS2FyX2xsMGVpeXJHc0xmcGJLOFUycjlLcXBrWm9SM1RUcU4z?oc=5",
-   "date": "Thu, 31 Dec 2026 16:00:00 GMT",
-   "vu_le": "2026-12-31T20:20:51.269646+00:00"
   }
  ],
  "erreurs": [],
