@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45517.87 EUR, jour -2.85 %, soit -0.9 sigmas (1 jour sur 3), mois -17.15 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45212.46 EUR, jour -3.5 %, soit -1.2 sigmas (1 jour sur 5), mois -17.71 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -50,8 +50,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498876071.1596, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498808, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300315, PER None, volume x2.84 la normale
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400009, PER 47.6, volume x1.37 la normale
+- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795673.48479998, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974316, PER None, volume x0.63 la normale
@@ -332,6 +332,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] CAC40 : Fait du surplace - Bourse Direct
+- [Rachats et fusions] Cohen Tauber Spievack & Wagner P.C. - Manhattan business law firm - yespress.io
+- [Petites valeurs en croissance] FedEx (FDX) Stock Still Looks Undervalued Following Its 65% Run - Simply Wall St
+- [Crypto] SOL price on Jan 1, 2027 at 4pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Can Stellar Stay Above 10 Cents After Another Losing Year? - 24/7 Wall St.
 - [Anthropic] Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift - Forbes
 - [Anthropic (FR)] Le responsable de l’ingénierie d’Anthropic présente ses excuses : il reconnaît des manquements dans le traitement de la vie privée et annonce un examen des pratiques de collecte des données - WEEX
 - [Petites valeurs en croissance] China Merchants Bank Stock In Focus As China Tightens Financial Rules - Simply Wall St
@@ -440,9 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic Stock Gets a $165 Price Target as Rosenblatt Turns Its Attention to AI Agents - TipRanks
 - [Bourse de Paris et Europe] CAC 40 : derrière une hausse en trompe-l'œil, cette rechute de Kering et Stellantis qui menace votre portefeuille pour 2027 - Bourse Inside
 - [Intelligence artificielle] Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail
-- [Intelligence artificielle] U.S. AI chip export crackdown bill set to become law, risking renewed trade tensions with China - The Globe and Mail
-- [Crypto] Has Buying Bitcoin on New Year’s Day Historically Paid Off? - 24/7 Wall St.
-- [Bourse de Paris et Europe] Stora Enso dans le vert, des propos de broker en soutien - Bourse Direct
-- [Bourse de Paris et Europe] Inde: les actions reculent de 0,1% - ABC Bourse
-- [Bourse de Paris et Europe] Le géant chinois CATL fait du breton Entech son relais français, la Bourse salue - Bourse Direct
-- [Bourse de Paris et Europe] L'Agence européenne du 
+- [Intelligence artificielle] U.S. AI chip export crackdown bill set to become law, risking renewed trade tensions with China - The Glo

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T21:30:36.498291+00:00",
+ "mis_a_jour": "2027-01-01T21:40:51.588464+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45517.87,
+   "prix": 45212.46,
    "devise": "EUR",
-   "jour_pct": -2.85,
-   "mois_pct": -17.15,
-   "volume": 90.84698433,
-   "volume_relatif": 0.52,
+   "jour_pct": -3.5,
+   "mois_pct": -17.71,
+   "volume": 106.88107499,
+   "volume_relatif": 0.61,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.95,
-   "rarete_1_jour_sur": 3
+   "sigma": -1.17,
+   "rarete_1_jour_sur": 5
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -3657,6 +3657,41 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC40 : Fait du surplace - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNVN6Zk5HQzl0dF92NUd4RDU2S0NKN3Mycnd1ekY1V0lrRU9KRXRHN1BmNTZoc3VIOXlTazRxVngwTTBBZFEtQy10WlByWklWOUM3OTN0cWk0WWVuZVdRMGhsaEI1QjhxeXczeXBfSkN6c0IzMHE2b0l3QTNteTR3b3hXOGt5TEd5bWZUd1JLV2ZTb1MwdVNvY2tSaGdTOVVCMS1DcVk3Y2hVUjM2RlBOYldNR0lKcTlLSDVtSzAtbGNTcnJ0LUg0?oc=5",
+   "date": "Fri, 01 Jan 2027 20:34:19 GMT",
+   "vu_le": "2027-01-01T21:40:51.588464+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Cohen Tauber Spievack & Wagner P.C. - Manhattan business law firm - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqVE1ZRHBpb0lvRU9JcFl3VmltZmNJS2QtaGl2LTBZcUNjcm5FMFNHMnJKWVJhZXBzV2RMOXZNWlRaeEJDLXl5WnVJUTdvVENQVGJsckp3dVFHZjFqa2ZfZDBaUTBNUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 20:07:52 GMT",
+   "vu_le": "2027-01-01T21:40:51.588464+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "FedEx (FDX) Stock Still Looks Undervalued Following Its 65% Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODJqVU9wTWFhSTlhdnZOdVdYTi1aSEd2VS05SVN6UnhDRkwzS1NWVDFVbS1iZU9CdWUtcGF4eFFFY2NEcGE3S2hzdlM1R085bkp4ZmozNVVZZ2ttSG56RUVqc2ctb3lDb21ta3UzS0VkbHQ0d2J4SjNlNW16MjZ3YnktZkpZT2V2UnZVNGl2NXFieTdzMUlkc0RNSFpsTTM1dzJkc2pqUzJLd3N2RGlEV3JSbER4UEZhdUZlTkJpRUVVeTlMQXfSAcsBQVVfeXFMUHBSdzlDR1Q1dDU2MmljcHFVRHI4Rk5wMWxRekhxNjJUU1F2VzItYlVlNjRIWk01bi12ZVVsY1JnaUhhd1JYb2FFTGkyMVRTQUZOWFJKYjUxSjlOQzhUeUlHbndZUDRvNXlLWjkwNDZfcWRibmtGdkh5ZWlWT1ZhUlhpZThuY0s2M3VmR0V4MVhqWlFuMGZ5d2R0REZfYUhtWDYzTzBVMll1SHFxdFd3YzBZenBHMEpFaUhzLXdJWWRDSVRkLUgycWw4cDQ?oc=5",
+   "date": "Fri, 01 Jan 2027 21:14:24 GMT",
+   "vu_le": "2027-01-01T21:40:51.588464+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Jan 1, 2027 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaXJabVJJaE9GUGNrTG9HemFjTzZveUFjY0xJeWpDaG95ejFxTGV6Xzc0MW00bGtad3VKM2d3LXNGTGNReDdoQ29qYWlqcHYwMjN5VTgyX0M5UWhJZDJTM2V5ZFA1S2tIaWo5aGtzR2tMb3l0anhRQUxqRUk0WEs3aGRJR0lMZHlWeGxZaDl3NENid21Wcl9MS2VuWk5PZVNXRDFIVzVCU3V3aGZ0?oc=5",
+   "date": "Fri, 01 Jan 2027 20:03:49 GMT",
+   "vu_le": "2027-01-01T21:40:51.588464+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Can Stellar Stay Above 10 Cents After Another Losing Year? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0ljTUxoa2hxbllEVGxMSjhyNWctVFl5Yy14Uk8td3hzN2lfdFBTX2xxV0VnSEV6SVBQRGZoQkp0QkVUU0xoUV9pZ2tqclpQUWpDVV9XQ2Y2MS1USHFxTV84T3JHMEM1WVh6N1RWbUplRVNkc3dXRnVYWlZETVpocDFQN0xmbXRTWWo0Zjg1ZS16bTRpV2tHWU01QzJQSDBzWGVyOUF5SHlnakY4M3Q5TUpiUFNMbG8?oc=5",
+   "date": "Fri, 01 Jan 2027 21:36:00 GMT",
+   "vu_le": "2027-01-01T21:40:51.588464+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift - Forbes",
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWd2elhRdk1kdko3amowb1d1OVRGNHp6Xzhhc2hkUmR2TFMyMy1yeGFmTnBFdTdIQURycWdta3ZudFNMVGJLVDBEMVFRMGNOa3RBcm83aXRUZ3pkSzNuNi1DSkVMUXR4YWxITXRmZ292MUJBU011Ml94MzhyWG0yQzdoVUxvNHoyaVZ0bldubzhLUVhLRWJuM3A0Nm95djRoWlB3dVRteklqOXR5YmlaT096UkE4eWQ1RjBZ?oc=5",
@@ -6421,41 +6456,6 @@
    "titre": "Is Anthropic Stock a Buy Below 170? - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlY1UzdXRWhDbjJFSkJnZDlDUFBLQUZXNlA3b2tjNVFSN2lGVkZsRnB4bTVKRVcwREw0dDRQdlhqYUp6ajR3ZngzY01TaVdtQ0tyaHEzX2lhajNIRlJSOXNqd0dxVjVKREJjNmtZd2hjMldnT3loRDYtUzhpTlVSR1hKWQ?oc=5",
    "date": "Fri, 01 Jan 2027 09:06:02 GMT",
-   "vu_le": "2027-01-01T09:20:34.817683+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "ELVA Stock Clocks Best Day In Over 13 Years As Amazon Deal Ignites Rally — Wall Street Eyes Further Jump - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNU203MUhrWGFQeGo4U0dkbDNjbS1EazROV0lpM3lXd2t3ZF9sTGJIckY3eUJjaTRqSHQzY3JYWm5jM3pIMDUyVU9HTUlrNEtRU3FiTXV1ckF0MUcwZ1dEdU5PanNMUFl3bEpxMmtrVTAwclZnS3B5c3N1SG50MzNJTi1XSjFRQ1ZCY200RHdrc0N0bDVPd01EZUVham5XWGUyN09UOE9BYU9JdUE5dDZMQm1nLUxlcGNtOG5HU054NzFHLVNLU1AwVWJjOGFzemN0N0t6SG9RQVZqRVBrNF9Bc1RJdTdiRjd1ZHhqNE52dkhGbEI1VWpXX1FB?oc=5",
-   "date": "Thu, 31 Dec 2026 20:46:25 GMT",
-   "vu_le": "2027-01-01T09:20:34.817683+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Xi says \"historic\" China-US-Russia summit boosted global stability in New Year address - ANI News",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOC1aeFdVTUlvVGhoVi1QcVFjZkIza1RqODNPUGZVNXN5TEJGZ3JaT2hpY0tJQnQyZC16ZGJpZm5za1F5eDJVTTdVUVdFMFI5TEo0R1FHS09sdlprOG1tc3IyOWxNU2xRNDJjOXpRUXhtXzNYZEhmcmk3OHVEcFdSSmhWdVdfRlBnMjVIVmVDbFc3RTZQRXJhNTVNNGhXRjFWejkyRzZGQklsSnNyYksyTWpHVjhpRXZrdTdkbE1BNFQxbmFuRWdBZWVhN2ZsT3hfRmlIOQ?oc=5",
-   "date": "Thu, 31 Dec 2026 12:32:00 GMT",
-   "vu_le": "2027-01-01T09:20:34.817683+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hang Seng Ends 2026 Down 11%, Its First Annual Loss Since 2023, on 31 December 2026 - Admirals",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU05IYmE3clNWWDlncnFsd3RLS0pYa21OZEdFenBsSTBueTRreVdjR09qX3lid2JaVzdfWU02SDJieDdRMWJxMTFBRlQwU2k0Y2Q0RWtsN3NMd0hJRXR0NWRPVjZkRlpyelJ0QmZ4S29OMGRNVldhZ2dIbzN1UEt0Z3VR?oc=5",
-   "date": "Thu, 31 Dec 2026 12:26:08 GMT",
-   "vu_le": "2027-01-01T09:20:34.817683+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian stocks close 2026 lower despite strong annual gains in Japan, South Korea - Businessamlive",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM240cklZQ0lsNF83SFNmcHFxLVhYSjRUSGFZZm1GclB0bVpGdHF5MEZTTzFfbk91Z1dpVDRpNHowckZNbmpTMk9rZXdNRXlkcUlPQUZpOUV0dGE1VVNLQkt2cHoxU003RHE0VFhwQ3FDNzhZMl8yWWJMZ3ZKeUNOblZiaDI1NXhnbGtfLWptVUFWbHpENmVKNlREZ1dGZUM1d1NlWUo5Qjl2dw?oc=5",
-   "date": "Thu, 31 Dec 2026 09:22:49 GMT",
-   "vu_le": "2027-01-01T09:20:34.817683+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUG01MmF4VWVxV0ZsSjFBMXV4S3JlSGNFaFpTcWY5UXM2VjFxUXctM0IzNVVfdUlWWjYtVFkzdUpzYi1LdWIzaU1KRHJ0TnNIWEc2WUVCRmRDekJ2SkFuQjNtZ0VqWlp6QkhxUEluLXdjR2tZOGtfcmRTWVY3U1FfbEp4THFwVFc0alp6bmFocnBXZkNCTlpiSVhaVnBIS1huNXZfcmFQMFlybUxVdFcwTHQ2UU03c3g3dVFzM1Y5UlhPNXZlNENuZnRVUVFsYjcy?oc=5",
-   "date": "Thu, 31 Dec 2026 23:45:01 GMT",
    "vu_le": "2027-01-01T09:20:34.817683+00:00"
   }
  ],
