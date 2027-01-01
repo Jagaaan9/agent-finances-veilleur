@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T16:40:35.733038+00:00",
+ "mis_a_jour": "2027-01-01T16:50:35.360400+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46561.67,
+   "prix": 46575.07,
    "devise": "EUR",
-   "jour_pct": -0.62,
-   "mois_pct": -15.25,
-   "volume": 68.51693984,
-   "volume_relatif": 0.39,
+   "jour_pct": -0.59,
+   "mois_pct": -15.23,
+   "volume": 69.76138391,
+   "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.2,
+   "sigma": -0.19,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -3657,6 +3657,41 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Howard C. Yang - Chairman, CEO and Chief Scientist, Montage Technology - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE91aUoyOUhLeGVIUWxNcUhNdVVvcEd5emdUVkVHRGRfNWRMUXNoZjRPRmZ2OEVXN1kyNDZWdkN0VU8tdmM4QUE?oc=5",
+   "date": "Thu, 31 Dec 2026 17:56:03 GMT",
+   "vu_le": "2027-01-01T16:50:35.360400+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcmZzS2dHTllhOUpIUWhzM1d3U2JKeVhkb0NUbUhsZUtDU2VSdkRkdFVGWDRReXoyMlUycjkwZ09Ub0VpN3Zybm1ZOW1oZzQzSmVRdGhIOF9qS09ta202RFNFdG5HSnR5dkhON3BDR3p5RS1JUGhtZDEwOU9lMkRLYkdiWkU1THR4THZPQi0tOHNFQ1RmVUdHN2lFYzNSMUZZZ2FDT1loczFfTjZheng0WFhnTDJZbGtwTk5RNkxzRVd4LTBRcDVlYVJ0djNsNm8tV21KT2JDZzVneWFDcnc?oc=5",
+   "date": "Fri, 01 Jan 2027 16:37:49 GMT",
+   "vu_le": "2027-01-01T16:50:35.360400+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI chip boom drives South Korea exports to 53-year high - New Age BD",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPazViVWx4cnNzVVlvNi11QjhSb3RORHZBVnJ0ZmJrLVc0b0d2eVdFV1RsVG5wazNsRmFMZEJIVHVCN3JfRVJJNHMtazJ2YjZpR19vU2xUYW1fLVFwc29oVWxOQVhKQ1N3RS1nUFhvaXRBZDFuaHA0SXc0cDRUc0NieEQ1eDk0Q1RGM0JhTEQ3S2hHSFo5YXJZejZBd3RteHJfdGc?oc=5",
+   "date": "Fri, 01 Jan 2027 16:46:26 GMT",
+   "vu_le": "2027-01-01T16:50:35.360400+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "South Korea Blocks Naver Financial Merger With Upbit Operator Dunamu Over Competition Concerns - HedgeCo.Net",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZFZkMTJ0NUQ5NUVxYzJNc0FibXFfQXhUMmhSMmMtX190VmRTWm9fT1V2VUhqa0E5LXRwVlYyM25NZXBzNWtqdGVWb19kTUdZbDhNMzhnSkVwLU1kN3BlZnlKSjFvaEhCQUNWOXRZSmZqd0dwZUh2dGh6R19QWUhaWGF1dS1YUGRDOXpvSnBESnM0S3RkZWhQNlJFQklNMHh3V3cyOWlXS2pObjQ1UTF4YVNpN0dQZVZWdHNn?oc=5",
+   "date": "Fri, 01 Jan 2027 11:54:47 GMT",
+   "vu_le": "2027-01-01T16:50:35.360400+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Slide Insurance Holdings (NASDAQ:SLDE): An Undervalued Value Stock With Strong Cash-Backed Valuation and Growth - ChartMill",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMFVnTE9xbVBFUFlvdllMeVIyMjlub0dJQjFjZEs0dXdINmlfQ0IyWXNfaGxiTDNLUU1SbkR3Z1oxbVVjcHU5Wkd1bTFNbE9PWGhkZXFkRlBZNVhRU2JHOUZQMnNiTEI0a25CZTh2Qjdlc0lKVUJ1eld5V24zald6cjZkQmgyQXJDdGNZNkVIa25YeE96WWFMMXZ2VGd2TWR5NE1JUlBsUFYzVFlENGVrRFJUa0Iwd1FHaWZhSU9rTUJuV0VWekhzRWx0SVRYSmlPZ3RLWHVpS3FHbUx2bkNrRDZwcXozei0tb0N5THV4UHQ?oc=5",
+   "date": "Fri, 01 Jan 2027 09:51:07 GMT",
+   "vu_le": "2027-01-01T16:50:35.360400+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "99 000 $ en 2027 ? CryptoQuant a fait les calculs — et l'alerte n'est pas celle qu’on croit - Cointribune",
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRmJraEljTVByTVo0WHdTNUVQNk1pVUozTFlvUm5jc2ZMajlPNnpSZWhIQU5ia0Y3Rm1HX0xPQUpFUHRURkFpdjcxY0h5SDRmQ3FZNGVROTJOLXNhSjljSmV4cVAyUGZWTzNPYjRNb0tPSEJCMWxRU3luaTVXdzd0V1VFQzRpcWlhTzJNakN3bFhCR3NqR3ZWcUZNajRqYV9qdDVQQUxoZjlRN0VQSEJ2R1NoNDVMUks2RFhNbHFR?oc=5",
@@ -6421,41 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORnNISzl2MlpsUVRZMi1NZ1FHR1ZNNUtXUVBYQzRqRlZaWF9yWWJiQnphOF93WXh2Y0JISDRHcXhxR3l5cFpkVFprdkxmOU9jSENBUTJ4ZkFKWUtVX1hORnUyTEotVUZIRmc5US1TaThwQVFMalpnSWt2QWU5VGg1ZWZ6ZVFnZzU1SWJha2YxWW9NQnFLS0VqbHkwZTFrUllZX21sbkk3TGdNV19SOGhMOEFzYjJwUGhGc3E1Ymw2Vl90Uk1zelZpT0RvaXloanBZQURQbzlfek5wbUlrWWlVQnFiNU02ZlQ1YUt2cjBYWHhIMzFKZEVqWHdTTmU4Um1YQmdWZkROdDg5VWdQUXc?oc=5",
    "date": "Fri, 01 Jan 2027 02:53:28 GMT",
    "vu_le": "2027-01-01T03:10:40.649964+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 31, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR3dJbFBwN29zWHc3MElGT0p1T0pNVGRYT3BBVV9kclNLOTdncFdEeS1pdjNqb3haTEdkQm5NdG1uYmtJMFVWbV96ZkYzekVZVFdtVWo4WkdLeXV1NzdURFlWeFBQM2JsUzBhWm1TTDdjUUpmTjhlQnk0UE1QcXhLeGxJcnJTRTNqRGp2Y09RdGU5a19EaFdmb2kteWU5V3R3RXNTQVQ3TldGNmNxNTh5bQ?oc=5",
-   "date": "Fri, 01 Jan 2027 03:05:28 GMT",
-   "vu_le": "2027-01-01T03:10:40.649964+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 31, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmZEVXdSVlpYOS1EY21udUFrekV2Q05fWkw5WDBoWlVzNHN5bk1ZenpLTmQzVGRIcllvOXFZVW1VeWFjeC1HQ1JtVXNieUNSNUJOX1pZY29BVG9Fdm5hLUt6V1pXcF9EcmRmeGxKaHdsZVkyOUlBdWVzZjJvTjFPTGlXVXp5LTB3dDFpRHhIakMyWXN6cC1KNFJFeHFPZmNLTGp5clNGUUNDdkZLdk1V?oc=5",
-   "date": "Fri, 01 Jan 2027 03:05:28 GMT",
-   "vu_le": "2027-01-01T03:10:40.649964+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic va auditer ses pratiques en matière de données et ses liens avec ses fournisseurs après des incidents de confidentialité - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNV3FxZjA0ZVpKVkFCMHliRERrd0w5QmlDU3YydGp6Ui04N1dpQTdaQVg4VVpHMXB2dFlId0xPdDdjSV9WalJLODlXelFfNTJyVU5IMkFma2g1SzBrZWhsVUdlUk1wRnE3VlJ0dEZMLUdGci1tMDA2Q0VSQjBvNDdZTm1TOGVOY3JQMVhWVFdrV1RXSC1GNGY0Q1ZOU3VXR2t3SVk3aVlwdm8zUDRjeUhrYmpxbkoyeXFYWXhxdzB1T0ZRc3ZwcWxDWkVhWS1pTEExOGl6aWp2TWRudTVVN2twWndhOTlMaHM4VnB2aENIcjA4QQ?oc=5",
-   "date": "Fri, 01 Jan 2027 02:45:17 GMT",
-   "vu_le": "2027-01-01T03:00:35.213740+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Will Chinese tech giants keep going with their massive AI spending in 2027? - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYkw2UnhzalRJWUcwNTF1MWM0TzJtWk1mT21jMXZLZGpxLTlhRjN1V1JpSV9iSWl5dzh0QXNvYXVVSlE4UVREejBpb3V1c1VobU1vZldzZFpBRWt1VnR3ZW5RQjdVMlZQMzhXMENSZFVXZm5kOHROSXRyT3RIeVJQSWxUMTNTcXdMbFE2SkM2SVoxajBPa1BlZUU0YkxiOS1mSHgtT0F0ZDZxaWZJZktTeXRBME9QTTlJRE9wVUluQ0RDSHFVRDh2V9IByAFBVV95cUxPMGp6X0RZdzhSTERveUtFTXVXQVo4dGh3UWE3S3pPRHp5WjhlYThEanJWMFBIcVZnRDE1Y29ZSWV3VlZnTGF5YUFmcVdfYkZTdDd6bFRKTlNTOHBhZGZrMk9YUUxsSnp4S0UtXzJJRFFiSjV1TWREUFBlX09IN3Jwem9YXzVQa3JvMHJaMi1NbUxGbmdpclRqSGVjNVlPSjJZNlItM0JTdzRkcndUV3RuTW5vbENDd09tbXVXX1dNZ0ota3AxOFVWQg?oc=5",
-   "date": "Fri, 01 Jan 2027 01:00:12 GMT",
-   "vu_le": "2027-01-01T03:00:35.213740+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Perion shareholders approve merger with Affle 3iL for early 2027 close - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNakxseUtRYktHdzVQZTRCME9ERXh3cmtOM3YzOUxnWjlGMXVsNlFhZVlEZjA1enJIVmZrWmNJbGl4RzJWYm1FSm5lUk50Yi1xM0s1TDNHZ1VnbTdUN19EMkNvRG1tb21kTk91NXRBQ0FVMW13ckFEWlh3QlVOb0FFRGs5NUlMemlYd3RENzUzeG1SWnRqSjJqd2FQcVZHMlhsU2M3Qk05aE5SQVNzcmRkZGhfcnc4b3BsOFE?oc=5",
-   "date": "Fri, 01 Jan 2027 02:54:09 GMT",
-   "vu_le": "2027-01-01T03:00:35.213740+00:00"
   }
  ],
  "erreurs": [],

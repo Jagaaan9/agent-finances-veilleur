@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46561.67 EUR, jour -0.62 %, soit -0.2 sigmas (1 jour sur 1), mois -15.25 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46575.07 EUR, jour -0.59 %, soit -0.2 sigmas (1 jour sur 1), mois -15.23 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -49,8 +49,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498876071.1596, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498808, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300315, PER None, volume x2.84 la normale
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400009, PER 47.6, volume x1.37 la normale
+- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795673.48479998, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974316, PER None, volume x0.63 la normale
@@ -331,6 +331,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Howard C. Yang - Chairman, CEO and Chief Scientist, Montage Technology - yespress.io
+- [Intelligence artificielle] Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail
+- [Intelligence artificielle] AI chip boom drives South Korea exports to 53-year high - New Age BD
+- [Rachats et fusions] South Korea Blocks Naver Financial Merger With Upbit Operator Dunamu Over Competition Concerns - HedgeCo.Net
+- [Petites valeurs en croissance] Slide Insurance Holdings (NASDAQ:SLDE): An Undervalued Value Stock With Strong Cash-Backed Valuation and Growth - ChartMill
 - [Banques centrales et taux] 99 000 $ en 2027 ? CryptoQuant a fait les calculs — et l'alerte n'est pas celle qu’on croit - Cointribune
 - [Chine et Asie] Roundup: China EV deliveries in December 2026 - CnEVPost
 - [Chine et Asie] Hong Kong’s 30 years of achievements since handover a source of pride, says Hong Kong and Macau Affairs Office - China Labour Bulletin
@@ -442,9 +447,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035 - The Motley Fool
 - [Crypto] Crypto Crystal Ball 2027: Can Crypto Make a Comeback? - Decrypt
 - [Rachats et fusions] EigenQ & SVAQ Merger Makes Pubco A Public Company - Quantum Zeitgeist
-- [Bourse de Paris et Europe] La Bourse de Paris privée de cotillons - Investir Les Echos
-- [Rachats et fusions] PLMK: Plum IV to merge with Controlled Thermal Resources in $3.15B deal - Quantisnow
-- [Défense, énergie, matières premières] 3 Oil Stocks To Watch As Geopolitical Tension Lifts Energy Prices - Simply Wall St
-- [Marchés mondiaux] Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis - Bloomberg.com
-- [Défense, énergie, matières premières] ITC - Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24% - The Economic Times
-- [Marchés mondiaux] IonQ’s Index Inclusion Is
+- [Bourse de Paris et Eu
