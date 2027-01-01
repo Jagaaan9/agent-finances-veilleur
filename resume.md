@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 144.7 USD, jour -5.65 %, soit -1.3 sigmas (1 jour sur 6), mois 37.95 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45194.07 EUR, jour -3.54 %, soit -1.2 sigmas (1 jour sur 5), mois -17.74 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45156.13 EUR, jour -3.62 %, soit -1.2 sigmas (1 jour sur 5), mois -17.81 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -332,6 +332,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Dow, S&P 500, Nasdaq Futures Climb After Sharp Selloff On Rising Treasury Yields: MSTR, MARA, COIN, WMT Stocks In Focus - Stocktwits
+- [Marchés mondiaux] CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA
+- [Résultats d'entreprises] Billionaire Bill Ackman Warns of a 'Massive' Cybersecurity Threat and These 2 Stocks Could Benefit - 24/7 Wall St.
+- [Crypto] Prediction: Could Hyperliquid Reach a New All-Time High in 2027? - 24/7 Wall St.
 - [Bourse de Paris et Europe] Devises : les records de change sur un an - ABC Bourse
 - [Rachats et fusions] Canadian Public M&A Deal Study 2016 - Legal 500
 - [Rachats et fusions] An 81-year-old California widower agreed to sell his home of over 40 years for $4 million after an agent - The Times of India
@@ -444,8 +448,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Hong Kong tourism hits record 55.49 million visitors in 2026, official says - China Labour Bulletin
 - [Pays émergents] Indian Stock Market 2026: A Year of Volatility, resilience and reality checks – what lies ahead in 2027? - Early Times
 - [Défense, énergie, matières premières] Industrial Stocks To Follow Today - January 1st - MarketBeat
-- [Crypto] HYPE price on Jan 1, 2027 at 3pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic's 20X Sales Valuation Makes Samsung And Hynix Look Like Bargains, Warns Dan Niles - Stocktwits
-- [Marchés mondiaux] Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - 24/7 Wall St.
-- [Crypto] South Korean Police Investigate Bithumb Over Alleged Illegal Crypto Lending - Yahoo Finance
-- [Anthropic] Anthropic to audit data practices, vendor t
+- [Crypto] HYPE price on Jan 1

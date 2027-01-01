@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T22:50:35.239942+00:00",
+ "mis_a_jour": "2027-01-01T23:00:37.029493+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45194.07,
+   "prix": 45156.13,
    "devise": "EUR",
-   "jour_pct": -3.54,
-   "mois_pct": -17.74,
-   "volume": 146.31063981,
-   "volume_relatif": 0.83,
+   "jour_pct": -3.62,
+   "mois_pct": -17.81,
+   "volume": 150.75556624,
+   "volume_relatif": 0.86,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -1.19,
+   "sigma": -1.21,
    "rarete_1_jour_sur": 5
   },
   {
@@ -3657,6 +3657,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Dow, S&P 500, Nasdaq Futures Climb After Sharp Selloff On Rising Treasury Yields: MSTR, MARA, COIN, WMT Stocks In Focus - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWEZTeEFRSVRpeUEwNFVBV0dPM3Vsc1k0VmJ1VFhkSjNsckNsR2tPYlFjdXNCX05FMXVhOUFhOXBKdENmZ0lrbUZLbkhsRDFudWR4ZEpnZGZXUGYyUzhrVzNMR3JVNGZqNEF0RHE2NkpwSzlscmJKVGtZNmc0Y1ZJcVFfM3IxUDlmcHplNno4U3pwZG5Fd21tT1VwZHpLT3Azc2tsR0dTemppV2pfdVh3eG1HQzJDRzhsdlp3NmZNdU9CTWJ0OUhjcHpsU0ZGNThRSTNwaTQ3alkzbk5IYWRvSmk5Q1BUT1NmLUNIeTdpWmlmcEpiR0tCRnl0VlJsX0NXY3Vwa0V4Y1Vxb3kzUUE?oc=5",
+   "date": "Fri, 01 Jan 2027 15:30:04 GMT",
+   "vu_le": "2027-01-01T23:00:37.029493+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZXNuUngxZ2EzLWdaWlRmT2MyeV9ybW1qUWxtUEZWZnlKa19rbk90Mmo4TGR5b2o0VEp6RGYwNFIwSE5TSnlqNURKMmZINTBlZ1JpSjY2clI2TElzenlZeWtlbFZrVmtQdVZTbm04aEJWRHlWSW50M0xBSnVneW9jR2RUUzRtT2t3UFNGMzVEUU56cVZXcGdXYlMzYm5WQ1ZKZlZTbFBHM3BXSW9QU3dJTkpHZDd3cmRSbm1NbjBiOHFWUW1jZlFBRE1CWGpIVFdzUV9zcURRVnlKYktiTUhoRHZucUwzeldhVTVNMWQ4Y0JnamFiMXc?oc=5",
+   "date": "Fri, 01 Jan 2027 17:36:09 GMT",
+   "vu_le": "2027-01-01T23:00:37.029493+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Billionaire Bill Ackman Warns of a 'Massive' Cybersecurity Threat and These 2 Stocks Could Benefit - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbWNnVHp2RFF3REo5d29zemNwVWJXYjI0UHJfLVh5WjB2LUpRb29CaUV2LWlqTnBPY3RpNnM1MGtDallLSXpuZFdXa3JHSlRkb1BVNG44OVhsSEhMRlBsWVZNVzFZZ3AzR3FKWEp1dGpnV1BRX0RETnBJdS1vbDB5a1lEdUlWVkpDVWdhRFFLSUxXMGFOM0NTTWU1eFBYUFhIcFVWU0FHaWszNUVqeEY0WE9hNzFzVi1Pai00dU5CT0pNckgxcjVreWRhUFBiblNLRjVLNXpyYw?oc=5",
+   "date": "Fri, 01 Jan 2027 17:07:00 GMT",
+   "vu_le": "2027-01-01T23:00:37.029493+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction: Could Hyperliquid Reach a New All-Time High in 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSExqZGZSVElUVEktNGw1azhJbWZ4TXZwaTdBSDI1OUdPa2hyM0V0c1Z5ZUF6VjBGMmtqSm1ENW5vd29GZmo3R3kyaTh4dUxZLVRBeE44dW13OTR2REVKWjB1UlpwejEydUxtNTZMc0sxdzJhYVczUFFxOGZic2NHTzZ6eFNPZW9NUjhpa0ZnUXQwYlB4azVBVXYyUzNlajY2amt1NXZYc2s4M0wwbVVkcThUT0dkMV9JaHluMGxn?oc=5",
+   "date": "Fri, 01 Jan 2027 22:57:00 GMT",
+   "vu_le": "2027-01-01T23:00:37.029493+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Devises : les records de change sur un an - ABC Bourse",
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeFMxVlA5WG83RGhlNjdGV0tib0NqRHpTSFgtYkFnelM0X3dhUGNqM1NfXzF6ZWRrXzE1UnFVcWtrNWstbmM1RC1WMEFzTXJGS3FVVU4tZktSS3ZndExkMVFGdkhwVlROUnI5Z2tlVHhQUUlGa3lFQ1JXaFBBbkFJbkRNbkhZTkE?oc=5",
@@ -6428,34 +6456,6 @@
    "titre": "Chinese display chip designer Chipone seeks $750 million in Shanghai IPO - 1470 & 100.3 WMBD",
    "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZGpfLTJlUnlOZ1Y1cl9RY25fODlfdjZsejVnM0hRRks1R1A2cFRDemxjMG5vWU9lWTR0VjVSVHROWWRSNXg3Y3c2U3ltWFFidTVIaXVZZm55MF9UdnYyY1JoOWd5NVd5NzNDM05ueHN0cWtDbjlVUDZObnVSUjZGcWNkOGlfZFdqcVVxaWhLYVgtSTF3Q3RNTmNYZ203Z1ZvVmh6VHprbGg?oc=5",
    "date": "Thu, 31 Dec 2026 11:53:36 GMT",
-   "vu_le": "2027-01-01T11:00:36.279072+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "BYD Electronic executive in custody; firm says not related to business - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3YzcU9lWDE4VE1MOVVwSUQ0b09lY2otdGRDMk9xaDdPM3lodWRvRHRPNndqT0RZTWQ1NDRMd0l6UW4tRmxVTU9Uc3AzekdzTDg3YXJ2ZGd6YlVSd1VGcXFQbjJJRWRqUHNSTnNRTDVKQU44QW9EQmVCdEx1Nm5jZWY2UE9NQkVHOXlzTlhtSXVHOGplOFBNZU1BcnZjeFJwcVo5WlQ5UHd2djBENlczNmVQMndwN3hZX3A0clFnb9IBvwFBVV95cUxNZ3YzcU9lWDE4VE1MOVVwSUQ0b09lY2otdGRDMk9xaDdPM3lodWRvRHRPNndqT0RZTWQ1NDRMd0l6UW4tRmxVTU9Uc3AzekdzTDg3YXJ2ZGd6YlVSd1VGcXFQbjJJRWRqUHNSTnNRTDVKQU44QW9EQmVCdEx1Nm5jZWY2UE9NQkVHOXlzTlhtSXVHOGplOFBNZU1BcnZjeFJwcVo5WlQ5UHd2djBENlczNmVQMndwN3hZX3A0clFnbw?oc=5",
-   "date": "Fri, 01 Jan 2027 08:01:50 GMT",
-   "vu_le": "2027-01-01T11:00:36.279072+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Rich Chinese expected to increase investment in overseas assets: report - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaG12cGRiYTlWUGRJZjFXcUVFTmpaWkxtc1RmaDVmZF84YVNrQ0xOclVja3d0UWFsUXI5b0ZXZmRldWctQmF4M3FGUkdQSFFrYXQyZ01BZm5SNmF1NzFoLVRsZmNMNzE3WlJlTWpqRF9IWUx6WkFnUDlEUnZRLUoxVWlVUktjdF85RHpRZ1pxZHprYWo3UW13LWF5R3RLZW5IZ0FrTDhxeDNZSVpfNklBdE9YZ05fTUZQZ1NLakQzWHFyZUNfaFdNcU85aFFRUdIBzgFBVV95cUxPMFJfNG8yWlg5el8zTXduRjBNQVczNmpwY2NrbURCRWdFa3J5THdwdnhoX3J1ZDdHZWdlTmxXb3NBVXlJSTRBMk5yTGFpSlNtdnVWSjc2eFNhNGFZUHJuSXZ3NzU0dUVhb0RUNHg1a09MQzFlbmRySFpGMFp4MDRNdTk5R3pvdFA4dWFPOFV1ZUJMdDF6TnFMdkpTOThpQUlYMzdjR0FtUnZCNFZ6LU03ZUtxbHJfWEFxRXQ4dlJ2OTBNam1ibExkdWVfTkI1QQ?oc=5",
-   "date": "Fri, 01 Jan 2027 02:00:26 GMT",
-   "vu_le": "2027-01-01T11:00:36.279072+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Nomura - Stocks to buy: Top recommendations by brokerages to light up your portfolio in 2027 - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTHNXeVNPcWszZ1JNWVpVdDV3T2ZZcmVzTXJZbTh4X1V5RWhUZlZRdU1hNTlJZ0JMRkptRnhHN3dna1dNSF94R2QyZnJfT00xUThWc2dNX3ZZS2VPbnFWWjhxX2dSYS1wQUVnTWhwdl9jOTFqV0trbVgwVkJFWWNiUmlCUEl2VTFQSUloR1JJc3RoeFZxWURfamkwd1VrMHVka1cxNW5kZVc5V0dZeXZ4c3dGTTdvY3hMalFSNkdxdkpZekY3aHYyZWFKbUlJSko2NG00RVdPdVdtemlyWUY2RUtOM2JSTDNJclVWRjBvTXU3azA?oc=5",
-   "date": "Fri, 01 Jan 2027 05:35:58 GMT",
-   "vu_le": "2027-01-01T11:00:36.279072+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Could AI Crack Bitcoin's Oldest Mystery in 2027? Franklin Crypto Says Yes - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HM1A5X0RacWs3S2QwM3RsOV9XQWdXNzFMQnRWY19OdjdVY3ZJMlQtWTc2bkxONVNtWnRJV2hUWWZkTUZIcmxwRmtuX0h2VzAyd0pleGhxX25JbXpDVnFUYW1mM1NGREpxZDJlc3oxNA?oc=5",
-   "date": "Fri, 01 Jan 2027 08:15:24 GMT",
    "vu_le": "2027-01-01T11:00:36.279072+00:00"
   }
  ],
