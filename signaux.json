@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T15:30:37.490348+00:00",
+ "mis_a_jour": "2027-01-01T15:40:35.256987+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46471.76,
+   "prix": 46454.77,
    "devise": "EUR",
-   "jour_pct": -0.81,
-   "mois_pct": -15.41,
-   "volume": 64.50126947,
+   "jour_pct": -0.85,
+   "mois_pct": -15.44,
+   "volume": 65.19377699,
    "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.27,
+   "sigma": -0.28,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Le rendement des bons du Trésor à 10 ans atteint 5,17 %, un plus haut depuis 2001, alors que les craintes d'une guerre avec l'Iran ébranlent Wall Street - CEO Economy",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS210RjYxR042M211TFIwZm9OaHhEcHlpYmZ2MFl4VTBvQUw0S3I0RXlkZ1lHWGNJS2tyZEV3eXE5QWlQLXZxQWJ3eWRKR2pJa2xxUlZ0TmlvTmdYTFZIZlY2dUJyQXdVRDVKYnNiTEVaaUtvT0FpZnpjOGNLRkJ6aUlBSUJKSmxFWUVXSHRBR3BEXzc4cTNiWXJqdWVYcFh3TmcxSnVR?oc=5",
+   "date": "Thu, 31 Dec 2026 20:25:34 GMT",
+   "vu_le": "2027-01-01T15:40:35.256987+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic bloque une cyberattaque similaire à celle visant Google - Linformatique.org",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWDFsZnRqUVNXMnlCN0Y5V1J1S0VKcXdmMW5SN2QzSjRiaXhxZVpPUHhodUVJTVdkajlBUFJMa0hrbDIyaTdqU3RnSlVIdlBBTm1PM0JZVDhLLWZHVThsTjVWMngzSXEwX2RsVXhpZlVVT3BQdGYxWTkyWV85WHBRM3Zidm9YWXVHM0U0bDJIT3NyTkw2WElZUg?oc=5",
+   "date": "Fri, 01 Jan 2027 06:06:00 GMT",
+   "vu_le": "2027-01-01T15:40:35.256987+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain le 1er janvier 2027 : le prix du dollar américain dans les banques augmente avant les fêtes du Têt. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU1R0TXp5dlgxX2x6SFc2WjNWbDJmRzRoVUZ0WkRkSG5nNkJtdFdfMVF3Z1dLZ3A4Q3o4SjlXVm1UcVI2RlU3X0syZmlZdncwWHJOVnBNVUNRU1BWdnhiRENudzJYOUQ2WXlzeGctZE5pV04tUXpVZ2hwY1hpZVVvb1pVeTA3X3R2QTFVYlc1VWlnYXhUZ05iQTQ1aUJBSzBFYVE?oc=5",
+   "date": "Fri, 01 Jan 2027 03:07:12 GMT",
+   "vu_le": "2027-01-01T15:40:35.256987+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNU1YWEh6SnpPdHlrd19DbUp5dGRTaV9jU1N6S01PMHBiRUxqcUZzdHRGQ2I3eVdsWjVrZUtTQVZfN1ZycVRSUlVfZ3FORG51d3FHNU9pQkNXY2ZhTzlvRGc1bkNEWmNHNXpVaGduSms2WldSVE42ZXJydDhSdUtBTlhrZUF2WElCcGdVVlZFSVFOQWtiUWFaRkFiMFJiVjZNcjQ4Wm1LRUxTTFdIdm40NFRKbkU4bHlpZ2hEaHM5ZkpVZlAyamRrRUdMWQ?oc=5",
+   "date": "Fri, 01 Jan 2027 15:31:40 GMT",
+   "vu_le": "2027-01-01T15:40:35.256987+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade. - AOL.ca",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQWFHMDRMUm44NlFPTnF3djVvMXBJekxuMmpwX1d2ckNBZktRV0NVMGp4RF9VUVhHQ0hiVnZBZ0w4SV95UGpwMXd1S2M4R1lXT0JFQ3FQYnluUmR2M1E1eWlfdXNJX0MxbkVNdndmT2dNWTBDYWtEaFdWaU5LTFVUaU9KV3YySVE?oc=5",
+   "date": "Thu, 31 Dec 2026 15:55:36 GMT",
+   "vu_le": "2027-01-01T15:40:35.256987+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto experts see a 2027 comeback hinging on Fed policy and security upgrades - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU3hCblhXYXNvZjFXelI4OG83aExiTEVUQmplTnJFOWNZZzZnSTZsWmU4cjFRLUw2Q1dxYy1GYUpIRGo5dDlrNWxiUXhud1owR29SUlFKVnpTQjFYZE9Nc2hjcXBXRTFaT3hzN1E5ckdEem9JVmVSRWtkbDk3ZVJXbFh6cTlnWGtEM2FMRWpXeF9sWlBsQzVJSXpjWXo0ZTRaWGlKcGhmSQ?oc=5",
+   "date": "Fri, 01 Jan 2027 15:02:04 GMT",
+   "vu_le": "2027-01-01T15:40:35.256987+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Proposed Class Action Accuses Anthropic of Using “Umber Finch” in Claude Desktop to Quietly Inspect Users’ Computers - Gadget Review",
@@ -6414,48 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFo3RzRWUUg4TnhTUWZOeGRidk5hNVgzbUJ5eW9uSlVrMUpvNGNSek5XaU1QT0J1QUZLRUNyMTlVMUIwUmRsWTlQX3VIenppdTl6LXE4T245eU5lWDRwYlM2M3duaE00X1daMm1WMzR4MXAwSnZPZnRVQUs5eXBIWDI2V0JVOFNUcElOYmpLSTBKakZYb3dvNFV3?oc=5",
    "date": "Thu, 31 Dec 2026 15:39:50 GMT",
    "vu_le": "2027-01-01T00:00:36.353295+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Beyond HAL & BEL: 2 defence stocks with Rs 4,211 cr in orders. One’s Q2 profit jumped 59.6% - The Financial Express",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRVVFbGppbXZSUTlnMXVPTWd3Ym5Obkg0dTJ3b0xzOEFZZWVfTHJrLW94MWhWRWtOTENzd1g2dFZGM1kxSjg2MUw5ZnFOY29uelRDT3BMMmdnVElVSWRVSDdlR2dhSGJCU0Y3Z1B1cEtkN0tqRHA4RzRHOF91R3AyOVVzSDF5ZURjdGdjeEtwQVUwV2RIMmtnSzhmMUlURWFrZE1ZMDZxamMydS1QZEgtMXBXNHNQQ0tWVFFtckJJam0tSUtHUkx4YXNYang4US1GcWdueWNnbkhqTFNBZ3FyYmZwakw3UdIB7AFBVV95cUxORXFESXBWZHJSdDF5Zzg5VGs3c2hwZEVGUW5ZOGVPX0dXZDdIQlFwVERjbE5IS182MmltQnBkOVk3SnBFZmFFR25LdzV2NG0xbVBLZUxtbDhrLXpsQlhFc2cyMElTSGpzQWpNOU1lS1NwUjBjSGN2UjZSMHZCTG9zX1hyb0trVXhXQWtDbmotRG13dW1ZVTVxSFRvU3RvbmxIWWI2UHNyS3RKWlA0UGxNa1ZCLWhpSnpfeGdHLVRjM3FJRlktR0hyLUh0UEFTWERaWjlETEtuQ1RESl9UR3dYc0YxbEViMkVvYlNxNg?oc=5",
-   "date": "Thu, 31 Dec 2026 23:45:00 GMT",
-   "vu_le": "2027-01-01T00:00:36.353295+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Dario Amodei, patron d’Anthropic, mise sur la sécurité : sa prochaine IA est déjà retardée - Martin Cid Magazine",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcjR3S1ZyT24zeTRVR3VGNFN6d0NtVXRuNjFUeC01Tm9wUkg3T0YyYklBUVl6c21KRXVObmt4SEhlNEE4WG0yOThfektySm9DeXEyRHphYWdjV3BlWHZtcTVBRmxVS2FMcHZ3dnI0dE9LOWg5YkJSYU5PaXlmMU41bkFRZkdNWXdhZUtDc0pWT042RkI4Ynpyel9aaHN3TmZXb1RvTERKTkFrUnVjNEFHbXpPQ0lBWk9meE5Ea0wwYUhsdEd5NDFyNDBiUmJiTTdDU2Rn?oc=5",
-   "date": "Thu, 31 Dec 2026 17:41:47 GMT",
-   "vu_le": "2026-12-31T23:50:37.717765+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les valeurs à suivre à Paris et en Europe (actualisé) - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZEZVWUhhcDJURTZJazlZOWpxZmRsajBoZzJHNnpzTGNrNzZ6RkRuQVNvVEZrd1hMeWk4ZFhwV3pJZExFOFNpa3ZGOXpwNFJ5MHQ0eDdWVkc4bmJZV2dmNVpSZFNSaXQ2QzI0cjl0YzMySTNPN0tvZUtkOEgxNHczTVN6SmNOLWxIaF9ZdGJ1Y2EzVm9mNmJPQWY5VF9LdWI4eUE0dF9vTGkyekZoOU9TY3B3R0NRVFUtbGhPSWljVzE3MGZYczdvNNIBzgFBVV95cUxOcTRXd19seEFGakMtTGJQY0I0X1pONDhqUVc3U2tqWWFWbDdfbzhDbWtHWmhFanN3ZDYyTmEwOFBuajZkTWVhcHp5Z3JNTGVkbk9DdV92Z0JyYlVudnd3Z3M5aUdiTmJUNEhUN0t3dkxFbExOeHRzd0JYTV9SR0xIMGx1MU9NOTRja2x3SXB0QWQ0VmtPU19WeGEtd0xlbUpFZlB4UnZjY0xFcHFaNDlGNVdCV3gwTkd5ZTRnNE54eDBSRGdoZVpSSGV2UlVsQQ?oc=5",
-   "date": "Thu, 31 Dec 2026 07:09:00 GMT",
-   "vu_le": "2026-12-31T23:50:37.717765+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Down, FXI Net Position Down Sharply - S3 Partners",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOalFVbzBna3kxQjF0Y2dBcnRkME9UZk15bTlrNmJWTUhZWU1qME5iaktDSHVLOEhWbEFERlE0RXFoOFk2aEZqdHk0YWxPZ2JDTjhNVUs3QVI2aGs0X01DV3NNd00wZUVnQy10b3RtTTlwYm0zbWNCcDFhbE1nZFgwZEZB?oc=5",
-   "date": "Thu, 31 Dec 2026 05:00:00 GMT",
-   "vu_le": "2026-12-31T23:50:37.717765+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The Case for Selling American AI Chips to China (opinion) - Yahoo",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZmVwSmFIeFZqNEo4bktZb3lkR0dtV0lkNkl6bzVCTGhhTWkxd0hyZkRqZ0xrVkhJdjNlRktTMlh4QjdsalpFZjZsT1cteEY5OVJoLVJqLWlVMXg5Z3pKSmRUMVpCNUZTOW8xd1hXSWI2UWxKVFpDeklyWHRaMFB3WGVrUHJZOFZMVEhBWFlobWZWWEUz?oc=5",
-   "date": "Thu, 31 Dec 2026 20:41:55 GMT",
-   "vu_le": "2026-12-31T23:40:49.692677+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Has Erased 6 Years of Price Gains: What's Holding It Back? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjJyVFJRU2M4NUdyYVl0ZTRDaW1iZGw5NHJKSUpTclo4TDJ4REhkQTlGaGZ3MW4zRHZweUticFZnWmNicGxGOWFHMU50WU1ydU4yZXlodEFQaE5vUjlRZ0JQXzRkYW5uN3MtSm80bDR5SmpMN1hkb1VOYUtVY2pBbENjdXphb0lWSlV2dWIzeEtzLUZiZGNjZg?oc=5",
-   "date": "Thu, 31 Dec 2026 22:30:05 GMT",
-   "vu_le": "2026-12-31T23:40:49.692677+00:00"
   }
  ],
  "erreurs": [],
