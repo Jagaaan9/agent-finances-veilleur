@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T13:30:38.980971+00:00",
+ "mis_a_jour": "2027-01-01T13:40:35.398960+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46993.57,
+   "prix": 47046.43,
    "devise": "EUR",
-   "jour_pct": 0.3,
-   "mois_pct": -14.46,
-   "volume": 40.27906007,
+   "jour_pct": 0.42,
+   "mois_pct": -14.37,
+   "volume": 40.79387989,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": 0.1,
+   "sigma": 0.14,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTEwUWRBbE53MUtMRzJXYTdoaC05MFRra0FMYTBLUVdBZVJQMU9qdFdFbjM0V1lHeDNsYndFb3RKSE8tVG5Lcmp4U1FlUkROUDRvNWhnY2R1ZFB6OUJZMktmc1J2c0Vsa0xUNWhLRW1rTFJQX29kWE4xLW96Y01FS0dwNjBXVDJfZ0JUWFFmeDJEQ0dQaDZPMWFrdDFROEZHUVBhbg?oc=5",
+   "date": "Fri, 01 Jan 2027 06:15:00 GMT",
+   "vu_le": "2027-01-01T13:40:35.398960+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "ITC - Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24% - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTlk3MnlJV0h2VEpSMFcxVVBEV0tubzRGc2RWSC1WZGhsZEVVRkRyVDIwTm04cS1wWHlWRGlhdU1FTkQzSjZxcnRRZHF4bHBKYTFIVm9hT0VRejNVbVIwSTRyZWRTMWpXdVNMRzBFeFJERDN5QzltZ0xndlJOSUNOZnU1cWNhZElSenhKblNZUnFtVDJZc29pWlhaU2FRSVRqWXVoNEJaa25mM1pJeUp5MGZWWUdHZTJYakVDalNnRm1zcUhXWmJsUlRwdGRuME1ydFVkdXpzVFZSMHdCTHBQTWdXSDJCbUxTRnY2OFNZWnFiQm5sblp5bHlGUEN2YlN3aUE?oc=5",
+   "date": "Fri, 01 Jan 2027 06:08:43 GMT",
+   "vu_le": "2027-01-01T13:40:35.398960+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail",
@@ -6441,20 +6455,6 @@
    "titre": "Anthropic's IPO Surge Faces 2027 Test as Budget Growth and Valuation Collide - BigGo Finance",
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16ZVZUQ0hHakctck00dDhsRnZzZU1Zc1VkMDFEQVZyOFFnWmM0cWdDOEpiczVXUThUTHcxY2lWcWVZZDg0NEVyWDRGa1BKVWROdWVFSGZZV0R0aUJremN0eFNSMzZiNHllS3VZNHFuRUwzSnQwRWc?oc=5",
    "date": "Thu, 31 Dec 2026 18:15:00 GMT",
-   "vu_le": "2026-12-31T20:50:39.322199+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Issue Robinhood (HOOD) Stock Price Prediction for 2027 - Cryptonews.net",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44Wjh4WUxvMnd2Tm9XOE4xQUdqcW5ONlRGLWF3STB3MG1WM1kwNzRVN1ZDU0l5YlJCYi1pUEJzM3dQZkQ2VXIwVWhhZGFmWGZuaWNhVzAxT05vTk0?oc=5",
-   "date": "Thu, 31 Dec 2026 20:44:26 GMT",
-   "vu_le": "2026-12-31T20:50:39.322199+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Crainte à la Fed que les anticipations d’inflation élevée ne s’ancrent - agefi.com",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkozNkRNdi0tWXh4WUkyM2dRcnhPd1dJQzRyckFSazA3OWRoNXh1LVFsLU5RZjV4bkhSclRMTlJZVEVxQVoyeDhDMlR3NWhyQVlrQWZ5YjlrSXdyc0N0YVdndGNva2JnTDlCQW9wZTZfQjNCTGk5MFN0dHpuOHJ1REYyN1BPYnB4MEtOcTNnTktuNmNhWVY4aGl0OGotN1Y2N0VTazJMaGVTc1JJNi1OOQ?oc=5",
-   "date": "Thu, 31 Dec 2026 06:43:00 GMT",
    "vu_le": "2026-12-31T20:50:39.322199+00:00"
   }
  ],
