@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44598.15 EUR, jour -0.82 %, soit -0.3 sigmas (1 jour sur 1), mois -17.89 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44601.81 EUR, jour -0.81 %, soit -0.3 sigmas (1 jour sur 1), mois -17.88 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -49,8 +49,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498875996.564, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498810, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300293, PER None, volume x2.84 la normale
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400024, PER 47.6, volume x1.37 la normale
+- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795674.8662, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974304, PER None, volume x0.63 la normale
@@ -195,8 +195,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -296,7 +296,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404541762.375, PER None, volume x0.46 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404541762.375, PER None, volume x0.45 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -331,6 +331,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Is Anthropic Stock a Buy Below 170? - The Globe and Mail
+- [Anthropic] Anthropic Can Dominate AI And Still Be A Terrible Investment, Warns Analyst - Stocktwits
+- [Marchés mondiaux] US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation - AFP.com
+- [Chine et Asie] 13 CUHK projects funded by 2026/27 NSFC/RGC Joint Research Scheme, Collaborative Research Scheme, and Young Research Scheme Securing over HK$22 million to rank first among Hong Kong institutions - CUHK Communications and Public Relations Office
+- [Défense, énergie, matières premières] U.S., Israel Launch Iran Attacks; How Will Futures Open? - Investor's Business Daily
+- [Défense, énergie, matières premières] Arxis, Inc. (ARXS) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Défense, énergie, matières premières] Want $32,000 In Passive Income? Invest $200,000 In Each of These 3 Dividend Stocks - 24/7 Wall St.
 - [Marchés mondiaux] Wall Street Posts Fourth Consecutive Year Of Gains Despite Year-End Losses - BusinessToday Malaysia
 - [Petites valeurs en croissance] Fairfax Financial Holdings (TSX:FFH) Stock May Be Undervalued As Earnings Support The Price - Simply Wall St
 - [Crypto] Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow - PrimeXBT
@@ -443,13 +450,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] India (Nifty) - How Nifty, Sensex and 12 other major global indices performed in 2026 - The Economic Times
 - [Marchés mondiaux] Nasdaq, S&P 500, Dow Futures Pause After Strong H1 Rally Ahead Of Payrolls: Why NKE, TSLA, NIO, MU, LUNR, CVKD Are In Focus - Stocktwits
 - [Bourse de Paris et Europe] GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama
-- [Rachats et fusions] DXYZ, NASA, VCX Jump Premarket: Kevin O'Leary Says Betting On SpaceX, OpenAI Or Anthropic Alone Is A ‘Mistake’ - Stocktwits
-- [Pays émergents] Ghana Leads African Stock Markets With 68.09 Percent Gain As Nigeria Ranks Second - THEWILL NEWS
-- [Anthropic] Anthropic Admits Claude User Data Was ‘Unintentionally’ Leaked; ANT Stock Falls - TipRanks
-- [Intelligence artificielle] China Mobile launches tender for 11,000 AI chips; Alibaba T-Head wins major order - BigGo Finance
-- [Pays émergents] RAFI Dynamic Multi-Factor Emerging Markets South Africa NTR Index (DE000SL0EYE8.SG) - Yahoo! Finance Canada
-- [Crypto] SOL price on Jan 2, 2027 at 1am EST Crypto Prediction Market - Robinhood
-- [Crypto] XRP price at Jan 2, 2027 at 1am EST Crypto Prediction Market - Robinhood
-- [Crypto] Hyperliquid Strategies Surges 130% to Lead Crypto Stocks in 2026: Will It Rise Again in 2027? - NewsBreak: Local News & Alerts
-- [Marchés mondiaux] Earnings Calendar for: - Yahoo Finance
-- [Bourse de Paris et Europe] ESSILORLUXOTTICA Cours Action EL, C
+- [Rachats et fusions] DXYZ, NASA, VCX Jump Premarket: Kevin O'Leary Says Betting On SpaceX, OpenAI Or Anthropic Alone Is A ‘Mist

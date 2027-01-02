@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T09:20:35.552038+00:00",
+ "mis_a_jour": "2027-01-02T09:30:35.856370+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,11 +214,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44598.15,
+   "prix": 44601.81,
    "devise": "EUR",
-   "jour_pct": -0.82,
-   "mois_pct": -17.89,
-   "volume": 64.93160354,
+   "jour_pct": -0.81,
+   "mois_pct": -17.88,
+   "volume": 65.78013764,
    "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795674.8662,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Is Anthropic Stock a Buy Below 170? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ01mMGpCaVU2czZKcVRPeEw0WUNPYkoydXltYjQ0UURmd2ZsSjhkdV9ZZVlmMVEzbWliWWZSRG9BYURSZG9EeFNMN1RabV9UcVQ4NmM2dEdSR2huenBYS3pPZmh4MUJ2ckFzRFlNYTVDOU9kNG1IZjdKZ0JEdk44ckF6Y3R4N0FYRWJLekltVUdJRkRtRFVPOXhmREYzb1Y2V2xCaDB3eHJKRUNMUUtuTG9LX3pMYWFPekNn?oc=5",
+   "date": "Fri, 01 Jan 2027 23:52:45 GMT",
+   "vu_le": "2027-01-02T09:30:35.856370+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Can Dominate AI And Still Be A Terrible Investment, Warns Analyst - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTEg4blFIdDBETjVKQWZKLVhuYTVCQng1MWJDb3VCTlgzTlZBTVZLY1Q5UGdFS2h0NFp4enhWc3B3VlpIVm9ndGRGSFpuNjQxQnVERkx4ZUU5cHdFYnFNQ3Fzc1J3cVgyeXhKY21KRERuZmlNY1hoeWlKUGtBZkU5Uzd3d2Mza3JCeDQ2VWMzQXQ5QWluTDZxLVBWM0NqcTZOQU1tSmpXaHMzRV9UWlV1VjZ2QkF6dFVmaGtlVWtiSlNKQ0hoWVN2akpYbldoem9veDRvYw?oc=5",
+   "date": "Sat, 02 Jan 2027 09:01:53 GMT",
+   "vu_le": "2027-01-02T09:30:35.856370+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation - AFP.com",
+   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGQ2dNUzNZSnI2VlZWREJkSEpTS0hvR204aGNfX0dET0Z0Uy1zMmhPcWNRTkt6QzlleGNOLUl3SG9yUjQxV2txUk13RQ?oc=5",
+   "date": "Fri, 01 Jan 2027 19:00:20 GMT",
+   "vu_le": "2027-01-02T09:30:35.856370+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "13 CUHK projects funded by 2026/27 NSFC/RGC Joint Research Scheme, Collaborative Research Scheme, and Young Research Scheme Securing over HK$22 million to rank first among Hong Kong institutions - CUHK Communications and Public Relations Office",
+   "lien": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNZ0VWM3A4RzVOSjAtZGZoUWpsTGRKbHhFSmgzMUpWVC1rWkJoMVd4V0c3MERTbzYxRllhR3h1RDRJR213MWpPclotR0Z5dEI5OHRvMGdlRm80R1VmS3hvRkZTUlZuVEpGYkVNWmNmcHFzdnh0SFc2WVJiX1BjU1gtSGo5U3BWdnpsS2gtbDBnbkUySGNPSmlucU5yNWlpU293cWxEMlVnWkZ2LTQ5eXVUcEk3azJ6bVpzSk1mdkd3QWkzVUVfTS1VTnhDdkNlR0Z5NG84YmFZSUxwckdsRVJaX2NORGZLQjFWOFNBbmlWcURNTzhPcVRWNjZsWk55VG96cUp4ODVKOEd0Sl9PME5rYkJXOUdlLTByMGp5WExCNUo4UVlwLUNwRWJNVXpjakp3SDc5YXV3ZFNpbm5WaEhCel90YUNoUW1JTWYwOEhB?oc=5",
+   "date": "Sat, 02 Jan 2027 07:53:43 GMT",
+   "vu_le": "2027-01-02T09:30:35.856370+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "U.S., Israel Launch Iran Attacks; How Will Futures Open? - Investor's Business Daily",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUpqaXBYeDRtSTdqNDBCVFhXU1luSllBVUZzZk9jcFR3dVlYSU1GVHZ0b1lGNHRMX0JRSnNFZ3ZKS2x2LUxKMTBSRmtNNHFsTmhuR2JFSUZtZXRfQm9WSGlPLUFCT0ZpdnRaQkVoQ2R4NFk5QnZIMGgtQkF5Rzg4RmNNVjFyRzlDVmFCd1JtTEtibmRZZnlhcjBlcVRUV2VhRmpDekg0Y2R6V2IycGVkVGdNSk9hb0NIbzR1U1c0d3o5VGJNSVg1NUhLcVdleTRqdzZqMXlHcVVQYkxlZG1ScQ?oc=5",
+   "date": "Sat, 02 Jan 2027 03:59:00 GMT",
+   "vu_le": "2027-01-02T09:30:35.856370+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Arxis, Inc. (ARXS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yNmxRNVUzMktYX3g4QkpyaDAwRFFoemJXdVVjODJMckhON3dyNk5weXg1aEMxS3FRa1gyX1RHTU5ySVZwU3ZqS1VxX21YZUxJZkE?oc=5",
+   "date": "Fri, 01 Jan 2027 16:56:32 GMT",
+   "vu_le": "2027-01-02T09:30:35.856370+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Want $32,000 In Passive Income? Invest $200,000 In Each of These 3 Dividend Stocks - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTjRHcmxIRVFPOXZSUDRWbThBQ3lwWGNUVXNjd1M3M3dlaURPNm84TWZvbV8zYzg2ek9TZGJrQzY2aTlReHBJb0RiXzZhWURpRzNGZTItQUhOSkk0WUNBSGZfdHVXTjdVYTBRa0gzaUlVcW9iX2RsOExOQnVrWFZNeEtLeGtfX1ZINTc5QURZUGhFS2E2Yi1ua0FUdFZNa3NnbmF4ZnJqcV9Tckpscm03czFqbVVnOTE0VHBkanpR?oc=5",
+   "date": "Fri, 01 Jan 2027 16:07:00 GMT",
+   "vu_le": "2027-01-02T09:30:35.856370+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Posts Fourth Consecutive Year Of Gains Despite Year-End Losses - BusinessToday Malaysia",
@@ -6406,55 +6455,6 @@
    "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
    "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOZGZtY3dPRVAwN0ppNkw0d1Fpak9ZaEljU0ZDQUl0cFVOYTZ2bkpYaHEwd3JGTjAxd1I3SFZXZ3QwZGdMQUdicWl2Ql93a29OTGhKZUppWGhaM0RCQ05pNDBnWXp6S3VIb1JGX2N1S1laaURCaElEbWZCbDZRWFJLdWhfSnQ0em1WNGNrZURzT2ZQR29GaWdkVjRZN0MyT2k5aGhxR21OUG1IOEJpR0hXd0NGcU45dVZJeGktSVR1WkdJd182YUxHNGI2dHJnNEE5WmNPWVBDNzIyX2VNRm5tNWxuZ3dEMWNEVlZ0MHVFSEF3NzFGaEEwalBNOFRLRFc1Wk1fd1BpMS1WNGZnaUdTWmNBdE84V2hfaF9GcGlUdk5uZTg?oc=5",
    "date": "Fri, 01 Jan 2027 15:15:20 GMT",
-   "vu_le": "2027-01-01T18:20:35.020764+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Grok 5 : l'IA de SpaceX pour ingénieurs, notes et prix - SpaceX France",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc1hISnBxckpsN1dGR0liZFlzdTRFQ1NOa2VTcXN3TDlna3E0YlRzaG9IQmNteHVGT09GV2g5VHFjcFRwVnpJbUIyX190YV93WFI4LVhISG9lcEc0MWZlNUtvWlNSRkY0emhmWnRmTW9YRks4RlJqSnBWaDBxSnJiVm5Tb1JVaVk?oc=5",
-   "date": "Fri, 01 Jan 2027 13:30:00 GMT",
-   "vu_le": "2027-01-01T18:20:35.020764+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong's incredible NYE drone display that amazed the world - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVhacE1HQlVzd3d5RWFqRFR2N1Vrc1N4RmNHbHRrNWpUcElLXy1FVHRpTDc2QTFuMFBwYkdCaldGTUNqSDVfblBYci00S2d3dUpYbk9LR1BTYkwyLTJLYS1kVjZqYmpvUF8zNE03bmVwSjJGVS1qeVdRRkVtZGFmcFp5bGNGVm4yY3ZRWXQ0T195YXlGT1oyN1NOeU03TEh2OElZOVRfUG9IMDlNeVo4Vml2clpNQ0VhZGNQSQ?oc=5",
-   "date": "Fri, 01 Jan 2027 16:06:40 GMT",
-   "vu_le": "2027-01-01T18:20:35.020764+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "HD Stock Gains On Q2 Beat: Home Depot Reaffirms Guidance, CFO Says Tariff Refunds Help 'Maintain Value' - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObXdUdy1aU0E3U2U3dVRkMHpiY0M0YlFqRzdVRmhNRTBLMHNaemtaaERjLWxPaTZhOUNmZlBKLVFwa0F0TFUxTFVlaHVsalpodGdXdzVBRDFna0luRmpielFwZTNhVmdSdGpSSkdiVWNoaXVObWpEQTc3dm5JcFJ5WGpycnB6cTdMVTZ0bXpCc2lGc3BreEhHQnQ1bU9nVzlzalBtRUsyTGpabndfUC1oSFh2NVJBeXBpQ0JCc25QZ2k1VWpIZ3ZJXzBLaVUzcVhQUVk3VzloN0dzOHRZTWtjOGxR?oc=5",
-   "date": "Fri, 01 Jan 2027 09:24:45 GMT",
-   "vu_le": "2027-01-01T18:20:35.020764+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Stocktwits AI Roundup: Meta’s Capex, Lam’s Supply Warning Hit Tech Stocks As Netflix Disappoints - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaTNuV3VwVnZjaGNYR3lzdFhKVUVNUFVUeHg1S25DMTNPYzZ5UXYtejl1TzhZdXdLaVlhUXVWZ0JVU0VVWlVCSmJmMWZ1WThQa0daMGVLemd1eFNFQ1p3YndGUWxmeFc5TVRxcW9OUDBrNERsUDN6c3dNNHhXbWdrVGVmOFItYUl0Nk5iVVAxU1lNM3FnNmU4OWpOaUl2UldlZDVNekZNcl85SGZFazFCSEJ4RkNlaUUyNHBpZjdCRzU5VG1Md2tQeGEzdDJZQ2FRUW5wLThOZjZrdUdKampSNHJ1bGY5M0tuVWhPb2cxOA?oc=5",
-   "date": "Fri, 01 Jan 2027 07:36:03 GMT",
-   "vu_le": "2027-01-01T18:20:35.020764+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Realty Income (O) Stock Still Looks Cheap On Its 18% Rise - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS1lMcjljekdxWEdleVBtUUxxQVpac21RTE5pd2VNaUprQWNKMkRJdHpJbkpSRzJqWmZtVm9nTnZQQ2VkOXd1MUh5ZmEyS3RBTUdlMTVFd0NwdERGU1plSHpYN1pRTkJ5Q0xXZWQxZFNBcGstSDNtTlFqeGthSkJYU2tVX0g4a2VUNG1Gc2JKdk9kUTU2bXg4Sk5uaGV1ZFJ2NllNUGJIZGFha0lLTzRBdVlaQkVZRUlEMlNYYmlCRFpJQdIBxwFBVV95cUxOYzJCcWhRaU5RSnBobVA5aTUxNzNINE9rQlJJWloxcndJZzdER1I5N1hxbFJtcHdiYjBhN1dSWW1DbE9UYjZNQVdJcVlabm91LUNzQU5UeUJzQnBQM1VPbGUwQjFhQ3FpeGVkRDJMMEFnd05hal9ZOFFZVm5uNTR3THozR1RnTU14UXZaUndkeUZoODJnSGFlQXlWR1lxUmMzYzBfQjVKRmxxbTF4aExlT3BBSzZtTlJRY1RxTVkybHE3eU1raVBN?oc=5",
-   "date": "Fri, 01 Jan 2027 18:07:15 GMT",
-   "vu_le": "2027-01-01T18:20:35.020764+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24% - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vTTlkbzBidUhpb3NFYXJBVEpZSW9rN00yUnp6TXJ1RFJaMHZqOFJQVXZ5ZFIzMGR1TVUyWWFQNkxBMWdIZFRaUUh5dVdPYVEwNjBISUVQV0RHNjhqaHRrUk93?oc=5",
-   "date": "Fri, 01 Jan 2027 16:51:58 GMT",
-   "vu_le": "2027-01-01T18:20:35.020764+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Large-Cap Segment Sees Mixed Performance Amid Defensive and Cyclical Divergence - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeWVYM2pKclJOcEFybUJfakhvNzBHbzBhMTBvOUdsb0hKeFNSTlBnTGNfUzZUTGJsbngwMW5oVzBBaDBNTzJfVW9COXVZYWVwYzAtVkdFQzA3dVJuTFZGclhNY1lyUm51clZsYnpnSUJxZkJlRDRiXzJrUXhCTDJpcUlONmdvVVdpWVNJZXBLLWhMRUtKQ0lIVXF6OUNlV1FZWlhEOFBrRV9uZnVUSUJaaDRWbW9yOVlQaE1kd0s3cDQxREVaNG5tNDVKa0lQSkliSVE5QQ?oc=5",
-   "date": "Fri, 01 Jan 2027 10:30:06 GMT",
    "vu_le": "2027-01-01T18:20:35.020764+00:00"
   }
  ],
