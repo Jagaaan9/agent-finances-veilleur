@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T04:50:35.393253+00:00",
+ "mis_a_jour": "2027-01-02T05:00:35.057883+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44584.42,
+   "prix": 44550.44,
    "devise": "EUR",
-   "jour_pct": -0.85,
-   "mois_pct": -17.91,
-   "volume": 45.04123364,
-   "volume_relatif": 0.27,
+   "jour_pct": -0.92,
+   "mois_pct": -17.95,
+   "volume": 45.84603575,
+   "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.28,
+   "sigma": -0.3,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Earnings Calendar for: - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeERtbUxGZGVmeXlUVjNZN191RVhrRlVVRmxnejdnbGstNExOeS1tMmFxN29ZVWx5NDdNSWZ4NnFydzZ6bF9UeTNad3hoMWRFVHdFUThDcHVLTy16a0ZFRXBHMC1id2stYmNVMHl6UGdGczdzVHExTEQtSlNTQVZrTEtUR0U3eEloRUkyOUZ0UG1oUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 22:51:39 GMT",
+   "vu_le": "2027-01-02T05:00:35.057883+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ESSILORLUXOTTICA Cours Action EL, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45RlZOTHFnaWMzRWtNS3dHZXUyaWw5Zl9XalNOS1dGOGs5SEYwSHhuY1h4NXVjWXVNbi0wOUFiaVpTU255cWxHeWQxMlM4bUlX?oc=5",
+   "date": "Sat, 02 Jan 2027 04:23:10 GMT",
+   "vu_le": "2027-01-02T05:00:35.057883+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nb3Qya2dEajFPaUk5dEVveFlBb0lMSjVhTXBHYldhYUI1TlAwUXYxZjFoZHhmRURWd3BRTjRZVDk1REF1NXNOUzRXWFhkT2d4b1E?oc=5",
+   "date": "Sat, 02 Jan 2027 02:37:13 GMT",
+   "vu_le": "2027-01-02T05:00:35.057883+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Tech missions to Asia in 2027 - Startupbusiness.it",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1va2xwODNRUHlHSzJjV0tiUVJWa3RKQjJwdWJBQ181UzZEcmx5QVJXTk84QU44cWp1WDgtdGJsaHYwY1hfV0xyRGJvUVR1QTdNN01teW5RS3BlNDZZWkN1aTVDeldFRDZZRnlCSjhHcUNWbUhfU1Q2U3Fpdw?oc=5",
+   "date": "Sat, 02 Jan 2027 01:12:26 GMT",
+   "vu_le": "2027-01-02T05:00:35.057883+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "JCI Plunges 41% in 2026, Worst Among Major Global Markets - Jakarta Globe",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNDVFeGcxZ19UZ2pwS0EtMk5TR2VpWnRWRHhPZER5YnBRNzQza21yVGp3c05wNVg2WV9UVFc4bm9vdFZlR19RLXNGRjktMjc4dmFLOWxkNzdxeGJGeG50WksyODlOdXhVXzdfeWRGd0ZGTzVjbjNrbVpoSFRsRzJRdG1mRDJlbnh0ZHpoSTdQc3F1Zw?oc=5",
+   "date": "Sat, 02 Jan 2027 04:17:00 GMT",
+   "vu_le": "2027-01-02T05:00:35.057883+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Jan 1, 2027 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSWZQcHZsUUt1NHNrZ2Z0UXViaklqbVZib21VcEFMQ0hLanJwZ3MzWHYxMWUwTVp2UTBWYnlOMlFXM0I5cEd2OEV3MXdoSUZTaVRISGlFNHdHQ0x4a19iQ0x0UjVwNGhqQ3MtdF9YSDFQekFQQUhQMjBVRlM4OEFKRUJhUEIxcldqS1g0ejlmRFV5eEdCalpaVUNFRWJ2RjZrcjQwMHRXWVpma0NIbGc?oc=5",
+   "date": "Sat, 02 Jan 2027 03:02:46 GMT",
+   "vu_le": "2027-01-02T05:00:35.057883+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Qui est Dario Amodei ? Origine, religion, épouse et fortune du PDG d’Anthropic - Fello AI",
@@ -6415,53 +6457,9 @@
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZE5MZTJ6VGJjT1ZmTmwtWDFNT0dDUXRMV3o3bUZVTUN3ZUxjb1FkQVlheUFEeTRvX2hFSGJyUVFuZFNxMDdsNVZIMDJoaXFJZFVKWndXSi1Cb1dPRnRLMjNnZEVVd1FPdlM1dnlFMkFybGYzYXF3OWhGeFB1Q0hxZ0pYTHUzcEFXNXg1ZTJoTXpUaXNnQ2c?oc=5",
    "date": "Thu, 31 Dec 2026 23:52:35 GMT",
    "vu_le": "2027-01-01T15:20:35.684669+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto 2027: $85K-$100K Bitcoin, $600B Stablecoins - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR2pIRk8tYmlWMXFrS1FybUtfeDVVaFJSMXdXWUJhT25CQVJjS1F5NUhvRUlXcHFWUlQtd294SUM0UE1EUlE3a3c4QXdBZVNRMXNaQ2xYSm9DcE9DaFdyWnJiQ0kyZnFKbW9NdFhFSnF5b1hiNjdZeVAzY3dZcGpGU2U2eGZBakItM1VEMXhfNWUtWHl6?oc=5",
-   "date": "Fri, 01 Jan 2027 15:19:02 GMT",
-   "vu_le": "2027-01-01T15:20:35.684669+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "'I Buy Bitcoin on Every Floor,' Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin's Slide Weighed on MSTR - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONzJuclRhVnJ4SVJBcTVDSGZuOFZJRHJhZmc1aXRXOVZUdGhfWFNlb2gycjhSWDVONjBfR3dqYlB6U1B2TDRSRllGVFhRbko1UGN2dkZ6cXhtVktWOWsxX05aR2hJSzFhLUFkTlQwVF9fT0hILVByd0xFLUNzTEh6SlR2Q1JfUDl1T1pBdm1tOUNWNnl5ZDNIRmJPX3N1SVlDQjdoVW5IVW1oSVJfUWM1ZHZfYktlMGdhNi1NT3J2RW5NOVhsSFc4VXVjWExSbER5a3hoTVBydHZIS3RMZWdSUXhUaHl2TlNtdE41SHRCblJlUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 15:09:00 GMT",
-   "vu_le": "2027-01-01T15:20:35.684669+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Zhitong Hong Kong Stock Short Selling Statistics | January 1 - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW9UMkNaUlk0cXhmMUlsX1ZMRVpKUU5HNDQ2QnNlSkoxYmJwbDJIWGxpaHpMV0I5WkZLSUE1Q3BvTkpPM3hvMHJDLTNFV1dvamk1SEloYzJmN2R3QW50N0puMGdaendoUmxVSkg0YzdRSzBJSWVsdFV1VmtIREtxTHYyVjdKd25zZXh1MGlGNlJKM09uNFRtMXMwVWJjWXVfV2pzeQ?oc=5",
-   "date": "Fri, 01 Jan 2027 02:07:01 GMT",
-   "vu_le": "2027-01-01T15:10:35.462597+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "BYD Company Limited (1211.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Tc1h6cWg3T3BQUHlTN1lKc2lwdENoQTJaa3dmYXA5N19OcW4xeHJkcmtsNW9Sd0hyRmJScDdsV19fTHZkNzdvbFJGaG1zeWVjZU0yekRR?oc=5",
-   "date": "Fri, 01 Jan 2027 01:22:34 GMT",
-   "vu_le": "2027-01-01T15:10:35.462597+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "NIO Inc. (9866.HK) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CeE1UeHRRQ19uc1BodWxtT0NXaHZvcUlSN25lLWdRV2tqYk5kNFpuUWh3UmNKbDNMb3BXaXVheG83ZVBUTmp1MkFUU3dTbUZ5UV9JY2NB?oc=5",
-   "date": "Thu, 31 Dec 2026 21:54:55 GMT",
-   "vu_le": "2027-01-01T15:10:35.462597+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1g4UURKSktjLXMyZmVaaEtncW5SMnJvZEdMYnlhbmUtdDQ0amxJS1Q0eG1MSGl1RG0tWG9KeFRxNHRKZWZjaEVzWjdyX1ZOTnJRcGdUVVFSWGRfOUgzeWprdEtNZ2NLaDhkMFoya1M1XzQyUnVSM1FxTzgzajJkYU01VGphZ25Pd05FVTlTb2hUVlRkMTlGYjJuT3lyMm1tVUVaWTdXcWRLVXZVT090LUJySXRyOGNMOFE?oc=5",
-   "date": "Fri, 01 Jan 2027 15:00:02 GMT",
-   "vu_le": "2027-01-01T15:10:35.462597+00:00"
   }
  ],
- "erreurs": [
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
