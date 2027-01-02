@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T00:00:35.157160+00:00",
+ "mis_a_jour": "2027-01-02T00:10:35.151361+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44929.38,
+   "prix": 44762.06,
    "devise": "EUR",
-   "jour_pct": -0.08,
-   "mois_pct": -17.28,
-   "volume": 0.00071656,
-   "volume_relatif": 0.0,
+   "jour_pct": -0.45,
+   "mois_pct": -17.58,
+   "volume": 1.98614141,
+   "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.03,
+   "sigma": -0.15,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain aujourd'hui (2 janvier 2027) : Le dollar américain continue de maintenir sa force en ce début d'année 2027. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMC1fYndIRHlUYmJnZUdYR2l0QUU1M183UVRzMmlncXRfZFpRTnQ2LUI4cGJnSUVONWJDdFgyMmFPNnZ0XzZpMUN2ZFZpSG1lUmdUN1BtaDdPdFBXX1lSQk9USktHaVUxbENlMS1kU0VPWEl3WnplOWtTdm9ZNG5zcHV5RVFnZWxuYWo4bWQwVk1vNU56TVJkeUozRFRhcmNWVXVXX0d5aDFjNm9MMTJtckV0TkVyYlo0cUE?oc=5",
+   "date": "Fri, 01 Jan 2027 23:47:19 GMT",
+   "vu_le": "2027-01-02T00:10:35.151361+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Looking for Triple-Digit Upside? These Two Mid-Cap ‘Strong Buy’ Stocks Fit the Bill, Say Top Analysts - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNTURiUDJOeEVUX2k5S2U2V050bnBhS2s4S3hXVVNEVExCdUpTaFZ1NVAyNVRGSWNyQWdaYVNVcWJfMi1zWnR4Vl9LdzFzWHh5RXVQYldHUE9BODg5WVV1Z1o1NEo3QlREQThHNXY4eFJUQ1hYUV9HRnBpeDlmeXgtU0hUdnRxSTl0Mm5Va3k3SGpFZGxOY1E0QVZMRWIwLTRMQ19hLW1VUWgya1ZMTkdxVEZ4NUN0enFKTERhc1RjQUt2X1luZi16akFybUIwTWh2MTQydkJNdUJxSllfMXdBVlpldTVZeV8yZ0JzVTVxa1pyNk5obmh1RVB6NEJrY2hkcmZPR3JsVDdfU1UyM0hz?oc=5",
+   "date": "Fri, 01 Jan 2027 11:05:33 GMT",
+   "vu_le": "2027-01-02T00:10:35.151361+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb2I0SEpOSkhLWGtkUVlQNktxQktGTUZNTVJGYWlWVGJsMXRRaVRzdm5qZ0pjbFl6cGVwbndWTjZ5d0N2dDMzNTdYUng2T1V6c3pEakF0NnZKc2ctQzdFZ0hHX3J0b25KVF9jakpZSVVabTZRNHRwbVVDbGlYQ3czN3NoRmdUZEZqUVZzdnpmTklSOWVUcnB4ZVRvMkl0MmVJb2ZyRm9vSVVadEpQR2FjLWRXcEM2a0tGdE5xVFJn?oc=5",
+   "date": "Fri, 01 Jan 2027 10:12:10 GMT",
+   "vu_le": "2027-01-02T00:10:35.151361+00:00"
+  },
   {
    "sujet": "Crypto",
    "titre": "What Could 500 Chainlink or 5,000 XRP Be Worth by 2031? - 24/7 Wall St.",
@@ -6435,27 +6456,6 @@
    "titre": "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ0tHWXJMQnJ5ZEVnYUE1aXZ3UllIYWo2RHR1N1A2RUxvb214WTdmdkpsU1pzZFNYU1ZRNk1zSU1hUTNUSDJwUmVBX2djQVFkVDMtdWNlbjBKcTlMblpSNGYwalk0RFRBbkpRV0J6aC1Yd29rX29VX0pOMndWX2d4UmV6aUdLcmVFZFY5NzUydWNpUzNQUjZLanVnTVNFTEdOdWJvZkdLZVlDU05nV2ZUY3RXQm5pc0VDYXJGVTZWZmNLNUZITWFZag?oc=5",
    "date": "Thu, 31 Dec 2026 21:10:03 GMT",
-   "vu_le": "2027-01-01T11:40:35.552345+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese court declares Evergrande onshore unit bankrupt - Financial Times",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkc5WVdVNE1aSFI2ZVJkR3JtRW1yLXMyanJqZk9DcUVsSXk0WWFUS3JEalBCd3ZSS3N6QnFVMHhtb2ttWGc2VVQxWFZTWmRIMmk5ZkdZaTFqb3BUNlBVbG1vV2JjSTNJNV9Yd1RRaUtEcHZJdEktUU1Cb2Vwd3NleHlocDU?oc=5",
-   "date": "Fri, 01 Jan 2027 08:16:17 GMT",
-   "vu_le": "2027-01-01T11:40:35.552345+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "How Investors Are Reacting To MongoDB (MDB) Raised Full Year Guidance - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb3VlNzNwQ1VFbFlXZEhQVmhhSnlaN2ZIQkNlWjVSSFZHMWZsWWkwR1NVTmVMM3lkdUZPQUNRTWhiYlpJNko2MzlURzBrM2VtdjA1QlJxUC0xVWFzYTllMHlWem96SjRRdkhMSTgxUGExR3hERFVDdFRhcUZ5d0lvVnE5aU1ScU5FUk5FUVFzX3o5YkJnYkZQcHlDYXZkM2FjSW03Yg?oc=5",
-   "date": "Fri, 01 Jan 2027 11:06:22 GMT",
-   "vu_le": "2027-01-01T11:40:35.552345+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Real REMAX Group (Nasdaq:REAX) - Stock Analysis - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkpTbFlFRUJVZkt2UHJvZjdQTWh2Z2IxSHVjSFNjNERNTHZYMEx2REp2RHZQNkpUaU1maUNRQ3V2MElJTmc0Nm5XejVwYmpsRVBHZ2xTSHk2aF9nQS00ZGxvTUpMMjFGRHJWZ2dHcTMtN2M0REt4Tl84bFVMclVEWVEyTklXRWlBMWZXWFdwZFJJSzlCV1psVV9Qb0xUTkhU?oc=5",
-   "date": "Fri, 01 Jan 2027 05:13:13 GMT",
    "vu_le": "2027-01-01T11:40:35.552345+00:00"
   }
  ],
