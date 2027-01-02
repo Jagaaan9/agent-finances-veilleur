@@ -1,4 +1,4 @@
-PASSAGE DU MATIN (avant l'ouverture de Trade Republic à 7h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 144.7 USD, jour -5.65 %, soit -1.3 sigmas (1 jour sur 6), mois 37.95 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44520.39 EUR, jour -0.99 %, soit -0.3 sigmas (1 jour sur 1), mois -18.03 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44496.6 EUR, jour -1.04 %, soit -0.3 sigmas (1 jour sur 1), mois -18.07 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -50,8 +50,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498875996.564, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498810, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300293, PER None, volume x2.84 la normale
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400024, PER 47.6, volume x1.37 la normale
-- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795674.8662, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974304, PER None, volume x0.63 la normale
@@ -69,7 +69,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - McBride plc (OTC:MCBRF, secteur Consumer Non-Durables) jour -0.84 %, mois -6.12 %, prix 1.765 USD, capi 287815532.6529, PER 7.9, volume x355.91 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 333727714.76940006, PER None, volume x151.18 la normale
 - Wynn Macau Ltd. (OTC:WYNMF, secteur Consumer Services) jour -4.61 %, mois -11.18 %, prix 0.4402 USD, capi 2332542914.63781, PER 6.5, volume x90.15 la normale
-- Black Diamond Group Limited (OTC:BDIMF, secteur Consumer Durables) jour -1.48 %, mois -0.53 %, prix 14.88 USD, capi 1005551368.6067, PER 66.4, volume x75.85 la normale
+- Black Diamond Group Limited (OTC:BDIMF, secteur Consumer Durables) jour -1.48 %, mois -0.53 %, prix 14.88 USD, capi 1005551362.3903999, PER 66.4, volume x75.85 la normale
 - DRI Healthcare Trust (OTC:DHTRF, secteur Miscellaneous) jour 6.75 %, mois 8.62 %, prix 14.39 USD, capi 767329421.406, PER 13.4, volume x73.46 la normale
 - Copper Property CTL Pass Through Trust (OTC:CPPTL, secteur Miscellaneous) jour -0.96 %, mois -4.41 %, prix 9.31 USD, capi 698250000, PER 15.0, volume x50.57 la normale
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 253125000, PER 103.8, volume x45.68 la normale
@@ -332,6 +332,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Why Are Nasdaq Futures Falling As Democrats Close In On Congress? - Stocktwits
+- [Bourse de Paris et Europe] CAC 40 : alors que l'Europe triomphe de Wall Street, Paris est toujours à la traîne - Le Revenu
+- [Intelligence artificielle] US restricts China's access to AI chips following Nvidia scandal - Yahoo Finance
+- [Petites valeurs en croissance] I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock. - Nasdaq
 - [Anthropic] ZM Stock Rips To Near 4-Year Highs After Anthropic IPO Filing – Retail Expects A Breakout - Stocktwits
 - [Bourse de Paris et Europe] FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] Bourses mondiales : 2027 commence par un avertissement - Le Revenu
@@ -440,8 +444,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] After attack on Cuba, the Santa rally skips town - Berkshire Eagle
 - [Banques centrales et taux] Taux de change du dollar américain aujourd'hui, 2 janvier : Le dollar américain continue de maintenir sa force en ce début d'année 2027. - Vietnam.vn
 - [Chine et Asie] China vows resolute countermeasures over US connected vehicle law - chinadailyhk
-- [Petites valeurs en croissance] Has Circle Internet Group (CRCL) Earned Its Premium After The $300m Deal? - Simply Wall St
-- [Petites valeurs en croissance] Catalyst Metals (ASX:CYL) Shares Look Undervalued On Current Earnings - Simply Wall St
-- [Crypto] Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran - CoinDesk
-- [Crypto] Crypto’s Brutal 2026 Had Some Unlikely Winners — These 5 Coins Defied the Rout, With One Surging Nearly 1,900% - Yahoo Finance
-- [Intelligence artificielle] AI Chip Shortage Through 2027: HBM Cou
+- [Petites valeurs en croissance] Has Circle Internet Group (CRCL) Earned Its Premium After The $300m Deal? - Simply 

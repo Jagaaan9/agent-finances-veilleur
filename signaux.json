@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T06:50:36.271782+00:00",
+ "mis_a_jour": "2027-01-02T07:00:35.770981+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44520.39,
+   "prix": 44496.6,
    "devise": "EUR",
-   "jour_pct": -0.99,
-   "mois_pct": -18.03,
-   "volume": 56.46823685,
-   "volume_relatif": 0.34,
+   "jour_pct": -1.04,
+   "mois_pct": -18.07,
+   "volume": 56.89657409,
+   "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.33,
+   "sigma": -0.34,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795674.8662,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -581,7 +581,7 @@
     "mois_pct": -0.53,
     "volume": 534927,
     "volume_relatif": 75.85,
-    "capitalisation": 1005551368.6067,
+    "capitalisation": 1005551362.3903999,
     "per": 66.4,
     "bourse": "OTC",
     "secteur": "Consumer Durables"
@@ -3657,6 +3657,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Why Are Nasdaq Futures Falling As Democrats Close In On Congress? - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQclUtSFBHODhxN2ZNZGFMNVhvSklzZ2d4OW9ObFRnTUxhYzlWTFNPUzgwSGxuWFJybWZmdHhBblJKM1EyVlJGcFhha3pBTEFtcEVVSGhkaUZRRS04VHgtUDcwam1la2p5MTBxTWhORloyWWhJQWx2QWdNREEyUTBESC1kMXlwS3hyTnFzbFJtNk5EVHh2RmU1NzFTVGY1VHJ0c1lSazI2UEp6d0NEb1pDSXhmcXBkREpFNVFvNklKakV1LTZwZlU5Y3NtZ1hhT2ZOYmxpTzFLeFRtU1RBOV94MVpDT0hpYjYtelRmc0VwQUVaRVdiTlJ3MGNYMHlad01DRG0xYnB2QUFEdmp4ZF9BbE1n?oc=5",
+   "date": "Fri, 01 Jan 2027 17:31:52 GMT",
+   "vu_le": "2027-01-02T07:00:35.770981+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC 40 : alors que l'Europe triomphe de Wall Street, Paris est toujours à la traîne - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQURlR3NjREp6XzdZQVctM1N0aHVFX09DVjVTbEZkRUxFeFJuZGRrSk5heWdSbjEwQU5FVXloN2dEb2QtZElNal9hSHBJSHBPazRYNEthZ2RCUUFrUjFBVjdpblhNeXRXNnRLRjlicklmZjlUYklNRjVlTkRoanlyT0FEcl94eVRvQWVyQ01nT2R2QkZBUHVEWkJwUW1pcEw5bkx5N1UtS2Naa2ozbTdnYmM0Q1E4N2JHMF9kZWtB?oc=5",
+   "date": "Sat, 02 Jan 2027 06:54:00 GMT",
+   "vu_le": "2027-01-02T07:00:35.770981+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US restricts China's access to AI chips following Nvidia scandal - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0xMFJlYnZKX05nVnNTUTZZT1AyeVVDZ2xQcW1YLXNaQkpGMGF5bFk5cjdEb19kOEdrcXhSejZ5dFRjc0oxdTdyUVBxUXg4V01pY3VwQ25CNVpvS3l6MEYzU3l6a0VkcTVaX3JoNzA3OVd5UGlOTzZCOQ?oc=5",
+   "date": "Sat, 02 Jan 2027 05:26:15 GMT",
+   "vu_le": "2027-01-02T07:00:35.770981+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb3RMYk1nSWdmeUQxNUxXZTltb3B6dGxVUmJ3TC13OVpyR0dreDYxVEVjYlBrOTRhdnRNSjlyU3VaX0tmRE4wN292eGl0elBCb3BHNGlHV09BMjAyWTVIaWRmNnRkbngxWTJDblh3NG50ejF4SjRMWHpCUV9nWTk2TUQ3ek16TVpiRlpjVkNuY1Q4WWppQzVXOEc3ZDdIWHliR0VVaHN6R0JBb1VEUURocUxaYUs?oc=5",
+   "date": "Fri, 01 Jan 2027 16:35:00 GMT",
+   "vu_le": "2027-01-02T07:00:35.770981+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "ZM Stock Rips To Near 4-Year Highs After Anthropic IPO Filing – Retail Expects A Breakout - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWUQteXRMNTBfSlJRWHdaWHFKU25GdWFGNlVLV1NSWER3Q1NlZzNteHAzSkNTTHNCR25PbHBrYTY1eTg0X3BCM1pzVUxhUDdock1aZHliWE1mLVFCNVFPUkp2NTdfcVVGRkZtQVNIYUdiM0dDV1pwaVZaWGpIZWhRMUVxLWlkMWZlWDc3ZGZvOS1KQVJmdUlWZWhxUnlDaU13NUJpQ1FtaFAzU0Z6T015aHVpclN3VnJwNnVaS1hCN2s2X3RSYUNsOGdXQVFhWHExVW9pZHRvUlRpdndKdXRjSXR0R0F0Zw?oc=5",
@@ -6428,34 +6456,6 @@
    "titre": "Cummins (CMI) Has Investors Asking A Bigger Question - Simply Wall St",
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQm91eWNDaHlzX25FcEhvQTRtSzIxcXpwMktNTUh0VUtJSDVYZk5CUWxVeE5ncFVvclR6M3BxeVdoNUtWQ0RvUXhCNTc0RlFnNzBXM1lyMFk1NDVvdlViMXljZ3FLclhZdW1XMlRjU2JBY1czeEE4YThLOEZyR3JiZ3BvNzFXb2wzbVU5QkpTNjlLdkhsVnRORjM1MnZKYUo2c0lNSGFUSEROTDVZSzlpV2xEUUlpUWpxQlHSAb8BQVVfeXFMTjMwdjhWUEVGcUhYVHN5dHQyQnprSWJ2Z1pURUZad19KT3Bsd3JOdVpfZ2VEck1oeTl1elloNDB6ZjNReFU1X1pyNU1NcS14YVY5M1ltdEYtQXNsQUliTlIxMXJNMVVRUk4xOGxXVkNranh2VGJsWnFsOGZPNmNqLXFDVTNZLVI3bzM2VlhETDVlcnZZd1lHX1hIelpNS3NNN056RmlkLWFxejUwZXFOREJTY0psQUVLMTFjd0J1eEk?oc=5",
    "date": "Fri, 01 Jan 2027 16:08:16 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Learn Why The Bull Case For L3Harris Technologies Stock Could Change Following Rocket Motor Expansion - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOU94aVFDSUFtbDJhcjdwYUhiOEJYcEt1NlZxbEJnTGhfYXJubFBzRDFwVHJZdWtQcVVXRGZERy1iVmNYUVg4UXNYUThMUGZhY1lhR1ptRGtyQ2JVT1VZYXlIWEl0Vk5Welo3Q2RVZmpBOXdwMHBfVzkwNWdsbHZiSzlUTTFNdmUzMC0zb0NIbkRoUDVia3ozWTN4WExBRmhJaldNbmdzN3E4QWN6bHozZWRwTFBaNno3T0M3YVlaaGllUDR4T19mYk5BMngzc0QyOFlKMmZJWXhSZ9IB3wFBVV95cUxOajhOTWp0aUlUSUpoLU82Rl9vMHBXUjRtTWFpOWtycHQxS3JGTVlpMnRGRlg5Wk12MXpkZnhPRUJCNGF2T0NEUjI1WEdSakJsbGZHU1lxVVNsUmJORkdZSFNLQk9XSnBXLWd6c3VmbjFoMnZpdEdyOURuMVZQSGQxd3l4VEZpX3NVenFpVnhSUXdhRF9QVkhoSmNrOUM4U0x3NHVvUzhXUDVKVHNMalJ3SWlUalhORzFob2dzN0RtYnRhdU5GbFJUTFlTb2JUWjdCRXc2Y1VXdlJPd3UySFZN?oc=5",
-   "date": "Fri, 01 Jan 2027 16:08:24 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Franklin FTSE India UCITS ETF (FRIN.L) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41QWVNZFN1UmdxZktESmpINVJVWjhPS2JyVS1VVjFMWWJJZUhIX3dYazFOVzJNU19CMXdHd0dyZk1HMXhOby11QTVMTi10bDBXNzEwMg?oc=5",
-   "date": "Fri, 01 Jan 2027 11:10:38 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "No stock market high for over 2 years: Will Sensex finally break the bear grip to hit 1 lakh in 2027? - The Times of India",
-   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWkZOcFEyVkhTMUlCYmdaejBfMlZPeVVUcnNqblo1SU1NNHpJRERJZmJuX1NtZTlKLUVVd1NLTF9NWVBUS3Nlc1Q5bnVibHNsLTk3Ym05VDBNcEdDR2x2ZWoyRFpGQmNuN0NpLWpEXzBGckh0eDZzVV9kSm8wNlNuZlNwTnBzUTFmSF95NVRlYjlQU0ZqVGxrdXNfUUNaaGdOQW9uQmU0YkVXRGZHR1pxeHVoX2xMNlFOVmxlWmlnaGZ1ZWpRLWlCWjd5SjJKREdsaTQzM3duY2RuME9RT0dmaTF4c2Nkb3ZUcUFiVjBZV1BBQk1nUnkwTnFDYmFPU3JtN2thWkx2LUlGaEt1YVhCRlpMTQ?oc=5",
-   "date": "Fri, 01 Jan 2027 14:41:00 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "US Treasury selloff drags India bonds to 2-month low - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONVdXNy1KUEt2Y3BQb0F1MTVEeTFYc3JQblA2SzNwbVpRT2dMWm41M2tDUzVFZmRjYnZMX2wzUjNGV3p6UTR3cEVlSzRNOHpwSWNROGVYRkdUX3N5UU8zN2drY1NtY1dYbXhibzJlZXpDUm40LUkyXzliLXowenRZbVI5cFF2SUdSZlpKTUF3bGZ2LUZMaVdZYmt0R3RPWHhuRFA4dWpacjdzTnlJelNfa0tlVkhONy1MUGlDeNIBwgFBVV95cUxPX3hWOTA3b0Fjc3lHbmRzVkg3bkNxOC00M3dXdUJlcGtQWGN2eWdCT3l4OEtQbnc4TjNHRlhGN2Fod1oxVGVLSnhaWDJjeXVqVFVHQkpiSzF3dzlfUHp3V2gwYjY5OVhuU2FCNGZYX3NYaHJocGgycnRWLXExQ21uQXZZNkxqbWQ2OTJ0ckx6bmZ0anE3WFhvMWVRbG9GLUcyWm9DNzkzclZPX3NHZW1obVgzb2hDWU5MbFBzdnptVjZEUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 12:27:41 GMT",
    "vu_le": "2027-01-01T16:30:35.950734+00:00"
   }
  ],
