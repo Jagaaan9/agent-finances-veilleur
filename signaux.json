@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T04:40:34.286073+00:00",
+ "mis_a_jour": "2027-01-02T04:50:35.393253+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44616.77,
+   "prix": 44584.42,
    "devise": "EUR",
-   "jour_pct": -0.78,
-   "mois_pct": -17.85,
-   "volume": 44.28980081,
+   "jour_pct": -0.85,
+   "mois_pct": -17.91,
+   "volume": 45.04123364,
    "volume_relatif": 0.27,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.26,
+   "sigma": -0.28,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Qui est Dario Amodei ? Origine, religion, épouse et fortune du PDG d’Anthropic - Fello AI",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hVzk4cVhuTGFPNFZBNjJyZEgwMmN4S3paS3E5Qm44ME5Jb0Q0c1kwN0RqNjNSWXZzU0hJYWQ5cVNHdXQ2dUdGblJkNC1kdUpJTDhUUVB3TQ?oc=5",
+   "date": "Sat, 02 Jan 2027 03:04:53 GMT",
+   "vu_le": "2027-01-02T04:50:35.393253+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Tariffs Strike Again: Trump Raises Canadian Auto Tariffs to 35%. So Where Does That Leave Ford? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZWNqaHBBMzVUeFZJVVZBYnlaNFdacmZ5Q2JpMG5ROHZrZnhCeHh0TzRSQ1NMSlNKVXlDRXBSUnk1bHNXejIwWDZUSFlLbkp5ZmNpQlVkd0s2cDNYVTZEWk1LVWxoLW5scXFGXzFJQmlQeDc4ZzV2ZjZSZVhTV2M1NXEwbGVJUUlEWGVrNWNXOVVET1BOZk1GODdzanNSSzVrS3ZSaXNKMFo1SjZzRlJiMUFaWnJ2clU4?oc=5",
+   "date": "Sat, 02 Jan 2027 00:11:29 GMT",
+   "vu_le": "2027-01-02T04:50:35.393253+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Ed Yardeni Sticks To S&P 500 Target Of 7,500 As Santa Rally Hopes Return — NVDA And CRWV Bears Profit From AI Rout, Says S3 Founder - Stocktwits",
@@ -6443,23 +6457,11 @@
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1g4UURKSktjLXMyZmVaaEtncW5SMnJvZEdMYnlhbmUtdDQ0amxJS1Q0eG1MSGl1RG0tWG9KeFRxNHRKZWZjaEVzWjdyX1ZOTnJRcGdUVVFSWGRfOUgzeWprdEtNZ2NLaDhkMFoya1M1XzQyUnVSM1FxTzgzajJkYU01VGphZ25Pd05FVTlTb2hUVlRkMTlGYjJuT3lyMm1tVUVaWTdXcWRLVXZVT090LUJySXRyOGNMOFE?oc=5",
    "date": "Fri, 01 Jan 2027 15:00:02 GMT",
    "vu_le": "2027-01-01T15:10:35.462597+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Cathie Wood's ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRndDRnBYdFdRaDlodk41ck81T3U1RlpTZUxfMHBkdDlOSk9zLV9XOG8tQWZ2X3RSWHdIc2FURDBzUnBYRnhkaFFVVDczNmlSNHQxUVQydEJyWEdUMzhsM0xKOXhwR2NvUlgxeTVwWVpZcmpXUEgxSk1Hd0tESHp4NmhsVVVFLWhPVzhEN0ZYN09hX3M5R3VYVER0dGNMbzAtX0xDcWJPeUpqOEJrWmgyRDJfT0x3d3ZmZHdXbTZmUVpTcWlFUlFuRllMcE80WXdYZjUtQkl0M1dzcHU3Q2JjSTZ5OUhfLTdtUU4zSERyUWE4LXQtSS1Lb2tBdlI1THc?oc=5",
-   "date": "Fri, 01 Jan 2027 15:05:00 GMT",
-   "vu_le": "2027-01-01T15:10:35.462597+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "SpaceX, Tesla Form Independent Committees To Explore Merger: Elon Musk Says Deal ‘Not A Certainty’ - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdE0wTllrSTdISVlyQlMyZjlqbTNEaDRib0NSTGV0NTVkaHhzZ0d0aTg5TjR2NkV6aVBVRzVLYXRuYlNfbTFXVWgtd1hMWl9DXzRiVEFwcGhOT2FURVVHWUU3ZnNaU2xRVFl3cW5CdnlROUo5eGxOdGxWN0tiM3Q3U0NfU0hRUzdyQXdaQ1NjWHVtYkw3SzN4UUV0VlEwMEJqdmpJcGxSejdCSEphcF8td1dZQjVJMEFTbXh2TEdmekZlODRYallja3dCRXlRTW9VN0kxelBvQlhSdU85UE5na3RKWUFPM1lVcWNDTmJfZkI?oc=5",
-   "date": "Fri, 01 Jan 2027 05:20:28 GMT",
-   "vu_le": "2027-01-01T15:10:35.462597+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
