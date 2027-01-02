@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T10:50:34.983198+00:00",
+ "mis_a_jour": "2027-01-02T11:00:34.843983+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44716.81,
+   "prix": 44775.27,
    "devise": "EUR",
-   "jour_pct": -0.55,
-   "mois_pct": -17.67,
-   "volume": 84.57204486,
-   "volume_relatif": 0.51,
+   "jour_pct": -0.42,
+   "mois_pct": -17.56,
+   "volume": 86.72810111,
+   "volume_relatif": 0.53,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.19,
+   "sigma": -0.14,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795674.8662,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341622.41604996,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Claude Sent Your Chat Titles to an Outside Company for Over 2 Years. What You Need to Do Now - All About Cookies",
+   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12Yy1vS0ZlYkMzTUUxX0xldkJjaW5YRnQwbWZQb0o4QzhjM2RWWlVhVkN0UlR4ZGYwVU8zUkozNndhalN4Qkoxc29laVRCTjFHVm1jNkhSVFlOTHM1VmJPWXE1a1g5cC1LbC1n?oc=5",
+   "date": "Fri, 01 Jan 2027 14:42:34 GMT",
+   "vu_le": "2027-01-02T11:00:34.843983+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "How will the stock market end 2026? Analysts weigh in - ABC News - Breaking News, Latest News and Videos",
@@ -6448,13 +6455,6 @@
    "titre": "Anthropic Shares Shed $144 Billion as Claude Data-Sharing Claims Escalate - BigGo Finance",
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tZWk4TVBGTmJRRlpfcDhFc29wTEd2b09BSk1TZWZuaFVWU1pUY1RJTTh5djY1OUE0WThtcnJxZ0NacVg2aGRYSm9GT1I3cGJYOWlSa25SNVVJamk1OU9GZW1HVDBRYlVZTjdWUXlXcElKN3h1eHc?oc=5",
    "date": "Thu, 31 Dec 2026 20:25:00 GMT",
-   "vu_le": "2027-01-01T19:10:36.517491+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "ChinaVest - yespress.io",
-   "lien": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5mNExPaGNqM3NIVXZLamQxa01ScE9UU3VPNGduRng3TVJvaDV3R3VRNmRJSEZaVlNJSk1zdnNfRk82b1U?oc=5",
-   "date": "Fri, 01 Jan 2027 17:34:18 GMT",
    "vu_le": "2027-01-01T19:10:36.517491+00:00"
   }
  ],
