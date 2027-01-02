@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T10:20:46.080472+00:00",
+ "mis_a_jour": "2027-01-02T10:30:34.902959+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44779.91,
+   "prix": 44828.83,
    "devise": "EUR",
-   "jour_pct": -0.41,
-   "mois_pct": -17.55,
-   "volume": 79.46886014,
-   "volume_relatif": 0.48,
+   "jour_pct": -0.3,
+   "mois_pct": -17.46,
+   "volume": 81.05695698,
+   "volume_relatif": 0.49,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.14,
+   "sigma": -0.1,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic contre SpaceX : quelle IPO de 2026 est le meilleur choix pour 2027 ? - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcndwVkhRNGhsc1BYaDhTbjBrUlJRU0M0WGNDNEJEeENId28yVjRYUWJJT3R4eEVmOGdSVDlMSzdsNi1LWks5bnllUUlmV18wSXBsOXRjTHdfT3lVRGI5SVVvY3VDb0xjT0tBU2xzcVFDa2U0R0xSOXFJOFhTOF9pMmM3WHp1cm1ydHhxdmlLSi1KQmg4NXNYMnFTUl9iM2RqX2ZGaFJlYnhZLVR3OWhhM1NWdndOcmFIOFFab2R3?oc=5",
+   "date": "Fri, 01 Jan 2027 23:45:02 GMT",
+   "vu_le": "2027-01-02T10:30:34.902959+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Meta Expands Muse AI Agent To India After EU Rollout — Targets Market With Over 500M WhatsApp Users - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORkoydFNIZV9JdW1yMlRKakxkUWpoczlFakdJejdURzhXcXd1R1JNQ2JnTjNmNFFMRmQxTFA4akhQVzJCSWtOeVZFVjJ3a3NxeTBrcEF6RHZrQ29RYjFXWmp4V3ZSaFBaMDFJaExHVklfelM2dGdLdHFMaE9Rd2VPRXl0MWNVRkV1b3J3RnMwa19pTFRIU0JQYnF6a25KaFctOFVHeTVPakFPRDVVdVkyRFdEeUhJOXhvYzhDX2VQVUlDS2F1OTJLZkdfcmVqaHdyWWFPMGdyRXBBeU00RDRyWkVXcU4xSjZ4TTRJb3k0Snladkc2amc?oc=5",
+   "date": "Fri, 01 Jan 2027 18:20:22 GMT",
+   "vu_le": "2027-01-02T10:30:34.902959+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Defense Stocks for Rising Oil Prices and Geopolitical Risk - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmhCMXY3YTMwaVZyZEY1VWZmZWhQX1ZJMnJFczQ2aERkRXB4MzBUdHNIWTNJam5QNmV5QWFnSHBsa1JHdTdHVUd6Tll6QUN0aHh1Q1BRYzZ3azhBV0FCVm9leFdORVZ4cHlZMkYyZzVHSVZtVFBXZGkxWnhweFNIeEVaN200ZEtHbW0wV0RCZGdIczFLUDRZ?oc=5",
+   "date": "Sat, 02 Jan 2027 10:06:16 GMT",
+   "vu_le": "2027-01-02T10:30:34.902959+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "SpaceX Reclaims $2 Trillion Market Cap As Tech Rally, Cybercab Ties Boost Investor Confidence - Stocktwits",
@@ -6434,27 +6455,6 @@
    "titre": "‘Dean Of Valuation’ Aswath Damodaran Trims His Anthropic IPO View, Flags ‘Fragility’ Of $1-Trillion Revenue Target - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbzdRWUdGN2VYR19MOElwdUF1M2pSRHNDMzgzNDhnNkZQUmRVQkxZOUwxQmlGWjVRdG11TGJucFBNZE9jUE51c05LSV8wQTBwRVVzTzU4YlFKRDhHTlRuejhBbXJMMUtjcWpzemFfUGd1Q0szWE85TUJVWm4xMC1aemdwNjNsdU1pR2VLd3lIOG5FWUJ6VFlzUTVHZi1RWlE1ZHdKNjBidWNVZEpvcmlOMWY2eDVRV2w2RGNHRk9EZnhyQy1semNjRnBlWXFObVdCd2ZOYjhwRU8zVkNLQWlVT29VWmRvajhjX25JbW03UkNKS01KbG1mdUNGdm9QTTUzaFE?oc=5",
    "date": "Fri, 01 Jan 2027 01:14:07 GMT",
-   "vu_le": "2027-01-01T18:50:35.607798+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La BCE rémunère les banques à 2,75 % : que devient votre crédit avant les 8 réunions de 2027 ? - Actual Immo",
-   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9waEI2MkJuV29xemhCVFdWQVMyTlZRSE5VNXhUQWhOclVMdXZoRUszaW5vWGNPeVV2WW9OS3FFQkRkOVV1MHRqZVhVakhfMHRaUXh3MF92YWREQQ?oc=5",
-   "date": "Fri, 01 Jan 2027 18:25:00 GMT",
-   "vu_le": "2027-01-01T18:50:35.607798+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar américain termine l’année 2026 en hausse - Les Affaires",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObXVtTGxtQU1Ed3RUaTNSaEhqcURkYzIybDYyWmdyd211Y0YtZjhYcFdpZzJ0eFl3TkhqcUhDN3FGRDdVZUNpckVTUDg4UHdGQ2ZYV1BQTzdxZE03UF9Wb3FGbllPRmxmZHpTRmpZR3E0Q0N1akRXbjA1TEYxX0NYbmxDTEdKQV9ma2dUdnF6c1VHYU1uVXh3?oc=5",
-   "date": "Thu, 31 Dec 2026 22:11:20 GMT",
-   "vu_le": "2027-01-01T18:50:35.607798+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMF9tOU42RU8zY2UzX09lWGRjTlRhTmZhOVBwcmVMMUNUdzlqYmVaUi1FMGNxa3FZc0tjazd0eXA1Q1ZCaEJzSHVfUnpfeW5MLVRlTjZ6N0VHN0VYRnJOdlVSc01vQmtXTG9tUU5makRDalpYT3EtQkQ2NHZYSndGbUxIbGJ3QUdpTWFWNlM3UU1NVjFjUGs0NVpyUjBvOU9TSV91SHhWdW84eTZXNTUtR0RhUWZTLTVFcWJlMkEtdGNheTl4MUNwTjFEaFJZS1IwODVsMHltZ0pVQURCUE1BNEM4QUo1NEE0?oc=5",
-   "date": "Fri, 01 Jan 2027 16:29:47 GMT",
    "vu_le": "2027-01-01T18:50:35.607798+00:00"
   }
  ],
