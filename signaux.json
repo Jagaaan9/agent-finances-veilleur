@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T03:00:36.696114+00:00",
+ "mis_a_jour": "2027-01-02T03:10:35.513281+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44801.75,
+   "prix": 44942.07,
    "devise": "EUR",
-   "jour_pct": -0.36,
-   "mois_pct": -17.51,
-   "volume": 34.92374252,
-   "volume_relatif": 0.21,
+   "jour_pct": -0.05,
+   "mois_pct": -17.25,
+   "volume": 35.48397291,
+   "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.12,
+   "sigma": -0.02,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Fell 6% in 2026’s Final Session, Closing Below Where Jim Cramer’s Trust Bought In. Can ANT Stock Hit $175 in 2027? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOcmg1TThEOTRNVUNOaF8wTWRNYzl1OWF1V1ZEVy1sTURPUmw2SHM3V1lZb09oY2tfSE5ZWFpHUjBtRktzb3dJbURqVHpxa0tTb0oxV0QweER5M3VFQzVDdDZMM3dUVUgwLW9iLVZQaGZrTllGX0tOdjlUR2RUMXg1cW9HNlRDZm5hald1ZHBwS291WkJfMGZ2WFdNUkFqcVRIUkpVNWl4am0xNjk0QnRqYWRWYzFwTXpZXy0wVjVuWFZQblR5ZFFpYzZPTWRlU3l1NlB3Wk12QjdaaG9Ea1htTkdLUld6LWlxVF9QNlpmRm5acldYcm5pM3V0TWRGZlFvZzYwQjQ0RUhVZjN3WExoVmhESWJ1a3VQZFNkMl9Kcjh2cDJZc3I4RWZB?oc=5",
+   "date": "Fri, 01 Jan 2027 17:27:58 GMT",
+   "vu_le": "2027-01-02T03:10:35.513281+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Mobile Awards 11,000-Accelerator-Card Order to T-Head as Competition for Chinese Carrier AI Chip Orders Heats Up - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WOUw2UHZFZ2xrNHB3ejVPNW9UX1h5aHBsWS1EcTRMN1Y2d2ExTkNCb2ZlVEludkFZdHJzbXo5X3c1QzRHendtRFFzWXBNS1V4Zmw4NWhPQmJWWVR6MU1wWVRxdUdVUHZEaFp4clM2U1ZOT0VCYnc?oc=5",
+   "date": "Sat, 02 Jan 2027 01:55:00 GMT",
+   "vu_le": "2027-01-02T03:10:35.513281+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "10 Rising Chinese AI Companies to Watch in 2027: DeepSeek, Moonshot, Unitree Robots and the Chip Challengers - International Business Times Australia",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xekpoYUx1UTR2RmJzb19zSUd6RFB5VEd0eWdKdU1YT1U1Q3FFVEhNY1BTZ2NsQmdqd2tQSDRYN1pwY2VPOXQ0Z1NFNlplNlo5YXc1Zno4eENuYkF0U1lMOXE5ZEtwTG9ncllMc016cVdVR1Mt?oc=5",
+   "date": "Sat, 02 Jan 2027 02:06:05 GMT",
+   "vu_le": "2027-01-02T03:10:35.513281+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Jan 1, 2027 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRnF6QV9lejVTWUktRXBwMUljaFQ0d1hQakUzZTA4WEJsYmxpTUMxaE5IcUJMbUwxR09GVDE5VHh2TG45QzV2b01UM0VpOWN5ZnZHM2hVbGFzY3VSQ3lWZmNtWUZPRHFZTUtYNEFHVGVoR1lodk4yeUJxZmVjTUN2U3VQMWltcWlzMUhGQ0JMS1ZoTzFna1oxeFZBRVo4eEJOcUE5Ujczd0hGWURNX3c?oc=5",
+   "date": "Sat, 02 Jan 2027 03:04:47 GMT",
+   "vu_le": "2027-01-02T03:10:35.513281+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "Pentagon Awards SpaceX 2.84 Billion Dollar AI Deal Without Bidding - Demokratis.co.id",
@@ -6429,34 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSmk5ekhIUmZ0TzZ1YVd0cDR0N3pxb3BZeGhueUNsNkhBTHN1ckgzaTZ2SVJ0VGhVRUdTSlVEX09weGQtYzZmOHV2V0RWbXZUVmlNSzd4OFBkQmtmYkFQMjRWQWllOS1LcFBrVERYOG5DMUlLWkp2ZHRKMEVBWkx0djBQWl9KaU5zelZMa0I3dVM3NVU?oc=5",
    "date": "Fri, 01 Jan 2027 02:56:35 GMT",
    "vu_le": "2027-01-01T13:50:36.729328+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Oil Stocks To Watch As Geopolitical Tension Lifts Energy Prices - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjhiVERUMXE3akRRRmcyN0NvOUl1UzFocjNuRUNhYWNDV1MxTVg2b1c3VEhNc2JSQW9wc1RnMTFrTlZwWTdVOTVWYWE0S2dXcVdRZkgwMTVNazRwajBRQ203dTFRX2VEMEZVbGs4c0dSTkFiY2FvbHQzRnMxYWhONnlyeVhvNGtLVVNINVY0em1CYUpzNHJnVkNvQ1FoMzctOVNOMXJmQzQyeldydnFRQ0N5UDlIYzBRRU14MXlXWXB3UlB40gHKAUFVX3lxTE9GM3NSZWZRa1RLQnpoQlZpMEdYQjZEQVprUXZZZWJRYWRSVEt2QWJPQ09wSkdmX3hueDNWLXBFWldqcVM0VV9wTGpYa0FJRGd2eXBmTkRac0tNd0tHQS1QbDUxU3RCUVhDdDNNZ1QtRkhIVllPNXV2T1ItQmgwNkxnS0luSVNxNTkyVHFTOWkySDE5UV9Udjl1VUY1Vm9BSEJWSWh3OGcwRXF4UF9JVWowM1Z5ZUJYaERacjB3b2ZGWnFGbUk0ck92MFE?oc=5",
-   "date": "Thu, 31 Dec 2026 23:14:42 GMT",
-   "vu_le": "2027-01-01T13:50:36.729328+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWTEwUWRBbE53MUtMRzJXYTdoaC05MFRra0FMYTBLUVdBZVJQMU9qdFdFbjM0V1lHeDNsYndFb3RKSE8tVG5Lcmp4U1FlUkROUDRvNWhnY2R1ZFB6OUJZMktmc1J2c0Vsa0xUNWhLRW1rTFJQX29kWE4xLW96Y01FS0dwNjBXVDJfZ0JUWFFmeDJEQ0dQaDZPMWFrdDFROEZHUVBhbg?oc=5",
-   "date": "Fri, 01 Jan 2027 06:15:00 GMT",
-   "vu_le": "2027-01-01T13:40:35.398960+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "ITC - Gold wasn't the only safe haven to disappoint in 2026. These 6 defensive stocks also fell up to 24% - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTlk3MnlJV0h2VEpSMFcxVVBEV0tubzRGc2RWSC1WZGhsZEVVRkRyVDIwTm04cS1wWHlWRGlhdU1FTkQzSjZxcnRRZHF4bHBKYTFIVm9hT0VRejNVbVIwSTRyZWRTMWpXdVNMRzBFeFJERDN5QzltZ0xndlJOSUNOZnU1cWNhZElSenhKblNZUnFtVDJZc29pWlhaU2FRSVRqWXVoNEJaa25mM1pJeUp5MGZWWUdHZTJYakVDalNnRm1zcUhXWmJsUlRwdGRuME1ydFVkdXpzVFZSMHdCTHBQTWdXSDJCbUxTRnY2OFNZWnFiQm5sblp5bHlGUEN2YlN3aUE?oc=5",
-   "date": "Fri, 01 Jan 2027 06:08:43 GMT",
-   "vu_le": "2027-01-01T13:40:35.398960+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa3piU3FqNTZDdnBGRlU5aTU1WU96cURkeDhCOElaYldVS3RRUTAwdEE3cl9pY3pLLTZDWFQxR0hvWGt1Zzd3MWVwTUlMeUtiMU5qOHFLbGVqdDBQVkhYQzJoSFZCbzZ4Ymd5bkxRR1BmU1VoN1pUb3BlLU1OOFFSbDZYQ1QyeHVmbFo5Mkp1MG81X043QlA3TDZXcW0yUW11b280Y2c2aVFPWjZfVmZUSk9qRGZ6N2tHS1BrYUhyZVZZUS1VU1c2VjhnamJfRU04bzN6THNxbHM?oc=5",
-   "date": "Fri, 01 Jan 2027 12:15:47 GMT",
-   "vu_le": "2027-01-01T13:30:38.980971+00:00"
   }
  ],
  "erreurs": [],
