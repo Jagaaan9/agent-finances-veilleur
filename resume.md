@@ -2,7 +2,7 @@ PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'ana
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 144.7 USD, jour -5.65 %, soit -1.3 sigmas (1 jour sur 6), mois 37.95 %
-- iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 131.85 EUR, jour -0.54 %, soit -0.9 sigmas (1 jour sur 3), mois 2.27 %
+- iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 131.85 EUR, jour -0.54 %, soit -0.9 sigmas (1 jour sur 3), mois 1.57 %
 - S&P 500 (SP:SPX) : 7265.61 , jour -0.9 %, soit -0.9 sigmas (1 jour sur 3), mois -1.4 %
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24493.1679 , jour -0.96 %, soit -0.8 sigmas (1 jour sur 3), mois -0.3 %
 - CAC 40 Index (EURONEXT:PX1) : 8377.92 , jour -0.32 %, soit -0.5 sigmas (1 jour sur 2), mois 2.1 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44548.08 EUR, jour -0.93 %, soit -0.3 sigmas (1 jour sur 1), mois -17.98 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44430.6 EUR, jour -1.19 %, soit -0.4 sigmas (1 jour sur 2), mois -18.2 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -50,8 +50,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498875996.564, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498810, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300293, PER None, volume x2.84 la normale
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400024, PER 47.6, volume x1.37 la normale
+- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795674.8662, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974304, PER None, volume x0.63 la normale
@@ -297,14 +297,14 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404541762.375, PER None, volume x0.45 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404541762.375, PER None, volume x0.46 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
 - Seraphim Space Investment Trust PLC Class C (LSE:SSIC, secteur Miscellaneous) jour 5.85 %, mois 22.46 %, prix 79.6 GBX, capi 1275419417.2, PER 2.1, volume x1.01 la normale
 - Eurowag Group plc (LSE:EWG, secteur Commercial Services) jour 0.33 %, mois 21.4 %, prix 121.4 GBX, capi 845103817, PER None, volume x0.17 la normale
 - Vodafone Group Public Limited Company (LSE:VOD, secteur Communications) jour -0.08 %, mois 20.61 %, prix 126.4 GBX, capi 29287730305, PER None, volume x0.38 la normale
-- NCC Group plc (LSE:NCC, secteur Technology Services) jour 1.98 %, mois 20.13 %, prix 185 GBX, capi 275901917, PER 3.0, volume x0.64 la normale
+- NCC Group plc (LSE:NCC, secteur Technology Services) jour 1.98 %, mois 20.13 %, prix 185 GBX, capi 275901917, PER None, volume x0.64 la normale
 - Seraphim Space Investment Trust Plc (LSE:SSIT, secteur Miscellaneous) jour -0.96 %, mois 19.65 %, prix 207 GBX, capi 3316731399, PER 5.4, volume x0.49 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
@@ -332,6 +332,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Geely: Encouraging Developments For Chinese And European Businesses (GELYF) - Seeking Alpha
+- [Chine et Asie] LYTE After The GoPro Absurdity: 2 Reasons To Follow It And 1 Fear (LYTE) - Seeking Alpha
+- [Intelligence artificielle] AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause - IEEE Spectrum
+- [Intelligence artificielle] Broadcom's AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027? - The Motley Fool
+- [Intelligence artificielle] Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - Yahoo Finance
+- [Intelligence artificielle] 10 Stocks To Watch In 2027, According To Fund Managers - Forbes Middle East
+- [Résultats d'entreprises] Will AI Server Demand Change Dell Stock Narrative: FY2027 Lift - JournalArta
 - [Chine et Asie] Chinese stocks head for worst year since 2022, CNBC reports - Digg
 - [Intelligence artificielle] AI Chip Bill Becomes Law Without Trump’s Signature - FourWeekMBA
 - [Petites valeurs en croissance] ERock (NYSE:EROC) - Stock Analysis - Simply Wall St
@@ -439,11 +446,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] SoFi Lost 54% in 2026 While Revenue Grew 44%. Its January Report Has to Break That Link - TIKR.com
 - [Chine et Asie] TradFi News | Micron Tops 2026 Asset Rankings With 138% Gain; Bitcoin Trails S&P 500 by 50 Points, Strategy Finishes Last - TradingView
 - [Anthropic] Anthropic Fell 6% in 2026’s Final Session, Closing Below Where Jim Cramer’s Trust Bought In. Can ANT Stock Hit $175 in 2027? - The Globe and Mail
-- [Chine et Asie] China Mobile Awards 11,000-Accelerator-Card Order to T-Head as Competition for Chinese Carrier AI Chip Orders Heats Up - BigGo Finance
-- [Chine et Asie] 10 Rising Chinese AI Companies to Watch in 2027: DeepSeek, Moonshot, Unitree Robots and the Chip Challengers - International Business Times Australia
-- [Crypto] XRP price at Jan 1, 2027 at 11pm EST Crypto Prediction Market - Robinhood
-- [Rachats et fusions] Pentagon Awards SpaceX 2.84 Billion Dollar AI Deal Without Bidding - Demokratis.co.id
-- [Défense, énergie, matières premières] Why Did AAPL, COST, JNJ Stocks Hit 52-Week Highs Today? - Stocktwits
-- [Crypto] XRP Price Declines To $0.7282 As Crypto Market Trades In Red - MarketForces Africa
-- [Introductions en bourse] Ola Electric Mobility Share Falls 28% in 2026; Stock Trades Below IPO Price Ahead of January F&O Debut - Kotak Neo
-- [Introductions en bourse] BSE retains global IPO ex
+- [Chine et Asie] China Mobile Awards 11,000-Accelerator-Card Order to T-Head as Competition for Chine

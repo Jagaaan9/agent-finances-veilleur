@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T07:30:35.802896+00:00",
+ "mis_a_jour": "2027-01-02T07:40:35.197808+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -25,7 +25,7 @@
    "prix": 131.85,
    "devise": "EUR",
    "jour_pct": -0.54,
-   "mois_pct": 2.27,
+   "mois_pct": 1.57,
    "volume": 91704,
    "volume_relatif": 0.67,
    "capitalisation": null,
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44548.08,
+   "prix": 44430.6,
    "devise": "EUR",
-   "jour_pct": -0.93,
-   "mois_pct": -17.98,
-   "volume": 59.54348608,
+   "jour_pct": -1.19,
+   "mois_pct": -18.2,
+   "volume": 59.86794203,
    "volume_relatif": 0.36,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.31,
-   "rarete_1_jour_sur": 1
+   "sigma": -0.39,
+   "rarete_1_jour_sur": 2
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795674.8662,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3351,7 +3351,7 @@
     "volume": 1272206,
     "volume_relatif": 0.64,
     "capitalisation": 275901917,
-    "per": 3.0,
+    "per": null,
     "bourse": "LSE",
     "secteur": "Technology Services"
    },
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Geely: Encouraging Developments For Chinese And European Businesses (GELYF) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMm1CUEdLYnhiU0w3bXpPY2lQdmJrVkxNVDVrWlJLZGhwNFJmN3VxdldQMTBWUjBPU1JvZFV6VF9fYnE0bU12WU0tMGw1cWw3M0xrN3JyYzB0WFBJMHlPd3Y4Tm5tZ2EteFhPdmRyYmZOUEVCdnFCbjU4THBHNV9XYmZCRTBnWkpBa3ladEktX01oQkM5N2FfTFhlQklsWjNXOEFuQ3BfNXVyVlpqOVB2Mlk0aUxIS0QtR2o0Y254d05KT2JSbV9vU2NVMA?oc=5",
+   "date": "Sat, 02 Jan 2027 07:32:43 GMT",
+   "vu_le": "2027-01-02T07:40:35.197808+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "LYTE After The GoPro Absurdity: 2 Reasons To Follow It And 1 Fear (LYTE) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZGRETWhoRk5TSkdXQjdUYlNMMEc2cWhJOWdFTG1DSk5nbFZFekZjM2JRWjFsLW96T0xtRUJXNGhJWkczMFpydXBqNXJlUWhuLXZoMHVCTXRyXzJkbDFzM1R4bU1XTmJuMnJ2UmxTU0ltQ1VNM3F0N2N4dUM3eHM3YV9lVU5BbnBsZkhDMGY2a3VCM2d5eV9HWGp5QUpKSkd4SG9PenB4UG8?oc=5",
+   "date": "Sat, 02 Jan 2027 07:12:02 GMT",
+   "vu_le": "2027-01-02T07:40:35.197808+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause - IEEE Spectrum",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zdG1ja1lkNE9weWN1aFNjR01fODZfa2RNZ3M2LWhJR0JuQi10WGlJc1JlRlpzRFM2bzgxaU54MFBEdFQzX0pxUTB6bkVnTE5JZTNDa0lPV0hqRHNqRnFvSnUyUmUtZ1BKbzEyMFItaU9DeDZmMzZnaTh3MA?oc=5",
+   "date": "Sat, 02 Jan 2027 02:05:40 GMT",
+   "vu_le": "2027-01-02T07:40:35.197808+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom's AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWJPdVU2OFNQeGdvYzlLSkw5NUEwY3Y1a3NLM2pkOTZZSTNCTlJHNVpkd1FkNnlIQVNNQXZXRW81bEVXRkpwVlpKeGhUeGU2RzZ1aE8tejVEdGRHVm1RaFNzMzVTZzVEOTZFZGxwYU43VnBsUm5FZnhlejZkbVk0Tk13NGdBUTdrX3JST3Fubklwd2hzanlVUUFwWlNfbzY4MzU0X18zd3h5YXdrOGVuUENjMXliTENYRFBNblRrX2R5Zw?oc=5",
+   "date": "Sat, 02 Jan 2027 07:15:02 GMT",
+   "vu_le": "2027-01-02T07:40:35.197808+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWh3YWkwWC15akhmQ2NOYjBGRHN1STF2QTFtTElNNzFGeURfTm9hVC1ydzBJTlcwTWI0cUFNLWFmV2prR1liSE9kaWhEaER1TG43X3lnaVRvajU2ZHZHS0hGZVRvcHdNc01kSnZCazhsN0JZd2JWUjAwSExzRUZlLUxOejM1djJCZDVDTTRGUTFZd0VnUjZv?oc=5",
+   "date": "Fri, 01 Jan 2027 19:20:03 GMT",
+   "vu_le": "2027-01-02T07:40:35.197808+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "10 Stocks To Watch In 2027, According To Fund Managers - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRk0zV1RwNnlpQ0RIR2NxdFk2MGN1blhhZFFjUmhhRXF5eDNYQkNRRXJrZWRrbThjdUJyWjJEdHJGQjZ2Y0R4Mmp5MVZXdjZ3QjRyaUFZZ1o3SFVZakV5RnFuUmJablpqbUNXbmVkcHZDNFVUMXhQUkplaFExUE5UaHhHZDQzT1JoMjNUUVNJcHQyOHJ3WGxmM0ppNA?oc=5",
+   "date": "Sat, 02 Jan 2027 07:02:45 GMT",
+   "vu_le": "2027-01-02T07:40:35.197808+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Will AI Server Demand Change Dell Stock Narrative: FY2027 Lift - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWnFPMENuMGFsSEh2bXpncXlkamo2ek1OT21OUHYzOTFjNW94U1MyRFZTbEEzMFB0N05vSU1fVEZERHFzS25FLVpaQmRXSXZHVlV3Z1NlLUFWemxPT1lKRVE3XzlacVplRUU2VXN5Z1JveTVvNFI2cVo1eFl2TkZjbTNBbllDc21GTVZtdlgyY1M4UWlicTAwdkpPVkdibnk0WUpkTzFVX3VxaTFLaTNBOTln?oc=5",
+   "date": "Sat, 02 Jan 2027 07:34:14 GMT",
+   "vu_le": "2027-01-02T07:40:35.197808+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Chinese stocks head for worst year since 2022, CNBC reports - Digg",
@@ -6408,55 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMFVnTE9xbVBFUFlvdllMeVIyMjlub0dJQjFjZEs0dXdINmlfQ0IyWXNfaGxiTDNLUU1SbkR3Z1oxbVVjcHU5Wkd1bTFNbE9PWGhkZXFkRlBZNVhRU2JHOUZQMnNiTEI0a25CZTh2Qjdlc0lKVUJ1eld5V24zald6cjZkQmgyQXJDdGNZNkVIa25YeE96WWFMMXZ2VGd2TWR5NE1JUlBsUFYzVFlENGVrRFJUa0Iwd1FHaWZhSU9rTUJuV0VWekhzRWx0SVRYSmlPZ3RLWHVpS3FHbUx2bkNrRDZwcXozei0tb0N5THV4UHQ?oc=5",
    "date": "Fri, 01 Jan 2027 09:51:07 GMT",
    "vu_le": "2027-01-01T16:50:35.360400+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "99 000 $ en 2027 ? CryptoQuant a fait les calculs — et l'alerte n'est pas celle qu’on croit - Cointribune",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRmJraEljTVByTVo0WHdTNUVQNk1pVUozTFlvUm5jc2ZMajlPNnpSZWhIQU5ia0Y3Rm1HX0xPQUpFUHRURkFpdjcxY0h5SDRmQ3FZNGVROTJOLXNhSjljSmV4cVAyUGZWTzNPYjRNb0tPSEJCMWxRU3luaTVXdzd0V1VFQzRpcWlhTzJNakN3bFhCR3NqR3ZWcUZNajRqYV9qdDVQQUxoZjlRN0VQSEJ2R1NoNDVMUks2RFhNbHFR?oc=5",
-   "date": "Fri, 01 Jan 2027 15:02:39 GMT",
-   "vu_le": "2027-01-01T16:40:35.733038+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Roundup: China EV deliveries in December 2026 - CnEVPost",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yVm1fRXBnVVR0ckVILXdmUHNMVDFiVkVyN2hqMWtsUHR1Nl9RNEx6b3ZFWW10dEVPTFViaThOMjR5VHYyNFA4Vl95S2dnNlVuVG9sSFgzZlVqanp0WF9NSTV5ZjdNWTNMMHRvTzhybEhqcUwzTHk0Rg?oc=5",
-   "date": "Fri, 01 Jan 2027 07:16:00 GMT",
-   "vu_le": "2027-01-01T16:40:35.733038+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong’s 30 years of achievements since handover a source of pride, says Hong Kong and Macau Affairs Office - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORkdPbGVucDFJcG5sSE0tNWlHZ3I2NkQwai1nMG5kZW12WkY5TDB4NVFmTFFKM3NWRW5qMzVHMHpaTmVzc2NsaXZ4NjJ0cVFvSVJ5LTBRZU5KTk5CcUpsSk94dEhrR25qZW9vOW9KU015em5OMnRXWkRNOWtsUkVJZDM3VjRPaU5DdEJFVGpKWGdJWFF0X3NDRVdBYl8xRE9r?oc=5",
-   "date": "Fri, 01 Jan 2027 02:55:47 GMT",
-   "vu_le": "2027-01-01T16:40:35.733038+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "MD Global Partners - Boutique investment banking - yespress.io",
-   "lien": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBVSk9LV1R2SVkwaHQybFFtaHRRTTFBNUJGN2I5d3dZaVRENFBNVUk2TmpuNTN6MUJBZU5KbEhhd3R1bDA?oc=5",
-   "date": "Fri, 01 Jan 2027 04:53:17 GMT",
-   "vu_le": "2027-01-01T16:40:35.733038+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Sensex and Nifty record first annual losses in 11 years - Goa Chronicle",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZVE5aHNsVXVWRGE2bHBDdDJBcmRyNzlCWDRPWGctSjIxb2JVN25LZEJ3S1gwVmNzY1NqQXNwZmZjMkRhenNaaFNSZlY0bVBiektsSkszTG00NDBza1FHRi1OYl85QTM1ZWg0Q1lERVdld0dnakZkSGk0aGZid3hmdWxQdVZLWnNV?oc=5",
-   "date": "Fri, 01 Jan 2027 16:31:19 GMT",
-   "vu_le": "2027-01-01T16:40:35.733038+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Believe IRHYTHM HLDGS (IRTC) Could Rally 25.25%: Here's is How to Trade - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVno4emdnNExoZDEtM3BoOU5TY1liVU95YlEwWDg1LWJXdGJyT2xxTl9oRVVZVWp0ckdzYXlKM2JkOGxyZm94bkV1N0RKaXpZZ1phc3VRNUtXTjFHZ2lxRUhGQ0pVaXNTTmlKVUN0d2dHNHlXOUZRODFvSmdaZndRNS1ONi10TnMzOVNCWmxZZnVZMVZfWHZYSWdKWFczQVphclZpNGFZWEJXTG5rY0VLNHh3?oc=5",
-   "date": "Fri, 01 Jan 2027 13:55:00 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Why Americans Missed Out on The European Stock Market Rally in 2026 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaGxPQ2JyWWEyNGNicGN4ZS01MG9XTFpxMDhFQjVUYTd5RDF6TFN6TG5uMkJQLXVlTHJNdjVFNDlNZmhXTVF4N3UxRUhRZkFEYjRPaGhQc3ZnUW5VYzVtSUF0WGhiZ0NZdlI3TmxZSU14X0x4U2ZpNFM4Z01PN2lyeFMzQ19YNElDWGFLVXNWUzBwQW1yOWNqQkdxZlAycmswTUJVUGNmYw?oc=5",
-   "date": "Fri, 01 Jan 2027 16:03:26 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
   }
  ],
  "erreurs": [],
