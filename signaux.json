@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T05:40:34.605408+00:00",
+ "mis_a_jour": "2027-01-02T05:50:35.477356+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44407.81,
+   "prix": 44383.22,
    "devise": "EUR",
-   "jour_pct": -1.24,
-   "mois_pct": -18.24,
-   "volume": 51.88009883,
+   "jour_pct": -1.3,
+   "mois_pct": -18.28,
+   "volume": 52.35153097,
    "volume_relatif": 0.32,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.41,
+   "sigma": -0.43,
    "rarete_1_jour_sur": 2
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3657,6 +3657,34 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Bitcoin : il a perdu près de 44 % en un an, les raisons de la chute des cryptos - Stéphane Larue News",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOEJMNFNfVGc0T2RCbHVCZDV4WHdwcHozVmNpSU1zWWJJZm9jajA4a2NEX1dkalFPbi16V0sydDd3WlBwWjZRMGlpeFJJZ1RoejBBVVFfNExaZ3dHeUVpc2VIdXRuSGZacXp2WmQ2VVdQNU45ZE9Xc0ZFX0hKSmZDeGhIam9uZEhOaFdGMWxqZVNBb3NLQmloeTF6RUVDU0xiWTVV?oc=5",
+   "date": "Sat, 02 Jan 2027 05:43:31 GMT",
+   "vu_le": "2027-01-02T05:50:35.477356+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US restricts China’s access to AI chips following Nvidia scandal - Internazionale",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb0pZWTZFY3dkbG9WU1M0eEVIZjA2bWI1R0w4OFlFeHFwNTJ3Q3g0LWNYdFRHYVlxcTlQaVpSZ1EzYmtyWm4tU0dqTU9BQjMyWjZXb2pSUEc4UmJteVZxVWN3SFNaR1lfUEpYQWpKek10Yy0taS1Td1JhY0ZyYmVSX1dKbUZmNDRiaWNEU1hHbWtUQzBTTnoyM2ZFaXFoTjNKVE9wcTI0SURLajZmUDljeFoxTG1LdHBTQjk2Yi1FWXhRNzYzT3J4S3RMeUo1QkJo?oc=5",
+   "date": "Sat, 02 Jan 2027 05:32:34 GMT",
+   "vu_le": "2027-01-02T05:50:35.477356+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Foreign Investors Buy Indian Stocks Again, but $90 Oil Holds Back Nifty, Sensex - Industry Odisha",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbDdDc056VUUwcy1uRUFPZnRsT19wbkhrYkVfMjVmR2lIOWlTckRsNE93UHB1cTNEdWc3TDN5NDJ6R3ptdmxuLUxKMUJKN1RRZWxlUklVbEJMcEQtRzBubWlIVkdqSS12bVg2YThFX3VFc2pkMUxjQnd0dFdnUkpCN2tzTXUzbHI0MnhFNUQtTVNQWExORmF4dGphRC1LZXp1ZW9NdkZTaDU1Q3RxYWJYOGtOZTAxNEE?oc=5",
+   "date": "Sat, 02 Jan 2027 00:00:05 GMT",
+   "vu_le": "2027-01-02T05:50:35.477356+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "RTX: Positioned To Profit From Defense Spending Boom (RTX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTU2bnE4WWNUSVZ1bUs5MVNIeGh4TGd3eGZJNDFpUnAxRFBIQ3ZmWHplWU4yUEI3NENxc0ZaZ1g2VkVINHJxdjV6MVJrdG8takRhX2hiVHZMUk9JeEJWYTRaOFB1R0QwNmc2czBoVlUwRHhsbTRVSTFmNjdkYlh3NjE3T1p2UXNWeFdrMHhlS3A5ZnFGdGpZ?oc=5",
+   "date": "Sat, 02 Jan 2027 05:40:34 GMT",
+   "vu_le": "2027-01-02T05:50:35.477356+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
    "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPaG1wZHFoUW9DOFBhOXdtdU1iY3ltODBBVEVucHdHa0JkT1dGLVdfMWFtUldSNjN4Ri1MQ2JXOUZYOHExUDdsOGdoMFlUeFJfU2F6QkYwaFdrM253amVJaVNxM0oyY3dPTUEtNGVqY1VZSkZzcS02MjZjTEJGMHFmeUJycmUwLXdWS3VUT2xMRnpBVi13VXVWV09rck5fMlJKcDF5eU1YTVNfbmVZUUtXVnhjeVFtWjgxbVpyaGxITl95S0VhWjRnS3RwR0Q2X0dodnNlOEc1OVBoN1pjN0tDeENTVlk4QmV3YkgwaWNuMnFMTHJSOHY1RHpUVzAxVGQ5Ym1hXzZtQXpUSFpoLUZkY2JCMDNGNzNsUnIyTUpPcGVKUms?oc=5",
@@ -6429,34 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWU5b1hsejJrWVBNTkNoSHVnYmRUbVEzSEV1UEFiRkRoSktFTGRsSDJmZXFidzYtTmZHV3dwSHNlbzJWX2FsWlhIN21ETlVVOXViQTRMeGJ1UTk3ajRnaUFUaGs5S2hrRzVzR0FFbFNuSy1vcjVNQUpIT1BLa2UweHNtaFNHdnRPOFRWYmZTbHQwQQ?oc=5",
    "date": "Thu, 31 Dec 2026 21:30:15 GMT",
    "vu_le": "2027-01-01T15:50:35.665093+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Opinion: Bitcoin Won’t “Ever Hit an All-Time High Again,” per Jason Calacanis. Strategy Holders Have the Most at Stake - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0plRmFpZzlPLTlFUDlaQmVJa003VnZlZkg1U0QxVElrZzdiYW52algyQnRFNG5rMS1oOGdPTEhoampmV2IzVkpxczBxZVFMMFRuMWYwaDhKOVI3LUxOUUd6M1o2bzBZTkc3TGJKM1BDTWQ1bUZaSHZUTnhJZ2ZpZV85T05lS1RPQ1c0R0VGaGQtWXRuZ0E?oc=5",
-   "date": "Fri, 01 Jan 2027 14:21:17 GMT",
-   "vu_le": "2027-01-01T15:50:35.665093+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le rendement des bons du Trésor à 10 ans atteint 5,17 %, un plus haut depuis 2001, alors que les craintes d'une guerre avec l'Iran ébranlent Wall Street - CEO Economy",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS210RjYxR042M211TFIwZm9OaHhEcHlpYmZ2MFl4VTBvQUw0S3I0RXlkZ1lHWGNJS2tyZEV3eXE5QWlQLXZxQWJ3eWRKR2pJa2xxUlZ0TmlvTmdYTFZIZlY2dUJyQXdVRDVKYnNiTEVaaUtvT0FpZnpjOGNLRkJ6aUlBSUJKSmxFWUVXSHRBR3BEXzc4cTNiWXJqdWVYcFh3TmcxSnVR?oc=5",
-   "date": "Thu, 31 Dec 2026 20:25:34 GMT",
-   "vu_le": "2027-01-01T15:40:35.256987+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic bloque une cyberattaque similaire à celle visant Google - Linformatique.org",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWDFsZnRqUVNXMnlCN0Y5V1J1S0VKcXdmMW5SN2QzSjRiaXhxZVpPUHhodUVJTVdkajlBUFJMa0hrbDIyaTdqU3RnSlVIdlBBTm1PM0JZVDhLLWZHVThsTjVWMngzSXEwX2RsVXhpZlVVT3BQdGYxWTkyWV85WHBRM3Zidm9YWXVHM0U0bDJIT3NyTkw2WElZUg?oc=5",
-   "date": "Fri, 01 Jan 2027 06:06:00 GMT",
-   "vu_le": "2027-01-01T15:40:35.256987+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux de change du dollar américain le 1er janvier 2027 : le prix du dollar américain dans les banques augmente avant les fêtes du Têt. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU1R0TXp5dlgxX2x6SFc2WjNWbDJmRzRoVUZ0WkRkSG5nNkJtdFdfMVF3Z1dLZ3A4Q3o4SjlXVm1UcVI2RlU3X0syZmlZdncwWHJOVnBNVUNRU1BWdnhiRENudzJYOUQ2WXlzeGctZE5pV04tUXpVZ2hwY1hpZVVvb1pVeTA3X3R2QTFVYlc1VWlnYXhUZ05iQTQ1aUJBSzBFYVE?oc=5",
-   "date": "Fri, 01 Jan 2027 03:07:12 GMT",
-   "vu_le": "2027-01-01T15:40:35.256987+00:00"
   }
  ],
  "erreurs": [],
