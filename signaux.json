@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T11:30:35.273625+00:00",
+ "mis_a_jour": "2027-01-02T11:40:34.909631+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44797.07,
+   "prix": 44727.96,
    "devise": "EUR",
-   "jour_pct": -0.37,
-   "mois_pct": -17.52,
-   "volume": 90.08091546,
+   "jour_pct": -0.53,
+   "mois_pct": -17.65,
+   "volume": 90.65741902,
    "volume_relatif": 0.55,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.13,
+   "sigma": -0.18,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341622.41604996,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic to audit data practices, vendor ties after privacy incidents - Business Recorder",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83WkJwUEQ4RGxPMTlveTNLX3d3VFBoZ1VSNHJ5VzFfal9PaGJxWGtXYzFxSUQxSEFPY2UySzB3UVg3cEIzdVRfcHRtVXpOeWxGazJ2cC1R0gFWQVVfeXFMTzdaQnBQRDhEbE8xOW95M0tfd3dUUGhnVVI0cnlXMV9qX09oYnFYa1djMXFJRDFIQU9jZTJLMHdRWDdwQjN1VF9wdG1Vek55bEZrMnZwLVE?oc=5",
+   "date": "Fri, 01 Jan 2027 14:15:51 GMT",
+   "vu_le": "2027-01-02T11:40:34.909631+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uYlMtclJJQjJfa19vbGVCdEZVYzk4akZZbjM0Snpocy1LUnRxWWJPUWdhRG45a0o2YnBuZWxTcHdJazQ2c0owMjFteVI5T0xENWc?oc=5",
+   "date": "Sat, 02 Jan 2027 06:04:59 GMT",
+   "vu_le": "2027-01-02T11:40:34.909631+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI chip boom drives South Korea exports to 53-year high - electronics.economictimes.indiatimes.com",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUGpWT0xfZGRic2NHTDZnR2xpVFVIY1Zpa0dUSUFSRXNOUWRQMnM2QW13UlE4bWZRcHBzNHE4and5cW1rWkp6R2NMYTNBcHdXZmVhZUF1ODJhUllNRXVqRkF5c0JSejczeWFJbmExMEQwTDFnNjFid2txMXlPU2RMSjlDUnd2SU44SlBnbjliTXY0eFJtSjg4UlEzRFhZVzVRaXRNZ3Jod1VBNDZURnFwNHAzcGVlSEFrczBZOEJja2ZabzB0R09rT1BCaDA4VHPSAdQBQVVfeXFMTTR1dkU5WXhzTUhBcE9GRkNWLTBGZE1YLVBmRnNxTUpXQW9wT1BYNVhRTUxwWnpaRURTUHNDY0V0SVRIYlJVX0ZMZTg3Uk9wQ08zLXpOaWJGanNscW84ZllPSFM2QWVjZzBUOHNaQjhhdVFQZHcwdnpwSlVmU2pDMHA4UlFBS3dHZ0prbldiXzQ2aTRUOWRqX0lHLTFfX3JqWDNDdmROZ3VaUlRYa1hOU1R5V3JIRmJqSGFLdDJiRDdVNWp2RzdrLWtzaTNyTGxyZndvdUM?oc=5",
+   "date": "Fri, 01 Jan 2027 21:06:33 GMT",
+   "vu_le": "2027-01-02T11:40:34.909631+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share By Reuters - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVnFlT28xdEhXVVNUNGNwTWRVOHQ3Z0t0MUFYckFxTG9iWDJraXEtSW5VQkU5Zk9nbXZ0bVg3dmRhR0tmMlJFcjQtcW52bzlCdWNweF9ncklkR3MzaDlpMU9KTUk5bF84SVRUMTlETXprYWtKOTJPdHBFVVVnMzMyNmdUdmo0WlRIbUNsY2xRQi02WUlGa2Z1bm5XSUZEWThRUW5YczJuSFpJdEFSSVk3ZU1YTG8zQjhxVnhyeW1FWm5jeHRBbjU2Y2FoeGVoeVk?oc=5",
+   "date": "Sat, 02 Jan 2027 07:21:05 GMT",
+   "vu_le": "2027-01-02T11:40:34.909631+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "PitchBook: US Startups Raised $618.5B in 2026, 80% to AI - AI Weekly",
@@ -6428,34 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObEVpM2xuNVhabm4xbkhBa2ZuUFlBMHQyRkF0S0FHVUhKTV96ajZGam50NWx5RTNMZGRKbGNqWHp4QklldDVzMWc3aXA3Nkg3VG9YYWR6UHB1aVktcjk4aWpyTnBGRTQ2VEpxTFZOcEVQaUdzUG9QeXVVa3RoLXRFazJfS1JCZGtSd3Jlb1ZiZ0hyTmFMeXptMkZ2d3RObmRKZ2h4dDZSR1pwZHlwNVczdFNFUG9ZZ3ByRjBrTV9CMDlGRXBkYnZSekRQZS1YSUxxSUM5SHNTZndrNHdGNTdfc192VUNZdTFvQzEtQjRlZjdsQkM3VDZnT1h0NlpQSm01T1dwTkcwQdIBjAJBVV95cUxNdFFQWS11Nl9EY2tuRmtxNlFpN3F3czZScURhZHNrUWsyOFFGZEdsMi1KUVNRd2o1ZjhyRHRKRWZLTTZ6Q0s3czhRU2VCTkc3a2xFc2IyLWlhd1hVOHZlUWtVaVFQM21BeGxUSzBsRzlYb2c4X1hRRE42NUZINXNmSnJmd2NrOHdjY2NHMDVsWnJxUEJqY0RGUmFRd2tmWUpGNTBFQVZrOUtQZ1FKbEx3RkprUXNiZUx2VUFWckFTYjBLV3J1RVBBcTdqc2swVThfVnk3VzA2VnJWT3hFV2ZBS0pDMDZwY0g0Q19GeFdLVjhjQU9adFU3Y0J2U0ZKczJNaS1MRGc4ZFhLNE1f?oc=5",
    "date": "Fri, 01 Jan 2027 06:06:11 GMT",
    "vu_le": "2027-01-01T20:00:38.510871+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic to audit data practices, vendor ties after privacy incidents - CP24",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTF92amp2MGhhZ25PRld6aDFhbHdTM2J3MHF6aFU3Y1Y2VlVlVklyTDdkS25lem1JT0Z3SmRyX0U4X1ZuRW14Qk5XYWhyQmFQZXRaUlEzT3JSRXRRTlBFRE9ESzNnR2NtS01HYlo1M1FwWGUxdXhOZnFWay0tanhkTEgyblNIbmtHeHk0alo4dldKazBueGlrMHh5eDBZb3BoMGFFdkdsTmctTEhrOThCWExLZw?oc=5",
-   "date": "Fri, 01 Jan 2027 14:58:39 GMT",
-   "vu_le": "2027-01-01T19:50:37.623577+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZnBMUjgtbmt5enJsZ2xnY1pTQmdjOVJvVHFJSUdTVEJ2Q3FLQ2dJXzNQbGhLWWVwQmV5NHpCX1hHNUtabEZXWmc4cXhWdUF0WE5lQTVScGJyZGJUbnQtTUE5N1A2V3hvQVNnQmpiZmM4MTZKc1RUZVFXQ0VUWGFjRWFKWmpZMklFQjlfZF83Tm1ndU8ya3Ztazd1Yw?oc=5",
-   "date": "Fri, 01 Jan 2027 19:20:00 GMT",
-   "vu_le": "2027-01-01T19:50:37.623577+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNy15eTVwdks5RDVpTGVGTF9ObVNyWTdxUkpEbFBCUGNWU0pHVUNqYXZIYThQSFM4YUZEOEdyNGthaTIwR0owX0xnd1pKY3FVQ3gtSXR4UHRBYmpJRXhLNkdwbFBYdnNvSDZmSElLTTRlQ0ptampVVFJfTUwzNWJIdDY3RjBtTnJxM1I2OEVwbDA4T0hDVWU5Q0VDTnRPOUhJQXlBY2xId1FPdENBanRsZ3NFNVlXd1RuRU1NQXpLa3JrcW9tX0hyZlpCWVRpU0VySmJjbGpIMW96bEEtcUZMU01n?oc=5",
-   "date": "Fri, 01 Jan 2027 13:37:00 GMT",
-   "vu_le": "2027-01-01T19:50:37.623577+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Jan 1, 2027 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3dqdWVabVNaaGt1Q1FHOEhEay1acWh3NUUtQVNlSERUa1pmeGlYbHNELVRhZXpXaHBKOWpVb2lUSUhrMEg1OXJPbUVLZEJjTHk3YnZQRUlYNGMyQ1N3enNKaUFaRkdtWDRkWjhTcHF3dXNGbVFFMXliUEUxTl8wdGctMTJVWkY2VmxTeW0xLWZ1a1l1MFI3WFVfZ3dIdC1DWjZHeXRucVB0Mkl2?oc=5",
-   "date": "Fri, 01 Jan 2027 19:05:38 GMT",
-   "vu_le": "2027-01-01T19:50:37.623577+00:00"
   }
  ],
  "erreurs": [],
