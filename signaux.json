@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T16:00:35.394028+00:00",
+ "mis_a_jour": "2027-01-02T16:10:36.652139+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44547.32,
+   "prix": 44618.88,
    "devise": "EUR",
-   "jour_pct": -0.93,
-   "mois_pct": -17.98,
-   "volume": 153.43016398,
-   "volume_relatif": 0.93,
+   "jour_pct": -0.77,
+   "mois_pct": -17.85,
+   "volume": 153.96752419,
+   "volume_relatif": 0.94,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.32,
+   "sigma": -0.27,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOX3RZQks2ME5ZSXBoallqYXdjeUdnVjBkWVF2OS1NeWc3ZUN1dVNfRkRYNDMxSkpEY2VuQzdkUUpiUktLRC1BdEF4ZzI5cDVmTTMtX1c0MmJDQXdmaldpak9OQzgtY1VtYU9SanlBR0k1TEZaNzFrN0FJQWxVUDI0ak9kYlc0dGF0cklOQkhvX09FbkFQNTBzVVlhX3dxR2FqSVQ5ZENCN1FkbjRHZG95aldJN0Z1ZkI1eU40a0pxLTc3RzlPMHMtOFhyVERYVUR4bDJ6Ul83R0Fsb1o1MlFQY0NKaEdjb08zYTQ5aUxyT3hqLTU3Slk4bWdQSnNUR2JrZTBZT1luVWwzWFA5RXNSN2F2MHJNNkZLejBKVXZEZW5CMEdM?oc=5",
+   "date": "Sat, 02 Jan 2027 13:10:50 GMT",
+   "vu_le": "2027-01-02T16:10:36.652139+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Galaxy Digital Falls 14% as Crypto and AI Data-Center Stocks Slide; Freeport Jumps 10% on Copper Tariff - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV1JQMlc5U0JaS3J3SmlwdDJiUFVmc3BhYnMxXzEzc2pzcmVpbGpLYXBsaUVzV0JNeWxqTjNKcTVqM24yV3p0QVk3NUNBNUk4bXBwLS1DdWw4YzFITlp6OTdBYmItY1ViUXlOTXZmUTUtYUZlLXA4MVFiVGtOcWZESEV2WlJPUQ?oc=5",
+   "date": "Sat, 02 Jan 2027 16:03:20 GMT",
+   "vu_le": "2027-01-02T16:10:36.652139+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Agricultural Markets Look To Rally! - Barchart.com",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRWNQX1lqcXluM3loMXZBOWtObjlkWDVkMGFHdE9SMElIWG05amd0YTBjZUx6NmpLNVM0YldkV1dQN0h5bGowNG5OUjZxZElicTJIaG9YZWhDbEVCb3RkeDdaYmxaZUE2XzBVbTA3amNaYmhNdTN2U0J6R0d6OUNqcUc5cFk?oc=5",
+   "date": "Sat, 02 Jan 2027 04:24:49 GMT",
+   "vu_le": "2027-01-02T16:10:36.652139+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "A world of tea in one cup - China Daily",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zSW5RUmFMSWxtbm92dUxfVXZWWmFSNWhsWnJCLU0tbVd6Zk1aYjhOSm5zZ25LQ3ZuOUdWa0lNMzVfNmFFRUhCZ25WSnlzY2Eyb3lObDVzVG5kUHlRaEk0TjNnWjJzdGR0OUh6U3hXV3M0bXctNHVPS1NfQW9EQQ?oc=5",
+   "date": "Fri, 01 Jan 2027 23:25:54 GMT",
+   "vu_le": "2027-01-02T16:10:36.652139+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Prediction: Broadcom Could Be One of the Biggest AI Winners of the Decade - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaWlJU1BuY2N3R0lsZnpmRGtxbHJrREphdndoYzExWGF5TjBpWWZsanUtS0JIX01lWXBZaEdRSm1VRC1ISktjd0xUTERrVVBnX2plUnQwbFpDd0w3ZS13YUN4aVBDTm1IWlF0S05RNUYtMHUwQlNaVDNfTzJzU1lzWTV2bjl5dzBvVVdKZEgwN2hRV1V3M3lQMnpid0lkZ3pjQmhsRmh4Q0dmcUFpOWtSb2d2UzZGUVE?oc=5",
+   "date": "Sat, 02 Jan 2027 16:03:00 GMT",
+   "vu_le": "2027-01-02T16:10:36.652139+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "ONEOK (OKE) Stock May Be 45% Undervalued As Cash Flow Grows - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaWM2MUxLbkxfaEcyaFlGNEFjUkxKZTJjY0FpMXNBYTEtRjdqbnJTaUVaM1dGWDZORXVLUzFjQjZKWnFtZjZBTFlrSzdGaUo5d0QtU1JpTUMtd0t5a2Ridm13MndNNkxwdXJ5QW1MTnYtWFRYWjJPRTNoY3BtVkhhVU5lMkpGdERHQWU2SGVIa25BNWl4bk1NUDQxYnFwWHgycVBCaXF4ZzdDazE3TmdoS3g4QV96d9IBuwFBVV95cUxOWmJUYXRwdlF2MWJCNG9ILVotVWExZFVRb0IzRE1iQ25WQURQWDAtaEZYQktyb3RuMDY5QkdTd0RCZkdFeHlSWi15bW1MVVpSSTVhU2d4MDdyUjlpMkJPQmJiS1hEdGpONzN4S3drMGxGbENrSjh5UXBiUVhEU2dYNlNkTGRsd3FSNWJVS3I2YXEzU2FKYnlQS2ZnTzJpY1F2dExnSk0zdThIdTFXMUZRLUZWdzlEaVNFTGxJ?oc=5",
+   "date": "Sat, 02 Jan 2027 14:11:51 GMT",
+   "vu_le": "2027-01-02T16:10:36.652139+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "US Defense Secretary Says Iran’s Revolutionary Guard Is ‘Already Dead,’ Negotiations Are Over - bloomingbit",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1QU0yLVFuZnNJNzZjd2xTWEZQaWp6NnJycjlsc0ZXLUNGVWFnT2dZUWZ1X3RiUXNkQ1E0R2JGdTVxd3Frd1hLUDY4c1VIdmduRHBaWQ?oc=5",
+   "date": "Sat, 02 Jan 2027 15:09:03 GMT",
+   "vu_le": "2027-01-02T16:10:36.652139+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "China condemns renewed US-Israel strikes on Iran - chinadailyhk",
@@ -6407,55 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQX3RZX3NfbEFhT2hJTkZabWxQaFpWaUFEN1ZFS2hwQV9HeEJhY1R1WUF5NVg0TVhpQ0o3eFFnc0tZSE83MUNuSXUtRTVzRllYMFlxeElYa3p5bDhacFlZOHFRek9sZ2R6LTVHUkIyWnJuSDRwVXJmWXRzZGd6dE1ENlVQRTNIaGllWl9xazBKVUNmbWRRYjlxR29XdlJJYjU1TVd3ejNrWDNVdmdtWGh5YjFGSnF5NF9pdHRic053R1VQQ3Jsbm5fV0xJaDR2M2hEZ0xVN1JkbHFod1lCWmRfclBpdEZxbjkzZ0lUbGNwMDNYdEY0ZzJPSEk1ZVU?oc=5",
    "date": "Fri, 01 Jan 2027 23:14:00 GMT",
    "vu_le": "2027-01-02T01:20:36.207124+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
-   "date": "Sat, 02 Jan 2027 00:57:00 GMT",
-   "vu_le": "2027-01-02T01:20:36.207124+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction: What Would 500 XRP Be Worth in 5 Years? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPenc1TF9oNVBLbXBwSTFHNFBIc3dnbERpRGUxUUs0dTE4MHdPYmtxcGF4dUFSczVBUEhQZVFyTkhCZXBoUjNXRTBFWnY4TXVvRnRyWkxfb09KMXJTYkFYZjdoRld4em9zckxDX09aSnlVN3BEX2FPVVlYX3pDczU1R1ZhSmVtV0RWMUdEY0xnVGlnRFFZT1QzaXZBWU00aHp4UWVMNDByTDVpMWpJ?oc=5",
-   "date": "Sat, 02 Jan 2027 01:13:00 GMT",
-   "vu_le": "2027-01-02T01:20:36.207124+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qc1NzcHVNOWNnZEFHWm9yOHcwVTZnQTFFRkpwYUJSYlJLT3N3bGtSNzlia3QxeDE3WUhDaFVUaC1fT3p6dWZkYURPRHE4OXZK?oc=5",
-   "date": "Fri, 01 Jan 2027 21:24:58 GMT",
-   "vu_le": "2027-01-02T01:10:35.070519+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Marché : Il y en a trois fois plus qu'à la Bourse de Paris... Quel est le calendrier des jours fériés à Wall Street en 2027? - BFM Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWmZaaUZnWU8tczFWeUNzbXhORlBlRjhIbjRiMFBHdTRVRjJiWkp1QUJOdmR1cnhUcHgxcnZxTXo1ZWE5Z05ESG1WNzB0MjgyNHhEd0dQTlU4RDJMWE14S3NNa216clZJYVh1cXB5bE1sQVlCdFBIX1hHRUs3MDJSc3g0VldXaWtnSV9BSkxaT0NiQ3RtVUppVFo0T3ZIMV9XbWxDT0llbDRPdk1uaUhYcWFIR2NJSWpVU3YwZzFpd2Rjc3hieV9XT2VsWDlVUkpUT3FvSkNQOURHV2xUWWJZbzdMei1jQlBHQW55OWh5cWVKc1FGVVhORE5qNVFTSHNZMktxdWU3YzZ5TWVFcFE?oc=5",
-   "date": "Fri, 01 Jan 2027 13:00:00 GMT",
-   "vu_le": "2027-01-02T01:10:35.070519+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWnVsVmhMcGt3ZnZvTlR2OHJybXh3N0w5aUVubnNmcDFna01PYS1Xd0o0T2VMaXJtZDJDTmQxdm5nc1hJWGI2Ql9uZTNZb0JhZVoxSV82MnBHcVN6c3RnQkxzVFhmMUU0UnFnOWF5WlMxSVRZOEw4Sm9hRjRzeHdCODNB?oc=5",
-   "date": "Fri, 01 Jan 2027 23:33:35 GMT",
-   "vu_le": "2027-01-02T01:10:35.070519+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
-   "date": "Fri, 01 Jan 2027 23:23:52 GMT",
-   "vu_le": "2027-01-02T01:10:35.070519+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cours de l'or aujourd'hui, 2 janvier : en baisse de plus de 2 000 $ par rapport à son sommet, reprise attendue. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnY1X25qdGVtbDl1TWpoUy1aOEwxMnFMY25iVVJuTlczUHFtbHdFa2xpazIyaEJoamh2aHh4YkRqUlp1OFg3N0tMMS16alc5S2hDZERxTzRYWUVad0hySVU5ZTJZeE9GUFhOQzdpbDB6NGdNeGtUMkNoaVBfa1Q4dEhfVDY1R0gyUHZnUnYwYWFoS2s?oc=5",
-   "date": "Sat, 02 Jan 2027 00:50:06 GMT",
-   "vu_le": "2027-01-02T01:10:35.070519+00:00"
   }
  ],
  "erreurs": [],
