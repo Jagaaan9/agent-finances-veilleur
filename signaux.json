@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T06:40:35.867088+00:00",
+ "mis_a_jour": "2027-01-02T06:50:36.271782+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44505.38,
+   "prix": 44520.39,
    "devise": "EUR",
-   "jour_pct": -1.02,
-   "mois_pct": -18.06,
-   "volume": 55.45710202,
+   "jour_pct": -0.99,
+   "mois_pct": -18.03,
+   "volume": 56.46823685,
    "volume_relatif": 0.34,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.34,
+   "sigma": -0.33,
    "rarete_1_jour_sur": 1
   },
   {
@@ -269,7 +269,7 @@
     "mois_pct": 19.21,
     "volume": 735904,
     "volume_relatif": 10.54,
-    "capitalisation": 361040396,
+    "capitalisation": 361040375,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Health Technology"
@@ -339,7 +339,7 @@
     "mois_pct": -1.7,
     "volume": 340726,
     "volume_relatif": 5.56,
-    "capitalisation": 206498808,
+    "capitalisation": 206498810,
     "per": 9.3,
     "bourse": "NASDAQ",
     "secteur": "Retail Trade"
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795674.8662,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -397,7 +397,7 @@
     "mois_pct": 58.47,
     "volume": 1176083,
     "volume_relatif": 0.63,
-    "capitalisation": 545974316,
+    "capitalisation": 545974304,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Non-Energy Minerals"
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -595,7 +581,7 @@
     "mois_pct": -0.53,
     "volume": 534927,
     "volume_relatif": 75.85,
-    "capitalisation": 1005551362.3903999,
+    "capitalisation": 1005551368.6067,
     "per": 66.4,
     "bourse": "OTC",
     "secteur": "Consumer Durables"
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341622.41604996,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -1916,7 +1916,7 @@
     "mois_pct": 4.72,
     "volume": 15847240,
     "volume_relatif": 2.17,
-    "capitalisation": 8352395006.121933,
+    "capitalisation": 8352395006.12193,
     "per": null,
     "bourse": "SSE",
     "secteur": "Technology Services"
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -2684,7 +2684,7 @@
     "mois_pct": 5.49,
     "volume": 132420,
     "volume_relatif": 13.85,
-    "capitalisation": 19989662926,
+    "capitalisation": 23984926985,
     "per": 985.5,
     "bourse": "NSE",
     "secteur": "Utilities"
@@ -2698,7 +2698,7 @@
     "mois_pct": 13.83,
     "volume": 237019,
     "volume_relatif": 3.69,
-    "capitalisation": 959021906,
+    "capitalisation": 1149977616,
     "per": null,
     "bourse": "NSE",
     "secteur": "Non-Energy Minerals"
@@ -2712,7 +2712,7 @@
     "mois_pct": 13.63,
     "volume": 243515,
     "volume_relatif": 26.6,
-    "capitalisation": 959021906,
+    "capitalisation": 1149977616,
     "per": null,
     "bourse": "BSE",
     "secteur": "Non-Energy Minerals"
@@ -2754,7 +2754,7 @@
     "mois_pct": -25.81,
     "volume": 5491149,
     "volume_relatif": 57.93,
-    "capitalisation": 19507553353,
+    "capitalisation": 23241344207,
     "per": 67.5,
     "bourse": "NSE",
     "secteur": "Producer Manufacturing"
@@ -2768,7 +2768,7 @@
     "mois_pct": -27.15,
     "volume": 165667,
     "volume_relatif": 30.56,
-    "capitalisation": 19507553353,
+    "capitalisation": 23241344207,
     "per": 67.4,
     "bourse": "BSE",
     "secteur": "Producer Manufacturing"
@@ -2796,7 +2796,7 @@
     "mois_pct": 34.23,
     "volume": 2480537,
     "volume_relatif": null,
-    "capitalisation": 14614335723,
+    "capitalisation": 16965187427,
     "per": null,
     "bourse": "BSE",
     "secteur": "Distribution Services"
@@ -2840,7 +2840,7 @@
     "mois_pct": -31.32,
     "volume": 3701009,
     "volume_relatif": 2.18,
-    "capitalisation": 31214401688,
+    "capitalisation": 24973839240,
     "per": null,
     "bourse": "NSE",
     "secteur": "Non-Energy Minerals"
@@ -2868,7 +2868,7 @@
     "mois_pct": -34.87,
     "volume": 12634286,
     "volume_relatif": 0.67,
-    "capitalisation": 28795210029,
+    "capitalisation": 23038072827,
     "per": 55.5,
     "bourse": "NSE",
     "secteur": "Distribution Services"
@@ -2882,7 +2882,7 @@
     "mois_pct": -31.2,
     "volume": 220027,
     "volume_relatif": 2.78,
-    "capitalisation": 31214401688,
+    "capitalisation": 24973839240,
     "per": null,
     "bourse": "BSE",
     "secteur": "Non-Energy Minerals"
@@ -2924,24 +2924,24 @@
     "mois_pct": -31.75,
     "volume": 320952,
     "volume_relatif": 12.58,
-    "capitalisation": 1622763422,
+    "capitalisation": 1397514101,
     "per": null,
     "bourse": "NSE",
     "secteur": "Process Industries"
    },
    {
-    "symbole": "BSE:PRATIK",
-    "nom": "Pratik Panels Limited",
-    "prix": 2.85,
+    "symbole": "NSE:TFCILTD",
+    "nom": "Tourism Finance Corporation of India Limited",
+    "prix": 89.91,
     "devise": "INR",
-    "jour_pct": -12.31,
-    "mois_pct": -3.72,
-    "volume": 116887,
-    "volume_relatif": 0.69,
-    "capitalisation": 207670120,
-    "per": 14.7,
-    "bourse": "BSE",
-    "secteur": "Producer Manufacturing"
+    "jour_pct": -10.0,
+    "mois_pct": -48.58,
+    "volume": 2689826,
+    "volume_relatif": 0.21,
+    "capitalisation": 41501281699,
+    "per": 25.4,
+    "bourse": "NSE",
+    "secteur": "Finance"
    }
   ],
   "Inde : volumes anormaux": [
@@ -2968,7 +2968,7 @@
     "mois_pct": -7.03,
     "volume": 62480607,
     "volume_relatif": 352.86,
-    "capitalisation": 14569020578,
+    "capitalisation": 16391593733.000002,
     "per": 66.1,
     "bourse": "NSE",
     "secteur": "Industrial Services"
@@ -3052,7 +3052,7 @@
     "mois_pct": 3.71,
     "volume": 500504,
     "volume_relatif": 57.27,
-    "capitalisation": 2134328571,
+    "capitalisation": 2222737978,
     "per": 67.1,
     "bourse": "BSE",
     "secteur": "Process Industries"
@@ -3080,7 +3080,7 @@
     "mois_pct": -9.0,
     "volume": 322000,
     "volume_relatif": 50.31,
-    "capitalisation": 550099983,
+    "capitalisation": 555000000,
     "per": null,
     "bourse": "BSE",
     "secteur": "Retail Trade"
@@ -3110,7 +3110,7 @@
     "mois_pct": 125.99,
     "volume": 270802,
     "volume_relatif": 0.67,
-    "capitalisation": 271671315,
+    "capitalisation": 271671322,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Retail Trade"
@@ -3124,7 +3124,7 @@
     "mois_pct": 75.03,
     "volume": 797918,
     "volume_relatif": 0.45,
-    "capitalisation": 13482486426,
+    "capitalisation": 13482486328,
     "per": 106.3,
     "bourse": "NYSE",
     "secteur": "Producer Manufacturing"
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3180,7 +3180,7 @@
     "mois_pct": 65.53,
     "volume": 113829,
     "volume_relatif": 0.86,
-    "capitalisation": 300502602,
+    "capitalisation": 300502609,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Consumer Non-Durables"
@@ -3194,7 +3194,7 @@
     "mois_pct": 60.74,
     "volume": 8901789,
     "volume_relatif": 0.79,
-    "capitalisation": 18212819608,
+    "capitalisation": 18212821289,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -3208,7 +3208,7 @@
     "mois_pct": 59.79,
     "volume": 1701730,
     "volume_relatif": 1.0,
-    "capitalisation": 903886512,
+    "capitalisation": 903886414,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Electronic Technology"
@@ -3222,7 +3222,7 @@
     "mois_pct": 59.49,
     "volume": 214498,
     "volume_relatif": 0.84,
-    "capitalisation": 1066128766,
+    "capitalisation": 1066128784,
     "per": 179.7,
     "bourse": "NASDAQ",
     "secteur": "Electronic Technology"
@@ -3252,7 +3252,7 @@
     "mois_pct": 39.63,
     "volume": 376440,
     "volume_relatif": 0.45,
-    "capitalisation": 1527404569551.1987,
+    "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
     "secteur": "Technology Services"
@@ -3394,7 +3394,7 @@
     "mois_pct": -4.75,
     "volume": 20865570,
     "volume_relatif": 0.73,
-    "capitalisation": 3417987319519,
+    "capitalisation": 3417987375000,
     "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -3408,7 +3408,7 @@
     "mois_pct": -1.55,
     "volume": 1249078,
     "volume_relatif": 0.76,
-    "capitalisation": 3417987319519,
+    "capitalisation": 3417987375000,
     "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -3422,7 +3422,7 @@
     "mois_pct": -2.83,
     "volume": 1841502,
     "volume_relatif": 1.06,
-    "capitalisation": 3417987319519,
+    "capitalisation": 3417987375000,
     "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -3450,7 +3450,7 @@
     "mois_pct": 8.82,
     "volume": 1711215,
     "volume_relatif": 0.97,
-    "capitalisation": 1797369784759,
+    "capitalisation": 1797369953125,
     "per": 1.9,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -3464,7 +3464,7 @@
     "mois_pct": -6.05,
     "volume": 5366747,
     "volume_relatif": 0.67,
-    "capitalisation": 810731083319,
+    "capitalisation": 810731062500,
     "per": 12.8,
     "bourse": "NYSE",
     "secteur": "Finance"
@@ -3478,7 +3478,7 @@
     "mois_pct": -3.89,
     "volume": 26775219,
     "volume_relatif": 0.78,
-    "capitalisation": 768879455709,
+    "capitalisation": 768879375000,
     "per": 6.1,
     "bourse": "NASDAQ",
     "secteur": "Electronic Technology"
@@ -3656,6 +3656,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "ZM Stock Rips To Near 4-Year Highs After Anthropic IPO Filing – Retail Expects A Breakout - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWUQteXRMNTBfSlJRWHdaWHFKU25GdWFGNlVLV1NSWER3Q1NlZzNteHAzSkNTTHNCR25PbHBrYTY1eTg0X3BCM1pzVUxhUDdock1aZHliWE1mLVFCNVFPUkp2NTdfcVVGRkZtQVNIYUdiM0dDV1pwaVZaWGpIZWhRMUVxLWlkMWZlWDc3ZGZvOS1KQVJmdUlWZWhxUnlDaU13NUJpQ1FtaFAzU0Z6T015aHVpclN3VnJwNnVaS1hCN2s2X3RSYUNsOGdXQVFhWHExVW9pZHRvUlRpdndKdXRjSXR0R0F0Zw?oc=5",
+   "date": "Fri, 01 Jan 2027 15:04:43 GMT",
+   "vu_le": "2027-01-02T06:50:36.271782+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vcmRTeE9nVWlNRVMtRTlucjdHZnVSZF9jbGllNUE4NlllQVJhaW53VW8wZURSWjJ1VU00WFJPc1phdEphdEpuQksxaVZGTlZOeVZr?oc=5",
+   "date": "Sat, 02 Jan 2027 05:53:13 GMT",
+   "vu_le": "2027-01-02T06:50:36.271782+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Bourses mondiales : 2027 commence par un avertissement - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0tsVW9URzBtcGxuVHFiT3Z3a2hmcUl4blRPSEtmLUVycGpLTzdhUHVTc1FkU1ZVbjVrcjZjMzhOYXhiMVZ1M1hkR09QMGtwb0dlMDdWRG9sTlQ1a3FZTm9hSVhHcWVhalZWNlVFVm9ld0ltNVdRQUNxOGIwMU5ZZm9HYzMzbGtJclVfal9OUUQ2Z2VZeHpOZg?oc=5",
+   "date": "Sat, 02 Jan 2027 06:44:00 GMT",
+   "vu_le": "2027-01-02T06:50:36.271782+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "How US Bond Yields Affect the Indian Stock Market: A Simple Guide - Upstox",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFhMSENCNHlMWjc3SnFnRTFnM01HOXBrOFJSUGEyTGJNUll4SkNObTBuT0U0a1FxM3pUT3g4alNqdTBQeVdiY3ZST2ZrWmdpN0F1OGViX0YtYWMxX3VhMDNoNnJrbXNyaDFYN0hvajZxMG5LQ3ByZFlEbXpXbVh6WjJuSHVBc05rX0gyU09DT05relR1VmNWd3ZXRWQ0bjZzcjJ0S3pGZVRuNEZ1U0x3WFZIcUpfZnhmX0JFVktzWVM?oc=5",
+   "date": "Sat, 02 Jan 2027 06:26:29 GMT",
+   "vu_le": "2027-01-02T06:50:36.271782+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "KTOS 261231 31.00P (KTOS261231P31000) Stock Options Chain | Quotes & News - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIM0JjQkE5SmNnZjFUanVGWGZSaXpnOEplTzFTUTZkdnVxN09DX2h1d0Y0Wm90OUhlTEZFVGZqdHdGZ2Nva3d4TjJtYjZMX2UyQXRpOUFVTzRZYmZvTHh3?oc=5",
+   "date": "Fri, 01 Jan 2027 10:33:06 GMT",
+   "vu_le": "2027-01-02T06:50:36.271782+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Stocks are a cushion, not a spending spree, Fed economist finds (SP500) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmpiclE5RjZ2T2JWbV9WS0gycG5wc3NXQ0pHWThlbzBwa0cwWTRQWk9MUGN5SHlJdHZqdnF1cXhGMnFlVmhaWDBzMzBHblJuTXpnQmxrLWxlTmRmUVVUVjhUT09aR2dncFhNTUsyck5PVGQxMXRLY2pFYy1fTWNYTC0zckhJLXVlWmw1SHR1WGNSajNZMFpzWHRKaFJKa0VG?oc=5",
+   "date": "Fri, 01 Jan 2027 14:00:43 GMT",
+   "vu_le": "2027-01-02T06:50:36.271782+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWlJSQnNuUkdvYzB6dktrZWpQOHdpenI0OENMaHpuV2hlN2t1V3Z6d1FvSENHTnhMdVpPWTdDUkYxNmtNeTVsaktRSHNlRmRGMDJvZWdOUXktLTBRTUxMbzR0TTMxTEIxQ2JhVFhxNzNvbGFlYV9SV1hFaGtUb1hyOVhVNHlyYkU5X0p5TVBUMDVzR2ppVkwyc2RmLUI1bVc0WmJ4QWt0NGJIT01VOXpnU2hka1dTQkJEYnhxN0MyY3ZhTDFfdnNrekdydjREWjNtLTg5SXlqVQ?oc=5",
+   "date": "Sat, 02 Jan 2027 06:17:02 GMT",
+   "vu_le": "2027-01-02T06:50:36.271782+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "CRYPTO MARKETS | Bitcoin Falls Below $47,000 as U.S. and Israel Strike Iran Again - BitKE",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHR3Vzg4bEliRlhEZlowTzRMTUY5TS1zd2NoUnlGNkxrcktqNEYtSjE4QWJfd3hTZ1UyTmlBa1dsd1d1WnJCV25OLUE3Y3lUMHBaUTBuUkRYblktWHZtc0RRTEhaazhuUkF1aldKU3lpWmRLUVFPRFJ2NVpwWG5NcUZpSQ?oc=5",
+   "date": "Sat, 02 Jan 2027 06:00:00 GMT",
+   "vu_le": "2027-01-02T06:50:36.271782+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Des gains timides en Europe pour une semaine sous le signe du FOMC - Bourse Direct",
@@ -6401,62 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONVdXNy1KUEt2Y3BQb0F1MTVEeTFYc3JQblA2SzNwbVpRT2dMWm41M2tDUzVFZmRjYnZMX2wzUjNGV3p6UTR3cEVlSzRNOHpwSWNROGVYRkdUX3N5UU8zN2drY1NtY1dYbXhibzJlZXpDUm40LUkyXzliLXowenRZbVI5cFF2SUdSZlpKTUF3bGZ2LUZMaVdZYmt0R3RPWHhuRFA4dWpacjdzTnlJelNfa0tlVkhONy1MUGlDeNIBwgFBVV95cUxPX3hWOTA3b0Fjc3lHbmRzVkg3bkNxOC00M3dXdUJlcGtQWGN2eWdCT3l4OEtQbnc4TjNHRlhGN2Fod1oxVGVLSnhaWDJjeXVqVFVHQkpiSzF3dzlfUHp3V2gwYjY5OVhuU2FCNGZYX3NYaHJocGgycnRWLXExQ21uQXZZNkxqbWQ2OTJ0ckx6bmZ0anE3WFhvMWVRbG9GLUcyWm9DNzkzclZPX3NHZW1obVgzb2hDWU5MbFBzdnptVjZEUQ?oc=5",
    "date": "Fri, 01 Jan 2027 12:27:41 GMT",
    "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Brazil Prez Lula speaks to Diaz-Canel, expresses solidarity with Cuba - www.indiagazette.com",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzNDM0JuWFdIQzZfVWFzOVpXRmxEUF84TDV2QTRWNDduQ1Itamp0S0hUS1RpN0VVTDRQYklIU0ZKV0V4cG03cjRMcVc3TE9Rb09fNXNJMDZsX3ZBc0FSZGZBMmJpaGVYbUFCYjJ3LXUyZnlDemtLajB5ZEZMUTRrbkNiTXdhLWZiRTlyMFk1UzNDMTMyYTdxajU2MWVfdV8xY05sbjVFenRFWkRLUlgxZ1BR?oc=5",
-   "date": "Fri, 01 Jan 2027 04:07:00 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdlVNN1RfVER2eURHQkZxcFhrNFhDVk56bjIzSnV2dGd5VXppR2xoeTdoeWFJVkljRkVidks1M1lEQVpMM2ZnWnlWWTNOMW9YcUpxRXFqZmduWUE2TW55TXJ1bzlPaXJuOXZleTh4S2FDdXNBYVdWWVU4bEQyelBuLWNpRHJ6RjcycXVHR3hjUlBOYVl1eVN2VmttVk5GNXYtcDN4b0I4ZGNybDQ4eDlWdmljaFNqc0pBb3dMU052S1VDQkxjclR1TGxn?oc=5",
-   "date": "Fri, 01 Jan 2027 16:13:16 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Wall Street veteran warns Anthropic stock investors about Nvidia - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSGVuNm9WejFOMmc5VS1pWHZKWWNTSnRRcWpNbWR1MGUxNXUxMjVyME9CVHU5X29YMldybVVvdHoyV0Exa3BsQ0p3SEt2WkpQN29uVWM0S3hXMEhub0I4blJJY2x5ZXNvZy0xLXVleUFFanZ5eDdDWmNUTU52bDhYazlIYzR3WTRfTFVzRw?oc=5",
-   "date": "Thu, 31 Dec 2026 19:03:00 GMT",
-   "vu_le": "2027-01-01T16:10:35.375694+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le bitcoin peut-il vraiment tomber à zéro ? Face aux craintes de piratage, ce seuil critique qui change l'avenir du marché - Bourse Inside",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdGFrMjBPSjIyUHZoSGFOeFdoY25GRnBaSThiWEM2RXJuQTQxUVF4VG1pc0VNTmVINUpvN250bVRiXzVZLXNMWG5KbTVYWXBzVDI1WHlTMl9hZ1RjaEpTakdHSHJNRWdXemV6N3hYczlyWGh1NU1RRVNFSVVHYkpWYm1NeDJwa3JmaVVQWnVleU1nZHlaWjNxOEVNdmdaNFFadEpnTjV1UW9LUWtSWVpKcnE2QlpjSmhyNExSRkMyOE4tUmFLd1NvS3pUNm5lMDRUZzNuUy1ubFJUdUMxYks4d0tFaVU?oc=5",
-   "date": "Thu, 31 Dec 2026 22:06:57 GMT",
-   "vu_le": "2027-01-01T16:10:35.375694+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks rise after AI rally fires up Wall Street - AFP.com",
-   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWc2NUS3g4YUt3bnV4aW5MelNMcUpOeWdaQTc5dmlMdnRiTDdWSE5pTVFVbE84eFVDa0NYTmZaQXpMbXJoZlhmeUZzdw?oc=5",
-   "date": "Fri, 01 Jan 2027 14:36:30 GMT",
-   "vu_le": "2027-01-01T16:10:35.375694+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Why Americans Missed Out on The European Stock Market Rally in 2026 - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Yc21HUzZVd3dTTGVkeFBSNURwRDYwdE0tMHhHQ21KVGdRY0RORXpUeV9oY2tCMFZRNEpOQ3pQcjMyVk1ZM3hGR1lUOHRIMnA0STR3TzlUWExnVEFrY0NpZ1hJblYwU25FNnQzZjExTXFSdF9I?oc=5",
-   "date": "Fri, 01 Jan 2027 09:22:16 GMT",
-   "vu_le": "2027-01-01T16:10:35.375694+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "GETLINK Cours Action GET, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SbDFSTFRKRkFzeXFKRmNOTWc1RFFraGQwZEpDakRZdG0zcjhjRU5IWHlaOUJRMC1wODBvVDJ6MkV6ZFFibk5BUTRPdFhvX0hLS1E?oc=5",
-   "date": "Fri, 01 Jan 2027 10:22:49 GMT",
-   "vu_le": "2027-01-01T16:10:35.375694+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "ERAMET Cours Action ERA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1haVF6Z2RiVmxSd2lPVWdrVXF5bHk2WWFYakk2T183U3EyUUZiMkFuU0ZqUzRRZk45Wkg2VVFJWkx1NmtBOFhZeV9jRHJyeGEwTVE?oc=5",
-   "date": "Fri, 01 Jan 2027 11:55:50 GMT",
-   "vu_le": "2027-01-01T16:10:35.375694+00:00"
   }
  ],
  "erreurs": [],
