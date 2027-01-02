@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T08:30:34.413857+00:00",
+ "mis_a_jour": "2027-01-02T08:40:36.180868+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44502.36,
+   "prix": 44466.26,
    "devise": "EUR",
-   "jour_pct": -1.03,
-   "mois_pct": -18.06,
-   "volume": 63.4862976,
+   "jour_pct": -1.11,
+   "mois_pct": -18.13,
+   "volume": 63.69187419,
    "volume_relatif": 0.39,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.36,
-   "rarete_1_jour_sur": 1
+   "sigma": -0.38,
+   "rarete_1_jour_sur": 2
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795674.8662,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -592,7 +578,7 @@
     "prix": 14.88,
     "devise": "USD",
     "jour_pct": -1.48,
-    "mois_pct": -0.53,
+    "mois_pct": -1.33,
     "volume": 534927,
     "volume_relatif": 75.85,
     "capitalisation": 1005551362.3903999,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341622.41604996,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Bourse : pourquoi regarder les cours des actions ne suffit pas - Le Figaro",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMHBtaEwzRGpQZzN6VTRjUkVTdkVkSl9TZTZtbVdtX0wzRlNkZmdwWGhFSVhEWTJnNGJWT3lQa3padDJzemZrMlYwRFNXVmVKWmFYeVlXVW91UkQ0R0ZMODRNdFIyU2d4R3Vnb29lMGdNU01EaVQ2cFJQSjNIelNvYzRleGFKcUpYZ3JRRV9VeWxIVnJlOFFDR182MG13OHBXeWY2X1FWYTVKOFJi?oc=5",
+   "date": "Sat, 02 Jan 2027 08:30:00 GMT",
+   "vu_le": "2027-01-02T08:40:36.180868+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "« Un nuage d'incertitude » : ces grands chantiers qui attendent le successeur de Christine Lagarde à la BCE - Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcmxSY1dTRmZDSVNJckV5NXZUVEs2N0F1X1hXTnAzU2NGYU1PTVprZzExMFNwVS1oM2tpdnp2X3dJdUl1ZHYxeHZuc1BSVThKWHd4cjRRY3o5UUUtdUZmMlJfbGxIVnVYdmFxRXZxU0o0ZDNtdzgzdkRYVTdOU1dYeEg1REV5LXNzWFh0ME14cUp2dS05STN0cHRyMElGNFF0SmVMb3ZlQk1hS0s3R204X0toY2ptc2Jpa19Ed3ZQbkZOQXM1dUtpZVowaHgwalZ0TFlfN01ldlhiN1pLVXJPZUwyRHZPRnpPZXdVYUJrdl8zQzRsdFRpbjZkcw?oc=5",
+   "date": "Sat, 02 Jan 2027 08:30:10 GMT",
+   "vu_le": "2027-01-02T08:40:36.180868+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI chip boom drives South Korea exports to 53-year high - ET Manufacturing",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZUVybHJHV0FsVVlUQ09nb2lWV3dDVkN4OGtYNjQ2WnFzb3pIYzhFY0JGN3FnRjlWOXdPOUVTUDRPcVEtWE1QZGpFRlBEWDFBVTR2YWM3Rld2SUtDclNDOFVhYnlXdGZLMWluZ1VpOXVrYTA4YVNLdnhRdUhiUUlrWFJSZTNOUmExUFFMME0tdHJWNWxyRml1WFZ5ck9OUFZmT1Z1MzRaYUFrdzdTUEhab0g5MnRma2ZnSnFDYTlwVnVzYTM5Yk4wS9IBzgFBVV95cUxOdVo5RXYzc3RLYUN4NVNPWlo1V1NRRm5xRTNHOWxEQUdITlY3V29ILVNtWVpGUGEzcDdqcHNVbGdycWtPNmFOWjR4RkR4NnpUSnFTenlZVjVsc0NFWTVmOUNqcHZSOTJrOWhQLVZSRFVWOHQ4ZHM5Qm5UQTFQSVZsNHRYMmxRd2xPQ0lydTd6VXRYajRzX1plbURwQ2RzUklraWhjX2k1MXNzM1hHU0o5QUFaVThBbFVRclBQaFktdFlocDUxN015U1dyazYzUQ?oc=5",
+   "date": "Sat, 02 Jan 2027 07:41:15 GMT",
+   "vu_le": "2027-01-02T08:40:36.180868+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Nvidia stock forecast 2027: Is the 50% selloff a buying opportunity or a value trap? - www.equiti.com",
@@ -6434,27 +6455,6 @@
    "titre": "Wall Street Ends 2026 Lower as Oil Prices Surge - Peradaban.id",
    "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vM0xRSFMzTnhaNWhUMEFUcVNNc3dvd3dMQ1ZBY0dieFliRmV0cmJ4QlNTQVEwNVlfcWV1cXB0aEt0QW9LUGEwVllITnlBdDE2czZFT3VDbkNmNVk5Y254d1dYX3VKdw?oc=5",
    "date": "Fri, 01 Jan 2027 07:34:50 GMT",
-   "vu_le": "2027-01-01T17:20:34.954832+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "US chip curbs on China set to become law, risking renewed trade tensions - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
-   "date": "Fri, 01 Jan 2027 15:01:02 GMT",
-   "vu_le": "2027-01-01T17:20:34.954832+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMXJvSTV0X3gwN0NJTjkzNnhMRTNMTy1XQ3A1SWVHT3doVkhmTXhnTEpvd1NnV2JwbjBiNGFkUE1WelhUaUpLdGJoU2dRV18tQmVZSmtmRE1ranlHZUdVQTRteGI0alhYZURyY0oyc3ItUk1WZ3FkWXdBZXFfalFxRXQzVWRLN1VrUlktcEt4N2c1Qmp1eW44dW5LU1diOUpKdWgtcmE3cXFXSGxCTE0wYTBiMDVxVHdFOUR5TFhrYzR3UElOM056dHV0aTY4N0dzLUwtSWRBSEVsSkJvbVVaUGlaVkhMZw?oc=5",
-   "date": "Fri, 01 Jan 2027 16:25:49 GMT",
-   "vu_le": "2027-01-01T17:20:34.954832+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Huawei’s Ascend 960 AI Accelerator Progress Exceeds Expectations, With Multiple Versions Ready Three Quarters Ahead Of Schedule, With 2x The AI Performance - Wccftech",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa09WT0VTbG5qOFZqS1ZSbGM0WUlMdDEwR256am5tcklxSW94Z1NKV1FjcEowX0Q0NHhvNTUwN2ZiUUhWTk0zZGhoTjl4eDlnNTNPQ0xYWGlYWThwbmFjZEZ0eF9UOHBQLVUzREVsTzNfQnhBZ0QtU1lEU3V0OVFzSkNsQdIBiAFBVV95cUxNbGZPRFJtWVdRdEZqWmM3ZzhyMnRLakNUQTE3UnhKQ3hFS1ZzTFNNTW94OE1tV0ZSRWxrQzdZQTMwaGl1cGJtakt5WUlZakV3RWNLMTZKYWo1NkllOFdDLU9FUXVPdlJjZmJsZy1nUDlvd2dfNkxWY0JrRDZORjlrVmd0VFBZNWUx?oc=5",
-   "date": "Fri, 01 Jan 2027 17:03:26 GMT",
    "vu_le": "2027-01-01T17:20:34.954832+00:00"
   }
  ],
