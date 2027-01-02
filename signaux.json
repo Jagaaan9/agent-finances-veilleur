@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T16:20:36.687256+00:00",
+ "mis_a_jour": "2027-01-02T16:30:34.730016+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44436.4,
+   "prix": 44488.43,
    "devise": "EUR",
-   "jour_pct": -1.18,
-   "mois_pct": -18.18,
-   "volume": 155.28962417,
+   "jour_pct": -1.06,
+   "mois_pct": -18.09,
+   "volume": 156.83337365,
    "volume_relatif": 0.95,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.41,
-   "rarete_1_jour_sur": 2
+   "sigma": -0.37,
+   "rarete_1_jour_sur": 1
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump hesitates to sign AI chip export bill: 'We'll see.' - Mashable",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96UFZQRmNGSGczSDUtMEpXZF8tMk50ZEhXWUxDM0ZjNnZjOWNnNGRVYmVJaFRwY0JwRFgtNWMwWEJpVGpKMDlfWDE3SFY2LUQ4RzVYUDN5NW1ad1JGMnhISVQ0ZGVUUS1USDNrTEdsN29Gc3o1UTJjeWFDLXQ?oc=5",
+   "date": "Fri, 01 Jan 2027 16:52:37 GMT",
+   "vu_le": "2027-01-02T16:30:34.730016+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Asian shares fall as U.S. chip curbs weigh on AI stocks - 朝日新聞",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1naml6dDdwWmFsRUFXbGdlN0o0dEVyMzZYYnA4OXlPbGxKaGZZODkxc1JoTFBISldQQjdqNloxbHo1aVVxdXFrc0F5elZ0bVM5UXUwZ3ZrbjU2YjZ4OUE?oc=5",
+   "date": "Sat, 02 Jan 2027 11:39:44 GMT",
+   "vu_le": "2027-01-02T16:30:34.730016+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Your predictions for Asia in 2027 - Nikkei Asia",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeHFqSERXaVBxUkhXVlVfQjFFWFAwcXdIYkppRDQ2SzZBbzVqUkU5VEREeGo4WEpLUE1WSENyUGNyOVRKZ0RaVG9UdGQ3akZxa0J6X2c4QmlQVkwwaUluMnFQX0wxTHplXzlveGJ2Y3VZUUtCb2c2UDJXZ0FqZjNHbDhleVlmUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 21:00:00 GMT",
+   "vu_le": "2027-01-02T16:30:34.730016+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Wall Street Expects Archer Aviation to Soar 247% in 2027. Here's Why the Analysts Could Be Right. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMmJUS0JScU0welJXUXNKOFVxeTRKWC1weGQ3TE5td04xX2VKbFVzNGNqMjdtUVFPOE56SXBqUU9qM3BGSmVRV3l1UWtkR1o2LWFGZ3V5TnNMdElHMVRsREZ3ZVNtZUVSb2JHV1d6b1NOeWZDcGdsSXAwVlpaUEZzQzZqMzZTNUMtM08xUlNheWZIb2Z1dzlpajFFY1VRMGlwcjR3czhCbnRURy05V0FQcUhPOVZITWp3MkZkUGc1TE1HRWZJNXlXYTNqWXF0MDB4OXNjMlJSNUdMVW52TWtSYndoZ1pJZXN5czM1MUYtMFdxbTJJc3dyYVZJd3dhbUtVVHpVOUl5LWlJeDQ?oc=5",
+   "date": "Sat, 02 Jan 2027 15:59:28 GMT",
+   "vu_le": "2027-01-02T16:30:34.730016+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Why Arthur Hayes Just Sold All His Crypto, 25 Days After Buying Back In - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTTgxenlYVW1JTDJzRjctWjRQbERkdkFMQlQ0aWduMTNIeE4wSldaSmFPLTJydjFuYnRndm9qYTJtdW1rdlcxQU9JUm1SdnlfdGRlNDFhTE1QRE5fTGpNc1Q4bFc0RThwQVEwYUdjRkFEaEU0Sm9DcHBGdEIyZktLQ2lBdW1tX0lFMnZnU0ZXZ2J4Nl9KTFE?oc=5",
+   "date": "Sat, 02 Jan 2027 15:49:28 GMT",
+   "vu_le": "2027-01-02T16:30:34.730016+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Russia fills new missiles with Chinese parts but still needs US chips to aim them - Yahoo",
@@ -6421,41 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNelNUOWVhbzR0eU8yQ1Y5dXR0M3hURGVGUV8xUWoycklXdmdfcE1JYmc4QmFqcmo1elFDUkdtcGJmNVppcUdmUEViQ01SOHB2dHpNb1lVS1JpVll0VVFfMDhDQTQySl9xOVoyc1NCeE1hLXVTQVRlZTlaQUpJR3lMbTZHUnFKSkVFVS12aUU2ak5SQlF6MW5LeHJVZjZENW1iNWNUY1N4ZjQ?oc=5",
    "date": "Fri, 01 Jan 2027 19:17:19 GMT",
    "vu_le": "2027-01-02T01:50:34.958567+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Azadian Group - Lower Middle Market Finance - yespress.io",
-   "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rMnQ2ZExjTEtKZ29yRmpqVG9NVzhXbTY4V2NpME1xMEZ5SklIbTgxVUV2NUk3blpYQzJXNnVTSGc5TU1tNG5qNw?oc=5",
-   "date": "Sat, 02 Jan 2027 00:11:44 GMT",
-   "vu_le": "2027-01-02T01:40:35.060563+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "RTX, LMT Stocks Head For Weekly Gains After Solid Q2 Performance — Retail Calls Defense 'A Bipartisan Issue' - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdmQxZFhTdnZtdjZIc3JyaERDZ2FPTENjWk9ieXAxUXhQVlBmS2NfZ3RzQkFBZUlkcEo2OEwzWVRhOENCOEJfUXZfS3FseFRtV1pFSjhXSGUwaURSUFJmemg4ZmpWVWtodF8zVjB3VThxV2VJTVRncUNwa3hjSTdUbG9JV2ZKR05feEE0b19rNTNxcTJfTjhzOHg0TGlxREFfckN2Z3JIOUNjOXhjLW1lRUt1UjVEbjRnbV9jYkVhelllNGtrNGRTX0o4bkt2U1pOTDNobjVTa1pBWjZ6WFFIZDIxVkRqTFN0TnJNMDE4eXJSSkl6eHNreHQxRQ?oc=5",
-   "date": "Fri, 01 Jan 2027 07:34:21 GMT",
-   "vu_le": "2027-01-02T01:40:35.060563+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Abacus Semiconductor - yespress.io",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuTnhVTHJLVzd0S0ZRaDE0ZmZGNXdGSDhJbTJSWnZsRlhrZW93cXFRZlZYZzdzaVV1bk5FSl94RnQ0VXR1dzQwUHg0SmxwRVJlTUE?oc=5",
-   "date": "Fri, 01 Jan 2027 23:49:36 GMT",
-   "vu_le": "2027-01-02T01:38:22.171751+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Zepto IPO: ₹444-Crore Fundraise Could Cut Fresh Issue to ₹7,566 Crore; Profitability in Focus - NiftyTrader",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nMmhTbHFBNDhLNW8tUTIxWlRRTGxWTG9IMmpBMDczSnhmcEE1X1JoT19DelRlNEhMclpOOFYzSE5sSjVqdEhlZkNkZDR1c0pTSFJmdFZhc3VSVUZaOXNMWEdZT2FhMWJvbV8xUUhLUEhvTE1ockhHY2lLZWlIZw?oc=5",
-   "date": "Fri, 01 Jan 2027 06:06:55 GMT",
-   "vu_le": "2027-01-02T01:38:22.171751+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5",
-   "date": "Fri, 01 Jan 2027 11:37:33 GMT",
-   "vu_le": "2027-01-02T01:38:22.171751+00:00"
   }
  ],
  "erreurs": [],
