@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T04:20:38.311135+00:00",
+ "mis_a_jour": "2027-01-02T04:30:35.234967+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44685.2,
+   "prix": 44719.74,
    "devise": "EUR",
-   "jour_pct": -0.62,
-   "mois_pct": -17.73,
-   "volume": 40.37441914,
-   "volume_relatif": 0.25,
+   "jour_pct": -0.55,
+   "mois_pct": -17.66,
+   "volume": 43.1346117,
+   "volume_relatif": 0.26,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.2,
+   "sigma": -0.18,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Dan Ives Calls AI Sell-Off One Of The Most ‘Disconnected’ In His Career, Says Wall Street Is Acting Like AI Is Dead — ‘This Is A Generational Opportunity’ - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdWhZd1dKdmZXeTl3R085WGFYdWQ1MVRvZEFEXy1pMnRxUkhxVU1SVDJ1eHlDY0hPQ1hWcUhKSDRFYjRMWUZBZnJydFNaOUR5blFOYlo4V3Z4eHRlTG5jMV94R09vWUg4NFY0Ujl3ckJabzdoTC1ENWVDcnlyUTdMeUxPX0JFUEh2eEoxTVFMaVBQRDdSTUdXVDAtRlFFbjcxbF91dEhiMVVVckZxaHE3ZXJBRndCUkZTZTdQUkJPcjdubWhlY3VvVWw0LTEyNW82MjdOcVZodnJFaWZtYXo4eVY4NA?oc=5",
+   "date": "Fri, 01 Jan 2027 17:10:21 GMT",
+   "vu_le": "2027-01-02T04:30:35.234967+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "SPY, QQQ Rebound As AI Selloff Hits South Korea Despite Government Support: What Investors Are Watching - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWtaT3ZLaEhaemhGVjJ3U1ZpVVdFVTM2RU1kUVVyWURmTVBtUWNWQ21fcU5LRzMtT1RtVktzdlhMOVIwTC1RYTFiTDlCM3RaaDRlWm1CVXJhemg3djBucjVEWEZyRUJnMGdRX1BXNWJ2dXJ3LWhqd1hOU0hUOUc5SkV4bU1UOEg2alkyUGZpQVB4NWF3bkloWkx5SDFieUV0MnJPQ3Mtb2sxN3pQQzI2ZmQyVGtqWjA?oc=5",
+   "date": "Fri, 01 Jan 2027 14:15:05 GMT",
+   "vu_le": "2027-01-02T04:30:35.234967+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Frontline (FRO) Stock Looks Above Fair Value After Its 11x Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObnN6cnA0dU9RMXRSenp4MHRpU0VOQjdSam9XZnVWNmhOY0dDVS1BeUZ2SXlON1pvREtwNjY5VzZCTnlJb2Q2aHlrOHdyVFViNnlWYkU0dkJ5Vy10T0pNa3J4SjNDUHlOTVBRaElVTXhOVlFwZFBEUXJMVUZ2X1RSUThBVzlDTjU1Nm5lNF9udWZqWFBIX09MV19oQ2dEaXFpWGdkLXhPeUZuLWgtVk0ydzluVzJXMGlpRXlYRFR6V0jSAcYBQVVfeXFMTUw1aFczU2N2eHZnRzNzcjhfZlhzcHZpaGkzdjN2aExWTUVkWTdYQ3A5bHBlZENuZVh2ZnJrUjlqOUNDZ3lLTDE4Y1RGTFhGMk9xY3kyVjlQeGpDSnpqRUt2eVhGRlVqc0NnT1o1TWkxRkNiWEdQOTVNbjYtQkZRSVF1NXVQMUJaX1dSLU9MRFRpZHBfbHpuM1ExOER1cVp2cnVpRy10anhDNV9zQV9pQmQ1M0JiVkRxR21UbjllZjZMR0hVZTZR?oc=5",
+   "date": "Sat, 02 Jan 2027 04:11:30 GMT",
+   "vu_le": "2027-01-02T04:30:35.234967+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Iran War Spurs a Surge in Stock Sales From US Shale Companies - EnergyNow.com",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU0RnaWRjNG9iZXZ6aWYwQ2tTYU52Mkc2azBIdU5oXzhma09OWk1wSy1GME9OWUJicHphZUN6bHpqNDZyRkN0SW9EQzJnN190ZEx1cExZRFNFdWlIZ2M4MFhFbm1zZW44LXZiT2djYXY2NzVVRzFiZWpfbWd3Y3NSVVpGODhpd3EyaDR5N0kyLUpUMlZGS3ZF?oc=5",
+   "date": "Fri, 01 Jan 2027 13:43:51 GMT",
+   "vu_le": "2027-01-02T04:30:35.234967+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Xi's New Year address hailed across globe - chinadailyhk",
@@ -6428,34 +6456,6 @@
    "titre": "ACHR Stock Rises Overnight: Archer Aviation’s Defense Ambitions Have Barclays Turning Bullish With 69% Upside - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYUU0dUxsY3h1WURjWFRNOHVHUlpNZE96NUNGVTlPV0ZMejc1dHRHZVRBQVpfdk1kczJZUjNiODNneUctZkFUN0lzSDRTbWFrZ0JZVnlhYTd2d0gzRktiSjA0bWxPZzJFVW5jclVQQzRBN2NjeW9Hd1hUOUlIQndSSHJnTGpvWXQ2Yi1xQjNjZjU3WlJfLUhnNTJJUk1zdlVuOXQzN3hWeFVNdEFaVVE5cmdQQVVzWUlNME9HSTlnYmF6YnplaFBUcTBlT0diQklyVjdGdE5MM0gzYXNoNlpJY3ZTZHFrZTN1V1VHR0VWZU03eDFrUXNiRDhyTHJWRkM1?oc=5",
    "date": "Fri, 01 Jan 2027 07:44:26 GMT",
-   "vu_le": "2027-01-01T15:10:35.462597+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Best Stocks with 115%+ Upside to Buy in January, According to Analysts - TipRanks",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRE1vaG1nRjAyU2JoTGY2YkstVTcxVjZpc3BGTnJKdUV4QkUtN2ViZjBrNHVuQzNFdl9tcXVLT21hcXhCZ19BZ3A4SS1aNU1YM2NjRXNyQndIUlZsTmg0U3FNeGZaZDlkbVBzd05vVEo1VWJWREgzT2ZXaDJ4SUMtQllzTWM0d1RPZ3BLal9hbnQ5STd0NjBQWnpQZTM1UmlyYUdJMlZaTEJjbXc?oc=5",
-   "date": "Fri, 01 Jan 2027 05:09:22 GMT",
-   "vu_le": "2027-01-01T15:10:35.462597+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "BA, NOC, RTX Secured Billion-Dollar Deals This Week But One Defense Stock Stole The Limelight – A Look At This Week’s Contracts - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMEwwMTN1M3FzOUhld0dCNjd2cVBDcG5tLW85VUhjSkE0bDlXeFlab0F4UUQzUXVrOTkxNVlVZ2pvTS1rUHVpTEcxLWw5dTNaSmE5ZU5uMkZWdXBvcldVMmVjZjlCdjlQUkxITDlWbzV4ZDdnOHNFZVFEdHFqcUVlN0hOcjBJNkg1UF9YbEtsS0hHRENzc21WV0JyVEVQWWoyWWdFZnhoRWdENzVlQWFscnRyUGdNQWxwMVo2SE13VUpESFpJMlF1UnhQWmhFeUtIUWJmeXRwMnFkOUl1Y3ZndVBvbGM5WjJJTElnUmd4Mi1CNWVNYmhTbHUtVFpxbm9ic05EWWdtXzFaazNyYUxSQm84NVB3QQ?oc=5",
-   "date": "Thu, 31 Dec 2026 22:40:39 GMT",
-   "vu_le": "2027-01-01T15:10:35.462597+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Kratos Defense shares drop more than 3% amid negative trend below key moving averages - Traders Union",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObVBDN1dDYldRQkJDU1pGTVhneTMxNDJhSDdubzI0OWRkY0M1VTl0aVVQcXNkZ0NCbk5rdDZRS09ZTDM1Yk9kdzdqZnlLZmtBWkZSTXZ0UFdYSFVwUmE3WjRoUXh6X1NSUTBzZ1B1dmpDM256VzRnVXRLYTUzS1lxTDZxYmFLb0lWek14S2IzWFh4am5T?oc=5",
-   "date": "Thu, 31 Dec 2026 19:50:45 GMT",
-   "vu_le": "2027-01-01T15:10:35.462597+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction market mania: Where do they go from here? - The Block",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSnhTMkVFWUZkNExuUjVMZU9JZ0I4RVoyM2lBdS1WRU9OT3lEN21oZTUwcW56emlLYWg4eU45RGdaZlVlakNMbHg2YW9oRlh4S19MQnFpX2hYbzJSdm1IaXZCdzZDN2tWc0lZa3dia2tWemRKSlpaRlk5U2dWVlhsUDFTUGh6SGo3cVJpZEtoRzRfTzVLa3NMNUxSUDNheGJHdDRhbWNlNHFYZmFE?oc=5",
-   "date": "Fri, 01 Jan 2027 15:01:02 GMT",
    "vu_le": "2027-01-01T15:10:35.462597+00:00"
   }
  ],
