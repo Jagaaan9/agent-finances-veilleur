@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44618.88 EUR, jour -0.77 %, soit -0.3 sigmas (1 jour sur 1), mois -17.85 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44436.4 EUR, jour -1.18 %, soit -0.4 sigmas (1 jour sur 2), mois -18.18 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -331,6 +331,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Russia fills new missiles with Chinese parts but still needs US chips to aim them - Yahoo
+- [Intelligence artificielle] Southeast Asian data centers being sold at up to 50% discount due to uncertainty of AI chip supply — analyst claims unusually large sell-off of Nvidia GPUs, including B300-class chips - Tom's Hardware
+- [Intelligence artificielle] Southeast Asian data centers offered at up to 50% discount amid U.S. AI chip export curbs - MLQ.ai
+- [Pays émergents] Emerging market investors cool on Asia, favour hard-currency debt as confidence sinks - HSBC - IntelliNews
+- [Défense, énergie, matières premières] Wall Street Expects Archer Aviation to Soar 247% in 2027. Here's Why the Analysts Could Be Right. - The Globe and Mail
 - [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
 - [Anthropic (FR)] Galaxy Digital Falls 14% as Crypto and AI Data-Center Stocks Slide; Freeport Jumps 10% on Copper Tariff - TIKR.com
 - [Marchés mondiaux] Agricultural Markets Look To Rally! - Barchart.com
@@ -443,11 +448,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] META_TITLE_QUOTE - Yahoo Finance
 - [Anthropic] Anthropic's ethics in question, Virginia in emergency, Claifornia under El Niño's wrath. - Buttondown
 - [Chine et Asie] This is a ‘come to Jesus moment’: Ford CEO says American carmakers are battling a perfect storm - Fortune
-- [Pays émergents] Nifty prediction for Monday: Experts see bearish trend continuing, flag downside risk to 24,300 - Livemint
-- [Pays émergents] Stock market outlook: Nifty trapped in a 500-point range as 5 big triggers loom - The Economic Times
-- [Pays émergents] Honasa nearly doubles; Lenskart, Meesho, Nykaa gain up to 64%: What’s next for new-age stocks in 2027? Jefferies decodes - Livemint
-- [Défense, énergie, matières premières] Curtiss-Wright (NYSE:CW) Trails Market Despite Steady Defense Demand - Kalkine Media
-- [Crypto] Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes - Bloomberg.com
-- [Chine et Asie] Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - Forex.com
-- [Rachats et fusions] NEXTCHEM (MAIRE) COMPLETES THE ACQUISITION OF CHART INDUSTRIES' LNG... - Quantisnow
-- [Rachats et fusions] SpaceX gets a no-bid P
+- [Pays émergents] Nifty prediction for Monday: Experts see bearish trend continuing, flag downside risk to 24,300 - Liv

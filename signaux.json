@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T16:10:36.652139+00:00",
+ "mis_a_jour": "2027-01-02T16:20:36.687256+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44618.88,
+   "prix": 44436.4,
    "devise": "EUR",
-   "jour_pct": -0.77,
-   "mois_pct": -17.85,
-   "volume": 153.96752419,
-   "volume_relatif": 0.94,
+   "jour_pct": -1.18,
+   "mois_pct": -18.18,
+   "volume": 155.28962417,
+   "volume_relatif": 0.95,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.27,
-   "rarete_1_jour_sur": 1
+   "sigma": -0.41,
+   "rarete_1_jour_sur": 2
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -3657,6 +3657,41 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Russia fills new missiles with Chinese parts but still needs US chips to aim them - Yahoo",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXgxRTZ1Nm5SY1JMbFJNajR5dldiQWwxNGdWWlltNEZOZnNIWWlFMVBsUzUwN2dtNnlMN3VFdnN1ZFNHNUFZWjUxdkFlcl9KZjV2dTZ2NGV1blNTXzVsQUJJdUF1R01GbzlxUGVGdkZmV1hVM3JpYkJ1TGpxd2dsMy1zemJaRTR2TEN5WWF1TFhhcGRqZWdn?oc=5",
+   "date": "Sat, 02 Jan 2027 16:06:11 GMT",
+   "vu_le": "2027-01-02T16:20:36.687256+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Southeast Asian data centers being sold at up to 50% discount due to uncertainty of AI chip supply — analyst claims unusually large sell-off of Nvidia GPUs, including B300-class chips - Tom's Hardware",
+   "lien": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNdDFRUHBab1JFeTRYNDJQTDdOU3A3c3R1ZkREbDJZaUdtcFY5Z0FpM2pxU0UwNFMxS0h4ZTdLSWZuLUNHZXhDYW5uRXZyOHNMbktQMGZuZ1FIUDhCdzBkN3NnbkFzZ2twMkFBajlfeC1LTUdnaExocFhubzB4YzREMURUNFhWLW1WdjZOTTRGY0ItSG54V1pYREU4WEQtYkxhTDRmV0NxaUN5WjZKV281SWdKaTRjNkhrVXFmQ2xCY0FJMlVIQ2lNZ3Bab0VGZHFjX3dBMmpsYlBFRzRpUG5oejhtT2llRnJrWGxob0ZBSUJZQ1hNV0xQVUNWZHI4TzkzS3NrdGNUcktZSUgtU2pHWVF6RzNGVjhoeFE1RHhrdXBaQW1DVEQ4cFluNWE4UU90emZGY254LWhLajFaQWxhVXJaUTU1TjhhejZJaE9ZX3I1Zm1fMk1YQXM3QWRtZk5p?oc=5",
+   "date": "Sat, 02 Jan 2027 16:00:00 GMT",
+   "vu_le": "2027-01-02T16:20:36.687256+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Southeast Asian data centers offered at up to 50% discount amid U.S. AI chip export curbs - MLQ.ai",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORDMyN3F3Tlhzc0pIdzNLa3FSZ1RTYzFRYkFIWVRSRVBDckp0ckxTWVZnazhYVFZhVkUzb3RNX0JvY2lNU2NGU3Z0Yk9icVp2OEx4ZFk2QkxldXlyU2ZLa3lhSWl5dVROZTFCZUlGM29TZWhNSzZSS1g3OC1wN3lwTU1JQ1NjTVF0SlN2SnZLbzFRbDJzTzVPal9nMmMwc243XzZOM182dUZuOWs?oc=5",
+   "date": "Sat, 02 Jan 2027 16:20:21 GMT",
+   "vu_le": "2027-01-02T16:20:36.687256+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Emerging market investors cool on Asia, favour hard-currency debt as confidence sinks - HSBC - IntelliNews",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTm5uTmtPNFBCRlVDdWlBWm56N3VGQnltSDRieEV2MjYtb0lZM2Q0YkRWbk02VFJLRVByTHhzZmhsYVFFQk1JODZoQUVSWDExR09jX2N1a0tQblZ1MmpOY3E2NUZXM1pzNjBfa2JlekZwb0JYNGJId2dERFBDUmhKVjhaNWh2UkF1T1RheElXZk1HVWtNY2UtNjBuQVp0akY3Yy16blFJRkl0YTNnM0hLZDVpdHVoZFZKV2c?oc=5",
+   "date": "Sat, 02 Jan 2027 16:08:27 GMT",
+   "vu_le": "2027-01-02T16:20:36.687256+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Wall Street Expects Archer Aviation to Soar 247% in 2027. Here's Why the Analysts Could Be Right. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcHBRSjVNcG5RTkw5QjBUaGtBb1BxZ1NlY28yck5abzI5Ukt0dW5KclRLd21QMXJEQU14Wm5US0VvMkRyUWZ6R0M3TzNPNGFfSlNHRnFMQ3FpS2tBYnZrWXhLVHNBV2Y1QVJ0bEZicGxQclp4T0E2aVhyMEpXWkFrMHhlNGRZMHhGRjNVbUZmM08zZVcyTFhHX2JDdWxYczFacGRQWmx1eFI0REhHYWtzRjFCdGN0SkxiMTB3YVJYeHRLZ2lYQ1FQMlR6QWs3VkdTNlJGXzBlTGVJM1pRRGdCTzY4bzlCX01CLVljQzIyalZpa3BaTmFhcWcwM0xWS0tnUTBXOGNkVQ?oc=5",
+   "date": "Sat, 02 Jan 2027 15:59:16 GMT",
+   "vu_le": "2027-01-02T16:20:36.687256+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
    "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOX3RZQks2ME5ZSXBoallqYXdjeUdnVjBkWVF2OS1NeWc3ZUN1dVNfRkRYNDMxSkpEY2VuQzdkUUpiUktLRC1BdEF4ZzI5cDVmTTMtX1c0MmJDQXdmaldpak9OQzgtY1VtYU9SanlBR0k1TEZaNzFrN0FJQWxVUDI0ak9kYlc0dGF0cklOQkhvX09FbkFQNTBzVVlhX3dxR2FqSVQ5ZENCN1FkbjRHZG95aldJN0Z1ZkI1eU40a0pxLTc3RzlPMHMtOFhyVERYVUR4bDJ6Ul83R0Fsb1o1MlFQY0NKaEdjb08zYTQ5aUxyT3hqLTU3Slk4bWdQSnNUR2JrZTBZT1luVWwzWFA5RXNSN2F2MHJNNkZLejBKVXZEZW5CMEdM?oc=5",
@@ -6421,41 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5",
    "date": "Fri, 01 Jan 2027 11:37:33 GMT",
    "vu_le": "2027-01-02T01:38:22.171751+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
-   "date": "Sat, 02 Jan 2027 00:57:29 GMT",
-   "vu_le": "2027-01-02T01:30:42.144063+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Copart (CPRT) Missed Q1 Estimates, Is It Cheap On A 31% Undervaluation View? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdEQ4UUowUWdKN0IzZGZ4dy16S1JodXlLMmxubzdIdG8tS3pfZzNWY2haRHc5aG4wZlFtemNnRU9va1hhWnUtTjRwLWkyT1BBMU5keVpjZUJWeWExSVZwdGxoTGJjVVh4ZW9Yc2J2a2lFa2JYWmRBR2NwSncxZWx6SXc2S3RMbXFpRmJqR3BpdS1rSm90SnFNUGRkZ2FYWE05OWphdlNHeldGaGdqNEdQR1c2d1RtWW1ubVpwSmRWUmV6YVlVbTBTakgyYlBteXg4eWfSAdcBQVVfeXFMTmRlQm1fRG1DT2FHamp0cGZZOGlXVkJ6UHV5NE1vUk0weEI1SGMweGJHbVdiMzRlQVA5RXQ1Z0Nockkza3hDLVNndGkxYnlNeTBDclRPT1dLdWpHTGZzZmJROHNWa0JVZjlzSnVQNzN6Yl80RTlES240V2w4UVZ4Y2VtcTZldHJvb0pRZDRRbFNiLWh2SnpUNnFHREJVekJlcXctSG1EczVlR0cxYVVJSHNfeVQ3NmoxZnhadWgzSXBPemxUZ1VDWFpPSWlXVGdFN2FxVENhU0k?oc=5",
-   "date": "Sat, 02 Jan 2027 01:08:07 GMT",
-   "vu_le": "2027-01-02T01:30:42.144063+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "KOSPI Plunge Not a Bubble, But U.S. Market Bubble Probability Exceeds 70% - 조선일보",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYjdLNmlwbnREbTI4Ql8xR3R4a1QxX2NOUlBUTkVpNDFzQzhXNzdzTk9PaGN5bmpwSHVBWXJsbXNqdnZxVTU4SE50QkRfd0xJaFVvRThzOUs5WFVPUEhwb2FyVXhscE5ZaUJpMF9pN0t4ZUhrb2ZKQm9JSkRYSmtNdmx4WDBVcHhHX2pUZUhB?oc=5",
-   "date": "Sat, 02 Jan 2027 00:48:00 GMT",
-   "vu_le": "2027-01-02T01:20:36.207124+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Markets Rally, But AAA Technologies Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWdfOFlPUHZPeTNVemNuUmlmV3RjcnZzUTFxMkZaNGVkQTJGTTBFWllDSU1yY0Jyc3lGYnhtX1JXdTBVYVdRSE9sMGpwZGdFLVMweklpbGx6RFZ2SlRidHpJVTFfZVpPWkxROFczamluQlVGM1lISWp4RGNwaXhaaG1TeWJySy10cGZQZ1hNTnJ2LVpXZUFGRUJiRzBXdGJxQnN0LTBqYTk3aXRoWThuU0JZUTRBRWhLajl6VEtJQm56Zw?oc=5",
-   "date": "Fri, 01 Jan 2027 06:46:57 GMT",
-   "vu_le": "2027-01-02T01:20:36.207124+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris en baisse sur sa dernière séance de l'année - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQX3RZX3NfbEFhT2hJTkZabWxQaFpWaUFEN1ZFS2hwQV9HeEJhY1R1WUF5NVg0TVhpQ0o3eFFnc0tZSE83MUNuSXUtRTVzRllYMFlxeElYa3p5bDhacFlZOHFRek9sZ2R6LTVHUkIyWnJuSDRwVXJmWXRzZGd6dE1ENlVQRTNIaGllWl9xazBKVUNmbWRRYjlxR29XdlJJYjU1TVd3ejNrWDNVdmdtWGh5YjFGSnF5NF9pdHRic053R1VQQ3Jsbm5fV0xJaDR2M2hEZ0xVN1JkbHFod1lCWmRfclBpdEZxbjkzZ0lUbGNwMDNYdEY0ZzJPSEk1ZVU?oc=5",
-   "date": "Fri, 01 Jan 2027 23:14:00 GMT",
-   "vu_le": "2027-01-02T01:20:36.207124+00:00"
   }
  ],
  "erreurs": [],
