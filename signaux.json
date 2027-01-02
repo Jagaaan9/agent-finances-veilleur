@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T14:00:37.005294+00:00",
+ "mis_a_jour": "2027-01-02T14:10:35.305950+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44503.12,
+   "prix": 44377.81,
    "devise": "EUR",
-   "jour_pct": -1.03,
-   "mois_pct": -18.06,
-   "volume": 95.75198507,
-   "volume_relatif": 0.58,
+   "jour_pct": -1.31,
+   "mois_pct": -18.29,
+   "volume": 111.37333715,
+   "volume_relatif": 0.68,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.36,
-   "rarete_1_jour_sur": 1
+   "sigma": -0.45,
+   "rarete_1_jour_sur": 2
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,70 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "2 lawsuits in 1 week: Anthropic sued over Claude data sent to third party for 2.5 yrs - India Today",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdElQS2JsQVEzcDd3a1E5OVc3TURBUHowQWRLVERUNDBtMXJOMWZ4WDZycEw0RW1xUnZybUE2UkxIV2lwMC1VX1BDcnpPX2Vrd0JaUVY0WTZuSzhBdElMcUJScW1YUzl2VGQwZHR1bjJ6OXBjM2xCbFV3LXByMHJsMDg1eGdWNnJRX2pOWk1jaHJiVE0ydHZtc2pwbGltUE1pUzFpTEJjWEE2VHdKbGRBRGM0N2pTZE9qekhKclh4VHRTT2N5U2VfWmVrNVV5WmtEZHRYcGJkQ2p1NW5UUGtZcjBiLWPSAeoBQVVfeXFMTUY5Z3RGQ1hhUmpqdWE2dmQ5TEctakM5NnVaSklNaHpTbkk1eWowVjVrNVdWVVFDX3o0SGNud3JmaEdHWHpoSXU5bWJxUHhtM1FvLUlTOTk2dS03TmNVNzlXdFhFNzRLVHludHFDLVZWcTc1dXZybG5LdU53eS1uNU9yN0ZLOVhFMVFGNE83TnFpRHBRNGZNNURsbWpiQllXcHJnX3BiemU5SFlVTVg5bERxa0J2U2plUlNPSTdXRE42X3FjMTdqSEZ1aE1QdXRjaGdueDZvS1VFdkktaG4tS2Y0aWphNVZsVnZn?oc=5",
+   "date": "Sat, 02 Jan 2027 10:48:20 GMT",
+   "vu_le": "2027-01-02T14:10:35.305950+00:00",
+   "a_lire": true
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRm8taUJmdGJNUEZRYXBBa0dIbHNSX0ktNmVfbm5BUmx6Y1ZyM3RzdHdmeE1ZSXR3WTBYamlBdTlXTkt0VTNQSjYtcWZnNWh3c09zV1dMU05DLUVEUXpGMmVlSk9ObVF0bzV6TmtBTWJ3SGszZTIwV18zR0ptNG5FSlBwX0l0ZExkd3ExYk9lSzBJNS1yOFFvUGxYaFhvRldTSWkzWXNZWV84OHltRjdrUEFWREEtU0JWUjFBUkUwTzRBM1oyT1F1a3ZoUkp6bFpFcjY2TlpPSmZ5TVBSdDQzUW11eWEtRXBsT21acF9nYjZ4bFFjY0tHQlJzUU4zOHF2NDF0YTlTcVl2Qm1vLUl3djI5Qkw?oc=5",
+   "date": "Fri, 01 Jan 2027 16:36:25 GMT",
+   "vu_le": "2027-01-02T14:10:35.305950+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "NBIS Retreats After CoreWeave Rally Ahead Of Q3 Report: Analyst Says Market Can’t ‘Squeeze Out’ Top Players Amid Record Cloud Demand - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPRFZMaV8xZDh4RVo4UGJDWGNKTVlYRXd2S01tbDA0ZUludjkzakxyMDd5clRwVzJKNE9hNS0xV1pyb1dMbEl5SFVqbGJyNzdqbGpMc2VnX2FPcm9KWE90UEpfT3NsQ09QZUF6NmdJYkVoaTQ2QmRuQmVQb2RBNjI1ZlFmaDVpb3hxU1g2SXVicHItcldmYlBBekpPOVlRRlBDNGhxbllGVUdkTGVPR0g1NDVxNFRkcG5MYlpadEpUbkpDbWI2UFBFZElqUElHeWpFS1ZwdENpVjJkcDNvdENNZUdqVGxybE9uVUNhNlVEV0lpdTY5cjZEckI4c01aaWVBMGw3cmdlVUtPZjdGWEVaU1hucmNvdDhRUURpYVRDcw?oc=5",
+   "date": "Fri, 01 Jan 2027 15:42:07 GMT",
+   "vu_le": "2027-01-02T14:10:35.305950+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Prévisions des taux de change au Vietnam en 2027, dans un contexte de renforcement du dollar américain sur la scène internationale. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRjFOenhNVGlxV3RtUzRSVE1GOVY1d01xQ3EzTll1d0NKMEE2TGtDMGM4WnllYWJmVFhiYVJpbjNfVFBLMjBrRzk1RlFUeGl2SEFENzlKb0NKMWNpaGc2VzZQd0dkcFBPdmhXcnlOblZYQzJ6M0FRQnFGWFg2c18zb0ItNHRBMHNMT1BRRWJJNkpmSXZoLWhV?oc=5",
+   "date": "Sat, 02 Jan 2027 13:31:29 GMT",
+   "vu_le": "2027-01-02T14:10:35.305950+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Alphabet: Priced Like A Slow Communication Stock While Google Cloud Surges (NASDAQ:GOOG) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUTdYREJDOW11TEZMbmNkR0p0WERhX3gzdjdfSFNzbmczQkNFUlNiYm44Z2x3RWQxN3RrQXFWa0FITWFlSVk5Mi1YaG1UdVYxUDVYUnVGWEFOU042S1l5azMxQjQzT056dVVLQkhxMkhXSWNoSFBfbl9oU2RfN1NDbEo2ZkdtY3Fjdk1sYUJSVHRJOFRqUUF2V1pPelJLMUU4UGNMWi1ZSlFVZTJpOWRxOEZmS2g?oc=5",
+   "date": "Sat, 02 Jan 2027 13:59:33 GMT",
+   "vu_le": "2027-01-02T14:10:35.305950+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top Tokenized ETFs by Market Cap - Coingecko",
+   "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zWFpsQ0xndFBVeFkxakVrWDVZUFpwNmRSdk9jLWQ3WTlUYXhBOWtnTjE1RXhaN0xPMEQyZGFfd1pRVTlYOF9hZg?oc=5",
+   "date": "Sat, 02 Jan 2027 01:50:08 GMT",
+   "vu_le": "2027-01-02T14:10:35.305950+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Down 30%+ From Their Highs, but Wall Street Still Sees 30%+ Upside in These 3 Defense Stocks - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWlB6WFE5Y0gwQU02WjNweWpFQmdTUDRLTXgtVFg1NUlXM0wyeHV1YThiWndsSlF3NERpUkxObVI5ZnhWbWhieVV4bHZsTjVYeXVrS0pJbzZjUUV6bGNmU3dGN0Z6dEVPSzdaOHYzZWd0aG9ublBud2FRaFpZMTRrQXVpNmxlQ19oSnZOZEFmVmRsb3h6aEswUndidXozb2VocmpmZW5EUmE0OTMtWktmVjJOSmJ4R3NadWxyUGNWMUlWdkdFbzR5cUstUzlLeWVhc3pnRzlkRGFoNDB1QWhaaTJ1XzM4WGlZTEt3dVRLa09TTTVSNUdF?oc=5",
+   "date": "Sat, 02 Jan 2027 14:01:51 GMT",
+   "vu_le": "2027-01-02T14:10:35.305950+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Should you invest in Czech companies in 2027? Analysts have their say - Expats.cz",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTFZVkwwZUlyT1NWTlNsNWZGNksxQW1uSzJwLVNuNTRla21ubE5STnQ1U1phcC1PNWFjX3hQR241S3R6a0RBeTVtTEVFSGpHSlA0U1dEUFlKaDdERURSb25ZaWNYdFFaRDhTQUtaWDVhcjYtNk92NkxpekhabHFlRXg4ZTVNU19vejF1cEFibGZVQVhvQWFmbHJWSm51dTJfMW9GZi1heHYyR1FaM3c?oc=5",
+   "date": "Sat, 02 Jan 2027 14:00:00 GMT",
+   "vu_le": "2027-01-02T14:10:35.305950+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Jan 2, 2027 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHkyMTd2QjYwWHJiWl9yd183d0d4cU5IUmtPSFRiMGUxS1ZNYWl1TzRMVUNrcmZYTDFHbWhpZE9xeWt5MmZYbkphRVYtQy1LdmN5dXNxeVZJeDRIMTAzZm4xc0VUb2llRjJJRk56ZTV5UzNQZGlibG5Kb1FmUnNnMENSZlY1SlU0eWRXVTdJNDdNZFd4Z2JxZWZjNldrYlVIODZneTNXYlBHRzlJVlE?oc=5",
+   "date": "Sat, 02 Jan 2027 14:02:52 GMT",
+   "vu_le": "2027-01-02T14:10:35.305950+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Has $900 Billion of Bills on the Books - 24/7 Wall St.",
@@ -6392,69 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWEZTeEFRSVRpeUEwNFVBV0dPM3Vsc1k0VmJ1VFhkSjNsckNsR2tPYlFjdXNCX05FMXVhOUFhOXBKdENmZ0lrbUZLbkhsRDFudWR4ZEpnZGZXUGYyUzhrVzNMR3JVNGZqNEF0RHE2NkpwSzlscmJKVGtZNmc0Y1ZJcVFfM3IxUDlmcHplNno4U3pwZG5Fd21tT1VwZHpLT3Azc2tsR0dTemppV2pfdVh3eG1HQzJDRzhsdlp3NmZNdU9CTWJ0OUhjcHpsU0ZGNThRSTNwaTQ3alkzbk5IYWRvSmk5Q1BUT1NmLUNIeTdpWmlmcEpiR0tCRnl0VlJsX0NXY3Vwa0V4Y1Vxb3kzUUE?oc=5",
    "date": "Fri, 01 Jan 2027 15:30:04 GMT",
    "vu_le": "2027-01-01T23:00:37.029493+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZXNuUngxZ2EzLWdaWlRmT2MyeV9ybW1qUWxtUEZWZnlKa19rbk90Mmo4TGR5b2o0VEp6RGYwNFIwSE5TSnlqNURKMmZINTBlZ1JpSjY2clI2TElzenlZeWtlbFZrVmtQdVZTbm04aEJWRHlWSW50M0xBSnVneW9jR2RUUzRtT2t3UFNGMzVEUU56cVZXcGdXYlMzYm5WQ1ZKZlZTbFBHM3BXSW9QU3dJTkpHZDd3cmRSbm1NbjBiOHFWUW1jZlFBRE1CWGpIVFdzUV9zcURRVnlKYktiTUhoRHZucUwzeldhVTVNMWQ4Y0JnamFiMXc?oc=5",
-   "date": "Fri, 01 Jan 2027 17:36:09 GMT",
-   "vu_le": "2027-01-01T23:00:37.029493+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Billionaire Bill Ackman Warns of a 'Massive' Cybersecurity Threat and These 2 Stocks Could Benefit - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbWNnVHp2RFF3REo5d29zemNwVWJXYjI0UHJfLVh5WjB2LUpRb29CaUV2LWlqTnBPY3RpNnM1MGtDallLSXpuZFdXa3JHSlRkb1BVNG44OVhsSEhMRlBsWVZNVzFZZ3AzR3FKWEp1dGpnV1BRX0RETnBJdS1vbDB5a1lEdUlWVkpDVWdhRFFLSUxXMGFOM0NTTWU1eFBYUFhIcFVWU0FHaWszNUVqeEY0WE9hNzFzVi1Pai00dU5CT0pNckgxcjVreWRhUFBiblNLRjVLNXpyYw?oc=5",
-   "date": "Fri, 01 Jan 2027 17:07:00 GMT",
-   "vu_le": "2027-01-01T23:00:37.029493+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction: Could Hyperliquid Reach a New All-Time High in 2027? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSExqZGZSVElUVEktNGw1azhJbWZ4TXZwaTdBSDI1OUdPa2hyM0V0c1Z5ZUF6VjBGMmtqSm1ENW5vd29GZmo3R3kyaTh4dUxZLVRBeE44dW13OTR2REVKWjB1UlpwejEydUxtNTZMc0sxdzJhYVczUFFxOGZic2NHTzZ6eFNPZW9NUjhpa0ZnUXQwYlB4azVBVXYyUzNlajY2amt1NXZYc2s4M0wwbVVkcThUT0dkMV9JaHluMGxn?oc=5",
-   "date": "Fri, 01 Jan 2027 22:57:00 GMT",
-   "vu_le": "2027-01-01T23:00:37.029493+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Devises : les records de change sur un an - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeFMxVlA5WG83RGhlNjdGV0tib0NqRHpTSFgtYkFnelM0X3dhUGNqM1NfXzF6ZWRrXzE1UnFVcWtrNWstbmM1RC1WMEFzTXJGS3FVVU4tZktSS3ZndExkMVFGdkhwVlROUnI5Z2tlVHhQUUlGa3lFQ1JXaFBBbkFJbkRNbkhZTkE?oc=5",
-   "date": "Fri, 01 Jan 2027 22:36:52 GMT",
-   "vu_le": "2027-01-01T22:50:35.239942+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Canadian Public M&A Deal Study 2016 - Legal 500",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWXhVN2pFdFV5Y0M1aUYyaVYxQVlJZ0h3ZlFacVNHdzBOV1JxSy1CQnlsdDNFMUhiTGxtd1ZwN2V2Yjh1cUd6ZmhYcks2NVAyRllMOEFpUFhXMDVkd3NnLWt3dmx1ZmZ6U29uT3hCX3RPTHNkVmNUdTFBZ1VYQzZjdTRiTEd6S294V1dQVjN6ZHZIVzBLRENUN1dvdkFlOWZfN0pJLWttOGY?oc=5",
-   "date": "Fri, 01 Jan 2027 07:11:48 GMT",
-   "vu_le": "2027-01-01T22:50:35.239942+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "An 81-year-old California widower agreed to sell his home of over 40 years for $4 million after an agent - The Times of India",
-   "lien": "https://news.google.com/rss/articles/CBMilANBVV95cUxQS3BVU3JPNzFCNnM5SENqRGdvQmZMVXFWZXhmZDU0M2tyYU8wMVBBTmlvaGxnVk1wNzgtWkMxbWpuT3hRaVFzM09LeENxYWIzcnpYTlI2MGVDRnNnUEZoRnB4dXJCdGdpTU1WZEw4cHR0QUZRX2VQVG02LWFxTll1TG1LYWxfOTM4aTVKNjg4Z2dQS2hhc2tjVC1UelZzNS10bmo4ZlRTYlZ4dUVJWURPbGNaQ2RLeFJmX3hMSmN0dmpMR2g3WENjUkpfdlg1c1pDVHd6dUpHOG5GWm5wQjIxMnA2aHhHeDBIek5lNHlFelpZVFF3eURKTEVzZjNfT2xwa0dkU3p1LVA5OW5GVEs2djB2dFZLa3JlR1hXYnV0VVN4TFczdGRqTnBjT3ZJX0kyS2hIbVVkeUc1TmRCUl9yQkpYT2kyMW9qWF9INHlsVzJ1SHlobWliYTluem94aEZkZHZqX1hLZTdwNkVhMGN6bk9LZUhjZU0zTlNlcFRqdUxuTlFDdGJFcXBsMDBfbExTQWx2ONIBmgNBVV95cUxNbVFUZC1ySzFrTnZUQUhabnNiX2dhWU9fdVJJbG12dlBOX3huSzh3S1lqM19BeTQwci1fWUhUa3oyWGtUck5yXzBZVFF5YVRSYjhhX1c0eE94bGE4RWNKTTU3XzE5N0FWNmpJaDVUSFhEeE5zMkg3d1RKd3dJMExNV1NfQXdRaDFWSnhzenFwaGVWWS1Wa1hmNkdya0hER0U2WjFra2RQZTBSUmQyTFVMSlU5Mzd5TlAwOE9lZFEwVlcyV3lIYkxpT2VwbHUtaHRabWNhZ0l0Y2dXNjFjaUc1NTBTNU9BMWt3WThUcWg2c29PRFlwNXh6X2F1SzgtWFhFVUcyX3BCT0pSSDdmeTNfN0NfdGpQVlRyc1lMUy1KdzhibWhzMWdHXzlmWmJnSkFkY3RFc3FKLTVLUTd1c3N3VUllaHhkSl84Smg0NmdHc1A2Si1zQk5XeDlmZnNINC1pVFJpa2NPbHVVOVFjZ2lTS1ZQZjhtVjNOc2phWHJoT3k3ZGxTeU8wbFlaY0lVM2tCWnpXWFozMWVyQQ?oc=5",
-   "date": "Fri, 01 Jan 2027 22:32:00 GMT",
-   "vu_le": "2027-01-01T22:50:35.239942+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Ignatious - yespress.io",
-   "lien": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VOHN3Y0VKa2U0Ymx1NjUtdWJ3SndEY2gtenV5X25uUm40dlJGa3lQNk9GOGpIczZaY2lBcWNTdklucTQ?oc=5",
-   "date": "Fri, 01 Jan 2027 17:34:40 GMT",
-   "vu_le": "2027-01-01T22:50:35.239942+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP Forecast 2027: Back to the Sideways Consolidation as Crypto Regulation in the U.S. Stalls - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeGplZFllN1lVSWJHMjVNMUQ2WVpqU0EySUZJdkpqUWJxWEhVMEk4eUJiUmMtTU1UMk1XNEFHUERkQ0pCNUlJdllzNXRxV2JBOWFWS1hWLWdBX3lFbElUbXlBRWdOTHEyeHZrQUxzOERCMzdncXJDN00xNDZ0Qy16SkMwQTJvRUNoa3hadDZaREp2ODVsbHl6SU9tVDc?oc=5",
-   "date": "Fri, 01 Jan 2027 16:09:23 GMT",
-   "vu_le": "2027-01-01T22:50:35.239942+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Fell 6% in 2026's Final Session, Closing Below Where Jim Cramer's Trust Bought In. Can ANT Stock Hit $175 in 2027? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZWJhYUlTTk5UeGhaYmtCX2xqS0RmMldFczI2dGc4VGFLMUFES3c1VmUtRFVDdXZ6RFczMWp3U0RmMWlzeldqTnFOUmQxdlJmNC1CSk9hRTV3ZWNaZjI4dEwtcml4X2ZWbV9tX2w2LTBFZHlBcWVRMENrWVM2WnJfRk5QYzBhMjB5eHdlMEJQdGgyYXpqTDhkQW5rdnNsM1ZKVk1qVkw4Tm9IaG9lSDcwbFFMc0xyMlp6MjB4bmFYcmhBem5kTnVDMENOek5aaGpLdENsRHh2aHduRVhJQWF3Vm9peHIwSjF6ZmtpUUxpOW85ZDQ?oc=5",
-   "date": "Fri, 01 Jan 2027 17:07:00 GMT",
-   "vu_le": "2027-01-01T22:40:34.878944+00:00"
   }
  ],
  "erreurs": [],
