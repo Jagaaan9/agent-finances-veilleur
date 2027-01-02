@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44793.53 EUR, jour -0.38 %, soit -0.1 sigmas (1 jour sur 1), mois -17.53 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44850.62 EUR, jour -0.26 %, soit -0.1 sigmas (1 jour sur 1), mois -17.42 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -297,7 +297,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.46 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.45 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -332,6 +332,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] La revue 2026 des LLM de Simon Willison : agents, code et une introduction en bourse d'un billion de dollars - news.lavx.hu
+- [Chine et Asie] Taiwan Cites Hong Kong as Warning Against Relying on China's Promises - ClashReport
+- [Petites valeurs en croissance] Firefly Aerospace (FLY) Just Gave Investors Something To Think About - Simply Wall St
 - [Anthropic (FR)] Anthropic Is Up 74% Since Its IPO While Amazon Has Barely Moved. Is Amazon’s “15% of Anthropic” Being Ignored? - TIKR.com
 - [Anthropic (FR)] “People are Declauding”: TeraWulf Has $19 Billion Riding on Anthropic After Anthropic’s 6% Drop - TIKR.com
 - [Anthropic (FR)] Memory Makers’ Gains “Exceed the Total Market Cap Creation of Anthropic,” per Chamath Palihapitiya. Micron’s Profits Back Him Up - TIKR.com
@@ -438,7 +441,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] A $10,000 investment split among RTX, Northrop ... - Pluang
 - [Défense, énergie, matières premières] Can RTX's $53M Expansion Scale Its Advanced Radar Production? - The Globe and Mail
 - [Défense, énergie, matières premières] 5 Stocks That Could Get a Head Start on the 2027 Market Rally - inkl
-- [Crypto] Bitcoin starts 2027 below $50,000 with US data and a Fed meeting ahead - PrimeXBT
-- [Marchés mondiaux] Dow, S&P 500, Nasdaq Futures Climb After Sharp Selloff On Rising Treasury Yields: MSTR, MARA, COIN, WMT Stocks In Focus - Stocktwits
-- [Marchés mondiaux] CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA
-- [Résultats d'entreprises] Billionaire Bill Ackman Warns of a 'Massive' Cybersec
+- [Crypto] Bitcoin starts 2027 below $50,000 with US data and a Fed meeting ah

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T03:20:34.868168+00:00",
+ "mis_a_jour": "2027-01-02T03:30:51.669027+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44793.53,
+   "prix": 44850.62,
    "devise": "EUR",
-   "jour_pct": -0.38,
-   "mois_pct": -17.53,
-   "volume": 35.77269568,
+   "jour_pct": -0.26,
+   "mois_pct": -17.42,
+   "volume": 35.8897561,
    "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.13,
+   "sigma": -0.09,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "La revue 2026 des LLM de Simon Willison : agents, code et une introduction en bourse d'un billion de dollars - news.lavx.hu",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd3Jub2ZpcWJQSEFYeDdyM1JIOG1nZjBEUkROZDRwbFd2N004U0FTdkkxdjFHSU0xY1NfMlVraHJIMmZYOENKeWF6Ml9qM1FpZjN1eUhQMEVDbVA0UFZiTDBGZGNfU2lmNHRhTi1zYVZ2UWlsazVTbFBJOXJDcW5EX1BpLWFDeVpadzE1WVRBRGdubHJjVDJGM0JTYk1aQm1LTkl6Y1pZX2E3eEYtSU5pOUFtdy1IMGgwRHFKcmhzM2ExNTF6NkRJZlBtR1BlRkNfdURv?oc=5",
+   "date": "Sat, 02 Jan 2027 01:47:40 GMT",
+   "vu_le": "2027-01-02T03:30:51.669027+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Taiwan Cites Hong Kong as Warning Against Relying on China's Promises - ClashReport",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWnhnaERmZTVGVmRaWllNRDZoX292dG52eURESHdxbjhMM19GQ0hIa3FfWlY1YmRfZHNzMU5RLURqeFM4N1dUcm9JQWdXaDNpaVdmOXdOcFYyR2JQWDY4bWVBRlp0MDdaai1kdkZWcHFWMFcyNV83NW94Ty1memRtS1hieGJ3TGRVRUdtalprQlJDdkhIU3pTUURjQTFPMlpYQUp4UVB3YkFOWGNUY3pyZkpGcDR5bXhNcGptOXZn?oc=5",
+   "date": "Sat, 02 Jan 2027 01:54:00 GMT",
+   "vu_le": "2027-01-02T03:30:51.669027+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Firefly Aerospace (FLY) Just Gave Investors Something To Think About - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWXZFS0o4a1Via0dUNkxwM0ZEd3dMQm1acl9vSVkzd05IT282Nzd4dzVOcXNDNnVzdXBsN1JzWXJfU2VYOUFmMzFDMDVXVXlaMlNFc2NiSkVHeTh0RHQ0dzdvaFdKU0E1MU8yR3VWdXVIQjY4a1U3RW45MElxSE01QWIxdnZkNWs2aEo0SkdlRU05Q2xUVXMzR1JtN0o5bHF0UW1lWFhzd3RUQWt3TXg0VWY2QWk0WWxYaS1memp0aTBXRzJ0SVVuQXI3UVUtQTV5LVlSSGIwQdIB3AFBVV95cUxQaldRVmNFX3hwbHlweFN1SGdSanUyRmYwcWRrcVBNT1dDVkV2MmNMQVEtZUVaWFhPbjNCWFRkSVJSOWNZN0xVNXZ0LXdfOGwwd3VtWF9lc3lWc0NVV1pMSUZRYkktWFZKNkJfSXl0RExzVWEwa2UxQ1k0V19kaVRlcVFlVVhacXdmY0tCUGJaTGthUlR0cGZKV0lJSG9aR3dOZjJBanlKSEdsRXJmVFJLWnNFS2lRUkx2NkVtY3hoWC1ZSmZZcl8tNFM1b0J6blUxZXhBbm9oYnpLbWJ4?oc=5",
+   "date": "Sat, 02 Jan 2027 03:10:03 GMT",
+   "vu_le": "2027-01-02T03:30:51.669027+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic Is Up 74% Since Its IPO While Amazon Has Barely Moved. Is Amazon’s “15% of Anthropic” Being Ignored? - TIKR.com",
@@ -6436,27 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeEJUQnlMVVdOODh5MUtESEltMWlBYVNfMGVHNTJlVVp4SF9BRTE2YV9xbnBtUnRqTEZKRHBlQXRxY1g0VlczbnUyMUpMenVsUDA2b2xNTnpxTzA2Nk9YNTZJdFFnNUJVenNtTkN0T1ZERzJMc2Z4NEdoRmd2MDBSbWhsOG9qenJKaFE?oc=5",
    "date": "Fri, 01 Jan 2027 13:24:49 GMT",
    "vu_le": "2027-01-01T14:40:56.342669+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Laiva Gold Inc. (Formerly Edgemont Gold Corp.) Announces Completion of Reverse Takeover Transaction - Howl.Link",
-   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5uX1VLV1BUSnFUWnhGcngyYzVWZ1c0RUJVU3BVT1pHdGs1Z3gwYkdxSU5QVjR1M3MwMUU0?oc=5",
-   "date": "Thu, 31 Dec 2026 18:23:00 GMT",
-   "vu_le": "2027-01-01T14:40:56.342669+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNXo5T05SajNma3BJaWlYWUhpa196WmEzazB5bjQ0UmNxNHpmdUpqRGNldzdfSlhEeTMxajZYdWJBTVBySEZiTEk2M2lQc2dyS3BFVm9zU3ZLMmtzQzdnMnBNVG16eTdRVU1fR1pSV2FvZTdJczJqZjVMR2lFY3M1dTV6YU50OGVCRXd1Y0dYLWQzaTZp?oc=5",
-   "date": "Fri, 01 Jan 2027 14:20:02 GMT",
-   "vu_le": "2027-01-01T14:40:56.342669+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic va procéder à un audit de ses pratiques en matière de données et de ses relations avec ses fournisse - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPTEtJaEYwYkpkMXNmblA4eHdIOG03RUdDZ3R6cjk2OEhNY2RHcVpGVFFBaENUWWFnYnR0RE1kUE45RU83YjNHNEZTNFFuZXRMdlN1bi04RWEtWVJyQ3I4YVVET2FiTnZhVFVpc2VmQ1hRQ1l4UXVNbml6ekhrLVNDRmhrdlFTNlhhTmhxY3A3QXZTQUU5RS1WcHhqMElmSGYxcFQ4cmdQX3hXMlVoVW5hTVo3Ri1sSFhwNkxkcFRTT05mYXlPVGNfVEIycUJNa2taRV9wM3ZEUngxQjk2SWVKZ2J1TTU1RE5CY0dOMFRub2huM3lUc3I1WnJOaGRiUk50c2tXSWJIQXRRdk9uN0pjTTdCMjM5d0M3NlJ6QnJuWXRHbXVmak1xWXpmbGp3alhEVlJ6ZW91SU5WVEUzc2pfczF0QmowWkktUDQwMC1QckloSVY1akJMaFEyNko5VzhPRzhZdmpVangwR3JH0gHyAkFVX3lxTE1TTFJfMUFnR0QwS1gtTHdPa0JjeW4xVGFZc0FackFqclROcUhsQUF5NUpZRFkyblhzMXV4TE9hLXExYlB0cWF5Y3cxbXRyUEZyaEl1WnVjUjZBdmpRNFgzdUJDclYzaS10V3dhTmJTR1hhaW5SV2FOZWJ4ZUdsY2dGdHBIdE5lRlVwTUZsR1dUcXU3eVdkVG9PVEN6X0JCMVZpclh2aEJ4UDJDNmNQY3dTWXpzZXg5RUIzbi1vOXBIUUFoSXJUZ2FtdERFUlZtNmVXRzdiNXR3NUJnX3k4SWF0bXlWbGNUSUNIa3IzenN1YjFNcmpnVG50NlJjZlFodF9MTmdxYlJoVmFPcDF4c0t2UFp0VHJ1M1hsUS1IMkM3SVRweXRwdFVKcFVVRWJLd0VmS2xVR2d2Uk1nNlU4YVR5NFd5cFFJWi1qTzM2cHI5Q2FjX3Q3MHkzYnJkaEdZRDVneEhkLWdUd3A2Rkh0cHEwd2c?oc=5",
-   "date": "Fri, 01 Jan 2027 14:06:28 GMT",
-   "vu_le": "2027-01-01T14:20:38.712168+00:00"
   }
  ],
  "erreurs": [],
