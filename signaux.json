@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T11:20:35.508613+00:00",
+ "mis_a_jour": "2027-01-02T11:30:35.273625+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44743.24,
+   "prix": 44797.07,
    "devise": "EUR",
-   "jour_pct": -0.49,
-   "mois_pct": -17.62,
-   "volume": 89.43125525,
-   "volume_relatif": 0.54,
+   "jour_pct": -0.37,
+   "mois_pct": -17.52,
+   "volume": 90.08091546,
+   "volume_relatif": 0.55,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.17,
+   "sigma": -0.13,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795674.8662,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341622.41604996,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "PitchBook: US Startups Raised $618.5B in 2026, 80% to AI - AI Weekly",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMjB0cV9XVlpkbXk2UllxdkJwRXZqd1FTNU1yVFZURkJXZi1DYlBKcXQ5NmdmT0NFVHU2N2J6dnhiMlpIRHZyQ01GeHJQWmJQQ1UwV0RKRXVBdERIMzVFRXdvN3dLaElEeVZMVDJ0UnVTcUZYendUOVBXeURvSThIempoMFo?oc=5",
+   "date": "Fri, 01 Jan 2027 22:56:40 GMT",
+   "vu_le": "2027-01-02T11:30:35.273625+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "4 prédictions 2027 (fausses) qui rapporteront de l’argent. - Graphseo Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JV2dHLTMwMW1tZDZRa1FaTmp6cVVpUVNEOVZBb3J0Z2J0Nl9hcEJoY2pUMXNIZmN2NS0tZXVTT25wMXI4dVBRRzd1SEt4T3ktblZ0Nml3?oc=5",
+   "date": "Sat, 02 Jan 2027 07:55:00 GMT",
+   "vu_le": "2027-01-02T11:30:35.273625+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed, le pétrole et la Chine plombent l'ambiance pour le Nouvel An - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPMGtwbXE5TkI5RFd1RlA2Q1lwRHpVdl9tVVVSam44VEkwVWg5OUdTQ0MwbjJJb2F6MVVwaUJkZkp2OWNFcndvYWFNbXVPVDNtU0xINzBTQ0RGSHoyVFZ2Y1RxdEIyZWQ4YVdDRkY0ang5U1RXd0RGa0hMYzMyd1N1aWkzVVpCQ0RfWnJyRGZRUlBRdHYycWl3WnA5bE14Y0RfYkRWems2RHUwZ0ZFQXdCc0preFVvWFlXMXhsQ1JOcjJVSzdLU0JEeFVIaWc3akNMeWR6a21lWmJhazZMWW84bEtfMWFaYTUtR3o0dVYtTThyWk1oX1JjZDNIWHJ6cUkzTkszNTdzNTM5VGdieEJOdHRGVUZYRlNDSHJsb1I3VmdYSUM0MUVSakFSMkpzU3Vz?oc=5",
+   "date": "Fri, 01 Jan 2027 23:14:00 GMT",
+   "vu_le": "2027-01-02T11:30:35.273625+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Carvana (CVNA) Is Getting Attention Again, So What Are Investors Missing? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMmxIS3FVVkcxQlBKNE1MemNJYW5hU0xycnRFRTlHeVJwRTVFX2hqSmEzSGdjbUJlMk9PUk1jcUg2cUxwWWVJc3ZMSWNDX2FGSnVrQlkxa21NdE4za0FsNWJrSG9hZzlYOGFjWS1SNmZ5bGpHYnMtd3VFZ05zVFhaZmwwVE1ycXZQcV9hT1dHU2tubGJkTlIzcUNzcEJ6SzFrT1Q2TkNXc0JsSlJLQ3JDczNVNW5SY0N3VUZRaFZsSdIBxAFBVV95cUxQNUJwY3FCdk1zUVBxZjlRT1dWSjFXZ0s5c2NCUlZwZUFZRVJuQXVzUXpXMmZhNmMtd1RiNHg4aEY4aXhEa3dtOFRzY0RBMktwRHBpaFhFbmdqZlZCTmh4bFFwcUxVdFhCNk5uc0Q5MFN0NU1VbnNOcFJiOGZCdTlJcE1BazNwSk1GX1R6dnUya3Racjh5eXIySU4ya1FyeTBqSV80SVdLNlUtcDRhNGdWdWdCS2JTZ1hoUHo4bExDQzU5MVVy?oc=5",
+   "date": "Sat, 02 Jan 2027 11:10:05 GMT",
+   "vu_le": "2027-01-02T11:30:35.273625+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "CVS Health (CVS) Is Getting Attention, What Are Investors Weighing? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGVERDUtVFU2RkJMS0JFcVpYWVNqcFJfdHJtQ1daeWZuRGJIdzZYblNWYnRrSURVeEdFSHpIUnlDWlNyTnBmY3JjYXRBdmoyc19Wd1JxWUd1ZXgtQWx1TUxmVFFncU1vSW8tSURWVU04ZEpPeUprMTN4d0NDbzdsRGtyOUMyN3c0czZmVU14ZWdUQWpOUGtEbHJkd2Z2VVphSFRTMUF0OUZrNC1JcldSaDR1LVVucEp6bk84VGR0Znl6SFFleTZn0gHMAUFVX3lxTFBBYjdvclB4VjMxd0VmUXBhTXVrMHNzM0duaUxwR1VyTjlNaEFFSzY5VmdkQ2I1M3ltRmo4MWNBM2lVV2FBWHI5eGlaanA1a2V0VHRlVm9UZFotSzF2eWY4NXQxVUdyVnpnb1BVUGlRQlNGTVpZUTA2NElhUjFweXpIa2lSVmp2NVpncmVnX1hhdVhFbHRMOHhsVFFoZklUTlhWZmxzcU5CZTZ2a09MMS00c095a1JGVzlQS0ROTUt0bExOd09OMFJNRWppVg?oc=5",
+   "date": "Sat, 02 Jan 2027 11:10:35 GMT",
+   "vu_le": "2027-01-02T11:30:35.273625+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is FMC (FMC) A Bargain Following Its Dividend Freeze? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORmlkUG5MX0pHb3VyUEs5aHlHRGZrcmFzSEVfTjJzWDZvaWdib1p3dDhmdms1ME5RZ1V4VjNJOXgxcDh1RGxUTE5vYlZlbURwUnd3R05rS1RZLXZzQkpqd2o5TVg3RVFMNVNYd2xBU1hVVzZrOUsyOEFQSXVmN3hnMEpEb0dTSTNzd3VwV3BQNW9NVDJyMkFWTWdQaUxDVGpwdWZCTmxqUl9Xb3VrT1pZ0gG0AUFVX3lxTE90MG41SDJzNUFaM09VTEVJLUJMRHoyV3BJYW1LREZfOTJGNlZnT2pDWHlSdXhTQVowZGx6akhZZkJHWDkzMEFIMjhFalcwVmhLRC01aUg2RjF6OVdKZWpWTDNxSXpOOTNpS01pZkFsWldsY3BBSXRKdmlWdUlWalVOeFdYNjQ3aEZYUnN4bDVwWkxiS2lyQ0Z3cUZ1SHdUWnI0WF9FQTVVckpGUE9VX3JsUFZzTQ?oc=5",
+   "date": "Sat, 02 Jan 2027 11:10:02 GMT",
+   "vu_le": "2027-01-02T11:30:35.273625+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic affirme avoir transmis « par inadvertance » deux ans de données utilisateur à une société tierce et s'excuse pour le partage des titres de conversations des utilisateurs - Developpez.com",
@@ -6414,48 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3dqdWVabVNaaGt1Q1FHOEhEay1acWh3NUUtQVNlSERUa1pmeGlYbHNELVRhZXpXaHBKOWpVb2lUSUhrMEg1OXJPbUVLZEJjTHk3YnZQRUlYNGMyQ1N3enNKaUFaRkdtWDRkWjhTcHF3dXNGbVFFMXliUEUxTl8wdGctMTJVWkY2VmxTeW0xLWZ1a1l1MFI3WFVfZ3dIdC1DWjZHeXRucVB0Mkl2?oc=5",
    "date": "Fri, 01 Jan 2027 19:05:38 GMT",
    "vu_le": "2027-01-01T19:50:37.623577+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "AlphaValue initie le suivi d'Exosens, le titre grimpe - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZHhpYTgxU2V5a3ZpUkM5Yng2bmppaUl5emY3Z0pmVnJ5YS10NnZwaFY4bEpMRmdGSThrLVVDZ1FEbi1kTzFyWElmeUlTdFQwNU9DWXlwX1lMOEpHZGpuMDNzdnZPU3EyenlfR19SXzFjNEg3RUFTdmRPUXdPMHZnaklmcDVGTmZjc0JsSXNsVjUwbHlIaUJUNmxaVGhjSTFDY3BQTW9Qa1JLdGZfVVZKQ2pFbU5oZENwZHl2dFgzX1MzUjVRbEpLdW1aLVByYTRObmJEM001cllnUmFNc3ZTdC1tY1ROcTh3NmhfVHNwUnNfblIyVXVyWExWSUdnc3A0UXZsZGRfSnE0ZE9OcEg0Z3RtMTNoYzFwQVFGRmUyQ1BNQ3V1RldwVW9vR0ZWS2h2Q2pWTA?oc=5",
-   "date": "Thu, 31 Dec 2026 19:58:00 GMT",
-   "vu_le": "2027-01-01T19:40:34.920140+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb0cyN3JCdFRsZHcxMDFYaURCQzJVc2JVb21XSFVUZjA4SG1jM3ljeFBQSVRCVnFCd0FCZkMwemJrX3NueFZEVVZzNkpCZURLMmFtSGgxTUd4SEh5RkY3azB5QmN3NmwxR0c3djVSNGlrS2VkSDVTTVJ5T2RMZktWYWpJZ3Ryd1ZDaGl2TFZyYVdzZmJxQ2xKZGdGbEx1NVNPbEt6NEpkS29ZOHVfZnIxMkgwcFU0UU5pZ2Q5bElMc3A4Y0NnUjF3a1JDMHZIT09MUHlCRVRtd1c2Y1loWkhjaVdxLVAxSURJdTdYWHg4NGxUZw?oc=5",
-   "date": "Fri, 01 Jan 2027 19:32:25 GMT",
-   "vu_le": "2027-01-01T19:40:34.920140+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Jan 1, 2027 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0lFejFlbV82SjdhTktkM1lERngtYl8xazVyQ3E0dFJoUGZWYnFBTW9wNkQwSGhyaDR5Z2dPaU5FRDU5aG14RW5zWXRvaDFDakRvR1lGVWdhcnRBT0RaZ3NzS2g4MG9RN29jU3E0bDJUdnRHbTdyVkZudlZQY2d3eElwUjY0Yjh6MEdxN0N1aUdnWmI0TG82SFJhNGZsVU1MOEM2NmdMamxGZENNa3c?oc=5",
-   "date": "Fri, 01 Jan 2027 16:05:24 GMT",
-   "vu_le": "2027-01-01T19:40:34.920140+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Buy Coinbase Near $95: Users Are Fleeing Binance, Giving Patient Investors One Reason to Size In Slowly - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXBXT2FGRmxKakdVVk9RZUJoclFrRGhKMlJkYTJKOW1DZFcwRUcya2toNjhtLXpyTkFYVlI4ZE9UVUNyUk05cXF5V2oxUHFuVV9iNU9ONFcxdjZOdkZTUUFQTW5VczhrMTdubFZfUTVfRWQyV3ZiZFBqejg1Y25EMjJlY190VHpyNTc4bGZFUDNGVTJEY2c?oc=5",
-   "date": "Fri, 01 Jan 2027 17:57:58 GMT",
-   "vu_le": "2027-01-01T19:40:34.920140+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSndweGVUemJMbjZqU1ZBWTNPczByNTZSSVg5LXYtdGVjQUJZeC1yUGZ3OUdrc2dWcFNPcFRHdHJPQWJwbWFJN2EwbFRoWDhqS044dkxvR3c2bXlUd0J5WERhT2o5OW1SUjVwWDRpX3VGWW9PNHZvaXk1R2xfNHpFRUljYXNSUk9EeVE5SUFPS1Y3UGRZbVFTSVdobWVWa0ZPT0JlY1JaM3poRDF5SWM1WEJyaFNSTWRvSjA2R0RLd2xxNk1zYU1uZU1YOU1ZNlBRbUp4S1BDQjZuSC1leFBFczdNU2Jqc2Q1SUpkcjRZa0ZVbWxxRUpaRjF4ZktfUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 19:20:24 GMT",
-   "vu_le": "2027-01-01T19:30:51.884267+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K - FXEmpire",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUHF2VjZudEk2bzQwZnRTX0QyTThGbG9nSV9TUHZDTVFtbTlrRlBlOUR6a1ZrNDVYVGpuYWR3OGVCeTY5Rmk1MnBJTGd0eTBpd2E1REdzWlY4OURCTGh3WjlJZXNsMGlheVNMMURibGlrM19YNy1Gb2xIaDJDUGZTRmhjZ2RRdEN0cnVxU2pwLUhSMkc0cnQ3NXBHakxKc21pWElvVFJmT0VZc3JvTFZVNGNkVWNJS1hUdVF4RURQbWx5TE0?oc=5",
-   "date": "Fri, 01 Jan 2027 19:28:52 GMT",
-   "vu_le": "2027-01-01T19:30:51.884267+00:00"
   }
  ],
  "erreurs": [],
