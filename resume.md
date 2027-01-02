@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 144.7 USD, jour -5.65 %, soit -1.3 sigmas (1 jour sur 6), mois 37.95 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44586.54 EUR, jour -0.84 %, soit -0.3 sigmas (1 jour sur 1), mois -17.91 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44503.12 EUR, jour -1.03 %, soit -0.4 sigmas (1 jour sur 1), mois -18.06 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; ce sont des mesures de risque, pas des conseils) :
@@ -46,8 +46,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498876071.1596, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498808, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300315, PER None, volume x2.84 la normale
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400009, PER 47.6, volume x1.37 la normale
-- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795673.48479998, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974316, PER None, volume x0.63 la normale
@@ -328,6 +328,25 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Has $900 Billion of Bills on the Books - 24/7 Wall St.
+- [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
+- [Bourse de Paris et Europe] Zalando sur une note de lourdeur, Deutsche Bank s'inquiète des perspectives - Bourse Direct
+- [Bourse de Paris et Europe] Arkema augmente de 7% son EBITDA au 3e trimestre - Bourse Direct
+- [Intelligence artificielle] Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - Nasdaq
+- [Rachats et fusions] Baazar Style Retail Limited agrees ₹400 crore Priority Bags deal - Multibagg AI
+- [Rachats et fusions] Citizens JMP - Middle Market Investment Banking - yespress.io
+- [Rachats et fusions] Ghanshyam Hansrajani lifts Mayur Leather Products stake to 29.51% - Multibagg AI
+- [Rachats et fusions] Steven Lipin - yespress.io
+- [Rachats et fusions] Egan Nelson - Senior Deal Counsel - yespress.io
+- [Rachats et fusions] AfamiaGroup - Capital and Transaction Advisory - yespress.io
+- [Rachats et fusions] Paul, Weiss, Rifkind, Wharton & Garrison - Global corporate law firm - yespress.io
+- [Rachats et fusions] Sterling Infrastructure Agrees to $405 Million Birdsong Deal to Expand Southern US Site Development - JournalArta
+- [Rachats et fusions] Maneesh Bhandari - yespress.io
+- [Rachats et fusions] Munck Wilson Mandala - yespress.io
+- [Rachats et fusions] Navigating Nigeria’s Competition Law Framework: Compliance Obligations for Midstream and Downstream Petroleum Operators -By O. M. Atoyebi, SAN FCIArb.(U.K) - BarristerNG.com
+- [Crypto] Trade Crypto CFDs Online 24/7 | Tight Spreads - ThinkMarkets
+- [Crypto] Bitcoin is Predicted to Reach $ 50,684 By Jan 07, 2027 - Cryptonews.net
+- [Crypto] Oil surges 10% in weekend trading as U.S., Israel attack Iran - CoinDesk
 - [Anthropic] Who Is Daniela Amodei? Age, Husband, Kids, Net Worth - Fello AI
 - [Marchés mondiaux] Tech rally lifts stock markets after AI turbulence - AFP.com
 - [Bourse de Paris et Europe] Automobile : après la reprise de 2026, cap sur une année 2027 "incertaine" - Bourse Direct
@@ -436,19 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] US chip ban may spur China's tech growth - chinadailyhk
 - [Intelligence artificielle] 3 US AI Infrastructure Stocks as Marvell, Cadence and AMD Face a Strong Dollar - Yahoo Finance
 - [Anthropic] Is Anthropic Stock a Buy Below 170? - The Globe and Mail
-- [Anthropic] Anthropic Can Dominate AI And Still Be A Terrible Investment, Warns Analyst - Stocktwits
-- [Marchés mondiaux] US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation - AFP.com
-- [Chine et Asie] 13 CUHK projects funded by 2026/27 NSFC/RGC Joint Research Scheme, Collaborative Research Scheme, and Young Research Scheme Securing over HK$22 million to rank first among Hong Kong institutions - CUHK Communications and Public Relations Office
-- [Défense, énergie, matières premières] U.S., Israel Launch Iran Attacks; How Will Futures Open? - Investor's Business Daily
-- [Défense, énergie, matières premières] Arxis, Inc. (ARXS) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Défense, énergie, matières premières] Want $32,000 In Passive Income? Invest $200,000 In Each of These 3 Dividend Stocks - 24/7 Wall St.
-- [Marchés mondiaux] Wall Street Posts Fourth Consecutive Year Of Gains Despite Year-End Losses - BusinessToday Malaysia
-- [Petites valeurs en croissance] Fairfax Financial Holdings (TSX:FFH) Stock May Be Undervalued As Earnings Support The Price - Simply Wall St
-- [Crypto] Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow - PrimeXBT
-- [Anthropic] Anthropic Sent Your Claude Chat Titles to a Third Party! - Medium
-- [Anthropic (FR)] «Cyberapocalypse», IA hors de contrôle, OpenAI en Bourse… Les dossiers chauds de la tech à suivre en 2027 - Le Figaro
-- [Marchés mondiaux] BCCL shares jump 11% as December coal production rises 11.3% - Business Standard
-- [Chine et Asie] Geely: Encouraging Developments For Chinese And European Businesses (GELYF) - Seeking Alpha
-- [Chine et Asie] HKSAR urged to build on 30th anniversary milestone - chinadailyhk
-- [Intelligence artificielle] China’s growing AI chip industry raises prospects for global supplier diversification - The Nation (Pakistan )
-- [Pays émergents] FIIs pump Rs 6,469 crore into Indian equities: Will 
+- [Anthropic] Anthropic Can Dominate AI And Still Be A Terrible I
