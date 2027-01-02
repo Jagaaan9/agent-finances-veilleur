@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44612.48 EUR, jour -0.79 %, soit -0.3 sigmas (1 jour sur 1), mois -17.86 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44433.68 EUR, jour -1.18 %, soit -0.4 sigmas (1 jour sur 2), mois -18.19 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -332,6 +332,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Nasdaq, S&P 500, Dow Futures Pause After Strong H1 Rally Ahead Of Payrolls: Why NKE, TSLA, NIO, MU, LUNR, CVKD Are In Focus - Stocktwits
+- [Bourse de Paris et Europe] GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama
 - [Rachats et fusions] DXYZ, NASA, VCX Jump Premarket: Kevin O'Leary Says Betting On SpaceX, OpenAI Or Anthropic Alone Is A ‘Mistake’ - Stocktwits
 - [Pays émergents] Ghana Leads African Stock Markets With 68.09 Percent Gain As Nigeria Ranks Second - THEWILL NEWS
 - [Anthropic] Anthropic Admits Claude User Data Was ‘Unintentionally’ Leaked; ANT Stock Falls - TipRanks
@@ -442,6 +444,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Catalyst Watch: Jobs report, CES, and SCOTUS eyes prediction markets (SPY) - Seeking Alpha
 - [Petites valeurs en croissance] Opendoor Technologies (OPEN) Launches Rails To Bring AI Title And Escrow Tools Enterprise Wide - Simply Wall St
 - [Petites valeurs en croissance] What Fortinet (FTNT) Bulls Got Right Before A 169% Jump - Simply Wall St
-- [Petites valeurs en croissance] 3 U.S. Automaker Stocks With Domestic Plants Facing New Tariff Pressure - Simply Wall St
-- [Petites valeurs en croissance] Constellation Brands (STZ) Faces An Earnings Test As Undervaluation Narrative Holds - Simply Wall St
-- [Petites valeurs en croissance] Coupang (CPNG) Is Getting Fresh Attention, What Is The Market Weighing? - Simply Wall
+- [Petites valeurs en croissance] 3 U.S. Automaker Stocks With Domestic Plants Facing New Tariff Pre

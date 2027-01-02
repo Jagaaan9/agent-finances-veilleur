@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T05:20:35.009664+00:00",
+ "mis_a_jour": "2027-01-02T05:30:36.174226+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44612.48,
+   "prix": 44433.68,
    "devise": "EUR",
-   "jour_pct": -0.79,
-   "mois_pct": -17.86,
-   "volume": 49.95906048,
-   "volume_relatif": 0.3,
+   "jour_pct": -1.18,
+   "mois_pct": -18.19,
+   "volume": 51.4916695,
+   "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.26,
-   "rarete_1_jour_sur": 1
+   "sigma": -0.39,
+   "rarete_1_jour_sur": 2
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nasdaq, S&P 500, Dow Futures Pause After Strong H1 Rally Ahead Of Payrolls: Why NKE, TSLA, NIO, MU, LUNR, CVKD Are In Focus - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdkRBQVAtdmNlMnhhZ1lUMDU0R0l2YUU5aks1MWwzRW1yblNqRmtLb2VkbXFZalZSd0VsSy1KbTNsSGwwX2h1NlpwNDJ0cmdFelhET3NneFRVZlItTktYcldSd3pKbTU2M3F0Ql9pY2ZKbjNlTG1kbjVuRktEZUItaU1xaDdYdFhGc1lXdy1mNU9yaXVzc1lUMzY2bXRFNzc4MEhMUFdvV1dReVZIZWlXWlZHZnl3dFJUNHVJWTZ1NU1uWm4zMk5fQ1NXNDdMRTFNdi1Ya0c5bjBJbDF1QWc?oc=5",
+   "date": "Fri, 01 Jan 2027 16:41:38 GMT",
+   "vu_le": "2027-01-02T05:30:36.174226+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
+   "date": "Sat, 02 Jan 2027 04:38:49 GMT",
+   "vu_le": "2027-01-02T05:30:36.174226+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "DXYZ, NASA, VCX Jump Premarket: Kevin O'Leary Says Betting On SpaceX, OpenAI Or Anthropic Alone Is A ‘Mistake’ - Stocktwits",
@@ -6442,20 +6456,6 @@
    "titre": "Coherent Is Betting $601 Million on a Chinese Supplier for Its AI Lasers - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGlOTnVxTFR4R3JUUVpVNGhTYVlBM29fdzVqcGxwb2ZNN2dwQTFvS2VUaWhPZmYwWWdYamhiT0pueldteDNRcTR5T2d6YklhMFJJQV8yTFNIcl9tRVJUNjRsRDR4VVJKakF0bDVwamFGZFN3Qm10RW1TWTFFcU8tZ0xZSGltektLdmFHNkMyaDFPWUpKZkZ2cVBQcFdRTmhhLTY4UFp1MVRHX1dQamZUU0RxdzdhUQ?oc=5",
    "date": "Fri, 01 Jan 2027 15:18:00 GMT",
-   "vu_le": "2027-01-01T15:30:37.490348+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India (Sensex) - How Nifty, Sensex and 12 other indices performed in 2026 - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOXzZab0t4ZVRzU2IxZmFhMFM5ZUZkQ3dQQkc2bEhIbUVSc1BSS2stRGdMQ1BTWEVKbE1YUU84U2JDNV9iWnNvb0doeWdMdGVCQkhXRVNqVXJkaDNqMTN5dHk0czliTWU1SE5jeHdZczBid1lXSGJXQWFHakRUdUUzQzRBejI3NTRlU2pOZEExSW5iRlRVM19sT09hNjFUcTNaZW1ieXI4TzYxeVBRMU9QTTJWaHVKN19LUnFlMkZubDVxNkxmM0VSbmowVEx0ejVtVnNMS1hPaw?oc=5",
-   "date": "Fri, 01 Jan 2027 14:04:25 GMT",
-   "vu_le": "2027-01-01T15:30:37.490348+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSGVfdEJwSldxVThKTjVBeEtZZldwclFCczNmVlB5cmtOM2hpTVZ1RkN6ekVYekVNbk5hWUFqZkNXME0xc0hjaG5hS0szdnhpY2pBYS1aUTRxM3hUSnZkeFd3bmUwX2NQOFNaNkU3NTIxbVd6OEEtVXFaVVhiUnktWVNWamFCOTFTeFRwNnVjdzd5M0RUMXJ4eg?oc=5",
-   "date": "Fri, 01 Jan 2027 15:09:18 GMT",
    "vu_le": "2027-01-01T15:30:37.490348+00:00"
   }
  ],
