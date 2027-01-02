@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44841.61 EUR, jour -0.28 %, soit -0.1 sigmas (1 jour sur 1), mois -17.44 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44753.95 EUR, jour -0.47 %, soit -0.1 sigmas (1 jour sur 1), mois -17.6 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -332,6 +332,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
+- [Anthropic (FR)] Anthropic refuse de divulguer son contrat de 120 milliards de dollars avec SpaceX. SpaceX non plus - Business Model Analyst
+- [Marchés mondiaux] Wall Street ends 2026 with annual gains despite fourth straight daily fall - Goa Chronicle
+- [Chine et Asie] China (Shanghai Composite) - How Nifty, Sensex and 12 other indices performed in 2026 - The Economic Times
+- [Chine et Asie] Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times
+- [Pays émergents] Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices - DD News
+- [Pays émergents] Syncom Formulations (India) shares jump 10% after two-day losing streak. What's driving the pharma stock higher? - Livemint
 - [Pays émergents] Bangkok booms, Jakarta busts: Philippine stocks sink to lowest year-end level in 15 years - Bilyonaryo Business
 - [Anthropic (FR)] La revue 2026 des LLM de Simon Willison : agents, code et une introduction en bourse d'un billion de dollars - news.lavx.hu
 - [Chine et Asie] Taiwan Cites Hong Kong as Warning Against Relying on China's Promises - ClashReport
@@ -434,11 +441,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices - DD India
 - [Pays émergents] Trump says - https://www.indiagazette.com/
 - [Défense, énergie, matières premières] Looking for Triple-Digit Upside? These Two Mid-Cap ‘Strong Buy’ Stocks Fit the Bill, Say Top Analysts - The Globe and Mail
-- [Défense, énergie, matières premières] These 3 Dividend Stocks Turn America’s Grocery Shopping Habits Into Retirement Income - 24/7 Wall St.
-- [Défense, énergie, matières premières] Space Stocks Remain 300% Higher Despite Recent Correction, Chamath Palihapitiya’s Research Shows - Stocktwits
-- [Défense, énergie, matières premières] A 67-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Watched a Rough 2026 Send It Down 26%. Here’s What’s Left of His $40,000 Gain - The Globe and Mail
-- [Défense, énergie, matières premières] Prediction: Here Are the Most Promising Canadian Stocks for 2027 - Yahoo! Finance Canada
-- [Défense, énergie, matières premières] 3 U.S. Copper Stocks Retail Investors Are Watching After New Tariffs - Simply Wall St
-- [Défense, énergie, matières premières] A $10,000 investment split among RTX, Northrop ... - Pluang
-- [Défense, énergie, matières premières] Can RTX's $53M Expansion Scale Its Advanced Radar Production? - The Globe and Mail
-- [Défense, énergie, matières premières] 5 Stocks That C
+- [Défense, énergie, matières premières] These 3 Dividend Stocks Turn America’s Grocery Shopping Habits Into Retirement Inc

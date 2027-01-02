@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T04:00:35.865361+00:00",
+ "mis_a_jour": "2027-01-02T04:10:36.882407+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44841.61,
+   "prix": 44753.95,
    "devise": "EUR",
-   "jour_pct": -0.28,
-   "mois_pct": -17.44,
-   "volume": 36.75641132,
-   "volume_relatif": 0.22,
+   "jour_pct": -0.47,
+   "mois_pct": -17.6,
+   "volume": 37.67985266,
+   "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.09,
+   "sigma": -0.15,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNNVlGeEdrZzhWbFB0MkQweko0Zm0ycy1rZlY4Vl9wNWozQXMtWG95azE2MUdJMGgyODRwV0djMFpNOHpEWFRhTDlxU3lkNVFZa0JhUTFVTzk5YXNDajA2R1JVRG9LaGoyM0hsem1leDJiMnNQZ0thSkRZejJpMDd1TUh1VlJjalM2MkRiNEdBaU9LQlFZa0Q3MG1GTFpvaVVpMmlscFdnTUxXMkszakUtcDRkQWNOMDdIdUFkeHl1NEdycDU0OFZFVUlCZjc2RHRvcEpDeWtXeUlYSFViQWJ5SVBlX0c0YmxLYzNadGFuWG1DOExfYkxVbFVvTU9nV0VTY0Q2RTVXRGtHY21QSGhuWm96VDBKMFlPT2l0d0pCNE5FcE0?oc=5",
+   "date": "Sat, 02 Jan 2027 01:06:02 GMT",
+   "vu_le": "2027-01-02T04:10:36.882407+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic refuse de divulguer son contrat de 120 milliards de dollars avec SpaceX. SpaceX non plus - Business Model Analyst",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ3ZDWmIwLTBNX0tTb3hkeG1qZGxxRUdBcGQ2N3lxZF9NTHdWTWZ3b0FwcXZHTVQ3UnJRQzZhdHhBcXByTWYxcFo5NXA5Vm9yWkMta3RIaE1oZXhqdnFiaFRsd1c2UnJpeldLQXdFbURodzNZY1RMcEZCQmVjYUV0bE4xX0xGcktETlhMY0VucHlndFdqUUFnYVlacw?oc=5",
+   "date": "Fri, 01 Jan 2027 13:00:00 GMT",
+   "vu_le": "2027-01-02T04:10:36.882407+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street ends 2026 with annual gains despite fourth straight daily fall - Goa Chronicle",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVBDcGpZVDdla3FCT2hBclpIMGdNRmNtTmpPZVQ5b2p2b0dnQ2NXNTF2Nm1BVVIzSjRxODB3cmN3ZjNZVGRuODBtQktYbGdNdGJUZG5vMlFtek9sZFZrRDdjNjhUZ1BlQnNqYVQ4eHJpSU80Qy1PQXcyejRwYWhSM3BNVl9HYU9TaVZuTDNLVnNMdC1UZFZIcEg3MG9lMkFJNHc?oc=5",
+   "date": "Fri, 01 Jan 2027 16:33:15 GMT",
+   "vu_le": "2027-01-02T04:10:36.882407+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China (Shanghai Composite) - How Nifty, Sensex and 12 other indices performed in 2026 - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeG5NVVZrUzFLd2RQRThrZ29MUWtabmRxUXgtcEZHNnRBY2JJb0hFcWNZVXdYNVRlVEhrMDZzZjlLbk1HLUM4VnVtVkxhNTFwa1RHU1BYLTcyQlNUQ0tuX2V5UkNBa3o3NHIxcm1BMERBbThmU2ktdVdwVTlsVXRUdkxwY0RxaVhjY3BVbkcyRjhmRVRVZkhSSlNKT1I5UnhlZVllOXBaZ3NYc3VyRlVfRlg0NGxfTnJPTEFhTGxvYXR1Zl9NRERVLXZ2VXNsdkVTSmluRXJFbU5ZUk03c2ZXUlJfWUdCWXM?oc=5",
+   "date": "Fri, 01 Jan 2027 14:03:10 GMT",
+   "vu_le": "2027-01-02T04:10:36.882407+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cno?oc=5",
+   "date": "Fri, 01 Jan 2027 06:05:36 GMT",
+   "vu_le": "2027-01-02T04:10:36.882407+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeXN6NE9UdVdnUjNsd1J1T0daZXowZWVPMnNBT0ZzX0RYREZaSldjS0RMaE0zQVdlNWc1VWNKVDMtZzh4cnBnZmdRRjA0U1hEcUVpOVkwZFlaYW1Ec0lnd0U1SkN0UGpLWTQtMV9Sd3VSSjJrYVlZWkdYVXZqeDEwZjJ3XzA2RDFQdjJGbm1fSEh0aXdGbWQ2OG5QT1dSTEZlZkFhSFdKcDByTjlGQ1MwZHdBX25MZ2o2VktkUA?oc=5",
+   "date": "Fri, 01 Jan 2027 11:44:52 GMT",
+   "vu_le": "2027-01-02T04:10:36.882407+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Syncom Formulations (India) shares jump 10% after two-day losing streak. What's driving the pharma stock higher? - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNLUpkcmFRUEt6bXExNVIySy00TGpmWGZUQVdoelJMTGNIV3dGVFFBZ3FGTklFaG13cFhPcHlHYnZaY3BUT0ExZTlFSy1hQ29aazlvVVBsWktPTkU5U29TUi1vN2o2YVdrNm9CalBjWUhaZzZFUWJXN3NJV3NfMERFU2JhSkpBamhIZUpNOUFHa0xLUVowemYxOG84b0doenFGWjJEWktJbUQzNkEwU0JxVHpITXNXS0llcU4yamd6VV9JTklaVU5QLXkzUEdtVXE4SjZrVVVZaFgxOU5xRWZON3dRYi1YRF9vWGV5bk9XUnFpQURKRnM4RklsN1ZGSzNNbXBRc0RTb9IBjAJBVV95cUxOamczc2RZZWVQSGFNaDVmOTZweWpwbFpGa0ljdjBuVk5wdldENTFnUWszWE15ZVBMUGs0VFlvTUVhNzBtcnlCWVI4VnZFcTg0akVWLUtESnd6aWlybVNvU2V6YTYyNjhpbzYzejVsYzZpVmFVV09vR2tPWWtxWW5GdTNuX3RnTlE0RW50ellpRlI5U0JCTExMdEUxRWFHN3R4anZQaXU1anoxaG9VZmhSOVl0cHN1ODN4QXEyektWZ1pBMFVNZ3FGZmxObnFBRUFYejQzd1loQUFDWXlNTFRwT092OFRCeG1WQ296UUZJeE9YVUV6bnJkdExaOHVfZUJaMmFVdnlqSHZXOG5E?oc=5",
+   "date": "Fri, 01 Jan 2027 09:44:47 GMT",
+   "vu_le": "2027-01-02T04:10:36.882407+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "Bangkok booms, Jakarta busts: Philippine stocks sink to lowest year-end level in 15 years - Bilyonaryo Business",
@@ -6408,73 +6457,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWSHhmd0tGN2xwT3VEdHZJNjRiWGpuVjBOQm5OdnJ2bnhKd3pDaDBtSTgzQTBpRHZMb1B3Vnd0UmZvdkd2bTBmdGhZODlKaFBqMDlTazhuUkI2eEs5cWpsc2dPNA?oc=5",
    "date": "Fri, 01 Jan 2027 13:49:09 GMT",
    "vu_le": "2027-01-01T15:00:38.137314+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "US 23-hour trading fails to lure significant funds from Hong Kong, broker says - clb.org.hk",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeVJnUi10WDMyMzI3YzBCMTlKdk5GTHAxWng3RVJzV2JpOWJEcE51TmhQcDV1aEZ2dkJmRUI3VFd4VHFVOGptWkZJMTVNX2toWFFwdVlnNjBUM2JTaXNQTi11bWQ1U3hhXzZ3TWVBcElNM29KRERydm1MN3MzYUtnVnFnN3dJQlBWMXZNUHpGbGFidEpXMFZoUFpjR3AtZlE?oc=5",
-   "date": "Fri, 01 Jan 2027 11:44:12 GMT",
-   "vu_le": "2027-01-01T14:50:35.533530+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "RDDT Stock On Track For Worst Single-Day Drop Ever — Analysts Cut Targets Over Google Search Traffic Concerns - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWXU0NnNtM2lkZU5NRXN4ZVFiTmdHeFpYVzQ5MU80RTNOOE1XdU9SdEJJaGV6X0pxbF9PUTkxV3hrby1IcXBEREJURHV2VzE4VS1iRWlDbnRwa2t0cXpwYzlVVEZmZXZoUmd4RF9Gd01KT2VBaVRLeVZDVzJicHdRWnZJMWM1MmNmZUdqVDN1cUQ1ZkVwSGpEY0FmS0gyaXVDMmpzbWdUTWllLVVrbHV2WktSQnJaSllhaThSZzBXVENkeXRpMk9qRWt6clVQeExRMUJhZ0hSdDNVbTZQektaSThMRHJZWG5IMDRkUnlINVZnQV9nUlFsZG5sTTNCRDht?oc=5",
-   "date": "Fri, 01 Jan 2027 04:59:14 GMT",
-   "vu_le": "2027-01-01T14:50:35.533530+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "No stock market high for over 2 years: Will Sensex finally break the bear grip to hit 1 lakh in 2027? - The Times of India",
-   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWkZOcFEyVkhTMUlCYmdaejBfMlZPeVVUcnNqblo1SU1NNHpJRERJZmJuX1NtZTlKLUVVd1NLTF9NWVBUS3Nlc1Q5bnVibHNsLTk3Ym05VDBNcEdDR2x2ZWoyRFpGQmNuN0NpLWpEXzBGckh0eDZzVV9kSm8wNlNuZlNwTnBzUTFmSF95NVRlYjlQU0ZqVGxrdXNfUUNaaGdOQW9uQmU0YkVXRGZHR1pxeHVoX2xMNlFOVmxlWmlnaGZ1ZWpRLWlCWjd5SjJKREdsaTQzM3duY2RuME9RT0dmaTF4c2Nkb3ZUcUFiVjBZV1BBQk1nUnkwTnFDYmFPU3JtN2thWkx2LUlGaEt1YVhCRlpMTdIBmAJBVV95cUxQa25DNUZHOEZPYU9jNjMtNHJkYTVzSXNzbHk0MXhaRlg5TlR3dTdNY2pDZVYxdTJNQVNrMnRMdURTdEVBSThFbjJ4Z2JOalV6Vk9BSFFKTEx0MGtSNC1yUnBsYnk0ZVNfMDZYZm1oMFp1TWx6Q1FRYmRGRG1pRUFncEJFY2MzcVlCY0tDRGhiYkZveHByZDVJdy1VSzRwV3FtSHZXcGx6ajdYUFJuMW1TdkpZUEhTSU1iZVMwM2Jfd2F3Y2ExM0JCMm50Slg2eGVwSlluTlRabGtoQ1hCYmJyM2Y4Ylc5ODZGdnJ0Tm93d2swd1ZxVmIxek9fUzlNemRkc1l5WjRCWnZKV01iWVRXNndDVXpmZ19y?oc=5",
-   "date": "Fri, 01 Jan 2027 14:41:00 GMT",
-   "vu_le": "2027-01-01T14:50:35.533530+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Tom Lee Says Wall Street’s Buyer Strike Is ‘Largely Over’ As Chip Stocks Post Best 2-Day Rally In 24 Years — Warns Against Playing Defense - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ2hWanV4ZHR6NmRfN3ZOVTg2LTR0bGE0QkdZbDRsWF9GY1psX3dEbVdudHJKUzVVWFNsRnF1YW85R2pxc0s1dVJZSjFRWTgySzdMRDBaNzhWbVlmTWdIVnVnU0tKcG1pM1QwU0l6d25VQjh5YndXOUo2dVN6d2tvTkQxSk5ONzB6WjR3Y0pfdTZRYnZUMVU5R2J1bkZXM0NWUkpqZGxaN0xYb0c4QzdtQUhYRnhvNWkxNTh6NU40dDdyVjAyd0xVVnNSLWtUQTU1d3lv?oc=5",
-   "date": "Fri, 01 Jan 2027 04:40:14 GMT",
-   "vu_le": "2027-01-01T14:50:35.533530+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNEk2ZG1aTG44SFhlZml2Rk5kSDVnWkZyNm1sWlhzMUtVWEZtUG50d0U3TUZ5T0N1R3FScl9DeGtkWWZlOFdEMmxzY0g1TUc0OHE2a0VUS3h1UF9QQmEyQWQ1WVczNWNoQ2E2bmFrVDVVTWowU2ctSVVmdG9fVHdXMDg2YWZPOEZXejNrVHBZQnlqNjdMeWZvdERFeDBrSVVhWTc4V1Y1d2F5ckQ5MXpaUHVJcjB6c3RVRnlIQVUxNEcwQXpoX1FGTWVvOGo0Z0NUV0w0?oc=5",
-   "date": "Fri, 01 Jan 2027 13:00:00 GMT",
-   "vu_le": "2027-01-01T14:50:35.533530+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic Is Up 74% Since Its IPO While Amazon Has Barely Moved. Is Amazon’s “15% of Anthropic” Being Ignored? - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeHBRUFFSaVVTTEtnQ2V2dEVueHQtb1pNSzM3N3ozNXJnaHNlLTJVTDdLdFZxRm9URDZKTGRXNVZfNnlCS1A3M0dsLWRtRHFyODFHRV9iTmdOVEdoeC1PMjRWRkdnRllyVVpqRVZ6aHYxUFVoUzNjZkhQdlJmRG8yVTdIRXA1TGFTQThtXzNETkNKRGI0OXBuSEdzaGQ5bXhZaXU0bXhQczNyb2hFbVg4cWZaQnFkbXE0UTBucVRNd1ZpU3hwOFRETWlnY1FIQQ?oc=5",
-   "date": "Fri, 01 Jan 2027 14:26:32 GMT",
-   "vu_le": "2027-01-01T14:40:56.342669+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Believe IRHYTHM HLDGS (IRTC) Could Rally 25.25%: Here's is How to Trade - Zacks Investment Research",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOVJ4UGNpWERHMXYwZDFhSU5Za2JTbEdvU2lFYnZKTW9qenU0SHl5dHhmeXZBNTFTWlQ1bmlqclZBNjZQbnVVZlN2M3VSLURJOWV5UGltODk0SDVPRDZTTERfdTY2OXdRaEhOaTBmXzdPT3FTd0tLcm5HaEtzMXJSWFRQRmsxMHpTV0d3QU84a0plT3B3OExFcUdrX2p6R25hWFBCSXNiQWsxUlEtcV9tOEgwZ0VOY2EwUEtvamV3THlCOHdwa3c?oc=5",
-   "date": "Fri, 01 Jan 2027 14:30:49 GMT",
-   "vu_le": "2027-01-01T14:40:56.342669+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
