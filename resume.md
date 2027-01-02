@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44942.07 EUR, jour -0.05 %, soit -0.0 sigmas (1 jour sur 1), mois -17.25 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44793.53 EUR, jour -0.38 %, soit -0.1 sigmas (1 jour sur 1), mois -17.53 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -66,7 +66,6 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - ARS Pharmaceuticals, Inc. (NASDAQ:SPRY, secteur Health Technology) jour -10.55 %, mois -10.79 %, prix 3.265 USD, capi 328225225, PER None, volume x1.02 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - McBride plc (OTC:MCBRF, secteur Consumer Non-Durables) jour -0.84 %, mois -6.12 %, prix 1.765 USD, capi 287815532.6529, PER 7.9, volume x355.91 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 333727714.76940006, PER None, volume x151.18 la normale
 - Wynn Macau Ltd. (OTC:WYNMF, secteur Consumer Services) jour -4.61 %, mois -11.18 %, prix 0.4402 USD, capi 2332542914.63781, PER 6.5, volume x90.15 la normale
@@ -76,6 +75,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 253125000, PER 103.8, volume x45.68 la normale
 - Extendicare Inc. (OTC:EXETF, secteur Health Services) jour -3.14 %, mois 6.94 %, prix 21.58 USD, capi 2048234805.1297998, PER 22.3, volume x39.3 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 736467517.0376999, PER 8.5, volume x32.19 la normale
+- Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 458341606.2018, PER None, volume x28.89 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 8.33 %, mois -57.24 %, prix 3.25 EUR, capi 358675432, PER None, volume x0.57 la normale
@@ -332,6 +332,16 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic Is Up 74% Since Its IPO While Amazon Has Barely Moved. Is Amazon’s “15% of Anthropic” Being Ignored? - TIKR.com
+- [Anthropic (FR)] “People are Declauding”: TeraWulf Has $19 Billion Riding on Anthropic After Anthropic’s 6% Drop - TIKR.com
+- [Anthropic (FR)] Memory Makers’ Gains “Exceed the Total Market Cap Creation of Anthropic,” per Chamath Palihapitiya. Micron’s Profits Back Him Up - TIKR.com
+- [Anthropic (FR)] Cipher Digital Is the Real Loser in Anthropic’s 6% Slide. Here’s the $5.2 Billion Reason - TIKR.com
+- [Anthropic (FR)] Salesforce Is Down 42% From Its September High. What Will It Take to Get Back to $260? - TIKR.com
+- [Marchés mondiaux] Earnings Calendar for: - Yahoo Finance
+- [Marchés mondiaux] Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test - Stocktwits
+- [Marchés mondiaux] S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com
+- [Banques centrales et taux] SoFi Lost 54% in 2026 While Revenue Grew 44%. Its January Report Has to Break That Link - TIKR.com
+- [Chine et Asie] TradFi News | Micron Tops 2026 Asset Rankings With 138% Gain; Bitcoin Trails S&P 500 by 50 Points, Strategy Finishes Last - TradingView
 - [Anthropic] Anthropic Fell 6% in 2026’s Final Session, Closing Below Where Jim Cramer’s Trust Bought In. Can ANT Stock Hit $175 in 2027? - The Globe and Mail
 - [Chine et Asie] China Mobile Awards 11,000-Accelerator-Card Order to T-Head as Competition for Chinese Carrier AI Chip Orders Heats Up - BigGo Finance
 - [Chine et Asie] 10 Rising Chinese AI Companies to Watch in 2027: DeepSeek, Moonshot, Unitree Robots and the Chip Challengers - International Business Times Australia
@@ -431,16 +441,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin starts 2027 below $50,000 with US data and a Fed meeting ahead - PrimeXBT
 - [Marchés mondiaux] Dow, S&P 500, Nasdaq Futures Climb After Sharp Selloff On Rising Treasury Yields: MSTR, MARA, COIN, WMT Stocks In Focus - Stocktwits
 - [Marchés mondiaux] CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA
-- [Résultats d'entreprises] Billionaire Bill Ackman Warns of a 'Massive' Cybersecurity Threat and These 2 Stocks Could Benefit - 24/7 Wall St.
-- [Crypto] Prediction: Could Hyperliquid Reach a New All-Time High in 2027? - 24/7 Wall St.
-- [Bourse de Paris et Europe] Devises : les records de change sur un an - ABC Bourse
-- [Rachats et fusions] Canadian Public M&A Deal Study 2016 - Legal 500
-- [Rachats et fusions] An 81-year-old California widower agreed to sell his home of over 40 years for $4 million after an agent - The Times of India
-- [Rachats et fusions] Ignatious - yespress.io
-- [Crypto] XRP Forecast 2027: Back to the Sideways Consolidation as Crypto Regulation in the U.S. Stalls - Yahoo Finance
-- [Anthropic] Anthropic Fell 6% in 2026's Final Session, Closing Below Where Jim Cramer's Trust Bought In. Can ANT Stock Hit $175 in 2027? - 24/7 Wall St.
-- [Marchés mondiaux] Elevra Lithium Stock Gains 2.04% as Rally Reaches Pivot - JournalArta
-- [Marchés mondiaux] Asian Markets Trade Mixed as Wall Street Ends 2026 Lower - BeritaJejaring.co.id
-- [Marchés mondiaux] Global Markets Close 2026 Lower as Oil Prices Surge - Demokratis.co.id
-- [Marchés mondiaux] Wall Street Ends 2026 With Four-Day Stock Market Decline - Demokratis.co.id
-- [Résultats d'entreprises] Apple's Memory-Chip Cost Warning Raises Valuat
+- [Résultats d'entreprises] Billionaire Bill Ackman Warns of a 'Massive' Cybersec

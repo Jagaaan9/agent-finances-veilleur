@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T03:10:35.513281+00:00",
+ "mis_a_jour": "2027-01-02T03:20:34.868168+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44942.07,
+   "prix": 44793.53,
    "devise": "EUR",
-   "jour_pct": -0.05,
-   "mois_pct": -17.25,
-   "volume": 35.48397291,
+   "jour_pct": -0.38,
+   "mois_pct": -17.53,
+   "volume": 35.77269568,
    "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.02,
+   "sigma": -0.13,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,76 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic Is Up 74% Since Its IPO While Amazon Has Barely Moved. Is Amazon’s “15% of Anthropic” Being Ignored? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdXFkV3VESllTWVBmUWJUVGltWWNIUGpNM3VxSUtxM2xvUjlQVlhvYzhYZ2FGM1psQ2MxZzNoQm1JcndBMHM3c0daeVloOGpzaFc1dlhEYWFCcjdtRzZoUmQyTFhyNGNmME9aWTdYNXl5bUthdm9yNlVhSHpTSDFxdFUzRmZmSlQ1VVlNSWI3YUN6TG1zVzh5alFWT0pOMGhKYW1YOHpIVlJRMEVoMG50dmhyY3ZoeUgwa0E3aUhGUHNObU82S0FTWU1ZYTQ?oc=5",
+   "date": "Sat, 02 Jan 2027 03:11:15 GMT",
+   "vu_le": "2027-01-02T03:20:34.868168+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "“People are Declauding”: TeraWulf Has $19 Billion Riding on Anthropic After Anthropic’s 6% Drop - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZUxOeXRuMF91dVFpQ3Rndm9WTm5meGVMRnRRSTZmWEZyUDV2dmh2NlF2ZVlvRC1iQUZiU0JLZ3pybm9ad1VISVBhY0F4Qk8wQzdtVkdJdlFSUGR6NWQxRG5MS2pBTDFzTFhWbDNRcDd2U2tFVGFBcWVpNTRaZlRpVDVvWGVrdjZfX3NMYjFjQjFTOHR4VjJpQkgtSDhKOHpjZnJVdFdFYzMwS2w2NU5DNDdDdm9MOF92clE?oc=5",
+   "date": "Sat, 02 Jan 2027 03:16:12 GMT",
+   "vu_le": "2027-01-02T03:20:34.868168+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Memory Makers’ Gains “Exceed the Total Market Cap Creation of Anthropic,” per Chamath Palihapitiya. Micron’s Profits Back Him Up - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQUtQWDlJendueWMzZldkVXEwQTFuMDZQSEx6Vm1LX012Xzh6em5qZ2FUMXJRQWxFQi1PTTVHZHFGa2FadjYzWnlDeXVPY2JxR2k2R01uWXpuRWx6YjlaLUdZOVhWVGJ2aEFHQ1Y3UDItY3dnOEtCa1lOWEk0OEI5NEtKVVB2ZmExVG1hY08yXzd1c0N3bVdyTVNWNTYxNFpBclItSHdmY2NKLUgyZVc2ZEdUckpSU200bGhFX2M1ZmlBaWxTaTdQUTQ0MGhHV0g2T3VtNi0xX3dDUDR0NUx3eS12ZlppUQ?oc=5",
+   "date": "Sat, 02 Jan 2027 03:16:51 GMT",
+   "vu_le": "2027-01-02T03:20:34.868168+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Cipher Digital Is the Real Loser in Anthropic’s 6% Slide. Here’s the $5.2 Billion Reason - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2hNb1B2LU9oYmJXM3pHa2RFX3lhaWlYUl8taGZscFU0ZmVucTdzN3VIN29GSHJWOUQ1cklZd2V4R1IwTHYtSWRSQWxYYXpJb0YxMTFpUmJERFQxcDJfd1ZNRGhtOTVfSmg5b2d3WDl5Qk9IUG1RbVlpMVBhWndOc013Y19UYUVyWFVoU0ZtQlZtWVNlRlNJY2xZV1cxNV9YckZ5eWI2M0d6ZVJJS2lva3VB?oc=5",
+   "date": "Sat, 02 Jan 2027 03:16:51 GMT",
+   "vu_le": "2027-01-02T03:20:34.868168+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Salesforce Is Down 42% From Its September High. What Will It Take to Get Back to $260? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcDl0dUNSNEd1ZFJzY0dYaUl6ek4wTGZCbzNDRmh6bkJiX3BpUFpFSXVCVDZ0WkNSb3JsbnhYZWFvVjFtX0FpNUZzOWN1c2tVOWp6VnJXa1ljTk1PNjNtRlItMVVZWjJZNjRiMTJaWWNudFFZX1JmN0pnUGo1MUZPV1FkSS1BZ2plSnpPenR5OGJIS2UyUU9nTF9sVi1mVnoxZ1djaU9RemxYWFB3ZXNqdQ?oc=5",
+   "date": "Sat, 02 Jan 2027 03:16:51 GMT",
+   "vu_le": "2027-01-02T03:20:34.868168+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Earnings Calendar for: - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONzdxdWFIbnhqdTFNXzZlZ2tQbU5vNXBHak5uT1otaGRFV3NrX1J5bFJ1enNTYUh5akh6MzZwWGh0dUtOcUFTdTNaUjVWQ21VN0N2VUl4Ump0QkV0MGNRZnVDYXdRZkZNQi1jeUZLckhfcy1TLWlma09vR2kzZ1Z4WmtRbDRBc3pRNElVY2tIX1VRUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 10:07:46 GMT",
+   "vu_le": "2027-01-02T03:20:34.868168+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQV3ViNVZzSkFNU1FvQktVZmZwaWVjd1llc3RpenJndmxVeEtaVzJib1dvSlFfUHAtUl9LaEl0Wkl4d0NiZVViM1dSUEg4Uk1ETEk4UG0yRmJwc19FY2lFUzlZRG1jTktfaE5fNjh0NDhRREUtOW5VaktjUGRiZTZfa01BbkhnSzR0T0tWdE9aMUpmZTFmZlAzc2FRMnRZdXNvQjlrN3l3U3B0NDZrUXhiY3dKa1k1N2FUOFNsd0Q0LXhNN3pKcmJKTzJfWTJWYXZ6NHRMWjd3bFBnQjg?oc=5",
+   "date": "Fri, 01 Jan 2027 18:45:19 GMT",
+   "vu_le": "2027-01-02T03:20:34.868168+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRmtpaW5KZ0JtWkZJZDBWXzRTMjlmRUNOZmx5NGR0S2ZLYWlwYlNIdGpFMW5CaU5Oci1aYzF3d2dNLTlOaTh2NkNqejNQMXMzWHFFWVdSdDdxaEJaWndaTTZuaVBZOHpEdTk0Y2RvTWRCWXRMRGZldEpsWXdNay14SHQ3UTNRYXlsT1NlbHJzeHhyQXpCY2R3UXlnZ3liUFNEekpmY0hhX2NvMnozbHVPdWN6TzJFUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 18:38:56 GMT",
+   "vu_le": "2027-01-02T03:20:34.868168+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "SoFi Lost 54% in 2026 While Revenue Grew 44%. Its January Report Has to Break That Link - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYXF3REw2VWtRSmZqaWlWT3c3WGowT1A5a1F2YzM5eTRGOUQ5aTlaNTBEV3ZxZ2F4enhlY2ZXdk5IYW9GYVJ4QWs3LVVIVERrTDhrLXZxVXlDbzNyakkwaVJ5LVdaejN1bi05bDdBN0RIU1djN2owaU9YSDFOUVJXNG1kX25wcWFhREZYY29vVFVjbFhVb3Z2N3diNzM1RDlSRmk1NWVIWnNKQ3VHZ213VnpDRQ?oc=5",
+   "date": "Sat, 02 Jan 2027 03:18:40 GMT",
+   "vu_le": "2027-01-02T03:20:34.868168+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "TradFi News | Micron Tops 2026 Asset Rankings With 138% Gain; Bitcoin Trails S&P 500 by 50 Points, Strategy Finishes Last - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVWtoNmFmWU1jczlwcmFlZ0s0NkZleU5VNkgycUwzSVZKT2RSV1NUaG04Y3VrVHk0QThVX1NjcXBUZFAxUFpnQjdCb3lOQVhiYVF2YUY5c2FkdE03ckZ3bTJ1VVN6WXlEeEVYN252S3dfcGhSMzRyOWNBWUZzcGNwbTQwNzFxZ256TldrOEtUODBERUtPUUgwRjBkM2pRZzJyM2RGM3BxTGFNOE1oRXdLU2VZVnZpaWIzbTNkR1NKSlZzclI3ODdXWUNaNDlFcDhlODhzbTJyLWl2X040elhtMW5xWlkyR05FSXJaUTB3OVF1a3lyQ3hGcGRnbzJUUTR4ZkR1U1ZyVUdwWUk?oc=5",
+   "date": "Fri, 01 Jan 2027 13:36:10 GMT",
+   "vu_le": "2027-01-02T03:20:34.868168+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Fell 6% in 2026’s Final Session, Closing Below Where Jim Cramer’s Trust Bought In. Can ANT Stock Hit $175 in 2027? - The Globe and Mail",
@@ -6387,76 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPTEtJaEYwYkpkMXNmblA4eHdIOG03RUdDZ3R6cjk2OEhNY2RHcVpGVFFBaENUWWFnYnR0RE1kUE45RU83YjNHNEZTNFFuZXRMdlN1bi04RWEtWVJyQ3I4YVVET2FiTnZhVFVpc2VmQ1hRQ1l4UXVNbml6ekhrLVNDRmhrdlFTNlhhTmhxY3A3QXZTQUU5RS1WcHhqMElmSGYxcFQ4cmdQX3hXMlVoVW5hTVo3Ri1sSFhwNkxkcFRTT05mYXlPVGNfVEIycUJNa2taRV9wM3ZEUngxQjk2SWVKZ2J1TTU1RE5CY0dOMFRub2huM3lUc3I1WnJOaGRiUk50c2tXSWJIQXRRdk9uN0pjTTdCMjM5d0M3NlJ6QnJuWXRHbXVmak1xWXpmbGp3alhEVlJ6ZW91SU5WVEUzc2pfczF0QmowWkktUDQwMC1QckloSVY1akJMaFEyNko5VzhPRzhZdmpVangwR3JH0gHyAkFVX3lxTE1TTFJfMUFnR0QwS1gtTHdPa0JjeW4xVGFZc0FackFqclROcUhsQUF5NUpZRFkyblhzMXV4TE9hLXExYlB0cWF5Y3cxbXRyUEZyaEl1WnVjUjZBdmpRNFgzdUJDclYzaS10V3dhTmJTR1hhaW5SV2FOZWJ4ZUdsY2dGdHBIdE5lRlVwTUZsR1dUcXU3eVdkVG9PVEN6X0JCMVZpclh2aEJ4UDJDNmNQY3dTWXpzZXg5RUIzbi1vOXBIUUFoSXJUZ2FtdERFUlZtNmVXRzdiNXR3NUJnX3k4SWF0bXlWbGNUSUNIa3IzenN1YjFNcmpnVG50NlJjZlFodF9MTmdxYlJoVmFPcDF4c0t2UFp0VHJ1M1hsUS1IMkM3SVRweXRwdFVKcFVVRWJLd0VmS2xVR2d2Uk1nNlU4YVR5NFd5cFFJWi1qTzM2cHI5Q2FjX3Q3MHkzYnJkaEdZRDVneEhkLWdUd3A2Rkh0cHEwd2c?oc=5",
    "date": "Fri, 01 Jan 2027 14:06:28 GMT",
    "vu_le": "2027-01-01T14:20:38.712168+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJId2lFd2xHZnVCUnRuU3RVUWJSekhQN3pkMVQyVV9yaWVYS2gtWDFFLWFra3R5dE51TE8xd1RsQ0dtRkdYekh3Qmh0RHZqSkVFem1aQ205WmtQcXQwSTQ5MTdKVWdlZGx2cEU5WXhiN0JGLUg1MVNlUFRJNUZPTGtXVllON19lTlVVaXdoV0tvY0Q5RlNZdGxWSW9xYTYtaWw4LW93YTdOODJzWkJUMQ?oc=5",
-   "date": "Fri, 01 Jan 2027 13:00:17 GMT",
-   "vu_le": "2027-01-01T14:20:38.712168+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Lam Research (LRCX) Dropped, So What Is Driving Attention Now? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSXZhNXdBVUx3UXZoVnR5eDA2TWU5ZFExRGU1R2tuM0FuYlpsSUxGc2lnbzBMbk55TjRCTlZ1LUpfZHQ2UVdJcTJVQzkxY3JoVUg3czEyOEVRYTc0MVEzaU5IS1ZvTWFpUjRKQzNXaW1PNXpJcDg3SmFzM2dxaURxRzYxT1U4YXU4cFlEN1NwSDNfYkZGd3AwLThwTWUyVl9Td3otV213TXAwQWFUSUdDbERGMi1VSDhycWlvaDhtMEI5OFFhWU91cFBFcmhHUV9M0gHWAUFVX3lxTE5JN0Z0RGZfRXlwS0pZTGw1NDB5eVIybUk0a0pvX2FRNzlMR3NIOGVMbFE0RFRWMjlWb3lld0dkUHpzTWJwdGRuQVE2T1ZDa2dqQVdyQUU3MnpCRENSSmpjWW1xbzc0bFA4U1Vxdi1yWjFIRTE3MUROWlgzcWlSNHdmSW9pVjV0SkdzQU9WRkxyeEJYQ21xVUpNSVdsbFdCOGZhbkZuS3lJTThLS3d6dDllblhFaDBad1padjJRQkFwVVZYbjJBb1MtS3VaX1hxVE9BRVVDT0E?oc=5",
-   "date": "Fri, 01 Jan 2027 08:12:48 GMT",
-   "vu_le": "2027-01-01T14:20:38.712168+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "When Will Bitcoin Recover? Two Reports Point to the Same Month - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxYllqZWsxd1NEZkwyMktXZERVVkFfdUJmWHoxTnpMQnl0TlZpRW52YnhpSWlnYW5wTlNPdGdLNVYxeERzc01hNTBLRGtpZ2w0YVd3OGNXZWxfd1BNTGgxSWlHZThvQi13M1pCNUJEcktHUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 08:15:24 GMT",
-   "vu_le": "2027-01-01T14:20:38.712168+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Bourse américaine : bilan d'une année 2026 vertigineuse - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT2V6MkN6SUZuMkZ1a00taHJscFNaeDJaX0d2c1hoX3FZWUxEc3JYdE1na2ZQdzJGVndjVkF3VXBvNnNGYkJwdjd4d1E1Unh6TjVrbTJHb0hKQWJBczlUbElOX2Q5bTR4NGw4R3N5NTZBQzRsWVV6N2ZPRk5xbTRCNkJsZEM0QVpfUzRtVG9PS2gzS1JYNEhGOXg2YmdXcUhCTVk0Qy1lTzFIRVdBOW5sb0IwaHExaWQ5NklyaG5Bcm4zN1lGdWVpQW1pUdIB0AFBVV95cUxOckVWLURHVzlrY2xvR3VYa3dkRFljZkZBUGpJcnB3WV9tUjZPU1llU1FRanlkU1Vqd3Q4Nk9rX19UbkdybjhRaFJoTjk4S3ZKSzFxbmp6Uk5wNGtwemk4WW9QazNhZ3lvTmxTMGdWZkxnQ0htSHBUcm1xdzMwaFBqZkdIdWNKT0xoUm1HODFnVHB3VkpXNS01bFh2S21OSGU1a2hOSUNLRWFnQ2ZUeVJoU2lBQS1jdGFsbTBmYXk1MGJvaDVYNGVXekljWW8xOTBH?oc=5",
-   "date": "Thu, 31 Dec 2026 21:48:39 GMT",
-   "vu_le": "2027-01-01T14:10:36.817062+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Inflation à 3,8 %, taux en hausse, Bitcoin à 48 500 $ : 2027 commence mal pour la crypto - Cointribune",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT05sYjBIeWNIRS1Ldjd2ZzAyZzEzMHFwSzMtdHpyMkdRNDg1czZyd3hOZ3pkbkkwSVNHSG5uMkIxRTJpOGczR3F4M3p1Vk9KX0NkQXZJamQ5UFVZX19rY3BLajdKM2xrYjBiQnZYNmtjRnluRGhNOFBXVXQzSENGVW90QkxncjB3cmxKTkFR?oc=5",
-   "date": "Fri, 01 Jan 2027 14:02:46 GMT",
-   "vu_le": "2027-01-01T14:10:36.817062+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035 - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNejEwX0pSR1dCVjNOZ0ZDOHVKTWliTmgzZ3J2bzBaN2JGQk5XR2pNVW1XeEljc0M5dzdYamEtZFZSS0hZR01ZSFQwYjl1V3lSSjFyQUl6dnNnUVQ1c2doMHJFQkhuOERVR1ZvbXV4SzFka1hPQ3AxNG42NEg4QkdTRnFEaVFQckNKeXh4SGRySW10UXhUMmRhUFVIb29TWHFwWEhnNWhsdXpVRENrQTZBVEVPaWJVdV9aa0FjS0w2Y0VkZENUd0pfVXJqV1RUWm9mdUE?oc=5",
-   "date": "Fri, 01 Jan 2027 14:00:02 GMT",
-   "vu_le": "2027-01-01T14:10:36.817062+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback? - Decrypt",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcF9vU2IwajdWcGNzUk5BeExLeXdLcHlMSXpOVjYtcFppT25DY3pVN1N6bEFlWXEzeXd2aGpsRmhweHVPRmUwUC1hTmNZaFBuYUlacXFiYzB2ZnVrRVJXLTJRMWUzTVpOd241NVpVX2xjNVRSOUlSWXFKbVI4dWt4QQ?oc=5",
-   "date": "Fri, 01 Jan 2027 14:01:03 GMT",
-   "vu_le": "2027-01-01T14:10:36.817062+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "EigenQ & SVAQ Merger Makes Pubco A Public Company - Quantum Zeitgeist",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KMHRfUVcwdkJXRW9RUVpWbE9DbV9uNDhMamVOWk9xTzhnX2J6MTlHTW5NQm9meWcxcUN0V29mMUlMYWJ6Tmp2Y0xjLXdjSk9TQXNpU1E2bEsxXzYtTHhWNnJPVjdGS0RYUldFZkJqZ255aXo5bUNVcQ?oc=5",
-   "date": "Fri, 01 Jan 2027 13:41:15 GMT",
-   "vu_le": "2027-01-01T14:00:37.291392+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris privée de cotillons - Investir Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEM0ZDBtWmNPdF9xS3NzT3hrNlVxeHM4MVFiZXp2UTgzSU85b2ZFdHVRWVlaMk43ZEpONTQtU3pybERENEN5UDVqampCVjlJS0pBSjNIWkZvSmd3RGtlWDVHbTBkaGpuSFVXcllDN2pJWm1vTGppTWxFWWxxT3RBdWV6dE5HQ1ctMWRaRXZWVW93QXo2NVprZFVNWmNjSG5GR1VodU1wWk9yX1hRWEE?oc=5",
-   "date": "Thu, 31 Dec 2026 17:29:32 GMT",
-   "vu_le": "2027-01-01T13:50:36.729328+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "PLMK: Plum IV to merge with Controlled Thermal Resources in $3.15B deal - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSmk5ekhIUmZ0TzZ1YVd0cDR0N3pxb3BZeGhueUNsNkhBTHN1ckgzaTZ2SVJ0VGhVRUdTSlVEX09weGQtYzZmOHV2V0RWbXZUVmlNSzd4OFBkQmtmYkFQMjRWQWllOS1LcFBrVERYOG5DMUlLWkp2ZHRKMEVBWkx0djBQWl9KaU5zelZMa0I3dVM3NVU?oc=5",
-   "date": "Fri, 01 Jan 2027 02:56:35 GMT",
-   "vu_le": "2027-01-01T13:50:36.729328+00:00"
   }
  ],
  "erreurs": [],
