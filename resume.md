@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44467.28 EUR, jour -1.11 %, soit -0.4 sigmas (1 jour sur 2), mois -18.13 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44500.46 EUR, jour -1.03 %, soit -0.4 sigmas (1 jour sur 1), mois -18.07 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -331,6 +331,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Nvidia stock forecast 2027: Is the 50% selloff a buying opportunity or a value trap? - www.equiti.com
+- [Bourse de Paris et Europe] FORVIA Cours Action FRVIA, Cotation Bourse Euronext Paris - Boursorama
+- [Chine et Asie] CNOOC Limited (0883.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Petites valeurs en croissance] Is United Parcel Service (UPS) Reasonably Priced After Its Automation Push? - Simply Wall St
+- [Pays émergents] Indonesia's stock index lost about 40% in 2026, worst of major markets - MLQ.ai
 - [Anthropic (FR)] BYD Electronic confirme la détention de son dirigeant Jiang Xiangrong - Pasquale Pillitteri
 - [Bourse de Paris et Europe] VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama
 - [Chine et Asie] BYD Electronic confirms executive Jiang Xiangrong is in police custody - Pasquale Pillitteri
@@ -445,9 +450,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns - The Economic Times
 - [Pays émergents] Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices - DD News
 - [Pays émergents] Syncom Formulations (India) shares jump 10% after two-day losing streak. What's driving the pharma stock higher? - Livemint
-- [Pays émergents] Bangkok booms, Jakarta busts: Philippine stocks sink to lowest year-end level in 15 years - Bilyonaryo Business
-- [Anthropic (FR)] La revue 2026 des LLM de Simon Willison : agents, code et une introduction en bourse d'un billion de dollars - news.lavx.hu
-- [Chine et Asie] Taiwan Cites Hong Kong as Warning Against Relying on China's Promises - ClashReport
-- [Petites valeurs en croissance] Firefly Aerospace (FLY) Just Gave Investors Something To Think About - Simply Wall St
-- [Anthropic (FR)] Anthropic Is Up 74% Since Its IPO While Amazon Has Barely Moved. Is Amazon’s “15% of Anthropic” Being Ignored? - TIKR.com
-- [Anthropic (FR)] “People are Declauding”:
+- [Pays émergents] Bangkok booms, Jakarta busts: Philippine stocks sink to lowest year-end level in 15 years - Bilyonaryo Busines

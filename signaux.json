@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T08:20:36.636477+00:00",
+ "mis_a_jour": "2027-01-02T08:30:13.319113+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44467.28,
+   "prix": 44500.46,
    "devise": "EUR",
-   "jour_pct": -1.11,
-   "mois_pct": -18.13,
-   "volume": 63.00271572,
-   "volume_relatif": 0.38,
+   "jour_pct": -1.03,
+   "mois_pct": -18.07,
+   "volume": 63.47959557,
+   "volume_relatif": 0.39,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.38,
-   "rarete_1_jour_sur": 2
+   "sigma": -0.36,
+   "rarete_1_jour_sur": 1
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nvidia stock forecast 2027: Is the 50% selloff a buying opportunity or a value trap? - www.equiti.com",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdlh3YkFDTWM1U1NRR2hHNkhqSXg5My04Q1ZaM2R5S1BNcUZZNWZTWDVMNlBOMDdNdV9sdzQ5VGpNdlE2aWNvWnk4SmFJTmxPMVB6UFptVFRMME93UVM1UVdhS0pnSGFRX3ZVeF9uNHhZa3labmNkNGtWYy1UbzhNeFVlSmhucDVGQkNidXlBRQ?oc=5",
+   "date": "Sat, 02 Jan 2027 07:32:46 GMT",
+   "vu_le": "2027-01-02T08:30:13.319113+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "FORVIA Cours Action FRVIA, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6clZHLUlSclJYak9MUW5vVUNROVg4WmN1Z3BOaTJMY0ZXX2xsUWRKMVhwUjJ5d1FPWGtCNVNCaWVsQXlKRFJiaTBUUzhwd2RBZlkwYg?oc=5",
+   "date": "Sat, 02 Jan 2027 07:22:36 GMT",
+   "vu_le": "2027-01-02T08:30:13.319113+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "CNOOC Limited (0883.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByOXE0LXlYa3RCb1dKZVV6TUk1OTBfblZwTG9lNDA2TnNmODNnSlVEOGo1Rjgxd0tQUUVaSHA0QlJPanhMTmpndUMtVWpaNFdkUFNicF9n?oc=5",
+   "date": "Fri, 01 Jan 2027 13:38:12 GMT",
+   "vu_le": "2027-01-02T08:30:13.319113+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is United Parcel Service (UPS) Reasonably Priced After Its Automation Push? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYUVuUFp6NmwySklCLV9sOTVza0ItZDJxWkR6OVl2ZzNaTDBfWWZiekFoQXN3cU03TVcxYTVkZVlhb0pKa3RxR2o3SUs0azlTdENyRDdBdU91alpuNUNJaXp3VFIwOGdKMXBuSVVDT2tTQXJnZ1VINE55cmxrXzhfMEhLbWtzNDdZOEtPTFdDLUw0OGNCQlYxQWpYeEx2VjZwSndWc2NKRHFTcmJjcVM2R2NESkN6eDFkbEMwSnFyMkVhcE9qY1NiejZ3cVpzYkV2QTJKSWNWUm5ZQW_SAeABQVVfeXFMT3d3endRU0hHOHpScUJUTGxKWjcxQ0I3UmxEUjN5QTdUYThpbEl4cFR1R19NOHU0Nnd6Nkcycy15cHVFVDRNTnpJa1ZDMzJIbEtPNy02WUk4NmFsNkxLSHdVMjIzckU1amgzNTl2cms5bjNBcXlyd0dyc2diRnZUOFFfVnRhQkpVbWRCYTR0WE82ZVpLNUNoQnNaTy0wS04xRUhiTWlOZHlNd1RCLUtTSUJvbW1iR2pZTXg2dXdjT284a3U4WWhxQmdGc29JVEEtNks1cXVDekZKUEhGTkh1UDI?oc=5",
+   "date": "Sat, 02 Jan 2027 08:09:19 GMT",
+   "vu_le": "2027-01-02T08:30:13.319113+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indonesia's stock index lost about 40% in 2026, worst of major markets - MLQ.ai",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOFFmN2t4Ri04NzE5RnhOOS1TZ0tvWGVOSmN1bS10VWczMk4zRkl4WVlDQXVxQzZZam43S2lKdS1SclVVcW1PVjAzRFdwRGdwLVdiQm9Gci1HTlp4VjNEQWZCUG9wVHBlQlRpVEVCUDdiRC1VTWR6dm90dndDQWVpS0FCaTVDOGNQZjZDRmMxOVhvZw?oc=5",
+   "date": "Sat, 02 Jan 2027 08:22:39 GMT",
+   "vu_le": "2027-01-02T08:30:13.319113+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "BYD Electronic confirme la détention de son dirigeant Jiang Xiangrong - Pasquale Pillitteri",
@@ -6421,41 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa09WT0VTbG5qOFZqS1ZSbGM0WUlMdDEwR256am5tcklxSW94Z1NKV1FjcEowX0Q0NHhvNTUwN2ZiUUhWTk0zZGhoTjl4eDlnNTNPQ0xYWGlYWThwbmFjZEZ0eF9UOHBQLVUzREVsTzNfQnhBZ0QtU1lEU3V0OVFzSkNsQdIBiAFBVV95cUxNbGZPRFJtWVdRdEZqWmM3ZzhyMnRLakNUQTE3UnhKQ3hFS1ZzTFNNTW94OE1tV0ZSRWxrQzdZQTMwaGl1cGJtakt5WUlZakV3RWNLMTZKYWo1NkllOFdDLU9FUXVPdlJjZmJsZy1nUDlvd2dfNkxWY0JrRDZORjlrVmd0VFBZNWUx?oc=5",
    "date": "Fri, 01 Jan 2027 17:03:26 GMT",
    "vu_le": "2027-01-01T17:20:34.954832+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Yum! Brands Agrees to Take Controlling Stake in Food Concepts as DPI and African Capital Alliance Exit - HedgeCo.Net",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPREczS1JNaXVBTHNTVTBEOURnV09yRDU5MWx0cWlxbjk0UFhUOTJCQWxYSWh5TnNnb1g2ekJxNzJXanR1MGdwN29IU0FOSWpUaE1OQzBQSTgyLVBTODhtZl9iQXpSUFQ3LXlTcWd4SlN0cjlVNlotUlNVVTBSbFlTMlIyUkswVTEzbnI4UVNoVWRtaDVIaU4yRnhNVllyNVp3aDhpc3BXVW9udUJxOWlmWUtKQ2lGZjJaQmd2RFJjTm94U015?oc=5",
-   "date": "Fri, 01 Jan 2027 11:54:48 GMT",
-   "vu_le": "2027-01-01T17:20:34.954832+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Best Defense Stocks To Keep An Eye On - January 1st - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaTBIQVpUaU1EazdqOThJQjVBbmRwdmhpWFYzZ3F1dGY1UU5fcFFBdER0eFE3bTJ0SGZrYzFRempTaHhyYWQ4bW1SUGwydkFPb24zZXhKQ3Qwa1FFMmE4NXQ1ang2Vm1qdUtZY3g3SHdBUlFNSjFGMkxWZkJpWWNKcjhSaUFXc2hOckk1YVpSSTdGaThWUUg5ZGp3RmJPU1Qtb2JVWGtfaUNTbnVM?oc=5",
-   "date": "Fri, 01 Jan 2027 17:17:25 GMT",
-   "vu_le": "2027-01-01T17:20:34.954832+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourses mondiales : des gains en 2026, mais à géométrie variable - La Tribune",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdjRYLW1paGhBNzhhc3BnTVhmNHJIYWduS0hzMmtQUUN4aTExNkRtSFItWDBtNVJmN3ZxQ09mUmI5aC03Ykt5WGhBa0JIREdibXBRWlNDWFdRWjFuRk1QbnhqWXdGdGVHai1RRWtMMWFOakNjdjhudWxlNWF4YzZ5TEpraHpWSGVhQmFDT0Q5REVNR19saWh2N1QtY0dtMVpwWVVkckdabDVVamJKbkZkaXBCSElxZXBxT3pPWWlhYnRISXBReGF3azlkbUxjWUh4Wm9oejIyc19hNWJFRDdr?oc=5",
-   "date": "Fri, 01 Jan 2027 09:59:37 GMT",
-   "vu_le": "2027-01-01T17:10:34.884599+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Amazon Could Buy Viasat As AST SpaceMobile Tries Rival Bid, Satellite Consultant Says: Musk-Bezos ‘Cage Fight’ Looms - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQc244aXBETjB1SmNJRzNUWXp4QmdlQjk4SUk1ekxZcmgtdXJnWmgwNTVBRG8zdmxNQ2RKWjBCUlVmN2JOTmlPb2tLVkUwOUNwa2RQLWVkOFRiTWZ1aC1uMnFmS1NodXZ6dEw0cjc0cl9OMHhEQS1jTVkxLXVxNFdjODdLY1Q0TmstYU5mNWoxdlAxNjB4M0VWNGwzakFiWlVIeFljUmNZbU5JcjZBb2JSRTVOZGxqUVlwMk9abzBzNVR6c0NFUGJremQ0ZEVsMWhNeHg2bHNWaGplb2dQTUFmTXFXWTVTMTZQeWV2MU9xeElLNTZVd1hMRVpqZF9CVnlYeXpxSEIxQW8?oc=5",
-   "date": "Fri, 01 Jan 2027 06:12:22 GMT",
-   "vu_le": "2027-01-01T17:10:34.884599+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Rose Parade Postponed as LA Faces Severe Flooding Risk - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeENwc0twbTJLNlpTcnRHNm1tT2pBWWhwYWV0aS1mVlQ2RUdLcXQ2bjZURHYtSUdRdWZsWWQ3VjJRZXllV2dndmpGSjlsVHFpWlc3QnE2UUlNaVRJTERBd3Z1Qm1sVlR6YnJTajhoQmd1ODZydnpodmZtSHl4YmpOWHZUclBFeXJuQmVhblRHUE9rVWM?oc=5",
-   "date": "Fri, 01 Jan 2027 16:57:11 GMT",
-   "vu_le": "2027-01-01T17:10:34.884599+00:00"
   }
  ],
  "erreurs": [],
