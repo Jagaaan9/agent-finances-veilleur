@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T00:10:35.151361+00:00",
+ "mis_a_jour": "2027-01-02T00:20:35.696109+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44762.06,
+   "prix": 44447.82,
    "devise": "EUR",
-   "jour_pct": -0.45,
-   "mois_pct": -17.58,
-   "volume": 1.98614141,
-   "volume_relatif": 0.01,
+   "jour_pct": -1.15,
+   "mois_pct": -18.16,
+   "volume": 13.08540319,
+   "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.15,
-   "rarete_1_jour_sur": 1
+   "sigma": -0.38,
+   "rarete_1_jour_sur": 2
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Stocks Fall as Oil and Treasury Yields Surge - cwibc.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTkg4WkdZV2VMbWhjcS02SEVHdmpsTEV3cjFBMkJOb0RDalR4RjV0bTczZEN2MGNlY2FPN1VzRXAwZERUZkYyeWZ5bzlJbHo1NjJiZ0dzQkVFcVEwOUI3TDVn?oc=5",
+   "date": "Sat, 02 Jan 2027 00:13:10 GMT",
+   "vu_le": "2027-01-02T00:20:35.696109+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "South Korea's landmark crypto bill stuck in limbo over two major sticking points - The Block",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb3MwV2hhS0VZdEI2dnp3bEdhbGt3a09KT0NISE1YaWhfS2k4X2V0N3ktR3paU3ZJaWNFV3k0UERKRFV0d3FUUHExVDEtRGNraWlvcEp5MFNEVEVCcEtROV9qVWsxRE9YR3kwM3lTSUtVYXVqa2pPN2czYjd4aDJuSy0tZkxaMVNuUF9sWWVxeVA3T2Qzb3JQaVppT19XeVJPbHByWTFCczlsZw?oc=5",
+   "date": "Fri, 01 Jan 2027 23:01:02 GMT",
+   "vu_le": "2027-01-02T00:20:35.696109+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Taux de change du dollar américain aujourd'hui (2 janvier 2027) : Le dollar américain continue de maintenir sa force en ce début d'année 2027. - Vietnam.vn",
@@ -6443,20 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVW1hZ19FZm92eHplVlZPWmNhMXhnTU5UNmZySkptVC1uaEpzMnRJZzBpWXBjbWc0QmJSZFJoazNzOUx4YXNjMFRobXlPMXNPOGVDY3lWUTJYRXBZcE9HZlJwU3k2eHFDa19qNVRRQlRreUhsQzR5UmdxdGNqU0RZeUtFNXRVUkw4NzV5NXViVkF0cHBGeDB3aEF0aUJkb3lZSnQxb28zZWM1NDV0c2JoS01ON21Oa00zMkY3YmZ2b0QwUDFLNnF3U2wxMndhQUpiWEM5cExTQXIxTi1tZ1ZSTkkwc2pEMGNiU1dTT3k3dmRTTk0?oc=5",
    "date": "Fri, 01 Jan 2027 10:35:59 GMT",
    "vu_le": "2027-01-01T11:50:35.815832+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Clôture Wall Street : en forte baisse avec Anthropic... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRzBEam1wSlByVEVUcXdwdDhFZVpNenFjNDJfQnlrM1YycHl1NXU2VnFPRTJMU2tjdm9RNFhtVG5PTEJGQ1FBTTZCOGRHRnBJQjBmYWZkYUJzeUsxbWMwZVFwVWp5amhMa3lSNDU1cFh5b0RzSkN0SDRuTG1QYmtFVGxjMkJtQVBfUnBBVllJd1RRa1dqS2VkM2cxT3HSAaIBQVVfeXFMUG95VE9BZDBsWXgzbmFCUnp5dzZkNEVUU1luaUNjNDNaMmNDSkpyVGFiNW5DY2NNd3EwdGFKLXc1SlhjRnZIV1k3NWh5REk0aTJnM05HNE5QLU9LenNLTFlrdXU5OW9KVXNtWV8xczZXamZtYVRMRm9qTTJKalRmeVJuMUo0bDZqQTJhWnd0VTBCcXVQZ0lyRHktc3ZUNWs2ZUt3?oc=5",
-   "date": "Thu, 31 Dec 2026 21:30:00 GMT",
-   "vu_le": "2027-01-01T11:40:35.552345+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ0tHWXJMQnJ5ZEVnYUE1aXZ3UllIYWo2RHR1N1A2RUxvb214WTdmdkpsU1pzZFNYU1ZRNk1zSU1hUTNUSDJwUmVBX2djQVFkVDMtdWNlbjBKcTlMblpSNGYwalk0RFRBbkpRV0J6aC1Yd29rX29VX0pOMndWX2d4UmV6aUdLcmVFZFY5NzUydWNpUzNQUjZLanVnTVNFTEdOdWJvZkdLZVlDU05nV2ZUY3RXQm5pc0VDYXJGVTZWZmNLNUZITWFZag?oc=5",
-   "date": "Thu, 31 Dec 2026 21:10:03 GMT",
-   "vu_le": "2027-01-01T11:40:35.552345+00:00"
   }
  ],
  "erreurs": [],
