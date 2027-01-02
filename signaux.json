@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T06:20:40.679951+00:00",
+ "mis_a_jour": "2027-01-02T06:30:34.450178+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44538.16,
+   "prix": 44535.59,
    "devise": "EUR",
-   "jour_pct": -0.95,
+   "jour_pct": -0.96,
    "mois_pct": -18.0,
-   "volume": 54.82582031,
-   "volume_relatif": 0.33,
+   "volume": 55.05983121,
+   "volume_relatif": 0.34,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.31,
+   "sigma": -0.32,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "TSMC’s Taiwan Shares Beat Its U.S. Shares 39% to 12% in 2026 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMmJPQXhQUFM4S3A2ckdVYk16Y3pEclpjLW9CTnJ5MjdtY1R4Tms5NmY3TTJwa0Y3SmRTeGZMOXFpV0dYM2ltNXJXUWhBeHNyZlp2Y2tGU2xJNElvZ1RzVjRNODNyLXB6cHVsaHZWZnd1X0RIVlB3YzNJVUV0N1BxQlNjcDFuUWI1aEozM1VYa29RcFplenpwNllxdktMWVVCVkE?oc=5",
+   "date": "Fri, 01 Jan 2027 15:38:00 GMT",
+   "vu_le": "2027-01-02T06:30:34.450178+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US restricts China's access to AI chips following Nvidia scandal - Newswav",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYjBzbEVwa01teFhhSTloVkRZWktIX0FPM1BJWWFBZmJ3Y2djbTVFUGpLZTdVMmZpNExaYlJ2MkkyOWEyWE8xTExuR1F4RkktbXJBWjZGNlJMSE1WYmpoMGlyaU1QbXRYQ1BlbFlyYkc1Ulhna3Fadm5feXgycEN5d1hvcTliN19fNVJLY2pqVDFJUkZzVlJGMUU3dXNJTV9oSm81SzRWTzU?oc=5",
+   "date": "Sat, 02 Jan 2027 06:09:34 GMT",
+   "vu_le": "2027-01-02T06:30:34.450178+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Oil first in line as renewed Iran strikes test global markets - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUEVkX25tOWpESDAtb2ExdUROWmdRNEdNZ3ROMGJHT3BUMnk2NUJPM3BvYm5JdlAzVHN2U1NEVGRLQWdpbVN0eEdoUEdJVVdDZHdEUXY0czJqTmJHalJtUlNmVnEtZmp2VmE1aWtheURvZU9XcmFkV0prLTFEVEpfcGNHa2d3c0hlbkpYVkk4SEJxYlVpVV9EX0lvU1FlUTdheXZTV25PNGlNWENVazE1bExzN0xWSXlRR0VSbnAtTTNXOV81X0hHS0lyclN5VndHeEwxS0hqbVVYZlpxODRJd250YmlkMVo40gHvAUFVX3lxTE9IbEVBX05HXzY5cGd2amcwMkVFbnJyVnpQSnppY0FEZzVXNGhhVTV1cHBobE5xOWg1MUtreV80cTd0dzRGc01iYVJIRXpUTVMzTnk4bGFjRVZYNGEtVHg1NHpJX0VybVh1Z2xvN1RjUkJ3cXRWNVhGQTIxRXZXNTEwcTFkMEZqeld1N2VJN2N0LXY5aXRYWlhxM0V2RzZUcEtnWVNoYlBYYTMwZHgxdUt3WkhON01pR091dmtrZXlZd3c2STJ0OEtwSGpxd3NPUlcwQjdXM2U3QzBVTVlNSXlOams0ejhZTDdMdUZjTlg0?oc=5",
+   "date": "Sat, 02 Jan 2027 06:16:42 GMT",
+   "vu_le": "2027-01-02T06:30:34.450178+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "US-Iran War: Sensex, Nifty Crashed 11% When The Conflict Began In 2026. Will History Repeat In 2027? - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNEU2LTR5QnR4ZHNIV2dvWVBEcklianp4a0N6SXlxaXhiaGJPaEpNODlNWkl5V1Q5TldtLU1BNmRrQUhIUXNvdng2c1dhQ281SnNJd2VFZ1BmWVYwZVZsWkUzdm1QN0ozYzVkd3ZoaUkySkNGRzlURjhvSmhLZ19GRmdYbE9Dc3FxQ3N1VXlreWVJeE0yR05uMkNRRWpXRjljRFNJNktGVnkzVzViNTBCU2JaZVVCRi1RNm5ZbVNzLURwS1dEZFlDNDFjX0NPQ3pvcElkemV30gHeAUFVX3lxTE83SWNvZFlRYVZXMi1jaDhTREJDOU9FNVdjbjNNZUlrOTNFTVROMU4yZ2EtbU9tTGhqUjdhVS1CM0M4RzJMNURSVEZrUG9HUko5dFNoaGZCSHRUb3FKUzVmeXZhNnRVS3dPYUc1MlBJaTN6Vzk3VjNLV0NpM29tZGlrTlJNbngyZFBheTJxcWpIbWlCYm9JWlp0Vjl6My1WbDJ2V1FjV3I4dnI2MU9vWVNWRXdrWm1IUmp4M2JCUDM0bUhOeFNxTjV6MlMxbE1KY2VVOHRWRFBIRUk0ZDN0dw?oc=5",
+   "date": "Sat, 02 Jan 2027 05:34:51 GMT",
+   "vu_le": "2027-01-02T06:30:34.450178+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after strikes on Iran - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWlJSQnNuUkdvYzB6dktrZWpQOHdpenI0OENMaHpuV2hlN2t1V3Z6d1FvSENHTnhMdVpPWTdDUkYxNmtNeTVsaktRSHNlRmRGMDJvZWdOUXktLTBRTUxMbzR0TTMxTEIxQ2JhVFhxNzNvbGFlYV9SV1hFaGtUb1hyOVhVNHlyYkU5X0p5TVBUMDVzR2ppVkwyc2RmLUI1bVc0WmJ4QWt0NGJIT01VOXpnU2hka1dTQkJEYnhxN0MyY3ZhTDFfdnNrekdydjREWjNtLTg5SXlqVdIB1wFBVV95cUxPUmMwT2NOQTRROE9qNDF2c3QzakkyZThlUDhFN0UyRUtLbGUwNlQ5ZnZ2Nl9sV0t5c3pVZHEweVhYZjVfNUpDMGlZdGl1YkRQbDJ2NTRtbkdRYV80a2N3QWhDbUR5Z3JuZzNtczcyMkROeW9NYVRBX2ZrZ0dRRmh6cmRyTy00YnZrVGl0LUhFck92dEdzVDVKN3ZqejJ2M21QUkowX3U1NlRxSkRiN05jMWpBRHZFUUFzWVV0ektwemR6SUkxNndmbk1sTGdUWlM5aU42TXNVMA?oc=5",
+   "date": "Sat, 02 Jan 2027 06:17:02 GMT",
+   "vu_le": "2027-01-02T06:30:34.450178+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Sbf 120 : Soitec, STMicro, OVH, Stellantis, Alstom, Kering… Voici les tops et les flops de 2026 sur le SBF 120, le deuxième grand indice de la Bourse de Paris - BFM Bourse",
@@ -6422,41 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFVkblM5eVRmeDZ5WVlORmRZQkpQV1lqc1dST0k5VER1MGltUWhmajFBbkNHbU9SbE1oTDJiRV9Jcklnc2xtTUNHdVNkOVR5dkFXbjQydTByVkR2TVF1SmpsMUxhcVJubzBMYzJDWEdRN3ZKRldPdndSQ1VVNk40LThhUTZ0aVB0RFpOazFfbEJVYkh6a1BSZ19R?oc=5",
    "date": "Fri, 01 Jan 2027 14:31:39 GMT",
    "vu_le": "2027-01-01T16:10:35.375694+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "European Stock Markets Outperform New York Markets for Second Consecutive Year, Benefiting from Lower Exposure to AI - news.sbs.co.kr",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mWlYxN0pwTXp4ZW9qRGNfNGJSdHVLQXhXMFk4cGxRdHg0RW5QZlRmQUxKa0R4cEZsYXZZdVpwckJSWlUwdmVTdXZpNnJDQS1URzVKLXQydjRiQ2VPcTl4cC1mMUtTZw?oc=5",
-   "date": "Fri, 01 Jan 2027 07:43:00 GMT",
-   "vu_le": "2027-01-01T16:10:35.375694+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Samsung Electro-Mechanics, Samsung Life, Celltrion fill void left by shipbuilding, defense and nuclear stocks in Kospi top 10 - 헤럴드경제",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NeVRtRHdwNXpQek5mRmh0Mi15ZFVlRllDZ05DYmhPYmozMDNKZFc4cV9BdThfSE9MbmtZaWdKVHRxUEV2OC1uN3pxNmFxTHhQaFRDcUFXOA?oc=5",
-   "date": "Fri, 01 Jan 2027 10:40:00 GMT",
-   "vu_le": "2027-01-01T16:10:35.375694+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Is Bitcoin Too Cheap to Ignore at $49,300? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2htdW9uYUZVamRXWHR0ZWVNNEVOMVpuTFpGbGg1NHBzWDRsVXduZy1XZ2xzenRpd0tTMlN5dUJuemppMXN1UnZOQ2k4WGprbzZ2aWtaVnYyZHoxWVRiOXhjOW5vXzVZZkRfUFhLTjVtQmtMX0VndDFQV2hONnUwaktnZ29jTGtYUjk5YWpJTkI2VjVSaEZn?oc=5",
-   "date": "Fri, 01 Jan 2027 11:42:35 GMT",
-   "vu_le": "2027-01-01T16:10:35.375694+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 : Paris recule face aux tensions avec l'Iran - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU2dsdDJRUXBPWlVlZTFfQkN3c195Y0t5TlBzVUNZTThEOUNDRFMwd0lIY0l1eEVCVlpVLW5LM3ZRcDlndlV2czdnVnVzdGRRVU11ZTJZb0xsMXBYdElidE9BX2c2ZEdBU18tOEVPdlBQTllXS1dkbFVucDgySmtiNmRROUNBU3NhUktWNmVvMzIzOFUza1R5bHdjVFFSYVo3V3hJdDdZZXUyaDF1UVZYLWJhU2J6WF9YSWlsRkQ0aDJmV0x3cm0tZmFzTXgyd3dGcWdObllGMDUxSG8yUmdmS0RDbUh0SlRGUnNV?oc=5",
-   "date": "Fri, 01 Jan 2027 11:41:00 GMT",
-   "vu_le": "2027-01-01T16:00:36.508773+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia’s China Chip Restrictions Could Ease As New AI Generations Arrive, Says Scott Bessent - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRmM4Z0FGRnBxNXpaaVlwTmJaYVNKdUt4d3J2UFdmTDhhWURUeHVLQmtkU1dCVS1JeFlBRmpQMDVaaVNPTG8yeEN5VGFOdG5VQy0tazVkUnFhX0ZnSVdKWFU1bHR0cVVLUFp5WEhGM3h2X1FFaGFSVjRpVlE1RHlTbU10aGpMTVFyOEF4Y0pxVnVDY0Y3dkNQamMtTjczeUVCM1JOMXkta1JWcVBXOUI0?oc=5",
-   "date": "Fri, 01 Jan 2027 06:10:02 GMT",
-   "vu_le": "2027-01-01T16:00:36.508773+00:00"
   }
  ],
  "erreurs": [],
