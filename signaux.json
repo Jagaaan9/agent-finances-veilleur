@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T10:00:37.998540+00:00",
+ "mis_a_jour": "2027-01-02T10:10:35.617680+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44527.4,
+   "prix": 44552.94,
    "devise": "EUR",
-   "jour_pct": -0.97,
-   "mois_pct": -18.02,
-   "volume": 74.93429949,
-   "volume_relatif": 0.46,
+   "jour_pct": -0.92,
+   "mois_pct": -17.97,
+   "volume": 77.6299225,
+   "volume_relatif": 0.47,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.33,
+   "sigma": -0.32,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "SpaceX Reclaims $2 Trillion Market Cap As Tech Rally, Cybercab Ties Boost Investor Confidence - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTTJjUnBOaGk1S05PU01Ld2VYbDhaZzNzcTVTT05oTWdKblJweFJSdnRkMHNEWFd3TkpUaUlEYWEtUXFYREVOd1dIVGRFMXBqMVM0YXdtajlZSF85Z2RIdVdwQmxuSnA1N3hxOGVMLUhrckNVcjEyU2FmeTlNRWJ2eW9RdlN2ZmpQZjd6RHJDcGxXajA3SW1pcWU5U3ljaTl4SG1SSA?oc=5",
+   "date": "Fri, 01 Jan 2027 14:33:06 GMT",
+   "vu_le": "2027-01-02T10:10:35.617680+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Unprofitable Anduril Wants 33% More Money in 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlEzOGVpQnpraDJoMHRLNTJHLTZEZExlYlFPVXBJMTdVT2hOU0o2S2VBQ2pDMU02YUtvTDRFNlI3aEdUQl9DU1BrRDVRN2d6VDEydVJIaDJ5MURucHg5YUo0RlJ2RFVvYnZFdUlLZjdheW5TT09xU2c1X0VLaEo0UExfdmlhUlp3azMyZWhUS2pjbmt1ZGc?oc=5",
+   "date": "Sat, 02 Jan 2027 10:05:02 GMT",
+   "vu_le": "2027-01-02T10:10:35.617680+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Jan 2, 2027 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDJMX09pX1d2NXp3UF8yM082OHFoX3M0ZTlvMWRaWlVyN2tQWFl2c1prakRnU0JwZ1g1dThDdHBfVzR6T3RmSm84RnhldHBEaV9yYzhFbEpnd2tfdl9yWXdkVWp4S252anYydGVJOVBLMTRxMFYtUzlseGhhUTNWUk11RTNYSktkSDZKSl93ZmJkbGQtNHNUTDJHOThVaUlsTTZ6b2U1azVPb2Na?oc=5",
+   "date": "Sat, 02 Jan 2027 10:04:00 GMT",
+   "vu_le": "2027-01-02T10:10:35.617680+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Markets Rally, But Vista Pharmaceuticals Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
@@ -6434,27 +6455,6 @@
    "titre": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMF9tOU42RU8zY2UzX09lWGRjTlRhTmZhOVBwcmVMMUNUdzlqYmVaUi1FMGNxa3FZc0tjazd0eXA1Q1ZCaEJzSHVfUnpfeW5MLVRlTjZ6N0VHN0VYRnJOdlVSc01vQmtXTG9tUU5makRDalpYT3EtQkQ2NHZYSndGbUxIbGJ3QUdpTWFWNlM3UU1NVjFjUGs0NVpyUjBvOU9TSV91SHhWdW84eTZXNTUtR0RhUWZTLTVFcWJlMkEtdGNheTl4MUNwTjFEaFJZS1IwODVsMHltZ0pVQURCUE1BNEM4QUo1NEE0?oc=5",
    "date": "Fri, 01 Jan 2027 16:29:47 GMT",
-   "vu_le": "2027-01-01T18:50:35.607798+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUnN6VkY2UDh6VVZ4VVZlMnhKOVZKZWoybmd3eHp1Ukp5UWg4cW9weHlWTFVtb3hMUC11UzVGOEk0Ti1jTl8zN2FEYmJPemZJcllwMU9OWjMza3RtZy1DNXZ5LXgyU2FHQ08wQnE1bHJnaWlMVml6cVU1N2RscTV6R3kxcEZZUkZsNmdFcHVOcTh6TlRPTjJEbExFNjhJdnU2cTh1ejBwWi1vTU91dGtFYlJYcFFHcDM3eHNpTDJlY19qS0YtVWtrcHpEMWJmbTVPUVAxeTl3eWQzakhacnF3X0paS1VsZ3lPeGFnc2VoQ0pjVVY4QUlMTTJGVFBCeGlEX2R4QnNSSXpjdVBDTEE?oc=5",
-   "date": "Fri, 01 Jan 2027 17:26:59 GMT",
-   "vu_le": "2027-01-01T18:50:35.607798+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Telstra Group (ASX:TLS) Draws Defensive Buying as Investors Seek Shelter - Kalkine Media",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNkMxSGZfZnVnNHpKMXFGb3FlT3BVOGNWcEdPRDE2Q1BwaUREOE5wai1HQmVjMENPRzZUNHFaZkZhNVJpX002OUpaM3A0Wm94RU81LWFycEV4NC1nMkI0c1JpdEVtZnBuY1JIb1NGVTQ5SXg0dHJiMWV6aDlMbXdqb1UwUF9DeVZRVFlJSjRfd3MxYjQxOGFJd0hDbFh1Q2hxeDdNbUMwTzRUeERjcjhaMjh6QQ?oc=5",
-   "date": "Thu, 31 Dec 2026 22:00:00 GMT",
-   "vu_le": "2027-01-01T18:50:35.607798+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge - The Block",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV3NfcmxIYnhYQTRNamVDd1F4Q2FTZUlKanBpSVZ2QnFnYjFYRnNLbDN2NVpGb3J1ZE5kTDNSRnE0Q0ZON284enlGZHQ3dFZFSVJRRzdWTG1vYkRPQy1XTkpUNEMtbEsyWmlpNG84d2ZCU2IyV3RqQmJxdHY1anVvTUxYRGZKYlZfTEFtMG1zOG4zci1fTFFHdkF4N2NPSXpiNTlrSllLZzVzMmg2THRrVnBOMU45NGRVd29VV19fWEg0UW1ZczJfQ2pOMA?oc=5",
-   "date": "Fri, 01 Jan 2027 18:01:02 GMT",
    "vu_le": "2027-01-01T18:50:35.607798+00:00"
   }
  ],
