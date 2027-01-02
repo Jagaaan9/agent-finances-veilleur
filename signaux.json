@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T03:40:54.078465+00:00",
+ "mis_a_jour": "2027-01-02T03:50:35.673370+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44922.9,
+   "prix": 44834.48,
    "devise": "EUR",
-   "jour_pct": -0.1,
-   "mois_pct": -17.29,
-   "volume": 35.98336942,
+   "jour_pct": -0.29,
+   "mois_pct": -17.45,
+   "volume": 36.41734222,
    "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.03,
+   "sigma": -0.1,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "Bangkok booms, Jakarta busts: Philippine stocks sink to lowest year-end level in 15 years - Bilyonaryo Business",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVkpPX1lMY185WWpCOFZVanJ3ZFFKTk1LUWtGYTZ5a2RYNDIzbm1RX0dQS2FFR0pzTTJnbEpqM1FNOHVPZ0JNTGZacEs1Q0N1RDJkUlNGWEU3Ml95eTEtMWd5WUhDb096azNjdUNWQzlwSlJwd0pWZWIxeFRpbXFTa1Q5UmlCU053Umh1aUNJZTVDTDZ1WmpZcXh3MnNwTVVwNVNIYnlvYzlRRUNfYVJuSg?oc=5",
+   "date": "Sat, 02 Jan 2027 03:44:10 GMT",
+   "vu_le": "2027-01-02T03:50:35.673370+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "La revue 2026 des LLM de Simon Willison : agents, code et une introduction en bourse d'un billion de dollars - news.lavx.hu",
@@ -6450,18 +6457,10 @@
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOVJ4UGNpWERHMXYwZDFhSU5Za2JTbEdvU2lFYnZKTW9qenU0SHl5dHhmeXZBNTFTWlQ1bmlqclZBNjZQbnVVZlN2M3VSLURJOWV5UGltODk0SDVPRDZTTERfdTY2OXdRaEhOaTBmXzdPT3FTd0tLcm5HaEtzMXJSWFRQRmsxMHpTV0d3QU84a0plT3B3OExFcUdrX2p6R25hWFBCSXNiQWsxUlEtcV9tOEgwZ0VOY2EwUEtvamV3THlCOHdwa3c?oc=5",
    "date": "Fri, 01 Jan 2027 14:30:49 GMT",
    "vu_le": "2027-01-01T14:40:56.342669+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI chip boom drives South Korea exports to 53-year high - Macau Business",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeEJUQnlMVVdOODh5MUtESEltMWlBYVNfMGVHNTJlVVp4SF9BRTE2YV9xbnBtUnRqTEZKRHBlQXRxY1g0VlczbnUyMUpMenVsUDA2b2xNTnpxTzA2Nk9YNTZJdFFnNUJVenNtTkN0T1ZERzJMc2Z4NEdoRmd2MDBSbWhsOG9qenJKaFE?oc=5",
-   "date": "Fri, 01 Jan 2027 13:24:49 GMT",
-   "vu_le": "2027-01-01T14:40:56.342669+00:00"
   }
  ],
  "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
  ],
  "probabilites": {
   "NASDAQ:ANT": {
