@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T05:50:35.477356+00:00",
+ "mis_a_jour": "2027-01-02T06:00:35.417927+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44383.22,
+   "prix": 44436.23,
    "devise": "EUR",
-   "jour_pct": -1.3,
-   "mois_pct": -18.28,
-   "volume": 52.35153097,
+   "jour_pct": -1.18,
+   "mois_pct": -18.18,
+   "volume": 52.64883922,
    "volume_relatif": 0.32,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.43,
+   "sigma": -0.39,
    "rarete_1_jour_sur": 2
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "US markets: Anthropic’s 74% rally comes with 3 warning signs for OpenAI’s 2027 IPO | What investors should watch - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPazZxTHo2ZFNxekV2cWJkUlE0bjZuanhlY0FnU29SZUFDMm9ybnlMczhyLVR1QVJKZ291R19vUXpYQXE1V1FiX3dVdjBqNi04TUVNQUhnazNaenV4WWFQZk5EbkdSUGNwSTZjYm1NQ1JfUjN1empLTzcyMEwxXzVzUHYyaFlRcUp6Q21faHZkRlFhVzdvWFA0X3JGZFVFS1NYQUl6alg1VHljcmtxeVc0MXlOQjg4ckVIZVJtY2I3NnhqMF8zUGcxeHJwWV8zNU13RU9kNWNpWUY5U29HTkZTM19aT0xiZjF0NkZNTWJaZXhHdmFK0gH6AUFVX3lxTE5qY05yTFFTeExhd2ZGVXJzVWZnSldBQkJyMU9FaV8xclAyMmZRSC1NLUlCZ0Znc0VzWk9jQUlYRVZFU1JyVS1ka0tUZXBBamNsald2VUlhNGpUYUpodzVxa2JZeHlUSmc5ZFkzaFhEblV5dTVIN3hpMzRxMXpYSzNjeHI0X1BSaDEwa0czc0lyb0tfbkIwR09FdzVLcFFGcEltYkF1UTY4c3NlU2JPVTMwUWUxTWxOMUhZU0tOMU9rbkhpbEl1TkpaUXRkT2FHMEJSM2VxWEJrMGlFWjBkUURrMXZNME1PR3hxc1lVbWNWcUN5bmt1WUJDVUE?oc=5",
+   "date": "Sat, 02 Jan 2027 05:49:38 GMT",
+   "vu_le": "2027-01-02T06:00:35.417927+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NRXZVMTVwOTVTU2FzcmRtWFVHLXdNc050V29CQTNPVTJKbkp2c2Y0NUN2OHJZLWhQeXJzNWFBSzVTaFNTalJHQlQyRjJmWEtIRVE?oc=5",
+   "date": "Sat, 02 Jan 2027 04:35:48 GMT",
+   "vu_le": "2027-01-02T06:00:35.417927+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US restricts China's access to AI chips following Nvidia scandal - The Edge Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDRWhiZFdOMTJ0Z0VxOXNWTjhTTkNGazZMMDMyVk4wSnRwT05FVjRYRmVsVkh0SENkM3JEaG1xQmw5MVpwVDhtRlFkZFNyVUxu?oc=5",
+   "date": "Sat, 02 Jan 2027 05:47:58 GMT",
+   "vu_le": "2027-01-02T06:00:35.417927+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Bitcoin : il a perdu près de 44 % en un an, les raisons de la chute des cryptos - Stéphane Larue News",
@@ -6435,27 +6456,6 @@
    "titre": "LIND Shareholder Alert: Lindblad Expeditions $41.00 per - GlobeNewswire",
    "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQM2puX3RJNFV6SXNWcHNFQ3RCR3lDcG44UUF6eExzcWsydTdIQ0g1eUNsbkFpRVpveU5TNFVXekFUZExaVWNscDJBaG9wRkZDUVl5RmVzWWZINXQydHRPbk1sR2RMbHRBZXZ1QXlTMXRTZ3ZKZjc3bnd1OXdFd3R2YjZKVFBaNjJDWlVQNEhWclQzTzk0T0ppSmxZWFdoaHVUdHdNSFdOdFpBM1VLWHRRUldPVThicnJ5bk1WZXd6bHRRNW9GbjctZDV3LWxONzBsOXFzMldlbnM0Sk1yTGk4Q2VKRVpQNk9rakhpbzc4MUY2YlljVmZTM0tmckdITDdyVEwySnNmR0I5aHAxNi1raXJGMl9VX2JxSjZGbjVfMElxS3RNMmVwUk5yUlZPSWs?oc=5",
    "date": "Fri, 01 Jan 2027 11:18:00 GMT",
-   "vu_le": "2027-01-01T15:50:35.665093+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Atlas Technology Group - yespress.io",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCRGtCOVhSbFJ4X01UbmhXbV9ra0NJMXZuVFQ3ZW40Rkg0bk4yWnFKa1lvNUJFOXYxbUxyS0RkUzQzOUt2YkVKc0ZEU0xDY3RJQUJmOQ?oc=5",
-   "date": "Fri, 01 Jan 2027 09:22:11 GMT",
-   "vu_le": "2027-01-01T15:50:35.665093+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "First Mid Bancshares (FMBH): Evergreen shareholders to receive $5.20 cash and 0.4081 FMBH shares - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFhHQUJpME53LWU4Zjl0dmNMNjJwQkVOM0RHWE51aEFDY0ZFZERKa1N0VmRXQ0R4N1ZkOGlyRFJwZkJrQ0R2Q0FZSFY0Q054LXZCYzFldm50NkltOTRNdG9jamhrMXl4T2FYbFpXcG1udGFfeV8tQ3cwbTRQZmdETDF0NVl3SjEwUmhDLXhQVGRyQjQxa1E?oc=5",
-   "date": "Thu, 31 Dec 2026 21:40:15 GMT",
-   "vu_le": "2027-01-01T15:50:35.665093+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "ENDRA Life Sciences (NDRA): Merger deadline pushed to March 31, 2027, cash floor set at $2.45M - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWU5b1hsejJrWVBNTkNoSHVnYmRUbVEzSEV1UEFiRkRoSktFTGRsSDJmZXFidzYtTmZHV3dwSHNlbzJWX2FsWlhIN21ETlVVOXViQTRMeGJ1UTk3ajRnaUFUaGs5S2hrRzVzR0FFbFNuSy1vcjVNQUpIT1BLa2UweHNtaFNHdnRPOFRWYmZTbHQwQQ?oc=5",
-   "date": "Thu, 31 Dec 2026 21:30:15 GMT",
    "vu_le": "2027-01-01T15:50:35.665093+00:00"
   }
  ],
