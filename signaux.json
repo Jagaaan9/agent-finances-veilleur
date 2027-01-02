@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T06:30:34.450178+00:00",
+ "mis_a_jour": "2027-01-02T06:40:35.867088+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -10,7 +10,7 @@
    "mois_pct": 37.95,
    "volume": 108006035,
    "volume_relatif": 0.59,
-   "capitalisation": 1934153097689,
+   "capitalisation": 1934153062500,
    "per": null,
    "bourse": "NASDAQ",
    "secteur": "Technology Services",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44535.59,
+   "prix": 44505.38,
    "devise": "EUR",
-   "jour_pct": -0.96,
-   "mois_pct": -18.0,
-   "volume": 55.05983121,
+   "jour_pct": -1.02,
+   "mois_pct": -18.06,
+   "volume": 55.45710202,
    "volume_relatif": 0.34,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.32,
+   "sigma": -0.34,
    "rarete_1_jour_sur": 1
   },
   {
@@ -297,7 +297,7 @@
     "mois_pct": 13.41,
     "volume": 23474311,
     "volume_relatif": 8.9,
-    "capitalisation": 2634652204.2553,
+    "capitalisation": 2634652216.6879,
     "per": 49.3,
     "bourse": "AMEX",
     "secteur": "Non-Energy Minerals"
@@ -325,7 +325,7 @@
     "mois_pct": -48.47,
     "volume": 720949,
     "volume_relatif": 0.94,
-    "capitalisation": 1498876071.1596,
+    "capitalisation": 1498875996.564,
     "per": null,
     "bourse": "OTC",
     "secteur": "Process Industries"
@@ -353,10 +353,24 @@
     "mois_pct": 0.82,
     "volume": 8080687,
     "volume_relatif": 2.84,
-    "capitalisation": 983300315,
+    "capitalisation": 983300293,
     "per": null,
     "bourse": "AMEX",
     "secteur": "Non-Energy Minerals"
+   },
+   {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
    },
    {
     "symbole": "NASDAQ:ELRY",
@@ -367,24 +381,10 @@
     "mois_pct": -64.58,
     "volume": 158248,
     "volume_relatif": 1.37,
-    "capitalisation": 293400009,
+    "capitalisation": 293400024,
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -425,7 +425,7 @@
     "mois_pct": -12.46,
     "volume": 238471,
     "volume_relatif": 1.95,
-    "capitalisation": 999358440,
+    "capitalisation": 999358459,
     "per": 34.0,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -439,7 +439,7 @@
     "mois_pct": -23.82,
     "volume": 36903246,
     "volume_relatif": 2.18,
-    "capitalisation": 1098093879,
+    "capitalisation": 1098093994,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Transportation"
@@ -453,7 +453,7 @@
     "mois_pct": 31.06,
     "volume": 506059,
     "volume_relatif": 0.49,
-    "capitalisation": 1175139279,
+    "capitalisation": 1175139236,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -467,7 +467,7 @@
     "mois_pct": -10.61,
     "volume": 486655,
     "volume_relatif": 0.18,
-    "capitalisation": 309021237,
+    "capitalisation": 309021240,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Retail Trade"
@@ -509,7 +509,7 @@
     "mois_pct": -3.73,
     "volume": 382273,
     "volume_relatif": 1.17,
-    "capitalisation": 236159800,
+    "capitalisation": 236159805,
     "per": null,
     "bourse": "NYSE",
     "secteur": "Producer Manufacturing"
@@ -523,13 +523,27 @@
     "mois_pct": -10.79,
     "volume": 1638739,
     "volume_relatif": 1.02,
-    "capitalisation": 328225225,
+    "capitalisation": 328225220,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Health Technology"
    }
   ],
   "États-Unis : volumes anormaux": [
+   {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
    {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
@@ -581,7 +595,7 @@
     "mois_pct": -0.53,
     "volume": 534927,
     "volume_relatif": 75.85,
-    "capitalisation": 1005551368.6067,
+    "capitalisation": 1005551362.3903999,
     "per": 66.4,
     "bourse": "OTC",
     "secteur": "Consumer Durables"
@@ -595,7 +609,7 @@
     "mois_pct": 8.62,
     "volume": 347638,
     "volume_relatif": 73.46,
-    "capitalisation": 767329433.8385999,
+    "capitalisation": 767329421.406,
     "per": 13.4,
     "bourse": "OTC",
     "secteur": "Miscellaneous"
@@ -637,7 +651,7 @@
     "mois_pct": 6.94,
     "volume": 1933342,
     "volume_relatif": 39.3,
-    "capitalisation": 2048234805.1297998,
+    "capitalisation": 2048234763.6878,
     "per": 22.3,
     "bourse": "OTC",
     "secteur": "Health Services"
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -2670,7 +2670,7 @@
     "mois_pct": 10.12,
     "volume": 1682493,
     "volume_relatif": 5.69,
-    "capitalisation": 354861000,
+    "capitalisation": 425833174,
     "per": 29.5,
     "bourse": "BSE",
     "secteur": "Process Industries"
@@ -2726,7 +2726,7 @@
     "mois_pct": -11.58,
     "volume": 54290622,
     "volume_relatif": 5.59,
-    "capitalisation": 12265620375,
+    "capitalisation": 14693873540,
     "per": 92.3,
     "bourse": "NSE",
     "secteur": "Process Industries"
@@ -2740,7 +2740,7 @@
     "mois_pct": -10.06,
     "volume": 4966311,
     "volume_relatif": 7.98,
-    "capitalisation": 12265620375,
+    "capitalisation": 14693873540,
     "per": 92.3,
     "bourse": "BSE",
     "secteur": "Process Industries"
@@ -2826,7 +2826,7 @@
     "mois_pct": -34.72,
     "volume": 112564,
     "volume_relatif": 1.75,
-    "capitalisation": 16646484266,
+    "capitalisation": 13317583861,
     "per": null,
     "bourse": "BSE",
     "secteur": "Industrial Services"
@@ -2854,7 +2854,7 @@
     "mois_pct": -33.03,
     "volume": 1128205,
     "volume_relatif": 0.83,
-    "capitalisation": 28795210029,
+    "capitalisation": 23038072827,
     "per": 57.0,
     "bourse": "BSE",
     "secteur": "Distribution Services"
@@ -2896,7 +2896,7 @@
     "mois_pct": -34.97,
     "volume": 1051212,
     "volume_relatif": 0.7,
-    "capitalisation": 16646484266,
+    "capitalisation": 13317583861,
     "per": null,
     "bourse": "NSE",
     "secteur": "Industrial Services"
@@ -2910,7 +2910,7 @@
     "mois_pct": -30.8,
     "volume": 179423,
     "volume_relatif": 36.92,
-    "capitalisation": 1622763422,
+    "capitalisation": 1397514101,
     "per": null,
     "bourse": "BSE",
     "secteur": "Process Industries"
@@ -2954,7 +2954,7 @@
     "mois_pct": 8.03,
     "volume": 3957955,
     "volume_relatif": 7995.87,
-    "capitalisation": 2533296994,
+    "capitalisation": 2579770574,
     "per": 11.9,
     "bourse": "BSE",
     "secteur": "Process Industries"
@@ -2982,7 +2982,7 @@
     "mois_pct": -5.42,
     "volume": 41171040,
     "volume_relatif": 289.82,
-    "capitalisation": 59232641773,
+    "capitalisation": 65032627099,
     "per": 19.2,
     "bourse": "NSE",
     "secteur": "Non-Energy Minerals"
@@ -2996,7 +2996,7 @@
     "mois_pct": -0.65,
     "volume": 13327689,
     "volume_relatif": 92.03,
-    "capitalisation": 6853435186,
+    "capitalisation": 7698072634,
     "per": null,
     "bourse": "NSE",
     "secteur": "Producer Manufacturing"
@@ -3024,7 +3024,7 @@
     "mois_pct": -25.81,
     "volume": 5491149,
     "volume_relatif": 57.93,
-    "capitalisation": 19507553353,
+    "capitalisation": 23241344207,
     "per": 67.5,
     "bourse": "NSE",
     "secteur": "Producer Manufacturing"
@@ -3038,7 +3038,7 @@
     "mois_pct": -21.03,
     "volume": 16484041,
     "volume_relatif": 57.41,
-    "capitalisation": 56881456698,
+    "capitalisation": 63546067287,
     "per": 13.6,
     "bourse": "NSE",
     "secteur": "Utilities"
@@ -3066,7 +3066,7 @@
     "mois_pct": -5.91,
     "volume": 704683,
     "volume_relatif": 56.54,
-    "capitalisation": 14569020578,
+    "capitalisation": 16391593733.000002,
     "per": 66.7,
     "bourse": "BSE",
     "secteur": "Industrial Services"
@@ -3096,7 +3096,7 @@
     "mois_pct": 261.11,
     "volume": 2923926,
     "volume_relatif": 3.4,
-    "capitalisation": 483838454,
+    "capitalisation": 483838455,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Commercial Services"
@@ -3138,7 +3138,7 @@
     "mois_pct": 70.06,
     "volume": 7710818,
     "volume_relatif": 1.87,
-    "capitalisation": 35141497707,
+    "capitalisation": 35141498535,
     "per": null,
     "bourse": "NYSE",
     "secteur": "Technology Services"
@@ -3152,7 +3152,7 @@
     "mois_pct": 68.92,
     "volume": 6220912,
     "volume_relatif": 0.68,
-    "capitalisation": 3381995608,
+    "capitalisation": 3381995605,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -3166,7 +3166,7 @@
     "mois_pct": 68.58,
     "volume": 2845799,
     "volume_relatif": 0.9,
-    "capitalisation": 389272982,
+    "capitalisation": 389273010,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Consumer Services"
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3380,7 +3380,7 @@
     "mois_pct": -4.83,
     "volume": 15032941,
     "volume_relatif": 0.76,
-    "capitalisation": 3417987319519,
+    "capitalisation": 3417987375000,
     "per": 14.5,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -3436,7 +3436,7 @@
     "mois_pct": -14.13,
     "volume": 141311582,
     "volume_relatif": 0.62,
-    "capitalisation": 3236400146484,
+    "capitalisation": 3236400250000,
     "per": 14.5,
     "bourse": "NASDAQ",
     "secteur": "Electronic Technology"
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Des gains timides en Europe pour une semaine sous le signe du FOMC - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQUVpEUXluSTUyNDVvTUg3REJMY01wWmJDeG8tLVlGckozZVVvenhjT3dyRUNIQnFZTUFtWklqWE40SjNNMDdGb003bWZYUEM4ZVg4NXBEbVQ3Uk5qbENJVjRseEtDb0ZUdGVRN1B6UVY0aUtra1ZmU1lJUlZ1c2dVQ2lwUDh1LUFBRUN1ckxfWHRPZGpEWFBVaUw0U1hzd25OemJfSF9TVlU0UVNGQ1BVblhXaUlSSEp2VDNremZvZU5yRVhRSWVwNUpoOHRvUnNhaG5xVkRFWlUxYzhTUmJJRUhQUEZjVDNLVndUYURBX3dvM0JYM2RYV3RZd1N5RGdtUHg5OTVLZmltamRTM1M4MjMxSDRIWFZFWEdlNXE2Qll3eFpEX0E?oc=5",
+   "date": "Sat, 02 Jan 2027 04:50:00 GMT",
+   "vu_le": "2027-01-02T06:40:35.867088+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong records over 55 million visitor arrivals last year, a post-pandemic high - 联合早报",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWi1QOUJfLXVWSXZjZDd3YWhxcWNhOVlWekYwamN2NEpxejRnRzJFWW9fWk1CZ2dGcnEzTGlhTUJoX2NSVUFHbENHcF96OE9EaDlkYkJURUtxVUpfQU9YeHhKSXRyTXpWazhSZ3BTVHpySDlNdzJQTU1GUkVOZzB3TW45NDZwdTFRWDJRXzdWdkFyYXhUMUJyVmtoRDVGTmdVbGtLOHRJOUprNjhoX1BUT0xLRmVpT2x0a1dv?oc=5",
+   "date": "Fri, 01 Jan 2027 08:42:01 GMT",
+   "vu_le": "2027-01-02T06:40:35.867088+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Coherent signs a $601 million wafer-supply deal... - Pluang",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbzdwX1Y0cVlPLUVqakppR3Qtel80dTlGRFdSbUFzX2dscnBscWpHOTI0TVRKMlRjV1RDd254WjJrQWdURnRXN29sWk1qWTJRUi1WRXFQSTU5ODlhQ1VhcUhseUw1ejRqb05PNlZMQ1JOQk5SN0lOLWpPY0pXeVFpTnpBZEFOck0?oc=5",
+   "date": "Fri, 01 Jan 2027 15:46:14 GMT",
+   "vu_le": "2027-01-02T06:40:35.867088+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "SNDK Stock On Track To Revisit August Levels Despite Earnings Beat - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdVN5Ql9MbGVXaF83eXBGekdDRDUySGtyLVRLdkhNSUVPckJ6T2xUaGdpbmxFVWl2MzBmbmpaRFpPSEF4QzdLVHlrRWtjSXhQcXRKOTg1UVAtUDA1Mk1uLWpPclh3b042T3hiRVV5YnlwalotR3NqLVFYejJ6d3F0OUppUjJPRjdOVXpKZWgzQzFvUHduQlM4NHFhUzlYOW9haVVKQjVLWGtVUnZ0VXdqOUlVQ00xX1hZNnc3czNXRkpaelc4RnZaWl83ZXhUN1Zob2hkWUJHeTBlcGJFb21jVGRRUGJaSGt6QlNSWHF5V2h1VEdqUHEwXzY0dVhBYmxqWUY5VEVqU2hpN3FORUpZ?oc=5",
+   "date": "Fri, 01 Jan 2027 16:01:58 GMT",
+   "vu_le": "2027-01-02T06:40:35.867088+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "U.S., Israel launch joint strikes on Iran (USO:NYSEARCA) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaVhRRGNnRU1NLWxoWDAwR0lEZ214UGRMY1NIQTVjVDJFSTJWY2ZhOVFjS3VQZF9sUDFjMnZsMWszLXNPbVowa3VrZVNtQ1J1cHRHcGQtSEp0T2FLSnU4SmZwXzBETTlLS1ZBY0F3dkRLeEtlWndQUTRKeGtYeVdHUlBn?oc=5",
+   "date": "Fri, 01 Jan 2027 23:52:43 GMT",
+   "vu_le": "2027-01-02T06:40:35.867088+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "TSMC’s Taiwan Shares Beat Its U.S. Shares 39% to 12% in 2026 - 24/7 Wall St.",
@@ -6421,41 +6456,6 @@
    "titre": "ERAMET Cours Action ERA, Cotation Bourse Euronext Paris - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1haVF6Z2RiVmxSd2lPVWdrVXF5bHk2WWFYakk2T183U3EyUUZiMkFuU0ZqUzRRZk45Wkg2VVFJWkx1NmtBOFhZeV9jRHJyeGEwTVE?oc=5",
    "date": "Fri, 01 Jan 2027 11:55:50 GMT",
-   "vu_le": "2027-01-01T16:10:35.375694+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine à plat pour son avant-dernière séance - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNU1IOENmajNWTGFMekRnSXhOTUJfVDZwM0RMTXhBR1lER3gzZEY1UGxoc09WNldPZldock1qT0s3TVpBblZHakhvYTE4Z1RqTVZDTTRYeGtieDlxZXM3RmlYaFRIMTVjN1IyT0Uxb2U2cktCdWM3blZmUWJfLTZkdjNEUmF6ZGtZRFBPelhKTjBYekJqTUhiWlRjWEZlZ01JVjh0cHpST0xsMVpNZkpfTU54ZHBaWDRHNzdQLWdwUkswT05PazdoR28zaXFpSFRwQ0d3ZUoyMEVuNjluamJHb20yU01sZVN4d1JCSS01NTdXTVIwa1NRTVVqTXJZZTQ?oc=5",
-   "date": "Thu, 31 Dec 2026 19:26:00 GMT",
-   "vu_le": "2027-01-01T16:10:35.375694+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
-   "date": "Fri, 01 Jan 2027 10:12:46 GMT",
-   "vu_le": "2027-01-01T16:10:35.375694+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
-   "date": "Fri, 01 Jan 2027 11:51:50 GMT",
-   "vu_le": "2027-01-01T16:10:35.375694+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Wall Street termine en baisse pour la quatrième séance de suite - Investir Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbzVXTDBrcVBuZjdHdnI1QTNNaFdmZVB4cUFiRFBoSnBFU0pkQnVPMGE4VWswdVViel9oQ2lfNk5tV3k0LWxpU1FSN1ROQ3VzMFRwaWs1NHVPdU5lbXNlTzhuMnBIdDh4TE1aTms2UUJJRWd3bUhHV2xXbHJ0NElNdGlnbU1wdnBBTTdhN09vcWgtelF1TzlqUWNVNEIxV3hBbV9DR01MVkVRQU56M3dEZTJaTV8xYUNzMGRMUTBKbFhZbld0N3MyekR5aEIxOGs?oc=5",
-   "date": "Thu, 31 Dec 2026 21:15:57 GMT",
-   "vu_le": "2027-01-01T16:10:35.375694+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le problème de l'inflation pour le nouveau président de la Banque centrale européenne. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFVkblM5eVRmeDZ5WVlORmRZQkpQV1lqc1dST0k5VER1MGltUWhmajFBbkNHbU9SbE1oTDJiRV9Jcklnc2xtTUNHdVNkOVR5dkFXbjQydTByVkR2TVF1SmpsMUxhcVJubzBMYzJDWEdRN3ZKRldPdndSQ1VVNk40LThhUTZ0aVB0RFpOazFfbEJVYkh6a1BSZ19R?oc=5",
-   "date": "Fri, 01 Jan 2027 14:31:39 GMT",
    "vu_le": "2027-01-01T16:10:35.375694+00:00"
   }
  ],
