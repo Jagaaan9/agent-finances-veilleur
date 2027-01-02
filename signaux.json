@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T04:30:35.234967+00:00",
+ "mis_a_jour": "2027-01-02T04:40:34.286073+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44719.74,
+   "prix": 44616.77,
    "devise": "EUR",
-   "jour_pct": -0.55,
-   "mois_pct": -17.66,
-   "volume": 43.1346117,
-   "volume_relatif": 0.26,
+   "jour_pct": -0.78,
+   "mois_pct": -17.85,
+   "volume": 44.28980081,
+   "volume_relatif": 0.27,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.18,
+   "sigma": -0.26,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Ed Yardeni Sticks To S&P 500 Target Of 7,500 As Santa Rally Hopes Return — NVDA And CRWV Bears Profit From AI Rout, Says S3 Founder - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcDZaYl9aT2pESWlOTGN0cWFSdWdOb0tfUU0tQ3ZuMUxYUXhYbEtlWHdScnRWZlc1X2tBRmVEaHNsSktGY3RkZ3kzM2NfUUNtVThCenhWUmdEOVdrMDdWRlBOMFNYYVktcEt4UWlSaVRybGxqbkNtTkZFUFhZTDZWWm55dTJzT0RLbVlnVVY2Nzd0SkVnTG5aRl95WlV5NXZwWDZ5OW9YU3ZLZHZ4MXlqZG1kLVFrc0c3YVcwY3Y4R0c5bWQzYkFpWmdpMmlIRjZMY0h2TWk2UjBtcjJHVFg0?oc=5",
+   "date": "Fri, 01 Jan 2027 09:28:19 GMT",
+   "vu_le": "2027-01-02T04:40:34.286073+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Pentagon signs no-bid deal with SpaceX worth up to $2.84 billion — Fortune - UA.NEWS",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZnlXaHZzd1E4cXRZNi1QM2VGT2dnMFI4NGxBbXc4VUZXZm5rb1BPOGVKbU84bXZxT1RWTEppM29jNHdHQnFObFE4cHFFNXZNZ3IwUENaMlpnYlRZRmk4aWRzX0txQUU3Vy1oWWNZVWR1OC16VUhNZHJOR19VaHNINVVSU3ZSQmVqMjFBRURqN1pPbUdIampwRjJHaXBMbXdjWXBjMHRQLWhmTFRnM0E?oc=5",
+   "date": "Sat, 02 Jan 2027 00:36:48 GMT",
+   "vu_le": "2027-01-02T04:40:34.286073+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Dan Ives Calls AI Sell-Off One Of The Most ‘Disconnected’ In His Career, Says Wall Street Is Acting Like AI Is Dead — ‘This Is A Generational Opportunity’ - Stocktwits",
@@ -6442,20 +6456,6 @@
    "titre": "SpaceX, Tesla Form Independent Committees To Explore Merger: Elon Musk Says Deal ‘Not A Certainty’ - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdE0wTllrSTdISVlyQlMyZjlqbTNEaDRib0NSTGV0NTVkaHhzZ0d0aTg5TjR2NkV6aVBVRzVLYXRuYlNfbTFXVWgtd1hMWl9DXzRiVEFwcGhOT2FURVVHWUU3ZnNaU2xRVFl3cW5CdnlROUo5eGxOdGxWN0tiM3Q3U0NfU0hRUzdyQXdaQ1NjWHVtYkw3SzN4UUV0VlEwMEJqdmpJcGxSejdCSEphcF8td1dZQjVJMEFTbXh2TEdmekZlODRYallja3dCRXlRTW9VN0kxelBvQlhSdU85UE5na3RKWUFPM1lVcWNDTmJfZkI?oc=5",
    "date": "Fri, 01 Jan 2027 05:20:28 GMT",
-   "vu_le": "2027-01-01T15:10:35.462597+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "MSCI India Index - How Nifty, Sensex and 12 other indices performed in 2026 - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONGZ5UGRRY2s2VUlmVWRQcVl5VzlVSTRJYm1IQ3pCaDV6cXNIVkZpTW1jdk01YkI0TWo2ZlVWNThtZ0V3d21HR24tdlU5N3ZpMUJTcnlRN3A0bm94VGVuOS1UTEZNMjZIUEZOM2tLaUstZTZ6OE1vTTZYNUlfTFdnTE9xeXZpR1RaZkJVMmdZV0E5N1ZyNWRjVVROOVVkU2tmU0NSVGNuTTJhaFRZZExRYWY5dWV0UUNsNjVwUjdZaDZtQ20wajRUOVhic1Y5aXBDVGg3ZDU0eERWNGJH?oc=5",
-   "date": "Fri, 01 Jan 2027 14:04:25 GMT",
-   "vu_le": "2027-01-01T15:10:35.462597+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "ACHR Stock Rises Overnight: Archer Aviation’s Defense Ambitions Have Barclays Turning Bullish With 69% Upside - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYUU0dUxsY3h1WURjWFRNOHVHUlpNZE96NUNGVTlPV0ZMejc1dHRHZVRBQVpfdk1kczJZUjNiODNneUctZkFUN0lzSDRTbWFrZ0JZVnlhYTd2d0gzRktiSjA0bWxPZzJFVW5jclVQQzRBN2NjeW9Hd1hUOUlIQndSSHJnTGpvWXQ2Yi1xQjNjZjU3WlJfLUhnNTJJUk1zdlVuOXQzN3hWeFVNdEFaVVE5cmdQQVVzWUlNME9HSTlnYmF6YnplaFBUcTBlT0diQklyVjdGdE5MM0gzYXNoNlpJY3ZTZHFrZTN1V1VHR0VWZU03eDFrUXNiRDhyTHJWRkM1?oc=5",
-   "date": "Fri, 01 Jan 2027 07:44:26 GMT",
    "vu_le": "2027-01-01T15:10:35.462597+00:00"
   }
  ],
