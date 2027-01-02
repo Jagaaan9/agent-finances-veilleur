@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T13:40:51.609039+00:00",
+ "mis_a_jour": "2027-01-02T13:50:35.831557+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44659.84,
+   "prix": 44586.54,
    "devise": "EUR",
-   "jour_pct": -0.68,
-   "mois_pct": -17.77,
-   "volume": 95.4183302,
+   "jour_pct": -0.84,
+   "mois_pct": -17.91,
+   "volume": 95.48194311,
    "volume_relatif": 0.58,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.23,
+   "sigma": -0.29,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Who Is Daniela Amodei? Age, Husband, Kids, Net Worth - Fello AI",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VZjVTc01fNHhOOExKLUVGbWhoYnBrOW5LVmxhampMV0wta0s5ajF1dGprY1BIMWU2V2M3cHlCWWR6SF94NVAta1FPeXRmRnI0VVRNTA?oc=5",
+   "date": "Fri, 01 Jan 2027 22:47:10 GMT",
+   "vu_le": "2027-01-02T13:50:35.831557+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Tech rally lifts stock markets after AI turbulence - AFP.com",
+   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45SHNGWVk4aXVFdzRqaE1TSUZnSXBBdGVJakJpNl9NOGdfRjY3ZERJRXNWZzhPTXNzOUJoTFlyLWpOaGhCcEc4dXZmWQ?oc=5",
+   "date": "Fri, 01 Jan 2027 17:29:57 GMT",
+   "vu_le": "2027-01-02T13:50:35.831557+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Automobile : après la reprise de 2026, cap sur une année 2027 \"incertaine\" - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPakpFRnk5YngtX1NRUVp4Y2dNT2NULV9QaGRBdGstVC1RTFFmNEVmTjlyNEFQZVM2SUg3cHY0TXpkMVlfdGlMNUotRW5kaGF2emExNEdZdlljVzBOM09kNlBkcEdRd1FTSG0wcklMMHFPdlpaeDV4ZGxObURDbks2Z3JuWWpyNG5WWFNSOF9MZlU4QUlYdUlfT3pVTWJXcU5pNERDYVlWMmdLNzRIRld5VjRaNnA3Rlk5WWdCVjV1NkhpNW1kWm5zMHdiMHA5bnMzZnR3V0hEY1h0d3J6SFlNQlpSaDlWTHctcVRwMldEc1NfTU4tMkwwQ3JNLTE?oc=5",
+   "date": "Sat, 02 Jan 2027 09:37:00 GMT",
+   "vu_le": "2027-01-02T13:50:35.831557+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Beyond market cycles: How deeper financial integration could define Bitcoin and the crypto industry in 2027 - The Week",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMVRWRHoxaTBvdDVWSlVJLXVVbWRpZTZYUjJoUHh0eG93Y2o0NU5ZelphRHh2bEtNa3V2Vmw1STVEMm9ONDVEbGNoanBKQlpEajZjOGJxTjE5ZHpzempGZ21KU3B3MTRqTkp3bDJhaGJfb1hYUU9qVkpNTXF3SEoxMHRuOERtSE9FZ3g2QW1GcXJYbF9na1BpWnZ1WE5EN0nSAaQBQVVfeXFMUF9yNG1yVzdJbHBPS2lXclZnUTNsNE5TZ0ZFOWFXZTk2cTB6NEcyOERmNGZiVzFfb0s2cll5Y0F1RWlsdTZabGZPR2JMMkE1YVBkOFRSNGY3b1NNZ08wMkw1c0VDcnR5Zl8zeUZUQjFDM0pob2Z1dVNYYkxlalc3TEljV0ItSTlhTzl1WFVncWItblZXZC05eVNDSUhEMGV1RGMyS1Y?oc=5",
+   "date": "Sat, 02 Jan 2027 12:16:54 GMT",
+   "vu_le": "2027-01-02T13:50:35.831557+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock $144.70: Privacy Audit Before Tuesday Unlock - FinanceFeeds",
@@ -6427,39 +6455,9 @@
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMXB3XzJyX0g0MndzTnZWNjJ1bGlhNHY0MVN0a01HZnFSWG5iMUprMFJmMHlKXzlYZnVkVEdCXzEwVlZJc2NRTHdUMmJkVzZQY0J2VUcxanJUQTJvaDZ2OXpEOVQzSUJsb2F1MW1GdDQ0S0N4enkwOWVuRloxQy1uTC0yeWd0NW9SdzBWLTNWbkFaMmNLbjRSckVxSU1oRGlOUlg5V000alNqUmhQLXJqVFV6TFkyWlJfRjljRUF3?oc=5",
    "date": "Fri, 01 Jan 2027 03:56:35 GMT",
    "vu_le": "2027-01-01T22:00:35.549512+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "La fortune des 500 personnes les plus riches du monde a augmenté de 617 milliards de dollars. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWjBTVGtPSV9BUUozTXZWQWxBdlNqc2g1V21SMjBWQ2FxcVBEaWFYdDdBZjZvX251aUlWLWkxWTViZk8xWjVsZHhDdkNKLWdqUXFHUXJqeldib3hmb1VGdWFQM050UDh2a2VTc2RURW8yR3FqWVVOS1pjRmpHWlU5cUhMRE5IRmJWcDlzQ0VsdC0?oc=5",
-   "date": "Fri, 01 Jan 2027 10:38:25 GMT",
-   "vu_le": "2027-01-01T22:00:35.549512+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Graf Global Amends BIG3 Deal Terms, Adds $5M Interim Financing - kalkine.com",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZDhYbGkwTHFNaWN2UThZUDFOeGQ5cHl0TUVxNnJzdlZlTUZBU1dELVc0YkNYWkQtbzBsalFIYWthQkVSUlkzaGFSWmdaZEx1bUY1dEItM0daZlh4eVBPSnJXeklDZ04xcEtVUXQ0ZXViazVOQkxvUzVBT1R0R01kYjBNY3FOU1BJaHFWZkFybkhSNTdZbUNkMnpGMHMzLThi?oc=5",
-   "date": "Thu, 31 Dec 2026 22:02:39 GMT",
-   "vu_le": "2027-01-01T22:00:35.549512+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Can Stellar Stay Above 10 Cents After Another Losing Year? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUzVycml2YlJadF91Q3JsMTFTQW03VUV3SEFXbm90UHhWbXFzSTlpZkV1Rm5LUWd1YnNPSFVuazd2TFo4bnhSRW95aTQzTTNQUE5ZMVc5UU8zLWc4OGJNZ0hGaEVRM29YcTNxbW1feWVXOXhNYVYzREUyZmJvOS03LU0tTUlLYTUwYVA2cVVHNFdtQzhheUdz?oc=5",
-   "date": "Fri, 01 Jan 2027 21:36:36 GMT",
-   "vu_le": "2027-01-01T22:00:35.549512+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Forecast 2027: How the Rally Could Shape an OpenAI IPO - FXEmpire",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVUlmZ2c4SUpBdEtvOEJXVThvNnA4UlBVSGdrZGIzdEU3SEk2RmZYZmNFQ0VXeGlXTFVwckxOZDl6UUlUcjNlTkc0NWRtX2taVmlyZzQ1YjhSYU14aUVoUEJyaWpvZ2JSR3J5UUVjQXFGakQweHUwZFJ2TnU3bHItSWpRWmtJQlFiWDlwNjJHSlR4cTZhV195NU5VM1FUZk5TRFlublBGYl9jNnFtYlN0bW1FTWZmSjZ6b1RnZg?oc=5",
-   "date": "Fri, 01 Jan 2027 21:42:13 GMT",
-   "vu_le": "2027-01-01T21:50:36.825672+00:00"
   }
  ],
- "erreurs": [
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
