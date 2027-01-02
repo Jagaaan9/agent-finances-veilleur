@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T00:50:53.655493+00:00",
+ "mis_a_jour": "2027-01-02T01:00:36.148864+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44478.29,
+   "prix": 44435.56,
    "devise": "EUR",
-   "jour_pct": -1.08,
-   "mois_pct": -18.11,
-   "volume": 20.45239377,
-   "volume_relatif": 0.12,
+   "jour_pct": -1.18,
+   "mois_pct": -18.19,
+   "volume": 22.99722595,
+   "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.36,
-   "rarete_1_jour_sur": 1
+   "sigma": -0.39,
+   "rarete_1_jour_sur": 2
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "AI, Defence, Energy: Morgan Stanley's Chetan Ahya Sees Four Engines Driving India's CapEx Supercycle - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYmxtU1VsamhWR25TVUc1X1R5bTlnT2U3Y2cxVVZKN01yaWp3SlJTQjFENk11MGN5QWF2bE5kdE1QclFHT3RmNWx2b3JsZWlJcFI4ZWNOMVhIZnlhTU5jOU1qVWZsZEZiOGViRWQ2NmRWZWVrVkJhY1FvX09JendVSVNHaDhBLXZsRk15cEo2LUxtYktJVnZmYTFpUVNWNE5TWFlTWDRvd191YTFEeGtTVm5GbEx3S0lFeHE5RUtPdWlnU3JBNGdsWHpnb3JtRFhtc0MwVld30gHeAUFVX3lxTE1WdDNGWUVVTmdzN3ZvMjlRekFHVjlaaWFYempjTUFTZ3ZRaU5PMmxOcF9VR3pHeXMyRUo1V2didHBCQkExS25icDZPM09FeWFOdnlkX1BLWURndWRGTDRxU29neFNVQ2dTRmVLa09jbW1EREVlbS1SMFpmaHQyMS1jT21NVTB4ZmxkTXM3LW10Vk5fay0tUHplaXFtOWtLX3RTOXNBbklMbFF5Z3pfZ003U3VfY1BHWkRONXp5LVVrUmJjOEVoWHA1M0xrYjZOSms1dXNJeFFfTE56QW04Zw?oc=5",
+   "date": "Fri, 01 Jan 2027 06:41:40 GMT",
+   "vu_le": "2027-01-02T01:00:36.148864+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "2027 : la vague d’introductions en Bourse dans l’IA et l’éclatement d’une bulle majeure surviendront-ils en même temps ? - WEEX",
@@ -6450,20 +6457,9 @@
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGtISkp6czMxUHBXWjZKM2dpN3pCb2pIdkdsNFdOUHpLMFpoWl9mNk5ZZHY4R2t0cDlQM1V1S2NjODJNUFhydVdldl9WdFFJX0xBXzkxaERHUjItcXprYTVtaWthRDV4OVhFOTlVSW9nWXM4ZEFoTVRyQTRnR1JNM0NCR1JSZUlHT1lxVC1tQ0RsUU44TE1vSEY0RlVTZw?oc=5",
    "date": "Fri, 01 Jan 2027 11:37:18 GMT",
    "vu_le": "2027-01-01T12:10:36.951082+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Blueport Shareholders Approve $1.2 Billion SPAC Merger With SingAuto - Pulse 2.0",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmxjOWVqOUsxd1dCLUlQWk1OVDhmS3RvNmg4NldOcUNDQzZ3UFVDZWxhQjhSa1FNdzFsZU9jOVRmQm5PNExoZXQyN3h5RVd4NjVYUm5fYUV6bGxTeFM1WXRYanpQSmRqakI3MDVXZFkyQWpDZWlSbFlFSndvakZMM1pHY1NlSjNReGRSVEF0eW8?oc=5",
-   "date": "Fri, 01 Jan 2027 11:59:52 GMT",
-   "vu_le": "2027-01-01T12:10:36.951082+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
