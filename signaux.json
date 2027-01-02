@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T11:40:34.909631+00:00",
+ "mis_a_jour": "2027-01-02T11:50:35.989811+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44727.96,
+   "prix": 44710.72,
    "devise": "EUR",
-   "jour_pct": -0.53,
-   "mois_pct": -17.65,
-   "volume": 90.65741902,
-   "volume_relatif": 0.55,
+   "jour_pct": -0.57,
+   "mois_pct": -17.68,
+   "volume": 91.18685851,
+   "volume_relatif": 0.56,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.18,
+   "sigma": -0.2,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795674.8662,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341622.41604996,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3657,6 +3657,41 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "China proposes AI law to prevent 'escape' and other extreme risks - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeUFnZUR2aHR2Yllud2RCeEJBODZkRUxCYXV4VW85NGJlSEFuc1REZFRnSXRiU28xX3NRMFVlazkyODhITTd4LVlVWDlpVVNfOGptUHhtaTgxYW9wREN1TW4zd2N4Y0lTNWQxTEZHT0tpUmhPakVoVFhrTHdBVlZuSFNmUFFoRzZSa0pEZkFUVWRRdWdQM2wtSk05VQ?oc=5",
+   "date": "Sat, 02 Jan 2027 07:38:06 GMT",
+   "vu_le": "2027-01-02T11:50:35.989811+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Global Fund - Cross-Border Private Equity - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aaGhXMmR5SXpHQ1p3N3lCWk1qTzlOQjhvQjIyeld6dExJSEQ4YTZOTS1LMWlmdS1MUHNETHluTmt4cUgtLXc?oc=5",
+   "date": "Sat, 02 Jan 2027 10:10:03 GMT",
+   "vu_le": "2027-01-02T11:50:35.989811+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Core Lithium (ASX:CXO) Shares Look Fully Priced On A 59% Five Year Slump - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ1MycVlLZEgyNmRVdkRMWjhla2dSV2FVNG5OSG1yck5Jb1FHUEVaRVY3UUVyR09PYmZxSTZqanNlQXVPb1pHNGZxcDhlR0U5ZmIzUzJqLVVoTkcwWXVSWHZ1ZmNIZE5oSGItUXZSNmVrMThmZHpvSFBfamh6VW9jMEJSY3IxTmdkd1BXUU95YUlvVUVUTTNCdHJsN25pb2laMV9SZHJMT0dkaWpNN0JSVkt5SnViT19KM3ZLUFRsczU1UExUY3I2eENkSGNFRVh40gHWAUFVX3lxTE9VOW1qVk51ZmRGcTBOWE5ma3BBU2JrSzVLbkFqaDhYa01faDhMcFUyUjNkQmtzYmdTWmFnRlFqMDBNdUktWk1hZWVrRnpHT1BnTTl4TVJieWFkdml6Y1BvbmF1M2xNLUJxYXFXejZGMFZLOVVLcExvSEkxd0VoOUtGdWtoTjJLcnI1d092VnpJU21UejhCVkx5ZUZsZ19FbnNLSEw4Vnp5eGNaWlRXWlJUUkVwcWx6WDJVdDhsNGlueVRoYU5IWVJ3RUlSNk9nN3pDLW94U1E?oc=5",
+   "date": "Sat, 02 Jan 2027 07:09:04 GMT",
+   "vu_le": "2027-01-02T11:50:35.989811+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Filtronic (AIM:FTC) Stock Looks Fully Priced On Current Earnings - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODhwbkVfX0JEcWVoNVJfV3hsX3hiYUlKTk5tdVZiREtXLW9acXQyTDcwSlpYVzBFbHVNc1VtM0VPc0U2bTdIb2lqN2tNcDNxQ184OS03SHJNMGYtSU9SVjQtUHNaUGNSNzMyN1BCTVc0NVNneW9qZ0tLd05KeDJHVVlDWGRMYndFUjlxTVNTeWpsVTFYY25SQXdnUVNlZ0ZPcW93MDRscHJnTDZrendXWFR4aXA0VUJmNW16bW9iQThnRWQ4dVHSAcsBQVVfeXFMTmtFc2JyVTZhZ09lOGk5RmRFb0MxTWlwZ3BZandiVk0zbm0tendFX21Sc2twNXd1OWVvQUNaM2NuY2JHTkNqZHhHdWNUSXZsb1ljbExKZGhVbXlzLVA1NDZWeFU5TGZlaE9nMTlKLWo1VXNwblkzYlRDcHdsRUlXWlpqeWdieXplOGVpdUsyRVVRMVB4dWZWUEhPbTEzMC1rMmpTZlRmWDhsemVPMG4zWmlDV25oOEREbFUtQzVWOENMMFN4eW1MOWJ5RkE?oc=5",
+   "date": "Sat, 02 Jan 2027 09:09:10 GMT",
+   "vu_le": "2027-01-02T11:50:35.989811+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNElmcnVWSC1rUW14RURRSnFVSWhlZUUzRmhWUUd3T2wweVhTVEYxQ0VQNUdlMkliSEFTbUNmZWhWeXh2SEUzNmQzYWxKOTVqZWdVQnBpRjlzLTNiOUhsVDNUVGZCUFJjYW5qM3FoZWQwT3dnZFM5Wk5YeUZuZkVqWk1OeHdlejcxeUJZNDFOTWZCOE5BY01icEdreGZEQ3Z1MG1hZGF3?oc=5",
+   "date": "Sat, 02 Jan 2027 07:48:19 GMT",
+   "vu_le": "2027-01-02T11:50:35.989811+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic to audit data practices, vendor ties after privacy incidents - Business Recorder",
    "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83WkJwUEQ4RGxPMTlveTNLX3d3VFBoZ1VSNHJ5VzFfal9PaGJxWGtXYzFxSUQxSEFPY2UySzB3UVg3cEIzdVRfcHRtVXpOeWxGazJ2cC1R0gFWQVVfeXFMTzdaQnBQRDhEbE8xOW95M0tfd3dUUGhnVVI0cnlXMV9qX09oYnFYa1djMXFJRDFIQU9jZTJLMHdRWDdwQjN1VF9wdG1Vek55bEZrMnZwLVE?oc=5",
@@ -6420,41 +6455,6 @@
    "titre": "Should iShares Russell Top 200 Value ETF (IWX) Be on Your Investing Radar? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0lnMUdVbnRDSXlOVGdoQTkzTGpNdzBmOUxRUG5VTVVtT25tb05tNEczMENIQmpScjVTbDNQczFXZzRoZ3hPNEhOdl9BM2dQWUgtaFIzeHVFeEY5ZGdVRWFTazRHXzBiamZ0dmd2U0NTRkl6SjZlRWFRdGNFUFprakVSWDFRcFAyMGRQMGhWeVRoUFBJOC1BUFBR?oc=5",
    "date": "Fri, 01 Jan 2027 10:20:02 GMT",
-   "vu_le": "2027-01-01T20:00:38.510871+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQQVZTZWYtVnR2QWhHTjdvUXpLWmRmVnczWTRoYUVoTkxKM3d0cmdiSkpHM1Y2eUFCY29GMFZZTUxNTjh4Tm9QTXhpbnFoNVJ0Q21zV1d3UWhNdVJVVElUM3BUdm1wTkw4aWdmYkZvUURWckk1V0c1S3pVellJaWg3RlhrcnMtWk1hTXpUazRZUTZ6a0VsUVV5SFdUYTBPWUd6RDdMaUo1M2dtbmViSFBJMnJjZUVacHhQQnZEWlZTc1c2WnJhZ1FEbHUzeXYtRmlUODdHd0F0b0JQemtmWnN6SlVTTzhKT0NwNjFWMUhUTUp0MmRkSnA2UEdhMndIZExpLVBKYUhaLVRleHFYQUV3?oc=5",
-   "date": "Fri, 01 Jan 2027 16:38:00 GMT",
-   "vu_le": "2027-01-01T20:00:38.510871+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Investors are chasing small-caps, but value lies elsewhere: Where should your money go in 2027? - Business Today",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeE1HeDJMdUdUTDNIN21NMk4xSlZYMEdWRVBNWWhpbHhvWmRXYVZNTkN0eDdEd0FPZ2dVMEM1c0dyQkVUSS16Zm1zV2VBZnk2dUoycF9ZTUhmTUY2b3d6V0tTckNtTXBjU2FRU1RpTUFHQ3o4VDU3MUIyNGJNNjU0WGFWZVoxenF2bDVjUDJrbTZnMUZ0cjdMT21HdVF0U0hfWi1nejdvbkZ4Y0NBZEM4Zl9nVTV0WUs0S1oxc0NzSVYtZ2R3N3piUExVN3UteVlRQ3FBMllyREY5cGJzdGN6WmduUW1teHFYZlhESXkzSWFqWGNNLWZNVVhpbVVqdlF2bm5j0gGIAkFVX3lxTE5FTUYwU2RUb2M1VC10RmxFcjJZLU16c1VhVUhvdzhta0hLWlo3dDFBZmtwb1YtODdyTU42d1FUa3JmbHZxWVVXbTdqUnM1U0JVUXQzeU1qYUNPMFo0VXRNekpoRTZjYTR3Sm1EcTBrRnFiaXZlTXlQc0JWTXA3VnRoVExxQnQ1OFZzNXNIMnpSdjZ4eFh0c0dOQ3pUbUtkU1dPaXBSc0F6U0hLTFpCNXdiQkdCT21MblVhRm5EeVBoN0xqbmdrNnlQOWUtTmphR2g3ZTFNRldmM0FfbFduUW1CdEVma0hfaUpoTTJpa0JLSkVmd1Z2dU1Gd0Z5U21RUFhtdURSWHJOcA?oc=5",
-   "date": "Fri, 01 Jan 2027 14:15:42 GMT",
-   "vu_le": "2027-01-01T20:00:38.510871+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "What Bears Saw Before Snap Slid - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSkFFbktES1BaTTJWQlEtdHF5LUgxYTB2WHM3TWFQQ0NOcUd5S3ZHWjFJUU1HU0VuUjVlNUs1aVFLUFUyZjlnenJFb0ZLUFktWGtoNnFnZVBEMTV0MkdHSl82U2tmaktMZ1VJemlka2tJYmpDMEpTb0REYi1BODFUajBscWpHUzVYVkI1dg?oc=5",
-   "date": "Fri, 01 Jan 2027 14:09:07 GMT",
-   "vu_le": "2027-01-01T20:00:38.510871+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Egypt's Stock Market Sees IPO Revival, New Trading Tools And 36.1% Growth In Market Capitalization In 2026 - Forbes Middle East",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlpHODVWRGhudno3RTZZYmh2VTMySkN1TFAyS2ZFX1hjeU4zNExrVGxFc25SWVlCcUdYLWdSZHR0c1JhYmlkR3BMTmdyRFNxTmxlaEhnbkpVRm9SeWVJdTVkZ3BXTldISlpvMWdHeHc5QkJlZFJGVEozSHloRVFrem9lNlB2Zm5UVmM5SDhsVXIyTERERGNuUjl3bjJNT1ZQWnhobEhlc3MyVFNXbU5KZEs5WlRqbXFGY1Z3dFl4MEtOTzI0amJhS01OcklyNmhQazJXcld6UTN1WWdQd09wdlFPYw?oc=5",
-   "date": "Fri, 01 Jan 2027 05:01:54 GMT",
-   "vu_le": "2027-01-01T20:00:38.510871+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "49,800% rally in 3 years! This small-cap power stock hits 20% upper circuit today; should you add it to your portfolio? - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObEVpM2xuNVhabm4xbkhBa2ZuUFlBMHQyRkF0S0FHVUhKTV96ajZGam50NWx5RTNMZGRKbGNqWHp4QklldDVzMWc3aXA3Nkg3VG9YYWR6UHB1aVktcjk4aWpyTnBGRTQ2VEpxTFZOcEVQaUdzUG9QeXVVa3RoLXRFazJfS1JCZGtSd3Jlb1ZiZ0hyTmFMeXptMkZ2d3RObmRKZ2h4dDZSR1pwZHlwNVczdFNFUG9ZZ3ByRjBrTV9CMDlGRXBkYnZSekRQZS1YSUxxSUM5SHNTZndrNHdGNTdfc192VUNZdTFvQzEtQjRlZjdsQkM3VDZnT1h0NlpQSm01T1dwTkcwQdIBjAJBVV95cUxNdFFQWS11Nl9EY2tuRmtxNlFpN3F3czZScURhZHNrUWsyOFFGZEdsMi1KUVNRd2o1ZjhyRHRKRWZLTTZ6Q0s3czhRU2VCTkc3a2xFc2IyLWlhd1hVOHZlUWtVaVFQM21BeGxUSzBsRzlYb2c4X1hRRE42NUZINXNmSnJmd2NrOHdjY2NHMDVsWnJxUEJqY0RGUmFRd2tmWUpGNTBFQVZrOUtQZ1FKbEx3RkprUXNiZUx2VUFWckFTYjBLV3J1RVBBcTdqc2swVThfVnk3VzA2VnJWT3hFV2ZBS0pDMDZwY0g0Q19GeFdLVjhjQU9adFU3Y0J2U0ZKczJNaS1MRGc4ZFhLNE1f?oc=5",
-   "date": "Fri, 01 Jan 2027 06:06:11 GMT",
    "vu_le": "2027-01-01T20:00:38.510871+00:00"
   }
  ],
