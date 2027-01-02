@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T02:40:35.710544+00:00",
+ "mis_a_jour": "2027-01-02T02:50:35.006280+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44871.13,
+   "prix": 44895.82,
    "devise": "EUR",
-   "jour_pct": -0.21,
-   "mois_pct": -17.38,
-   "volume": 34.3920168,
+   "jour_pct": -0.16,
+   "mois_pct": -17.34,
+   "volume": 34.60650209,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.07,
+   "sigma": -0.05,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Ola Electric Mobility Share Falls 28% in 2026; Stock Trades Below IPO Price Ahead of January F&O Debut - Kotak Neo",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUVV5RWxSVFZpZTNRZEREbl93cV8wWWNpRjc2TjJKdXkwOTZfaHZBeTdaekF1elp0d3NMa3locTR2eTdsT1N1OTFyTGhqYWZrRVJjS1NUNno2d0t4ZTlsYVo2SFgxQlZLU1NVWmpDVXdySEZXQ2xKQjN0V214djRjTURQeFNXNy0yV1o1LVhLZHYxOTczdmdHZXVTYWRBNl80dmNqM3ZTUVVmU1JmRFN5ZFhPeVQ0QUdMYnNoWHpjS3otUTlaVlYzN3QtaVFKblRVczIwTnBXVENKRlpMTUlMc1FRRQ?oc=5",
+   "date": "Fri, 01 Jan 2027 08:09:52 GMT",
+   "vu_le": "2027-01-02T02:50:35.006280+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "BSE retains global IPO exchange crown as 276 issues raise Rs 2.17 lakh crore in 2026 - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcGdKLVhobFhjcnNfZ0lsbHdzaWpmQ21DVnZjVUU3Qm1HYnFRNWlKa3l4NVZ6VENnU1ZwbThQblJOTmJBUy1LOVV4Q2VGUThIazZXc3FxdFJ1Q29RdWw4aG91ZVhLMjJrb3N1OW9DYmpNVzBOeVVQZXdLT1J4ZHRvV0xRbEM0YnpqSjR6ZzVOZFFvZXNIMERHS0VGUHQzRVhnVG5kT1FfVDJMVVhoLXcxSFJJTlBzbktkdm15ZkN2Z0ktUWRoYnlCTGJOcVR1TGdLc204cmlKMEhHelo1SUVFRzNhbS1rdWZFZ3p1dXE2a9IB9AFBVV95cUxNUU1QOXREMTU3WWFKakh5VExHRVZNZHMtQmMzLWZ3UDBPOFNnVmo0YU5scEwzYjhTdFFhSGFfN0ZNc2l5cFk0R1V0RWR0NjQ1NGhJUmNrajM3eWcxd3o4OWMxWlJiUU4wNFRWQ2VVNjVvcHpEWnRqVXcxdlVVMHlGa2gxNDQxb2JvSi1GY3VsN3NVMzc2dURQR0xld3ZEdEFuOHBqS2NRX2toblAxSDE5S0ZPRFFTMHM0V056UFRmYmVhcW9tZnB5WWk2Q1IzSnhoVV9FOWdQU0k4MmRtell3emZpWG1jelVHV281eEpHclp3TDFy?oc=5",
+   "date": "Fri, 01 Jan 2027 11:37:25 GMT",
+   "vu_le": "2027-01-02T02:50:35.006280+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Jio IPO Live Tracker – Subscription & Latest Updates - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wUGJHUTdGMmpRZFZQSU5xaGE0Y0NKZUlicU9tQXFJMm5ENWVPYmpIQkFUSTVWMTJ0enoyTWdCU0lOMXlSMmxFOEFTUk5ycEd3Y1plOFA0WXg5c2xIdXRtbk9ucjBNNk9Oc1Q1WVBR?oc=5",
+   "date": "Fri, 01 Jan 2027 18:41:29 GMT",
+   "vu_le": "2027-01-02T02:50:35.006280+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "PH stocks lose 5.4% in 2026, but record GCash IPO lifts fundraising - Bilyonaryo Business",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHBJS0V2YUhoSG9BdnFiNHhWNHZQMzFFcFI3UFRBN3JXbUMxLVlsT3E5NEwtSExfQW1RV01ES2xyandQdmpOcDVBOHpHUDZ5N0pIY1hkT1NGdkp4eXo2cVZmMTJBVncyS2pvd1ExOERtV0xGWEpoemRiZ3VqYUFaX1AzUER3cXZSRVQwbGdKN09DdlF3RUVyMlNKVVdUNjJuV0Q3Mg?oc=5",
+   "date": "Fri, 01 Jan 2027 08:55:06 GMT",
+   "vu_le": "2027-01-02T02:50:35.006280+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Taysir Microfinance makes strong stock market debut with gain of over 15% - African Manager",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ2xUa1R3U0lhTGViVFp4cG85dV92UGFWSnhsWlFaSHd2N0ZJQ0ppUk9qa1ljY3pCNzZ5ZEdpZ05MZUdaNjh0cmc0ZjR0UURmWV9adi1sNnNaVUNHX3kyRGpDUmNLbkM0bTJBWlJYN1M1ZnBTVlN1Wlc2YU04dnlodG13cjB6Ni02R3NNUXNIbk5wc1Y4bTlMc1VvUWZxXzJwRzdXQjJR?oc=5",
+   "date": "Fri, 01 Jan 2027 09:55:08 GMT",
+   "vu_le": "2027-01-02T02:50:35.006280+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Hackers copy personal data, system credentials in Toku cyberbreach - The Business Times",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQlltZzNuSUVCcDJhWENrZTVCNlJDRjlmeFl6dXQ5Vm1RR29pVFR6QmFxb3lvWGctZW1ud08wYUFhc19TZkdmQzJSeEFiRF9sNW15UWJ5SDZMQmlLeV81N21tVXFoLU9EXy1pTkxkZW03N0IwalFfN1JhLVNqVy1lY3daVllvYjFZcXFZTldVNE9kS05EY3ZlTmhqVktyWWlVZm5WWmJITklzQ1JDNWJlVVV6UQ?oc=5",
+   "date": "Fri, 01 Jan 2027 08:59:00 GMT",
+   "vu_le": "2027-01-02T02:50:35.006280+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Sagar Defence shares debut at 7% premium on NSE; here's how much investors made per lot - Dailyhunt",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQY2d4Mzh4RjgtT25JOVhEekZnSVJ5Z29CVzNqMGc5dmZBWXEyTGk4OEFFa3RwTEpHdmx1Zm12dVA5MTlFTThtOXFxVzNuc0R0aHc1ZHl0VmN3bXFPTHZ5MmcxX2JwUUVUbTNVNkFvb3FhSll5T0ZvVkdBYmozbHhXVDBEVTJsS2YxSFF0LTNuS0RId2dXUkh3RkhsQWowRDJvc05LZ295aEU2eFFUNFVMN256YUxhNlBmbmowWWNTQ3FsX0hIUHIzQUZ6SmRFazliUC0tb2RVYWluODB5NV85UlR1YktzRUhqVVJHNi1FV0dtM01PMkM5Rw?oc=5",
+   "date": "Fri, 01 Jan 2027 11:24:46 GMT",
+   "vu_le": "2027-01-02T02:50:35.006280+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "After attack on Cuba, the Santa rally skips town - Berkshire Eagle",
@@ -6408,55 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSXhzb01yaFZyM1dBeHZ6emloUWlPR2hxeldrcXJsQ1owUmZkNmdFQkktSEZJcXR3aHdmUnl0RnVnSE92b0Y4VDlPUWxGbGhMRUprZkR0cUdWbXFkb1hNdEZta1lNZjJnNEtwQXJxdURJQlB2SHczeXNTb2pkdTdmM3BybjJCaEVNOGdJTkwzZHM0bHk3bUtTdDNNcTUzOGZmSmVtYmhVSjFCTHc1Q3ZlWmNxOURnalFJam9RZ01GSFRHakRKYzF2TmJkN3FCMGhTRWNFM1RvVDdIcTdNeHBFMW5ibi03b0c1UmdPWWd0OA?oc=5",
    "date": "Thu, 31 Dec 2026 16:03:11 GMT",
    "vu_le": "2027-01-01T13:30:38.980971+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong private jet hub rebounds to pre-COVID levels as IPO boom draws wealthy dealmakers - Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTnQ5WnE0b2hFOFpxWjhVWVBRTElCYzJteTk1ZVNpUGV1UEttZU13RS1PU1FiN05FaVdiZUk0S2VydUVnUF8wSlBNR0M4Z2psQm5GdlYwR2VGdmZFZ2FwM3dSdTdvbjJfUUtNeVItb280dHJQcGtfbFB0LWswQUZRM3pFeGpqU29SWkt4eFBHMkU?oc=5",
-   "date": "Fri, 01 Jan 2027 05:30:00 GMT",
-   "vu_le": "2027-01-01T13:30:38.980971+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Oracle (ORCL) Stock May Be 41% Undervalued Despite Fresh AI Chip Financing - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR2Ntb0ZSbkZfSExmcnAySGEzV1RHY3RtTkxTVXV6b3YtUjEtN2tXbDNwTl9iNlZDcnFfTDVuUFVoWVZ3NDdMRlM4d21JUHVSRy1ibzNzbFIzTGFxdm1KSDVXM3VIcW5iMnJ3UzJ1N00tblF4VXpoelg0MEhIN0xtbHV2UHpadWZTRDluREFGNjRDS1U?oc=5",
-   "date": "Fri, 01 Jan 2027 13:07:07 GMT",
-   "vu_le": "2027-01-01T13:30:38.980971+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Stock market outlook 2027: Where to invest? Experts favour capex, defence, industrials and select consumption stocks - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQcDFpeFVUVVhKS0huWjVsTFRDM2U2eWQxY19sVzJmbC1NTGljN2ZqeTlSXzB4eWU0SHFCY2tNNUpUc0RaSGxOdDJJQXBtZGRJTVhmb0pjQ3MzaDFzcHM2bHJDTTE5djRiaTBWbHVlWWZWUGtxMWQ4Y3UtNmN2d05pRHZWWjFVQ2NPZW93azJlZU9ETEpUaFZIdkJTbkZOellPZHo5Y3ltRVNXQlhjRE8zdXhVQU5yWE9TTFZGOE05bkZueXhNZ1hrSlB6aGVUNUFvajd6YWRRdTNUdlBmTkEwOWZVbWVXS1lGS19HWFBzdHk4aEFoUFRYVXdrbkFod1NyVC1GYm81SzV1bEFsNXVr0gGUAkFVX3lxTFBtUVQ0NHd3UDI5dUpnRTcwWXBPMkpCU3U1QmFMOVJ0RmtjaGU1WVVsMUlQMDlkZXV3YzJFOE8xQzJUZ080MWxTSzE2N2RYeXQtdXBQZGgtVkNrVUY4U2dobDVVeU9rVmxlLUx3UldfRzJXUWt6V3gzMHdPN3Q4cGZjMXd6ak90Rm5LMl85VWQ3QTRocDZONU1iWlhfcG83UzJfLWRaMzVYVXBVQ0xSakU5MTcwMzk1bG1ITHdCbEswYTFPZDBZMHdCb05GNVJfdHFCLXFJdHE2SncyeHh2a1pkTkVvLTlXRUdkVWJvZEFvd2Y0aTFkZlRtVk53Sk1BOHpVZ2dwRTlkcVc0NkJzQjBhYmpuUA?oc=5",
-   "date": "Fri, 01 Jan 2027 13:23:05 GMT",
-   "vu_le": "2027-01-01T13:30:38.980971+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "SpaceX se serait servi de Claude pour améliorer Grok, Elon Musk conteste - L'Éclaireur Fnac",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFkyX1pUbEk2dnJUM0Yyam1ISUZCajJVUjRkUTRrakJWV1RVdF9ySzZPYW5KcmVvVWZpSDQyaVhoRXFXQm1nM2VJZTBlZVhDN05WdnBwcV9WM2pBcEdUZmRYbHJuRUw4ZGpDOUozcTkwQVZkVWNzQWtkMWtabE5CWFczUENWSFZUbXp6NVZEUm00bUc2RWhhWmpCMGJrWUtUQkItM3pkb0xnZHlSZjBLSXA0T0VxUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 08:12:12 GMT",
-   "vu_le": "2027-01-01T13:20:35.228301+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices - OrissaPOST",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdGExNnBGZFB6ODJwVEZwcG5zY0ZlOVFTUmRZVXNDdlA0REFiamw0RlpMdXlXOU5wcDZaQXU0cDFFbFRaWG1PS0liR190Qnhfek9HenY1RjFRMk9aYnR6dlEwTkpLTE9XTV81YXUyRlRfczRrd2FOdVFDdFFJTG9UNXp3TV9ZT013RVptZmgzVi02ZGRvU1lWTkVoWXlYMUx2QW50WE1rdmx5cVJrX0NOVlQzTXlkSnFRUUl5RnJ6QdIBvwFBVV95cUxPdGExNnBGZFB6ODJwVEZwcG5zY0ZlOVFTUmRZVXNDdlA0REFiamw0RlpMdXlXOU5wcDZaQXU0cDFFbFRaWG1PS0liR190Qnhfek9HenY1RjFRMk9aYnR6dlEwTkpLTE9XTV81YXUyRlRfczRrd2FOdVFDdFFJTG9UNXp3TV9ZT013RVptZmgzVi02ZGRvU1lWTkVoWXlYMUx2QW50WE1rdmx5cVJrX0NOVlQzTXlkSnFRUUl5RnJ6QQ?oc=5",
-   "date": "Fri, 01 Jan 2027 11:05:39 GMT",
-   "vu_le": "2027-01-01T13:20:35.228301+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks post slim gains in worst year since 2022 - Financial Times",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTkRGdEhDR0RKdkZ1TnVZTDVVZ2xKUTVkbUtMTEtfUGh0eTgwSTJuekNTR1FrMUlJZ3N3N2tPRFlPemdqcklFbEx5cTNQbWYwMjZCN2ZVYWpHVWJVMWVKS3Y5Qy1Pa09DUWNheHlYVFdzNTdRYWFiLXRpcXdCN0NubzRRRGc?oc=5",
-   "date": "Thu, 31 Dec 2026 21:03:17 GMT",
-   "vu_le": "2027-01-01T13:20:35.228301+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Macau gambling hub posts slowest post-Covid growth in 2026 - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ0JqZ05jdkZUd3JrZHE2WEpXcC1vTE51SFV4cWdycjgwSFBVQk12aURJYlRoYUZTeXNKSkFQeWNUdFh6bXl3M2l0WWo3MGMydnBDVFpYM2dmU1hTZHdCeEpyMDhkNERFUUgzVXo5VW1iLVlRdlMzUmxGUFFwMkFjMDZRTWtxaEg3ajRRT3ZYX2JOd0d6dnAyNHk3UGc?oc=5",
-   "date": "Fri, 01 Jan 2027 11:46:13 GMT",
-   "vu_le": "2027-01-01T13:20:35.228301+00:00"
   }
  ],
  "erreurs": [],
