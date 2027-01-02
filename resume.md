@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44429.63 EUR, jour -1.19 %, soit -0.4 sigmas (1 jour sur 2), mois -18.2 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44532.89 EUR, jour -0.96 %, soit -0.3 sigmas (1 jour sur 1), mois -18.01 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -65,6 +65,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - ARS Pharmaceuticals, Inc. (NASDAQ:SPRY, secteur Health Technology) jour -10.55 %, mois -10.79 %, prix 3.265 USD, capi 328225220, PER None, volume x1.02 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - McBride plc (OTC:MCBRF, secteur Consumer Non-Durables) jour -0.84 %, mois -6.12 %, prix 1.765 USD, capi 287815532.6529, PER 7.9, volume x355.91 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 333727714.76940006, PER None, volume x151.18 la normale
 - Wynn Macau Ltd. (OTC:WYNMF, secteur Consumer Services) jour -4.61 %, mois -11.18 %, prix 0.4402 USD, capi 2332542914.63781, PER 6.5, volume x90.15 la normale
@@ -74,7 +75,6 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 253125000, PER 103.8, volume x45.68 la normale
 - Extendicare Inc. (OTC:EXETF, secteur Health Services) jour -3.14 %, mois 2.62 %, prix 21.58 USD, capi 2048234763.6878, PER 22.3, volume x39.3 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 736467517.0376999, PER 8.5, volume x32.19 la normale
-- Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 458341622.41604996, PER None, volume x28.89 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 8.33 %, mois -57.24 %, prix 3.25 EUR, capi 358675432, PER None, volume x0.57 la normale
@@ -331,6 +331,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic : un nouveau leader en cybersécurité - HiTech.Expert
+- [Marchés mondiaux] US Dollar Wavers, Wall Street Bounces - Risk-On Rally Incoming? - Forex.com
+- [Chine et Asie] HK residents warned about fraudulent anti-deception website - chinadailyhk
+- [Intelligence artificielle] US restricts China's access to AI chips following Nvidia scandal - The Lufkin Daily News
+- [Intelligence artificielle] Who Pays for Oracle’s AI Chips? - yespress.io
 - [Chine et Asie] LYTE After The GoPro Absurdity: 2 Reasons To Follow It And 1 Fear (LYTE) - Seeking Alpha
 - [Intelligence artificielle] US China AI Chip Law: 18-Month Lock Takes Effect Unsigned - shattered.io
 - [Intelligence artificielle] US restricts China's access to AI chips following Nvidia scandal - صحيفة مال
@@ -448,8 +453,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Dan Ives Calls AI Sell-Off One Of The Most ‘Disconnected’ In His Career, Says Wall Street Is Acting Like AI Is Dead — ‘This Is A Generational Opportunity’ - Stocktwits
 - [Marchés mondiaux] SPY, QQQ Rebound As AI Selloff Hits South Korea Despite Government Support: What Investors Are Watching - Stocktwits
 - [Petites valeurs en croissance] Frontline (FRO) Stock Looks Above Fair Value After Its 11x Run - Simply Wall St
-- [Défense, énergie, matières premières] Iran War Spurs a Surge in Stock Sales From US Shale Companies - EnergyNow.com
-- [Chine et Asie] Xi's New Year address hailed across globe - chinadailyhk
-- [Chine et Asie] China Merchants Bank Stock And 2 Chinese Financials Under New Rules - Yahoo Finance
-- [Petites valeurs en croissance] Construction Partners (ROAD) Stock May Be 39% Undervalued On Cash Flow - Simply Wall St
-- [Pays émergents] Stocks to buy: Top recommend
+-

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T08:50:35.281682+00:00",
+ "mis_a_jour": "2027-01-02T09:00:36.448314+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44429.63,
+   "prix": 44532.89,
    "devise": "EUR",
-   "jour_pct": -1.19,
-   "mois_pct": -18.2,
-   "volume": 63.975714,
+   "jour_pct": -0.96,
+   "mois_pct": -18.01,
+   "volume": 64.2529603,
    "volume_relatif": 0.39,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.41,
-   "rarete_1_jour_sur": 2
+   "sigma": -0.33,
+   "rarete_1_jour_sur": 1
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341622.41604996,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic : un nouveau leader en cybersécurité - HiTech.Expert",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MZml5ZW5UQnVRamstdllMVjNRYVoybnFMbEFkeXg2LXdlR3dGbmE0MXVGdUZleVE5WXhHQkhrcGVPLUtEbHdYMHZybUFjcWVkTWk2RWFvalZJRkNBRThKQVRpODdUYkE?oc=5",
+   "date": "Fri, 01 Jan 2027 20:07:56 GMT",
+   "vu_le": "2027-01-02T09:00:36.448314+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Dollar Wavers, Wall Street Bounces - Risk-On Rally Incoming? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXcxSy1HZ0ViYU5hTUQzWmg0SnRsTW1jOV9CNVlJQVdtVDJtMmltY2xrQ0pDdXRwMEdYcGY4UXlybS1WRzFYWWVTRTZsRzJYSzAtYkdDWFBNT0NDQ0sydl9OUm9zOGJWODViYklsbER1VzFtUS1tNW9GZ3pnbUZpckxjV0x0SHdBaldfRkV1MlEzVUlmZVZIU3JmdER4YzZCV1oyMk9SOXBMQQ?oc=5",
+   "date": "Sat, 02 Jan 2027 04:46:12 GMT",
+   "vu_le": "2027-01-02T09:00:36.448314+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "HK residents warned about fraudulent anti-deception website - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OR3lOMW16NXBFN3JrWGJYaEZMa2VVb0lqcUtMMzdrX0FnRUt3aWZ1UUtOSjhsX3VOdktzVGlBOVZtVjRIYmRkOXRERW9oak44VmtGMEg0aFo?oc=5",
+   "date": "Sat, 02 Jan 2027 08:54:36 GMT",
+   "vu_le": "2027-01-02T09:00:36.448314+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US restricts China's access to AI chips following Nvidia scandal - The Lufkin Daily News",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdnlCRWxJZnNOaGhMQzl2T1hhaGhyV0MtR0FNanltRDVaTzFvUFRjR3NjRjVfTUZCWG13TmJVRUZCeHEySnZoZUFzSC1CWVlua0l4TjI5M3MzelkyVzhEOS1zSk96aHVkbUZZZ0EzUHlWUkJ1Z2JxR0ZpekV6LXM4UVExSWsxcFp0T1FrLTRyaU9hOExUQzZjRU9IZUpDdjVSWmZNeXJac2JUTmZLX0ZZa3JsTUM2LUdDaGRhbHROUFI4c3RCYTFrVmUyalFIQTFzZHh3N0lQa0dlN011WFdpX1FFQmtDSUtYWjRZMUo3cWVOOXR4LWc?oc=5",
+   "date": "Sat, 02 Jan 2027 05:32:34 GMT",
+   "vu_le": "2027-01-02T09:00:36.448314+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Who Pays for Oracle’s AI Chips? - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iY2VEa2RjWFItYjdXc1c4elZocjU3Nk1mbXBLX09GVWR3WlJHM3hQdHRnWVFXVm0wckFQY1RacTdMdzRBeWdBaktwZ29qMUhyZ2hNS2NPbHc?oc=5",
+   "date": "Sat, 02 Jan 2027 08:58:50 GMT",
+   "vu_le": "2027-01-02T09:00:36.448314+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "LYTE After The GoPro Absurdity: 2 Reasons To Follow It And 1 Fear (LYTE) - Seeking Alpha",
@@ -6421,41 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb3BGcDBqbGdWa1B5ZTEwc2V4MUdJSjdkbVZ0SU15OVVwOG5pS2VJQjJYMWFPUWtVVTNTNWNSZnVxQk05TENobllmRDFDT1lqTGgyOGhRT3FvUEZXNE41N3owT2xycEx0eHZlc05yMFJZU1Rwa1dWTno3emZwNGlpak5pbzd5bnhyVnAxY25LenZmTW5Sbi0zTjd4VlJLZXFvcllhWWtKQzl4SXJGUlNOTXZIUkRpWkhOcC15TGV6bGRqZzdjMnhTd01qS3hYeFhmMlRhb0JXY204UWlYUVdIVUF6TVFpNE0?oc=5",
    "date": "Fri, 01 Jan 2027 05:26:32 GMT",
    "vu_le": "2027-01-01T17:50:35.250092+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbkVMSDkyZVdOT3ZZX1dfSTFoTEpnZkVzeGRfQXc4MDh2NDc4RWRWMU45ZmFGVE05dnlLZi1SS0Rod21aVFByVUsxWEhLZFBGOTlmNVFTc1BSOVZvVTl2aENxTHc2eFdUeUViOEVObkxmV25Xb2pBTE9kTElIS1JwcXhkQ2xWdUJ0cFJmNExmUXlSLS1BSFE1dUxxcXBmcXlObkNfZkRQRVZiMjBDbXQ5S0pnMnlwYTFUVlBsMlR5VVQ1VUlCTE1TS1B3UlkyeHlLejZETzBUaTQ1SzF4N2QxZHdTOHBaeGI3?oc=5",
-   "date": "Fri, 01 Jan 2027 16:24:15 GMT",
-   "vu_le": "2027-01-01T17:50:35.250092+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "U.S. AI chip export crackdown bill set to become law, risking renewed trade tensions with China - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTFB5YWpkT2FsamNndFBaVFBteG1EUEViUERKVVVWYlBQRENodmVlWVBSdHBzU3NmR2hVMUVkWlJ2OFdYSkZjM3JjUWpsNXNtX2d1U0FPdUxMSEc3c2t6REpOcXNWWVFfZkliRGN2bXpKZXI0TE9pa0p3TVpybUlSX0pYSE9yZl9NSXM5WE9tbkYzdw?oc=5",
-   "date": "Fri, 01 Jan 2027 17:08:43 GMT",
-   "vu_le": "2027-01-01T17:50:35.250092+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Has Buying Bitcoin on New Year’s Day Historically Paid Off? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdmJxOU9tUkVzQXg4dWk5dzZBZW0wRmFLMkVKR3NTa3R1U2dINXFiU2JxbHRhc090cEZTV3cyTk9DY0Q3c0V3NFRSNUUtdVlCaEk3Nzd3ZlllZS1idTY4Zm9LUTBQcDNaOURQMDB2ck56S2ZtRlVKZUpuREx5QXpSS0tINmFnVmtDb1ZaZXRYZ3JTbWtBUWF1Vkh5WjBwdjJHV0ZWclZ0NXY3azVqeWlBaHl5dzJ3aE0?oc=5",
-   "date": "Fri, 01 Jan 2027 17:29:00 GMT",
-   "vu_le": "2027-01-01T17:50:35.250092+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Stora Enso dans le vert, des propos de broker en soutien - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPRW1DbWVhWUl5dndCclhmRHh0Y2NsTzBJVVhYaGJILXVmRXcwYVp5ejVNTHlJSUVEcXBOempWb1JObTRzX1JkVzY0cVl0azZVS2VWeF9VRmFpZEZldTRTd2puQ3NlZzIxTURNcXptdVh6SWFNRE9WemF4S20tU0s4NURwak8xV1U3MUFRNkFuM2EyUnNocWtGX2w2UDZHTUdRdmRKV0ZZZnhfRUlyeGRLdGhmaEkzT0JwOEVHX3BzSlpkM080eHQyYkR2Z1JVcmRwbFhyWHFOTnNIR3F3LVBiemRLelp1alBlbW5rdmFhTHpINnB4N1ZhWEdVcmwzU1ZJNXpTaVo5cm53c1ZqYmFXeXZ1bDBsOFdpSDUtcjVvbDRLU25aWW1MOHFqMldubTFBdHNZUXBmdXg?oc=5",
-   "date": "Fri, 01 Jan 2027 02:51:00 GMT",
-   "vu_le": "2027-01-01T17:30:36.369229+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Inde: les actions reculent de 0,1% - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZN0JlWE9VVG42dVluT0hJUkN3RWNiLWVUcmdwdjJwYWpnTkMxOVhPenNlcGc0OERlY1NfS0hjeXRTVlBaUERJS3VzNDJCTHM4STMtNnJxdVo2YUdKTlQzcU9WazdYUGQtcjFpYlF0WVFyQkdjbWhYX3pXWkhldw?oc=5",
-   "date": "Fri, 01 Jan 2027 10:35:55 GMT",
-   "vu_le": "2027-01-01T17:30:36.369229+00:00"
   }
  ],
  "erreurs": [],
