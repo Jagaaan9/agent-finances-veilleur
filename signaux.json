@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T12:10:34.893948+00:00",
+ "mis_a_jour": "2027-01-02T12:20:36.356049+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44765.98,
+   "prix": 44725.01,
    "devise": "EUR",
-   "jour_pct": -0.44,
-   "mois_pct": -17.58,
-   "volume": 92.10550734,
+   "jour_pct": -0.54,
+   "mois_pct": -17.65,
+   "volume": 92.44547134,
    "volume_relatif": 0.56,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.15,
+   "sigma": -0.19,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795674.8662,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341622.41604996,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3657,6 +3657,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "When the Calendar Turns but the Market Doesn’t: BTIG’s Warning for Wall Street - The Dark Side Of The Boom",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZU1SRVdwYzU0ckdET3plMWpxYkdMYkZ6WUMyVXNQNmNZR1RQZEc0Y1hKRUtfMHBGcHotVFJNVXA5VFh3RDR1cjAzY0FNT28wa2doUUEtQjFraEZ1VFp5bXVTSGhMd2k4V3dOb0s1XzlDRzlhenF6cF80NDA5RUcwb1R4VFdXMEtrQ2c?oc=5",
+   "date": "Sat, 02 Jan 2027 09:30:33 GMT",
+   "vu_le": "2027-01-02T12:20:36.356049+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Stock Futures Rise, Dow Futures Lead Gains As Wall Street Eyes Inflation Data, AI Earnings — NVDA, TSLA, CRWV In Focus - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOam5yVUVCSWdROGNXQzViSTcyRVlWTXBTWXVGQVVPSkhQdjZTMUhtdl92Y0t5WjQ3UFNqLWNTY0lMQ09yTlVzS0lTZkxORjlfTVBRN2N5SHZDcElKVkhIaGJySkFCMFNEY0FxUVpjclh0aDhVVnlxcnU2T2dCcG5FcWwweFVjUUZFUENVcU15dnJlak9KTF9la3h4cmMtWS14UTFPblZ0cW1SbFJGclBTRDZFLVJHRERXMkZJOVpndHY2ZlFrWTBKX2tiMk4xay1kcnM4Qk5HYXBOZVZ0dmZ4RUFkRVN4VXlfVmsyZ2N3cFZidjhfOE9tNXhlZ1J2c0diM2UyelY2MGplNkE?oc=5",
+   "date": "Fri, 01 Jan 2027 18:06:41 GMT",
+   "vu_le": "2027-01-02T12:20:36.356049+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Ondas Caps Off 2026 With Military Robotics Contract — RTX, Lockheed Martin Dominate Year-End Defense Deals - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUltbnJ0dDczbC05QWdad0tzZjd5YllYQm9VNmtGSFM0NG45RzlZeEFQOWh5Rjh6SmE4TTRjUWxiZjh1T2w0eTZVYm1fMkF3WkZIUjlhMlMzNzNQVjVycW9NN2tSZEhTbUhoRWd6OGhKajI4ZGMxcFFRcHk1c3RJaENQYmFobzRQaW54cTM0Z0theVJBTGo5eg?oc=5",
+   "date": "Sat, 02 Jan 2027 12:00:00 GMT",
+   "vu_le": "2027-01-02T12:20:36.356049+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Ramstad: America’s huge debt is next big challenge for investors — and Congress - Star Tribune",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVNEdDJON1BRR25uRGVYVU4zUjNiLXVMdVBIM0l5MlhZbVlLczFWUEpYTF9JZ3dTazJ1RDd0UEhzRXk1RHFTenVJS1B6QlppbngtVDR1d1c3N3h0X1lHbkNyU1hWT3o3c3dodktfbXdjeFluMTd2U21TNlNJb2FXX2NPR3JjMUR0RE5aUEZWb2xVUW51cWdjaXdrZHVDci1TQmhkNmx2dV9EWkRTUmRmYXV1eG5HMlh0Y3Nnc2dR?oc=5",
+   "date": "Sat, 02 Jan 2027 12:00:00 GMT",
+   "vu_le": "2027-01-02T12:20:36.356049+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Sent Your Claude Chat Titles to a Third Party! - Medium",
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNelF4NlVMYWFCX3czeVVHekxWczBiVFF6S19GSXFZNEpfSHBFY0xQUGJXNm0xQ0hvQkNMYTVkbDlhNXJqdFRsams3TF9oNWhWWk10OU04TFJwcy00eEt2WFlfT21GTDNnaWpMcTJzU01FOFpGXzJYeHpLaDNvTG1la0dkdVBQOTU4MmxpeWU0dWNpN3FwWGRGaUZveUd1c1ctbUZDWQ?oc=5",
@@ -6427,34 +6455,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNWHRpaHFIS2V0ZTg4QzVWSWNlNVZ3a3A1S1FocjJqQW10VHBLcjJDODJ2N3FETVhtWWxiVzVBSzczRFczN0JBVXdxQkJZcUpiMmpaNkQ0NFhVQm1LZmNnYXQ3X1IxNUV5RE9XT3NjbHNUZTk1bU1TY0UzQjZqZF9RNG5DNWVzZnRlNDIyUGI5cFMyMDRyaWdoalNfdFJnQ0o4bXlIYVlBcDlEZVduQy1ESHY3dWEtTWp5ZkMzYnY0MktCVFA2VXRTeWd6WTdId0tFNUdPQVNiWElmUDNDeDBqQ3FBTGtjc0pxem9MTTlpbTFxVjk0d2RnQ0xSS2daY1RicXl2T0puSHV5TEYwUHM3akdPNHJOVHc2X2ZXaHkzMnFBamVrdDhMT1RtNkxjYkR5V1JNaw?oc=5",
    "date": "Fri, 01 Jan 2027 05:40:00 GMT",
    "vu_le": "2027-01-01T20:30:38.131039+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 : en 2026, les dividendes font plus que doubler la hausse de l'indice - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMmJ1LS15cGlmQkROU2tiWE5ZSlB2czlILUhzMGRxT2J2R1QxTEVrNTJ0dDZlU25kX2VjOElkQzhyZVVvQWNvNkhhSzR0SDJPNjlaQzQzY0F2eE95bk52YWZWcU9TTW9wVDRmdU5JajNodE5GQTk5ay1JMHpGVFNZQkR1ckhsM0pNMHkzSXNxVVVMNXVBeFRhbnhTa1dHQlZMcnlQNXUzS1dXY0pRMy1qTktDNkdjQQ?oc=5",
-   "date": "Fri, 01 Jan 2027 06:38:41 GMT",
-   "vu_le": "2027-01-01T20:30:38.131039+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Santé 2027 : fin du remboursement des ordonnances des médecins de secteur 3 - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdktQVkhvWm53Uzktb0didVdXLWdIY2hORnZsQWRZSFBnZ1FkNkxXUWlRTUk3ODVNRV9Ubjk0Z010VW5BRTBFdWVoakkxcjJYYXd4b001VmR5d2N5RTc4aGsxVFQ5elQ4ZmdFMExfbktxUVA3a1JXZkIxSkxHTHVyMnFLVXF0b3BKUnZHd2JuNkl5WXRMRlh5azFnbjVBSEZEaFJHMXk1UlJja3Zfa2hyeXJuTTJrVjhaOUljVllxOExhZkJ6T0pQbl9pWkZ5djhXbXUwckJVNA?oc=5",
-   "date": "Fri, 01 Jan 2027 08:17:28 GMT",
-   "vu_le": "2027-01-01T20:30:38.131039+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "PSKY Rises Premarket: Analyst Says Paramount’s Potential $2B Merger Delay Cost May Be ‘Minimal’ - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOEtqZmVZbmVhUmVTWlhvQ01tMVBkZXBfVGlFU2lYZHVqMzdmeXBOdU1Ybm5ieDFzOWEtQm81RnBqclpaaEtTT3FzaEdJaWs1QmV3M3lVQmh2a0h4MFlKNk82bXhIMEZVTU5icEJpR0dkZ1R6Vy04X0NtaHZxeUowMmhkeTlqdWtwNEVTN3F6aFBIbGZoMEtTcHVqTVY1UURKNDFlUThvcHN2OEczaEFlbmV3Nld6TXZZRGRIejZ0UVhWbTR5NDJWR3VRR29GeUVrVHRyb2p5MFpzbDdrQm5nN3dOamVSOVNfOTFQbllWNmFFUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 10:53:54 GMT",
-   "vu_le": "2027-01-01T20:30:38.131039+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock ANT Ends 2026 Falling Despite Bullish Analysts as SpaceX Dispute Raises Questions - FXLeaders",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR3ZpbVdudTU2U0swLUlIaXhHU3RzUmdudktmcUZOZ1ROb2hFbjAwWThMdEJSY0hWSWZRQ1hVUVBJNWlnWmhwWU5OazVYblFjTndkRlNSMkV6S2xMVldZQ2xEVmN1aXN4N2FtaDdYdnhuQWlPRUxmWXZoTjNRNWRNWXBxUDgyZ2c3X01SeVBvSmNFYTQxWVNlSl83djZHS1Fvem9BcnZnREJ3cDdMZlNwTjREODV5bFo4MHBSZm03Mm1xSDltUGVEZFR4Y19rSWkzWFJZbzgxVQ?oc=5",
-   "date": "Thu, 31 Dec 2026 21:38:03 GMT",
-   "vu_le": "2027-01-01T20:20:38.480859+00:00"
   }
  ],
  "erreurs": [],
