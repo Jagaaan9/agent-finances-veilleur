@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T07:40:35.197808+00:00",
+ "mis_a_jour": "2027-01-02T07:50:34.918126+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44430.6,
+   "prix": 44401.18,
    "devise": "EUR",
-   "jour_pct": -1.19,
-   "mois_pct": -18.2,
-   "volume": 59.86794203,
-   "volume_relatif": 0.36,
+   "jour_pct": -1.26,
+   "mois_pct": -18.25,
+   "volume": 60.90591965,
+   "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.39,
+   "sigma": -0.42,
    "rarete_1_jour_sur": 2
   },
   {
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341622.41604996,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "These 2 Warehouse Dividend Stocks Could Pay Retirees Over $38,000 a Year Tax-Free Inside a Roth IRA - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTGlnZFo2RjJRSVVYNktLLWpSamctVWV3THJDcDBwYzhEV2dmbzk4ZElkVl9PbjF0TUEyUXY5RlhhbkJWa1ZkdElBNWJ3M1FpWFFaTUFRb01Mb0NNZTc3U1Q5bkpiWVk4eXpkVlYyLVBFZ3JyOWtZQnhhTzVveU90by1vZmdvR0dydHFjMkxFQWdJT2JUWVpYNnlHaFphTTBOV01TVVlCRFVfbmk2QmsxSHFyNnFaZmI0RU8wUEo3SC1WbVp5MVA3Ry1RbDRUZzVBbkRxQl9JbGo?oc=5",
+   "date": "Fri, 01 Jan 2027 18:07:00 GMT",
+   "vu_le": "2027-01-02T07:50:34.918126+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbE5fTmViN2dnMGRyRWdZRVE5QjZBNEFrUlNTYm9XdWw1alFUSTk3UGkyZXFVZ3RBek54a05WMEdQaHpWQWVxQTlxZ0w1NmlCSmJPWFJhS05CTFNCOENxc2lldzJlUC16dnpadzVwRzhNZThnWEZEckFTdFpMR2RmMDUxOU9xa2ZmLVNCeWhCSlpwQUdsYlFnRnJrY0lFQXBGZ3R6N1hEZEdqUncyMUow?oc=5",
+   "date": "Sat, 02 Jan 2027 05:20:50 GMT",
+   "vu_le": "2027-01-02T07:50:34.918126+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Forecast: BTC Struggles to Hold $50,000 - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTjg1LWlFcGc1Tk1NbzlqOHBXeFF3YlkyYWFiWU01UmZrekFqZFByZ3lUMUJOUS0yWFd5TmtUaWFMa2JwY0Y1VVhxeTBYbHJlZm5Zak11VXBuUkFXd1UyQjNURUJoVkFoNy1VWUNwakU1Y3dsdUJrV0pVQ2tSSUNyemt6SUpoTWpuaTVRM1FVbUJXRXZyWHRB?oc=5",
+   "date": "Sat, 02 Jan 2027 06:06:59 GMT",
+   "vu_le": "2027-01-02T07:50:34.918126+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Geely: Encouraging Developments For Chinese And European Businesses (GELYF) - Seeking Alpha",
@@ -6435,27 +6456,6 @@
    "titre": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcmZzS2dHTllhOUpIUWhzM1d3U2JKeVhkb0NUbUhsZUtDU2VSdkRkdFVGWDRReXoyMlUycjkwZ09Ub0VpN3Zybm1ZOW1oZzQzSmVRdGhIOF9qS09ta202RFNFdG5HSnR5dkhON3BDR3p5RS1JUGhtZDEwOU9lMkRLYkdiWkU1THR4THZPQi0tOHNFQ1RmVUdHN2lFYzNSMUZZZ2FDT1loczFfTjZheng0WFhnTDJZbGtwTk5RNkxzRVd4LTBRcDVlYVJ0djNsNm8tV21KT2JDZzVneWFDcnc?oc=5",
    "date": "Fri, 01 Jan 2027 16:37:49 GMT",
-   "vu_le": "2027-01-01T16:50:35.360400+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI chip boom drives South Korea exports to 53-year high - New Age BD",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPazViVWx4cnNzVVlvNi11QjhSb3RORHZBVnJ0ZmJrLVc0b0d2eVdFV1RsVG5wazNsRmFMZEJIVHVCN3JfRVJJNHMtazJ2YjZpR19vU2xUYW1fLVFwc29oVWxOQVhKQ1N3RS1nUFhvaXRBZDFuaHA0SXc0cDRUc0NieEQ1eDk0Q1RGM0JhTEQ3S2hHSFo5YXJZejZBd3RteHJfdGc?oc=5",
-   "date": "Fri, 01 Jan 2027 16:46:26 GMT",
-   "vu_le": "2027-01-01T16:50:35.360400+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "South Korea Blocks Naver Financial Merger With Upbit Operator Dunamu Over Competition Concerns - HedgeCo.Net",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZFZkMTJ0NUQ5NUVxYzJNc0FibXFfQXhUMmhSMmMtX190VmRTWm9fT1V2VUhqa0E5LXRwVlYyM25NZXBzNWtqdGVWb19kTUdZbDhNMzhnSkVwLU1kN3BlZnlKSjFvaEhCQUNWOXRZSmZqd0dwZUh2dGh6R19QWUhaWGF1dS1YUGRDOXpvSnBESnM0S3RkZWhQNlJFQklNMHh3V3cyOWlXS2pObjQ1UTF4YVNpN0dQZVZWdHNn?oc=5",
-   "date": "Fri, 01 Jan 2027 11:54:47 GMT",
-   "vu_le": "2027-01-01T16:50:35.360400+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Slide Insurance Holdings (NASDAQ:SLDE): An Undervalued Value Stock With Strong Cash-Backed Valuation and Growth - ChartMill",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMFVnTE9xbVBFUFlvdllMeVIyMjlub0dJQjFjZEs0dXdINmlfQ0IyWXNfaGxiTDNLUU1SbkR3Z1oxbVVjcHU5Wkd1bTFNbE9PWGhkZXFkRlBZNVhRU2JHOUZQMnNiTEI0a25CZTh2Qjdlc0lKVUJ1eld5V24zald6cjZkQmgyQXJDdGNZNkVIa25YeE96WWFMMXZ2VGd2TWR5NE1JUlBsUFYzVFlENGVrRFJUa0Iwd1FHaWZhSU9rTUJuV0VWekhzRWx0SVRYSmlPZ3RLWHVpS3FHbUx2bkNrRDZwcXozei0tb0N5THV4UHQ?oc=5",
-   "date": "Fri, 01 Jan 2027 09:51:07 GMT",
    "vu_le": "2027-01-01T16:50:35.360400+00:00"
   }
  ],
