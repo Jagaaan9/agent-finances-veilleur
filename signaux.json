@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T04:10:36.882407+00:00",
+ "mis_a_jour": "2027-01-02T04:20:38.311135+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44753.95,
+   "prix": 44685.2,
    "devise": "EUR",
-   "jour_pct": -0.47,
-   "mois_pct": -17.6,
-   "volume": 37.67985266,
-   "volume_relatif": 0.23,
+   "jour_pct": -0.62,
+   "mois_pct": -17.73,
+   "volume": 40.37441914,
+   "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.15,
+   "sigma": -0.2,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Xi's New Year address hailed across globe - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZWWx3TGdtZWQ5REVtRXVfMnJObWtGdVo5SDAtR3E2MklOclZrb2p6cUxRNGxyTUNLb2kwWTdZVVR2Rko0WkNCeEgzQklrS2FUTzhzbGhJU1g?oc=5",
+   "date": "Sat, 02 Jan 2027 02:31:52 GMT",
+   "vu_le": "2027-01-02T04:20:38.311135+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Merchants Bank Stock And 2 Chinese Financials Under New Rules - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEhKNEkwaC1JeVJCcWdaNnJZS2dObklqbXNlLVFzaktHSGJUdXVHT2xtcHJ6Q25zeWd4UWl3REppUGVFQnpyVVVsLUc4ODJsZklxTVd1T0ZNZkRNa29aQVZQczY0cTAyRG9aT3lpVk9ISE1MSUJYWEJOZmM3ZmoyMU9jbndDeVV5NWZQMm9JTm1Ic2pWbk9iQg?oc=5",
+   "date": "Fri, 01 Jan 2027 04:43:10 GMT",
+   "vu_le": "2027-01-02T04:20:38.311135+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Construction Partners (ROAD) Stock May Be 39% Undervalued On Cash Flow - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUGFNUzZLaGpHbjBEQTFfTE5tajNCZ19nem1Tck9OVy1Qdk4wOFctVkhibG5YY3R2Z1pyWkw0VFFNckJhanRjMEczV2hBeWpqUGs1RzI5cjhSazFQVmtNMllEOWtjc3JTVjQtSW9mOTlGVHNld2NOeUpka3pGb2dkUnlWeGlTNTZGeXpzeV92dXBrNVFrVldZcWlMdER0ZF80REhnakQyQ0hmNnJpUXU5MVdwQ0YwWDJ5OWdjajUxbVhhVkswUG5hZVozYkRlbnF6a042U3NSOExaUmgtMlE?oc=5",
+   "date": "Sat, 02 Jan 2027 04:12:01 GMT",
+   "vu_le": "2027-01-02T04:20:38.311135+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Stocks to buy: Top recommendations by brokerages to light up your portfolio in 2027 - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOaDZGcVFmNzRKV3NCUVM4WXE2WTJ1bGdRdktlWjFtbFowYy1qdXVDTFRtQ1BOaHVucUFXeGdnMklYckhDWjVzNGgwNllmRjU5dGoxODRmbkpndUoybkV0eEttcFdrbldRVWNieGZiYWY3bHF0MnYwQXduQlh2Mks5T2xqOXQyTDVya21IcXoydmdDQk1HTjBkZF9fNzZjdkI1b0hMWHo1emU2a01PX1BpcDZsSFZvR3h3SGNqZ3B5alU0SWtCSWtRTHppYVp2bmpWb1E1LUtzaW1QSDNNOUdvdC1HUXNGTndZdjRQaWFBZVd3VDNRLTZpb21QdWs0dFFQRUVxdg?oc=5",
+   "date": "Fri, 01 Jan 2027 05:36:35 GMT",
+   "vu_le": "2027-01-02T04:20:38.311135+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "10 Stocks That Could Split in 2027 - Insider Monkey",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNklIeDNKWl81NUthREV5czJrdVZienIyRkpkNjFCQ2lqdG1tQ2xTdXZVVGdGMzlDMFBPMGpfWG9rTWhlOFgxRXBLeXhqTVZoc1k1Z3RSazBEMFZlbXVjYlhSZk54Z0lNOFN3bW5oSEJVcWg0TVYzcEE3OEFVNFdsTVItOTM?oc=5",
+   "date": "Sat, 02 Jan 2027 02:03:40 GMT",
+   "vu_le": "2027-01-02T04:20:38.311135+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
@@ -6422,41 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSnhTMkVFWUZkNExuUjVMZU9JZ0I4RVoyM2lBdS1WRU9OT3lEN21oZTUwcW56emlLYWg4eU45RGdaZlVlakNMbHg2YW9oRlh4S19MQnFpX2hYbzJSdm1IaXZCdzZDN2tWc0lZa3dia2tWemRKSlpaRlk5U2dWVlhsUDFTUGh6SGo3cVJpZEtoRzRfTzVLa3NMNUxSUDNheGJHdDRhbWNlNHFYZmFE?oc=5",
    "date": "Fri, 01 Jan 2027 15:01:02 GMT",
    "vu_le": "2027-01-01T15:10:35.462597+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Rendements des obligations américaines supérieurs à 5 % : quelles conséquences pour le marché en 2027 ? - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVRHVTZOaVVRQTczSUtpZW5fUUZSazk4dWtlMlZFLTZ0SjJhZXR1SmFXUEdFR09XMW9OZ3VUZWl3Vm9mZEVyZXdMVWZjMUs5b3phMGpTMjA5Q3pnLVViZVpVNmdjVjlPdm9DMlk5dmxFSW5TTjVaZFUtOGN0cmlSQ1ZRZ3JDZWhwWnN5SEZZYmlxdw?oc=5",
-   "date": "Fri, 01 Jan 2027 05:52:05 GMT",
-   "vu_le": "2027-01-01T15:00:38.137314+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Taiwan’s Lai Urges Firmer China Deterrence Citing Hong Kong - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1JGUEE3Rl8wWk9KTEdIVWF5c21YMTRJYzFxSHJaNjBNNE9WMzI1NllMYVpEd2xHVHRSRHAzbUVGdmVaOEFWVzlrTHRUejY0NkoxWkpLcXlnSklFQ2NXRUx2eXNNVGFndUROWDl3MU5iMUpHNzlJMHBNYTkxSjRGTHpicU5hMTJOU3RLVGwzTlJsOGZmOVhDeW1qZ0h5bnJSVnl6SjNkM1RBZl9TaG9yck5kRQ?oc=5",
-   "date": "Fri, 01 Jan 2027 04:02:00 GMT",
-   "vu_le": "2027-01-01T15:00:38.137314+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Sat Out Oscar Health (OSCR)'s Rally? Here Is What Holders Saw - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbTZfNDVxNzhUUW9CT0F2V2xXZFNDMF82X2dFZEJIRWVNcGlfanE2WjNyd20zVnZYT1NzQ3F5NXR5OUsydFVtbVBZYk5XaE5QMWprd3NCTWl5aUhuTmJCcUN2Y2RaX0pBRk50MjloR0VwTTZ2SnpKbS11NTNJLUx1X2o1NUhHaGZyR3hBWV9YelVtRE1QWDRsVy00a3VucVNRZTU5RWVsaFl6eGJpR2w0bmJLV1U1bGsyOGNMS1IzdWIxWDRBSHc?oc=5",
-   "date": "Thu, 31 Dec 2026 18:12:19 GMT",
-   "vu_le": "2027-01-01T15:00:38.137314+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035 - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVVc2UUtWbFhvU0VuWkljUjgtd3BmeGdxdEVzQk9yVXVXNV9ZcDI1TE1zSXlOVmVWTy1TVF9NZmRGRnlXdWVDQTl1RzEwam9sRkZVYUdISnN4M3ZlNGQwTlp6UVBNQU5qT2hIT3VSa0pYcnlRbmsyUElGNFBFa3FzcDBiQjlXd2xiaE9PN1EyclZKcFlBZ2JGSVlwZVV3SVBQdVZvd2NhemVWci0zQWFpZGViRVFPYmcyb2pqQTk2VQ?oc=5",
-   "date": "Fri, 01 Jan 2027 14:20:00 GMT",
-   "vu_le": "2027-01-01T15:00:38.137314+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin price struggles below $50,000 after ETF outflows - Crypto News",
-   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWSHhmd0tGN2xwT3VEdHZJNjRiWGpuVjBOQm5OdnJ2bnhKd3pDaDBtSTgzQTBpRHZMb1B3Vnd0UmZvdkd2bTBmdGhZODlKaFBqMDlTazhuUkI2eEs5cWpsc2dPNA?oc=5",
-   "date": "Fri, 01 Jan 2027 13:49:09 GMT",
-   "vu_le": "2027-01-01T15:00:38.137314+00:00"
   }
  ],
  "erreurs": [],

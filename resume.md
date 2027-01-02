@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44753.95 EUR, jour -0.47 %, soit -0.1 sigmas (1 jour sur 1), mois -17.6 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44685.2 EUR, jour -0.62 %, soit -0.2 sigmas (1 jour sur 1), mois -17.73 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -50,8 +50,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498876071.1596, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498808, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300315, PER None, volume x2.84 la normale
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400009, PER 47.6, volume x1.37 la normale
-- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795673.48479998, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974316, PER None, volume x0.63 la normale
@@ -332,6 +332,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Xi's New Year address hailed across globe - chinadailyhk
+- [Chine et Asie] China Merchants Bank Stock And 2 Chinese Financials Under New Rules - Yahoo Finance
+- [Petites valeurs en croissance] Construction Partners (ROAD) Stock May Be 39% Undervalued On Cash Flow - Simply Wall St
+- [Pays émergents] Stocks to buy: Top recommendations by brokerages to light up your portfolio in 2027 - The Economic Times
+- [Défense, énergie, matières premières] 10 Stocks That Could Split in 2027 - Insider Monkey
 - [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
 - [Anthropic (FR)] Anthropic refuse de divulguer son contrat de 120 milliards de dollars avec SpaceX. SpaceX non plus - Business Model Analyst
 - [Marchés mondiaux] Wall Street ends 2026 with annual gains despite fourth straight daily fall - Goa Chronicle
@@ -437,8 +442,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Cenovus Energy (TSX:CVE) Stock May Trade At A Discount As Fusion Interest Builds - Simply Wall St
 - [Défense, énergie, matières premières] Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don't Have - 24/7 Wall St.
 - [Anthropic] S&P 500, Nasdaq, Dow Begin Week Higher As Anthropic IPO Filing Rekindles AI Enthusiasm — MSFT, AAPL, CART, VZ In Focus - Stocktwits
-- [Marchés mondiaux] China's Chip Giants Are Still Overvalued After A Brutal Tech Selloff. Their Troubles Could Last Until 2029. - International Business Times
-- [Marchés mondiaux] Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices - DD India
-- [Pays émergents] Trump says - https://www.indiagazette.com/
-- [Défense, énergie, matières premières] Looking for Triple-Digit Upside? These Two Mid-Cap ‘Strong Buy’ Stocks Fit the Bill, Say Top Analysts - The Globe and Mail
-- [Défense, énergie, matières premières] These 3 Dividend Stocks Turn America’s Grocery Shopping Habits Into Retirement Inc
+- [Marchés mondiaux] China's Chip Giants Are Still Overvalued After A Brutal Tech Selloff. Their Troubles Could Last Until 2
