@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T15:20:35.947880+00:00",
+ "mis_a_jour": "2027-01-02T15:30:35.088241+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44346.16,
+   "prix": 44142.62,
    "devise": "EUR",
-   "jour_pct": -1.38,
-   "mois_pct": -18.35,
-   "volume": 121.51499258,
-   "volume_relatif": 0.74,
+   "jour_pct": -1.83,
+   "mois_pct": -18.73,
+   "volume": 138.85966702,
+   "volume_relatif": 0.85,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.48,
+   "sigma": -0.63,
    "rarete_1_jour_sur": 2
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US law restricting hi-tech chip exports goes into effect - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYUFFblgzajJWREUwTWJHVVRnV1VyN212RXotRUFNUDY5bGFJV1NrZ2IyR3c0VGIzZjAtbG9YTXRKOGZsaV9aR09BbG83cEpvcV96U0l4N1F2TjhLdDBrT0VwWjIwT1J2aksxeTBJVlVaQTMySWV1VlFZWjFLQXFVNjhEZjVRUndVWlV1cXBMSklsaE0yRjFTdHF4X1RSdmRFblpNa29tWTkxM2ZKTjg3U3JNYXQ3UFpTUEN3ZXpYMmQzSE9lOXVxWkpGZkpWYmU5LVd2MjN30gHbAUFVX3lxTE8yWUpTVnZaQUFGOGhfbUx2eXZjR0I4TzdjT3cxa3Jxb2tyeE0xTzYwbHd6Q2xqaHpCMWt0Z042UlNDQVduZXZwTTZBbmRJbm5LdmlCSVlaYUE1Y19mU3VMYUNFbHBiMFAta0pWZExieWRTTlMwcVlKRTEtR0Q1YWloUFBveUdzQ2JPY1VTc19qcVo0akhlOXdJbGVWdXVRMTY5bjJQSWZqaTJTV1h1X3JZME12RnZIWklQSlBfeV9BZ1RJNlNlOUcwcDNWTThLaERObHBQUTM1VHZpSQ?oc=5",
+   "date": "Sat, 02 Jan 2027 15:13:37 GMT",
+   "vu_le": "2027-01-02T15:30:35.088241+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Intesa Sanpaolo (BIT:ISP) Stock Looks Reasonable After A Very Large Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLTZmNDhNME44TFRsVFRLblhXaFFMWWNoVzk4S1NYcjZFRUVzdHREUFR0dVhGdGV5WEY4STRkQmhzb1hfNGpFTUxObXlYOXFmVTQ3TTdoRlY3ZHA4eTFwRjJzY2R3ZkdsRXZwTG1GTW5YSlJ0V2FoSHo5dGUzM3lMQWlEdDBvQzNFOC1NV2lzczlDcXl1M0xrU0YtVmQzWlBka2ZEbDBDbTAzMUJqV3F0LWtxXzdNeDE3TkIycm10Yk8xZThWcVhHSVMtX3hreW_SAdQBQVVfeXFMT1QtbGhEYnZTdnJ3Q2NSUVdXUmd5VDU1SFZ2ckFMbjlTXzhCdWZCRWViUmtfSnhiUnA1bHduZGlqVXN2YkozM0QyRC1neGRBR1BBMlVpOTdsSDBvUGJnSEFoczY3Y1VmeE4ydW8wNk5XbEY5alpMTXRNTkZ1d0NXald4OWRpa09ubEc1SW93QnZtTFd3UnZZMTVzZHlSaDh3Y1NwWUVTVFhSVVVSa2k3SWJGdHdZaFZaalBBYW1HNndiOXR5NDd6U21pQTRDMjNUaWY1aDg?oc=5",
+   "date": "Sat, 02 Jan 2027 15:07:36 GMT",
+   "vu_le": "2027-01-02T15:30:35.088241+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "4 Quantum Computing Stocks Fell 25%+ in 2026. Which Could Rebound in 2027? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0Qtdzh5a1kwTkhkNTZuXzVGdHl5M1NERjJCSDNLeldfTHJudGZhTS1DTnZtTjJkbjRyYXVqcHh5bE5JSUNQTGZGZW4ycTUwV1VMX0J5aTRpTmR3T2dDRjE3UExPczZIaE1aTURZZjJEeTRCMHlSVThNamdPZUJPZDhyUDBaSW4xRl9pZkFSXzNETE5KVTRBZFNWa09Jdw?oc=5",
+   "date": "Sat, 02 Jan 2027 14:19:41 GMT",
+   "vu_le": "2027-01-02T15:30:35.088241+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Jan 2, 2027 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWtzclJSeWxlRjdBWlNBb3JGVXJIXzZUNTlLdkw3WDlzLUs2YUxkbHNBSVFxRVZiWkl2ZWpaSVF2NU9Za2hiRE9rQmtiMnRKZExES2RGTkl4VzEwYWJRcFo1NGFRbGZZWkNIVXRWZUg3a3VzUHhXeEhvdWQ2dnlaVVM0Tmo3TlN4OXpFRm05X25jamJkY29KZDBRV0I1UW4wOFlqX0xrOUtrYjdIYWU0?oc=5",
+   "date": "Sat, 02 Jan 2027 14:04:15 GMT",
+   "vu_le": "2027-01-02T15:30:35.088241+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "ANT Live Price and Chart: Trade Anthropic Share CFDs - ThinkMarkets",
@@ -6427,34 +6455,6 @@
    "titre": "Constellation Brands (STZ) Faces An Earnings Test As Undervaluation Narrative Holds - Simply Wall St",
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRjlBZXVSSzRCd3ZKQUlZYlNwUm8zejN2WUxOajdXRWowSE5TR3JxclgwTmIwN3BDcGo1RERkbEZpdDhUOUdjSU5SS3ZUUjdTM2pTOFBVb3BPWmk3TmwybWxBR3g4M29iRTVocF9YMHZibElGLWF0NjU0bWVqQm5Xcmx3dDBhZFZKZThwUFhhRE9tN211a2VhZURqQklWTVlOTUlwcjUteU5YYTdhbWYzQ29xWTZhUDFsVXdDMFg0VkZCRFBUVWV2M0hUZy0xTm1BNFE3YkU2T1M4T1FNY1RxNUVvYw?oc=5",
    "date": "Fri, 01 Jan 2027 20:10:56 GMT",
-   "vu_le": "2027-01-02T00:30:36.265600+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Coupang (CPNG) Is Getting Fresh Attention, What Is The Market Weighing? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaFV6bG5ta05jYTlSSDhvdVdURDNRLXBVVDZaaDhyUDdLb2xlTlJpZzg1bUJGenRLaF9JaUFsLUtFNkJVN0JiQW1VeVI4Z1VvUVRYdjN2RDJpYk90MVl6bm55NC14aWFRSEdLYUdDREI4QXRWNEVmTUtacWN2UkxNdFBoNlhlVWc3Si1zTTY0cGtyeHJ1TUszalZrMmlqSWZFZDQzOFdpTTlLaV9Xb21YNmhaeS14Y003T2VFWTVlUdIBxAFBVV95cUxNWlZjd1pGbUdrUVN4bk05WkpVZm5HQVh2d29Rb2tJbzNrcnFjT3NrV09ERVE0VnhYZU1EeXFDREpDX1JNZTZod1FFNll6dmJueGk4d3J3SlZEYWFzWTk2dGU5ZmdybDdsLWd2b2ZTalhWZ3B5aHkwemJqVVoxc0ZTVEZjc2RFWGNpMEkzYkpyakU2eFBQaU9oTi1wQ1d4NjBPdWs1T1RHSmlDSDlTU1I3ZzdaTzJPazM5ek1HNjZyb2FzUDg0?oc=5",
-   "date": "Fri, 01 Jan 2027 18:07:16 GMT",
-   "vu_le": "2027-01-02T00:30:36.265600+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "CoreWeave (CRWV) Valuation Stays In Focus As AI Capacity Shortages Meet Funding Questions - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWVNTT2hIN1BkN0NScF9kcm5mdktJYkdIZEVidU9aLWhSMFVlTFZoM1lGb08wRGZHQjRydEpXUUNsWTBiQ2tIamxPX0gtS0Y1ZHhDdXZxY2JpZjF5SXcyakZncUotdXFlZUVmRERod1k2d2E2MTVBVVkyUHFrRVF2cHJ6R3RqUUVKWVdqYTVjMHJFckpGbG55RFpkV1FXenU2dUVFRHdBa0hHS19WMUdBV28zdnMwU3oxQV9ZWHVxb0dBVGJVeG9z0gHMAUFVX3lxTE9NNGkxeEpGdmQ4Q0Rsb2RtZGpoOGhSTGgzbi1yRlp2RE15YlBYbkhMRkZ6amxOUHdGbTF3WEJRdGRoVXRBZS1FaFlwV2ZCQ0pOVV9SSzcycmZIakI4djZOdUNPS0xPNm1YSC1WVHA4WjN5UzBZT056dUIwWkVHaWh4V0thRmxCc1dsOWpNTXkwaExZQjUtR0JrZlhJdEpfYmFyR3Z2VXVJb0hkX1lzWnRHMzFSZ1NhQV84VElKdEJqQjN0d0tOMTlKVEFyWA?oc=5",
-   "date": "Fri, 01 Jan 2027 20:09:53 GMT",
-   "vu_le": "2027-01-02T00:30:36.265600+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Investors Should Have Cybersecurity Stocks on Their Watchlist - The Financial Express",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb3E1b21DOFZWeDk1Y1NVdkpMTFdMR3JvaVBVRVUxUEZfVTZqalRreTllY2VjQkRBaURtMmRtQW5SdjQ2NVNFamI3eFB2WmF3Rkp4M1BhdTl0Z05qdS1YLTk0QlczRDhZdS1hQ0NqbVZhY3JHMWtmWWJjVzlXUXlwOWR2cno1bzNFcGt4YnFLOWJsdG5BcEVfaVNxZ0JvLWJXTmw2VEk1QmU4MTVHZXJRaXV6WC1ub3pRSzZBS3RTTHFpY0HSAcoBQVVfeXFMUDVDZ1R0VFVmVHEtZUc0dXVtSmRKUi0zeG9sSndvUzNYR3NjWWpzbzFYYmswZ2F3V0N4RlpfRkJlSGZyOGZHbll0MUtUZ2hwLVQ4MnlVMWw5a0RSc2hmLURfeGlHRDVvUi1CVnkzaV9LUUtxU3U0RmZmd3dmUTBYRFRnZWR4ZEZUQm9sOGRpeGhfdmw2VFJOa0xERWx4ZExGTnV2cEk0UDhXd0JyRU1oY2dVeTVabmhMcmR6aWxvM1JSTlZCSFBYeXRyZw?oc=5",
-   "date": "Fri, 01 Jan 2027 23:55:00 GMT",
-   "vu_le": "2027-01-02T00:30:36.265600+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTkNENVQybFlWY3NCdTRFMDZaLW9uQ0lUQ21hMnlIUm9CVzBpNG5INTEzUk5McjJLRDgtS2pPakVBLS05WklfTWxZcDl3a01HXzNYVDZQdEZsYWt1a29Hc1RrdklPRFE4RTYyWXgySWJ1Z1VCWXFBRzI1bVVvZGNJNVhBNENKSkNwV0ZjeGVJUXViemo4eU04?oc=5",
-   "date": "Fri, 01 Jan 2027 23:36:23 GMT",
    "vu_le": "2027-01-02T00:30:36.265600+00:00"
   }
  ],
