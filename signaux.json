@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T12:20:36.356049+00:00",
+ "mis_a_jour": "2027-01-02T12:30:36.205074+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44725.01,
+   "prix": 44642.85,
    "devise": "EUR",
-   "jour_pct": -0.54,
-   "mois_pct": -17.65,
-   "volume": 92.44547134,
-   "volume_relatif": 0.56,
+   "jour_pct": -0.72,
+   "mois_pct": -17.8,
+   "volume": 93.26138051,
+   "volume_relatif": 0.57,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.19,
+   "sigma": -0.25,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341622.41604996,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5",
+   "date": "Sat, 02 Jan 2027 10:56:09 GMT",
+   "vu_le": "2027-01-02T12:30:36.205074+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "NEXTCHEM (MAIRE) COMPLETES THE ACQUISITION OF CHART INDUSTRIES' LNG... - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNejVkMDFYQVQ4OHNfOVVyNGRMZHpkYzlvYml3S3hkdzJOenZBRzczamVYLVVFY1JpbFVpYm5fWlhJQ29RSkRSdmpoSE03S0NMUmZicTRnTzdqWFZhNkRIOGQ0MVJ6RjliZHpJTUZyMVNWdllrLXZ2X29rdk90SzBRTVBvb3c0cmVpdGFqN2hkNmVRdld4LUFiYTBLdU5RWHFyWUJZUHEtWHZNaDlNVXpYUWNsY0phdw?oc=5",
+   "date": "Sat, 02 Jan 2027 12:21:03 GMT",
+   "vu_le": "2027-01-02T12:30:36.205074+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "SpaceX gets a no-bid Pentagon deal worth up to $2.84 billion - The Next Web",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85OG8wR1h0d0lXY0V1Z3ZUeFpJTVlxTE9FcWR4bFFYY0ZzcGRMRHNFZmZJNGFCUFNoQ2R4S0paeHpGNWg3Sm5rb2ZqOHE4ZDNGdGY3VnYxUkZzOUhNMTlrU2N6ODFfdUNCV01MVEZkNnpteFpTdUNiZ1ptT3M?oc=5",
+   "date": "Sat, 02 Jan 2027 12:19:19 GMT",
+   "vu_le": "2027-01-02T12:30:36.205074+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Freeport-McMoRan (FCX) Jumps On Copper Tariffs, Is It Still 24% Undervalued? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVE9zUkIwbloyNU9DQm80SFA2ZDZBSndtMEY3LS1qZ3oyWThlbVZpLTZEdXZrSkJyN2RXRzZndlJadDd4VHRYdjF3X0UwZGdVak5sR2kwTndEZkN0ZzMweXk5NnN1VUlLZVlSNU0xRl81OEprdENlbEg2czR6MG5JLWoybDBKSFpDTzRBbXcwOHg1TGlUTWlOOXhPZExtYXlUU2VqMTh4a1ZEZnM3OU13N2x3TnlSdWw0azNPQUFqdVltX3gybGQzeWxhby3SAdIBQVVfeXFMT292d2VQQjIwMU13UE5zNnNaU01XMkJMX2N1TF9ieWFtYWtLMHc4M1p2RXNqTHZfNkN3RkF1RlJZVUlucG40REVBWHhObVF5akxKeUVzOWtVS3NEckRtMUhMUXVyWnNhM3JhWlFjYUI1c0U5eW93ZHFCTVVMQWV2cFEyN25ZeWVEWm5sbG5JRFYwVFAyQks3Q1JNQVROaTJtYURiNFo4WkRnaG5xS2djamdQdVBQamNycUtYM1pjM0N0Q1BScE43T0Nfa2ZsVjRHNGx3?oc=5",
+   "date": "Sat, 02 Jan 2027 12:10:17 GMT",
+   "vu_le": "2027-01-02T12:30:36.205074+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Rezolve AI (RZLV) Maps Out 7x Revenue Growth And Mid 2027 Profitability - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSm5wRXVBZHJxcGI0LTFFaE9kMm1IMy1tcF9hbGM0bkhjdFBaLWs1UTk0Z2s2V3I5aXFiLWpVYXJ4cTdKX21tM2twZzdsRUpFaVdYTk1iRGk2dTFfS0VDeF83dnJhZ2lfZnVLSEdRa19Va0NTN29WRG56eklkNjA5Z0hpVWNlWExUMU51NHZ1RWZwR2ZsdUVYdXBHeDlBYXNvM3BBRFRjMmFCaklFcWZ0R0RDSHZNTDBMdEczU05CM1RJblpzMjZQSNIBzgFBVV95cUxOcm1MXzM4SnFkOG1GRUJNZEUtd2VyNUlGUERpaTB4U2twRVhBN0h4UV8wVDBfMDlfUGdpVXB6MUw3UXlhcGRueDRHRWpKN0UyNGhBM1pqV0NzRVRPc2tSMC1qbFJDY01JamZJd1U1eUN6eHlLNW9uZVdEMFdKVEtVYjJ6WktRb3ZZV21aYjlEVUNic2dMY2hpSHI3bjktVnBYWVBjTEt0dW9LaHVzMURrbXBOWFByZmRqdF9JTThtXzFKN0QwTWV6T3pJdXFqZw?oc=5",
+   "date": "Sat, 02 Jan 2027 12:09:53 GMT",
+   "vu_le": "2027-01-02T12:30:36.205074+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzdHc3l4WElYY01fZTgzenlPV2puTnlmX2lESWtkRTJrSWszVUZDQjBDcUh3RzgzYTJGdzVBYW84LXNWOE9PUzBWUm1RUzN0aVJnc1A2enVlV1dLY2Zqb0tBWHN5UDg0NnNJWFgteEpvbDJSdHlRaUdNN18xMjJxNkNjYmd0Ty1LWWZ2ZVhWYVgzZUktcWRuYjU0REMtVGd2Q0tlNUIzQ3BQLS1ENW9HOU15aTU?oc=5",
+   "date": "Sat, 02 Jan 2027 07:49:22 GMT",
+   "vu_le": "2027-01-02T12:30:36.205074+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Outlook: Is $50K Still Out of Reach? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTGRCSlJyQXREb1JxZEo3cWduMFlOVGJ0cjVrdHNuZkpmZ1AybURQLWFINzhSS3UzM1JjQVhwOUYtVDRCME5nd1ZDOUtlMnJoUlE1M3paRkk4SkJ0aTFsTmhJSDFLVWFtSUhBWV9YMENCZlBuVnV5MXFadjcwQmNhVEY0ZTl0ejFmWG5IZHpJbGhRdw?oc=5",
+   "date": "Sat, 02 Jan 2027 11:22:31 GMT",
+   "vu_le": "2027-01-02T12:30:36.205074+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "When the Calendar Turns but the Market Doesn’t: BTIG’s Warning for Wall Street - The Dark Side Of The Boom",
@@ -6406,55 +6455,6 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzloOTRJcEVlbDRrNHdmSm5FYlZjSnF0ZG5yNXlKMTFTb0RRay15VEpKVVl5SjRfVXc2R2U5eGhYRV9pRlJXWVVnUGVsb1B3dEhCLWx5S2hoaWFmQ3NqekRZbS1ZQ3JIT0dhSHBlREExWnZYcENjTjdlcFlxZHpiUnlReXUtY3UtQ0xqcjlyR3B3MndYUFZSeUV6ZWVPWUla?oc=5",
    "date": "Fri, 01 Jan 2027 15:32:32 GMT",
    "vu_le": "2027-01-01T20:50:41.587908+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPSnlUMjJSTGpGYjdzWXdFRzEwelRRZkpNaU5jeHpZdWNfOW1XX3F1RFVzcF9UaGQtV2xFN1JmT2pTRkpvek83RngwZEdrTVBHaF9ldTNtNEFUSHhYTktvRG9lNXdiVlZvSjhrZjM4V0EzbWlydTJTMFQ1T3YyNk5Za001ZEVRMDltTlBjVU85YVZjZWVfUmhNbGZNT0JaQkhlZnpXb1VyaDBtNVZqdU0zTlVPanhlRHM1MlJoU256dFBEVEM2ZkNYTmV3NzhGUG9DZnYwODJLbHlBZWU1RmpSRlVHM21VZU9OdDR2eEtzWlg5cWw1eFhKbzRjb2laU1NLdFJVODZvdnNhR1U1WGN2YWRTX25VZ0UzRUh3QUplbkhVTk0?oc=5",
-   "date": "Fri, 01 Jan 2027 15:42:47 GMT",
-   "vu_le": "2027-01-01T20:40:35.390225+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "ASTS, RKLB Stocks Get The Trump Pump After Hidden Space Stock Bets Emerge - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYlgtQnFIQ21RTHhqRVMtMUF4aWNUR2w3WHo5QzFfWVRyaExWYXJDUk9WaEFDaW90THVYcHVSd3J4Nk82T3lkMVBGZnhIQW43bHpGdURhaTgxYnRlR25BYmp6SWR1cjVhUHlXZXdWSFdkNlFTekNoQXZCSXNVem1Oc0NBYXBKQXhnRnNCTTVvOU5xSEZrUlNxdzZCczQyZmdVOW1jQVRBczU4cHlpU3M3dnBWZnBjdw?oc=5",
-   "date": "Fri, 01 Jan 2027 04:17:09 GMT",
-   "vu_le": "2027-01-01T20:40:35.390225+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "The 2nd \"Hong Kong U18 Ice Hockey Tournament\" Features Three Days of Competition Among Asia's Top Youth Teams - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnIxYjRKSFRDTENYcnlkOV9RQzJ1Y2RjZ3VzV2RDM0tORW1VT2otY0NwbG5ZYTJNbTB1NWlaZXh3STJNcklwNVlVRHNYUUlaZzd5T0ZaWjhzZkRZOS1maDFqOXhvWGZLZk4xOElSeDlWcEVvbGI2N2ZOLVp5VUgweFY1b3BWaHlCNHFTRGZZeG5qMEE?oc=5",
-   "date": "Fri, 01 Jan 2027 05:30:38 GMT",
-   "vu_le": "2027-01-01T20:33:57.828490+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "US Critical Materials Siddhi Merger Explained - Rare Earth Exchanges",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FTU5ZSlpVcFhJY0F1UG1tVVB2ZzFHbHAtd0xsY204QmNmdG1Va080RFhwOWk0RWdyajU0MHMtZ1RSUEtxaHNUNEh6NEVpbW44azRMYU5BTEY4a25RbDNZdGJyalNGY1p6R2FITmxzMXdoeDd3TUZtNmZXNjY?oc=5",
-   "date": "Fri, 01 Jan 2027 20:15:30 GMT",
-   "vu_le": "2027-01-01T20:33:57.828490+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Kroger Raised Its Earnings Outlook While Albertsons Withdrew Its Own. Here’s What That Means for Dividends - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxORmtieF9fVXNJMzBlX1ZUS1gzSFAwNm9fenhYNGRlRjMzVmNZczdNSnRZXzUwVzZzdzI3ZlNvVE96eVI4dFA2Zk80OG82R3JZMUxLU2xzR09DemNKVTY5MTNmLWFUalRZRXI1RWZsbnpSdERVWWxyaFNCTk5pTTdJbG1JTEdRUUt0bC1xamd2WmVkakVpQ2c4ODBXaWFIaGRLVjRmdndfMkE2UEI3aHNKbVhzQ2tUMjVXeFJYd3ZKT1lrMW9GY2lYbHNRUkNzUVRRYkJhTmU5Q2VzSnk5UTFFc3VBQlFnNjByR0FSNVRKV202Z3JRdDFXQkZJUUp5U1FBMF9HZTJhazVNUktxVF8ycEJPcm9HQQ?oc=5",
-   "date": "Fri, 01 Jan 2027 06:31:45 GMT",
-   "vu_le": "2027-01-01T20:33:57.828490+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRHFQbnFUNXRJcjgxTTRwbEk1MWxhQ1oyYzMtR3lJTlBXeFhkZUlwMTZkODN2UGdDZlRSNnpHLTNwMjVQZ3RoUkFBOVdFYzlIWFluZ08tbmNmZkF4Zng2ZU9ZbUV5QWlpM0dDN3QwNFdaU0R2WjFkcmxoQ3dwc3luNGlXVzNaVVdiYURGRmZIWXZCWGM1OXRlYnd4UGZ3MDR2?oc=5",
-   "date": "Fri, 01 Jan 2027 12:58:40 GMT",
-   "vu_le": "2027-01-01T20:30:38.131039+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Zalando augmente ses ventes, mais avec moins de marge - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNWHRpaHFIS2V0ZTg4QzVWSWNlNVZ3a3A1S1FocjJqQW10VHBLcjJDODJ2N3FETVhtWWxiVzVBSzczRFczN0JBVXdxQkJZcUpiMmpaNkQ0NFhVQm1LZmNnYXQ3X1IxNUV5RE9XT3NjbHNUZTk1bU1TY0UzQjZqZF9RNG5DNWVzZnRlNDIyUGI5cFMyMDRyaWdoalNfdFJnQ0o4bXlIYVlBcDlEZVduQy1ESHY3dWEtTWp5ZkMzYnY0MktCVFA2VXRTeWd6WTdId0tFNUdPQVNiWElmUDNDeDBqQ3FBTGtjc0pxem9MTTlpbTFxVjk0d2RnQ0xSS2daY1RicXl2T0puSHV5TEYwUHM3akdPNHJOVHc2X2ZXaHkzMnFBamVrdDhMT1RtNkxjYkR5V1JNaw?oc=5",
-   "date": "Fri, 01 Jan 2027 05:40:00 GMT",
-   "vu_le": "2027-01-01T20:30:38.131039+00:00"
   }
  ],
  "erreurs": [],
