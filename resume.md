@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44319.38 EUR, jour -1.44 %, soit -0.5 sigmas (1 jour sur 2), mois -18.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44346.16 EUR, jour -1.38 %, soit -0.5 sigmas (1 jour sur 2), mois -18.35 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -49,8 +49,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498876071.1596, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498808, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300315, PER None, volume x2.84 la normale
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400009, PER 47.6, volume x1.37 la normale
-- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795673.48479998, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974316, PER None, volume x0.63 la normale
@@ -195,8 +195,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -331,6 +331,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] ANT Live Price and Chart: Trade Anthropic Share CFDs - ThinkMarkets
+- [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
+- [Banques centrales et taux] L’histoire montre que les actions baissent généralement de 14 % l’année suivant une hausse des taux. Voici la bonne nouvelle pour les investisseurs. - WEEX
+- [Intelligence artificielle] These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - The Globe and Mail
+- [Pays émergents] EPL sets Jan 18 meeting to approve Indovida India merger - scanx.trade
+- [Défense, énergie, matières premières] Benzinga Bulls and Bears: Eli Lilly, Palantir, Oracle - NewsBreak: Local News & Alerts
+- [Crypto] Bitcoin Price Slides 5% as Iran Strikes Rattle Global Risk Sentiment - Bitcoin News
 - [Anthropic (FR)] La course à l'IA de 2027 : 4 000 milliards de dollars prévus malgré les inquiétudes concernant la rentabilité - Vietnam.vn
 - [Marchés mondiaux] Cybersecurity Stocks' 2026 Rally Faces a Valuation Test as Smaller Rivals Draw Value Seekers - BigGo Finance
 - [Intelligence artificielle] 5 AI Chip Stocks Are Down 55%+ From Their Highs. Which Is the Best Buy Now? - TIKR.com
@@ -443,12 +450,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Global Fund - Cross-Border Private Equity - yespress.io
 - [Petites valeurs en croissance] Core Lithium (ASX:CXO) Shares Look Fully Priced On A 59% Five Year Slump - Simply Wall St
 - [Petites valeurs en croissance] Filtronic (AIM:FTC) Stock Looks Fully Priced On Current Earnings - Simply Wall St
-- [Crypto] Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - Forex.com
-- [Anthropic] Anthropic to audit data practices, vendor ties after privacy incidents - Business Recorder
-- [Bourse de Paris et Europe] BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris - Boursorama
-- [Intelligence artificielle] AI chip boom drives South Korea exports to 53-year high - electronics.economictimes.indiatimes.com
-- [Pays émergents] BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share By Reuters - Investing.com
-- [Anthropic] PitchBook: US Startups Raised $618.5B in 2026, 80% to AI - AI Weekly
-- [Anthropic (FR)] 4 prédictions 2027 (fausses) qui rapporteront de l’argent. - Graphseo Bourse
-- [Banques centrales et taux] La Fed, le pétrole et la Chine plombent l'ambiance pour le Nouvel An - Bourse Direct
-- [Petites valeurs en croissance] Carvana (CVNA) Is Getting At
+- [Crypto] Crypto Analysis: Bitcoin Struggles as L

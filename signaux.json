@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T15:10:35.128783+00:00",
+ "mis_a_jour": "2027-01-02T15:20:35.947880+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44319.38,
+   "prix": 44346.16,
    "devise": "EUR",
-   "jour_pct": -1.44,
-   "mois_pct": -18.4,
-   "volume": 119.4687262,
-   "volume_relatif": 0.73,
+   "jour_pct": -1.38,
+   "mois_pct": -18.35,
+   "volume": 121.51499258,
+   "volume_relatif": 0.74,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.5,
+   "sigma": -0.48,
    "rarete_1_jour_sur": 2
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "ANT Live Price and Chart: Trade Anthropic Share CFDs - ThinkMarkets",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uTXNPSlNEOW9hWnViU3JDeEZ5QmNfWmdicG9lRjZrdXJxSWUxWjFibGtlYko2WW1yQnBNZXZXZ3p2S1RjSEJQYW9ZQmpXRk9JZXZJSjVldU9Lbk5kTlNEeTVvRjN4UQ?oc=5",
+   "date": "Sat, 02 Jan 2027 04:33:22 GMT",
+   "vu_le": "2027-01-02T15:20:35.947880+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPYjUxZ0VubVgzekEzcXlxbE5xNmFycXk4b2EzZm16eEJVQnVYWjRPWkVpZmxYVTEtQzA2MW9taTRudEE2dEhTWkZ2ZGZPLVlqYTVSVlVvb0plU3hTbzhBX255d0MyU3F0aTVpY21xZEo5SFlaMlRvdGg1UXljYzJyMHRtanVxVDhEbTN2M1BJa2xCRkQ1NXhMT2xwRjZTaXpnR3ZkNER0WGJmZEJLb1k0X0QzcXhLYlBRaXlieTc3dFc5OHFHVy1EYlNkeExpRVFvLTdpaURfVWtvOHhrN3daSVk2Z2k0b1hKWFgwQmtJQXBaQzVaeHlZQ01vbFJQMDJLeDhOeHRGRTBDX0lLaGFfZ3c1MUMwVVV0ZXMtTjVrTGNld2Rz?oc=5",
+   "date": "Sat, 02 Jan 2027 12:11:46 GMT",
+   "vu_le": "2027-01-02T15:20:35.947880+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "L’histoire montre que les actions baissent généralement de 14 % l’année suivant une hausse des taux. Voici la bonne nouvelle pour les investisseurs. - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcmlfdXU3X0g1OUZEdnU0WDJsdFdLVmNrdUJrQUFOOEdfQmQ3LWdKQnRhYmxZdlk1OUlVRlVhUFJ0ZXlic1JaTjFXZnhHUEpvcGZYZ2pGWk5tQnBDVi1UdVd6MmU5Zi05S1o1Ul81ZHhJSHZaWHNUOXF2bXZ4bVhlN3o5WXRNUm1GNGZZRk00MXBtaThaUkNWbFNnRldILUxEakktZXhrbDRrQ0RrOFhrWEI3UlNjcko1LWxRaHRwZVd5THZjS3k2S0xLU2hVRGNkZ0Fab094OVhfOGZGVDdpUFlacWJzcElwWFdNamk0djVtWGQ1?oc=5",
+   "date": "Sat, 02 Jan 2027 04:45:01 GMT",
+   "vu_le": "2027-01-02T15:20:35.947880+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQam8tdkthNkx5X01IVjRhLVdYNGRwWHNkQVJjMWhvZVd1bnlLbzkxRTQyZk1lNGQ1QkVhVnVXSnUwQm5nd1hXc3l2Q042R3lva0JGQlBzOTlNOEZBX2o4bXpfeTR4WUhkRy1yWDRtd05WLUN5aXphOVVwRk90ZzBtRFJNbFZHbU5LeTNaODZPRmpVZlp4VWNOVXlDVC02ZDM5Q2tUaVBJRDJheXV6NGh3SXFYaFo2VEVNSTRUQkJxV1h4RThnNjdvUENROVNIM1V0Y3VzUUZDVm9rWnJpQlBRcG41VWEyNUduT1IySkc0VQ?oc=5",
+   "date": "Fri, 01 Jan 2027 15:21:17 GMT",
+   "vu_le": "2027-01-02T15:20:35.947880+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "EPL sets Jan 18 meeting to approve Indovida India merger - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXdka2IwTXpSak8yRHJRZ0VpYk1ieHc1RjhlWFV0QmR5OXBtVzFKMkZHM3ItR2RTa2VKUGdDaFd6QXktSjFaMEVNSGo3Q3lib0RDU2Ixa2pWRHVGbTFrUmFBdEhlTEhKaEs3WEZVazJEem5OeVRVQk1pWWZwM2pfTlNlSzVoMGI1dDVXNTdVWlkxaHIxdzdPaTY2R0NmOEhISHNOMmJsb18tclhwMjRiaUVfczZxWmM?oc=5",
+   "date": "Sat, 02 Jan 2027 07:28:55 GMT",
+   "vu_le": "2027-01-02T15:20:35.947880+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Benzinga Bulls and Bears: Eli Lilly, Palantir, Oracle - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEp4LUZBSjdobVVRTl9PMlRRbnpIOHVKcGYwRlh5eXk2M2otX0NXTGg1cTVDLUszXzh1bEFvbldReTRMdDhyajFvVkc4anFYU1R6MGZfbkVxQjhuU0FRQlVXX1BSbHc4d3cyTkRMWF9VUExnaVliR3BCanN0LThvR1hVb2dyYUJQU2VMeGJHaUpkTlRFUjk2dHVGcmR1MnN2akV6dXk3ZUwyUQ?oc=5",
+   "date": "Sat, 02 Jan 2027 13:11:10 GMT",
+   "vu_le": "2027-01-02T15:20:35.947880+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Price Slides 5% as Iran Strikes Rattle Global Risk Sentiment - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0JzUDZiYVlLaFFFWkVtZm5CZVFseU9iT2J2Sk1BVGVtWUg1cFhraVJKX2NzOFZpRkpaQ3dOaGJzUE9lRUdOMkpDWkxGN3JZVnZsU0lQaHgtQ3AwaUd6V2lGejdTYVUxSXVMWHJBSVVPRDhVSjNxSnM1al85cU5oVkltcVl1aExCRFM4UkVwMTJzZ25NdjRVSkJRZEhiUHBQQ2F5cUNFcGhfLW1Z?oc=5",
+   "date": "Sat, 02 Jan 2027 15:13:58 GMT",
+   "vu_le": "2027-01-02T15:20:35.947880+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "La course à l'IA de 2027 : 4 000 milliards de dollars prévus malgré les inquiétudes concernant la rentabilité - Vietnam.vn",
@@ -6407,55 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTkNENVQybFlWY3NCdTRFMDZaLW9uQ0lUQ21hMnlIUm9CVzBpNG5INTEzUk5McjJLRDgtS2pPakVBLS05WklfTWxZcDl3a01HXzNYVDZQdEZsYWt1a29Hc1RrdklPRFE4RTYyWXgySWJ1Z1VCWXFBRzI1bVVvZGNJNVhBNENKSkNwV0ZjeGVJUXViemo4eU04?oc=5",
    "date": "Fri, 01 Jan 2027 23:36:23 GMT",
    "vu_le": "2027-01-02T00:30:36.265600+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Has Ethereum Historically Outperformed Bitcoin When Recoveries Begin? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa01IWERROWR5eHQwbnk4TmZRNE9QdjdYb0M3cGR1SXJJQWt2SXVpUlNldEV5Qk5hRWxaLTduY3R0dVgtUlRVeUlIcFJlcm92TjV5V3BlOFlxdGNjSUhndWEyVzNuc1dNUnNYNHZaQ2VQLXBEVFBiaVJUbDN5QkNObC1mVmlkQ2UtbXdQc25SbDBxWHR6TDVMa3JXUTJBV09IWFhWN0hBTVFnQkRpQWZMeVZJVVhaSmp2R3hDeVdtM3l3UEZsa1E?oc=5",
-   "date": "Sat, 02 Jan 2027 00:18:00 GMT",
-   "vu_le": "2027-01-02T00:30:36.265600+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Stocks Fall as Oil and Treasury Yields Surge - cwibc.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTkg4WkdZV2VMbWhjcS02SEVHdmpsTEV3cjFBMkJOb0RDalR4RjV0bTczZEN2MGNlY2FPN1VzRXAwZERUZkYyeWZ5bzlJbHo1NjJiZ0dzQkVFcVEwOUI3TDVn?oc=5",
-   "date": "Sat, 02 Jan 2027 00:13:10 GMT",
-   "vu_le": "2027-01-02T00:20:35.696109+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "South Korea's landmark crypto bill stuck in limbo over two major sticking points - The Block",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb3MwV2hhS0VZdEI2dnp3bEdhbGt3a09KT0NISE1YaWhfS2k4X2V0N3ktR3paU3ZJaWNFV3k0UERKRFV0d3FUUHExVDEtRGNraWlvcEp5MFNEVEVCcEtROV9qVWsxRE9YR3kwM3lTSUtVYXVqa2pPN2czYjd4aDJuSy0tZkxaMVNuUF9sWWVxeVA3T2Qzb3JQaVppT19XeVJPbHByWTFCczlsZw?oc=5",
-   "date": "Fri, 01 Jan 2027 23:01:02 GMT",
-   "vu_le": "2027-01-02T00:20:35.696109+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux de change du dollar américain aujourd'hui (2 janvier 2027) : Le dollar américain continue de maintenir sa force en ce début d'année 2027. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMC1fYndIRHlUYmJnZUdYR2l0QUU1M183UVRzMmlncXRfZFpRTnQ2LUI4cGJnSUVONWJDdFgyMmFPNnZ0XzZpMUN2ZFZpSG1lUmdUN1BtaDdPdFBXX1lSQk9USktHaVUxbENlMS1kU0VPWEl3WnplOWtTdm9ZNG5zcHV5RVFnZWxuYWo4bWQwVk1vNU56TVJkeUozRFRhcmNWVXVXX0d5aDFjNm9MMTJtckV0TkVyYlo0cUE?oc=5",
-   "date": "Fri, 01 Jan 2027 23:47:19 GMT",
-   "vu_le": "2027-01-02T00:10:35.151361+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Looking for Triple-Digit Upside? These Two Mid-Cap ‘Strong Buy’ Stocks Fit the Bill, Say Top Analysts - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNTURiUDJOeEVUX2k5S2U2V050bnBhS2s4S3hXVVNEVExCdUpTaFZ1NVAyNVRGSWNyQWdaYVNVcWJfMi1zWnR4Vl9LdzFzWHh5RXVQYldHUE9BODg5WVV1Z1o1NEo3QlREQThHNXY4eFJUQ1hYUV9HRnBpeDlmeXgtU0hUdnRxSTl0Mm5Va3k3SGpFZGxOY1E0QVZMRWIwLTRMQ19hLW1VUWgya1ZMTkdxVEZ4NUN0enFKTERhc1RjQUt2X1luZi16akFybUIwTWh2MTQydkJNdUJxSllfMXdBVlpldTVZeV8yZ0JzVTVxa1pyNk5obmh1RVB6NEJrY2hkcmZPR3JsVDdfU1UyM0hz?oc=5",
-   "date": "Fri, 01 Jan 2027 11:05:33 GMT",
-   "vu_le": "2027-01-02T00:10:35.151361+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb2I0SEpOSkhLWGtkUVlQNktxQktGTUZNTVJGYWlWVGJsMXRRaVRzdm5qZ0pjbFl6cGVwbndWTjZ5d0N2dDMzNTdYUng2T1V6c3pEakF0NnZKc2ctQzdFZ0hHX3J0b25KVF9jakpZSVVabTZRNHRwbVVDbGlYQ3czN3NoRmdUZEZqUVZzdnpmTklSOWVUcnB4ZVRvMkl0MmVJb2ZyRm9vSVVadEpQR2FjLWRXcEM2a0tGdE5xVFJn?oc=5",
-   "date": "Fri, 01 Jan 2027 10:12:10 GMT",
-   "vu_le": "2027-01-02T00:10:35.151361+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "What Could 500 Chainlink or 5,000 XRP Be Worth by 2031? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTUpkYXdqaXNHY1NiRGlmMkFuR1ZydFRVZHUxSjF5MWJQZVZpX0Mwc3ljNmNRVTR2WGtUb052eXdjS05PcU5PMll4ZmJRd1c2aVdTejRfNk1IcGhXQmRnaXI1eEFNbWNXWHIyMnNkVnlpME5PSDd0OGVUbkszaDFXdlNyV09MNXlsaE1CRTl3T3M2clgtaGlRNTNHQkF5Nzk5MEstYVhXOXB3ZmsxbV94ZFpn?oc=5",
-   "date": "Fri, 01 Jan 2027 23:52:00 GMT",
-   "vu_le": "2027-01-02T00:00:35.157160+00:00"
   }
  ],
  "erreurs": [],
