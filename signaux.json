@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T01:20:36.207124+00:00",
+ "mis_a_jour": "2027-01-02T01:30:42.144063+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44532.27,
+   "prix": 44686.71,
    "devise": "EUR",
-   "jour_pct": -0.96,
-   "mois_pct": -18.01,
-   "volume": 26.39170027,
-   "volume_relatif": 0.16,
+   "jour_pct": -0.62,
+   "mois_pct": -17.72,
+   "volume": 29.17743232,
+   "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.32,
+   "sigma": -0.2,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
+   "date": "Sat, 02 Jan 2027 00:57:29 GMT",
+   "vu_le": "2027-01-02T01:30:42.144063+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Copart (CPRT) Missed Q1 Estimates, Is It Cheap On A 31% Undervaluation View? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdEQ4UUowUWdKN0IzZGZ4dy16S1JodXlLMmxubzdIdG8tS3pfZzNWY2haRHc5aG4wZlFtemNnRU9va1hhWnUtTjRwLWkyT1BBMU5keVpjZUJWeWExSVZwdGxoTGJjVVh4ZW9Yc2J2a2lFa2JYWmRBR2NwSncxZWx6SXc2S3RMbXFpRmJqR3BpdS1rSm90SnFNUGRkZ2FYWE05OWphdlNHeldGaGdqNEdQR1c2d1RtWW1ubVpwSmRWUmV6YVlVbTBTakgyYlBteXg4eWfSAdcBQVVfeXFMTmRlQm1fRG1DT2FHamp0cGZZOGlXVkJ6UHV5NE1vUk0weEI1SGMweGJHbVdiMzRlQVA5RXQ1Z0Nockkza3hDLVNndGkxYnlNeTBDclRPT1dLdWpHTGZzZmJROHNWa0JVZjlzSnVQNzN6Yl80RTlES240V2w4UVZ4Y2VtcTZldHJvb0pRZDRRbFNiLWh2SnpUNnFHREJVekJlcXctSG1EczVlR0cxYVVJSHNfeVQ3NmoxZnhadWgzSXBPemxUZ1VDWFpPSWlXVGdFN2FxVENhU0k?oc=5",
+   "date": "Sat, 02 Jan 2027 01:08:07 GMT",
+   "vu_le": "2027-01-02T01:30:42.144063+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "KOSPI Plunge Not a Bubble, But U.S. Market Bubble Probability Exceeds 70% - 조선일보",
@@ -6443,20 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUzA1WjcwNkZnVmFaNUZPV05tSnRoSndpdmRSc0JLSUVxX0NHQnJpOFRuX1lyMV9IZkVGanRwc3lyZ3Q2ZjZ1T2F4VXpVUUJiUXJpQXE2LW14SmxUZ2VtMFZQZWQ1LWZHUEZuOFdXYVBhbENLRTV1NUx0aUxYTWpLdjNBOUVOM0VrdjdSbUpqQ3drbDdMUkZocFhTckxrekpzUFAwdk02ZTBWRW9QdEk1aFBiNGNGTDFsRVd3Q2lxYTVnTlE?oc=5",
    "date": "Fri, 01 Jan 2027 08:15:01 GMT",
    "vu_le": "2027-01-01T12:40:34.794151+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street finit 2026 en baisse : les puces reculent, Anthropic perd 5,7 % - InformatiqueNews",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05NGR5SnpjbHhaeFNIeWJCVm1rTmdGSDE3S3Y2Z2dUQ2lsT0ZTNGZXN2pXTnBBNTdnQjhhQ0EwckhET1BKc1picVQyUUVENktUb0FObnYyb2tRNjZWWFZIRXZQTHMwN0FFNkRWUWNveVFtcEpYck5Ia2o5RQ?oc=5",
-   "date": "Fri, 01 Jan 2027 12:28:03 GMT",
-   "vu_le": "2027-01-01T12:30:35.720033+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQzdFYXNtdUp6Sno5dzNSaWl6NVZUSFJJSUF3RjRWSzZtenk5eXZubVdUUlZHNnBlcFZGTXlyMHY4eUIyaG16RFdiTlE4ZnJPNERYbXZDQnc0X1dIM2Y5c2U4MnQ5d285eDhzVXZNdDIzME1PWmlJTm1VbUh6VHhwUEs5N2hEM3JDVzBhTDdZbmdjNzAzajRjcVc0MlhhQmFhM1VBTFBOY1ZVbG90Z3A5MDdxSFRLZGE1OTNnaFNfUWN0cTZJNjBJWmhvOFA4WTJwZm82X0J1a2I?oc=5",
-   "date": "Fri, 01 Jan 2027 12:09:56 GMT",
-   "vu_le": "2027-01-01T12:30:35.720033+00:00"
   }
  ],
  "erreurs": [],
