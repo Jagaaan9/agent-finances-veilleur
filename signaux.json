@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T14:40:35.344314+00:00",
+ "mis_a_jour": "2027-01-02T14:50:35.405494+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44461.03,
+   "prix": 44281.01,
    "devise": "EUR",
-   "jour_pct": -1.12,
-   "mois_pct": -18.14,
-   "volume": 118.86585546,
+   "jour_pct": -1.52,
+   "mois_pct": -18.47,
+   "volume": 119.00671735,
    "volume_relatif": 0.72,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.39,
+   "sigma": -0.53,
    "rarete_1_jour_sur": 2
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les marchés mondiaux progressent en 2026, avec des écarts régionaux - www.prudencia.media",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVEhCZkVqMXRDSVNzNWNPUjU2Q2NhMUg4Zm4zOEZ6SkhsZzNlRTVfM2pDV0hMc0xaUGNZQzE3c25pWXF1eGlCS1ZRR2RBdEdWVjRDS0NOYmdIaFNhYUR2SUJiMGpHWHNFR0JOcXlMU2E4TDhjM3dHUG1KWTBSTnRydG1lTjM4cEE1LVB2MWtJR0lKaGJWcDJoUnBHQVh4V0dvR2pPdF9MUWRwa1lma3BFZ0tB?oc=5",
+   "date": "Fri, 01 Jan 2027 17:05:02 GMT",
+   "vu_le": "2027-01-02T14:50:35.405494+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "NSE roars back in 2026 with record IPO wave as investors eye 2027 election test - HapaKenya -",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaUg2SzVvN3NrZ1FqY1VKbkdfaWdOcHdWZlNCa1FOb0syRi1kUWRyMjBMM2x0V2tBYjl5TWlEM3FJUllKVmozMHB0UGVxakpZeTYyUGw0dnUtMk85SlczRTc1ZlpWX2V2UUVKMHVoRUpoYUNjYzRoZGozaU40Qk1GRUhtbWwyNldaU3dQZ2hGV3hJQXpSQnpmQUZLblNuTVk1b1ZKazY1NUhBNk5ZbVhqVDdfcw?oc=5",
+   "date": "Sat, 02 Jan 2027 11:19:21 GMT",
+   "vu_le": "2027-01-02T14:50:35.405494+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "INTC, EVAX, RCAT Stocks Move Higher Premarket — What’s Driving The Rally? - Stocktwits",
@@ -6441,20 +6455,6 @@
    "titre": "Chevron Posts Highest Revenue In Four Years On Energy Rally – CVX Stock Heads for Best Month Since October 2022 - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOT3Y1d3Z6VGtsZVFDVXFNdndKMzY3WlRLWVRRU1V3aWJRZ2tVZUpuNFFKRWVsX3BsUUwxengtMnNXVlNaemtjcU9IcE1mSk5ENk9aTFp1MEZBcVJ0VlJ2WjdDV3pYMGg4RjJWbk1EVHprUEZZQzZJQmhIU1M5dTVmU1lpZFhqalhoa1ROQ2lDWkU2ZVpiUlBuLTVkRHdHaEE4RUZtZFViWGZsVTdmS2NOcU16VERXU1RqWllBVWJhVlF4dHN5Y3lZb0RyQWU0X3NjRmpwSHRmTGVGS21oMHExMENHR2ZVTDBiSkpmVTdlaElPM0xsTHBMSlhzdUZVa2t6WnJr?oc=5",
    "date": "Fri, 01 Jan 2027 12:22:23 GMT",
-   "vu_le": "2027-01-01T23:40:35.469344+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Salaire minimum allemand : 14,60 € au 1er janvier 2027 - Admirals",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUV4VGNKQXlJZUhQVEZpUGwyUjVqZVB5R1lXUXlMXzg2MHFxbGliUzgtcWtTN0xHUm1fSlJVQURzMGRfMlZ3a3RONGxpZ0tCcml3MnQ0Ti10RTRfcVgxNUZKcHd6SzFpOU9pM28yNmpDeDU4b1BnbnJ5cWRGaGZ4TjJ3ZHlIaTVFaEpyeUVFdTNwaE5CX1p2N1lKcEVZU2NvWk5F?oc=5",
-   "date": "Fri, 01 Jan 2027 19:35:04 GMT",
-   "vu_le": "2027-01-01T23:40:35.469344+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Cenovus Energy (TSX:CVE) Stock May Trade At A Discount As Fusion Interest Builds - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX1lpMUhnSDVyWVQ0MGVfaXc1Wm11d2Q2NDd4X2Y0Q3kzZEpiX0hfVThpUGZhU1JrdElkdTZuQjc4d2FROHR5ZW5tNlExRVBmX2c0WTZWX29QNjNMd1F5ZzBFellWQWJLREFWYkJHZkJUX2RDZGFYQzNVZE1zZEd0djVtUkFFZFlDXzZhQkNlbDZlSnJ6NDlvVm9FNVZfQml2YWpRdXdNNlJsNDlyVk5CbE1WRHoxdVQzdjgxRUhQZjR2dGRGTk5UMTM5Y3AxaGPSAdQBQVVfeXFMUHRvNFBfck44a2NtYUFtS0tMd2xTLXZDSjZhMUNROERrdUMzQkFRaDNRWTdGZmp6NXM0M3p6Rm80TUFDeHlvMVVIRTljaDJJXzVpRWNENDB6eTJyTVRQRFp0MTZqMjhiYnpjbzVrSk1EVEFSWUtmemJ1MnRHWFNFakRKVk1fSDA2VExDNUdRZ2t5LU83SFd1X1JEckpwQkJWd3NweFMyUHpzSXBzSTRmalN4c2NaZUpGcVNmalRoOG94dV9KV0I4UVhMTFl0Y0FGN3p1OFE?oc=5",
-   "date": "Fri, 01 Jan 2027 23:11:32 GMT",
    "vu_le": "2027-01-01T23:40:35.469344+00:00"
   }
  ],
