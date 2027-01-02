@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44745.15 EUR, jour -0.49 %, soit -0.2 sigmas (1 jour sur 1), mois -17.62 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44716.81 EUR, jour -0.55 %, soit -0.2 sigmas (1 jour sur 1), mois -17.67 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -331,6 +331,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] How will the stock market end 2026? Analysts weigh in - ABC News - Breaking News, Latest News and Videos
+- [Intelligence artificielle] US restricts China's access to AI chips following Nvidia scandal - TradingView
+- [Défense, énergie, matières premières] 4 Seahawks defensive players whose stock is soaring ahead of Week 17 - 12th Man Rising
+- [Défense, énergie, matières premières] A 67-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Watched a Rough 2026 Send It Down 26%. Here's What's Left of His $40,000 Gain - 24/7 Wall St.
+- [Défense, énergie, matières premières] L3Harris, General Dynamics, Lockheed Martin Land Over $15B In Pentagon Deals, But Shares Remain Flat – A Look At This Week’s Defense Contracts - Stocktwits
+- [Défense, énergie, matières premières] Unprofitable Anduril Wants 33% More Money in 2027 - Yahoo Finance
+- [Défense, énergie, matières premières] Stock Up, Stock Down for the Charlotte Hornets in 2027 - Sports Illustrated
 - [Bourse de Paris et Europe] Bourses : des gains à géométrie variable en 2026 - MoneyVox
 - [Défense, énergie, matières premières] 🐂 MONDAY WATCHLIST: ENERGY & DEFENSE 👀 - Moomoo
 - [Anthropic (FR)] Anthropic contre SpaceX : quelle IPO de 2026 est le meilleur choix pour 2027 ? - WEEX
@@ -444,12 +451,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Sbf 120 : Soitec, STMicro, OVH, Stellantis, Alstom, Kering… Voici les tops et les flops de 2026 sur le SBF 120, le deuxième grand indice de la Bourse de Paris - BFM Bourse
 - [Bourse de Paris et Europe] Chine : l’industrie se contracte pour le troisième mois, PMI à 49,5 en décembre - business-times.fr
 - [Petites valeurs en croissance] CRISPR Therapeutics (CRSP) Stock Trades At A Premium To Book Value - Simply Wall St
-- [Pays émergents] Japan leads travel index as global tourism hits post-pandemic high: World Economic Forum - www.indiagazette.com
-- [Défense, énergie, matières premières] HANetf ICAV - Future of European Defence Screened UCITS ETF Accumulating (NAVY.L) - Yahoo Finance UK
-- [Chine et Asie] Stocks rise on US-China trade truce in thin pre-Christmas trade - AFP.com
-- [Chine et Asie] AI-generated New Year's special sparks debate in China - China Labour Bulletin
-- [Intelligence artificielle] AI: Congress’s Chip Bill, the Jobs Toll, Encryption’s Clock & More. AI-RTZ #1319 - AI: Reset to Zero
-- [Pays émergents] NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News
-- [Défense, énergie, matières premières] New Pentagon Rules Could Give These 3 Rare Earth Stocks a Boost - NewsBreak: Local News & Alerts
-- [Anthropic] US markets: Anthropic’s 74% rally comes with 3 warning signs for OpenAI’s 2027 IPO | What investors should watch - Livemint
-- [Bourse de Paris et Europe] SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris - Bours
+- [Pays émergents] Japan leads travel index as global tourism hits post-pandemic high: World Economic Forum - www

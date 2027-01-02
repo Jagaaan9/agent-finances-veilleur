@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T10:40:37.014141+00:00",
+ "mis_a_jour": "2027-01-02T10:50:34.983198+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44745.15,
+   "prix": 44716.81,
    "devise": "EUR",
-   "jour_pct": -0.49,
-   "mois_pct": -17.62,
-   "volume": 83.26313128,
+   "jour_pct": -0.55,
+   "mois_pct": -17.67,
+   "volume": 84.57204486,
    "volume_relatif": 0.51,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.17,
+   "sigma": -0.19,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "How will the stock market end 2026? Analysts weigh in - ABC News - Breaking News, Latest News and Videos",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWkxWM29mUzFNa0hZYWFpTWpSV1RhYkpqenR4bHg5TW92V0JEdzdkQlNYNlBMLTJCdnpfODRGcmdVYkpneVRYS1dUSHlrenN0UEZXRHRaY21TZHBxZjRkZi1HQkg3ZExLTkxzWmVPZGdVOEdlYl9wLVdyUzA5eWs5ZVA1cmZIdXA4Q3J3V1Ayb2ZfWi0xYnptVVVB0gGfAUFVX3lxTE5vRFJ3aHpkMURETkdBaHlGc3M2bTI1VzZSbUJsQ2VmYnA2VW1OREgzVlFZNjhzLWtSei13S1VaVFdrOFNLRVpUXzl6eDZpWmV4ZmhBVzg1TmwtTGc3SVFKYnNRSHZ4dHlFMnRoV1ZCcHNoWXJKZTRRbjlEY0sya2dsRWtYS3ZiZ3BzZzhZcXJFWVNlMncxTVNpMk9VanhuUQ?oc=5",
+   "date": "Sat, 02 Jan 2027 09:50:35 GMT",
+   "vu_le": "2027-01-02T10:50:34.983198+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US restricts China's access to AI chips following Nvidia scandal - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkE1LWgweGxRRU1YQUxlUmtVYXpjYXhiU1QweGlvRzJvaFA1VGZzN1ZRODZNN0djeEQzMXJxM0MzdGF1MExfNU9DYXo2a1gtU2hseTJ4OTh3QTdRWFpXMVBhNmk4eV94YW1LRUJ0NHZadzFFeHRfR096bGlvTGFpN3FSa1ZYeTZ5a0RneTBqTm5EajBOYWp5QmtmUUhweERpa09vekhyQlJtemhCQlpsYlhzVW9taUxXYkNxazZuQWx4Q3cwakZUYWRHWmhSTEk?oc=5",
+   "date": "Sat, 02 Jan 2027 05:32:00 GMT",
+   "vu_le": "2027-01-02T10:50:34.983198+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "4 Seahawks defensive players whose stock is soaring ahead of Week 17 - 12th Man Rising",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZEt3a1kyN1FQSUFTYl9xMDREOUJEeUExd0U3ZHRmNHU5c1A2OTVrXzJjdm9DUFcxa24xbVM3bmp5WFFZMWZLZUpINW9PX0FqWkllZTZlOWVibWRFUVB2cWxvUmd1eF85TGszSjBRODJ4a21xRW4yeFdGeXMyMXF2NTF1dmNEeC1ybFJoUDZzdjdhSVF3bkktX3Fn?oc=5",
+   "date": "Fri, 01 Jan 2027 14:00:00 GMT",
+   "vu_le": "2027-01-02T10:50:34.983198+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "A 67-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Watched a Rough 2026 Send It Down 26%. Here's What's Left of His $40,000 Gain - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMkZmRXZNVzk3eEZhdkxLUGRxSVB0REEwSFBIRXVRWE9nM2syUlRGU1ZzcVJNY1NKRHdHUlJpOWpqWjl0MlBESGhpdHA2a3VxMlRUSUdXLThfVFhZWXNoYzIzalBZZDVGX3BHb2VuMUJYQTJLclBjTlhEZWRQUnpid1RYZThKMXZqRGdid2pSZWs1VUp5djMzNnVUN2w5VFZiaVo4UWdoeHZ4Nzc4em55UlhZeVBSbndLMTFsSktXTGhTTWVIdDRYV0RZdHVtNktXR21McHhqWnQ1S0NxY2pYLUZrbHF5U3ZlSGx5WWlSWkxzenNRZ2RKRlR6ZzZIQQ?oc=5",
+   "date": "Fri, 01 Jan 2027 17:09:00 GMT",
+   "vu_le": "2027-01-02T10:50:34.983198+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "L3Harris, General Dynamics, Lockheed Martin Land Over $15B In Pentagon Deals, But Shares Remain Flat – A Look At This Week’s Defense Contracts - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPX045UmpQdVZBTnZOYjJ1eDVjeDZVRnU2Z0JzOGJpd01uOUxtSXAtdUVsczFfekQ2OXFhVzlFRHlaaldxNFNXNGNPSlVHSU9sYVo4eDMxb3d1ZWEtbTVNWHdGQUlTRExtb2E3Smx3OFZhZDBLY09KMTVEZ3VPNWdXd3gtS0N4clNzbF9hekdNN05SeFVwUzdmeTF2QmR1MHYtY2hvZGdlMXo1ZGQ1M2xSaUtTRDdWSGtBYVo3ekVpeUxQTGhPNnFvMHZBWWpiSFg4WmZqeHVyNjZWOThZUTdYMl9mc2J4aHV6enBsbHg3bTJ6TnRnSHBZOGRZLTJBUTBTVUJ6WUpyQWZrTWZRV3loXzM4NC1aR0c4RVdoT2dETmhqLV9pb2dUbFp3?oc=5",
+   "date": "Fri, 01 Jan 2027 16:00:15 GMT",
+   "vu_le": "2027-01-02T10:50:34.983198+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Unprofitable Anduril Wants 33% More Money in 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3ZGZWRndFlQMV9qS1ZhUS16MXV4RXF3dXlhYk5ETmo5WUFJbWpfbFRxTTh2QVpzdzF1TWdfRWJuNjkwc1VZVEd5ME0ycXh0YURpclU1YUxCVzVRYkROaGlISlR5d1dsaWpma2ZvcXA3N0V4cXhRSjQ4NnM0SDEzdUhwUFBJTVlwNmsyOTM2WDktMjB3Y01Ua0I0WlNrcWF2?oc=5",
+   "date": "Sat, 02 Jan 2027 10:25:02 GMT",
+   "vu_le": "2027-01-02T10:50:34.983198+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Stock Up, Stock Down for the Charlotte Hornets in 2027 - Sports Illustrated",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRW5tdzZIdVBTUUxKWHZpdkx2dmJQaWpjNnp6cURzalVmMndfLWQ0aVhqZ3JWZHFHdlkxWHRiMThvOFRDX1prODVJbmFjN2JXR3ZMU1RzWFBWaUlfMzVSVVdqX0pTZThNR2FXcEJsbFBfWk9wdHp0R0RmY3V3SWk0ajRLME9TbEJtT25EYklkVWlITzQ?oc=5",
+   "date": "Fri, 01 Jan 2027 14:30:10 GMT",
+   "vu_le": "2027-01-02T10:50:34.983198+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Bourses : des gains à géométrie variable en 2026 - MoneyVox",
@@ -6407,61 +6456,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5mNExPaGNqM3NIVXZLamQxa01ScE9UU3VPNGduRng3TVJvaDV3R3VRNmRJSEZaVlNJSk1zdnNfRk82b1U?oc=5",
    "date": "Fri, 01 Jan 2027 17:34:18 GMT",
    "vu_le": "2027-01-01T19:10:36.517491+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong tourism hits record 55.49 million visitors in 2026, official says - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWm1VZnRmVkEyREtDMUx0aDBWRHlHSGh0UVhfa3o4dGItQjRnN1NsN1h1WTBiQWp3RTJwUTRtWnI0WVdTSEpXMUJvdy1sVWJwbGRuVEZfbWRUMVRlcXJfVXhQeGd6aW15dDZFSlo3NzJCTzFaM0dFbHA3T3M1Z09KMmxDekxkanhESDFVc0dqTzh5N01Pb3c4OXNvXzVacmhN?oc=5",
-   "date": "Fri, 01 Jan 2027 06:15:00 GMT",
-   "vu_le": "2027-01-01T19:10:36.517491+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian Stock Market 2026: A Year of Volatility, resilience and reality checks – what lies ahead in 2027? - Early Times",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWXVxQUdSd0pxdndETlJoVDRtZWc0RUl1UEgxN0MyT1JRTGZsbGxlNk5GS3p1NG1JZ3NqclJpUWlDeWxPSUhaOUlNdlBhdm5SUlhNeU0xSDZWcER4aU1CY0RhWHp2OGhLT3FoUV9qVmdLek5NYWRLSU8yZDVhcEpKSDVoMnpCMUtGR25GS0JnMlVTRGdpenZSVFliM3Zja3k1?oc=5",
-   "date": "Fri, 01 Jan 2027 18:30:29 GMT",
-   "vu_le": "2027-01-01T19:10:36.517491+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Industrial Stocks To Follow Today - January 1st - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYlZFNEw4VnBIZXV0NDd1Q2RTcVo4MmFTRVBDQ0J6TXFtMVktZ09jcDVIVlV6ZHFBcElkNkpEMkE2RFRYSVlGNjlaNk80dmI2dFVpbVVScGNPa1huVGtHaDZ3ekRXM2ktaDNVdk1tSUZOY0g3emd5S3hnc0stTUdsQmZzZDM5MkZ3OGFpeU9KTVNYOGItd0pOZDFzNWpNNlIwRFFzQWhWaw?oc=5",
-   "date": "Fri, 01 Jan 2027 18:13:44 GMT",
-   "vu_le": "2027-01-01T19:10:36.517491+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Jan 1, 2027 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeWx4aTRCUmU2VmFvWE1LclIybEFVR3FQd3NMSTlYNFlTLTVQNnhvVHdUdmJIUzc0VFBXVWQ1ZTItdzVTX09QTVBaMVhtVEVPY1cydWtxSXlvZWloS2htVEhfWEhPdkZ6ekdkNWlKSmZnOWRoMGhxVFd0WUNkTjhScXRabGdQaTg5Sl9wRkloMzNsQmhkUThuM1VLNTBzZGxGVjFxOElCUWtvYmQ4dHc?oc=5",
-   "date": "Fri, 01 Jan 2027 19:05:40 GMT",
-   "vu_le": "2027-01-01T19:10:36.517491+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic's 20X Sales Valuation Makes Samsung And Hynix Look Like Bargains, Warns Dan Niles - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ0xrNGQzbVRLekFhSUpyZXBQeGFkQy1wSXozdktSMjlMVlNwYXYtZ050bGxpbHVsRGhPbmVUM3RNSEQwaGtncDFZTVZMemtMUG9hV05oMXlYOHVqbFZ4Rzc4WlIzSENOVmlRMkp3QWdDRTlFMmVDWU42eUFIaVJXbDhJZXFCRUhia0hhZVA3Q2NsZS1zSDVtU25lRXJsa0tZQXRCLUdWUHhEVU1mMjIwdXVLWVF2SnZHOXI0c3RCYUcxb3ZDWkNXdA?oc=5",
-   "date": "Fri, 01 Jan 2027 06:08:32 GMT",
-   "vu_le": "2027-01-01T19:00:35.122848+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcS04X0UwX1dSVTRQb1R4UzBHeDg3QWg1RUpNd0RxWXB2UjZoRGlCRWJ2WFZHQlhaUndId2xkTjBlNzRHZ09xNUZ4cVo4MFRhWV9kem90RVJBWUdLZEJzbWIzUHBCUy1yVnVDaldrSGZaejB5djN1ZGlRT0pSTEtjXzJYUG9ZLVFiaUs1YThONmJBeEp5ZU5rYWY1SHNuZC1kelRQTkVSMVA1UUc2bFB1SVI0TEFmWHdpX0E?oc=5",
-   "date": "Fri, 01 Jan 2027 14:37:00 GMT",
-   "vu_le": "2027-01-01T19:00:35.122848+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "South Korean Police Investigate Bithumb Over Alleged Illegal Crypto Lending - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNWZqSUpXa3pBREJ1OE1ZWGN0Vk1sRWM3Q190M1lVT2VoWFBUM3dmZUQ0Tm5TOEZUWkdkV3FkVl9DMFVoYkY4QTZjTVhaYkRST0pGSkh4dnNTNlk5ZHI5RkZxTzdaSlpzY1RUUVo5TklLZUYtVmx3dkJ2XzZQVHMtcDU1UWRJbzktdy1vM3BObk5fYVRyeHdLOWQ4eWF4TmFVeWlDemtmcw?oc=5",
-   "date": "Fri, 01 Jan 2027 18:32:00 GMT",
-   "vu_le": "2027-01-01T19:00:35.122848+00:00"
   }
  ],
- "erreurs": [
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
