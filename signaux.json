@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T12:30:36.205074+00:00",
+ "mis_a_jour": "2027-01-02T12:40:35.136913+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44642.85,
+   "prix": 44591.89,
    "devise": "EUR",
-   "jour_pct": -0.72,
-   "mois_pct": -17.8,
-   "volume": 93.26138051,
+   "jour_pct": -0.83,
+   "mois_pct": -17.9,
+   "volume": 93.57187024,
    "volume_relatif": 0.57,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.25,
+   "sigma": -0.29,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "Stock market outlook: Nifty trapped in a 500-point range as 5 big triggers loom - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZzQwd1JEY3AyTEx5SWNMMU5ia21xamFzRTk3V28xNUduZUpRQ2dhZE5ma05YWkdEM0hmdjlyMXNZYlo0d0hvaHNiNmRia05zZlRLcWJtcXNLZVNaZzFiUnpZQWFsa2tULW80VXNpelVnaExpOF9RSXhnd1k0QnVhaHo5aGdFVVlEVFZiVFNDV1JkdFhqNUE2UkxYZTVQelk3b0lUQ2lEc3Y3OVY0UjRRcjJmV2c2VFdoZjZSSkN1alc5TXc0VWo3WFNsZ2VrOGg5WjFlOGFIZ1lBeHlnVVlsU3lvMjY5X0HSAewBQVVfeXFMUEV5bjF1M3JJUldwakZDa1hIaWxENnR3aFpOaWdDUHdSX2p6SWkzZV9JdkVYRWNHVGJyREZFSUNEcjBMX3UtUndSOVFkSHk1Z2QzdHFBQXZxZHRhVkk3VWNTMDdjeEYxOXdQeHh3NDNwZWNid3ZXY0lfYlR1QlZlcmxMa01TN2ZTNmVDWlV6QzRGd180MVFYUTdPNE05X1VQMEM4UWRNNDdUSy1aUlBZSjN0UWI2ajdxV201Sjg4YlM3czF3TWI5Y1N0TEpUaDZVY1A2WWFSY1E4Vl90c3RQMU1vN0RMU2dkVXhDR2k?oc=5",
+   "date": "Sat, 02 Jan 2027 04:29:46 GMT",
+   "vu_le": "2027-01-02T12:40:35.136913+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Honasa nearly doubles; Lenskart, Meesho, Nykaa gain up to 64%: What’s next for new-age stocks in 2027? Jefferies decodes - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPbUZRVDJtNWI0bVFZdF9EdXo3Z25Oc0h0YXlDend4ZTZBaXBiT18wVEdNZWRvTWc2TmNraEJyVmlHMlQxbVdJX0RpUHQyTGh1SHhIUENkdUYwbkJIeWRNSVlKT1NrdEZjcDNmazFNU3ZQcTR3V2VObXRsZ0Z6M1RVSWh2OUI0RGQ5dmk3ZHY5SE9tZnZjVFNTRFZOWjlqaU9Vd3FXdzZBUEp3bVBaVXF4aVVING9uRFlERFYwLWZpOU1qLXRuaWZfa0s0dWtYZFJiTUNJQUpwQ3hYZ2pnQXRweldyTGtVNzgzR05MTXdMcGFWZGlUMVJEOEEyOFVoZWpabGN1dEVwbDh2Q0lVMmM1Ym5R0gGXAkFVX3lxTFBfSUNPY1FpSFRMbjZTN0txQXh1VVRlaTl1eWxsMFBaYnJDQjRJQ0wwM1lFR0FmVmc3WjI5UUFUMlF5b1F5cUNSTjFoSW1xdUhpVFZyVWE5R0hQZVp0bi01V1lrVlM1SzNJWE50NzY2dnBuaU1ZenJqSnVUVmlUZ1lLcWVXbTRMVThfc1Vield1U0lkNmtkS3Y0MWZvRE9MTUtNTWlqRlZGdm8zMVpnS004SXpreWNiSU5rN20waGcyTzVYSlhoYVVxSGZxbV9JVWd4MlJQNElnRXhVQkhIcVM2ZnhjcW5XaXZ6NGhBOUwwSGNyUGRkU3plcE1YX3FCd0VjZ3BqSTNLWW5STll6YmVRcW9hdlIwNA?oc=5",
+   "date": "Sat, 02 Jan 2027 12:08:01 GMT",
+   "vu_le": "2027-01-02T12:40:35.136913+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Curtiss-Wright (NYSE:CW) Trails Market Despite Steady Defense Demand - Kalkine Media",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNXFIZXV1c0c5djRielZGaHF1SE5ZTV9Yc1hTNFZTNENGMWt6ZDdwckxoTkxHYlZQVm5nUmJOU3M4eUZkNXk4ck10S3E1dEtTanJhcUVaNVZYTnFYa3V2b0NoWmk5SWtnWHV4Skl0YWhfbm5DVEJNU2E4U1pxZXFFb3hGYWxYaGpBTGs4d0FIQ2xZUG5ySExRcnl5WllUWVdhXzJ3OTZkeXRHNEVqNVhLaA?oc=5",
+   "date": "Sat, 02 Jan 2027 12:24:00 GMT",
+   "vu_le": "2027-01-02T12:40:35.136913+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPelZEMW02TzdsZ2E1dy0yWlZCdHI1d0U2WC1wYnF4Y0w3WTNGT3RQdWFfb3lBX1BMU1g0N3BYWDBkX1U5RnBwQzVEZFNlb2JneGVOVkQwVVpZRU4xMWtEcEduQ3MzMEFFNW5TY3FhdExLUzR6VDRVUXUxOFFsclQwOU1qWWpFTXBvUE1CQ0Q3bGl4aE9ZeXd3cEh4VXdra19YLWF2N0sxYWZCQVJBS0Q0eUg3SEJ3Zw?oc=5",
+   "date": "Sat, 02 Jan 2027 09:28:11 GMT",
+   "vu_le": "2027-01-02T12:40:35.136913+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - Forex.com",
@@ -6427,34 +6455,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQRFBRQ3BGbDJ1MnVfOG9ySFJocDR5dTRtaFFtQnlVX0QtNldJN0pORlNJWmFKdjFIeUJ6bUVQMl91bXhCVFQ3dWRGcUNpRU0yeHY3THJrdkxjOEQ3ckp1NUlNUVJ6MVBKMDdkNlJfVEZUdXRlelBleEstbTAzb0kwSGxxaFRIMVkxakF0TkRnQktGLVoyOXlKZUFVUkNrQTdWcU4wSGd6cmFtZGYwVV9pODFxSHFMQnl1VzBHZ21IQW5uSlFhVG9CNmNsajJ5RXI5b2YyMkpDcmkwRllGVW13NnFQeHFKSEZkMVplTTU5SWkyT2NIZ3dyQVZMY05pbWxWV0dDZy1lZmcxQkMydlE?oc=5",
    "date": "Fri, 01 Jan 2027 07:12:34 GMT",
    "vu_le": "2027-01-01T21:10:35.022837+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Believe IRHYTHM HLDGS (IRTC) Could Rally 25.25%: Here's is How to Trade - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR0pROWdFQ1c3emhKUWtCT09YclgtMFpUa0RGcWo5RFg3eU5yV1RxTVFCR0J4bWNtLVVGYmhSVGpNZkJRTHJpQVFQUFR4ZXVTUDZWZlpFT09xR29nLTZpTEtjN0FEM0JFRng3cTVLUmhqLWYzMFhNYklEc0xPS0hEcHVSZGFvUnVxZHVXM0YtcUNjU2VqaFNVQVhjNDVjMXFZazM0?oc=5",
-   "date": "Fri, 01 Jan 2027 13:55:01 GMT",
-   "vu_le": "2027-01-01T21:00:56.151158+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "SPY, QQQ, DIA Fall Amid Tech Decline This Week As Chinese Stocks Hold Up Among Asian Peers - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1AyeUs3aDhJSEdQbWdYa3kzVkZJZzNzMWw0TUtnM0F6WDdoQW0yd21mam5NVWduUTVYbnpnVUEyelZuTEU2anBrNDRHZHBrd2NVYXE0NzVxZzE3NDd4VE92UWdMZHE4bE5aMkx3UFB2QS1hWFdONXBDYjJ3c0hmVlBiUV9RTDZkZG95b3llaEFBcWVhV2UxNFlFMlBkd2p6blY1eHNsY3E4d1dEX0RsTVFlTXk?oc=5",
-   "date": "Fri, 01 Jan 2027 09:22:43 GMT",
-   "vu_le": "2027-01-01T20:50:41.587908+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction: Could Bitcoin Reclaim Its $2 Trillion Valuation in 2027? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeGtpRktCTVNnMTlBYW1JT1BJR2JqWHBodi1iMWgwdndpcG9nT1ZxYjZCNVVkMHJfaHRqcUNWVFRvWVpMVWk0YldkNm1aT1JTUUlpVjEyZFhzMXJSaGlXbGY2dldsR0dwWGFsaHlVSDhObjc1NFUtT05aS1JJcFB4eGZpck1VRGFyUDFrb1BKeWdyTDJ1ZmFucTlITzRZX1BYaEczeEQ3bzhmWkRKQjM1cXlmU0MwXzN2UjZiWGZZcHh0Zw?oc=5",
-   "date": "Fri, 01 Jan 2027 20:41:00 GMT",
-   "vu_le": "2027-01-01T20:50:41.587908+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Forecast 2027: BTC Will Make a Comeback This Year If History Repeats - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzloOTRJcEVlbDRrNHdmSm5FYlZjSnF0ZG5yNXlKMTFTb0RRay15VEpKVVl5SjRfVXc2R2U5eGhYRV9pRlJXWVVnUGVsb1B3dEhCLWx5S2hoaWFmQ3NqekRZbS1ZQ3JIT0dhSHBlREExWnZYcENjTjdlcFlxZHpiUnlReXUtY3UtQ0xqcjlyR3B3MndYUFZSeUV6ZWVPWUla?oc=5",
-   "date": "Fri, 01 Jan 2027 15:32:32 GMT",
-   "vu_le": "2027-01-01T20:50:41.587908+00:00"
   }
  ],
  "erreurs": [],

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44642.85 EUR, jour -0.72 %, soit -0.2 sigmas (1 jour sur 1), mois -17.8 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44591.89 EUR, jour -0.83 %, soit -0.3 sigmas (1 jour sur 1), mois -17.9 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; ce sont des mesures de risque, pas des conseils) :
@@ -293,7 +293,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404541762.375, PER None, volume x0.46 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404541762.375, PER None, volume x0.45 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -328,6 +328,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] Stock market outlook: Nifty trapped in a 500-point range as 5 big triggers loom - The Economic Times
+- [Pays émergents] Honasa nearly doubles; Lenskart, Meesho, Nykaa gain up to 64%: What’s next for new-age stocks in 2027? Jefferies decodes - Livemint
+- [Défense, énergie, matières premières] Curtiss-Wright (NYSE:CW) Trails Market Despite Steady Defense Demand - Kalkine Media
+- [Crypto] Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes - Bloomberg.com
 - [Chine et Asie] Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - Forex.com
 - [Rachats et fusions] NEXTCHEM (MAIRE) COMPLETES THE ACQUISITION OF CHART INDUSTRIES' LNG... - Quantisnow
 - [Rachats et fusions] SpaceX gets a no-bid Pentagon deal worth up to $2.84 billion - The Next Web
@@ -449,9 +453,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Budget 2027 : les principales mesures qui vont transformer l’immobilier - Le Revenu
 - [Chine et Asie] HKSAR urged to build on 30th anniversary milestone - chinadailyhk
 - [Défense, énergie, matières premières] Herc Holdings: A Busy Fleet Isn't Enough (HRI) - Seeking Alpha
-- [Résultats d'entreprises] BeOne Medicines Trades at 57.1 Times Earnings as Revenue Grows 33.8% - JournalArta
-- [Crypto] Why Is Bitcoin Dropping? US-Israeli Strikes Hit Iran - Bitcoin Foundation
-- [Crypto] SOL price on Jan 2, 2027 at 2am EST Crypto Prediction Market - Robinhood
-- [Défense, énergie, matières premières] These 2 Warehouse Dividend Stocks Could Pay Retirees Over $38,000 a Year Tax-Free Inside a Roth IRA - 24/7 Wall St.
-- [Crypto] Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com
-- 
+- [Résultats d'entreprises] BeOne Medici
