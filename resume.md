@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44324.32 EUR, jour -1.43 %, soit -0.5 sigmas (1 jour sur 2), mois -18.39 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44319.38 EUR, jour -1.44 %, soit -0.5 sigmas (1 jour sur 2), mois -18.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -331,6 +331,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] La course à l'IA de 2027 : 4 000 milliards de dollars prévus malgré les inquiétudes concernant la rentabilité - Vietnam.vn
+- [Marchés mondiaux] Cybersecurity Stocks' 2026 Rally Faces a Valuation Test as Smaller Rivals Draw Value Seekers - BigGo Finance
+- [Intelligence artificielle] 5 AI Chip Stocks Are Down 55%+ From Their Highs. Which Is the Best Buy Now? - TIKR.com
+- [Crypto] XRP price at Jan 2, 2027 at 11am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Hote Tech: HK$1.866bn-2.347bn Float; China Data Center Energy Mgmt Solutions Provider - Longbridge
 - [Bourse de Paris et Europe] Les marchés mondiaux progressent en 2026, avec des écarts régionaux - www.prudencia.media
 - [Introductions en bourse] NSE roars back in 2026 with record IPO wave as investors eye 2027 election test - HapaKenya -
@@ -447,7 +451,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] PitchBook: US Startups Raised $618.5B in 2026, 80% to AI - AI Weekly
 - [Anthropic (FR)] 4 prédictions 2027 (fausses) qui rapporteront de l’argent. - Graphseo Bourse
 - [Banques centrales et taux] La Fed, le pétrole et la Chine plombent l'ambiance pour le Nouvel An - Bourse Direct
-- [Petites valeurs en croissance] Carvana (CVNA) Is Getting Attention Again, So What Are Investors Missing? - Simply Wall St
-- [Petites valeurs en croissance] CVS Health (CVS) Is Getting Attention, What Are Investors Weighing? - Simply Wall St
-- [Petites valeurs en croissance] Is FMC (FMC) A Bargain Following Its Dividend Freeze? - Simply Wall St
-- [Anthropic (FR)] Anthropic affirme avoir transmis « par inadvertance » deux ans de données utilisateur à une société tierce et s'excuse pour le partage des titres de conversations des 
+- [Petites valeurs en croissance] Carvana (CVNA) Is Getting At

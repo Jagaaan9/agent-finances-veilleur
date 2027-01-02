@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T15:00:59.413383+00:00",
+ "mis_a_jour": "2027-01-02T15:10:35.128783+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44324.32,
+   "prix": 44319.38,
    "devise": "EUR",
-   "jour_pct": -1.43,
-   "mois_pct": -18.39,
-   "volume": 119.21276109,
+   "jour_pct": -1.44,
+   "mois_pct": -18.4,
+   "volume": 119.4687262,
    "volume_relatif": 0.73,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.49,
+   "sigma": -0.5,
    "rarete_1_jour_sur": 2
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "La course à l'IA de 2027 : 4 000 milliards de dollars prévus malgré les inquiétudes concernant la rentabilité - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTmlZQjJma3c3R2g5cEhuRmpvcFlLYnd0eFJZa2hLNFIzNGRsV29QbGg5aXZJSzFnNENvSHlxUnJKVHlhTU9zRWNjS1RzQ3E2MDdUdDZmNm5UZ1F2MkRVN25UU1NZbHBJeGVLSnBSR1hUa0UwckxPR3JjM1d1ODNFbF9sSU1WZUdXZEYtV3VySm0?oc=5",
+   "date": "Sat, 02 Jan 2027 15:03:31 GMT",
+   "vu_le": "2027-01-02T15:10:35.128783+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Cybersecurity Stocks' 2026 Rally Faces a Valuation Test as Smaller Rivals Draw Value Seekers - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9seG5xVUduYzJpZWkzdFBXSG9sNFlVbjdvZjZQc1MzLTkyYllZclNIMVVZVTUwYWVRa21RQVJmVU1WTmJaeVVtQy12UGVZa1F2Z2M3ZGFsNHVabWFtN2VwREJEYnhVRG5EZDV3MTJIN1RQa2E2eHc?oc=5",
+   "date": "Sat, 02 Jan 2027 11:35:00 GMT",
+   "vu_le": "2027-01-02T15:10:35.128783+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "5 AI Chip Stocks Are Down 55%+ From Their Highs. Which Is the Best Buy Now? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNlItTnItMHAzZkVPR1BMdlgxNkMyUzhfN1NobzlmSF9ONVVqTnBWMV9VUFE0RXRyekRZbVJyOEkxZVZ5MlI3LXh3MWtLUEt4cVVfNVFxRGRvbmVrMU1sNzRIbl9pTkdnYldlRUdsd2lhX0s1ZUUzTV9WOTNMaVFESVJWWUtXQTZ1UTl1NkVPUDY2TDN1TGxDX1prR2RTVWJyWEczZWo0UDJoSjRvU1RHOXZUdkVBZkRyZHd0S3hnOEtOTnhNbUdaS2hHYWw3aTBnaDNfeA?oc=5",
+   "date": "Sat, 02 Jan 2027 14:51:50 GMT",
+   "vu_le": "2027-01-02T15:10:35.128783+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Jan 2, 2027 at 11am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeVIyQjNfYmhIWERmV2tIblBpelVVRUgxNmV3Y1lHZ3R0UjBkekdNd01QS2hrMmpnbHRIWmdlSURwcnF4bVR6dG8yall1c2dWNnVqMjE3X1pGS2JwTWpVLXloN3JBZEZWYWYyYk9RQi15MTF1RDB6bUFTNGNyUzh2MHVRWHdhNVh0b3pSX2FTN25vQ2ZSUFBNMXlXb1FCd1YtWkxaSGZMMFM3SG9wN0E?oc=5",
+   "date": "Sat, 02 Jan 2027 15:06:59 GMT",
+   "vu_le": "2027-01-02T15:10:35.128783+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Hote Tech: HK$1.866bn-2.347bn Float; China Data Center Energy Mgmt Solutions Provider - Longbridge",
@@ -6428,42 +6456,9 @@
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTUpkYXdqaXNHY1NiRGlmMkFuR1ZydFRVZHUxSjF5MWJQZVZpX0Mwc3ljNmNRVTR2WGtUb052eXdjS05PcU5PMll4ZmJRd1c2aVdTejRfNk1IcGhXQmRnaXI1eEFNbWNXWHIyMnNkVnlpME5PSDd0OGVUbkszaDFXdlNyV09MNXlsaE1CRTl3T3M2clgtaGlRNTNHQkF5Nzk5MEstYVhXOXB3ZmsxbV94ZFpn?oc=5",
    "date": "Fri, 01 Jan 2027 23:52:00 GMT",
    "vu_le": "2027-01-02T00:00:35.157160+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "USDT Dominance Flashes a Signal Not Seen Since the FTX Collapse - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52a1hjWUF5T1paYTcyVHc2Wm9UM1A5bGZuazhWZGFybkhUSHFFdFJ1T1JQYlVpOUpncndwTGRlY2VFS2ZiZTJtLUQtVWxNTW1CQjRzVk5JTFhkSGVmSGV6dnJCbDlhdWlaenRUS2wwdw?oc=5",
-   "date": "Fri, 01 Jan 2027 23:36:23 GMT",
-   "vu_le": "2027-01-02T00:00:35.157160+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Deborah McDermott - Founding CEO, Standard Media Group - yespress.io",
-   "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0NEpfNm5jZUk4Q2xBV0NHY19UM19SUkJadlRqNUNhYW1aLTdtWl83RmJQSG1ENmtMUnpaVmtfZmhVSG10MldSay0wOEg1UQ?oc=5",
-   "date": "Fri, 01 Jan 2027 23:45:19 GMT",
-   "vu_le": "2027-01-01T23:50:35.272102+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Quantum Computing (QUBT) Stock Dropped, So What Is Driving Attention Now? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSzNjejhoXzlOUEdkVmZBMXJVck5xOXZIZDBJZ1dSa3N2b3k3RnRqdEtUTS1Hd0pkX1VfSDVpMEZaTVlyTF92M0UxRXAyNDNoYW1oLTJobWRfNlk2VHk3ZkVWTzVEX3hERE5DUld2ODJaSk1tYThCYno4UDZHZXhwVEV3cVExV2V4Y2kwck9kdkwxcUNWVlZBNGIyY2FjX25YT214OWlmNkwxdnhaVTlEaUd5OGFPckQ4d2t6bzFTb05EU0VlNWlLaFZ5ekvSAdIBQVVfeXFMT1J2dll3bG1ZaWQyZzhyNUtnVU9fam00WXdqa21vVEFzbGJZVkNyVTZuVlBmbXNXOEcyM092TXYtbTV1czRZZjJlSzVzLWktbzBtRGtVWHVvNVhBVzR4U1o4ay1VVGZobnkxT25mUmNVSWp4bmhJQ1Zqb2hTcTNmV2RpMDZBTzltbDJ4T3JSQl82YWpOa3M2U1RJQzJ5dFZYUEJyOVNJZEpUZE9Za3d5dFg1bEFjczlCVlFvNXE3X2k2bFhZUUF3OHpvNTVIRFdJcmtR?oc=5",
-   "date": "Fri, 01 Jan 2027 23:11:55 GMT",
-   "vu_le": "2027-01-01T23:50:35.272102+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
-   "date": "Fri, 01 Jan 2027 18:27:01 GMT",
-   "vu_le": "2027-01-01T23:40:35.469344+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
