@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T07:50:34.918126+00:00",
+ "mis_a_jour": "2027-01-02T08:00:35.236751+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44401.18,
+   "prix": 44358.47,
    "devise": "EUR",
-   "jour_pct": -1.26,
-   "mois_pct": -18.25,
-   "volume": 60.90591965,
+   "jour_pct": -1.35,
+   "mois_pct": -18.33,
+   "volume": 61.21506013,
    "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.42,
+   "sigma": -0.45,
    "rarete_1_jour_sur": 2
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795674.8662,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341622.41604996,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "BeOne Medicines Trades at 57.1 Times Earnings as Revenue Grows 33.8% - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMThvQlZwMVFueWNjMURUYmFPRTlqSjZIOTUxTHczT2lwLVVveW9fUkJsWjNEUDlLT2Myb0twZjdla3VTekIxc3VBRVJPYUwwZWZlTE1VOE9PS1FydDc1bUd4ZldlU3BFUHdGNFdVaHZRRk1EMVp0NlpqYjFQOV9hODJGRWpkR3ROeDlyUkk0WTIzdm5kS25BNmIySnQ4LTdOTWV2dXAtUG5zQQ?oc=5",
+   "date": "Sat, 02 Jan 2027 07:16:14 GMT",
+   "vu_le": "2027-01-02T08:00:35.236751+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Why Is Bitcoin Dropping? US-Israeli Strikes Hit Iran - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLWlwOVZkSWMzUlNTWDBaa3R4SGlXYW1yQy1EQk1sRER5OEdVTWNya2h6OVMzLVdIMWdzRjZoV2RoQVpsVDhBR3hMSU9lTEU3UHFpdXpIbVlKSjlEMTdFUUJjWWlLR09ZZDRrSTVqUGxVbDBSdTNVZEYyS2pGTWZ4V3dvVllMSl9iM1FGOUZPSGh1elBlNWZ5b1QzalFhUGd3RXBLMjg0SzZTY1ZQ?oc=5",
+   "date": "Sat, 02 Jan 2027 07:45:17 GMT",
+   "vu_le": "2027-01-02T08:00:35.236751+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Jan 2, 2027 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR2tlNjdQeng4RkcwX2pNWUIzb05TLTdhbTBsazVHVzZmOUJGbzNybXl6a2ZqMlFSV3RaVG5LZlU3QXlOOWNZMkZ6U2FtWUh2TWxuNDU0RGs2Vm9TMFFkRUVNUFF1dzRMVmllblo0M2NOU2xTYW56ZlFRNkFwMlFGZkhhai05d0JZRjhUaTN2WFpWZTFsT1NOOUhnTjIxSE9xTk0yREQ2ZnVCTUVk?oc=5",
+   "date": "Sat, 02 Jan 2027 06:05:17 GMT",
+   "vu_le": "2027-01-02T08:00:35.236751+00:00"
+  },
   {
    "sujet": "Défense, énergie, matières premières",
    "titre": "These 2 Warehouse Dividend Stocks Could Pay Retirees Over $38,000 a Year Tax-Free Inside a Roth IRA - 24/7 Wall St.",
@@ -6436,27 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdmwxYlVoZHJDMHl4bnRCYTQ3RzUwbW5weDBFWFRZQnhLZ1lHX1hnSXdWY3ZvQ3RCbV95cDhfc2ZZelRLN3dlcUM4OE9XQ3R3ZGliazlVTVBUemltUjltanB2MHZtZ0tvdUtmdVpnVWotYTJqT3FrMTZKV2FNNzB0U3V0RlhEZ0xZYVVaVjg2RmZfUTZ3SmRLZmx5R2lMakxVT2x5azltTURMblBh0gG6AUFVX3lxTE8xNE94dTZsNkdlMFE4c0hSUFl2SnRXRDdRTlFjbXBsckwteVdmSEJqS3h2b3B3UmNiNWxPbFEyZGFxZjkwTHdaRUNHR21LSTVnekVFSUZVNUdtbXNLcUdIQlNiN3pzdXRTR2ZESTRXX1hUOHMwSkt6b0VxTzJfTk1fcTlHR3dHek9ZYmQ3QWVwNFQ1QTM4elRPbnZ3aHhzWkdpcEw5bnRIMXNGdVk5LUlGVmVxcURYUTFXQQ?oc=5",
    "date": "Fri, 01 Jan 2027 14:01:04 GMT",
    "vu_le": "2027-01-01T17:00:35.216536+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Sagar Defence Engineering Ltd. Share Price Live Today - CNBC TV18",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHFaNXF2UVZGRzRyYllNVjhVOE5kT1FybTAtSDZEUl94N1ZDQnNxbUhta0J1bzQwUHZqSjctODFxSGhmbWJXVkhXSGdxVTZQZEJBaWdxOFdGZllwNGJHQkk0amlETWNhSy05UEEtbWdadHI5dURudFZMWDI0cTh0cUhYVkFSVk8waFRlMC1xazVpZw?oc=5",
-   "date": "Fri, 01 Jan 2027 10:29:00 GMT",
-   "vu_le": "2027-01-01T17:00:35.216536+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Howard C. Yang - Chairman, CEO and Chief Scientist, Montage Technology - yespress.io",
-   "lien": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE91aUoyOUhLeGVIUWxNcUhNdVVvcEd5emdUVkVHRGRfNWRMUXNoZjRPRmZ2OEVXN1kyNDZWdkN0VU8tdmM4QUE?oc=5",
-   "date": "Thu, 31 Dec 2026 17:56:03 GMT",
-   "vu_le": "2027-01-01T16:50:35.360400+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcmZzS2dHTllhOUpIUWhzM1d3U2JKeVhkb0NUbUhsZUtDU2VSdkRkdFVGWDRReXoyMlUycjkwZ09Ub0VpN3Zybm1ZOW1oZzQzSmVRdGhIOF9qS09ta202RFNFdG5HSnR5dkhON3BDR3p5RS1JUGhtZDEwOU9lMkRLYkdiWkU1THR4THZPQi0tOHNFQ1RmVUdHN2lFYzNSMUZZZ2FDT1loczFfTjZheng0WFhnTDJZbGtwTk5RNkxzRVd4LTBRcDVlYVJ0djNsNm8tV21KT2JDZzVneWFDcnc?oc=5",
-   "date": "Fri, 01 Jan 2027 16:37:49 GMT",
-   "vu_le": "2027-01-01T16:50:35.360400+00:00"
   }
  ],
  "erreurs": [],
