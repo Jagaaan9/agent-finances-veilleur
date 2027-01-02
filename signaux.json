@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T14:10:35.305950+00:00",
+ "mis_a_jour": "2027-01-02T14:20:54.850973+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44377.81,
+   "prix": 44305.23,
    "devise": "EUR",
-   "jour_pct": -1.31,
-   "mois_pct": -18.29,
-   "volume": 111.37333715,
-   "volume_relatif": 0.68,
+   "jour_pct": -1.47,
+   "mois_pct": -18.43,
+   "volume": 113.69309138,
+   "volume_relatif": 0.69,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.45,
+   "sigma": -0.51,
    "rarete_1_jour_sur": 2
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "News by CNBC TV18 on TradingView, 2027-01-02 — cnbctv:4ca3a2fe3094b:0 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qam9sSTZjSDJzdUZxYW1qZzRQdDdzRkd4S2RQalF2S0tRZEZYaVktdUU1UGVPd0hOMDRJaWRDV3dGMVFadnNpRUhoTmRPRzlHUzE3Nm55b2ZCamt4emVha0ZKaUl2QXc?oc=5",
+   "date": "Sat, 02 Jan 2027 11:02:19 GMT",
+   "vu_le": "2027-01-02T14:20:54.850973+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Arthur Hayes Sells Crypto Portfolio, Moves to U.S. Treasuries - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGE2aFYySDVSSV9vcTJxMzFKZ2paTmdhVXBKbUlsbEw1eEFnQTdsY25QeGliTENweG5xUXVNV2pCcjQ3bGo3T0NZY1VqWGlyMnE5SnZYWDhTU3plY3ItZjZHQzVSUGhUQnkxbVJtOEs3dHFlUTUxX3Z2WDMwa3R5ZVRGY1A1QUo2ZWlSTHAxZkQxQ1JwTkwyc080LWlOcWJzZTJxSE52N1FzVFFyRElZaGtwaEprTkhY?oc=5",
+   "date": "Sat, 02 Jan 2027 13:07:13 GMT",
+   "vu_le": "2027-01-02T14:20:54.850973+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "2 lawsuits in 1 week: Anthropic sued over Claude data sent to third party for 2.5 yrs - India Today",
@@ -6442,23 +6456,12 @@
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRjJyZ1o5X1VxNGRQWWpOMUlGeEtiWUxuaFpWaWE1WFBGWjBVWFNicnBvMnlBd1o5X0NvNjB3RHhxbjVlM1hCWkRaWFllTlRUbHZ2dzhfUGJfVzNqZ1Zka3RwLUxnVHlGMVVvemRsUmoyM0lPdk9ELU1sUWt2WTBMaUdoY294VG85LWRiTmlZeDc?oc=5",
    "date": "Fri, 01 Jan 2027 13:10:00 GMT",
    "vu_le": "2027-01-01T23:20:34.413589+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin starts 2027 below $50,000 with US data and a Fed meeting ahead - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSHhwU1dNVGNNV1F2ZURnNUFNemF4cTJPaV9mX2NRY09xMTlscWN6Rl96ZmRsdXdZbEtRdTJHVHRRTm43ci1VWmNHNnowT18tb1NGbHdrSUJyUHpxOXBPOU9PYkJRamVqaDBrU1ZucHdYQ3o4QnVfY3c0b0swQ0tGNzVmYlM2b2xlWWxTVHVEMWhlTDhGeUN2UXFn?oc=5",
-   "date": "Fri, 01 Jan 2027 23:02:11 GMT",
-   "vu_le": "2027-01-01T23:20:34.413589+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Dow, S&P 500, Nasdaq Futures Climb After Sharp Selloff On Rising Treasury Yields: MSTR, MARA, COIN, WMT Stocks In Focus - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWEZTeEFRSVRpeUEwNFVBV0dPM3Vsc1k0VmJ1VFhkSjNsckNsR2tPYlFjdXNCX05FMXVhOUFhOXBKdENmZ0lrbUZLbkhsRDFudWR4ZEpnZGZXUGYyUzhrVzNMR3JVNGZqNEF0RHE2NkpwSzlscmJKVGtZNmc0Y1ZJcVFfM3IxUDlmcHplNno4U3pwZG5Fd21tT1VwZHpLT3Azc2tsR0dTemppV2pfdVh3eG1HQzJDRzhsdlp3NmZNdU9CTWJ0OUhjcHpsU0ZGNThRSTNwaTQ3alkzbk5IYWRvSmk5Q1BUT1NmLUNIeTdpWmlmcEpiR0tCRnl0VlJsX0NXY3Vwa0V4Y1Vxb3kzUUE?oc=5",
-   "date": "Fri, 01 Jan 2027 15:30:04 GMT",
-   "vu_le": "2027-01-01T23:00:37.029493+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests",
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
