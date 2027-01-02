@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44850.62 EUR, jour -0.26 %, soit -0.1 sigmas (1 jour sur 1), mois -17.42 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44922.9 EUR, jour -0.1 %, soit -0.0 sigmas (1 jour sur 1), mois -17.29 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -441,4 +441,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] A $10,000 investment split among RTX, Northrop ... - Pluang
 - [Défense, énergie, matières premières] Can RTX's $53M Expansion Scale Its Advanced Radar Production? - The Globe and Mail
 - [Défense, énergie, matières premières] 5 Stocks That Could Get a Head Start on the 2027 Market Rally - inkl
-- [Crypto] Bitcoin starts 2027 below $50,000 with US data and a Fed meeting ah
+- [Crypto] Bitcoin starts 2027 below $50,000 with US data and a Fed meeting ahea

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T03:30:51.669027+00:00",
+ "mis_a_jour": "2027-01-02T03:40:54.078465+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44850.62,
+   "prix": 44922.9,
    "devise": "EUR",
-   "jour_pct": -0.26,
-   "mois_pct": -17.42,
-   "volume": 35.8897561,
+   "jour_pct": -0.1,
+   "mois_pct": -17.29,
+   "volume": 35.98336942,
    "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.09,
+   "sigma": -0.03,
    "rarete_1_jour_sur": 1
   },
   {
@@ -6459,7 +6459,10 @@
    "vu_le": "2027-01-01T14:40:56.342669+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests",
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
