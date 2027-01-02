@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T12:40:35.136913+00:00",
+ "mis_a_jour": "2027-01-02T12:50:35.059527+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44591.89,
+   "prix": 44607.04,
    "devise": "EUR",
-   "jour_pct": -0.83,
-   "mois_pct": -17.9,
-   "volume": 93.57187024,
+   "jour_pct": -0.8,
+   "mois_pct": -17.87,
+   "volume": 93.63302519,
    "volume_relatif": 0.57,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.29,
+   "sigma": -0.28,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795674.8662,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341622.41604996,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic's ethics in question, Virginia in emergency, Claifornia under El Niño's wrath. - Buttondown",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTjY1MTZwamdOYWMtZ2s1cldwdGNiTUtvNjl1RVMxZXpxbVVMa082TkNtcWNYNVZLYkpKSjA2OFRqX1ZUYVNMcVpkOW1oc0lRQXZwRW16OVBCMDRhV2s1YXlVMHlqd1p2aTVOeGJEQV9QLWpnd1doMWRLNlc4dUg0d2xQY2ZnZVJfSUE?oc=5",
+   "date": "Sat, 02 Jan 2027 06:27:34 GMT",
+   "vu_le": "2027-01-02T12:50:35.059527+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "This is a ‘come to Jesus moment’: Ford CEO says American carmakers are battling a perfect storm - Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbEp0V2hhNE10MkU5R2hQc0JaRHJTUWtUNHl0eDJ6Z0dReUdoUzB0YXlidURSVk5GQjhmWk82REVfM3RkZERHd0o5NDZuUGdZZllRTU5zU0RWNWFWOG1vek5nb3hieHM5aWdtck5PenBvRWJCTWZERVZ0bDktT0RfUkpuNVhBYllCQTZBRWtxelZvc2UtNWpsdlZuOExoMllJSGE5ZVJfeV9uWEhaRXFXdGRJZFJfenc?oc=5",
+   "date": "Sat, 02 Jan 2027 12:30:00 GMT",
+   "vu_le": "2027-01-02T12:50:35.059527+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Nifty prediction for Monday: Experts see bearish trend continuing, flag downside risk to 24,300 - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZlg3UmpjWGJyWVdUaG53WTlZU3FqTDBBRUdZT0t4VWdBcmhSOFlGck1odDdpbGRULXQ1RjBQREEzcG1qQ3AwVkNoQ1lJeHNMVUlWdnlWdWZkWVVGc0tLQmRFQkRCT1o5TE5reFFiZ2ROTDBmTVpTYTBKNGE5aVNFUnV5alFzVy16MWRqY3Buc1NZUXkzU0Uwc012dC1jWm45SmxnS3czOF9jUGdBM29JZFRnNUZpQU5VdDk3ZEdFemIta0cwMFozdnpUUWs1eDRTV0I4SXhpMXVnaXE5cTFLSVhKNXZtREN1NmtqQWNjV2FQVFpv0gH6AUFVX3lxTE1fRHVwdUpJUDZ6dFBfa05oZXpxd2h5b1NaNzhqelpObWN0NEZsUGlrRXB2LTBrcDhRWVB6T01KYmNCV1ZKUWNrdFN6Q0JtN08waWNNb2VLV04xNkptNkR6ZHhYUlFtYUFNSnpNV092QU8tR2V0c3ZOQW10OXJGVjFtMWE4U2VFS0ZlUjJyWVZvdVBfZHlNNHlqR0QtdGN3aTVGc1JjeEZFLVVQUm42Z0NSVEdkdlVUV09NMGFqcV9RUGFQaFRETTd1bWlZMTdRN2ZiWi1wWFhrLXNXdkJZalEyOGh2Mkotc0ZfZmRLcHZfSGppVUNYcDlHR1E?oc=5",
+   "date": "Sat, 02 Jan 2027 12:06:00 GMT",
+   "vu_le": "2027-01-02T12:50:35.059527+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "Stock market outlook: Nifty trapped in a 500-point range as 5 big triggers loom - The Economic Times",
@@ -6433,27 +6454,6 @@
    "titre": "Anthropic to audit data practices, vendor ties after privacy incidents - BNN Bloomberg",
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaTBuQ3BkZzVMNkZocTgxYnZCWWZsSDFDQ3JqVDdycHU2SnBxMlBPT2Jsa3p1ek01RGlvZjFsTUpyemRHcXdUdVVRbk9Ebktrc0h2NEtOME5hZDRucWktUHdlWFJkUW9BblhGU01UcUFWQ2RfZUI3WENvOUxqQ3JjNnI4eVNhanNoeVc4NXlQX1dINTI0NVpXUU5KTU9HUkdiWVNTVUlvR3hLUGNvaE5fVVhJWTlQb1EyVmRDckpfQV9YZ3BwYUlPMzBEMA?oc=5",
    "date": "Fri, 01 Jan 2027 14:58:39 GMT",
-   "vu_le": "2027-01-01T21:10:35.022837+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Une année 2026 mitigée pour le CAC 40, des risques pour 2027 - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPX0ptaXRGOUlybF9RWWhJajB0Sk9iWVRtX2ZQYjJHNUp4cTZQX05nSTVxRC11UGV4aUhrc0U3S3E4N3JaZXpRcVN5S21xQ3lFbjNmOE5VQ1NrSDVMN2VqY21XeHcwa3g4MDNobGdsSWJzQ0xHMjV1NWpqRDZOSXo3QnZhV0hPZXF6LXZDbWRVTnpXSjh5cnVIMG9FdGJNNlJTLWZLdm1rY3hVSmsyZGVZdVpIMEJGYlM4QmdvYmhmNzgxQzlva2lKQzlWM0ctZ3VpOUI5Y09ieFdBRnF2a2M0RkpKbnpNRGJUeHFMdlp4RURVSmRMR0lfdGNrZUJPOUFNMlhqUEVuMWN3el9OYXBmT19oTzYwb2ItcENGR3c3WENkUDVmaWc?oc=5",
-   "date": "Fri, 01 Jan 2027 11:41:00 GMT",
-   "vu_le": "2027-01-01T21:10:35.022837+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le Fed examine les risques économiques liés à l'IA - Brief IA",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS3FwY2liZmN2S2FPQnY5Ym9RUmk4aW9ZeXBINURIVkZFdXloSHlZb01zN01PQTd6MzZUNk5mcmpYU2pXYXU4dG15Nm9PbVM1cEdBVUF1dmVVUmhNV3VpUmxFT2NDM0NUUEFlbXlZcDViVTJidFZteFl1amlFYnJjZzFSazFRWkRP?oc=5",
-   "date": "Fri, 01 Jan 2027 01:04:59 GMT",
-   "vu_le": "2027-01-01T21:10:35.022837+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Cathie Wood’s ARK Invest Adds Kratos Defense, AeroVironment Stocks As Pentagon Bets On Drones To Drive Future Warfare - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQRFBRQ3BGbDJ1MnVfOG9ySFJocDR5dTRtaFFtQnlVX0QtNldJN0pORlNJWmFKdjFIeUJ6bUVQMl91bXhCVFQ3dWRGcUNpRU0yeHY3THJrdkxjOEQ3ckp1NUlNUVJ6MVBKMDdkNlJfVEZUdXRlelBleEstbTAzb0kwSGxxaFRIMVkxakF0TkRnQktGLVoyOXlKZUFVUkNrQTdWcU4wSGd6cmFtZGYwVV9pODFxSHFMQnl1VzBHZ21IQW5uSlFhVG9CNmNsajJ5RXI5b2YyMkpDcmkwRllGVW13NnFQeHFKSEZkMVplTTU5SWkyT2NIZ3dyQVZMY05pbWxWV0dDZy1lZmcxQkMydlE?oc=5",
-   "date": "Fri, 01 Jan 2027 07:12:34 GMT",
    "vu_le": "2027-01-01T21:10:35.022837+00:00"
   }
  ],
