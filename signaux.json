@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T08:40:36.180868+00:00",
+ "mis_a_jour": "2027-01-02T08:50:35.281682+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44466.26,
+   "prix": 44429.63,
    "devise": "EUR",
-   "jour_pct": -1.11,
-   "mois_pct": -18.13,
-   "volume": 63.69187419,
+   "jour_pct": -1.19,
+   "mois_pct": -18.2,
+   "volume": 63.975714,
    "volume_relatif": 0.39,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.38,
+   "sigma": -0.41,
    "rarete_1_jour_sur": 2
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795674.8662,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -634,7 +634,7 @@
     "prix": 21.58,
     "devise": "USD",
     "jour_pct": -3.14,
-    "mois_pct": 6.94,
+    "mois_pct": 2.62,
     "volume": 1933342,
     "volume_relatif": 39.3,
     "capitalisation": 2048234763.6878,
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "LYTE After The GoPro Absurdity: 2 Reasons To Follow It And 1 Fear (LYTE) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdzlwMkYxN3piOVRSS3Exa255T2tXak9uek1qVzF1NXp6MWp5LTVsbjdEWk5nSEFOaldkNVJvRlB1QnQ3QXY2RHlwV1FfNjFVMElfbUQ2cW1hRkl2Q1FDbDIxbmR5MXhOU2tHMUFlUmU2bkJ2a1AwalY3SHZEcnRLNEd1MFdYZk1yNWtkQUJQTjdhNjFQVDNyR1RXQzFtR185dGVvbW1rQ0R5cXRfd1E2czRMM25xU0RiOHFJYXZMcUZ0M21YLUs2a0pn?oc=5",
+   "date": "Sat, 02 Jan 2027 07:12:02 GMT",
+   "vu_le": "2027-01-02T08:50:35.281682+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US China AI Chip Law: 18-Month Lock Takes Effect Unsigned - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkJ6R1BPcnAyXzlKUTZqdmpiSmlDaXdTQVZpQjZCaElUdk5RbzRTLUZDZzlYSW5IOE1rNzNETy1tSktaNVpRbmNFQWw4cjcxM05DbDdXdnMwbVFoMnQ4dXNid3Y4bTJ2TGEyZjJTaVRnQ0J2MUhxYVI3VVlEVHhlNS1heENFVkJUQm1QYlg0TkhiQnVMUUE?oc=5",
+   "date": "Sat, 02 Jan 2027 08:45:59 GMT",
+   "vu_le": "2027-01-02T08:50:35.281682+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US restricts China's access to AI chips following Nvidia scandal - صحيفة مال",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVW8yVU9oOTM3akx0Ym82M0tUUThESXQyMHlnLU56MFdVZFV0Uk9melo0ZldEdXRKb0RURlAyZlpUcjVLLWtDSElJWVRUUTFZQWVNSzJHWERFUF9YN3JSREtqSTVHMm1WS0M1Zl8yODFUUHVGRUtKZ25TRmk2RjFMY2dzcXByNnJPeklDbnlNcFBLUlo3?oc=5",
+   "date": "Sat, 02 Jan 2027 08:00:21 GMT",
+   "vu_le": "2027-01-02T08:50:35.281682+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump Allows US Chip Export Curbs on China to Become Law: 18 outlets compared - NewsCord",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSVJ1QU03SFNQampLSFZWbXlqdDhIdjRuRFBnWEZYUElmWXhvVDZERjdsUzFzMTFYNUZ1cDU4aXRMREtjQ3ZjcnZob2w1dDJienB5ZDlXcUlGRnI2Q21DU0JrdmVxR1VrLVc2YVlJaXE3WVY4cXJwZ19HdFZYWFdHdkZYOE5YaV9xUnVkTkYzNy1KUXh2MGMteGFtclFpeDVhYk1yaTFkY0xZMUlnYkRtdFMwS3lmWFRaUmJLVDRRbEtTWkJLWHh3RXRn?oc=5",
+   "date": "Sat, 02 Jan 2027 08:40:08 GMT",
+   "vu_le": "2027-01-02T08:50:35.281682+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "India IPO boom in 2026: Jio, NSE drive record fundraising- Will 2027 be bigger? - ET Now",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUFpqRjkxRlVrYk5fQmR6STlkbU04Tll3OXpHcy1wSndhczhCRF9jMzdpa3Ayd0lweEJNTk1PNU9za2Y0ZEhseExPMUxvblJwVldNb1NEWXczbktOWFNicTVRTmdVcGFTaFFxcmtEMVlXMTJIV3BHcUR0aVh2eFRtYk9GRGVWVUxKbGhLd0JkeE1zLVhrTFZYcjctYW1QcmdwMFZGTFcxTlQ0OTA4TGVOSUd1VUdZbTNRSGtIaDh3d3VUZlc3TkpVdkxsbmJZSC16NFI3c0pCbGYxWEoybzctc9IB5gFBVV95cUxNYzNhdW1CTHF0cDNhUlk2cjJCNXQ5XzlVTWR3Y1l1ZmxJNHNBQUUzVWhJYkdmaTM2aFFma1huOW5JdFBQQTlFeFNORXBRRmdPVUNaYldubVRUVkpOOXlqaWpqempVMkxUMG1RNkpnY3Bvb0xjRm03LV94NnBkajgwYnZwNFdrRGYzOF8wNk5OUUl6V0RYbXVkMmtZazRiVTVuSThZb3M2NUJuMjlLZGFMUmJUdXlqYjZLbTFqaUk5aWluLUw1b3FRc21WOXZCdktqMGxPQU9sdHJOUWFvX19HaFBNQWs2Zw?oc=5",
+   "date": "Sat, 02 Jan 2027 02:30:00 GMT",
+   "vu_le": "2027-01-02T08:50:35.281682+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "BSE Retains Global IPO Crown With 276 Issues, Rs 2.17 Lakh Crore - Bharat Fast",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRHd4UHdxNWR1YW1NdnBPdXZLZS03anhiVGZvMXliWFJoejJQZkFiYUtoZVhySFhBQThRcEVpVm0zUTE2TTF5dGVvTW1wa1hiZHVnWFFVUTJtZzVjTG1FQTNjeWR4OG5RQXBOTVd0OTF1elc0X3NQM1c5RHNmUklsZw?oc=5",
+   "date": "Sat, 02 Jan 2027 04:45:27 GMT",
+   "vu_le": "2027-01-02T08:50:35.281682+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Trump escalates US-Iran war again with fresh strikes: What it means for India - The Times of India",
+   "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxONm5JOWMwT3FzdzBaSDJaZDhfVVlPcGZKTldUYXNWakhzdEhJRzJGTnc3Zlo2dHVDNElyeTI3SXlHMGdqZ3JZWmk5RzRzTTczcWRIeFdKT1VYTlJxeWNYQm9kZ19fa0hUU0VXcTVCcVRQTWJLekcydkRSNF9NQjBWZGhGUG4tanY2ZmlHQ1N0SXNxQ2owSE8xQ0VkcTg3c1BRbjJQUGQ0Y2ZuS21OdGlMUEYtdl9Zdjg5cTRrQWdIaTNnenJYTGlhMkswMWhLV0NHbU5IWlR4Wmg4djdHUVUxX2FYZl8wekxWU2VqMGZHUWxrXzA1TUpCZVIzZVJ3WUlQRHdfMG4xajdfU0RQd2RvM0V3WEQxVndMaURBY0dsQk5GZ0JhR3ZXemFpd3dETjZDUEFN0gG4AkFVX3lxTFBaMnNEV3luS2tmNmtDTUxjOUxqeWpoNTdZN3RTNk5GREtCV29QNWVybVRsOEtEZjZfQ0pkZGxQaElmNklnSHhxWTR1ZkRrRGlYUVByVHVDVDZoaXV3NmNxVnc4ejZ5bHNhRW9ZRnpMTlNDc2NtVDlXU1l3azFhazlSSFBPcHMtNkk1X1FCcVV1SzdnYVNEVTlFQ3F6dHg2eG9hUFFJRUcyV1dLb2FqaThjLVZtUktaa1ZmeTZQSkpydDJoZ3VLOTB3TVJ6dXdpeGhfMkRQLXFfbVZPWFlaM1pVSEpja2REN2c1cF9lcWVNcEJuV21DSGwyNHJMRk1ZazNOVnBORjVWOXVkMXBqRjhSeWRZMzVjVks0M2tGUkVmeEJQMVBmUUJmZU9vRFYtVFNhMEtONUIzUQ?oc=5",
+   "date": "Sat, 02 Jan 2027 05:15:00 GMT",
+   "vu_le": "2027-01-02T08:50:35.281682+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin falls 4.3% as 2022 bottom pattern resurfaces - Crypto News",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93MU1oWk5pa3pheFZNXzZZSGxjMlk1SlRVa2FnU3g3cjRoSFVMX1ZoMWptR3QxTC1uRkJJajJKd1RSUDBRbjMwUy1lYlplSWNjNUpJRHh2NU02VnFJMnVWZDBsM0RwWnJyVzNNSXVOajlqdjFGUHBFSQ?oc=5",
+   "date": "Sat, 02 Jan 2027 08:28:23 GMT",
+   "vu_le": "2027-01-02T08:50:35.281682+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Bourse : pourquoi regarder les cours des actions ne suffit pas - Le Figaro",
@@ -6400,62 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZN0JlWE9VVG42dVluT0hJUkN3RWNiLWVUcmdwdjJwYWpnTkMxOVhPenNlcGc0OERlY1NfS0hjeXRTVlBaUERJS3VzNDJCTHM4STMtNnJxdVo2YUdKTlQzcU9WazdYUGQtcjFpYlF0WVFyQkdjbWhYX3pXWkhldw?oc=5",
    "date": "Fri, 01 Jan 2027 10:35:55 GMT",
    "vu_le": "2027-01-01T17:30:36.369229+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le géant chinois CATL fait du breton Entech son relais français, la Bourse salue - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNOHBoVTZQM1hPSVlQNGtJS3BYREUxSEwyZTVDMG01S3dQN2xhcWRkcDNrYkVrbXBGSmZqRm1oTzRUaElZYnI5c0Jwb3QxeG9mY00tV3lQVHdHSjNXWVJ6M1dVaDFaT01jUWtrMUszdmhvOUlYNTExLWI3QnNDV09ldkw0U0hPVW9rdmFhTm1VS2ZxejdGeGJickZPb2RNdDcwYnVtcnRMSGE2Qm1kT1RFRFRjYjdGU1dBSmhXeDhkalQ0NjNuVVB1Y3VfNEVyUUNXVVBLdjBlRV9ER0lxYlNSRU5sZFh5NWluWnRHZ1ljY2o2c3BnSlFLdmtYZ3FoUXIzaDRXOTZtSlJMcFVOM2pyMFk3aWRNOS1lb3AzZ1RMREVvNThNX185ZHJYaFJ6azdycXd4WjJsQXcwT0llZ2E4bHItOEphNXRXUUVEdE5kX3BPWmRhVVNTSg?oc=5",
-   "date": "Fri, 01 Jan 2027 04:15:00 GMT",
-   "vu_le": "2027-01-01T17:30:36.369229+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Agence européenne du médicament accepte un dossier de Medincell - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxONUlORHVLWUlfZWdMb0h0OENaeEhXcnlSRTg2eVRSUWhFNEp5MXlRMHZiMlV5Z2tPQVhsTnZtMkhRZ2thcmFZVmMzV0VIdmVwbWxlMTBlcEl4VlhfQ2hUV0xzLWRLdUpNeWhZcmtZYWlRaHNpVWxpZk1SZWtfdkxYUDZIem5ySlFWY0dwdVhBZkNSSHROdlZlaXJIMEhTR005dzhGb05kT3MxNFNqQzNxMVg5eUhKSTJaNDBodUE4bjY2U19sWVYxRzNXN2luQk9TaFF4SUFLLWdHN1paelVXX0lvWExwRmswQzdCMGpZalB6N2VGdUlxTXp2MHVGNkNNMDUwdEx2MUYzT1NVUDcxVGZiRVk?oc=5",
-   "date": "Fri, 01 Jan 2027 11:41:00 GMT",
-   "vu_le": "2027-01-01T17:30:36.369229+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Bitcoin : Peter Schiff prédit une troisième année de baisse en 2027 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtWjl5Y3hXeUpWRzNHYndfN291V2JSSmJMQThvSEJiTXVyVnlmWkdLZENYZjZxZXFvQW1UbzEwTFlvSnpvOUd3NUkyWWdXLUU3NTBXcVZ1Tnl1M0ZZZ3dfV24zUFNvb2NsR285Yw?oc=5",
-   "date": "Fri, 01 Jan 2027 17:00:00 GMT",
-   "vu_le": "2027-01-01T17:30:36.369229+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "PYPL Stock Crash: Mizuho Highlights Three Key Risks For PayPal After Stripe, Advent Reportedly Abandon Takeover Bid - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTzBBdlVOV0EwS0stNDl1SWxfVmhhajlTNjNIVkw5ZEhVbnpYRkxmdzFRcmNTRTc4aUJrTHZiQmJfRzJORFNjRTI3bUc3dzdBeDg3R3BuY3pzRGozRTM5dHp3Tk1wbm8tdFAtT1o0Y0w1Y3VpNG53c1FhZGdfc0V6bmoxX2s0VzdkVmFBSm5xamhiNGIwOF9naWVOSUFNZGl5Z1k2emJFSlM1OUFBaUd4NnlBam1FdElpLXYxaVJwTHdmX3dQbEZJTV9RX3VPQ1VnaUYzSW1xTEo1NHp0ZXlpTUlGZ2hTUjlBYmN5cVZQZjlBdG1GTUFUYXR5cTloUnlieE9hVDFJNzlLZw?oc=5",
-   "date": "Fri, 01 Jan 2027 03:59:36 GMT",
-   "vu_le": "2027-01-01T17:30:36.369229+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "COIN Stock Is at the Center of a Bigger Crypto Market Story - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQU53OGh2bERwbWRKNFowdkstZ2ZuOUp6RlMyQnZ1MTNIOHZ1OGFhLWRIeUEyWVRQckJsVmRGZlZ4ZjBDb19MM1VpX0lIQ19SaW1jTy14c3ZVak4zVHc2TFVtNTRBOVVtY21tNGhsV3A4X0ZxV08zTW94QWRJX1JwcU9WQkFGaFZtUklUY3RxcXdTYUkwR3VWZmFHQlE?oc=5",
-   "date": "Fri, 01 Jan 2027 17:04:26 GMT",
-   "vu_le": "2027-01-01T17:30:36.369229+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "MacBook Neo, forfait Free Max, agents IA… Voici nos 7 coups de cœur tech de 2026 - Numerama",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNFlwM3c0LUY5VF8yQVN5ZUR2RGQ3bWNQdkh0QkVfX1F4NUpBbVJINzZ3YUdNTVdCWmN2ZC1tNkZrUkdWeWJPVHBQOWJIMmdsSWNGLXliUW83dXc1cTc5eDNRQ0RpWVZvYTFncGRyZ08wUG5vc2NqdHNZTWtKNFVlSlJ5d1BTeVo2YmJOUlkydHU5NFpvRFVSekVfbWUyaEQySFdpX3ctWUwtcWtKNnIxcnBmNHdaWFNZMDFvV3dB?oc=5",
-   "date": "Fri, 01 Jan 2027 17:13:00 GMT",
-   "vu_le": "2027-01-01T17:20:34.954832+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian markets mixed; Nvidia downgrade weighs on tech - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONnE4clBQd2Vld01Gc2lKYXhLUmVmbDVRTi10WDlzMTNHYjYtRHBSanBWX2xtcmVoV25BZFZBTFFzTjBTRFBINnplUFpQR0FKLVZubHhFWFVLdlNTTHRMZnVBU2ZIMzRMUVgybHI0YUxHUEg2enpBX0plaGFydWhnNUc1VGFSSHItYWVtVUdFZ1RBWUp4QnNISi1RMHBBVDFpY3J1a1p4ZlN1aW9zNHJTWkhydmFxNTZvTXc?oc=5",
-   "date": "Fri, 01 Jan 2027 12:34:45 GMT",
-   "vu_le": "2027-01-01T17:20:34.954832+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Wall Street Ends 2026 Lower as Oil Prices Surge - Peradaban.id",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vM0xRSFMzTnhaNWhUMEFUcVNNc3dvd3dMQ1ZBY0dieFliRmV0cmJ4QlNTQVEwNVlfcWV1cXB0aEt0QW9LUGEwVllITnlBdDE2czZFT3VDbkNmNVk5Y254d1dYX3VKdw?oc=5",
-   "date": "Fri, 01 Jan 2027 07:34:50 GMT",
-   "vu_le": "2027-01-01T17:20:34.954832+00:00"
   }
  ],
  "erreurs": [],
