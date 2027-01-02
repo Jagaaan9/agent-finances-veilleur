@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44435.56 EUR, jour -1.18 %, soit -0.4 sigmas (1 jour sur 2), mois -18.19 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44581.6 EUR, jour -0.85 %, soit -0.3 sigmas (1 jour sur 1), mois -17.92 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -196,8 +196,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -332,6 +332,14 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance Singapore
+- [Bourse de Paris et Europe] Marché : Il y en a trois fois plus qu'à la Bourse de Paris... Quel est le calendrier des jours fériés à Wall Street en 2027? - BFM Bourse
+- [Bourse de Paris et Europe] ORANGE Cours Action ORA, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama
+- [Banques centrales et taux] Cours de l'or aujourd'hui, 2 janvier : en baisse de plus de 2 000 $ par rapport à son sommet, reprise attendue. - Vietnam.vn
+- [Introductions en bourse] Swiggy shares crash over 8% after rival Zepto raises Rs 444 crore as company eyes IPO. Buy the dip? - The Economic Times
+- [Rachats et fusions] George Sard - Co-Chairman, FGS Global - yespress.io
+- [Défense, énergie, matières premières] PEP Stock Looks To Snap 6-Week Losing Streak: Goldman Sachs Trims Price Target But Sees ‘Decade Of Growth’ For PepsiCo - Stocktwits
 - [Défense, énergie, matières premières] AI, Defence, Energy: Morgan Stanley's Chetan Ahya Sees Four Engines Driving India's CapEx Supercycle - NDTV Profit
 - [Anthropic (FR)] 2027 : la vague d’introductions en Bourse dans l’IA et l’éclatement d’une bulle majeure surviendront-ils en même temps ? - WEEX
 - [Anthropic (FR)] La fortune des 500 personnes les plus riches du monde a augmenté de 617 milliards de dollars en un an - Zamin.uz
@@ -436,12 +444,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Le Fed examine les risques économiques liés à l'IA - Brief IA
 - [Défense, énergie, matières premières] Cathie Wood’s ARK Invest Adds Kratos Defense, AeroVironment Stocks As Pentagon Bets On Drones To Drive Future Warfare - Stocktwits
 - [Marchés mondiaux] Wall Street Analysts Believe IRHYTHM HLDGS (IRTC) Could Rally 25.25%: Here's is How to Trade - Yahoo Finance
-- [Marchés mondiaux] SPY, QQQ, DIA Fall Amid Tech Decline This Week As Chinese Stocks Hold Up Among Asian Peers - Stocktwits
-- [Crypto] Prediction: Could Bitcoin Reclaim Its $2 Trillion Valuation in 2027? - 24/7 Wall St.
-- [Crypto] Bitcoin Forecast 2027: BTC Will Make a Comeback This Year If History Repeats - Yahoo Finance
-- [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
-- [Défense, énergie, matières premières] ASTS, RKLB Stocks Get The Trump Pump After Hidden Space Stock Bets Emerge - Stocktwits
-- [Chine et Asie] The 2nd "Hong Kong U18 Ice Hockey Tournament" Features Three Days of Competition Among Asia's Top Youth Teams - Yahoo Finance
-- [Rachats et fusions] US Critical Materials Siddhi Merger Explained - Rare Earth Exchanges
-- [Résultats d'entreprises] Kroger Raised Its Earnings Outlook While Albertsons Withdrew Its Own. Here’s What That Means for Dividends - The Globe and Mail
-- [Anthropic] The Better Anthropic Stock Does, th
+- [Marchés mondiaux] SPY, QQQ, 

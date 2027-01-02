@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T01:00:36.148864+00:00",
+ "mis_a_jour": "2027-01-02T01:10:35.070519+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44435.56,
+   "prix": 44581.6,
    "devise": "EUR",
-   "jour_pct": -1.18,
-   "mois_pct": -18.19,
-   "volume": 22.99722595,
-   "volume_relatif": 0.14,
+   "jour_pct": -0.85,
+   "mois_pct": -17.92,
+   "volume": 24.49352738,
+   "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.39,
-   "rarete_1_jour_sur": 2
+   "sigma": -0.28,
+   "rarete_1_jour_sur": 1
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qc1NzcHVNOWNnZEFHWm9yOHcwVTZnQTFFRkpwYUJSYlJLT3N3bGtSNzlia3QxeDE3WUhDaFVUaC1fT3p6dWZkYURPRHE4OXZK?oc=5",
+   "date": "Fri, 01 Jan 2027 21:24:58 GMT",
+   "vu_le": "2027-01-02T01:10:35.070519+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Marché : Il y en a trois fois plus qu'à la Bourse de Paris... Quel est le calendrier des jours fériés à Wall Street en 2027? - BFM Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWmZaaUZnWU8tczFWeUNzbXhORlBlRjhIbjRiMFBHdTRVRjJiWkp1QUJOdmR1cnhUcHgxcnZxTXo1ZWE5Z05ESG1WNzB0MjgyNHhEd0dQTlU4RDJMWE14S3NNa216clZJYVh1cXB5bE1sQVlCdFBIX1hHRUs3MDJSc3g0VldXaWtnSV9BSkxaT0NiQ3RtVUppVFo0T3ZIMV9XbWxDT0llbDRPdk1uaUhYcWFIR2NJSWpVU3YwZzFpd2Rjc3hieV9XT2VsWDlVUkpUT3FvSkNQOURHV2xUWWJZbzdMei1jQlBHQW55OWh5cWVKc1FGVVhORE5qNVFTSHNZMktxdWU3YzZ5TWVFcFE?oc=5",
+   "date": "Fri, 01 Jan 2027 13:00:00 GMT",
+   "vu_le": "2027-01-02T01:10:35.070519+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWnVsVmhMcGt3ZnZvTlR2OHJybXh3N0w5aUVubnNmcDFna01PYS1Xd0o0T2VMaXJtZDJDTmQxdm5nc1hJWGI2Ql9uZTNZb0JhZVoxSV82MnBHcVN6c3RnQkxzVFhmMUU0UnFnOWF5WlMxSVRZOEw4Sm9hRjRzeHdCODNB?oc=5",
+   "date": "Fri, 01 Jan 2027 23:33:35 GMT",
+   "vu_le": "2027-01-02T01:10:35.070519+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
+   "date": "Fri, 01 Jan 2027 23:23:52 GMT",
+   "vu_le": "2027-01-02T01:10:35.070519+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours de l'or aujourd'hui, 2 janvier : en baisse de plus de 2 000 $ par rapport à son sommet, reprise attendue. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnY1X25qdGVtbDl1TWpoUy1aOEwxMnFMY25iVVJuTlczUHFtbHdFa2xpazIyaEJoamh2aHh4YkRqUlp1OFg3N0tMMS16alc5S2hDZERxTzRYWUVad0hySVU5ZTJZeE9GUFhOQzdpbDB6NGdNeGtUMkNoaVBfa1Q4dEhfVDY1R0gyUHZnUnYwYWFoS2s?oc=5",
+   "date": "Sat, 02 Jan 2027 00:50:06 GMT",
+   "vu_le": "2027-01-02T01:10:35.070519+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Swiggy shares crash over 8% after rival Zepto raises Rs 444 crore as company eyes IPO. Buy the dip? - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWl80VV9aeVgtRWloSDh6U29CV2ZvYWhuWTV4eWtsOVFKLTQ4QXQ2blp4SkdWOW9icXZGalFvaTJMSFlMeGlpYkNpdjNPNVJXbU9XaWRSLUJ4eXYzQ2Exc1kwdHZaT040LUdRWmRjYjVPTjNJeng3UEx4cTVLNElRazRxR18wWS1KaVJJeUtQNTgtekRkekxVZHhPeEMzUlBMa0x2Nm02QmJ5azRlQzk3NUtkMVNtVTIzYkdhNVMxTDFsdlFSYlhYVFZ1MlFod0FXU0FZNi1KTU43c0RrNlVHQllBaEx6T0cteXJKZUVrblQ3NXR2Wm1xUmVqVDJzNDDSAYQCQVVfeXFMUDZJVUR4Q21UU2I4X2NlOUZ2TzBTN3ZxNklRX2trOUtEaG1jZHpRZXFKYjdXeFR4M1FELUk4WE15MVB6N3I1U2QtcGlWYkotSnA1ZXlRb1FsTHEwaXhpQnM2amhIaE12QV9wQl9Jc0hVclhjZlBkY0ZrcnoxZVlGS1BEdjZUSGtuTVljZE1FUHJXZTBYa1pzeUVNZG5lV2tfTmlfcVdIb29uTGxmaVc4ZGZBLW1SYjRVbVBWVFAwT0JQV3pBRjVpQllyZDBOWUh4bUVfcmlhcHdFVjdlOU1kRk5jTlE2RWZGR2JBNURiYWZDa0gwaVhZT25vajVsTUdUaHlqR1I?oc=5",
+   "date": "Fri, 01 Jan 2027 07:35:21 GMT",
+   "vu_le": "2027-01-02T01:10:35.070519+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "George Sard - Co-Chairman, FGS Global - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Ucmp2Z1NxbTNPbXpNU2owSk9lc1M4UTVDRXh4cDBsRDJMMEE2dVZ5Z2RmNVdGRmx1OS1CWkgtbXpGQmRMd1E?oc=5",
+   "date": "Sat, 02 Jan 2027 00:13:43 GMT",
+   "vu_le": "2027-01-02T01:10:35.070519+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "PEP Stock Looks To Snap 6-Week Losing Streak: Goldman Sachs Trims Price Target But Sees ‘Decade Of Growth’ For PepsiCo - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWTFRaGRMZkVaLUlFRjNEeTV0eXFZVWdSOVZwUjJSVHhzVHRWZ1AxTDFmQk1fNTVCUTVwSWpiRWZOOXp6azNDWG5iWV9SMTNwZS1MQUg3LWQ3b3NCdldic2lKWXJGLVVMd05GMkkxT1VFSGNFX01kQ2c3eUgyaVNmU0ZRc0h0X2hMNGFLb3RQblV0R0dCVTlsa203QmJIcXVqY1l4Q05ybXQzaFRvaHNaY1Naa093SWxaOFJGUi1JbWNoZ3lvMmdpWmF2ZXBSVFo3MFBaSFVucWNjZmNObTNwU2dkbEtwVGtEaDl6djBzLUFvX3RoS3JqUEZKVnQ1czFpQnpIZmVNOXVVbklm?oc=5",
+   "date": "Fri, 01 Jan 2027 08:43:34 GMT",
+   "vu_le": "2027-01-02T01:10:35.070519+00:00"
+  },
   {
    "sujet": "Défense, énergie, matières premières",
    "titre": "AI, Defence, Energy: Morgan Stanley's Chetan Ahya Sees Four Engines Driving India's CapEx Supercycle - NDTV Profit",
@@ -6401,62 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lQ0FHQUVPQTd3ZEV5R1pXZVZqWl9PNEdMX2ZYenh1MUJNNjVVZmQySFBUZE1SQ2dLVldubVlKWHRQRWRCTER1Mk9aRk5ha0VaODFCWjZvb29PUnhtMTZsT0dMMA?oc=5",
    "date": "Fri, 01 Jan 2027 00:40:18 GMT",
    "vu_le": "2027-01-01T12:30:35.720033+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Fed Rate Outlook Includes Two or Three More Hikes in 2027, but AI Could Disrupt Plans - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQnpPZHNyczFTYV9aQzdQMWd3SHdSR3ViQWlDTDNvaXYxODJka25kRDlva3hIekxSclh1cTMwS2ZZUVppNWktVjY0Um1lano2elFrTXRjdmItcEFwWWlOeTJ6ZDBobHdYY0MxZXRoNGs2MHlJODlRSmNjSnhvQ21ZSS13cXBVU19xOWlPcy1Fb0Y3OFZmMHl1b1FQakZuM0VmN3hVY3pNSHdRaEw2WmktVldnVTF2bVFNOXZ3ZmNEdnBYemxPbHZLc0NMNllvRXF2Umk0YTlMRl80N0JRN0pB?oc=5",
-   "date": "Thu, 31 Dec 2026 14:33:50 GMT",
-   "vu_le": "2027-01-01T12:20:36.356514+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China's Xi says he hopes Taiwan will promote peaceful cross-strait relations, \"reunification\" with mainland - ANI News",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRG9PUnV3U0pnekU1RzF5UGk2cXpMZFhrNW05eU9CbzVGWGtsdjQ1TW5UZ3hmUUZMZE0xZXBMTkxLNVRhd2RxZnIwdjJZRjZXd3pROUh1NjduOHkyMGVONFM0TjFOd0xCaHBmaW90QWlHZjVXeEtGby14VlEzNGtYZXlLZ3dQR3Fvd0o2SDZoMmhPNTY1ZzFXcHlhaGhkbGFESVAtSnRSMVhMdE9rdFJERERock5PX1R1OF95QjlrTGFQSGhNMDRXTXczS0VFeUNzdTNFbDVjVWl5TnRRRFhZZVFlaFVCbmVxMHJkVnh3?oc=5",
-   "date": "Thu, 31 Dec 2026 13:15:00 GMT",
-   "vu_le": "2027-01-01T12:20:36.356514+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUUVnWTVTNzYwM0xQbUNLdkxLYXBmd2wxMTRzMl9HT1NWUDJSR1dMSUNZX1NlQ1lvcFVWdlE1eHl1ZVliNW1nZlcySUd5Ukx2OTM1UlQ4cTBqeEx0MDNydm56UHVjRnZNd0k3Rng5Zk9ZLUo0TUlxdkZ6QzB1eVc1d1JrN1RVUjNnZmNlWUN3Tjg5N1JmRnpV?oc=5",
-   "date": "Fri, 01 Jan 2027 12:08:01 GMT",
-   "vu_le": "2027-01-01T12:20:36.356514+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "American Industrial Technologies To Go Public In $450 Million SPAC Merger With SIM Acquisition I - Pulse 2.0",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNWw2MkdTSVdQdkVoX2FrRFU4QU16THdCUk5oMFlEbUhHbWZDRDNPclNiVTlKaDcyNDVjUWpuTWVVOG0tNDV3Yi1PVmk3UXkwQ1ptc2RKQXR0cVVQbWV2YXAyeXVweGNVQlhvaUVKdms1R3BYaTM0VTZ3UW10TDgza0xLVXY5ZTFUcDFKWVR0ajZ2LXg3bnVYNDZQZEVBcGdyMHdJN2tCcWMyWF80TmpKdGlPZHVQUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 12:16:32 GMT",
-   "vu_le": "2027-01-01T12:20:36.356514+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "2 Textile stocks more than doubled in a year. One aims to double sales by 2028 - The Financial Express",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcHJvTkRINUZIemxleE9WZmtCcUlscGY4UGNyVXBvMnNzeU1xMnBFc2s4ODlvZVFBN2NKRGpmblcyZWpLcmZzaFFVbkhyQ2pDWVBhNk5WMlkxMUFvOUxiQVFhZnV4dVNoaGdQTEpJeU1zT1ZfVlNEczl2ZExMUDNPREdnRnN0aUZrRE4wQlk0Ti1RMzIxVHk3Q0dRc2FwWkVtVDBXenBOR1RyYkV0aFN6ODN2Q2FnR3hSeUlMX3UzWFR1NEttY1JENFRoc0ZYajd5V1VYeTZwMmbSAd8BQVVfeXFMTnNyQ2JFTzhocndMT3BnYzBZcGswNVBReTZ1X3FBd0hhUk9zc0dnVDl4eWJUNHlzVGpscnlQNlhZVDJPVTFXNkFkb2tGdzRhMVJmOGQ1RWd3d0VPZWZjR0RHRVdhT2VMOURaUlJUTnZWaWxzZElyOGlKYjVWOGFYRU9EOUg1alFDS2QxaHZrRFpFUG1VZF83ME5DNllvX2JkQmlIMzdSQ20wTEgycFItRktNYmlpdWdZM2hnaTNMM1k2ZWpocVhXcE9Gd0tOUXdtLXNxdHpwV1B3X3ZvNUdMTQ?oc=5",
-   "date": "Thu, 31 Dec 2026 23:50:00 GMT",
-   "vu_le": "2027-01-01T12:20:36.356514+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Au troisième trimestre 2026, OpenAI a perdu 13,5 milliards, soit plus que les pertes cumulées de son concurrent Anthropic depuis sa création. L'entreprise prévoit de brûler au total 45 milliards en 2026 - Developpez.com",
-   "lien": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQZVJxN1Vrb3pBczNCb2pBNHBnaW9CSm1KUlAzcUZaV1Z0Y3YzU2ZfLUtubndfdUp2UVEwb0VjdUtKel9ncFBrV1VmZUFKY2hDVzliaEFqMjB1R0x2OUZ1ck92dzUxOU1fNjlPTjVkS2VZMnktRTJmRnBYNFB5cHFVQzB4dUk5Y2NaOUtUY1pFZnJQMEp4azVhYkFBQTcwdzlXSlZkTm43OGRpaTJuUGVFUFF3dmVVbXMxUWZ3ejN0Yk1XR0RuQUozbHF0ZC1uUVBtRUxKZ3lyVEtjaEFmZzJ4am5SM3lYdHE5ZTdKdlByYnNRWWJZTVVsMkNSbnRSOFoxSjNCQ0YxRElUSzl1ZllIMV95OVVWZ215aVhsTmozNUlNdlJzUjZ5Q0tRWF9sTmZMOVZkRzNRTGZRZ2JvQXJUcXZYTUNEc3ppUGxvbTVwOHdPSWQweG1LT29wS3ZpUnk5OThpWFd5SlFyNm1Yb18zR3FQYVhFOFBs0gH-AkFVX3lxTFBBTk1vcDZ1bk0yWk5hb3drWnZIcV9IczNReVFkYm9yVmU0ZnF2Y2V5Smg4bkROTW5xTkdBT3pXVlpBU2NidEFVMEpRQTlVS1dfSXJlb3VfNmNETWpWNVNvanNqS3NYa0xYOFJ2TUpNUlJnY0pqREZ4eGQyTExzWFc3NlVaQXNxRjI4OUNYUUtZUTgxZVJLM1BBc2YwdW9YT3ozSXZCYnM1OWc1TWcyYjdoSDdQQmlrc19VeWpyeHZvN0xXeGpUREk3azlna0pRT0JkNWZUUXd3eC01QVZJdDd6LTNBVk9YbF9SRlppQzlXMnhSOWV2dVhqZHFTcFN3d0MxMGFNQk0yRXBvc3FCVjNxbDcwWXZMQldnMDZHTF9BYll0N2ZRU2JiQUpUMlZ5ZTFtVlB6bmZoeHhvLVNfWXIwS2FaRU1hNXVzUTZKTG1yQUlkMUxmdW5mWjFmTm0tVThEOVVid1g2QnBqZlRXemEwZ0VEV3g2M2RNN3RBMmc?oc=5",
-   "date": "Fri, 01 Jan 2027 11:49:00 GMT",
-   "vu_le": "2027-01-01T12:10:36.951082+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Stellantis vend sa part de StarPlus Energy - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMEFaY1kwSDJCRWIyMGVuOC16eEh3akZQN0EwcDN4U2xaOXV0aUlNN3VDckw1TGhDMFAzMEc2cWpiRmlaMUozM2FlWWxHZGxsNGpCVGdsdXpLVTRuZUg3VnNWaDB2aUZtNDFkdHp4Q0lWOEJNYmRNeTQ5eW1IMHg2NzA5X1Q4WnI3YjlaMTdYaHVOQkFhOFBhc2l1aV9RR3AtZl9QSTNrYVR1d3hTcWE1Z3BlSmVodGZwWkIyS1dHSHNBZw?oc=5",
-   "date": "Thu, 31 Dec 2026 15:12:00 GMT",
-   "vu_le": "2027-01-01T12:10:36.951082+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Latest News In AI Chips - Geopolitical Factors Impact AI Chip Stocks - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGtISkp6czMxUHBXWjZKM2dpN3pCb2pIdkdsNFdOUHpLMFpoWl9mNk5ZZHY4R2t0cDlQM1V1S2NjODJNUFhydVdldl9WdFFJX0xBXzkxaERHUjItcXprYTVtaWthRDV4OVhFOTlVSW9nWXM4ZEFoTVRyQTRnR1JNM0NCR1JSZUlHT1lxVC1tQ0RsUU44TE1vSEY0RlVTZw?oc=5",
-   "date": "Fri, 01 Jan 2027 11:37:18 GMT",
-   "vu_le": "2027-01-01T12:10:36.951082+00:00"
   }
  ],
  "erreurs": [],
