@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T01:10:35.070519+00:00",
+ "mis_a_jour": "2027-01-02T01:20:36.207124+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44581.6,
+   "prix": 44532.27,
    "devise": "EUR",
-   "jour_pct": -0.85,
-   "mois_pct": -17.92,
-   "volume": 24.49352738,
-   "volume_relatif": 0.15,
+   "jour_pct": -0.96,
+   "mois_pct": -18.01,
+   "volume": 26.39170027,
+   "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.28,
+   "sigma": -0.32,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "KOSPI Plunge Not a Bubble, But U.S. Market Bubble Probability Exceeds 70% - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYjdLNmlwbnREbTI4Ql8xR3R4a1QxX2NOUlBUTkVpNDFzQzhXNzdzTk9PaGN5bmpwSHVBWXJsbXNqdnZxVTU4SE50QkRfd0xJaFVvRThzOUs5WFVPUEhwb2FyVXhscE5ZaUJpMF9pN0t4ZUhrb2ZKQm9JSkRYSmtNdmx4WDBVcHhHX2pUZUhB?oc=5",
+   "date": "Sat, 02 Jan 2027 00:48:00 GMT",
+   "vu_le": "2027-01-02T01:20:36.207124+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Markets Rally, But AAA Technologies Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOWdfOFlPUHZPeTNVemNuUmlmV3RjcnZzUTFxMkZaNGVkQTJGTTBFWllDSU1yY0Jyc3lGYnhtX1JXdTBVYVdRSE9sMGpwZGdFLVMweklpbGx6RFZ2SlRidHpJVTFfZVpPWkxROFczamluQlVGM1lISWp4RGNwaXhaaG1TeWJySy10cGZQZ1hNTnJ2LVpXZUFGRUJiRzBXdGJxQnN0LTBqYTk3aXRoWThuU0JZUTRBRWhLajl6VEtJQm56Zw?oc=5",
+   "date": "Fri, 01 Jan 2027 06:46:57 GMT",
+   "vu_le": "2027-01-02T01:20:36.207124+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris en baisse sur sa dernière séance de l'année - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQX3RZX3NfbEFhT2hJTkZabWxQaFpWaUFEN1ZFS2hwQV9HeEJhY1R1WUF5NVg0TVhpQ0o3eFFnc0tZSE83MUNuSXUtRTVzRllYMFlxeElYa3p5bDhacFlZOHFRek9sZ2R6LTVHUkIyWnJuSDRwVXJmWXRzZGd6dE1ENlVQRTNIaGllWl9xazBKVUNmbWRRYjlxR29XdlJJYjU1TVd3ejNrWDNVdmdtWGh5YjFGSnF5NF9pdHRic053R1VQQ3Jsbm5fV0xJaDR2M2hEZ0xVN1JkbHFod1lCWmRfclBpdEZxbjkzZ0lUbGNwMDNYdEY0ZzJPSEk1ZVU?oc=5",
+   "date": "Fri, 01 Jan 2027 23:14:00 GMT",
+   "vu_le": "2027-01-02T01:20:36.207124+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLS10S3pKOGhTWkczVHp1a2pJb1RXd0lOVnRFSXY2a2w0RnRVdGZGaXFPQjF3aDV2NGxPeHNNaHd2ME9kdHNkbUdCUnZFOEZOc2ZEdGFZS3NXVWFqZktiUWh4VnFPRXd3M1NXcmctS3FxX3U5aDRjWjY3T2lrQ1VVbndsN3puc2kzWTFJUGtEU0xfMDlOeUN1WHYwd3Mycnp3elpJT1prUEZ6OFZ2YTFOWUxwUm85NzFBYUM4?oc=5",
+   "date": "Sat, 02 Jan 2027 00:57:00 GMT",
+   "vu_le": "2027-01-02T01:20:36.207124+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction: What Would 500 XRP Be Worth in 5 Years? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPenc1TF9oNVBLbXBwSTFHNFBIc3dnbERpRGUxUUs0dTE4MHdPYmtxcGF4dUFSczVBUEhQZVFyTkhCZXBoUjNXRTBFWnY4TXVvRnRyWkxfb09KMXJTYkFYZjdoRld4em9zckxDX09aSnlVN3BEX2FPVVlYX3pDczU1R1ZhSmVtV0RWMUdEY0xnVGlnRFFZT1QzaXZBWU00aHp4UWVMNDByTDVpMWpJ?oc=5",
+   "date": "Sat, 02 Jan 2027 01:13:00 GMT",
+   "vu_le": "2027-01-02T01:20:36.207124+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance Singapore",
@@ -6421,41 +6456,6 @@
    "titre": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQzdFYXNtdUp6Sno5dzNSaWl6NVZUSFJJSUF3RjRWSzZtenk5eXZubVdUUlZHNnBlcFZGTXlyMHY4eUIyaG16RFdiTlE4ZnJPNERYbXZDQnc0X1dIM2Y5c2U4MnQ5d285eDhzVXZNdDIzME1PWmlJTm1VbUh6VHhwUEs5N2hEM3JDVzBhTDdZbmdjNzAzajRjcVc0MlhhQmFhM1VBTFBOY1ZVbG90Z3A5MDdxSFRLZGE1OTNnaFNfUWN0cTZJNjBJWmhvOFA4WTJwZm82X0J1a2I?oc=5",
    "date": "Fri, 01 Jan 2027 12:09:56 GMT",
-   "vu_le": "2027-01-01T12:30:35.720033+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Gaz et électricité : quelles hausses des factures attendre en 2027 ? - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVl9seWwxZHMyTkxYMVBRS1BJMFNKa0FSeDFjVDctekJSbWZWMkU1Si1IV25GcTZCOV8wdFRiVjU0X2xxREFQVHZkS3Z6d3ZEcVNhdm9UN0ctYzVfX2dBdE5MRWdGSFQySWhfN0lnZUJiTFAtRWdxUW1vN25EMmJmSFR2dlcwLWRGYkQ3ZmNBWTdrUnkyWHU2VXprNVQzUDB0eVEtV3BFd0lJdkdaOW5UUTRFS1lSOVVWempKcWpwU2xBYUk?oc=5",
-   "date": "Fri, 01 Jan 2027 06:45:00 GMT",
-   "vu_le": "2027-01-01T12:30:35.720033+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Impôts : le site impots.gouv.fr suspendu jusqu'au 4 janvier, quelles démarches sont concernées - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcHBGZXpWZVdHTGRQQ2R5Z19ReWt5dExOV1JOM1kxSTVzVEsySkEzUTJhS0NXWmtMd05Cc1kwYmc5aHpvTkhKZ0xXUkQ5UzRjVDhhWWhQYUpXeWZNOFRpZWdIQk5vOFZDNFZRZkU4cThZOTNKSnIwbXk4X1BNWmxkX0owbzVQd1BfMTZBUVB1US1UWl9xbUtQU24xUDdQSEw1dG1qSFBmVGJPdzRqS1M5d0pUX1ZWT2V2dFdfdlE1V29SVmNOR2ZRcS0xRlh2SHR2bjNQRzA5U2Z6SVBZeGRNQ3M3a3FObGM?oc=5",
-   "date": "Thu, 31 Dec 2026 16:38:00 GMT",
-   "vu_le": "2027-01-01T12:30:35.720033+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPQklhRmJiemNVTmVlYkZPMlpZOWNrZTJFWVJCOTk2Qm83RVR4S3kzS1E0dGh2NTlTMmswWC1mWlF4TjBZb3dpb0draF9tQWRZeExZMDZGMktXbXNBZFRNOGpjb3lKVlhoVDl4akRYZlNqYkF6M1JoRWZLSjI5emxYbXFvRWdIRjdpWXBxTnkxOVdsY2RWMXI4Q2MtX3VRcFdWV0Fmd2taX000Y3o3Ym9FLV82N2dRc29ic0tiS1hxZGFVZ0tZLUt1RWN3eXJmQTJjRUpLOUJINm8wdG5qTklTNHRqVXMyLVBFQ25rWTFVUVgxRE9hNlItc2VEYldOWVJqVHU4NXZ0UWpqd1RBZGx0dXA4QmU1UWxyNkFnT2FR?oc=5",
-   "date": "Fri, 01 Jan 2027 12:17:13 GMT",
-   "vu_le": "2027-01-01T12:30:35.720033+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "CCC Intelligent Solutions Stockholders Approve GTCR And Elliott Deal At $7.75 Per Share - Pulse 2.0",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaTdOT0lmQzQ2UUpqcWd0dnBzbHV6enVpa1R6dGFlaE53S3d0ajNWbTNfQlJvM1BSR1J5LXRWTENyT3pQVVVKcW9RRnRxSnA0dEJoSEVBTG1waU5NZXc0YjlEUEVwOGFudzZ4T0UtYi12UHNVUWZ1STB0WWJCUVVKVVpZSDB6TlE2bG01ZFd3ajhoXzVreXVrZnJJX0p0Wld5OERiSVF6R0w3Zw?oc=5",
-   "date": "Fri, 01 Jan 2027 12:22:47 GMT",
-   "vu_le": "2027-01-01T12:30:35.720033+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "META_TITLE_SECTORS - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lQ0FHQUVPQTd3ZEV5R1pXZVZqWl9PNEdMX2ZYenh1MUJNNjVVZmQySFBUZE1SQ2dLVldubVlKWHRQRWRCTER1Mk9aRk5ha0VaODFCWjZvb29PUnhtMTZsT0dMMA?oc=5",
-   "date": "Fri, 01 Jan 2027 00:40:18 GMT",
    "vu_le": "2027-01-01T12:30:35.720033+00:00"
   }
  ],
