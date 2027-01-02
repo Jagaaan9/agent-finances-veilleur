@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T16:30:34.730016+00:00",
+ "mis_a_jour": "2027-01-02T16:40:36.958252+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44488.43,
+   "prix": 44369.16,
    "devise": "EUR",
-   "jour_pct": -1.06,
-   "mois_pct": -18.09,
-   "volume": 156.83337365,
-   "volume_relatif": 0.95,
+   "jour_pct": -1.33,
+   "mois_pct": -18.31,
+   "volume": 157.10834612,
+   "volume_relatif": 0.96,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.37,
-   "rarete_1_jour_sur": 1
+   "sigma": -0.46,
+   "rarete_1_jour_sur": 2
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Short Sellers Piled Into Anthropic Stock Before Its $44 Billion Jan. 5 Unlock - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdmhfQndwLXNkYTB6a29NTjFZMURaVEV1OFZIbUVHTkVLTFIyYURaVUNaUXoxMkViVXJ0UHh0NmYxWThXb2J3b2tvUHUxaVo2R3pXQ1lpMEktcmxwYjhKMVhPc0Jtc0M0MjFuS2lwejFqMGZXOHBGOHZ2MkJXZXRQY0ZrX3lQbllRcnVZdndOTEtTcXJ1M1pSTnY0RWRTWngyY1N4NWV3Yzl5RGlnRDBrTDZ0MXJRODJJSVZV?oc=5",
+   "date": "Sat, 02 Jan 2027 16:27:00 GMT",
+   "vu_le": "2027-01-02T16:40:36.958252+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Short Sellers Piled Into Anthropic Stock Before Its $44 Billion Jan. 5 Unlock - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGh0WjAtSUJwRWVObm8zSXV0WVZXTlZsSG1DZlFhZlRPc1JTRE1LSXo1YzVXTmRSOGdVOGhYeVhUMTN0YTJ6N085Z21PNld1T01BWFZxSmNGOEdfOEVqeFFtWXZXYV9WYkM0TUpiVU94YkY3c2F5STAtTkRGelE0aUIzb0ZULUg0Ui1CeUNxLTBVc1J3UHRKSHpFdmNxOVRCV2c?oc=5",
+   "date": "Sat, 02 Jan 2027 16:27:04 GMT",
+   "vu_le": "2027-01-02T16:40:36.958252+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "MarketBeat Week in Review - 12/28 - 1/1 - inkl",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fSENteW12QU9OYzhKajlZRjRPSG53ZDVON25oZUhlSFk2enJreGd0NVRkOGZma2xra1AwOWxOVjMzX2Rmc2lFb2hEYm1LNm84blBUcTgtYTVYSHlicnBkbkJHYXJCSk5pVEE0WG5n?oc=5",
+   "date": "Sat, 02 Jan 2027 12:00:00 GMT",
+   "vu_le": "2027-01-02T16:40:36.958252+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Investir en obligations : les taux actuels offrent du potentiel - Trends-Tendances",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS1loRHFuUG1scjhDaUtVWUtfX29McEpBVHRFdGRnNTB0UGRobzIyVExfZDRMX0dBU2lVbEczX2sxQ0Q5UHJaWm1fTXdDY3FUNGtCRXRvd1puZC1jMHNxN0x0amQ1MmZkSmVkOWdxaHdYTExTLWlGMUxGN2JSVHBWejVzLVg?oc=5",
+   "date": "Sat, 02 Jan 2027 16:30:00 GMT",
+   "vu_le": "2027-01-02T16:40:36.958252+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "SpaceX Gets No-Bid Pentagon AI Office Deal Worth Up to $2.8 Billion - Pasquale Pillitteri",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY2pidkxWaWxKRk5iOWh0N0dyS29hanVxNFYxbGVGak5IUXF2WllFb3BlSTJfSWsyU01hLTByd2tjbHFYOWU3bTZNRDRUMjBaZU9iTGF2a3RmRmg5elZYQ1V1b1J4TXhuVDZ6TzZ0WnpLLU1wZDE1LXVwYjc0NW1wQ0RCWURNZXV4ekhiX2ltbw?oc=5",
+   "date": "Sat, 02 Jan 2027 16:37:44 GMT",
+   "vu_le": "2027-01-02T16:40:36.958252+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "BSE, Groww poised to benefit from stronger volumes, MTF expansion and retail participation: Siddhartha Khe - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxONkNBenIycnB3NFVSUEYzSDlkVldweFVrS294US15ZFVKaUE5ekNvWlJqSldkOWZjbnU3ZEh6ZEJxTzVPSzcwYmZJV3A4SS1pUTNKZi1tRFFxVDFlajF0WDFNSWJFaGN0cHVsMnB4eEJySVQ1aExQNUdOY3hWdGw5MGVhaEoyVWNlcmRodExkZ2xqVTFjTGRSQUs5d01uZ0hQV2xDclBWX3BXVlNVejNaLWUyQW5nc2FHaC1tNGVFSUkwd2Y4a2QyaDYzLUI3M3E4NUdBam1POHRXS1pnT3U2aWtpeUxaWlduSzVPcWEtOHFaTnlFMUhsRnd3NU5PbHVLV0lGQS1Fa1o1UGx30gGSAkFVX3lxTE1ZdnQ5Y3RnYWlJQmtwaC0ycWZXQkF2bUxPbnJSWFp0eVB0SXN0VDNnaXRvUWZMWVRKclFFRjNKTVY3dG1OYkM4RlBmSlNkUmEtLUNyVDd2OGNLbHFVdTdtbVktVHpLeVdmOVZkai1LRmVqTGljNV83Wi1jZXFneDI2N3M0UEJCdFNaZ1ZDNVYwRlNVWnhYazQ0Yy1iQnkwX3JyTG1vTUtyN2k5SHZQZjBEYjlMeGVWWW1ITXlYWTM4YU9JbGJhdFFvb0RHLUQtZXV6ZDh0blhFckhmNzc5bkdNTXBpNjJrS1Y4QkRZLVdiUWw1WHRUQTVMajRPQktveVZMYWctZm5QVFA2NUlyTlIyTXc?oc=5",
+   "date": "Sat, 02 Jan 2027 06:41:51 GMT",
+   "vu_le": "2027-01-02T16:40:36.958252+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin: Boom or Bust - CNBC",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4ydGtxaEdsV2RRYUdSVlBGWWs4ZVlJdkxDNE5OenNrRnFsa3FZWmhvbUtZZUFBWURNRFVVckJyU2d2dEE2TUI2dzZTYVVpaVlnc2ZXeQ?oc=5",
+   "date": "Sat, 02 Jan 2027 13:24:30 GMT",
+   "vu_le": "2027-01-02T16:40:36.958252+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Trump hesitates to sign AI chip export bill: 'We'll see.' - Mashable",
@@ -6406,55 +6455,6 @@
    "titre": "La Bourse de Paris termine l'année 2026 en modeste hausse et à la traine à l'échelle mondiale - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPaTJvOGV3Q3hZQlRsellzdUo0aWpPc3hQYnRFVFh5YjNpLXJMR0RZTHZtWUF6Nnp1bVgwdTE3cUlGTEU4NnlJdTFQckp3TWplcnRoVktqampCWjdpRVV4aWVTZWljZTYwN1VCYjJsVDJiaEtSc0Q4dUZkMnVRa3FIOFlWejd0VDFZbnBtWmVjZ29GTEhpRUd1NnAwSzZmaXFGQm1wOHdwOGhnazJzSExnMVozZFRuUzhrbWJmRzFEMzV1Z3Zxd1BsdVMyNVFMWGozSTFpd214b0dTaFlWTTlKWUU2c1k0ak9abjVZUU5QZk1SaDRISTdlX0hxUU1uclE3RmJSNUhBODliNkJyMW4xMW1mbWNzY2tNRF9IdnpNVUpPb0M2Y3c?oc=5",
    "date": "Fri, 01 Jan 2027 19:45:00 GMT",
-   "vu_le": "2027-01-02T01:50:34.958567+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar américain a atteint son plus haut niveau en près de deux ans. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XQUNYRnZDNVVOVzlOSU5mbWI4NWM1ckpUTFBTRmtwTWJuWHFRcGtzb2JxdC1ReWlfUkVTR3F6NVNsZ0pDamFnREZKRFgyOGtfd3RoQ0hKcGlNbDlRVzVYRndNVGdIbU1hcnNUQXItUEVsdE8xSlE?oc=5",
-   "date": "Sat, 02 Jan 2027 00:50:04 GMT",
-   "vu_le": "2027-01-02T01:50:34.958567+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "XPeng Inc. (9868.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wVk1saTNuX3JtcXM4NHRHLUc4STlMRnN6Vlc3TWxNZzdKZ3lndHpEemdVNldnWmlpTGZUT095SElyLVRWX0gtcmt6bFpvMUJ4aXJuT2t3?oc=5",
-   "date": "Fri, 01 Jan 2027 03:22:13 GMT",
-   "vu_le": "2027-01-02T01:50:34.958567+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026 - TheStreet",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1B4UkY4c01EckQ5N1B0MVoyM3Y2c0ZwZ3hVUmpRLXpuSnBSRkI1VDlNTEVEX0hGTFM3QjdrVldBak1WZ0M4Q3J5cTViSWdnYU9nTVR4TTNGeDF1STV6c0dTS3NESS1fY0dUczlvSmxFVVo5WUNDUXpPVTdUU3VMLXFHMWk0OS1MczAwSnBrZnVQbHZSY2tFTGxHT0tQSms?oc=5",
-   "date": "Fri, 01 Jan 2027 23:17:00 GMT",
-   "vu_le": "2027-01-02T01:50:34.958567+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Expands EV Subsidies as Home Sales Slump and BYD Leans on Exports - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmV6TndHV296YjV1c2RxX2V0Sl9RcE00NmxDU2dxRENxMEVzN2ExYnFxMm9qQlVSTmRlUUpDNTMxYWpmRmNNelprRUppODlhZkoxdDlOeEtqdlhMMDdheTVOSnJjM0ZFZTZ2WTBDd1dMaHJSaDF5OWxyU2h4V0hZcF9ZdU1UcnlaSzNfTTFKY1RPUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 21:39:00 GMT",
-   "vu_le": "2027-01-02T01:50:34.958567+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Alibaba Wins Court Ruling Against Pentagon Restriction, But BABA Stock Dips Premarket Anyway - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTEh4WGpfdDM5b3luWDhDaG1vcTN4cm11U2JFbUNHcWhJLTVtOE15WlhTcnlkX3dnaVdQbFlvOU53ZmxWMWxLVkJPTnVoSEU2OWtxMEZLMmZvRXJ2R28yUU05X0JkOVY5U0p0NWlfTWw4bzhQQmpSaV91U2Q0ZDVWZEx4Q2FSekxsTVcwUUVDcW5tam1iZ1ZGdUltTm9PV1h0cXRkZnpGeHhyZ2ZkeC1ZXzBpdVlwOGlMQjFkUHpkWlpFYmtCSVBCVS1wRm9LUkZvaWhCamdRVnJzMUs3MnFJSkdOS0FldWdoSi1J?oc=5",
-   "date": "Fri, 01 Jan 2027 16:06:24 GMT",
-   "vu_le": "2027-01-02T01:50:34.958567+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Daily Voice: IT sector in extended bottoming-out phase in 2027? Narnolia CIO bullish on hospitals, trims... - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPSFpkSE4wVk4xcVNocFVFM2hJbUJhcDlta19qeExDeEJHeUJnRE43UDZxMW5pWmQtU093TFUtNU00aEp2MjNJRWMyaTVsX2hJUE1kRU84dnBqeEV6Z0RjelR3c0NWOFE0Q1ZIOUlqaGlkOHhBaEE0UUl5TVJvQkhLOTJqM3F4NnM0eVRBVzdlcG5qNVJOXzdjVmtZVGlsTkVNMG9JaFBpRmxKWWxBVVJIUUpCYU5EeE1jV2JVdUttNHlhZ1cxbWZzd2lUWldHd2JPRFFmVGFjQzhZam5RNE9XNnlfR3NHaURlTEFoRFZ3ZGJiYzJQMVBHSzJuTzdNRnYwMDNZWVZRbVJaRUhzVTFLc3Y4RznSAZQCQVVfeXFMT0haZEhOMFZOMXFTaHBVRTNoSW1CYXA5bWtfanhMQ3hCR3lCZ0RON1A2cTFuaVpkLVNPd0xVLTVNNGhKdjIzSUVjMmk1bF9oSVBNZEVPOHZwanhFemdEY3pUd3NDVjhRNENWSDlJamhpZDh4QWhBNFFJeU1Sb0JISzkyajNxeDZzNHlUQVc3ZXBuajVSTl83Y1ZrWVRpbE5FTTBvSWhQaUZsSllsQVVSSFFKQmFORHhNY1diVXVLbTR5YWdXMW1mc3dpVFpXR3diT0RRZlRhY0M4WWpuUTRPVzZ5X0dzR2lEZUxBaERWd2RiYmMyUDFQR0sybk83TUZ2MDAzWVlWUW1SWkVIc1UxS3N2OEc5?oc=5",
-   "date": "Sat, 02 Jan 2027 01:34:04 GMT",
-   "vu_le": "2027-01-02T01:50:34.958567+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNelNUOWVhbzR0eU8yQ1Y5dXR0M3hURGVGUV8xUWoycklXdmdfcE1JYmc4QmFqcmo1elFDUkdtcGJmNVppcUdmUEViQ01SOHB2dHpNb1lVS1JpVll0VVFfMDhDQTQySl9xOVoyc1NCeE1hLXVTQVRlZTlaQUpJR3lMbTZHUnFKSkVFVS12aUU2ak5SQlF6MW5LeHJVZjZENW1iNWNUY1N4ZjQ?oc=5",
-   "date": "Fri, 01 Jan 2027 19:17:19 GMT",
    "vu_le": "2027-01-02T01:50:34.958567+00:00"
   }
  ],
