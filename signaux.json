@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T05:10:35.023557+00:00",
+ "mis_a_jour": "2027-01-02T05:20:35.009664+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44590.63,
+   "prix": 44612.48,
    "devise": "EUR",
-   "jour_pct": -0.83,
-   "mois_pct": -17.9,
-   "volume": 48.21733978,
-   "volume_relatif": 0.29,
+   "jour_pct": -0.79,
+   "mois_pct": -17.86,
+   "volume": 49.95906048,
+   "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.27,
+   "sigma": -0.26,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "DXYZ, NASA, VCX Jump Premarket: Kevin O'Leary Says Betting On SpaceX, OpenAI Or Anthropic Alone Is A ‘Mistake’ - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd2ExU3RJTHBuRUVCcDJSek8wWGFrSnpCMy1RODNhWHptUnVFMm1wTlRDWTJGZmtWTlo0N2tVX3JRNFM0d0R6NUpJM3lDRHpQUTZBbDNkbWpJNWNwQ1poWGRVN0dCNm9UaUgwRTAwcXlWTmlCbmtsb1VrZ0tEVUdfb2tRaUZwRjFDdFVGX0RCejlqTHNtS0hJa2dMajRxYVE?oc=5",
+   "date": "Fri, 01 Jan 2027 13:08:08 GMT",
+   "vu_le": "2027-01-02T05:20:35.009664+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Ghana Leads African Stock Markets With 68.09 Percent Gain As Nigeria Ranks Second - THEWILL NEWS",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTm9JbXZmWUNrVU1XdW5IckUtaXdMSFhJbFdEdmlZdzRxblM2N21Rc2NnQmNKb0l5anVnclZxTTI3T2NVSmd3eWl6TkdoMUVDblhyU1Y5TEpBWU05X3piaF8xZVhaUG1yNXRQbVVlUWV0VlZIbUxIQXVIZGtNczN4OEZ0UnA2Tk5LU3JleTZvdW12MG1lSnN5MmxUZmtXang3aXZwaDl2cHl4Zw?oc=5",
+   "date": "Fri, 01 Jan 2027 15:14:33 GMT",
+   "vu_le": "2027-01-02T05:20:35.009664+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Admits Claude User Data Was ‘Unintentionally’ Leaked; ANT Stock Falls - TipRanks",
@@ -6443,20 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSGVfdEJwSldxVThKTjVBeEtZZldwclFCczNmVlB5cmtOM2hpTVZ1RkN6ekVYekVNbk5hWUFqZkNXME0xc0hjaG5hS0szdnhpY2pBYS1aUTRxM3hUSnZkeFd3bmUwX2NQOFNaNkU3NTIxbVd6OEEtVXFaVVhiUnktWVNWamFCOTFTeFRwNnVjdzd5M0RUMXJ4eg?oc=5",
    "date": "Fri, 01 Jan 2027 15:09:18 GMT",
    "vu_le": "2027-01-01T15:30:37.490348+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why is Anthropic stock sliding today? By Investing.com - Investing.com Australia",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjUwZWFnRWRYbUZHQk1TZnF5RHFPUF9nOUpRQ3FZSHJzX3czaHJGRjB1cm5FWXl2QVJjQV9FSTZjQkxTcjcyV3pHcXI2Ni0xa3RiTWM2TGFVUUR1N1FtX1VIZ2h0VGEzWDljMVRDSzU0RC1LdTJpNV9iYktvUWV4NVhiU0h0Qy1SZnNRTFF1VmpvVWlzUE9YMzhMdnJLdw?oc=5",
-   "date": "Fri, 01 Jan 2027 07:21:12 GMT",
-   "vu_le": "2027-01-01T15:20:35.684669+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Pourquoi l’action Anthropic chute-t-elle jeudi ? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WRV9yX1FZYUpiZldZLVo0cHc2RFdKSzRzTWxRdks5SDZpZEc4MkxIRVFpTk93NExmVHJoVzJ1OFpONWNKVG9haFNjWDFQNFh1S2FaZ2d6MWl0dlRfeE84NEhJQ3JZQQ?oc=5",
-   "date": "Fri, 01 Jan 2027 02:29:09 GMT",
-   "vu_le": "2027-01-01T15:20:35.684669+00:00"
   }
  ],
  "erreurs": [],
