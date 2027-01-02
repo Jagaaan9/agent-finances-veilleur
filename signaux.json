@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T02:50:35.006280+00:00",
+ "mis_a_jour": "2027-01-02T03:00:36.696114+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44895.82,
+   "prix": 44801.75,
    "devise": "EUR",
-   "jour_pct": -0.16,
-   "mois_pct": -17.34,
-   "volume": 34.60650209,
+   "jour_pct": -0.36,
+   "mois_pct": -17.51,
+   "volume": 34.92374252,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.05,
+   "sigma": -0.12,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Pentagon Awards SpaceX 2.84 Billion Dollar AI Deal Without Bidding - Demokratis.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WZFFGdkJSUlRJMFVfNGVQeVZQQVNHU2g5bnNWck5lQUJ2SVNtQjhqNkJSYW5sNlBlU3UxZkMtY2I0Ri1JTmdOREdKTTdfU0ZKZWktYjYwT1pxaWgwSjNPQUxKQkJtVVJsV0xXWQ?oc=5",
+   "date": "Sat, 02 Jan 2027 02:52:45 GMT",
+   "vu_le": "2027-01-02T03:00:36.696114+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why Did AAPL, COST, JNJ Stocks Hit 52-Week Highs Today? - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWl9zOHR5YzdMcDZrUnBJNWlXcVlHQmEyTjRjU1JQUmZES2ZMaTcwWWZ4WEZZc25KTXZEbUZ3SU9yMHFGb3BvYlloS1FWNjcyX0ljalBfZnNNUWxpX3hfNHhFWEFJWWVBdDRZRkl6Q29tMmRXSHlkTW5kWTJtaUM5b3prMzFYZlBuUmt2XzdwNlhTbFFvVW1HRTR4U3Uzam9UeVZvUHVKX3g4MHYzM293S01CRV9XQzA?oc=5",
+   "date": "Fri, 01 Jan 2027 14:22:44 GMT",
+   "vu_le": "2027-01-02T03:00:36.696114+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP Price Declines To $0.7282 As Crypto Market Trades In Red - MarketForces Africa",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeEJRRElPb2ZZamNraHBObW1IU1NSNzdUd2dfaWd4S0RVelI4cm52Rzl1b2tYMUpoXzZHeVZQNUhmS2xja1NKUVNEZ1RLYm9EdUpCWHNSM1I4WFVEZzZNS1BxRUVRbzYtMDlJSXQtZkVWeldrZ3dGUzkyVFRsR212dWJPTThiaExBNm5Jcmo0Zw?oc=5",
+   "date": "Sat, 02 Jan 2027 00:31:26 GMT",
+   "vu_le": "2027-01-02T03:00:36.696114+00:00"
+  },
   {
    "sujet": "Introductions en bourse",
    "titre": "Ola Electric Mobility Share Falls 28% in 2026; Stock Trades Below IPO Price Ahead of January F&O Debut - Kotak Neo",
@@ -6435,27 +6456,6 @@
    "titre": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa3piU3FqNTZDdnBGRlU5aTU1WU96cURkeDhCOElaYldVS3RRUTAwdEE3cl9pY3pLLTZDWFQxR0hvWGt1Zzd3MWVwTUlMeUtiMU5qOHFLbGVqdDBQVkhYQzJoSFZCbzZ4Ymd5bkxRR1BmU1VoN1pUb3BlLU1OOFFSbDZYQ1QyeHVmbFo5Mkp1MG81X043QlA3TDZXcW0yUW11b280Y2c2aVFPWjZfVmZUSk9qRGZ6N2tHS1BrYUhyZVZZUS1VU1c2VjhnamJfRU04bzN6THNxbHM?oc=5",
    "date": "Fri, 01 Jan 2027 12:15:47 GMT",
-   "vu_le": "2027-01-01T13:30:38.980971+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "MSTR, CRCL, BMNR Stocks Rally After Bitcoin Reclaims $65K Despite CLARITY Delay - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNREJpdEdDMEZRYkZkcFF6cGNyQkxGQjlJOXdFRVZnM0RsUVN6VWZrSnYwV05PXzBCZTRkTmZoYkFxaGF6cnpwOWRfc3htVWgzMWV1OWtZam83MVQxSkV4RHJPclBiWlNHV0l1VllwczdRblA4LXRLN0Z1b1ZaR0FWTFotM1FsV0hoTjMxeVhkNWk3MVdsYWRrcXhDc3VQTlJPOFQxdndJQmlHdUNRazl3czZodERsUVdPRzA3cnEtSVk5UmdJZlZnbkJmN2lMS2I2OXBRdW9Kc3k?oc=5",
-   "date": "Fri, 01 Jan 2027 07:04:35 GMT",
-   "vu_le": "2027-01-01T13:30:38.980971+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar termine l'année en hausse, porté par une nouvelle flambée du pétrole... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT2NTSWJxMzVLa3dfZU9Vd3JtdGg0OHBTa2wtc0lSNWZpaWs2b2JXdmppMG9SZW00WlJzYWdESVN0RUg5QzVJbnZ0XzNuWVFhY3hmREk3UnZTamlDcEFYRXVLNDZ2clRxV3NsZ1p6YVNIajdGVzlRM2hMb2pFSnhnRTdVcWIwTk5BZXVsTWwxMjBGNWlGVU12V0JDQXB2UXNlQ2dfc09CQ2VJTktoajhvY2IzR1R6eHdJUkVpNW5Fa3LSAcYBQVVfeXFMTjNsekp3VllpdGFBdlc3VUFaaTVlcXI5WUpqSTJQc1ItcUxiYXpsTG9wTUdPOTk3WmJWN0JCQTlzOEhkekRFMEJ4OEpMOHhkOXllTTZsMFVRQTZpb2J5Z0pBcWI1X2tXU29oSGFVNVJjVzJ5bkJ2LW5CM2RDeGNZRnd3cTl6bXBfQmxoemxDbjgzUjA3NGg1Zm9uWDlNN1gxSTRpV0dRQkVhbHhRcnFhd0lpemJyUjl0THZUN3dhTUVnTTlYOWx3?oc=5",
-   "date": "Thu, 31 Dec 2026 18:40:00 GMT",
-   "vu_le": "2027-01-01T13:30:38.980971+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Réserve fédérale américaine (Fed) injecte 20,5 milliards de dollars via sa facilité de pension livrée avant la fin d’année - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSXhzb01yaFZyM1dBeHZ6emloUWlPR2hxeldrcXJsQ1owUmZkNmdFQkktSEZJcXR3aHdmUnl0RnVnSE92b0Y4VDlPUWxGbGhMRUprZkR0cUdWbXFkb1hNdEZta1lNZjJnNEtwQXJxdURJQlB2SHczeXNTb2pkdTdmM3BybjJCaEVNOGdJTkwzZHM0bHk3bUtTdDNNcTUzOGZmSmVtYmhVSjFCTHc1Q3ZlWmNxOURnalFJam9RZ01GSFRHakRKYzF2TmJkN3FCMGhTRWNFM1RvVDdIcTdNeHBFMW5ibi03b0c1UmdPWWd0OA?oc=5",
-   "date": "Thu, 31 Dec 2026 16:03:11 GMT",
    "vu_le": "2027-01-01T13:30:38.980971+00:00"
   }
  ],
