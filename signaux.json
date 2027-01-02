@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T09:40:34.849163+00:00",
+ "mis_a_jour": "2027-01-02T09:50:35.837738+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44633.77,
+   "prix": 44610.89,
    "devise": "EUR",
-   "jour_pct": -0.74,
-   "mois_pct": -17.82,
-   "volume": 69.93987519,
-   "volume_relatif": 0.43,
+   "jour_pct": -0.79,
+   "mois_pct": -17.86,
+   "volume": 72.17235547,
+   "volume_relatif": 0.44,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.26,
+   "sigma": -0.27,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341622.41604996,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Another ugly day on Wall Street as rally fizzles out - WFMZ.com",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbnBzZU1TT1NGVXZ3MGsxanpIWTBhVm5RcW5vYkNPV2JHaHlfLXUxNTl4UU5jaG5waG5rSW5iNWNmYjhqaENTMENqT21Nd3VvWUlVcklnQnhyQ240U0oyU0hwdHBtTVVyVjRTY2gzNkFZdUpFbzZvT3MyVGtkeE50OWNTeHFIS0NxemhpWVdKekxuWjJkV1RXSmoxR0lUUjY0ZXJiQ0pZNjdobHVsc0Z6N0ZSWTVTTDlZeEFwRU9aMG56R1NpUk5uclRpWXA3cVlwZ1IwTUwtNEpWZw?oc=5",
+   "date": "Sat, 02 Jan 2027 02:06:57 GMT",
+   "vu_le": "2027-01-02T09:50:35.837738+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQSVg1bDdmS2FqNzJ2NGVTWllOelpMeWdFQXlGMHVaVWxTTHVUQVNHNEdHUkIxOWtkWDU1UE5qcllqN0t1ZTc0OFo5MVY2c3lSb1BCdEc2a1BVS3V4bGI1NE0yLVgySXdGTnU5bXdVbmZWSmpRd3pubmJLaWliaVNKR2ttRFJQZ01hbFRHOTVEbFF2R0Yzbks5Wjlpcy1tY2ljNlB2OC02RDFNVlc3V1JkeFpoeklUcUttT3N6emNSLXg2Q3Q1QkJXRWFWZDBqTHB5MU81SHBtTkxHckNGZ0pXLUNJMkFUVEJuZjhyZjZna3N3cmJ3QlM0QS05bXp3VmdDcmFTSEw2MC1WaUlFdERBcw?oc=5",
+   "date": "Fri, 01 Jan 2027 16:26:31 GMT",
+   "vu_le": "2027-01-02T09:50:35.837738+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Forecast for 2027 - Counterfire",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84aDNza2lqNU9PcnFyM1AzNFpQaUJGRFRxc3Y0QkNoYm9waE1CbFdRWEplVTRBYnA1cHdiVHRodXlZZVY1RnBZRERKTmE2cEc0VXk0Q0EtdmhIZGtGcDNRRzlpeDA?oc=5",
+   "date": "Sat, 02 Jan 2027 09:46:53 GMT",
+   "vu_le": "2027-01-02T09:50:35.837738+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Chandrasekhar calls for action against Anthropic over hidden spyware | Experiment extended to smartphones and computers | Inshorts - Inshorts",
@@ -6435,27 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM01VNzRza2tnMXh4Q2lCQlliaUlLUkN4SlFvb3FUeUdSUkhIRndMemxpQmNuWmhZbzdKUVdKVlgzSVJhbE5WNEc3Y19tSG9pd010MGNpeWV5NENob2JXYTJUTzJWT1lvbTJoNVpINzlqX2lua2lydHF2c293Wlo0eHB2ZkhPTXdsNHFaek5uU3NmRXFMYV9nOWxR?oc=5",
    "date": "Fri, 01 Jan 2027 18:33:00 GMT",
    "vu_le": "2027-01-01T18:50:35.607798+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQSVI0bWh2bEIyeG03c3NjaFQ5XzM4ckxhQjZ1UEFlc2FiM1otZkh5RmRaSlVwMXkxVm9tcFZDQmZudU9yR0xZaXdSMVdqZ1dJTThTbXlqSU9wTVBSQloxM09wdk1MaW56dndGSnFOclRNWDBiZkMxc2JvS1pVaWMzUUdqMVo5TlViMXctbkhjamlIOGVQZ01uQ0l1RXRCZUlfWnJzb1Y1MXVOX3dFSkJYZExmbTJESU5FZ0h4NDNmRHJjaGxYVkJrX0lUQkQ1Wlp5cFZsd0dQQk83VzAyQ3F2cjJZU1FZNjAwQlM0QzBFZ19abHZIQlBqMnhjeHhIc3BxNmVRUFMxVzRZdkg3OG5naURDblRheFp3ejhuY0VIYVhiVWc?oc=5",
-   "date": "Fri, 01 Jan 2027 10:22:02 GMT",
-   "vu_le": "2027-01-01T18:30:36.213737+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "date": "Fri, 01 Jan 2027 00:46:57 GMT",
-   "vu_le": "2027-01-01T18:30:36.213737+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Bilan crypto décembre 2026 : cours, piratages, perspectives - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pc1cwN3c4cHl1SkN2bWRVUlBLbllSVlJXOEN2bUxwc05SMkpNTF94djYxSm5lcWJudXVQTWZDZ0VYWDBjWnMwNWNocmtoYzN3ODFNdkdTRG9wdFdkMnNicmNKTWw?oc=5",
-   "date": "Fri, 01 Jan 2027 11:00:50 GMT",
-   "vu_le": "2027-01-01T18:30:36.213737+00:00"
   }
  ],
  "erreurs": [],
