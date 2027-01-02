@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T12:50:35.059527+00:00",
+ "mis_a_jour": "2027-01-02T13:00:48.329767+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44607.04,
+   "prix": 44588.41,
    "devise": "EUR",
-   "jour_pct": -0.8,
-   "mois_pct": -17.87,
-   "volume": 93.63302519,
+   "jour_pct": -0.84,
+   "mois_pct": -17.9,
+   "volume": 93.73379749,
    "volume_relatif": 0.57,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.28,
+   "sigma": -0.29,
    "rarete_1_jour_sur": 1
   },
   {
@@ -297,7 +297,7 @@
     "mois_pct": 13.41,
     "volume": 23474311,
     "volume_relatif": 8.9,
-    "capitalisation": 2634652216.6879,
+    "capitalisation": 2634652204.2553,
     "per": 49.3,
     "bourse": "AMEX",
     "secteur": "Non-Energy Minerals"
@@ -325,7 +325,7 @@
     "mois_pct": -48.47,
     "volume": 720949,
     "volume_relatif": 0.94,
-    "capitalisation": 1498875996.564,
+    "capitalisation": 1498876071.1596,
     "per": null,
     "bourse": "OTC",
     "secteur": "Process Industries"
@@ -339,7 +339,7 @@
     "mois_pct": -1.7,
     "volume": 340726,
     "volume_relatif": 5.56,
-    "capitalisation": 206498810,
+    "capitalisation": 206498808,
     "per": 9.3,
     "bourse": "NASDAQ",
     "secteur": "Retail Trade"
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -425,7 +425,7 @@
     "mois_pct": -12.46,
     "volume": 238471,
     "volume_relatif": 1.95,
-    "capitalisation": 999358459,
+    "capitalisation": 999358440,
     "per": 34.0,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -439,7 +439,7 @@
     "mois_pct": -23.82,
     "volume": 36903246,
     "volume_relatif": 2.18,
-    "capitalisation": 1098093994,
+    "capitalisation": 1098093879,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Transportation"
@@ -453,7 +453,7 @@
     "mois_pct": 31.06,
     "volume": 506059,
     "volume_relatif": 0.49,
-    "capitalisation": 1175139236,
+    "capitalisation": 1175139279,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -467,7 +467,7 @@
     "mois_pct": -10.61,
     "volume": 486655,
     "volume_relatif": 0.18,
-    "capitalisation": 309021240,
+    "capitalisation": 309021237,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Retail Trade"
@@ -509,7 +509,7 @@
     "mois_pct": -3.73,
     "volume": 382273,
     "volume_relatif": 1.17,
-    "capitalisation": 236159805,
+    "capitalisation": 236159800,
     "per": null,
     "bourse": "NYSE",
     "secteur": "Producer Manufacturing"
@@ -523,7 +523,7 @@
     "mois_pct": -10.79,
     "volume": 1638739,
     "volume_relatif": 1.02,
-    "capitalisation": 328225220,
+    "capitalisation": 328225225,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Health Technology"
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3096,7 +3096,7 @@
     "mois_pct": 261.11,
     "volume": 2923926,
     "volume_relatif": 3.4,
-    "capitalisation": 483838455,
+    "capitalisation": 483838454,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Commercial Services"
@@ -3138,7 +3138,7 @@
     "mois_pct": 70.06,
     "volume": 7710818,
     "volume_relatif": 1.87,
-    "capitalisation": 35141498535,
+    "capitalisation": 35141497707,
     "per": null,
     "bourse": "NYSE",
     "secteur": "Technology Services"
@@ -3152,7 +3152,7 @@
     "mois_pct": 68.92,
     "volume": 6220912,
     "volume_relatif": 0.68,
-    "capitalisation": 3381995605,
+    "capitalisation": 3381995608,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -3166,7 +3166,7 @@
     "mois_pct": 68.58,
     "volume": 2845799,
     "volume_relatif": 0.9,
-    "capitalisation": 389273010,
+    "capitalisation": 389272982,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Consumer Services"
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3422,7 +3422,7 @@
     "mois_pct": -2.83,
     "volume": 1841502,
     "volume_relatif": 1.06,
-    "capitalisation": 3417987375000,
+    "capitalisation": 3417987319519,
     "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -3436,7 +3436,7 @@
     "mois_pct": -14.13,
     "volume": 141311582,
     "volume_relatif": 0.62,
-    "capitalisation": 3236400250000,
+    "capitalisation": 3236400146484,
     "per": 14.5,
     "bourse": "NASDAQ",
     "secteur": "Electronic Technology"
@@ -3450,7 +3450,7 @@
     "mois_pct": 8.82,
     "volume": 1711215,
     "volume_relatif": 0.97,
-    "capitalisation": 1797369953125,
+    "capitalisation": 1797369784759,
     "per": 1.9,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
@@ -3478,7 +3478,7 @@
     "mois_pct": -3.89,
     "volume": 26775219,
     "volume_relatif": 0.78,
-    "capitalisation": 768879375000,
+    "capitalisation": 768879455709,
     "per": 6.1,
     "bourse": "NASDAQ",
     "secteur": "Electronic Technology"
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUzM0WmhWNGY1bTF4X1pmUTktVE5DZF9mRFh5Vl9CV3FYSGdJc0pYUTExLWxSc3JaWFBLdVM0Y3RLU3piR3p0VFVCUjRmYXdlcnVCYVhCWGtLcVRWekMycVRoV0pPZzlOc3Jqb0k4eHpxSjdiVmN1Um9lU2wzQzZTWm9CSXVLQzl4ZmFBeGlXRVpnMEVvenlHX3V3SGxaUkREakxDMjNhR0FtbnI1T29TR2VuelVzMVN1NWJyV3VFbWYxQkNoN09yaXVfSGtJTHRNdG02TEhQa3o4MmNGbHpwOF9zVE5pVnBU?oc=5",
+   "date": "Fri, 01 Jan 2027 13:38:04 GMT",
+   "vu_le": "2027-01-02T13:00:48.329767+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "META_TITLE_QUOTE - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VbGZUQ1d5eXpkRmtkRG9yZDd0bmJidzlPU0E4clJuTmFFN3dDQmRYLUVWMTFyaXpBRWFnOXJYVURQZ3p0X0NGam43YW5SNklNbksw?oc=5",
+   "date": "Sat, 02 Jan 2027 04:33:35 GMT",
+   "vu_le": "2027-01-02T13:00:48.329767+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic's ethics in question, Virginia in emergency, Claifornia under El Niño's wrath. - Buttondown",
@@ -6441,20 +6455,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeDZCQy1lWkZKLV9rZjdZamRfZFVhd0tUVEc5ZkU2Rm4tYUJ4ZjBCM3JyeGJzY1hiTzBOLU9VZTY3R0hZb3B4ZldQMGIzSkJJSnRJNXhMMFVja1NKN18zVTZ3RjAyRkw3VUpEakEwWUtuS1MtTEY0eUdzS3dtX05OSVpZZ3ZQblgyYnRDNU13LXFySXplVmlKcjJzeU03NWRhblh6bjhvbUZWZU41ZHU0?oc=5",
    "date": "Fri, 01 Jan 2027 09:27:04 GMT",
    "vu_le": "2027-01-01T21:20:47.739587+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMmEwUVVNQ0YtUVFNSFBKdzdWRUxuM19lSkZ6aXk4cFB3Q1lmR193WkhlaGtidG44a2RfTmMwMTd1bGZrV1lJdFQ4czRDNGdSRHpILWViMk94VGwwa2d1MDhCTnBOXy0xdUVmakdBdFUyZTVIcDBhTTJzNVVmdzFmS3REcHF6TzFNNjdLaTM5cERwN3M2T1lySl9URmw2TGx1UnhmY1lhM0RLX245RWc?oc=5",
-   "date": "Fri, 01 Jan 2027 16:00:03 GMT",
-   "vu_le": "2027-01-01T21:20:47.739587+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic to audit data practices, vendor ties after privacy incidents - BNN Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaTBuQ3BkZzVMNkZocTgxYnZCWWZsSDFDQ3JqVDdycHU2SnBxMlBPT2Jsa3p1ek01RGlvZjFsTUpyemRHcXdUdVVRbk9Ebktrc0h2NEtOME5hZDRucWktUHdlWFJkUW9BblhGU01UcUFWQ2RfZUI3WENvOUxqQ3JjNnI4eVNhanNoeVc4NXlQX1dINTI0NVpXUU5KTU9HUkdiWVNTVUlvR3hLUGNvaE5fVVhJWTlQb1EyVmRDckpfQV9YZ3BwYUlPMzBEMA?oc=5",
-   "date": "Fri, 01 Jan 2027 14:58:39 GMT",
-   "vu_le": "2027-01-01T21:10:35.022837+00:00"
   }
  ],
  "erreurs": [],
