@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44710.72 EUR, jour -0.57 %, soit -0.2 sigmas (1 jour sur 1), mois -17.68 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44750.95 EUR, jour -0.48 %, soit -0.2 sigmas (1 jour sur 1), mois -17.61 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -296,7 +296,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404541762.375, PER None, volume x0.46 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404541762.375, PER None, volume x0.45 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -331,6 +331,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts - Bloomberg.com
+- [Chine et Asie] What Moved Markets This Week - Seeking Alpha
+- [Pays émergents] A Tale of Two Halves for Asia Stocks in 2026 - RealMoney Pro
+- [Pays émergents] Economics 101: Why invest in the U.S.? - Medicine Hat News
 - [Chine et Asie] China proposes AI law to prevent 'escape' and other extreme risks - China Labour Bulletin
 - [Rachats et fusions] Global Fund - Cross-Border Private Equity - yespress.io
 - [Petites valeurs en croissance] Core Lithium (ASX:CXO) Shares Look Fully Priced On A 59% Five Year Slump - Simply Wall St
@@ -449,7 +453,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift - The Defiant
 - [Banques centrales et taux] Wall Street : le pire quadrimestre de l’histoire ? - Le Revenu
 - [Intelligence artificielle] US restricts China’s access to AI chips following Nvidia scandal By Reuters - Investing.com
-- [Pays émergents] Daily Voice: IT sector in extended bottoming-out phase in 2027? Narnolia CIO bullish on hospitals, trims... - Moneycontrol.com
-- [Défense, énergie, matières premières] 2026 Portfolio Review: Benefitting From The Great Rotation - Seeking Alpha
-- [Crypto] XRP price at Jan 2, 2027 at 3am EST Crypto Prediction Market - Robinhood
-- [Crypto] XRP Forecast 2027: Back to the Sideways Consolidation as Crypto Re
+- [Pays émergents] Daily Voice: IT sector in extended bottoming-out phase in 2027? Narnolia CIO bull

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T11:50:35.989811+00:00",
+ "mis_a_jour": "2027-01-02T12:00:36.704184+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44710.72,
+   "prix": 44750.95,
    "devise": "EUR",
-   "jour_pct": -0.57,
-   "mois_pct": -17.68,
-   "volume": 91.18685851,
+   "jour_pct": -0.48,
+   "mois_pct": -17.61,
+   "volume": 91.74520259,
    "volume_relatif": 0.56,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.2,
+   "sigma": -0.17,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbUE5VWwxMXNldllHYXZfaHQwOVhDakpaRHpBZlIxVDJCSHVNSi1qQkdnNkxVTVBfRlpyQjdWT0JvOEMxQjhsYVZpdGVybE02R2VDOENIMnNwbi16QXlpbUl3MzFfbmNaNWYwZDBpSEt3VmdaU2o0SjhxMlJCUzdkZWZlUFZRYUI4UzhSRE9NWXljNEZtdjZJdWxnM1hQSmw0QVFrNVZfRm5fYTExYU0wWS1vbw?oc=5",
+   "date": "Sat, 02 Jan 2027 04:07:00 GMT",
+   "vu_le": "2027-01-02T12:00:36.704184+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "What Moved Markets This Week - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FOFIxbHdBRC10M0p5bHhqS19aRjk5RVo5UVNuTHlDQXYta283QU9FUUpQRVQ3NTlqOXhDb3hyNXdCMWx1amdLYndrS2xPRDVuS3dFUGFHOTFhdTE2ZEQzRDcyTXA4aXRVaGx6c0Z2ZExpajR0cFd2UQ?oc=5",
+   "date": "Sat, 02 Jan 2027 11:40:20 GMT",
+   "vu_le": "2027-01-02T12:00:36.704184+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "A Tale of Two Halves for Asia Stocks in 2026 - RealMoney Pro",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVJ2WTRWdXdZZmIwcW9CNXhXS2YtR3dFbUFIVUZPVF80WUgzNjRWS0lMZmRiMGxjYTh0aXRfbERDUGpiMFlnUkU0UUppMWczUUkzNVp6SzVjSW1SNG9VQkxTNkR0RVIyZmpkN2hSRHdwcmFjaElmN0hmUm5MX0lsYTNMVDdHTlAzQlAta1lDazlkUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 14:00:00 GMT",
+   "vu_le": "2027-01-02T12:00:36.704184+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Economics 101: Why invest in the U.S.? - Medicine Hat News",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRE16bmY0bmRTY1dCYkJ1eVFZbUNoTExteHoxRFRYOC1qNHVUS3RaMjZHVnBPcEpqa1FDb3hHNmhnaV94TV9oemdyVDA2VEl5TWFZYU9BcjlZZC12cFl4cDhrUTFSVkNITTFDTExnZHJZNFZUWjZMU2RodVdCUXB5Wm5Pc1RvTzlNczFCVmZrQl9VSHVhMkVVUVFkRQ?oc=5",
+   "date": "Sat, 02 Jan 2027 10:29:25 GMT",
+   "vu_le": "2027-01-02T12:00:36.704184+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "China proposes AI law to prevent 'escape' and other extreme risks - China Labour Bulletin",
@@ -6428,34 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUWVfTl9Wd0VJTkNtNnk2V1dGSUR1X18wYTg0VVBQYktuMWlGeXpDdVExek5pMGdjLUU2T3hYbWszTldXUXE5N3lDdmZZTTZiVDhVZVVpYjZJbkx4QmxaVFZVTzNpWmZNQmd1T3FXX3pFNG5yS1M0RHl1Y090by1FWHVna0ZOZlRsNlc1Z0s4SHJUZkVWVGx6Q1NvWndwbC02Y3pRMklHS3FhbUJEblRFSDFsVmpqZi02aXcyamNocjhyQlJzTFE?oc=5",
    "date": "Fri, 01 Jan 2027 20:04:02 GMT",
    "vu_le": "2027-01-01T20:10:56.975475+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Jan 1, 2027 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWk1kekpvcnFmVjFqU0Z4VDc2eWJGMEtPQzVwcjhWWVNIc3VQbVdDaEJrbmhpdjRSVkVzZHdCR0g5MlFhUHhGVDdZVHhaampEcGJHbEttVXFKZGVoZWRGLTh0bE9aZHJwLXd1YVo4SVJYeFlzSEw0N2xlV1lSU2NfR0M2U0JqanJqMXdoYjZKd1g2b2lzbGc0bzVuX3ZqY1lBcDZRWkxQdHk3WDBG?oc=5",
-   "date": "Fri, 01 Jan 2027 19:05:40 GMT",
-   "vu_le": "2027-01-01T20:10:56.975475+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Fell 6% in 2026’s Final Session, Closing Below Where Jim Cramer’s Trust Bought In. Can ANT Stock Hit $175 in 2027? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOSnBGQlU1d0ZsU3FNM1BLQUVGVXRPY25Fd2xkZ3k5dVdqRWFnMmxOcndhRE1EUjdNcUhjbjBURW5vUzdDUWstdDhxZWpheEJwQ243cFVjNE9hTVBEWm9ibmRPdVppTnR0czV2VmdRS0ozNWJrcDN4SlNfemhLR3ozS3NJMnhPV3dRRXp1S1psYWxUSUV6dms5R05XMTVpWG9kc2JkMXVoNG1RLW8wMldxLWt0MWtqanNDUzZfV2J1WmVSQmFXWlNwY3pQUWx6T1JaYUlwTXM5M18zMnJ0eGUxWGZsWEVXWkNpaWxFSlBWU1ZubFpudTRpdE9LWi02aGp1UW9tWUNWUmRReWtITlpNUDg4RE5PLUN5XzJma2FYUmFFU09teVp3bFBn?oc=5",
-   "date": "Fri, 01 Jan 2027 17:52:01 GMT",
-   "vu_le": "2027-01-01T20:00:38.510871+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Enedis coupure : 550 000 foyers sans électricité après la tempête Eric - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTFI5WUFXQTUycktDX1YwZi1Icjh5ckphdXhtZXlNNVFGZXBaNFhjVnVlQ3FlYUo2V082MFpHYTZkY3ZqYXFxVzg1ektBRVMxeE5OLTV3THV4X0hZVzNPOHNTU002YURpa3dieDlZR3ZlUkNNOHo2RnBycVBKdFIzTWpNUFkxX2ZsREZhRGNxUGVlbVIyajlXeHNwUTRURVotOXF4azNmck05NHZwQjYxSnFEc2tERWJzVGU2YXpQVFIzT1ZHbWM1enRLNlBuQ09Rb2w0?oc=5",
-   "date": "Fri, 01 Jan 2027 19:55:00 GMT",
-   "vu_le": "2027-01-01T20:00:38.510871+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Should iShares Russell Top 200 Value ETF (IWX) Be on Your Investing Radar? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT0lnMUdVbnRDSXlOVGdoQTkzTGpNdzBmOUxRUG5VTVVtT25tb05tNEczMENIQmpScjVTbDNQczFXZzRoZ3hPNEhOdl9BM2dQWUgtaFIzeHVFeEY5ZGdVRWFTazRHXzBiamZ0dmd2U0NTRkl6SjZlRWFRdGNFUFprakVSWDFRcFAyMGRQMGhWeVRoUFBJOC1BUFBR?oc=5",
-   "date": "Fri, 01 Jan 2027 10:20:02 GMT",
-   "vu_le": "2027-01-01T20:00:38.510871+00:00"
   }
  ],
  "erreurs": [],
