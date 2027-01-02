@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44447.82 EUR, jour -1.15 %, soit -0.4 sigmas (1 jour sur 2), mois -18.16 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44275.7 EUR, jour -1.53 %, soit -0.5 sigmas (1 jour sur 2), mois -18.48 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -196,8 +196,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -332,6 +332,15 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Petites valeurs en croissance] Opendoor Technologies (OPEN) Launches Rails To Bring AI Title And Escrow Tools Enterprise Wide - Simply Wall St
+- [Petites valeurs en croissance] What Fortinet (FTNT) Bulls Got Right Before A 169% Jump - Simply Wall St
+- [Petites valeurs en croissance] 3 U.S. Automaker Stocks With Domestic Plants Facing New Tariff Pressure - Simply Wall St
+- [Petites valeurs en croissance] Constellation Brands (STZ) Faces An Earnings Test As Undervaluation Narrative Holds - Simply Wall St
+- [Petites valeurs en croissance] Coupang (CPNG) Is Getting Fresh Attention, What Is The Market Weighing? - Simply Wall St
+- [Petites valeurs en croissance] CoreWeave (CRWV) Valuation Stays In Focus As AI Capacity Shortages Meet Funding Questions - Simply Wall St
+- [Défense, énergie, matières premières] Investors Should Have Cybersecurity Stocks on Their Watchlist - The Financial Express
+- [Crypto] US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery - Yahoo Finance
+- [Crypto] Has Ethereum Historically Outperformed Bitcoin When Recoveries Begin? - 24/7 Wall St.
 - [Marchés mondiaux] Wall Street Stocks Fall as Oil and Treasury Yields Surge - cwibc.co.id
 - [Crypto] South Korea's landmark crypto bill stuck in limbo over two major sticking points - The Block
 - [Banques centrales et taux] Taux de change du dollar américain aujourd'hui (2 janvier 2027) : Le dollar américain continue de maintenir sa force en ce début d'année 2027. - Vietnam.vn
@@ -436,14 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic Stock ANT Ends 2026 Falling Despite Bullish Analysts as SpaceX Dispute Raises Questions - FXLeaders
 - [Anthropic] What does 2027 hold for the Anthropic share price? - Yahoo Finance UK
 - [Anthropic] Anthropic Faces Lawsuit Over Claude Desktop Device Checks and Data Sharing - The SOFX Report
-- [Résultats d'entreprises] Retire on Dividends Alone: The Super-High-Yield Stocks Boomers Never Sell - 24/7 Wall St.
-- [Petites valeurs en croissance] Ceres Power (LSE:CWR) Stock Could Be Below Fair Value Today - Simply Wall St
-- [Petites valeurs en croissance] IG Group Holdings (LSE:IGG) Stock Stays Cheap Following Its 50% Five Year Gain - Simply Wall St
-- [Banques centrales et taux] Enedis coupure : 550 000 foyers sans électricité après la tempête Eric - Le Revenu
-- [Crypto] XRP price at Jan 1, 2027 at 4pm EST Crypto Prediction Market - Robinhood
-- [Crypto] How crypto VC changed in 2026 and how liquid funds traded in a bear market - The Block
-- [Crypto] SOL price on Jan 1, 2027 at 3pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Fell 6% in 2026’s Final Session, Closing Below Where Jim Cramer’s Trust Bought In. Can ANT Stock Hit $175 in 2027? - The Globe and Mail
-- [Banques centrales et taux] Enedis coupure : 550 000 foyers sans électricité après la tempête Eric - Le Revenu
-- [Petites valeurs en croissance] Should iShares Russell Top 200 Value ETF (IWX) Be on Your Investing Radar? - Yahoo Finance
-- [Petites valeurs en croissance] I'm Pic
+- [Résultats d'entreprises] Retire on Dividends Alone: The Super-High-Yield Stocks Boome
