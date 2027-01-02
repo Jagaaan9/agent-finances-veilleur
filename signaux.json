@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T13:10:37.801246+00:00",
+ "mis_a_jour": "2027-01-02T13:20:35.361203+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44593.83,
+   "prix": 44619.94,
    "devise": "EUR",
-   "jour_pct": -0.83,
-   "mois_pct": -17.89,
-   "volume": 94.67357932,
+   "jour_pct": -0.77,
+   "mois_pct": -17.85,
+   "volume": 95.00245891,
    "volume_relatif": 0.58,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.29,
+   "sigma": -0.27,
    "rarete_1_jour_sur": 1
   },
   {
@@ -453,7 +453,7 @@
     "mois_pct": 31.06,
     "volume": 506059,
     "volume_relatif": 0.49,
-    "capitalisation": 1175139236,
+    "capitalisation": 1175139279,
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Producer Manufacturing"
@@ -530,6 +530,20 @@
    }
   ],
   "États-Unis : volumes anormaux": [
+   {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
    {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3658,6 +3658,55 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic Sent Your Claude Chat Titles to a Third Party! - Medium",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVRNcFJOdko1bm5YSzROMTVaVXRIc05hd3AxMXJrZlFxeDh5bFlHWHJTb0lmZUt4UlRLeXlBTEhNTTByRW9mSHVJVmpJanRmWEdfalY2V1BtUHNfRFlfc1hnQ2Z2TGdiTzlVZ0Z6dnVPaXN1dXBjWXZBRlR5MjQ2eV9wcWR6ek1oVlRBMGJ6eTNNOWhYSnNsdzZ1TVBDOENueXZvQXpn?oc=5",
+   "date": "Fri, 01 Jan 2027 13:51:43 GMT",
+   "vu_le": "2027-01-02T13:20:35.361203+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Smart Investor: Can the Healthcare Stock Rally Continue, Best AI Stocks, and IPO Outlook - Morningstar",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeFdNUW9NU20yNk9xQzhKdVFRQ1NNUWRLRmRlVzRDU3d3ZDZKc2J6cGhUbUFmazJXT09RLUpGenpyOXU1OHpXazFvWkZjYTh6LVpuSTJSdDUwemJjQ1I4YkxrZ3hKZlloWnYzRUpmdHJxckd2OW5XbDdBRXBlSTFjc09zdllvVVRING1aVm96QXRFdmZCU1ZWQzE0UFBuWWhLOTJZUVhnbW5JVTRoYlBGeVVzZw?oc=5",
+   "date": "Sat, 02 Jan 2027 13:00:00 GMT",
+   "vu_le": "2027-01-02T13:20:35.361203+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Freeport-McMoRan, Southern Copper Rally in Pre-Market as Trump Imposes 15% Tariff on Refined Copper Imports, Rate Set to Double in 2028 (UPDATED) - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORm9wdmhKSlRlUk5FX19udTJhdzYwOUJtZzZpZGxxNkFpVWZvUDIzWUxjd3FkdWhFcF9RMTlUQ0NRZF9CQ2hEeXFTTDN1TEVFRXpBeEZzWGFDWlFwWnQxUTJhQVNWMkxWZmFWeGJJWkR6bkUzVXExMVVhWENHMHRVdjV4b2lKVHZfczRwenlJblNwY2lVSTI0TTE5UldHbWRoMVBmQmpGMzFscUhGM3RRQWNuTGU3a3VWd2hLbTlXZWoyS0dvcWEyOVdqX0RxZ0R5OU5aUmRzVjM4X09GVXNCdS1WbmtXS0hVaEpVSW1YTzlmNVFUbHRnNWtFaUpvazBLWTA1REJDMEJrcVhuOVE?oc=5",
+   "date": "Sat, 02 Jan 2027 08:10:08 GMT",
+   "vu_le": "2027-01-02T13:20:35.361203+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Le groupe Air France-KLM devient \"Aravel\" - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNSmVXNTJNV1Z5TlNTR3N0dmI1bnlqcEswMEowVmx5Wmx4aG5CYVJfdERZeVlmNWdTeS1PTVJkYmRMczVHZGdUdGhKRFpOX21RX1Z0WUFhc2YtamYwME52U2ZXcHV5RGw3eTlEejFTZll5OUZNaTVoRk5yblJod0JCUEUyY3lOV09EenlZWldJemFTeG5wSDVZTjlhNFJFS0I0RlRHNWFrRmtTZzVVckY0U251N3BYalBKeTJYNzA4MThiNklDc2ZUQThNZ3dNa2R4X1ZBVTFDNnJ0NGYxSjlqVndzTkxmMVVaZ1Btek14cUpQMlNJUGUwN3NCRjhyYlVKMk5LSld5Z1lmQlk1dlN4UUFZUUtlVkV5LUs5dkRQVVhLazA?oc=5",
+   "date": "Sat, 02 Jan 2027 05:52:00 GMT",
+   "vu_le": "2027-01-02T13:20:35.361203+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "The Pentagon gave SpaceX a $2.84 billion no-bid AI deal, eight days before Musk joined its war panel - astig.ph",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOclB2ZzhLb1V3amNsYmdKNWlJSk9aVi13elJhTmx0U0ozZ0pYVzlwcVNOSDdqcnB2V25ualgta05VNV9VMWtSbUZMZ3ZiWkxyZlA1NDF5YVN4YmZfdkNqV2Q3NGtfMVdzQWhRWVp6MF9WWTlMcmIwckRYVHFoU1BBSjVjT0xRaW9WejV5TXBuT1RoUQ?oc=5",
+   "date": "Sat, 02 Jan 2027 13:08:48 GMT",
+   "vu_le": "2027-01-02T13:20:35.361203+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Why Lockheed Martin (LMT) Is Back In Focus - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT1VfOEJXRWFDRDd4dlBHa3dKNFpYaFlxRi1neEJ0cmxsZ19qR1kxM1BGc250NVJsblB1ODlYTzE1dnVQUFNBaU9nUWlyUy01VkhyTWNmSEdvU1RIZmZiV1FLeHNUVFRpZDRpT0NQaFU5SDVXZWJpNVJTMGx6dHRocF9NYkRKTmVBR1BvRTZndzBLcGhBYVlQbEliZ1JuRGlObzlHYW1EMHdDXy14LUFoVG5qZWtVUlk?oc=5",
+   "date": "Sat, 02 Jan 2027 13:07:35 GMT",
+   "vu_le": "2027-01-02T13:20:35.361203+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "IPO Calendar for: - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlJYd1dWSGNFU0lSVzVlQ1NEcGVWdDUzdllHbFlwYlNVQjN1d1BSY21YQVJ3MXNrMTJnX2ZFZU1vQ2xlMzlYOUdqU2FrNWp0SnV1M0k2ZWNGQVBLR1lhRHpzS01kU0pjYXlDM1VQNmxjUERISmcwUno4azlodEJjRUtUN3NmdFJjRUFvSHA0NA?oc=5",
+   "date": "Sat, 02 Jan 2027 08:03:28 GMT",
+   "vu_le": "2027-01-02T13:20:35.361203+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Proposed Class Action Accuses Anthropic of Using “Umber Finch” in Claude Desktop to Quietly Inspect Users’ Computers - Yahoo",
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYXNSUXVncDI2QXZWejBzT0s5bDIwZFNvcEhaOVN0andlRVZGdVBGcEpkWDBVOUduT0lCR3ZzTUswa3pXUGFWZk56VWNpV3VIRXVyVTNvNTNrT2F3S3dhNkFSR2wtX0o1UnRGMnRfRng4YU5mUW1odzc5bks3d3hNVnVBUk92N19VTEpwTENuZFJvNXhaLTNTeQ?oc=5",
    "date": "Fri, 01 Jan 2027 15:17:38 GMT",
@@ -6406,55 +6455,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqVE1ZRHBpb0lvRU9JcFl3VmltZmNJS2QtaGl2LTBZcUNjcm5FMFNHMnJKWVJhZXBzV2RMOXZNWlRaeEJDLXl5WnVJUTdvVENQVGJsckp3dVFHZjFqa2ZfZDBaUTBNUQ?oc=5",
    "date": "Fri, 01 Jan 2027 20:07:52 GMT",
    "vu_le": "2027-01-01T21:40:51.588464+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "FedEx (FDX) Stock Still Looks Undervalued Following Its 65% Run - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODJqVU9wTWFhSTlhdnZOdVdYTi1aSEd2VS05SVN6UnhDRkwzS1NWVDFVbS1iZU9CdWUtcGF4eFFFY2NEcGE3S2hzdlM1R085bkp4ZmozNVVZZ2ttSG56RUVqc2ctb3lDb21ta3UzS0VkbHQ0d2J4SjNlNW16MjZ3YnktZkpZT2V2UnZVNGl2NXFieTdzMUlkc0RNSFpsTTM1dzJkc2pqUzJLd3N2RGlEV3JSbER4UEZhdUZlTkJpRUVVeTlMQXfSAcsBQVVfeXFMUHBSdzlDR1Q1dDU2MmljcHFVRHI4Rk5wMWxRekhxNjJUU1F2VzItYlVlNjRIWk01bi12ZVVsY1JnaUhhd1JYb2FFTGkyMVRTQUZOWFJKYjUxSjlOQzhUeUlHbndZUDRvNXlLWjkwNDZfcWRibmtGdkh5ZWlWT1ZhUlhpZThuY0s2M3VmR0V4MVhqWlFuMGZ5d2R0REZfYUhtWDYzTzBVMll1SHFxdFd3YzBZenBHMEpFaUhzLXdJWWRDSVRkLUgycWw4cDQ?oc=5",
-   "date": "Fri, 01 Jan 2027 21:14:24 GMT",
-   "vu_le": "2027-01-01T21:40:51.588464+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Jan 1, 2027 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaXJabVJJaE9GUGNrTG9HemFjTzZveUFjY0xJeWpDaG95ejFxTGV6Xzc0MW00bGtad3VKM2d3LXNGTGNReDdoQ29qYWlqcHYwMjN5VTgyX0M5UWhJZDJTM2V5ZFA1S2tIaWo5aGtzR2tMb3l0anhRQUxqRUk0WEs3aGRJR0lMZHlWeGxZaDl3NENid21Wcl9MS2VuWk5PZVNXRDFIVzVCU3V3aGZ0?oc=5",
-   "date": "Fri, 01 Jan 2027 20:03:49 GMT",
-   "vu_le": "2027-01-01T21:40:51.588464+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Can Stellar Stay Above 10 Cents After Another Losing Year? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX0ljTUxoa2hxbllEVGxMSjhyNWctVFl5Yy14Uk8td3hzN2lfdFBTX2xxV0VnSEV6SVBQRGZoQkp0QkVUU0xoUV9pZ2tqclpQUWpDVV9XQ2Y2MS1USHFxTV84T3JHMEM1WVh6N1RWbUplRVNkc3dXRnVYWlZETVpocDFQN0xmbXRTWWo0Zjg1ZS16bTRpV2tHWU01QzJQSDBzWGVyOUF5SHlnakY4M3Q5TUpiUFNMbG8?oc=5",
-   "date": "Fri, 01 Jan 2027 21:36:00 GMT",
-   "vu_le": "2027-01-01T21:40:51.588464+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift - Forbes",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZWd2elhRdk1kdko3amowb1d1OVRGNHp6Xzhhc2hkUmR2TFMyMy1yeGFmTnBFdTdIQURycWdta3ZudFNMVGJLVDBEMVFRMGNOa3RBcm83aXRUZ3pkSzNuNi1DSkVMUXR4YWxITXRmZ292MUJBU011Ml94MzhyWG0yQzdoVUxvNHoyaVZ0bldubzhLUVhLRWJuM3A0Nm95djRoWlB3dVRteklqOXR5YmlaT096UkE4eWQ1RjBZ?oc=5",
-   "date": "Fri, 01 Jan 2027 05:05:12 GMT",
-   "vu_le": "2027-01-01T21:30:36.498291+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le responsable de l’ingénierie d’Anthropic présente ses excuses : il reconnaît des manquements dans le traitement de la vie privée et annonce un examen des pratiques de collecte des données - WEEX",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPN3dqcWxMOXZZQ0FzbGI2OGlQNzUxRXg2cWRrZGNYc2R6bk81Q09oaDlITThFTHVLRWhWU3pERU54UjhhLW5iYVdIc3N1bGxJV3lobDF5eWZSWHBjMjJkcmhwNzdJWVIwcDY0ZzB3Ulp6UVJsZnQzWDlUQlVIb2pFUnVfWmlhM1RLaWxxVUgwLXVfeEE4bVdCT2MtTVR4aXV2RFZnalNpak4yYVVJQWVQcmg4cDNOaVVZMXN6SXFIYVFXVXNwclVncHZ4TmFpa2JHUG12ZU1QTWNjZGtReXNmWTB2ejEtTWhlbG1XUUtBUExhcWtxNWhhYW9n?oc=5",
-   "date": "Fri, 01 Jan 2027 05:14:46 GMT",
-   "vu_le": "2027-01-01T21:30:36.498291+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "China Merchants Bank Stock In Focus As China Tightens Financial Rules - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSDVUOTlHMUVyUk1XajhZWURmSmd6UnNPUUdhUTB3ZjVoX0dPaDlDc3poVEVjNTNhU084TUtFR3g5N1pYVVB0aDBGc2htbWctRlBETkFrcUZ4Rm9sVHNIal9IZHZ0cV9hNE5rUEZlYTN2THlLRVdoM05CX3k0bDdhRVcyOThET2MxanhiXzMtS2lpa1ZBVG1Laklxa0hpMmtCOHIwOGxmdDQ2REtfYVJaTTZndS1BdUtnTTVRanBfSFloNkhLY3lpUEoyZFA1Q1cyaUpkUEMwdEJ0bmvSAeABQVVfeXFMT3ZCOHItdHdrWEFyOVFVMHpSMkQzVzZjYjRockdBVHpIQ2o1Z29POE42eDN5eEgwUUE1M3A5V0JQdnBuTHFMUFZzQXRvZHYzZzJjbkZhWVZGWjRhR1dCc2RnakZPNzljMDdzMWM5bXNTZUxhOTNuQTlLcWhGbV9RYldJWTRqd2NNRldfLW15VTVyWTJ4UkJzclFYRnNmR040aklhSTBtLWxKODNnNzdmVG43YU5IcVowVC1iT2VQMDdsVEdYdS12ODMwWEV2cjVOZVFBRmEyUXh0cW1YU2hOaEc?oc=5",
-   "date": "Fri, 01 Jan 2027 21:15:21 GMT",
-   "vu_le": "2027-01-01T21:30:36.498291+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVVozNjNod3FnZ1dhR01iaUxfbDhmenFNbHlMTFJQODB5U04xcmtxRjR0Y3pXVTMzU29pSXRsdHlvdUtMcUR6TjdUU09UeDBpWmZ1ZC1LSHVqaVFWcWJacVBYcW9JdTVmVm55Nnh3ck9vaWFhZWhURHFVN0ZET2QtV0JRX2ZKTWIzOFRzQTdVYzM1RG5HT09JZ2FPNi1UMnhkWHltZm1FVkUta3YzXzdURXZPMWVCYUFDaXV4RW1qVkRhUVFXd2x6MTJHaTZ6UnMzOHpoOGllQklKZkRxLU1HZXdDR2lYOE9HRUJKREFBR3kwczBnQkIwT2pRV1VuemNFRGVsbFN3WDFuQnJjSE14ZEVXVzhlLUx0akEtMmtMeFFaSGs?oc=5",
-   "date": "Fri, 01 Jan 2027 19:03:30 GMT",
-   "vu_le": "2027-01-01T21:20:47.739587+00:00"
   }
  ],
  "erreurs": [],

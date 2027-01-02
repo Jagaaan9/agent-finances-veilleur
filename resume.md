@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44593.83 EUR, jour -0.83 %, soit -0.3 sigmas (1 jour sur 1), mois -17.89 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44619.94 EUR, jour -0.77 %, soit -0.3 sigmas (1 jour sur 1), mois -17.85 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatility Stack », recalculé chaque heure ; ce sont des mesures de risque, pas des conseils) :
@@ -54,7 +54,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 334039059.29142, PER 4.0, volume x22.53 la normale
 - EverCommerce, Inc. (NASDAQ:EVCM, secteur Technology Services) jour -14.56 %, mois -12.46 %, prix 5.69 USD, capi 999358440, PER 34.0, volume x1.95 la normale
 - JetBlue Airways Corporation (NASDAQ:JBLU, secteur Transportation) jour -13.13 %, mois -23.82 %, prix 2.91 USD, capi 1098093879, PER None, volume x2.18 la normale
-- Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour -11.72 %, mois 31.06 %, prix 3.84 USD, capi 1175139236, PER None, volume x0.49 la normale
+- Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour -11.72 %, mois 31.06 %, prix 3.84 USD, capi 1175139279, PER None, volume x0.49 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -11.61 %, mois -10.61 %, prix 1.18 USD, capi 309021237, PER None, volume x0.18 la normale
 - Lee & Man Paper Manufacturing Limited (OTC:LMPMF, secteur Process Industries) jour -11.32 %, mois -9.61 %, prix 0.4127 USD, capi 1784796693.77373, PER 5.6, volume x7.7 la normale
 - Arafura Rare Earths Limited (OTC:ARAFF, secteur Non-Energy Minerals) jour -10.65 %, mois 4.15 %, prix 0.0954 USD, capi 648442905.7017, PER None, volume x0.64 la normale
@@ -62,6 +62,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - ARS Pharmaceuticals, Inc. (NASDAQ:SPRY, secteur Health Technology) jour -10.55 %, mois -10.79 %, prix 3.265 USD, capi 328225225, PER None, volume x1.02 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - McBride plc (OTC:MCBRF, secteur Consumer Non-Durables) jour -0.84 %, mois -6.12 %, prix 1.765 USD, capi 287815532.6529, PER 7.9, volume x355.91 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 333727714.76940006, PER None, volume x151.18 la normale
 - Wynn Macau Ltd. (OTC:WYNMF, secteur Consumer Services) jour -4.61 %, mois -11.18 %, prix 0.4402 USD, capi 2332542914.63781, PER 6.5, volume x90.15 la normale
@@ -71,7 +72,6 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 253125000, PER 103.8, volume x45.68 la normale
 - Extendicare Inc. (OTC:EXETF, secteur Health Services) jour -3.14 %, mois 2.62 %, prix 21.58 USD, capi 2048234805.1297998, PER 22.3, volume x39.3 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 736467517.0376999, PER 8.5, volume x32.19 la normale
-- Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 458341606.2018, PER None, volume x28.89 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 8.33 %, mois -57.24 %, prix 3.25 EUR, capi 358675432, PER None, volume x0.57 la normale
@@ -328,6 +328,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Sent Your Claude Chat Titles to a Third Party! - Medium
+- [Marchés mondiaux] Smart Investor: Can the Healthcare Stock Rally Continue, Best AI Stocks, and IPO Outlook - Morningstar
+- [Marchés mondiaux] Freeport-McMoRan, Southern Copper Rally in Pre-Market as Trump Imposes 15% Tariff on Refined Copper Imports, Rate Set to Double in 2028 (UPDATED) - NewsBreak: Local News & Alerts
+- [Bourse de Paris et Europe] Le groupe Air France-KLM devient "Aravel" - Bourse Direct
+- [Rachats et fusions] The Pentagon gave SpaceX a $2.84 billion no-bid AI deal, eight days before Musk joined its war panel - astig.ph
+- [Petites valeurs en croissance] Why Lockheed Martin (LMT) Is Back In Focus - Simply Wall St
+- [Défense, énergie, matières premières] IPO Calendar for: - Yahoo! Finance Canada
 - [Anthropic] Proposed Class Action Accuses Anthropic of Using “Umber Finch” in Claude Desktop to Quietly Inspect Users’ Computers - Yahoo
 - [Défense, énergie, matières premières] Investing in Applied Intuition | How to Buy Pre-IPO Shares - Securities.io
 - [Défense, énergie, matières premières] DrJaguar8 | BREAKING NEWS: Renewed US-Israeli Strikes Reported in Iran: Global Energy, Technology and Investment Risks Intensify 01.01.27 - Moomoo
@@ -445,11 +452,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Trump escalates US-Iran war again with fresh strikes: What it means for India - The Times of India
 - [Crypto] Bitcoin falls 4.3% as 2022 bottom pattern resurfaces - Crypto News
 - [Anthropic (FR)] Bourse : pourquoi regarder les cours des actions ne suffit pas - Le Figaro
-- [Banques centrales et taux] « Un nuage d'incertitude » : ces grands chantiers qui attendent le successeur de Christine Lagarde à la BCE - Les Echos
-- [Intelligence artificielle] AI chip boom drives South Korea exports to 53-year high - ET Manufacturing
-- [Marchés mondiaux] Nvidia stock forecast 2027: Is the 50% selloff a buying opportunity or a value trap? - www.equiti.com
-- [Bourse de Paris et Europe] FORVIA Cours Action FRVIA, Cotation Bourse Euronext Paris - Boursorama
-- [Chine et Asie] CNOOC Limited (0883.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Petites valeurs en croissance] Is United Parcel Service (UPS) Reasonably Priced After Its Automation Push? - Simply Wall St
-- [Pays émergents] Indonesia's stock index lost about 40% in 2026, worst of major markets - MLQ.ai
-- [Anthropic (FR)] BYD Electronic confirme la 
+- [Banques centrales et taux] « Un nuage d'incer
