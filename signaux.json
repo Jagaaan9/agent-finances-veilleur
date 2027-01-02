@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T15:50:52.280184+00:00",
+ "mis_a_jour": "2027-01-02T16:00:35.394028+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44105.37,
+   "prix": 44547.32,
    "devise": "EUR",
-   "jour_pct": -1.91,
-   "mois_pct": -18.79,
-   "volume": 150.57174782,
-   "volume_relatif": 0.92,
+   "jour_pct": -0.93,
+   "mois_pct": -17.98,
+   "volume": 153.43016398,
+   "volume_relatif": 0.93,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.66,
-   "rarete_1_jour_sur": 2
+   "sigma": -0.32,
+   "rarete_1_jour_sur": 1
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341606.2018,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China condemns renewed US-Israel strikes on Iran - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnVGdGWmo4QmJONVJ2R3dTbmhVRVJJQlhSM3FyMG9EelM0MzNEakFsVUVnREZLVHUwaGpaRm42TTVSbzFMQmJMZ1RpdmtpaFpfWGNfUTN1dHM?oc=5",
+   "date": "Sat, 02 Jan 2027 10:04:59 GMT",
+   "vu_le": "2027-01-02T16:00:35.394028+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US chip law now in force: top Nvidia AI chips are barred from China - The Next Web",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMTRTUXBOWjdRRzUzVWFaZlUycjJna21JdVUxWGR6clk1X0x2T3FIN2o2VUwtLUg4YnZZRU0wUjc2M3hiTHRQWFNVSzBYOFhkRTRNRWtZNFZRWmRVNkh5VkNNejcxOVY3N2ttY0VkblZMSzJpeDBhNmc2Q3Bpa1dpNG53?oc=5",
+   "date": "Sat, 02 Jan 2027 12:47:19 GMT",
+   "vu_le": "2027-01-02T16:00:35.394028+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Jan 2, 2027 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWkNBXzZrZklHb1RBVWhkVVYtME9iOXJxWGdBT2VYamNiT1Z4RFRjS18weTRyQ09hNXFhWUhZMXlUa3ZqNENUd0pBMDZ2ZGUwTV9NVlQ2ZGtGdTRHeHRtU193OTRkWVZ4MUcwUXgxZjVBODVET283RWxpdlZUcE5tNHZPM2RqVUJJZDg5Q3M3MGdxX2M5dlFrTzVVQWE0MWYzeTBsbnY4Vk9vd3NXc2c?oc=5",
+   "date": "Sat, 02 Jan 2027 14:04:53 GMT",
+   "vu_le": "2027-01-02T16:00:35.394028+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "US-Israel Strikes on Iran Wipe Out Bitcoin’s New Year Recovery - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUa2I4cGhRaFl2T0VfTktLNnQ5SU1weUVuS1ZOUGd5NjBkMW1SMkdjZlFOZ01aSDdwWkFiSVMybEhuQ21COENqWnJPajg3cUhtWlRpYjA0WERWT2IycUluZHdRSTZvWmU5dHk0Ymx2YTEtQ29RQ1lrc1JJTQ?oc=5",
+   "date": "Sat, 02 Jan 2027 13:23:19 GMT",
+   "vu_le": "2027-01-02T16:00:35.394028+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "What Is Anthropic (ANT) Signaling By Slowing AI Development For Security? - Yahoo Finance",
@@ -6428,34 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnY1X25qdGVtbDl1TWpoUy1aOEwxMnFMY25iVVJuTlczUHFtbHdFa2xpazIyaEJoamh2aHh4YkRqUlp1OFg3N0tMMS16alc5S2hDZERxTzRYWUVad0hySVU5ZTJZeE9GUFhOQzdpbDB6NGdNeGtUMkNoaVBfa1Q4dEhfVDY1R0gyUHZnUnYwYWFoS2s?oc=5",
    "date": "Sat, 02 Jan 2027 00:50:06 GMT",
    "vu_le": "2027-01-02T01:10:35.070519+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Swiggy shares crash over 8% after rival Zepto raises Rs 444 crore as company eyes IPO. Buy the dip? - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWl80VV9aeVgtRWloSDh6U29CV2ZvYWhuWTV4eWtsOVFKLTQ4QXQ2blp4SkdWOW9icXZGalFvaTJMSFlMeGlpYkNpdjNPNVJXbU9XaWRSLUJ4eXYzQ2Exc1kwdHZaT040LUdRWmRjYjVPTjNJeng3UEx4cTVLNElRazRxR18wWS1KaVJJeUtQNTgtekRkekxVZHhPeEMzUlBMa0x2Nm02QmJ5azRlQzk3NUtkMVNtVTIzYkdhNVMxTDFsdlFSYlhYVFZ1MlFod0FXU0FZNi1KTU43c0RrNlVHQllBaEx6T0cteXJKZUVrblQ3NXR2Wm1xUmVqVDJzNDDSAYQCQVVfeXFMUDZJVUR4Q21UU2I4X2NlOUZ2TzBTN3ZxNklRX2trOUtEaG1jZHpRZXFKYjdXeFR4M1FELUk4WE15MVB6N3I1U2QtcGlWYkotSnA1ZXlRb1FsTHEwaXhpQnM2amhIaE12QV9wQl9Jc0hVclhjZlBkY0ZrcnoxZVlGS1BEdjZUSGtuTVljZE1FUHJXZTBYa1pzeUVNZG5lV2tfTmlfcVdIb29uTGxmaVc4ZGZBLW1SYjRVbVBWVFAwT0JQV3pBRjVpQllyZDBOWUh4bUVfcmlhcHdFVjdlOU1kRk5jTlE2RWZGR2JBNURiYWZDa0gwaVhZT25vajVsTUdUaHlqR1I?oc=5",
-   "date": "Fri, 01 Jan 2027 07:35:21 GMT",
-   "vu_le": "2027-01-02T01:10:35.070519+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "George Sard - Co-Chairman, FGS Global - yespress.io",
-   "lien": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Ucmp2Z1NxbTNPbXpNU2owSk9lc1M4UTVDRXh4cDBsRDJMMEE2dVZ5Z2RmNVdGRmx1OS1CWkgtbXpGQmRMd1E?oc=5",
-   "date": "Sat, 02 Jan 2027 00:13:43 GMT",
-   "vu_le": "2027-01-02T01:10:35.070519+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "PEP Stock Looks To Snap 6-Week Losing Streak: Goldman Sachs Trims Price Target But Sees ‘Decade Of Growth’ For PepsiCo - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWTFRaGRMZkVaLUlFRjNEeTV0eXFZVWdSOVZwUjJSVHhzVHRWZ1AxTDFmQk1fNTVCUTVwSWpiRWZOOXp6azNDWG5iWV9SMTNwZS1MQUg3LWQ3b3NCdldic2lKWXJGLVVMd05GMkkxT1VFSGNFX01kQ2c3eUgyaVNmU0ZRc0h0X2hMNGFLb3RQblV0R0dCVTlsa203QmJIcXVqY1l4Q05ybXQzaFRvaHNaY1Naa093SWxaOFJGUi1JbWNoZ3lvMmdpWmF2ZXBSVFo3MFBaSFVucWNjZmNObTNwU2dkbEtwVGtEaDl6djBzLUFvX3RoS3JqUEZKVnQ1czFpQnpIZmVNOXVVbklm?oc=5",
-   "date": "Fri, 01 Jan 2027 08:43:34 GMT",
-   "vu_le": "2027-01-02T01:10:35.070519+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "AI, Defence, Energy: Morgan Stanley's Chetan Ahya Sees Four Engines Driving India's CapEx Supercycle - NDTV Profit",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYmxtU1VsamhWR25TVUc1X1R5bTlnT2U3Y2cxVVZKN01yaWp3SlJTQjFENk11MGN5QWF2bE5kdE1QclFHT3RmNWx2b3JsZWlJcFI4ZWNOMVhIZnlhTU5jOU1qVWZsZEZiOGViRWQ2NmRWZWVrVkJhY1FvX09JendVSVNHaDhBLXZsRk15cEo2LUxtYktJVnZmYTFpUVNWNE5TWFlTWDRvd191YTFEeGtTVm5GbEx3S0lFeHE5RUtPdWlnU3JBNGdsWHpnb3JtRFhtc0MwVld30gHeAUFVX3lxTE1WdDNGWUVVTmdzN3ZvMjlRekFHVjlaaWFYempjTUFTZ3ZRaU5PMmxOcF9VR3pHeXMyRUo1V2didHBCQkExS25icDZPM09FeWFOdnlkX1BLWURndWRGTDRxU29neFNVQ2dTRmVLa09jbW1EREVlbS1SMFpmaHQyMS1jT21NVTB4ZmxkTXM3LW10Vk5fay0tUHplaXFtOWtLX3RTOXNBbklMbFF5Z3pfZ003U3VfY1BHWkRONXp5LVVrUmJjOEVoWHA1M0xrYjZOSms1dXNJeFFfTE56QW04Zw?oc=5",
-   "date": "Fri, 01 Jan 2027 06:41:40 GMT",
-   "vu_le": "2027-01-02T01:00:36.148864+00:00"
   }
  ],
  "erreurs": [],
