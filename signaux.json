@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T14:30:35.871083+00:00",
+ "mis_a_jour": "2027-01-02T14:40:35.344314+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44415.47,
+   "prix": 44461.03,
    "devise": "EUR",
-   "jour_pct": -1.22,
-   "mois_pct": -18.22,
-   "volume": 117.28289154,
-   "volume_relatif": 0.71,
+   "jour_pct": -1.12,
+   "mois_pct": -18.14,
+   "volume": 118.86585546,
+   "volume_relatif": 0.72,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.42,
+   "sigma": -0.39,
    "rarete_1_jour_sur": 2
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "INTC, EVAX, RCAT Stocks Move Higher Premarket — What’s Driving The Rally? - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMUhFMUNkaTFlZ1pSWDRMTmxHR25qQjMwRFZtelZ4SVhRSzVfOEJzUzNPMkt3Wjl3UlFBVmlEWDVFdHgxOU1JZDN0STdSbVNSc0d5ZUNwVlVGNjA4VE12WHhLRk93NHNZRFAxWFp1dzBXd2hFcW83YUpHQ2tfUkdSUzdLdzdnUGpBTzhQVVB4enhHTGRmSzhBaTRtUWY1cWlRVXNsLXZsMHBpcHNPSk9jWUN3S1F3SFJ4OVhZY1h1Y0d6dExnV0pyMi1nelc?oc=5",
+   "date": "Fri, 01 Jan 2027 18:37:37 GMT",
+   "vu_le": "2027-01-02T14:40:35.344314+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "A world of tea in one cup - China Daily Global Edition",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWXdEaUVkTjNBNl9KZzU2SHM2NnV1RGdrdlROU01XWUFzU0VmR093QkZiT1I5X3NtYnNaVUVybDhxLXlfTmFSZFhSWGg1N1JjVXhTMk5OVG1ZZmF1eHRQZ2lmejBMWk1LeEQtUzNrT0JuVFFhcVBMSmJvY2dvUEYydGl3?oc=5",
+   "date": "Fri, 01 Jan 2027 23:25:54 GMT",
+   "vu_le": "2027-01-02T14:40:35.344314+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US export controls on advanced AI chips to China take effect without Trump’s signature - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QUFlYVHptOFRHeWR4R0NlWExtU20zZ3l2dWRVbXdTWEVVOXFROVotSnFKWGxVTEZMMXhMWF9ib0NseDB3YThhTnRCVlBpRU1MMTV0ZzQ5dXg5SWRTMzBQcnh5QlBTWmZhZUszRklqTVhETThkOF9OeS1kY20?oc=5",
+   "date": "Sat, 02 Jan 2027 14:33:11 GMT",
+   "vu_le": "2027-01-02T14:40:35.344314+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "The Pentagon’s $2.84 Billion SpaceX AI Deal Is Listed as “Experimental Purchases” - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb0pxdjU5aXBTZUVpSUFKcVBmTlFvYmNyanF2T204MXN3ZWx3M0dpZWllYm01NUUzZTJmNlpCYlJCQ25NaUZWTTZ1YnJ4c05oQUJENnRpNFBaRXp0SmF1MHkwWHFmZnZYU0lPS1ZXbjFEUDlKWkFnbGllcW1tNkNSak9BVjNZaEljNm4wV2tJVm1HRGRyaHRPdXBRX256a0xYa3Z2Q0JpOTVpS2M4MkNFZVVlbDk4NEZpbnE4dFJn?oc=5",
+   "date": "Sat, 02 Jan 2027 14:37:00 GMT",
+   "vu_le": "2027-01-02T14:40:35.344314+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indonesian stocks lose 40% as costly oil and a weak rupiah weigh on the economy - CEO Magazyn",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOUNrVHFHczByV3FyeFdUNFdZN0t6RmRUOS0tR1hSVlJ6WFp2b2V4V3Rrenhyam5vd1lTS21KM0tqc2RneUxyaHYxbzVVYnM2ZGFrQXVOX0xiZmsyWmVvdHdpaF9PREs2UlBZdUlEakg2RDVlYW1JS04wcTFvVTlhUTRaSkI?oc=5",
+   "date": "Sat, 02 Jan 2027 14:27:33 GMT",
+   "vu_le": "2027-01-02T14:40:35.344314+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "5 Space and Drone Stocks Are Down 65%+ From Their Highs. Which Is the Best Buy Now? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNR2xxQXpUNTA3ZzliRmxyU1I1SlBvSUoyOWNVVEJpWFBaaEthLVM3ZFNQaDRBZkVQTXA1T21SODVESlByVjVOU1JWdDVyZjJ0cUNpUnlwU245MU5wUUZMRHRxOF9kWDZBMjF6T0c1WjB2T1dJTHVJYVVNbnBBSkFtZ1BJV1BzeU5xaElrWExnUjNoYklGWllEd01zZm1YWUQxdHhrdVg5dTByaVdWdUVoRGI3c1JlSlBpeUx6TVRnZHlROTB1T0FyZmRvbDJCdW4yNy11SG5PR1k0ZGdDanZj?oc=5",
+   "date": "Sat, 02 Jan 2027 14:37:49 GMT",
+   "vu_le": "2027-01-02T14:40:35.344314+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin falls below $47,000 after US-Israel strikes on Iran intensify market fears | Hindustan Times - Hindustan Times",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaVo5MGd2YUlZOW90R0w0QXFCXzk3ZGNoVjJUMnk3cmZIVEZwZzZwUS12cUgyVnVFTVRSOWYzWm5MVGRXNi1xaWZFNlJqZGFJdkE3VEoyVldkb0F2REdFQjgxTzNldGJZU2lDRUw3Z2xlZl9SMVJGdC12TjRIMXBoMVdZMlRFS1h4a3RPNl9IbDduY3VpRmtiNkdYMklIQkxjNHNkZUFXQlZBcWxwM0JpNTBxSnFfa3AtZ05HZVE3eDZZQVJWMzRjbXZoZXMyZW1Kd0NQNXBpWUlzSkVzM1h1elRMdWRfU2vSAewBQVVfeXFMTnpCa3BpZW1MNldLY2dfMjJHV1JLSHJVbkNTcURPdjJCOFdnaldVRFREZlJqOEx0OFZySXBKb1g0VG1nSHJxazhzM1hybzdtT2tKU0hyeTFCUjNNMGNWMFFNZ1pKTEFHZ0x0aVZfMU52eFUySUVkaTBnTk80WWs3YmhBLUJKa0UyQi02RjFQRmdVQ2JvZXMwVS1idW1FNDl0QzdUejVCUTlPWHFYdXVLNTJjREszQlFnWnQ4eGtyX0V2bXRQYWNlTlFWQzlpM1B4N0tRUTNDbERBTlJ3Yl9VRi1YY0l2LTl4ekJxQXA?oc=5",
+   "date": "Sat, 02 Jan 2027 13:51:07 GMT",
+   "vu_le": "2027-01-02T14:40:35.344314+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic shares versus Tesla. Which is the better buy for 2027? - Yahoo Finance UK",
@@ -6407,55 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX1lpMUhnSDVyWVQ0MGVfaXc1Wm11d2Q2NDd4X2Y0Q3kzZEpiX0hfVThpUGZhU1JrdElkdTZuQjc4d2FROHR5ZW5tNlExRVBmX2c0WTZWX29QNjNMd1F5ZzBFellWQWJLREFWYkJHZkJUX2RDZGFYQzNVZE1zZEd0djVtUkFFZFlDXzZhQkNlbDZlSnJ6NDlvVm9FNVZfQml2YWpRdXdNNlJsNDlyVk5CbE1WRHoxdVQzdjgxRUhQZjR2dGRGTk5UMTM5Y3AxaGPSAdQBQVVfeXFMUHRvNFBfck44a2NtYUFtS0tMd2xTLXZDSjZhMUNROERrdUMzQkFRaDNRWTdGZmp6NXM0M3p6Rm80TUFDeHlvMVVIRTljaDJJXzVpRWNENDB6eTJyTVRQRFp0MTZqMjhiYnpjbzVrSk1EVEFSWUtmemJ1MnRHWFNFakRKVk1fSDA2VExDNUdRZ2t5LU83SFd1X1JEckpwQkJWd3NweFMyUHpzSXBzSTRmalN4c2NaZUpGcVNmalRoOG94dV9KV0I4UVhMTFl0Y0FGN3p1OFE?oc=5",
    "date": "Fri, 01 Jan 2027 23:11:32 GMT",
    "vu_le": "2027-01-01T23:40:35.469344+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don't Have - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMDhFcDhuU3kzY2daYXNUektYZVFtUjc0NTBSMnBXTFN5Tk9jNXNHa2NoSG1XdDk2eHRFdlVoS2k3dmN3bUxZcl9VN0IxNW1pU3JtbHBYRkxqekwwaVJFMXl1Q3lyR1JaLV8xWHJuQ3FjNTNZbjdSak5OVHFsSHQ2TW51OUl3U0xMNkYtT1FBZ0VXZk9aZjFjMnNBZnB5SzhDb3lzNnl6ZmRMSTlIUW4tRXJvc29veklWZ0NNTVZxYmxsLUstN0dTOWFUbjVRMXB2bG4zTw?oc=5",
-   "date": "Fri, 01 Jan 2027 11:17:00 GMT",
-   "vu_le": "2027-01-01T23:40:35.469344+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "S&P 500, Nasdaq, Dow Begin Week Higher As Anthropic IPO Filing Rekindles AI Enthusiasm — MSFT, AAPL, CART, VZ In Focus - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQlROLTgwWWkwd2VoREkwSThXOXBhMmxHaVRuVWFxSGJRWklrRFI1emtOdEd1R19EWmxyLVkwb1pfeEtralhlOTJsTENSZmFmWlRjQXJmOGRCOEg0cFJsYXRGdm9wOUFlN2JnaF94bXFHQUllVGxHRFZ5bWxMSDd1bXJvYzhMU2ZWYi1zeXZxRzdzeG0tc0xKcFpLNGxQYW92S0xJVlBFRnoyb1JSR0hsOE1kMHNwb1pQMzBZV09qa19nVFlvNVNqcDZaazVWWWpoRkJkYUs2aWVZei1VVXpGVmptLTB1VE9nbmhrM0RtT3VmTDNwQXJJSkpqbXk4a2hZNU40ekhxT2s2cmM?oc=5",
-   "date": "Fri, 01 Jan 2027 11:19:50 GMT",
-   "vu_le": "2027-01-01T23:30:34.533426+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "China's Chip Giants Are Still Overvalued After A Brutal Tech Selloff. Their Troubles Could Last Until 2029. - International Business Times",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjJ3SVBhamFOWjJBUGdtYnFUejd1WG1zSjgyWmFMMzRIQzNrVnUxZnBrdW56VTB2X1N3T0RqVDJJUzFpLWowby1icEFEZUtJbTBZQVVOV0V0Vk96dFZzWWp6cTh0QlN2YmFIcHIwQ2ZMaTlOWXp3djJWdWVSSkdkcmNNaTZyZFdxR25LT0VzU0hnR3hBV19Z?oc=5",
-   "date": "Fri, 01 Jan 2027 12:54:00 GMT",
-   "vu_le": "2027-01-01T23:20:34.413589+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices - DD India",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMkhJUXBzMVhqanBJN0xWREkzUGV4UWxXeUFLVkNSTUZDN04zdjVjN3FzQVRtaXBGWUJUMjhveVlpQW5WWHJzbXU2clY3TjVNMzI4Z1RSZkp4QzBYdjhnc0ZYM1JMaGU0R3lNcEVFTTBLNUs3ZFg3eFFHTlFiNzlkVFNZWjlGMkF1NUdYZEV3MXc0SFlZNFFPTzFNTUowRnJDOXMtN0x1eHdjUi16WW9JVUVzQWZlV3Q2aUI5S2NvSG1vTGhEQmc?oc=5",
-   "date": "Fri, 01 Jan 2027 05:42:00 GMT",
-   "vu_le": "2027-01-01T23:20:34.413589+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Trump says - https://www.indiagazette.com/",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjRoN3hleW5NTnRteHZyVW03ZnJCYjZWSEpreDJnN1BHMU83cTRTREhVUnd5by1TVVlSU0pvMl9GRHFVWnlmRkd3M3FncjhIV3lTTFdDQ1FVVVo3VEZIaXNJeG56VXZoQ3I0b3E0SnE4TXRJR0tKWlk5RWNqTDlSQjB0M244SjR6emdOSWJKSFVUcU9TY05jd0dLQ2JUT0lGd01pcWs0Zm81b0RFZFEtd1pTNnlyNEs0d05ETmtCbDBrd0hZTnlscVliZ2pWR0c2czFTQ1BKUS0?oc=5",
-   "date": "Fri, 01 Jan 2027 15:46:00 GMT",
-   "vu_le": "2027-01-01T23:20:34.413589+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Looking for Triple-Digit Upside? These Two Mid-Cap ‘Strong Buy’ Stocks Fit the Bill, Say Top Analysts - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOcDBYbjdfQWRwcFk2Z0xfbFFYNUFPTlAwRTdZaFV3X0JvZmxMU1J4ejRRZmVhTi1KVzhkWVd1Z045TGk0R3o1aWlwUjVGdDdRM3dFM3VPT3loT282UGNVVjZ6RnVYNktsMFI2Ynp6YzJKNFdEU0I0NVBBLWlER1AxS3ZVczFxdlFzcUJNRUJKU1QtbDVOVlBXSnRFbVQ5VFNIcGlybGVLWHVKTDdfLWxueUswNzREZC1hZ25pN254bUZNQVZxQTdSbEFEdllTZzhkZGlBMzlRM0k2alZxcDZVUWw4LTVhcThFVmwweHo0SGRMZm0xaTBnTG01dzdhem5paHRQSlZRSW9YcDRwWWJ3?oc=5",
-   "date": "Fri, 01 Jan 2027 17:18:59 GMT",
-   "vu_le": "2027-01-01T23:20:34.413589+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "These 3 Dividend Stocks Turn America’s Grocery Shopping Habits Into Retirement Income - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQk02eGJqbFBseDFrX1RKaTltRXBzNEFGT2ZLeFp4dDJUTTVwNk10VGdRaXV3WjRTaVB3Z0l2ZUhNcHlyT0dheU52VlR4RU9yT1pMNTdMbXlVTl9mQ3p2WWpWNXN5VFhiMG5sMUZEeXNLQWZYU2xEbzhSOXp2Y2VqMlYwRnhFVTYwVTRoOHlVMkZSOTdoblF0STRJazBEY2ZzMmlBRDFRdThiNUFvaGJHMGxHMnFQQ2lXT0ZZU01fSlNjSlEwVkpJ?oc=5",
-   "date": "Fri, 01 Jan 2027 21:07:00 GMT",
-   "vu_le": "2027-01-01T23:20:34.413589+00:00"
   }
  ],
  "erreurs": [],
