@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T10:30:34.902959+00:00",
+ "mis_a_jour": "2027-01-02T10:40:37.014141+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44828.83,
+   "prix": 44745.15,
    "devise": "EUR",
-   "jour_pct": -0.3,
-   "mois_pct": -17.46,
-   "volume": 81.05695698,
-   "volume_relatif": 0.49,
+   "jour_pct": -0.49,
+   "mois_pct": -17.62,
+   "volume": 83.26313128,
+   "volume_relatif": 0.51,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.1,
+   "sigma": -0.17,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourses : des gains à géométrie variable en 2026 - MoneyVox",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUjU1TmVTb0pRYmdhRFltOUQxaGtxOHJCM1htR0k1bjIwdW5ZbExGY194ek5OTG9tdDdPUHlIM1RGMWZHb0hON0hmbkVaUlBzTXVWMzhLWVV5VllrUm1OUU51TGwxeVJnMkt4Ylc3N1FUMGtDQVBmUDNFSGZqcTR3RGdYc0lNeWZ4NUNLU04ySUpuMUM4TTZyVlVPTQ?oc=5",
+   "date": "Sat, 02 Jan 2027 09:38:49 GMT",
+   "vu_le": "2027-01-02T10:40:37.014141+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "🐂 MONDAY WATCHLIST: ENERGY & DEFENSE 👀 - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSEIyMnZoOFRKd1N5UWl2dllJSkhTQlo5T2hDYTh5bmdwckVmZjQ3UzFITkRXN2xiM2w1aUNiSDlFdWhWczhVVVNNbGFJdjlXQ2ZZOTZUaW5OdV9Sczk5UkxubVlUU0JKWWJjU3FfSzMtXzQxai1FNkJyRE10Mkk4cnY2LTZOUXNpam1kV1V3?oc=5",
+   "date": "Sat, 02 Jan 2027 00:04:43 GMT",
+   "vu_le": "2027-01-02T10:40:37.014141+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic contre SpaceX : quelle IPO de 2026 est le meilleur choix pour 2027 ? - WEEX",
@@ -6442,23 +6456,12 @@
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNWZqSUpXa3pBREJ1OE1ZWGN0Vk1sRWM3Q190M1lVT2VoWFBUM3dmZUQ0Tm5TOEZUWkdkV3FkVl9DMFVoYkY4QTZjTVhaYkRST0pGSkh4dnNTNlk5ZHI5RkZxTzdaSlpzY1RUUVo5TklLZUYtVmx3dkJ2XzZQVHMtcDU1UWRJbzktdy1vM3BObk5fYVRyeHdLOWQ4eWF4TmFVeWlDemtmcw?oc=5",
    "date": "Fri, 01 Jan 2027 18:32:00 GMT",
    "vu_le": "2027-01-01T19:00:35.122848+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic to audit data practices, vendor ties after privacy incidents - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNb0wzVkZhYW11SXhDM0lrLVNnUGVnaWF4allkUFJrZk5MT2ZzQW1pOWJyWXVIX3VQNUd0UFZDOFRSLTN5NGhZSHh4NkNHQk9UQm5tRVJvUWMyOGZUVUQwM0JNV21EcUpVMl9oT05JSFd1SkE1aTN2MnRfNS1tbm1pYlBTODJTNlljUmc3TmtyaWpqRXVFNDVxSWdRMmZFMk5fYTg3dGkzazMyTktrV1NQQW1OZlVfeDg2YnVfZmp0UnVRcTFvMlRzd3RWTUEzLUdBbzUzbGxBYVpRX0JNMlczYWdB0gHiAUFVX3lxTE1vTDNWRmFhbXVJeEMzSWstU2dQZWdpYXhqWWRQUmtmTkxPZnNBbWk5YnJZdUhfdVA1R3RQVkM4VFItM3k0aFlIeHg2Q0dCT1RCbm1FUm9RYzI4ZlRVRDAzQk1XbURxSlUyX2hPTklIV3VKQTVpM3YydF81LW1ubWliUFM4MlM2WWNSZzdOa3JpampFdUU0NXFJZ1EyZkUyTl9hODd0aTNrMzJOS2tXU1BBbU5mVV94ODZidV9manRSdVFxMW8yVHN3dFZNQTMtR0FvNTNsbEFhWlFfQk0yVzNhZ0E?oc=5",
-   "date": "Fri, 01 Jan 2027 05:46:17 GMT",
-   "vu_le": "2027-01-01T18:50:35.607798+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "‘Dean Of Valuation’ Aswath Damodaran Trims His Anthropic IPO View, Flags ‘Fragility’ Of $1-Trillion Revenue Target - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbzdRWUdGN2VYR19MOElwdUF1M2pSRHNDMzgzNDhnNkZQUmRVQkxZOUwxQmlGWjVRdG11TGJucFBNZE9jUE51c05LSV8wQTBwRVVzTzU4YlFKRDhHTlRuejhBbXJMMUtjcWpzemFfUGd1Q0szWE85TUJVWm4xMC1aemdwNjNsdU1pR2VLd3lIOG5FWUJ6VFlzUTVHZi1RWlE1ZHdKNjBidWNVZEpvcmlOMWY2eDVRV2w2RGNHRk9EZnhyQy1semNjRnBlWXFObVdCd2ZOYjhwRU8zVkNLQWlVT29VWmRvajhjX25JbW03UkNKS01KbG1mdUNGdm9QTTUzaFE?oc=5",
-   "date": "Fri, 01 Jan 2027 01:14:07 GMT",
-   "vu_le": "2027-01-01T18:50:35.607798+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
