@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44358.47 EUR, jour -1.35 %, soit -0.5 sigmas (1 jour sur 2), mois -18.33 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44575.99 EUR, jour -0.87 %, soit -0.3 sigmas (1 jour sur 1), mois -17.93 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -36,9 +36,9 @@ PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatil
 - TVC:GOLD : sigma 1.43 %/j, vol an 27.3 %, normal x0.91 ; 3596.7 le 12-31 -> 1 j [3533.9 ; 3660.6], 5 j [3450.8 ; 3748.8] ; P -5%:6.0% +5%:6.8% -10%:0.3% +10%:0.5%
 - TVC:UKOIL : sigma 2.5 %/j, vol an 47.8 %, normal x0.92 ; 90.33 le 12-31 -> 1 j [87.674 ; 93.067], 5 j [83.725 ; 97.457] ; P -5%:18.5% +5%:19.6% -10%:4.5% +10%:6.0%
 - FX:EURUSD : sigma 0.37 %/j, vol an 7.1 %, normal x0.88 ; 1.0597 le 12-31 -> 1 j [1.0548 ; 1.0647], 5 j [1.0478 ; 1.0717] ; P -5%:0.0% +5%:0.0% -10%:0.0% +10%:0.0%
-- BITSTAMP:BTCEUR : sigma 3.04 %/j, vol an 58.1 %, agité x1.74 ; 46774 le 12-31 -> 1 j [45121 ; 48487], 5 j [43355 ; 50462] ; P -5%:18.4% +5%:19.6% -10%:4.6% +10%:6.0%
+- BITSTAMP:BTCEUR : sigma 2.91 %/j, vol an 55.5 %, agité x1.66 ; 44858 le 01-01 -> 1 j [43343 ; 46426], 5 j [41556 ; 48422] ; P -5%:18.6% +5%:19.7% -10%:4.7% +10%:6.1%
 - TVC:US10Y : sigma 0.97 %/j, vol an 15.4 %, normal x1.13 ; 5.2 le 12-31 -> 1 j [5.1369 ; 5.2639], 5 j [5.0645 ; 5.3391] ; P -5%:0.9% +5%:1.2% -10%:0.0% +10%:0.0%
-FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 83.0 % du temps à 1 jour (53 vérifiées). Proche de 80 % = fiable ; nettement en dessous = il sous-estime le risque.
+FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 81.5 % du temps à 1 jour (54 vérifiées), 100.0 % à 5 jours (1 vérifiées). Proche de 80 % = fiable ; nettement en dessous = il sous-estime le risque.
 MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité à toi (ta consigne : confiance faible, moyen ou élevé). Si ton avis s'écarte du modèle, explique l'écart avec des faits ; sans fait, pas d'avis tranché.
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -50,8 +50,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498875996.564, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498810, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300293, PER None, volume x2.84 la normale
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400024, PER 47.6, volume x1.37 la normale
+- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795674.8662, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974304, PER None, volume x0.63 la normale
@@ -66,7 +66,6 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - ARS Pharmaceuticals, Inc. (NASDAQ:SPRY, secteur Health Technology) jour -10.55 %, mois -10.79 %, prix 3.265 USD, capi 328225220, PER None, volume x1.02 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - McBride plc (OTC:MCBRF, secteur Consumer Non-Durables) jour -0.84 %, mois -6.12 %, prix 1.765 USD, capi 287815532.6529, PER 7.9, volume x355.91 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 333727714.76940006, PER None, volume x151.18 la normale
 - Wynn Macau Ltd. (OTC:WYNMF, secteur Consumer Services) jour -4.61 %, mois -11.18 %, prix 0.4402 USD, capi 2332542914.63781, PER 6.5, volume x90.15 la normale
@@ -76,6 +75,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 253125000, PER 103.8, volume x45.68 la normale
 - Extendicare Inc. (OTC:EXETF, secteur Health Services) jour -3.14 %, mois 6.94 %, prix 21.58 USD, capi 2048234763.6878, PER 22.3, volume x39.3 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 736467517.0376999, PER 8.5, volume x32.19 la normale
+- Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 458341622.41604996, PER None, volume x28.89 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 8.33 %, mois -57.24 %, prix 3.25 EUR, capi 358675432, PER None, volume x0.57 la normale
@@ -332,6 +332,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Budget 2027 : les principales mesures qui vont transformer l’immobilier - Le Revenu
+- [Chine et Asie] HKSAR urged to build on 30th anniversary milestone - chinadailyhk
+- [Défense, énergie, matières premières] Herc Holdings: A Busy Fleet Isn't Enough (HRI) - Seeking Alpha
 - [Résultats d'entreprises] BeOne Medicines Trades at 57.1 Times Earnings as Revenue Grows 33.8% - JournalArta
 - [Crypto] Why Is Bitcoin Dropping? US-Israeli Strikes Hit Iran - Bitcoin Foundation
 - [Crypto] SOL price on Jan 2, 2027 at 2am EST Crypto Prediction Market - Robinhood
@@ -445,7 +448,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] “People are Declauding”: TeraWulf Has $19 Billion Riding on Anthropic After Anthropic’s 6% Drop - TIKR.com
 - [Anthropic (FR)] Memory Makers’ Gains “Exceed the Total Market Cap Creation of Anthropic,” per Chamath Palihapitiya. Micron’s Profits Back Him Up - TIKR.com
 - [Anthropic (FR)] Cipher Digital Is the Real Loser in Anthropic’s 6% Slide. Here’s the $5.2 Billion Reason - TIKR.com
-- [Anthropic (FR)] Salesforce Is Down 42% From Its September High. What Will It Take to Get Back to $260? - TIKR.com
-- [Marchés mondiaux] Earnings Calendar for: - Yahoo Finance
-- [Marchés mondiaux] Can The Santa Claus Rally Survive AI Spending Fears? Dan Niles Points To Micron As The Next Test - Stocktwits
-- [Marchés mondiaux] S&P 500 outlook: US-Chi
+- [Anthropic (F
