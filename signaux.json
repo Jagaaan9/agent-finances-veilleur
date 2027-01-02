@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T07:00:35.770981+00:00",
+ "mis_a_jour": "2027-01-02T07:10:35.496106+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44496.6,
+   "prix": 44526.94,
    "devise": "EUR",
-   "jour_pct": -1.04,
-   "mois_pct": -18.07,
-   "volume": 56.89657409,
+   "jour_pct": -0.98,
+   "mois_pct": -18.02,
+   "volume": 57.26673154,
    "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.34,
+   "sigma": -0.32,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795674.8662,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift - The Defiant",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNHYxX01YNWVTb3l5Um0ySkhMTnJnaE1VeWlITGxBcWVrSFZiclBjb01LRzRTelZzX0FhUC1seUlDeksyQ2JnMXB0My1iYlBhU1F6aDdiU2ozWG01bWN5RWVZREh5WldBSXV2NWRMd3FoSXVFZ1ZwQ2VkdURlLXVzWXEwa256UW16bFBnc3FJTzJUUnItTm5uOE9n?oc=5",
+   "date": "Sat, 02 Jan 2027 00:03:51 GMT",
+   "vu_le": "2027-01-02T07:10:35.496106+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Wall Street : le pire quadrimestre de l’histoire ? - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRWN0ODBlaUt5NjFxQjZsYTlZSFpBaDhwLW80eXlabHFzM0F4R1U4UHRpNDZjOGlMTGN4TUp4SnBNVm9JMmphXzV4ckRrYkdReUlwVHBpcF81aXdaVE03Q0RPZlNqWE03YW5GV19Kd1FDeUZ4TnV3YlJaVFN1LXNpekVWQ1RXUFU?oc=5",
+   "date": "Sat, 02 Jan 2027 06:58:00 GMT",
+   "vu_le": "2027-01-02T07:10:35.496106+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US restricts China’s access to AI chips following Nvidia scandal By Reuters - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOVpfbmUwVHVieWg5czlQOXFJaWV1S3hqVEt4LXlWOGJWMVN3bmNfNW9QQzlKNTRjc2FweUdPSFR0WDRhMm9rRk53cTBObUZVeDFnSWZLbHNYa3dKS251VGdzZUN5aTZOYTVsUTd0WVJaN3J6SHc5TGtKVWd5azY0dks3VjZ3RldTZlZYN2NLcTFBYkljYzB2dXN3aElrZUZKUlVGeXBmbVREdVJidW03OG5LYnB4TzFBa1B4XzFzTXJxbFFlLWc?oc=5",
+   "date": "Sat, 02 Jan 2027 04:36:34 GMT",
+   "vu_le": "2027-01-02T07:10:35.496106+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Daily Voice: IT sector in extended bottoming-out phase in 2027? Narnolia CIO bullish on hospitals, trims... - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPRnhPMkFmNHJVY2hEcHQ0aUtKYUVuelQtbnowNlhxN3E2ME1oM0ltX1R4VXBOdC1pQ1ZKYUl0WVJKSVhTVVlMQW9yY3cyLThWYy1jVmdLZmFja1lvbThlWXZDcTd1cUt1eFJuc25jc084bWNoMDNMaFU4djRPa1lyb19rOGUtaUFBdnhqRnFScGJLMlBwb1VXenZaUlFXM1loOFM5UURORmhINjc3XzdPdElNd05Rc3RKSUpEZXVTMk5OVzRGMEU4akZGUFRTZmtjREZoZFF6eUNjSVI0MGRkbHJ3eUtlSVY4ZmtOZUZSRGR5bGVGTExWUzdCbUZRT1RfRGdVSWJFX1Jfa1RTRlpJ0gGUAkFVX3lxTE9IWmRITjBWTjFxU2hwVUUzaEltQmFwOW1rX2p4TEN4Qkd5QmdETjdQNnExbmlaZC1TT3dMVS01TTRoSnYyM0lFYzJpNWxfaElQTWRFTzh2cGp4RXpnRGN6VHdzQ1Y4UTRDVkg5SWpoaWQ4eEFoQTRRSXlNUm9CSEs5MmozcXg2czR5VEFXN2Vwbmo1Uk5fN2NWa1lUaWxORU0wb0loUGlGbEpZbEFVUkhRSkJhTkR4TWNXYlV1S200eWFnVzFtZnN3aVRaV0d3Yk9EUWZUYWNDOFlqblE0T1c2eV9Hc0dpRGVMQWhEVndkYmJjMlAxUEdLMm5PN01GdjAwM1lZVlFtUlpFSHNVMUtzdjhHOQ?oc=5",
+   "date": "Sat, 02 Jan 2027 01:34:04 GMT",
+   "vu_le": "2027-01-02T07:10:35.496106+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "2026 Portfolio Review: Benefitting From The Great Rotation - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcl9CNm1aRy1PYlhSTzZneFMwb1F6emVUSy1TbVFIejFqTERZQmZmYURfdV9XRl9OMUt5MFJPWkNzTUFlYVBxZjI4bVI4ZGdkRHNMSlhrM2c0NTlyWGEwbVZNWWl2anpUcTh0YjludGJSRkdaTjQ3dHVtS1lGZVJMdHBpMTMxMkFucHZxQm9BR1dOMTUxTTZIMDVmYUE3ck0?oc=5",
+   "date": "Sat, 02 Jan 2027 03:31:02 GMT",
+   "vu_le": "2027-01-02T07:10:35.496106+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Jan 2, 2027 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS1NyNF93Z2Q5NXZJU2hud1BVbGRDWmhielQxTWE2MEhqUkh5UkhuNlE2bXgwY0ZTdGN6dU9uRW1UaUx2aDAxOU8ycjN1N3psVmxsTTAtcnY4ZGxtaHMxeWZWRTh4eTI5eVRzMGpSeUpwWUgxX0ozNlBMZEJzYjRYWndLWGJ4UlBuc2ExRmNlMmdiNzEtRWd2YW1hQ1E0WG5faEREenh1UWpIYkhq?oc=5",
+   "date": "Sat, 02 Jan 2027 07:05:28 GMT",
+   "vu_le": "2027-01-02T07:10:35.496106+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP Forecast 2027: Back to the Sideways Consolidation as Crypto Regulation in the U.S. Stalls - FXEmpire",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMHA2c1l4R0tQQXZaWU81bXFtRnloNnQtLTdMemRTdmN6SnhrcDRNaEp5a3Ayb19XY3JHOUFDbGVCMmRKanR4Ymg2NHZULUtKQ3ByRnJVOFdZUmZjT2QwdlFPN2xodkUwamtQSWh0dXQ4a0taZEFZbG9FMUw5OXktMTFUbE4wZlhJaU1XT0tQRnFZQmE2dFc1QW5Ld2NkQms1SGN4V3huM3c0Z2FfZEFMMGlZa3VNeHdsQWZrZHlaTk9qd0pJV0xWV0xldnVmNkVvcktuSUU4ZGxxdw?oc=5",
+   "date": "Sat, 02 Jan 2027 06:03:20 GMT",
+   "vu_le": "2027-01-02T07:10:35.496106+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Why Are Nasdaq Futures Falling As Democrats Close In On Congress? - Stocktwits",
@@ -6407,55 +6456,6 @@
    "titre": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers - WHEC.com",
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPem9JM0JoZ3BhLU53TmdVU0haUTQyZEdTbkZJRUhobkRWb3lBVFIySGI4YUQxbWwtd1V4ejFCa3d5RjA0TF9wNS1zd25tYzBseGZuMjBOLVBQbDdWQ0h6N29Ycl90aWliSERRM2t1REExMnJDOEl6ZktZbkkwcE56UFNaWF9ZY3FMWnNHaWVuM08zaTIzY242Tlo2RFd1LU5ZOHlJbXk4ZEdtdzFlZFM2UGVlWElLZG9zWlJZVllDcGR5RzBNdzNUdkhoMEhYdw?oc=5",
    "date": "Fri, 01 Jan 2027 12:12:49 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Cartoonist Harry Harrison’s humorous takes on Hong Kong and beyond in December - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTU9PaXRaeDBza2hLeWM5aDBaem9CbVc2V3VDVVAzRW1oWG9CQTZEQWlQZ3JXeXlVVVpLSlA2YmZVS3Ewa19kMi02SE1TNkFKVzNxQTltc3BaLVpCZzAyR0laWGw3bnhwLXo0WFB6REQwMDFWR3diS2hfaU5FSEtmV0NfVUNPZzExVFNXREdFRnlxZ1QwTmZNVHVBWVZSakNwQkZqYXRwNXpOdmNxbjgyVERvX20tbFpQdlMwRkVDcTFqRmVXZzE2ZW9CRdIBywFBVV95cUxQTU9PaXRaeDBza2hLeWM5aDBaem9CbVc2V3VDVVAzRW1oWG9CQTZEQWlQZ3JXeXlVVVpLSlA2YmZVS3Ewa19kMi02SE1TNkFKVzNxQTltc3BaLVpCZzAyR0laWGw3bnhwLXo0WFB6REQwMDFWR3diS2hfaU5FSEtmV0NfVUNPZzExVFNXREdFRnlxZ1QwTmZNVHVBWVZSakNwQkZqYXRwNXpOdmNxbjgyVERvX20tbFpQdlMwRkVDcTFqRmVXZzE2ZW9CRQ?oc=5",
-   "date": "Fri, 01 Jan 2027 14:00:12 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China court declares Evergrande's main property unit bankrupt - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUxoZHVSUE9yb1g1M0F6dm5vdmZ1RW55cXRWZ0xMenBCUm53cTFNZE9ONDN3SFg5bDdJbVY1YTVPLUkwWmxnT3BPWGg4XzY0OHp6amxlSEZXamZGbXI2Z1lVYjdZUlhoOWgyWkxYMVRVVjBqdnZleG53S1lMYXAzTHRCUVB0TDlIeUxxczNjcUJOSDExa2hYNDdKNWVhZTBKb3k0MXMtcU5pcVJCR1RramJHMA?oc=5",
-   "date": "Fri, 01 Jan 2027 02:17:43 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVTl6VExVVnRwMDZJRFlZeGZHbzB6M29lUGx5UU50ZWVSQXV4Nk9XNmZuRk52LUsyenVTWVdUOTg5cXBMdHVGYjc5TDg2QmItZ3ZOZVNRcmtrVTIzUmpxMXFRVkpXYWx0LTRtaGNpM1FCTmhxNWN2VmFLR0dGN2ExWExIU3cyZk41cGVTSmd0LTh0Q1VIQXNEOGV2QUlZSEpVTlVHS2drTkkteHgzbXc?oc=5",
-   "date": "Fri, 01 Jan 2027 16:27:00 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYnc4NmFqUTJqYm1CQ0NfV0JpbDJMY21odGJ4THA3TlptdXZuc25sYjVWUERvVmRQZkZkWE1UTUxGWkxiaXhEbkZlSnpoVlhHdXNCcS01eWdON2pYWkktUU82VDFXNVBybkdqS2h6ZFpLeE1xOUh0TDBQYkNDMUlQVGVfZHZDdTBMblc5MWtkWkMtWnFiZFhaTE9XbEtNUlFqcnIwbTJzeFJSY3lqUm4zTEpNNWpRMk12MV9BWjl3UkwxYnZRM3FFc2VBTWVwWHFpVlFoSENSaC14dFIxSmtYWmpPT2psUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 16:20:18 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "SPCX Stock Keeps Falling: Gary Black Says SpaceX Still Looks Ridiculously Overvalued — ‘Don’t Say I Didn’t Warn You’ - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNT0l2NnJsYTRWeExPVm85LXNSYXJyQmRQWjdVZHZlQnltdXFidnFQT3A3c3RjRHAtYXFwNTFWT2VSU19pM3FGOWMwYXM5ckdEaTBpTGFQSHFYN0lFXzlvLThlNGNFYWRCTUEzUWZEdnBzVjlHVHJlVWxWbmJzZmYwaFRUWEppY2J3ZU1lZUk3M19Cck1hZmFpeXdkdlg4ZzYzYm9lRzhydG5RV04zS3pNbHMxVlRZeFNNc25Rc3B3ZTVEUFdVZHpzOTBvenlULTVGanJHNHdsbzhoWDA1ZkhpbDVWTlNNajZWX1llVzBmM2h5QmF0cXdGQ2Z1emt0V250UlhF?oc=5",
-   "date": "Fri, 01 Jan 2027 04:20:01 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Kroger Raised Its Earnings Outlook While Albertsons Withdrew Its Own. Here's What That Means for Dividends - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNVEt3WF9KdGQxd0owNGE3VDA4eFRwWFBiMXZyR3JwX3gzMG50TnRpM080SDlESGZORHdDMmh6Umhjd19ZWHlLNks0eW9ucG1RcEVJWFpZR1JWSE1EbHNabXFPSlpXMDBUYmhLM1ZwU2FUUklNWnhJdi1GZmNTUkxIVy05Y253SThkUDhqXzVHWWdrbVJpNFdIZkZENU1Ubjdqd3B3cjE5dUlPNVNuRy1CVzVLMDVic1BNeW5QZ2hXTjVDR2thU2NFWjRyTkJRUHRaQkJVenFDdy0tS3BrdlFORDBXQjI0N3NwYldiSXpmTE5kMVRzNmVCbm0xSEVIc3lqSTdZNlBIOVBybC1XUnlRdw?oc=5",
-   "date": "Thu, 31 Dec 2026 17:17:00 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Cummins (CMI) Has Investors Asking A Bigger Question - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQm91eWNDaHlzX25FcEhvQTRtSzIxcXpwMktNTUh0VUtJSDVYZk5CUWxVeE5ncFVvclR6M3BxeVdoNUtWQ0RvUXhCNTc0RlFnNzBXM1lyMFk1NDVvdlViMXljZ3FLclhZdW1XMlRjU2JBY1czeEE4YThLOEZyR3JiZ3BvNzFXb2wzbVU5QkpTNjlLdkhsVnRORjM1MnZKYUo2c0lNSGFUSEROTDVZSzlpV2xEUUlpUWpxQlHSAb8BQVVfeXFMTjMwdjhWUEVGcUhYVHN5dHQyQnprSWJ2Z1pURUZad19KT3Bsd3JOdVpfZ2VEck1oeTl1elloNDB6ZjNReFU1X1pyNU1NcS14YVY5M1ltdEYtQXNsQUliTlIxMXJNMVVRUk4xOGxXVkNranh2VGJsWnFsOGZPNmNqLXFDVTNZLVI3bzM2VlhETDVlcnZZd1lHX1hIelpNS3NNN056RmlkLWFxejUwZXFOREJTY0psQUVLMTFjd0J1eEk?oc=5",
-   "date": "Fri, 01 Jan 2027 16:08:16 GMT",
    "vu_le": "2027-01-01T16:30:35.950734+00:00"
   }
  ],
