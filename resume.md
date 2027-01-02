@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44601.81 EUR, jour -0.81 %, soit -0.3 sigmas (1 jour sur 1), mois -17.88 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44633.77 EUR, jour -0.74 %, soit -0.3 sigmas (1 jour sur 1), mois -17.82 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -331,6 +331,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Chandrasekhar calls for action against Anthropic over hidden spyware | Experiment extended to smartphones and computers | Inshorts - Inshorts
+- [Banques centrales et taux] James Thorne: Fed Should Stop Hiking as 5% Treasuries Offer a Once-in-a-Decade Opportunity - TradingView
+- [Chine et Asie] US chip ban may spur China's tech growth - chinadailyhk
+- [Intelligence artificielle] 3 US AI Infrastructure Stocks as Marvell, Cadence and AMD Face a Strong Dollar - Yahoo Finance
 - [Anthropic] Is Anthropic Stock a Buy Below 170? - The Globe and Mail
 - [Anthropic] Anthropic Can Dominate AI And Still Be A Terrible Investment, Warns Analyst - Stocktwits
 - [Marchés mondiaux] US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation - AFP.com
@@ -447,7 +451,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Bourse de Paris : combien auraient rapporté 10 000 euros investis dans le CAC 40 en 2026 ? - Actu Crypto .info
 - [Bourse de Paris et Europe] Offres de parts sociales : le seuil de prospectus passe de 8 à 12 M € - business-times.fr
 - [Banques centrales et taux] Bitcoin débute 2027 en baisse, les hausses de taux pèsent encore - Investing.com France
-- [Pays émergents] India (Nifty) - How Nifty, Sensex and 12 other major global indices performed in 2026 - The Economic Times
-- [Marchés mondiaux] Nasdaq, S&P 500, Dow Futures Pause After Strong H1 Rally Ahead Of Payrolls: Why NKE, TSLA, NIO, MU, LUNR, CVKD Are In Focus - Stocktwits
-- [Bourse de Paris et Europe] GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama
-- [Rachats et fusions] DXYZ, NASA, VCX Jump Premarket: Kevin O'Leary Says Betting On SpaceX, OpenAI Or Anthropic Alone Is A ‘Mist
+- [Pays émergents] India (Nifty) - How Nif

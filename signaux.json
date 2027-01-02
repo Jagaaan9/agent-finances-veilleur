@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T09:30:35.856370+00:00",
+ "mis_a_jour": "2027-01-02T09:40:34.849163+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44601.81,
+   "prix": 44633.77,
    "devise": "EUR",
-   "jour_pct": -0.81,
-   "mois_pct": -17.88,
-   "volume": 65.78013764,
-   "volume_relatif": 0.4,
+   "jour_pct": -0.74,
+   "mois_pct": -17.82,
+   "volume": 69.93987519,
+   "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.28,
+   "sigma": -0.26,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3658,6 +3658,34 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Chandrasekhar calls for action against Anthropic over hidden spyware | Experiment extended to smartphones and computers | Inshorts - Inshorts",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNlpmMXNqTGRXR2hldlVJdW1KMEYzanZnMy0xdFBoREZrLXRMQzlIYmduZ052ZjJaSXBFRktFcnROcjFyWUVUaUlfMkZNMFM3TllydlZXRVdRLVJ1TGVSZDJlWDJzc3FVUVVHOVRCUEpyRU1oZUJVdUdYbmxiOFdfYmhManlibExHeXpUREJCVGRFcE1ZdlJVOTZfTGdma0pfMWFuZkEyM0p5eTI3VUM2R9IBtgFBVV95cUxQNDU0MkVNMENNeG9PVTVFbFFMSUFNS1RMejJ0dlFHemVUY19CS1I1cmNfZzNtQmFQcjk5ZHNoc2s5QjgtOU9zbElQa0tDbDdiVTdkZDdQT3poSHhqXzRmT3lGdWxZOGQ4dmRWTnRKNGRvS2dYV0dnd1RBSVFBeHRRNTVUOFowbmE1a2I2NlEzc0phdk9qdWRDNnZGck9QYm1veDNpT0JnZkg3bjNiMmtIbWlmZXdPdw?oc=5",
+   "date": "Sat, 02 Jan 2027 09:31:13 GMT",
+   "vu_le": "2027-01-02T09:40:34.849163+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "James Thorne: Fed Should Stop Hiking as 5% Treasuries Offer a Once-in-a-Decade Opportunity - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNkw3T0p3RUlXemNJY1A2dkN6aEVyRHRBdmlNOE9IYVZoaFVfMGRZeExvY0pMTVE4b1EzdndOZTk3S0poczJNTHZyRnE5c0pzZ2N1Vi1Ld2pJaE91TE1iLWxmX3pFZlU2eTVxUVRQTG9mQjE4TUNiUExpNGoxWlhBZXRHaWlLNjEySmViczhZT05XbFpoNmdNeE5CeHl0SmNRcDc5dmlUYmF4UDVjUFVDZjlwSGxrMFRQX0FQSk15bXBZNVpnZkZBUXpESHVUT1NxdXFCcWs3dUhQTk1IX2NyVkNyVjU?oc=5",
+   "date": "Fri, 01 Jan 2027 13:18:22 GMT",
+   "vu_le": "2027-01-02T09:40:34.849163+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "US chip ban may spur China's tech growth - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGVkNFcDB0X1hVcVR2RjFqREZkRHZ6YzNuTGNqVFYta2dTNEpwQ0FrdkM2c05RblZ5ZzJBd0RwbGliRkJPMXg0Y3JSRDZOc1hUaWdpRnRNOFI?oc=5",
+   "date": "Sat, 02 Jan 2027 09:34:46 GMT",
+   "vu_le": "2027-01-02T09:40:34.849163+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "3 US AI Infrastructure Stocks as Marvell, Cadence and AMD Face a Strong Dollar - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSzAyVUtEVzR5dHNrSEVkd0hicy1fVTU4amNtd2ZmQmpBQkRIbDhhendPajYwdVhnN212NkI0UFpDNTdrRU9DTjN2TnNILWRwak5HOHFaWTlMSS15dXNGeVM1ckExSHp3bnJILVVMNm96bE9WRmt0T3gzLVBiTVYtbjV4dDR2Z2tzdlFWSkRlbjN3ZGJOMnA3bw?oc=5",
+   "date": "Sat, 02 Jan 2027 09:07:22 GMT",
+   "vu_le": "2027-01-02T09:40:34.849163+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Is Anthropic Stock a Buy Below 170? - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ01mMGpCaVU2czZKcVRPeEw0WUNPYkoydXltYjQ0UURmd2ZsSjhkdV9ZZVlmMVEzbWliWWZSRG9BYURSZG9EeFNMN1RabV9UcVQ4NmM2dEdSR2huenBYS3pPZmh4MUJ2ckFzRFlNYTVDOU9kNG1IZjdKZ0JEdk44ckF6Y3R4N0FYRWJLekltVUdJRkRtRFVPOXhmREYzb1Y2V2xCaDB3eHJKRUNMUUtuTG9LX3pMYWFPekNn?oc=5",
    "date": "Fri, 01 Jan 2027 23:52:45 GMT",
@@ -6428,34 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pc1cwN3c4cHl1SkN2bWRVUlBLbllSVlJXOEN2bUxwc05SMkpNTF94djYxSm5lcWJudXVQTWZDZ0VYWDBjWnMwNWNocmtoYzN3ODFNdkdTRG9wdFdkMnNicmNKTWw?oc=5",
    "date": "Fri, 01 Jan 2027 11:00:50 GMT",
    "vu_le": "2027-01-01T18:30:36.213737+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc19FbFdlNUVRZExqVWZsWUJPbG94bFVQLTctQjVJY1VONkFvM2dJOHFPZlVpd0NMQ1Q4S0syZ3IxSnM1XzhiNlE3MkV6endoUDdSSlpLZjQwaUZXckpmVEdyWUw5MVl2cGJsa0pqaUUtdkYySHYzelo1S3FONWw1cHNtRzhsXzhGYTgtdkdadldYcEI0WXc4M1N2d3RadlJBZmdZ?oc=5",
-   "date": "Fri, 01 Jan 2027 08:35:00 GMT",
-   "vu_le": "2027-01-01T18:30:36.213737+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin options price a near-equal move for the week after US jobs and CPI data - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRG5ubjRpRjNGLUh2bHFITi15TFN2RHlheUhzV0pQME5LbHFUWExTZGRTa2dsZzQ5VVFLZHRsb2MxbjBFV25hRkJCRzNXUVFEaFZad21sT3NWWkY2dnVZTDVjbW1zSzFjczRlb1dVN29TVzhDLVpwQXEwOVUtWG55aXlKX3M5UUc0ZlpvQUFKSWRpQlRwNHVZZjh5T3pCelBoRk90bkVoSnc?oc=5",
-   "date": "Fri, 01 Jan 2027 18:02:04 GMT",
-   "vu_le": "2027-01-01T18:30:36.213737+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic IPO Filing Shows Customers Paying Over $1M A Year Has Nearly Doubled Since April - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWtJUEtHVG16c0xUdXc2aG54ZzJCc3hMYnFxZ1F1NTNkZHYycWZVNUlIVjR5ZFo2ajJjN1ZkSDZXazJULXVjdUpIUUM3R3ZHVldLa3lJb2p3NG9uVkQ1UERHbnNtOGpHa0UzdGhyQjFrTFpvRTVFaVRKSDhUZEdoQW1HaDIyVXJyQkxJVm00aE1LX1NaNVRqMUJIVklDUV9IM3FMbEZtSWFnOGFpZzN4MUt5SnFPSXVzVm5Nb2NTby15TmczNlNIRzQwVW1WQlFzTlE?oc=5",
-   "date": "Fri, 01 Jan 2027 11:14:11 GMT",
-   "vu_le": "2027-01-01T18:20:35.020764+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOZGZtY3dPRVAwN0ppNkw0d1Fpak9ZaEljU0ZDQUl0cFVOYTZ2bkpYaHEwd3JGTjAxd1I3SFZXZ3QwZGdMQUdicWl2Ql93a29OTGhKZUppWGhaM0RCQ05pNDBnWXp6S3VIb1JGX2N1S1laaURCaElEbWZCbDZRWFJLdWhfSnQ0em1WNGNrZURzT2ZQR29GaWdkVjRZN0MyT2k5aGhxR21OUG1IOEJpR0hXd0NGcU45dVZJeGktSVR1WkdJd182YUxHNGI2dHJnNEE5WmNPWVBDNzIyX2VNRm5tNWxuZ3dEMWNEVlZ0MHVFSEF3NzFGaEEwalBNOFRLRFc1Wk1fd1BpMS1WNGZnaUdTWmNBdE84V2hfaF9GcGlUdk5uZTg?oc=5",
-   "date": "Fri, 01 Jan 2027 15:15:20 GMT",
-   "vu_le": "2027-01-01T18:20:35.020764+00:00"
   }
  ],
  "erreurs": [],
