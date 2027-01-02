@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44775.27 EUR, jour -0.42 %, soit -0.1 sigmas (1 jour sur 1), mois -17.56 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44789.92 EUR, jour -0.39 %, soit -0.1 sigmas (1 jour sur 1), mois -17.53 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -331,6 +331,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Des experts prévoient des perspectives surprenantes pour le prix de l'or en 2027 - Laodong.vn
+- [Banques centrales et taux] Immobilier en Chine : de nouvelles mesures pour stabiliser le marché en 2027 - Le Revenu
+- [Petites valeurs en croissance] IREN (IREN) Shares Just Moved, So What Is Going On? - Simply Wall St
+- [Crypto] Lowest Fee Crypto Exchange for Android: $0.40 per $1,000 - shattered.io
 - [Anthropic] Claude Sent Your Chat Titles to an Outside Company for Over 2 Years. What You Need to Do Now - All About Cookies
 - [Marchés mondiaux] How will the stock market end 2026? Analysts weigh in - ABC News - Breaking News, Latest News and Videos
 - [Intelligence artificielle] US restricts China's access to AI chips following Nvidia scandal - TradingView
@@ -449,6 +453,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Oil first in line as renewed Iran strikes test global markets - The Financial Express
 - [Pays émergents] US-Iran War: Sensex, Nifty Crashed 11% When The Conflict Began In 2026. Will History Repeat In 2027? - NDTV Profit
 - [Crypto] Escalation ‘upended outlook’: oil surges, bitcoin tumbles after strikes on Iran - South China Morning Post
-- [Bourse de Paris et Europe] Sbf 120 : Soitec, STMicro, OVH, Stellantis, Alstom, Kering… Voici les tops et les flops de 2026 sur le SBF 120, le deuxième grand indice de la Bourse de Paris - BFM Bourse
-- [Bourse de Paris et Europe] Chine : l’industrie se contracte pour le troisième mois, PMI à 49,5 en décembre - business-times.fr
-- [Petites valeurs en croissance] CRISPR Therapeutics (CRSP) Stock Trades At A Premium To Book Value 
+- [B

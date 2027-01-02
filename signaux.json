@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T11:00:34.843983+00:00",
+ "mis_a_jour": "2027-01-02T11:10:34.855197+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44775.27,
+   "prix": 44789.92,
    "devise": "EUR",
-   "jour_pct": -0.42,
-   "mois_pct": -17.56,
-   "volume": 86.72810111,
-   "volume_relatif": 0.53,
+   "jour_pct": -0.39,
+   "mois_pct": -17.53,
+   "volume": 87.8976109,
+   "volume_relatif": 0.54,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.14,
+   "sigma": -0.13,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Des experts prévoient des perspectives surprenantes pour le prix de l'or en 2027 - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdjVDQ3RIRE0xV3hGZXhMcWt0NW45VGhRUVBCa251a0VnbXVIWkUxY2Q5YVVOdmVVQ3pZREhOVlduUkx0eVlqZHFhSFBfQzJLc05IcENuVU9xZDUydzVrNkgwTG8ySmgtNnpEN0FoLVQ4LWdTRTJ2a21NNWhyNFZWUXpEUnVRSHZsZDlpNWNTcmptYU9sc09VREdEODRLa1ZBdkRRa0lSNXJ5VEdHOVdTSVBR?oc=5",
+   "date": "Sat, 02 Jan 2027 10:35:55 GMT",
+   "vu_le": "2027-01-02T11:10:34.855197+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Immobilier en Chine : de nouvelles mesures pour stabiliser le marché en 2027 - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORVdTWXI5WE1qR09KZWtmT2VScTQyZWNHYnlyeU5weWdZa28wRFB5bHBZVDNSWHlGeEVtVWdBQ2IxSUtuYXVaRU1lUE5TWUlJaHJjRUN3STF1a3pRVlp0amdyeGlKODAwQW5MSFhCRFF1S19lTEQ0MlZlLXZYWjJ3eDh5QUVpZE1vaklyWDlMOHZHanR6QWU4dWxDZEVDQlVKc3AybGpyb2tHOFl1c2NNbDVDQk9uRGFOV3V1YUhOQU9QaGlhUUczTnNhZGdueGg5b2huQkJPNFFhNzVoblFtTQ?oc=5",
+   "date": "Sat, 02 Jan 2027 11:00:00 GMT",
+   "vu_le": "2027-01-02T11:10:34.855197+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "IREN (IREN) Shares Just Moved, So What Is Going On? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUZha1kyRWRHd0Q3Z2hjMjYwZ0tMdWFFdlh1NHFjSlBpT3R1N1RZSDg3TnQ0OHM5N3RFNGRUVm1kWW94SmNqZEk3UDhoY2o1UV9kd051MzdYZGFrU082ZWJIZllrc0MxM3RJcG1PLTZ0X2U0dFExcXIwYWxBc2xKSGFzUDdKanJEZzlJVnBIQi1DX1ktWVk0SlJpNmg5cE45aUdhTWxBMnRZcm1ESmlv0gG0AUFVX3lxTE5rRzhuam1sT2tfbTc0VUFLM1JNdHdILVlDcDhOUHRablBxbk1CVW1ITWQ3bTd3ZE9XN3NCSElDTGNjczdPSjRRblBwVVNhMmluazlvbUhtb3FCb3N4Y0NOY2tRR0UtVlZXbHRlcFFzSXFzUU1MRlllem1kVTh2RkNFQ1FVVm1IMVI4WkJ2ZW5vSzdqTWYwanYya0ZVXzNTUkVhaXp6dGlybm5UVHJYTTFXbFVVeA?oc=5",
+   "date": "Fri, 01 Jan 2027 16:07:56 GMT",
+   "vu_le": "2027-01-02T11:10:34.855197+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Lowest Fee Crypto Exchange for Android: $0.40 per $1,000 - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaEU0LVJHZkhjSE80dS0tZC1nZDdVX0FqeDlZYjcyZENsZFotTzVFT1BVdGtXb2ZSWEU4X3YxQkNqd3lLcGxSR2FmV1FfOEozR2xISzZScmlrNWJ6dE5YaUFZZFVBcDY1NEFNbkVKWUtMdjVsR2lZT3FYUWxWZHFsMjJZNUJMVFBpZnBtOE1kNm1uaGo3aFN6eDFR?oc=5",
+   "date": "Sat, 02 Jan 2027 11:04:14 GMT",
+   "vu_le": "2027-01-02T11:10:34.855197+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Claude Sent Your Chat Titles to an Outside Company for Over 2 Years. What You Need to Do Now - All About Cookies",
@@ -6428,34 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONkp6dW1Idl9Bd2R0U1BGU1RGc3U5eUFQUUx0ZUxoazhlbmR2NDR4TTJ6cTRFeHVyQTFZVXZRWWxSTGZPSmVIWndPdzh4cHRpVnNBLUx1dzdsaE5tT1E1aGcyVTB6VlFHSzVfMm13YnVFcTJuZXRHVVFUNnUxRTE5OE85YnUtN1pjbm1fNzJyS3FqTm9EZzJOWVpvSzQwUzBiWlhrUm85VGJMdEJld2tvdU9Ycnh4bXM1bkd3NFJMUzE5NXVJY0pqaHh1czN3N3lMQ1JwN0t6dVVRUWZKWTNaVTdhSk9KeHPSAewBQVVfeXFMTkJiMVhRSGJpQnpjVTYyTUJmNFM4ZkRweWYxQXhFMTRGV0VsWDdiMGpWcF9HTnZENjJYUzlFZHN3XzRxemE2Z096UTh3cndHLVBoOVZ0UmkyQzhWYUtGa0pzMUlGbGppLWpPVFVnbzVFYlhYSlFBTzlnRmtaYWZORDlKbVRBNjg0UUc3SGRRQnFSVkZrTXNrdHhKTnBibVpEdFk2ekdyUmdfbC1oOUFscUVPUlQxcHl4d0tieE1Fc2RCTU9YamNrUkpGY0plVXNVUEJ2ZDB5bXowaHV0V2tqVlYybGNCYWF0aV8zYXY?oc=5",
    "date": "Fri, 01 Jan 2027 19:09:25 GMT",
    "vu_le": "2027-01-01T19:20:37.505609+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Century Aluminum (CENX) Stock Climbed, What Is Driving Attention Now? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLUdPVmVpZGhOT0YtTTJQYlFEcjVpdS1oVDRWczR1RGdsUk5kUVZzallrS2tkX3JqWFZ6d0FteXhwQ19uMXQxTzkwYmlIZzBHTWVRUUhuYXlCM2pNWUJFQXhLN1Mxd2VweFVtdDJNYTUtLTVCU2lpaUxqeDFXWjFfX3RCeGpEMzlqTU1Tc1dDaEtXT0ZaOWlfVEJIdzF6RmJrS2FtWGRLQnAxcHgtMTJZWGUyU21aaGV1QW9OSlNJMlFRZjBQNXg0ZVRITDdXSm8waWfSAdcBQVVfeXFMT1h2bHJzVU0xdWVjRnNhODlkU0cxY1U2SUEwb0FhWVZDRWRBazBac0l6ZE9Hejd2ZG04cHY0c1pnQ2ktdVd6MnFONTJULUtDMGZGM2tRdnp0MGhfVmFYSU42XzV4bDk1Y25sbUhkZko4Q2l4bEQyLVFNMm56QTZ5SzJ4R0VJelRaYVp0THRIMXJWekctaS1kNXpIS3FNNUF1aDJWMmVkbktXdmV3MF9lV3dZbWxLUWw3TWJ5UU9sY1VIMTNhaXhMLVd5UVdJbm40eDBSMmJuTDA?oc=5",
-   "date": "Fri, 01 Jan 2027 19:08:44 GMT",
-   "vu_le": "2027-01-01T19:20:37.505609+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "SpaceX CFO Questions Anthropic’s Data Center Ambitions Ahead Of IPO – Says There’s No ‘Magic Wand’ For Compute - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ0s5V0N1dS1qR2hOV0NpZXlzaFUwTFRGYjAyQ1ZVaEw5em1ELU1Ud0hnWWJ1VG94M2RJOUNiblFhbXZJREhUZ1JHcDNnTjFOU2JnNUVqN1Iwajczd21Kd1o4OThoM1pNaUFvVnVtbUtLWVNRTTdTdGpKUTZ2NmNUbmhQSVNlZWhiOHBhYTdLelV5WktsMEtWN3U1dFNPQVVPMlZ5VElfZ2k4YVBQZnNuTnM3Yl8xeTRFSWVhOXBmZmliSGRVQ1JhRWtNZEtsSnBROVpPNGh3?oc=5",
-   "date": "Thu, 31 Dec 2026 22:45:31 GMT",
-   "vu_le": "2027-01-01T19:10:36.517491+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic sued over ‘Umber Finch’ hidden tracking tool in Claude Desktop that could log keypresses and mouse moves - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTTRuclQxYnQtc3NUck04QjlaT0hEVDRveXE2MWdHWXRyVEE3X1VnVUU5YnBmMmV0THl3cHZMdFdTTjc2U1NZbjR1SWp2cnc3SF81aFBoQ1hBeFdsOUNKZUQzMHVuRXAwUGdORkRhTmF4VXZLekNQZXJIZ0dTb3hKX1JtNkFBSURwZXhxcU5IeDN0ZGo0WUxrVUI5NGJVdVVpZ0dteHQ0WWF0UVNyZ1dXREZEeUd2ZGI3dm5NSTczMnRTWUo5cHRPYUFxcHZLdm45cUNNT2xfeU5UdWVsSVc0azVONmtvUXAxcHlwV3RYcWYxS1FLWC1qYjRDWDZBT1VxdkE4Y2pNNjJRd9IBjwJBVV95cUxOMHVmTTZ0RmVnbW5pa3M4dEUtbDF4MmJsS3ZLS0kwUjFuTGdZRXRTX19Kczhpek1RVGRPMWsyWmZJeDNzLWpZUTI5S3FhTlJrbG5xUTZVSUxLM2VhQ0FralJqRDhWd0FXQlZiVTRYZE5TVHM3OVdfYzhnZEhrRWRCQUFVTlBnX0YwRmpHbkg2S0lRZlc0elBCQ05DMHFwRzNJMjN5RWVmNjI4M0FBZGh2aVYzX0JxdTFtSmpIREZjRHd6bk9kbElFUk9fYlhyZUY2VEliNE5vZFp1Zl9EOGF4QjRpSkFBazVDelhlcUlOQllvYTE0bDV5ei1fS05BU1pKZGF6UUVFRzlHV2poUTU4?oc=5",
-   "date": "Fri, 01 Jan 2027 10:20:04 GMT",
-   "vu_le": "2027-01-01T19:10:36.517491+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Shares Shed $144 Billion as Claude Data-Sharing Claims Escalate - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tZWk4TVBGTmJRRlpfcDhFc29wTEd2b09BSk1TZWZuaFVWU1pUY1RJTTh5djY1OUE0WThtcnJxZ0NacVg2aGRYSm9GT1I3cGJYOWlSa25SNVVJamk1OU9GZW1HVDBRYlVZTjdWUXlXcElKN3h1eHc?oc=5",
-   "date": "Thu, 31 Dec 2026 20:25:00 GMT",
-   "vu_le": "2027-01-01T19:10:36.517491+00:00"
   }
  ],
  "erreurs": [],
