@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44142.62 EUR, jour -1.83 %, soit -0.6 sigmas (1 jour sur 2), mois -18.73 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43849.89 EUR, jour -2.48 %, soit -0.9 sigmas (1 jour sur 3), mois -19.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -331,6 +331,10 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] 3 Chip Stocks Retail Investors Are Screening After New US Export Rules - Yahoo Finance
+- [Pays émergents] Exporters pursue new markets as major destinations lose steam - vietnamnews.vn
+- [Crypto] Bitcoin ETF Selling Falls 75%. Is a Relief Coming? - Yahoo Finance
+- [Crypto] How Bitcoin price moves when US spot ETFs close - Crypto News
 - [Intelligence artificielle] US law restricting hi-tech chip exports goes into effect - The Economic Times
 - [Petites valeurs en croissance] Intesa Sanpaolo (BIT:ISP) Stock Looks Reasonable After A Very Large Run - Simply Wall St
 - [Défense, énergie, matières premières] 4 Quantum Computing Stocks Fell 25%+ in 2026. Which Could Rebound in 2027? - TIKR.com
@@ -445,9 +449,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] AI Chip Curbs on China Become Law, Starting 60-Day Clock on Cloud Access - The Defense Post
 - [Intelligence artificielle] AI chip boom drives South Korea exports to 53-year high - ET Enterprise AI
 - [Rachats et fusions] 260 Billion Valuation: The Tobacco Giant Is on the Verge of Being Sold - 36Kr
-- [Crypto] XRP price at Jan 2, 2027 at 8am EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts - Bloomberg.com
-- [Chine et Asie] What Moved Markets This Week - Seeking Alpha
-- [Pays émergents] A Tale of Two Halves for Asia Stocks in 2026 - RealMoney Pro
-- [Pays émergents] Economics 101: Why invest in the U.S.? - Medicine Hat News
-- [Chine et Asie] China propos
+- [Crypto] XRP price at Jan 2, 2027 at 8am EST Crypto Prediction Market

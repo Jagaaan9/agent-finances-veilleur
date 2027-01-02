@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T15:30:35.088241+00:00",
+ "mis_a_jour": "2027-01-02T15:40:35.436716+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44142.62,
+   "prix": 43849.89,
    "devise": "EUR",
-   "jour_pct": -1.83,
-   "mois_pct": -18.73,
-   "volume": 138.85966702,
-   "volume_relatif": 0.85,
+   "jour_pct": -2.48,
+   "mois_pct": -19.26,
+   "volume": 145.07100635,
+   "volume_relatif": 0.88,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.63,
-   "rarete_1_jour_sur": 2
+   "sigma": -0.86,
+   "rarete_1_jour_sur": 3
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -3658,6 +3658,34 @@
  "actualites": [
   {
    "sujet": "Intelligence artificielle",
+   "titre": "3 Chip Stocks Retail Investors Are Screening After New US Export Rules - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVjA1VTJRc295ZlFCQVpiUmVLU3Yzc3lfVFBhRld0ZXdZRnAzcWhjZUwxMjQ2UnVWOXpiNzh5OE5rcFZYVEczanVuMXI5Y0ZWV2NmRnFGYnFWNWdFcmdBOGJDM1FuSFc5WjZNdWhuRUpDaUZxellnYUxnWEV3WTNFNThB?oc=5",
+   "date": "Sat, 02 Jan 2027 14:07:20 GMT",
+   "vu_le": "2027-01-02T15:40:35.436716+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Exporters pursue new markets as major destinations lose steam - vietnamnews.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDlyaHBPc3V2SkQteHJ6QktNaVZKZW03aENNd1JrNHFjdU12WjFNTWQyTThidUlwLUdaLXNzVWh4XzJGaHpjZU5JdGpQYWlOY0VyVXRpYW9MUVE0c25LRk9pcjRVR2M5c1p6ZVFMSE1IUHN6dzZGVWF0TmhiVEpkcTBVTEs1bXA1M2plbGRYNmpGYVBXRXBQVTVNN19RZUZSZVBvUk9ZWkE?oc=5",
+   "date": "Sat, 02 Jan 2027 01:10:00 GMT",
+   "vu_le": "2027-01-02T15:40:35.436716+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin ETF Selling Falls 75%. Is a Relief Coming? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMjR4NzE2cVo2ZUQxTlR3UU9reEF0UmlIb1FNRERhOEY1anM5ejFfYW5aeXNQNDE4UXNqVzZQdWptblVocmJEa3lid0RjcjEwbHpTbzFFbTBwQTdJdFgyV3M0cDRtWXBYUXAzVE1EdFJ4TkJMNTFCZDZWMjcyaWZxWTQ0VGgzdjNNS0QwZk1nU21SanhmNVBvQg?oc=5",
+   "date": "Sat, 02 Jan 2027 13:23:19 GMT",
+   "vu_le": "2027-01-02T15:40:35.436716+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "How Bitcoin price moves when US spot ETFs close - Crypto News",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByc0J0SE5uOGVWSlkwcTJDakVMeDUzU1pJUlE2SUdaN1dGQzlfNFNKcDNQWVo0WjBzLUExNkw5YXZHdVZWTlJMS3JSTHhRbXl2b1E?oc=5",
+   "date": "Sat, 02 Jan 2027 15:30:00 GMT",
+   "vu_le": "2027-01-02T15:40:35.436716+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
    "titre": "US law restricting hi-tech chip exports goes into effect - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYUFFblgzajJWREUwTWJHVVRnV1VyN212RXotRUFNUDY5bGFJV1NrZ2IyR3c0VGIzZjAtbG9YTXRKOGZsaV9aR09BbG83cEpvcV96U0l4N1F2TjhLdDBrT0VwWjIwT1J2aksxeTBJVlVaQTMySWV1VlFZWjFLQXFVNjhEZjVRUndVWlV1cXBMSklsaE0yRjFTdHF4X1RSdmRFblpNa29tWTkxM2ZKTjg3U3JNYXQ3UFpTUEN3ZXpYMmQzSE9lOXVxWkpGZkpWYmU5LVd2MjN30gHbAUFVX3lxTE8yWUpTVnZaQUFGOGhfbUx2eXZjR0I4TzdjT3cxa3Jxb2tyeE0xTzYwbHd6Q2xqaHpCMWt0Z042UlNDQVduZXZwTTZBbmRJbm5LdmlCSVlaYUE1Y19mU3VMYUNFbHBiMFAta0pWZExieWRTTlMwcVlKRTEtR0Q1YWloUFBveUdzQ2JPY1VTc19qcVo0akhlOXdJbGVWdXVRMTY5bjJQSWZqaTJTV1h1X3JZME12RnZIWklQSlBfeV9BZ1RJNlNlOUcwcDNWTThLaERObHBQUTM1VHZpSQ?oc=5",
    "date": "Sat, 02 Jan 2027 15:13:37 GMT",
@@ -6428,34 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUjdiNUVpdzJSbUdlV0lGTGJDWkFZXy13S3VmNkMwTXhQdDhvQmhjNWxhY1dFMXZoelJxYm1YamZZZTYtSEkzbEFUREhzcHN0YTdNTFN5dHF1QmFPd1NiLWtIeEcwRHBMVXRhTzNNR0NBVEo2QUItMGhzTlBlamJfb3pCaWNjVXluWXZZckVFQm83YUVGenpoWG1PQ3NmQzU1SFVLc3N3?oc=5",
    "date": "Fri, 01 Jan 2027 17:00:36 GMT",
    "vu_le": "2027-01-02T00:40:52.200707+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Opendoor Technologies (OPEN) Launches Rails To Bring AI Title And Escrow Tools Enterprise Wide - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWnVHZ1N5RWpJZE1OSHA4Z05XdVpaUlhlY0dyRkJlRWRLazB6bU5KcE5PWEpsaURUWGdjM2d0d2NiOE5iMTI3ZWVxSVpSWjVmcVNYaGxFMmpXV0JpUjRTWHlEcWludWlyNmRSQ0hQYjBjTHZqTkd1QmxkWnZOS2MteWZJSmZiT1ltQV90YlB0bDd1eC1FVXAtM05RTDEzcWItTFdrTHo3VXZhdDQycDduc3BhWU9HSU01NzVwWVZQNzZqbi1LdzlJa1hWMFZsYlZ0RVh0VWs0QlpENmxiLTM1VzUwWHFzenpfdzNYRTZncWE0bm1wYWxWOFNCNTIyQdIBgwJBVV95cUxNS3VtOUxLczVLYVpLdFhpZzhjWmN2T1lZQkxtOGZaTFE3RFlSSHc1b3NXUWlYb0FhZE5uTl9ENE1XUzQzaUtkRHd4RkpmN1VRZ2NIOW5nb244R1NfakFFUnNIOUhZa1Axa0ZqR1ZBQWs4ZWxrYnkwOXpXVEdFaGZIQjJZTjh6ZVJYdWdSblhiUkpzQXZUMmJac0M2ZjVpYVlHNE5lWHlUWWhXVE5mM2JFWWd0R1kwNU9tOWhYOFQxeGx0XzNWUXdxcXo5VGtaNlRQOGxUQTdxM3U5LTFMQmJ6bWRDTkMwNjhRTV9EdzRzc2ZhY01ZaTVnZV95MVFUemRVS2lV?oc=5",
-   "date": "Fri, 01 Jan 2027 22:10:25 GMT",
-   "vu_le": "2027-01-02T00:30:36.265600+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "What Fortinet (FTNT) Bulls Got Right Before A 169% Jump - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOHlSRFB0cC0wbjA5OW1uLXY1RkxPY05FTnZfVm92MFB1MEY1QkxKZ3IwS0U2a0NJT2o4OFhpREVHZk9pTVFzSHJ0bW0ycFNsa2JFcnd6RUViM3JZQld5VkdSUHB2bDdsMXJhdzBNaGNBcnZtNHdjUHdocTByc3lXRTNCVlN1VzZIbUxERlktM3VCZmtRNmcxMXZXZjJROHdPYUhOTU9wbVJRSVl5YkdKZkYzclAwb1NOeXRZ0gHAAUFVX3lxTFBucVEwdjhzXzlVUWlITExmRmxaMjNwXzVTeFNlRDdzb2dhUjlBcWlFWGRzVmpyTlYxN09peDgtalRIQ0JHak1WTXI4eVlxY1JYVFg1LTFldDlReTlsQW1rZUxMdC1jenl0cTVhLWJRaXVERFhfZ19GQ19QT3UycjZ2ZFhRVmhGYzZlTnpBMmRtZkFNYjlwaU1LS2E3N2IxanRVelA1V0FfNjlFblZaYUFpakF6QUZtbTExU2xGVUVZNA?oc=5",
-   "date": "Fri, 01 Jan 2027 20:10:55 GMT",
-   "vu_le": "2027-01-02T00:30:36.265600+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "3 U.S. Automaker Stocks With Domestic Plants Facing New Tariff Pressure - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ0JkR0pyX3NTZF9ETGxXNl9xWUxBWWJyRU4ycUhRaE9JVHVFUlV4TW9zYk5TUFRrV1dWdHgzTHJnQWVfbF9rSWpudWh6TEN4Y29xQUFZOGtvWXJkTzg5MF83M2xwbXVhY2xBdDNNaVZld2pzWFlyWUt1QUt6cW9WNjAwekdKU25tb1JOd1BZZE5uazVUaFZGNXRUblpEVGhqV01zazRGcFltRWtER0Z4RDY3RmVQZ1lDekdYY2NNcmpaRDYySUxOOUtVeThaZkZLcmNxZmZR0gHbAUFVX3lxTE5PZ1JvN1BYNy11MDFFS0xPN2dsUnY2ek5iZGdlTk5VdzJWbXRZczFsYzBUUUxaVXl3TVF6elcwSEVpamhaaDNRbk5YS2xjZk5DUWlONHo1ZFlzbWR2OXp2WlRIajRIQllNc0NPVXlxWUdEd2pfRi02VW5GY0JPWW1PQjFwVHpnYjBubWxiMDVFcGNHYjQ4MjVtTG5GMU9BRXVRbFRRMVFOc2QxODc3VFZZeElHTTRmY2ZoQ0txdEpvY29sSkhqSDViV2ptZXA4V3AyeURaanJwV1NTVQ?oc=5",
-   "date": "Fri, 01 Jan 2027 23:11:53 GMT",
-   "vu_le": "2027-01-02T00:30:36.265600+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Constellation Brands (STZ) Faces An Earnings Test As Undervaluation Narrative Holds - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRjlBZXVSSzRCd3ZKQUlZYlNwUm8zejN2WUxOajdXRWowSE5TR3JxclgwTmIwN3BDcGo1RERkbEZpdDhUOUdjSU5SS3ZUUjdTM2pTOFBVb3BPWmk3TmwybWxBR3g4M29iRTVocF9YMHZibElGLWF0NjU0bWVqQm5Xcmx3dDBhZFZKZThwUFhhRE9tN211a2VhZURqQklWTVlOTUlwcjUteU5YYTdhbWYzQ29xWTZhUDFsVXdDMFg0VkZCRFBUVWV2M0hUZy0xTm1BNFE3YkU2T1M4T1FNY1RxNUVvYw?oc=5",
-   "date": "Fri, 01 Jan 2027 20:10:56 GMT",
-   "vu_le": "2027-01-02T00:30:36.265600+00:00"
   }
  ],
  "erreurs": [],
