@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43849.89 EUR, jour -2.48 %, soit -0.9 sigmas (1 jour sur 3), mois -19.26 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44038.5 EUR, jour -2.06 %, soit -0.7 sigmas (1 jour sur 2), mois -18.92 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -65,6 +65,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - ARS Pharmaceuticals, Inc. (NASDAQ:SPRY, secteur Health Technology) jour -10.55 %, mois -10.79 %, prix 3.265 USD, capi 328225225, PER None, volume x1.02 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - McBride plc (OTC:MCBRF, secteur Consumer Non-Durables) jour -0.84 %, mois -6.12 %, prix 1.765 USD, capi 287815532.6529, PER 7.9, volume x355.91 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 333727714.76940006, PER None, volume x151.18 la normale
 - Wynn Macau Ltd. (OTC:WYNMF, secteur Consumer Services) jour -4.61 %, mois -11.18 %, prix 0.4402 USD, capi 2332542914.63781, PER 6.5, volume x90.15 la normale
@@ -74,7 +75,6 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 253125000, PER 103.8, volume x45.68 la normale
 - Extendicare Inc. (OTC:EXETF, secteur Health Services) jour -3.14 %, mois 2.62 %, prix 21.58 USD, capi 2048234805.1297998, PER 22.3, volume x39.3 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 736467517.0376999, PER 8.5, volume x32.19 la normale
-- Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 458341606.2018, PER None, volume x28.89 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 8.33 %, mois -57.24 %, prix 3.25 EUR, capi 358675432, PER None, volume x0.57 la normale
@@ -331,6 +331,12 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] What Is Anthropic (ANT) Signaling By Slowing AI Development For Security? - Yahoo Finance
+- [Anthropic (FR)] Anthropic affirme avoir transmis « par inadvertance » deux ans de données utilisateur à une société tierce et s'excuse pour le partage des titres de conversations des utilisateurs - Developpez.com
+- [Marchés mondiaux] Will escalating US-Iran tensions knock Nifty bulls off balance? Here's what analysts say - The Economic Times
+- [Chine et Asie] BYD exports surge even as EV maker misses annual sales target - Los Angeles Times
+- [Résultats d'entreprises] Kaltura Raises Its Full-Year Guidance - The Motley Fool
+- [Crypto] Loopring Price Today | LRC to USD Live Price & Chart - Bitcoin.com
 - [Intelligence artificielle] 3 Chip Stocks Retail Investors Are Screening After New US Export Rules - Yahoo Finance
 - [Pays émergents] Exporters pursue new markets as major destinations lose steam - vietnamnews.vn
 - [Crypto] Bitcoin ETF Selling Falls 75%. Is a Relief Coming? - Yahoo Finance
@@ -443,10 +449,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Ondas Caps Off 2026 With Military Robotics Contract — RTX, Lockheed Martin Dominate Year-End Defense Deals - Yahoo Finance
 - [Défense, énergie, matières premières] Ramstad: America’s huge debt is next big challenge for investors — and Congress - Star Tribune
 - [Anthropic] Anthropic Sent Your Claude Chat Titles to a Third Party! - Medium
-- [Marchés mondiaux] Dow closes up 1,500 points as Democrats take control of Congress - ABC News - Breaking News, Latest News and Videos
-- [Marchés mondiaux] Rivian Automotive, Inc. (RIVN) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Banques centrales et taux] Baromètre du crédit immobilier de janvier 2027 - LeSiteImmo
-- [Intelligence artificielle] AI Chip Curbs on China Become Law, Starting 60-Day Clock on Cloud Access - The Defense Post
-- [Intelligence artificielle] AI chip boom drives South Korea exports to 53-year high - ET Enterprise AI
-- [Rachats et fusions] 260 Billion Valuation: The Tobacco Giant Is on the Verge of Being Sold - 36Kr
-- [Crypto] XRP price at Jan 2, 2027 at 8am EST Crypto Prediction Market
+- [Marchés mondiaux] Dow 

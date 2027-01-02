@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T15:40:35.436716+00:00",
+ "mis_a_jour": "2027-01-02T15:49:37.756204+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43849.89,
+   "prix": 44038.5,
    "devise": "EUR",
-   "jour_pct": -2.48,
-   "mois_pct": -19.26,
-   "volume": 145.07100635,
-   "volume_relatif": 0.88,
+   "jour_pct": -2.06,
+   "mois_pct": -18.92,
+   "volume": 150.55642977,
+   "volume_relatif": 0.92,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.86,
-   "rarete_1_jour_sur": 3
+   "sigma": -0.72,
+   "rarete_1_jour_sur": 2
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3657,6 +3657,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "What Is Anthropic (ANT) Signaling By Slowing AI Development For Security? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWpYRXdiemRhNi1lMjBROERCdzVrTWtOUEl6ZDZfTmVMOE1pTTRESWIyaE9zVExFM3c3b0d2T056SGVZelFZbDk2SE9iUUZ2bkJvRzlNMEJWa1FBLTY2WGJuUFhQRlA2SWlHMlFzZnZxc3ZGRERMdzAyYkVtNXJYUUw5UF93LURwZHVlalhyMmZBbTVEeXctc1lkWTlDS1U?oc=5",
+   "date": "Fri, 01 Jan 2027 21:07:22 GMT",
+   "vu_le": "2027-01-02T15:49:37.756204+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic affirme avoir transmis « par inadvertance » deux ans de données utilisateur à une société tierce et s'excuse pour le partage des titres de conversations des utilisateurs - Developpez.com",
+   "lien": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOelp1RnVOOU9fbDNTanFCMWthaW9aSlZXMXNBNXN3X1d5bWZrQTlwcXlTNTlRblhlQ1ZXUXhOWi1rVmJDRUhoaWZPX0s5VkRfYWUySjJVQ1hlcy1pTG5JSUhwSXV5Vk1PUm9QRWJxTWdwdmtuNm5PMU4zMWc5eW9iT3lYdkdXQmgwcUY4bUFxQ3JEd1hxazRFWXJyT2cyUlJENVRyakVnbVZ0dG04Q3pBRGhnd281cjZXRnVlZ2R2WHVhcEpNbUcyZEpGX1EzLWJSbGVNQUNqaUdES1FJdldhNmZidFY0eGVHNUU3cGI1aVJxQjN4NC1WSDNfZ01OSGlQcmEzS3k3ZDlDM2RHN3ZqMXBxYldhXzRZSkd6VzFERk9SYVNXX0Y2akk3bHU3bHBiZDZRSEZfZTBuNFVqRHRQclZyVEYzdVpwS3FLSnd2VGMyN1hWYXdjNkM4UkFSd9IB3gJBVV95cUxOelp1RnVOOU9fbDNTanFCMWthaW9aSlZXMXNBNXN3X1d5bWZrQTlwcXlTNTlRblhlQ1ZXUXhOWi1rVmJDRUhoaWZPX0s5VkRfYWUySjJVQ1hlcy1pTG5JSUhwSXV5Vk1PUm9QRWJxTWdwdmtuNm5PMU4zMWc5eW9iT3lYdkdXQmgwcUY4bUFxQ3JEd1hxazRFWXJyT2cyUlJENVRyakVnbVZ0dG04Q3pBRGhnd281cjZXRnVlZ2R2WHVhcEpNbUcyZEpGX1EzLWJSbGVNQUNqaUdES1FJdldhNmZidFY0eGVHNUU3cGI1aVJxQjN4NC1WSDNfZ01OSGlQcmEzS3k3ZDlDM2RHN3ZqMXBxYldhXzRZSkd6VzFERk9SYVNXX0Y2akk3bHU3bHBiZDZRSEZfZTBuNFVqRHRQclZyVEYzdVpwS3FLSnd2VGMyN1hWYXdjNkM4UkFSdw?oc=5",
+   "date": "Sat, 02 Jan 2027 05:20:00 GMT",
+   "vu_le": "2027-01-02T15:49:37.756204+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Will escalating US-Iran tensions knock Nifty bulls off balance? Here's what analysts say - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZFJFRDZ4amxLTnNmRU5fWjhTLWZlNjdGMkhNWHotVVpwZmRNbkRwUjNkZlBSYzN3enJsUEFOdU1VZ1dOSUZ4OFc1TUdZel9mQk9wTU5iWFNKQVVycVBvNmMzdzRodzktTWphQjJFSU5OOFdtLTVYVmZlSjA5d0I3dkFlVjdvSy0xV29zQXNOLWxONUZieVByQ1J4QWpNWTk2eUttOTFvckFkaUZqNXRTX2cxcmRUY005dl9FUEwxZnNXdm9mSUtNWUxsVVdUQ2duWXJ2VXl6YllBemw4VXpVa2NUSE92cnZsR3RSM3dDOFdYd9IB9wFBVV95cUxPZGFoTW53X2tLMHZ2QlhqdVZNV2VhaV9KU0IwOUxkcWNySUNKaEZCNFJNVDlqMkROamFTajg2WDV4U1dpT0d6R2FsTmhQRGdhdDhKU3l0WWFtbG1BWF9kS2hxSl9FUWZENHN5OWVWRElSQXg3aWtpM1k2d1RGU0NkUjZVRy1VWGZKMUhlaXRuaF92UUtsLVZIYndWeUIyTWNoVHczMXRLT21FZk9ydTFRbERKT1o1ejdzejlzRnZjQWZJZFd1NzJ5c0V4VGVPdGNTcHJCN0Uza2xRemw2YVhVd1FCelFBRTEyT3JsV0hQdG1lbHhyekdB?oc=5",
+   "date": "Sat, 02 Jan 2027 07:42:29 GMT",
+   "vu_le": "2027-01-02T15:49:37.756204+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "BYD exports surge even as EV maker misses annual sales target - Los Angeles Times",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVG1XdVU2NF9wZmNNeG5PUWJFSTRwOGQ5cGpwdGpTT1lKcEwxSzJhMENFaDdUZWwwSEZHdmRzUktTdENIZENYYXFSa0M5MDFiTXI5emhjdnNwcEtPWFNlcEQ3RzFMWHEydmFZcUFRQV9iWHVENDZsUnZxdFNnU2JvNnJScTRtUDYtM1ljV2s4Nl9lMlhiMjZCWGdyektXUDFKalRpUmQwcHJoSUNQUVJCWDhDUUg?oc=5",
+   "date": "Sat, 02 Jan 2027 02:20:00 GMT",
+   "vu_le": "2027-01-02T15:49:37.756204+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Kaltura Raises Its Full-Year Guidance - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdEtRRmMwTnNjLVNOeXE5QXhISl9CVGVjNEJqMGVreXF4OVJ5WGZnY0dndURiZTNqZkJ2N2VOM3BUbmxDXzg1UVlPUzRlbFVkUm9EbDRmMzF5ZENacmU4dlkwaGZlTHVkUzlxZWJHV3RCek52dlp6QjBnNi1ILVN2SVhsTlREQnVpdklsME52WEplZHBmenM2b3hQTmlubkww?oc=5",
+   "date": "Sat, 02 Jan 2027 03:34:00 GMT",
+   "vu_le": "2027-01-02T15:49:37.756204+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Loopring Price Today | LRC to USD Live Price & Chart - Bitcoin.com",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPTUZfQmtaYlNUOG5qdHVMZXFjTHM2ZVlXRFNvd08wOGlRWXR1UGVldmNIU0RFMURXT2hTVHlUTEVnOHFwbUVhUVdJQjRiUFgy?oc=5",
+   "date": "Sat, 02 Jan 2027 12:36:00 GMT",
+   "vu_le": "2027-01-02T15:49:37.756204+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "3 Chip Stocks Retail Investors Are Screening After New US Export Rules - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVjA1VTJRc295ZlFCQVpiUmVLU3Yzc3lfVFBhRld0ZXdZRnAzcWhjZUwxMjQ2UnVWOXpiNzh5OE5rcFZYVEczanVuMXI5Y0ZWV2NmRnFGYnFWNWdFcmdBOGJDM1FuSFc5WjZNdWhuRUpDaUZxellnYUxnWEV3WTNFNThB?oc=5",
@@ -6414,48 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYmxtU1VsamhWR25TVUc1X1R5bTlnT2U3Y2cxVVZKN01yaWp3SlJTQjFENk11MGN5QWF2bE5kdE1QclFHT3RmNWx2b3JsZWlJcFI4ZWNOMVhIZnlhTU5jOU1qVWZsZEZiOGViRWQ2NmRWZWVrVkJhY1FvX09JendVSVNHaDhBLXZsRk15cEo2LUxtYktJVnZmYTFpUVNWNE5TWFlTWDRvd191YTFEeGtTVm5GbEx3S0lFeHE5RUtPdWlnU3JBNGdsWHpnb3JtRFhtc0MwVld30gHeAUFVX3lxTE1WdDNGWUVVTmdzN3ZvMjlRekFHVjlaaWFYempjTUFTZ3ZRaU5PMmxOcF9VR3pHeXMyRUo1V2didHBCQkExS25icDZPM09FeWFOdnlkX1BLWURndWRGTDRxU29neFNVQ2dTRmVLa09jbW1EREVlbS1SMFpmaHQyMS1jT21NVTB4ZmxkTXM3LW10Vk5fay0tUHplaXFtOWtLX3RTOXNBbklMbFF5Z3pfZ003U3VfY1BHWkRONXp5LVVrUmJjOEVoWHA1M0xrYjZOSms1dXNJeFFfTE56QW04Zw?oc=5",
    "date": "Fri, 01 Jan 2027 06:41:40 GMT",
    "vu_le": "2027-01-02T01:00:36.148864+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "2027 : la vague d’introductions en Bourse dans l’IA et l’éclatement d’une bulle majeure surviendront-ils en même temps ? - WEEX",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOckRieS0zbWVycGt3SndZSkJMcWlFZ1NLZU1aSWQ0ckkzNWZ2dEMwU2tnZzBZV2VZUjhWN25PUVNhQ0Z3WnprdHFUaHlPajduZ0pxRUlOUTRJVGFiM2dfTEUyUkdGVzRrZFhBemgwa0lldzZ6ZlhNaFBWUWV1clpFRXQzQTYtelI0VnpiWG1jU1RfQ1B4N0NESURldG0zMnJuT2FVTXF2SnZQU1BIM0JOWTBoWHJ2ZUk1SFlrb1hReDdNV2RhTmQ1OVhwTE5fS0dvTGFZaQ?oc=5",
-   "date": "Fri, 01 Jan 2027 15:00:00 GMT",
-   "vu_le": "2027-01-02T00:50:53.655493+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "La fortune des 500 personnes les plus riches du monde a augmenté de 617 milliards de dollars en un an - Zamin.uz",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSThqQWY0ZS1uSDZOcFpGWFo0MVNyd09qbjRpM0Q4VTJHZ0gwektWc1ZqbUZFTWNsVXdoTV81QnV1UGVmVVNHVjhITmdFd2g3VzE0U1BfUE8xeVllMm05T3h6TXlpVThnd2x5cHp0Y0ZjeHNlLTd5azI1aXBoSk9JQ1I3N2V1VHQ4M0NoSVF3MDFzM3VlcGRJLWUyX0wxcTNKdDZrdHJYajdsdlhtQmFUaWY4SjIxMHAyZUh1QS1IbTI4cmRtVXcwa0lDNTliWlFjejFFMUtn?oc=5",
-   "date": "Fri, 01 Jan 2027 14:31:00 GMT",
-   "vu_le": "2027-01-02T00:50:53.655493+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOWJpOXlDNjhaRzNfWFRGRlRjOFBmdm1NSVRvcXBNR044U0ZveUVZMFNOelNNQXdVRGdCZWRuUmh4TVlXemozblBSLXl6dU5sMk5CUEFadTJLQm9jYUppNjNxQ0dSQXZhYWc0QWxMbV8wdnltZ3pLVTdvT3RRZmhMT1FwZExNRzVkeURGdzBaOEFhVS13SC14TTBqT0dGdVl2b2YtdDZrMHFiSkdlX3Q1V0VBdzNmd0pKbElpNlAwZ2oyV1d2MU1wdkQzb1E4QkZ0?oc=5",
-   "date": "Fri, 01 Jan 2027 11:30:02 GMT",
-   "vu_le": "2027-01-02T00:50:53.655493+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Jan 1, 2027 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaFlsVGt3dHVIVkFiNnkyM0cxM2FTQ0s5cUFOZmZvYVZ5aVF5cUhmbzBqakZtQk9DTE43cU1ySFUzN2hfS0YwSG1QTmYwUHYzRkJhNExSNXNCTl9xcnNUNG01RlpsenE5cVBkbjFYUV92U2hDbC1LTkpzaE1ER0F2aHZLUFRUS3RGSTc4ZHpvYVNGY3ZGU3djZTNxZ0NnSWFnYVpjZEp5WDRqTGdu?oc=5",
-   "date": "Fri, 01 Jan 2027 22:06:03 GMT",
-   "vu_le": "2027-01-02T00:50:53.655493+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices - DD India",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWW1SaWdTQzA3dnJFVnRwb2liOUowMml5S01oallNN3VWSHh3WHlpZnZKNEV5MkkzRjhoZ25KNGFwc0IyRXp4NktRdDgzS2dhMFUzOEhwa0gtdVNMUDl2czVHXzhjUmN6b3lBcU5oNnVaY0h5NHY3aE5BWm1qUG5vNWRIb2Z5eHdBWXgzalBZaFk4Y0dLTmVOM0ZHbFdjeWZFbW1hUUVGdmY2V25YU2MwOHluOWthMWxVZXB5ajhtazZ1SmM?oc=5",
-   "date": "Fri, 01 Jan 2027 11:13:18 GMT",
-   "vu_le": "2027-01-02T00:40:52.200707+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Catalyst Watch: Jobs report, CES, and SCOTUS eyes prediction markets (SPY) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUjdiNUVpdzJSbUdlV0lGTGJDWkFZXy13S3VmNkMwTXhQdDhvQmhjNWxhY1dFMXZoelJxYm1YamZZZTYtSEkzbEFUREhzcHN0YTdNTFN5dHF1QmFPd1NiLWtIeEcwRHBMVXRhTzNNR0NBVEo2QUItMGhzTlBlamJfb3pCaWNjVXluWXZZckVFQm83YUVGenpoWG1PQ3NmQzU1SFVLc3N3?oc=5",
-   "date": "Fri, 01 Jan 2027 17:00:36 GMT",
-   "vu_le": "2027-01-02T00:40:52.200707+00:00"
   }
  ],
  "erreurs": [],
