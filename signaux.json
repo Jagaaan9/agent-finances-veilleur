@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T09:10:36.467344+00:00",
+ "mis_a_jour": "2027-01-02T09:20:35.552038+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44566.44,
+   "prix": 44598.15,
    "devise": "EUR",
-   "jour_pct": -0.89,
-   "mois_pct": -17.94,
-   "volume": 64.60035226,
-   "volume_relatif": 0.39,
+   "jour_pct": -0.82,
+   "mois_pct": -17.89,
+   "volume": 64.93160354,
+   "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.31,
+   "sigma": -0.28,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341622.41604996,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Posts Fourth Consecutive Year Of Gains Despite Year-End Losses - BusinessToday Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcjZ2YkotZUNJbXRjRmVOeHVkZm11WTVyajR2V2EzdFVpd2w3endkTjNuV0tKUWdxanpSNV9ITThicHFSMXNpSHNVSDhvSE9DNWtDelVoOUY1MWhPTENYeWVwdFZxTVgxM3NNLUJCTTBpamdDNll5NWZvUEZVTXBOQzRycHl0N3Mwb0NaekhtU19HbjVRVE94TXFWVkhtYzg3cllxdlp3ZkhrcUQ0OHBtS1FpNkFvcWp0QlM0?oc=5",
+   "date": "Fri, 01 Jan 2027 09:34:44 GMT",
+   "vu_le": "2027-01-02T09:20:35.552038+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Fairfax Financial Holdings (TSX:FFH) Stock May Be Undervalued As Earnings Support The Price - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMGEycmZ4RnZqSndNLVhTbmRHQUZka1lEZGZlWjZ4eVlYbUE2VXNjWUJPN0FaVE1yOXdJdUdvdVMyQndsS3MxWVZmMTdnTEtiMnE3aUxmc19hYzZySmQ0eFVSY1ZJMkN0cUlSRDYtdklTN0ZOcmwtNWR6VVotNUc0QTkyelBLcGxtOGJFb09tVndwYkRPaGJfX0NjM2tUQmhXeEhadXczSWNqTEhraWgtckIybXVGZXo1dFY2MF9WMElpb2tua1Y4dmdxZ2xDNmdTZnRBdHl1aVN0WGg3VXhiOU04SdIB6AFBVV95cUxPV2NQcW9ZWm5lOWJJNDRETVFqcC1QZjZhZC1lUmdBcFhTaHpPMDMwclpORGg2LWtseXZUVWhqSExJZHBKM3pfbVdTZ2Y5VnhmU2V2Vjl4R0ZTajgyd0FkYTRmci1VYzk0bWtwUWlQcDRJUlpJd1RHRUlGYkNEX0NmOVdQUHNZdnVFb2ltM2VoZlJFT2hBZUJQVDFQWDB1MGJWemVrMm1OQmpnejJVaDI4ZVlGUXRGcnZ0WTVpNUlfc0hGdEd1cUZReTRZUkJqTzl3eWpFS1VoZnNJTU1STWdXM2FEcExMakk3?oc=5",
+   "date": "Sat, 02 Jan 2027 09:08:25 GMT",
+   "vu_le": "2027-01-02T09:20:35.552038+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin ETFs draw $155.9 million in final week of 2026 after $1.54 billion December outflow - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU1JLZlBRcWZTbkdneHVIdXRwVnNtV1k3dEREU1JXT1plbTJBczd6VGJ6dkxlUlo0NXFwdjFFNTBzQ0xuMG04RVNydU12NFdLUWlfQmZNc2FJR3RZckxuX0VfMDd2cGFyWHhFdldvSVZBalpaN0Yxc1VQT1NmU0Q1VUdFVUh3VUJkRUp3MDVwNkVxWTlQQWUxS0hra1V6U19seEhOMktCVnBWZ3VTb3h3Q1dTSWRLQQ?oc=5",
+   "date": "Sat, 02 Jan 2027 09:02:16 GMT",
+   "vu_le": "2027-01-02T09:20:35.552038+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Sent Your Claude Chat Titles to a Third Party! - Medium",
@@ -6435,27 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeWVYM2pKclJOcEFybUJfakhvNzBHbzBhMTBvOUdsb0hKeFNSTlBnTGNfUzZUTGJsbngwMW5oVzBBaDBNTzJfVW9COXVZYWVwYzAtVkdFQzA3dVJuTFZGclhNY1lyUm51clZsYnpnSUJxZkJlRDRiXzJrUXhCTDJpcUlONmdvVVdpWVNJZXBLLWhMRUtKQ0lIVXF6OUNlV1FZWlhEOFBrRV9uZnVUSUJaaDRWbW9yOVlQaE1kd0s3cDQxREVaNG5tNDVKa0lQSkliSVE5QQ?oc=5",
    "date": "Fri, 01 Jan 2027 10:30:06 GMT",
    "vu_le": "2027-01-01T18:20:35.020764+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Jan 1, 2027 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV1JKeDJuMEkwWEdQZmJPNXJhVG9HV1dxc2M4RzdSSHVmbFEzWUZNV0NjdE9BSi1qY3FSR21kVExlT0N5MTNCa2M4RGNLRGNnMkgxREpUZzNLNEJIVEZic0FYd0cxbjlJbTJaS01xd1FDNEo1d1NMQmVRbXc0anQ1c3BHWFRldUl3b0ZyQW16dWVxQmJDZzNtamlGVHdHSklrcTFVRFpiUElReVVuZEZ3?oc=5",
-   "date": "Fri, 01 Jan 2027 16:05:24 GMT",
-   "vu_le": "2027-01-01T18:20:35.020764+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "How Aussie shares measured up against the world in 2026 - The Australian",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdXBEQllud1U5RlNocXRpNUhBRGJqZjR2OWxNdnlTY3A2YWpWQmVoZ0dWN05KMGl2Nm9JajNRYkRkbENnb2JsTW1JOVM3YmhScnhYS3FNRGtDVXhvZlZtNERsWmktVTZaaUU3RlZ6YmpTNkl6YmdWbXh0N25EbVMxdEcyTEVSUElIRVpaUV8xcGJUMHNWMlVPdmlPcDZFRWswRG9aM3ZKcW9sazdSbEhhMC15UWI5eHJuMnFSNC1ZY19sT1hiMEEwc3Jndkh0WjMyMGR1UjFkSm8taFVFaTh3Mg?oc=5",
-   "date": "Fri, 01 Jan 2027 18:00:36 GMT",
-   "vu_le": "2027-01-01T18:10:49.589484+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Has Buying Bitcoin on New Year’s Day Historically Paid Off? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOGRLVGlXOU9wWUZldVB2bXN0S0tYdXRadDlzYWJ4QTVZZzFvcFdfRnBkOE9EZVNXdHQxVUFSSVBlV1AtMnNwU1FiVFBSVUFNRmtUZVNiRXNFdDRnRlhZSWJUQmJTaUhJRGFmOUIxNTZWbGNXRFVFcXNPYW0wa1p4R0xpWlRkdmpNMzBxdmtodTE2UEs4YTJ4WmRSZ1VoWjluTW5r?oc=5",
-   "date": "Fri, 01 Jan 2027 17:29:32 GMT",
-   "vu_le": "2027-01-01T18:10:49.589484+00:00"
   }
  ],
  "erreurs": [],
