@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44275.7 EUR, jour -1.53 %, soit -0.5 sigmas (1 jour sur 2), mois -18.48 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44301.93 EUR, jour -1.48 %, soit -0.5 sigmas (1 jour sur 2), mois -18.43 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -36,7 +36,7 @@ PROBABILITÉS (modèle HAR + Student-t repris du bot Polymarket « Quant Volatil
 - TVC:GOLD : sigma 1.43 %/j, vol an 27.3 %, normal x0.91 ; 3596.7 le 12-31 -> 1 j [3533.9 ; 3660.6], 5 j [3450.8 ; 3748.8] ; P -5%:6.0% +5%:6.8% -10%:0.3% +10%:0.5%
 - TVC:UKOIL : sigma 2.5 %/j, vol an 47.8 %, normal x0.92 ; 90.33 le 12-31 -> 1 j [87.674 ; 93.067], 5 j [83.725 ; 97.457] ; P -5%:18.5% +5%:19.6% -10%:4.5% +10%:6.0%
 - FX:EURUSD : sigma 0.37 %/j, vol an 7.1 %, normal x0.88 ; 1.0597 le 12-31 -> 1 j [1.0548 ; 1.0647], 5 j [1.0478 ; 1.0717] ; P -5%:0.0% +5%:0.0% -10%:0.0% +10%:0.0%
-- BITSTAMP:BTCEUR : sigma 3.04 %/j, vol an 58.1 %, agité x1.73 ; 46774 le 12-31 -> 1 j [45122 ; 48486], 5 j [43359 ; 50457] ; P -5%:18.4% +5%:19.5% -10%:4.6% +10%:6.0%
+- BITSTAMP:BTCEUR : sigma 3.04 %/j, vol an 58.1 %, agité x1.74 ; 46774 le 12-31 -> 1 j [45121 ; 48487], 5 j [43355 ; 50462] ; P -5%:18.4% +5%:19.6% -10%:4.6% +10%:6.0%
 - TVC:US10Y : sigma 0.97 %/j, vol an 15.4 %, normal x1.13 ; 5.2 le 12-31 -> 1 j [5.1369 ; 5.2639], 5 j [5.0645 ; 5.3391] ; P -5%:0.9% +5%:1.2% -10%:0.0% +10%:0.0%
 FIABILITÉ DU MODÈLE : ses fourchettes à 80 % ont été justes 83.0 % du temps à 1 jour (53 vérifiées). Proche de 80 % = fiable ; nettement en dessous = il sous-estime le risque.
 MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité à toi (ta consigne : confiance faible, moyen ou élevé). Si ton avis s'écarte du modèle, explique l'écart avec des faits ; sans fait, pas d'avis tranché.
@@ -196,8 +196,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -297,7 +297,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.45 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.46 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -332,6 +332,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices - DD India
+- [Défense, énergie, matières premières] Catalyst Watch: Jobs report, CES, and SCOTUS eyes prediction markets (SPY) - Seeking Alpha
 - [Petites valeurs en croissance] Opendoor Technologies (OPEN) Launches Rails To Bring AI Title And Escrow Tools Enterprise Wide - Simply Wall St
 - [Petites valeurs en croissance] What Fortinet (FTNT) Bulls Got Right Before A 169% Jump - Simply Wall St
 - [Petites valeurs en croissance] 3 U.S. Automaker Stocks With Domestic Plants Facing New Tariff Pressure - Simply Wall St
@@ -443,6 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Santé 2027 : fin du remboursement des ordonnances des médecins de secteur 3 - Le Revenu
 - [Rachats et fusions] PSKY Rises Premarket: Analyst Says Paramount’s Potential $2B Merger Delay Cost May Be ‘Minimal’ - Stocktwits
 - [Anthropic] Anthropic Stock ANT Ends 2026 Falling Despite Bullish Analysts as SpaceX Dispute Raises Questions - FXLeaders
-- [Anthropic] What does 2027 hold for the Anthropic share price? - Yahoo Finance UK
-- [Anthropic] Anthropic Faces Lawsuit Over Claude Desktop Device Checks and Data Sharing - The SOFX Report
-- [Résultats d'entreprises] Retire on Dividends Alone: The Super-High-Yield Stocks Boome
+- [Anthropic] What d

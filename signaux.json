@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T00:30:36.265600+00:00",
+ "mis_a_jour": "2027-01-02T00:40:52.200707+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44275.7,
+   "prix": 44301.93,
    "devise": "EUR",
-   "jour_pct": -1.53,
-   "mois_pct": -18.48,
-   "volume": 17.05613152,
-   "volume_relatif": 0.1,
+   "jour_pct": -1.48,
+   "mois_pct": -18.43,
+   "volume": 18.08406278,
+   "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.51,
+   "sigma": -0.49,
    "rarete_1_jour_sur": 2
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices - DD India",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWW1SaWdTQzA3dnJFVnRwb2liOUowMml5S01oallNN3VWSHh3WHlpZnZKNEV5MkkzRjhoZ25KNGFwc0IyRXp4NktRdDgzS2dhMFUzOEhwa0gtdVNMUDl2czVHXzhjUmN6b3lBcU5oNnVaY0h5NHY3aE5BWm1qUG5vNWRIb2Z5eHdBWXgzalBZaFk4Y0dLTmVOM0ZHbFdjeWZFbW1hUUVGdmY2V25YU2MwOHluOWthMWxVZXB5ajhtazZ1SmM?oc=5",
+   "date": "Fri, 01 Jan 2027 11:13:18 GMT",
+   "vu_le": "2027-01-02T00:40:52.200707+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Catalyst Watch: Jobs report, CES, and SCOTUS eyes prediction markets (SPY) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUjdiNUVpdzJSbUdlV0lGTGJDWkFZXy13S3VmNkMwTXhQdDhvQmhjNWxhY1dFMXZoelJxYm1YamZZZTYtSEkzbEFUREhzcHN0YTdNTFN5dHF1QmFPd1NiLWtIeEcwRHBMVXRhTzNNR0NBVEo2QUItMGhzTlBlamJfb3pCaWNjVXluWXZZckVFQm83YUVGenpoWG1PQ3NmQzU1SFVLc3N3?oc=5",
+   "date": "Fri, 01 Jan 2027 17:00:36 GMT",
+   "vu_le": "2027-01-02T00:40:52.200707+00:00"
+  },
   {
    "sujet": "Petites valeurs en croissance",
    "titre": "Opendoor Technologies (OPEN) Launches Rails To Bring AI Title And Escrow Tools Enterprise Wide - Simply Wall St",
@@ -6443,23 +6457,11 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYUt4N2pYUTVCRTVLSUJVSTU5Q2pjTzhPNWs2Y1RBUzdxWjRJd0ZFdUVHQTZSMkw1dkljWHNJdHRhN1FXX1B4TE9TdVRLMmhpTXJGUkI5b25LNlhlX1BfSGh3dzB2YkFzVzZ6X21pcnBJbktSSlFGUkFEWlJUSDRqOEtuQWJwYlZ0SWdwbmVjRnN6ck01VTlETS1GaTRycEFxSDdnYWU2QWdvTjV0LTVOZ0RsMHA?oc=5",
    "date": "Thu, 31 Dec 2026 12:00:40 GMT",
    "vu_le": "2027-01-01T12:00:36.185073+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cybersécurité : la NSA désigne les algorithmes de chiffrement à remplacer en urgence - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWmJaM1lma242Z0lOVlBzWDZVdGw5aTBiR1Vwc2hBdXBuYVg4c1h1eFJxUUpCM3dSNGtuN0RhRG96SlExWm1qUUlBZmxpbkgxcmtIYm1rM3ZEdTVFU2ZfcTBLUVNFdnl5MThraVAyM1hXXzFNdFpBUUo3TERTMGxrV2tWR2huaXA4SjFaMHRyRER0akl3Mnl2ZUI1VE5lY21iN0ZnbmdNU2ducWhCWFFqc0diVERiRUs1bmhCdVo1QV9Hd1hyMGhvR2paNXQ3aGVf?oc=5",
-   "date": "Thu, 31 Dec 2026 12:35:00 GMT",
-   "vu_le": "2027-01-01T12:00:36.185073+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Binance Market Update | Copper Miners Rally on Trump Tariff, Bitcoin ETFs Draw Inflows - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaEU1dlo3ZU10QUduVFNhX3dsS29nYUFGYVNzd1hsQzNkcGVFZTBYZk5EQnFpc1dneUZxZE9FdWM5V0lWVmg1ZHBqSEpQRkNVNmc4SDNWWXVmWWxfVjktMndudTdfaGZRTGpsTVd4bHFBYlhHQmdjazZxYWJtaXdpa3BuNms1UVByV1JDazU2Q1VpU0FxaF96WEdlQWdJNktJZDNQTU5CMDRSamRrS2ZnSzBuMURvRmxvcGw2R2lJc0p6R3M3TzY5cWlCWXV1aWRIYWpGVVJXeS1qellHMzBj?oc=5",
-   "date": "Thu, 31 Dec 2026 13:29:23 GMT",
-   "vu_le": "2027-01-01T12:00:36.185073+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
@@ -6471,12 +6473,12 @@
    "sigma_jour_pct": 4.47,
    "vol_annuelle_pct": 71.0,
    "fourchette80_1j": [
-    137.3081,
-    152.4898
+    137.3074,
+    152.4906
    ],
    "fourchette80_5j": [
-    127.9397,
-    163.656
+    127.9381,
+    163.658
    ],
    "proba_baisse_5pct_5j": 28.5,
    "proba_hausse_5pct_5j": 29.4,
@@ -6776,24 +6778,24 @@
    "base": 46773.625,
    "base_date": "2026-12-31",
    "modele": "propre",
-   "jours_historique": 729,
+   "jours_historique": 728,
    "degres_liberte": 6.3,
    "sigma_jour_pct": 3.04,
    "vol_annuelle_pct": 58.1,
    "fourchette80_1j": [
-    45122.1851,
-    48485.5064
+    45120.6829,
+    48487.1207
    ],
    "fourchette80_5j": [
-    43358.8234,
-    50457.3654
+    43355.1016,
+    50461.6969
    ],
    "proba_baisse_5pct_5j": 18.4,
-   "proba_hausse_5pct_5j": 19.5,
+   "proba_hausse_5pct_5j": 19.6,
    "proba_baisse_10pct_5j": 4.6,
    "proba_hausse_10pct_5j": 6.0,
    "regime": "agité",
-   "vol_vs_mediane_an": 1.73
+   "vol_vs_mediane_an": 1.74
   },
   "TVC:US10Y": {
    "nom": "Taux US 10 ans",
