@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T01:30:42.144063+00:00",
+ "mis_a_jour": "2027-01-02T01:38:22.171751+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44686.71,
+   "prix": 44823.94,
    "devise": "EUR",
-   "jour_pct": -0.62,
-   "mois_pct": -17.72,
-   "volume": 29.17743232,
+   "jour_pct": -0.32,
+   "mois_pct": -17.47,
+   "volume": 30.07870675,
    "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.2,
+   "sigma": -0.11,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Abacus Semiconductor - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuTnhVTHJLVzd0S0ZRaDE0ZmZGNXdGSDhJbTJSWnZsRlhrZW93cXFRZlZYZzdzaVV1bk5FSl94RnQ0VXR1dzQwUHg0SmxwRVJlTUE?oc=5",
+   "date": "Fri, 01 Jan 2027 23:49:36 GMT",
+   "vu_le": "2027-01-02T01:38:22.171751+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Zepto IPO: ₹444-Crore Fundraise Could Cut Fresh Issue to ₹7,566 Crore; Profitability in Focus - NiftyTrader",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nMmhTbHFBNDhLNW8tUTIxWlRRTGxWTG9IMmpBMDczSnhmcEE1X1JoT19DelRlNEhMclpOOFYzSE5sSjVqdEhlZkNkZDR1c0pTSFJmdFZhc3VSVUZaOXNMWEdZT2FhMWJvbV8xUUhLUEhvTE1ockhHY2lLZWlIZw?oc=5",
+   "date": "Fri, 01 Jan 2027 06:06:55 GMT",
+   "vu_le": "2027-01-02T01:38:22.171751+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5",
+   "date": "Fri, 01 Jan 2027 11:37:33 GMT",
+   "vu_le": "2027-01-02T01:38:22.171751+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris - Boursorama",
@@ -6435,27 +6456,6 @@
    "titre": "Santé 2027 : fin du remboursement des ordonnances des médecins de secteur 3 - Le Revenu",
    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYzBkQkFMSFAzQVRMNGJVX18tY1NxVi1FNHp3Q3JRVTFjUFotaVVLWnJuQmlDejU4eGJ3QUFYU05SN0dudW5LenlqOWJlU0hCTmd5S2pUUHRFVUtuNUxvT3E2bmpYN3hKMnJPRE5yV0x4ejZBUGhWX2FCeTRBeUlUZDEzZUxVSks4aFBfUlpxbVlDSl9CcEhGQXNTUnhaZDQtQWFJVGQ3Qi1MMUNFeGpueEpNQS1PVUlZMzlnbzhkM2xkRlNOajM2ZUoyMVNmaUtTYVpEY0lfY24?oc=5",
    "date": "Fri, 01 Jan 2027 08:17:28 GMT",
-   "vu_le": "2027-01-01T12:40:34.794151+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Alphabet Could Make as Many AI Chips as Nvidia Next Year. Here's What That Could Mean for Nvidia Stock in 2027. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUdsSkxhamVVek9DNVVhckhwckVBQnJXdXJBSElwZWlkS2JiUUpNbzRpeTQtMmpzNkEwSEVvWEFqM2RsS2JzSkJyRVBYazl4NDI4Z2otMFdEZzNBa0RfVXJQS2ZVQTR5RGx4ZmwzRFJWLTBweDd5aE1OT3F1VGRyb3VCSnAwUDNqbG1jSE1wWG5OLXBQMUFJUzczT08xS253MUwzNmxWTnJxeTNzRlJ2c1pSQmVESk5SVV9aUGQtMA?oc=5",
-   "date": "Fri, 01 Jan 2027 12:08:00 GMT",
-   "vu_le": "2027-01-01T12:40:34.794151+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Alphabet expects to match Nvidia's AI chip production capacity in 2027, Reuters reports - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORVh6OUxYVS1mNU1lRlp1d0tpLU1YcHlNTVcyX2VsMEt3bUk3MFlkaFp4dDZKcng4VjZOMzJsbUhFRmVHYk45Mnc0dE1mdjJzamtQMFE4WHlEQ3Mtbmt2dU52MzNSZ2tiaEZReHdqc2ZRY09JUEZSTnhzcXgyODRsNmlQaW80b3hpRDE4NUtidlBjZndHeV9XaVRibzhuSDFjc1BJOU1NYk1MTzRxOFZuOA?oc=5",
-   "date": "Fri, 01 Jan 2027 12:02:18 GMT",
-   "vu_le": "2027-01-01T12:40:34.794151+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUzA1WjcwNkZnVmFaNUZPV05tSnRoSndpdmRSc0JLSUVxX0NHQnJpOFRuX1lyMV9IZkVGanRwc3lyZ3Q2ZjZ1T2F4VXpVUUJiUXJpQXE2LW14SmxUZ2VtMFZQZWQ1LWZHUEZuOFdXYVBhbENLRTV1NUx0aUxYTWpLdjNBOUVOM0VrdjdSbUpqQ3drbDdMUkZocFhTckxrekpzUFAwdk02ZTBWRW9QdEk1aFBiNGNGTDFsRVd3Q2lxYTVnTlE?oc=5",
-   "date": "Fri, 01 Jan 2027 08:15:01 GMT",
    "vu_le": "2027-01-01T12:40:34.794151+00:00"
   }
  ],
