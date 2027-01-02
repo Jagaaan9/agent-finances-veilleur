@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01T23:50:35.272102+00:00",
+ "mis_a_jour": "2027-01-02T00:00:35.157160+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44960.78,
+   "prix": 44929.38,
    "devise": "EUR",
-   "jour_pct": -4.04,
-   "mois_pct": -18.17,
-   "volume": 168.82810162,
-   "volume_relatif": 0.96,
+   "jour_pct": -0.08,
+   "mois_pct": -17.28,
+   "volume": 0.00071656,
+   "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -1.36,
-   "rarete_1_jour_sur": 7
+   "sigma": -0.03,
+   "rarete_1_jour_sur": 1
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Crypto",
+   "titre": "What Could 500 Chainlink or 5,000 XRP Be Worth by 2031? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTUpkYXdqaXNHY1NiRGlmMkFuR1ZydFRVZHUxSjF5MWJQZVZpX0Mwc3ljNmNRVTR2WGtUb052eXdjS05PcU5PMll4ZmJRd1c2aVdTejRfNk1IcGhXQmRnaXI1eEFNbWNXWHIyMnNkVnlpME5PSDd0OGVUbkszaDFXdlNyV09MNXlsaE1CRTl3T3M2clgtaGlRNTNHQkF5Nzk5MEstYVhXOXB3ZmsxbV94ZFpn?oc=5",
+   "date": "Fri, 01 Jan 2027 23:52:00 GMT",
+   "vu_le": "2027-01-02T00:00:35.157160+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "USDT Dominance Flashes a Signal Not Seen Since the FTX Collapse - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52a1hjWUF5T1paYTcyVHc2Wm9UM1A5bGZuazhWZGFybkhUSHFFdFJ1T1JQYlVpOUpncndwTGRlY2VFS2ZiZTJtLUQtVWxNTW1CQjRzVk5JTFhkSGVmSGV6dnJCbDlhdWlaenRUS2wwdw?oc=5",
+   "date": "Fri, 01 Jan 2027 23:36:23 GMT",
+   "vu_le": "2027-01-02T00:00:35.157160+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "Deborah McDermott - Founding CEO, Standard Media Group - yespress.io",
@@ -6443,25 +6457,9 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkpTbFlFRUJVZkt2UHJvZjdQTWh2Z2IxSHVjSFNjNERNTHZYMEx2REp2RHZQNkpUaU1maUNRQ3V2MElJTmc0Nm5XejVwYmpsRVBHZ2xTSHk2aF9nQS00ZGxvTUpMMjFGRHJWZ2dHcTMtN2M0REt4Tl84bFVMclVEWVEyTklXRWlBMWZXWFdwZFJJSzlCV1psVV9Qb0xUTkhU?oc=5",
    "date": "Fri, 01 Jan 2027 05:13:13 GMT",
    "vu_le": "2027-01-01T11:40:35.552345+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Embraer (BOVESPA:EMBR3) Stock Sees Modest Fair Value Lift As Analysts Rework Pricing Views - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjVIQVR3RnY1TUlFMDlUY3B3MENjd0VxWE9JakJXelctcUtpUnhIQ0FqaDZoa21XMGFubDR4QVF5dHFqblpBZm1YMHlzUXd1SFA5bkZkT1NYSW4zRk1PN19HVkZDTEJldlhHTlZaTHhpemhNYzJOSXFEWnZjZFlGX011eHQ1eXAyZjdVRHV2cmpha3Nhc2dVS0NBR2lLQQ?oc=5",
-   "date": "Fri, 01 Jan 2027 08:09:52 GMT",
-   "vu_le": "2027-01-01T11:40:35.552345+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Dubai Stocks Outpace Abu Dhabi After Sharp Year-End Rebound - Forbes Middle East",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZExDdnpwQWpxT25oaHhUVWJJcDhqQmE3Nlg3bDN2X3BsZy16RnZhWm9nZlRUT2M1dTJTYUZBLXFmR3FpbDkwQWhnbWZ3VzlwZ19qY3I1Z2JNLWlIRi14VW5aQ2ZVWGJrSGs1dXRqM0hfQnM3RllQUDZfTldGVnYzcnkyN19rQTNGWjdXSlczNzhadDZ4YzVGOXdLSDNISGdoVEszMlp5NWJjbW5wVHduZDB2X0UyazZkeC1mUDNEa2I0OWc?oc=5",
-   "date": "Thu, 31 Dec 2026 22:10:58 GMT",
-   "vu_le": "2027-01-01T11:30:52.974021+00:00"
   }
  ],
- "erreurs": [
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",

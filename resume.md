@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44960.78 EUR, jour -4.04 %, soit -1.4 sigmas (1 jour sur 7), mois -18.17 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44929.38 EUR, jour -0.08 %, soit -0.0 sigmas (1 jour sur 1), mois -17.28 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -297,7 +297,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.46 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.45 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -332,6 +332,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] What Could 500 Chainlink or 5,000 XRP Be Worth by 2031? - 24/7 Wall St.
+- [Crypto] USDT Dominance Flashes a Signal Not Seen Since the FTX Collapse - BeInCrypto
 - [Rachats et fusions] Deborah McDermott - Founding CEO, Standard Media Group - yespress.io
 - [Défense, énergie, matières premières] Quantum Computing (QUBT) Stock Dropped, So What Is Driving Attention Now? - Simply Wall St
 - [Marchés mondiaux] Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times - The Economic Times
@@ -444,6 +446,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] What Bears Saw Before Snap Slid - Yahoo Finance
 - [Petites valeurs en croissance] Egypt's Stock Market Sees IPO Revival, New Trading Tools And 36.1% Growth In Market Capitalization In 2026 - Forbes Middle East
 - [Petites valeurs en croissance] 49,800% rally in 3 years! This small-cap power stock hits 20% upper circuit today; should you add it to your portfolio? - Livemint
-- [Anthropic] Anthropic to audit data practices, vendor ties after privacy incidents - CP24
-- [Intelligence artificielle] Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years? - Nasdaq
-- [Résultat
+- [Anthropic] Anthropic to audit data practices, vendor 
