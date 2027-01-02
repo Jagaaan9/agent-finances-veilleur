@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T01:38:22.171751+00:00",
+ "mis_a_jour": "2027-01-02T01:40:35.060563+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44823.94,
+   "prix": 44834.72,
    "devise": "EUR",
-   "jour_pct": -0.32,
-   "mois_pct": -17.47,
-   "volume": 30.07870675,
+   "jour_pct": -0.29,
+   "mois_pct": -17.45,
+   "volume": 30.2715153,
    "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.11,
+   "sigma": -0.1,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Azadian Group - Lower Middle Market Finance - yespress.io",
+   "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rMnQ2ZExjTEtKZ29yRmpqVG9NVzhXbTY4V2NpME1xMEZ5SklIbTgxVUV2NUk3blpYQzJXNnVTSGc5TU1tNG5qNw?oc=5",
+   "date": "Sat, 02 Jan 2027 00:11:44 GMT",
+   "vu_le": "2027-01-02T01:40:35.060563+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "RTX, LMT Stocks Head For Weekly Gains After Solid Q2 Performance — Retail Calls Defense 'A Bipartisan Issue' - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdmQxZFhTdnZtdjZIc3JyaERDZ2FPTENjWk9ieXAxUXhQVlBmS2NfZ3RzQkFBZUlkcEo2OEwzWVRhOENCOEJfUXZfS3FseFRtV1pFSjhXSGUwaURSUFJmemg4ZmpWVWtodF8zVjB3VThxV2VJTVRncUNwa3hjSTdUbG9JV2ZKR05feEE0b19rNTNxcTJfTjhzOHg0TGlxREFfckN2Z3JIOUNjOXhjLW1lRUt1UjVEbjRnbV9jYkVhelllNGtrNGRTX0o4bkt2U1pOTDNobjVTa1pBWjZ6WFFIZDIxVkRqTFN0TnJNMDE4eXJSSkl6eHNreHQxRQ?oc=5",
+   "date": "Fri, 01 Jan 2027 07:34:21 GMT",
+   "vu_le": "2027-01-02T01:40:35.060563+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Abacus Semiconductor - yespress.io",
@@ -6442,20 +6456,6 @@
    "titre": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWXZxaWtiUjZZU29QOTJDdVpUajJ5eGhBWUFObEt1WEQ0Mk1IRWtTWDZqMzBmUFBWSUJnZzRSLXFzaVdRQUtNQ0xxdndEZkxmUmloTjNOQUsxZ0VTTl9nSENGTWYtRHJSVWZaLWEtelRzWWxmR0pmM3E3bGFHbHI0c096TUdURjZJUDVFVU1jRF9nRzhnRW4yeER0Mm55d1Z6dWNYdFJqamYycC1RQzVXVmxkUVhiR0U4WGhzWGk1MnM1ZEk4eG02ak5NdzJTN2FjZEFfdDh5c284T28?oc=5",
    "date": "Fri, 01 Jan 2027 12:16:43 GMT",
-   "vu_le": "2027-01-01T12:40:34.794151+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWmZleGl0UTRjMmlwUDNYTF9UcWpVQVV1R24yOGlyN0I2b0NnaU1XcEVuQnFQWHBFU0VsUkhHd0V3bE4yZFRaRHdQd0JhSzZXMHBoN3FYM0trd3hHWjBGSW16bS1UaDBhR0w2dEJJVXU2SlBDUm1URzZwMkR3c0NWcDZfTHJoSHFOUTZNd3dJblRJa0JkclgxR0dhZGhXbGdEY3VvSVlfU2FjMnktWDJRLWVsSXhwb0pVQUhjY3NlNkpXVkhzSmN4bDdsQkdNdkRiQTRyNk5fNzhrUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 09:47:17 GMT",
-   "vu_le": "2027-01-01T12:40:34.794151+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Santé 2027 : fin du remboursement des ordonnances des médecins de secteur 3 - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYzBkQkFMSFAzQVRMNGJVX18tY1NxVi1FNHp3Q3JRVTFjUFotaVVLWnJuQmlDejU4eGJ3QUFYU05SN0dudW5LenlqOWJlU0hCTmd5S2pUUHRFVUtuNUxvT3E2bmpYN3hKMnJPRE5yV0x4ejZBUGhWX2FCeTRBeUlUZDEzZUxVSks4aFBfUlpxbVlDSl9CcEhGQXNTUnhaZDQtQWFJVGQ3Qi1MMUNFeGpueEpNQS1PVUlZMzlnbzhkM2xkRlNOajM2ZUoyMVNmaUtTYVpEY0lfY24?oc=5",
-   "date": "Fri, 01 Jan 2027 08:17:28 GMT",
    "vu_le": "2027-01-01T12:40:34.794151+00:00"
   }
  ],

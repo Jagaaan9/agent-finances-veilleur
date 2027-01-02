@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44823.94 EUR, jour -0.32 %, soit -0.1 sigmas (1 jour sur 1), mois -17.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44834.72 EUR, jour -0.29 %, soit -0.1 sigmas (1 jour sur 1), mois -17.45 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -297,7 +297,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.45 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404569551.1987, PER None, volume x0.46 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -332,6 +332,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] Azadian Group - Lower Middle Market Finance - yespress.io
+- [Défense, énergie, matières premières] RTX, LMT Stocks Head For Weekly Gains After Solid Q2 Performance — Retail Calls Defense 'A Bipartisan Issue' - Stocktwits
 - [Intelligence artificielle] Abacus Semiconductor - yespress.io
 - [Introductions en bourse] Zepto IPO: ₹444-Crore Fundraise Could Cut Fresh Issue to ₹7,566 Crore; Profitability in Focus - NiftyTrader
 - [Pays émergents] India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier - Reuters
@@ -443,6 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Can Stellar Stay Above 10 Cents After Another Losing Year? - 24/7 Wall St.
 - [Anthropic] Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift - Forbes
 - [Anthropic (FR)] Le responsable de l’ingénierie d’Anthropic présente ses excuses : il reconnaît des manquements dans le traitement de la vie privée et annonce un examen des pratiques de collecte des données - WEEX
-- [Petites valeurs en croissance] China Merchants Bank Stock In Focus As China Tightens Financial Rules - Simply Wall St
-- [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
-- [Marchés mondiaux] 
+- [Petites valeurs en croissance] China Merc
