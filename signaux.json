@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T01:40:35.060563+00:00",
+ "mis_a_jour": "2027-01-02T01:50:34.958567+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44834.72,
+   "prix": 44784.56,
    "devise": "EUR",
-   "jour_pct": -0.29,
-   "mois_pct": -17.45,
-   "volume": 30.2715153,
-   "volume_relatif": 0.18,
+   "jour_pct": -0.4,
+   "mois_pct": -17.54,
+   "volume": 31.19711848,
+   "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.1,
+   "sigma": -0.13,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,83 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQaHh2dzhIbWNwYTFsSV92UERFaDBKMXgtQlZJQ0xsTU9ZZ1FuTEFiRG9aUUJSVUJGZVVVUnF1c3Rya1laa2FCTjRMb3pkVmFGNVg0anZyYVRoOXJUbnFTcHE1cGN6djZDcDZ5eDhrMi1jbDUwZ3lOSy12NFJacm5JR2psTWZpb0t1OGF0VGQzc3plM2EtMGJHOWhJSHRBdU5WRUgxT3ZJdnpmQ2g4RUJqYUJEYVduNVg3NVdCS3VLRXNlVWxSaGVnUjllYVVIbkxuMFZwVUpUcWJseGpYV1FaQ0drektNZFNjamY3bzNNVW53MVlyaURhdGplSENMaC1JWGFkTXV2RGR1RUdrWlZxOGRzSlMtTXlUaXB2Skx2NDJrZnc?oc=5",
+   "date": "Sat, 02 Jan 2027 00:04:45 GMT",
+   "vu_le": "2027-01-02T01:50:34.958567+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nasdaq Futures Rise After Chip Selloff While S&P 500, Dow Track Mixed Open: SLV, GLD, SOXL, BE In Focus - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZzNTSmQzRnVhOXlzUjhWTFhYR2xhMGxIVFg0ZmFZa1J1Zi1jNXRDcktqTy15SzNwb19aWldKbXE5VVlRSmRWMHlsQThCc2ZKMGpGdUFpS0owbjc5M2pjNXNRZVptX3cxSUNjUnViU0ZsdGVxNktOclp3dDJSVHRRNG9hMTVzUWVGelJFaUhTVnEzVWdXTnNSelVMRkhzVTFaU2lpQXp1UnhTVUQ5SEJpYllUN29xWWM1bUZRVGV0XzA0RmZfaXpjZ2NTMXRfS1R2ZlpieG9iQS1UYnI2UlVlQjZiT3I2cDdETTRvQkJDOTdUUDFiVkVLdG5n?oc=5",
+   "date": "Fri, 01 Jan 2027 14:46:14 GMT",
+   "vu_le": "2027-01-02T01:50:34.958567+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "SRXH Stock Climbed 15% Today — What’s Driving The Rally? - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdC1JVEtqN0hVVlptYzJlREJsMUVNRVJPUjM1QUJTWUhiaWJUNVhYLTluQy1GRWg0c1hjakh3czgtMGJtdzZwQUtsLVVxczVIT084WWlPZ1ZxS2NVUTBnaWdCa1VkWTcxSkxSRjFJWHZ2eFdkMFhOeEVZQUdzWkVxelliQVJCQnRZTmFzdEpLYU1uNkVkZTQxS005STJjOXNPMk9WUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 13:32:20 GMT",
+   "vu_le": "2027-01-02T01:50:34.958567+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris termine l'année 2026 en modeste hausse et à la traine à l'échelle mondiale - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPaTJvOGV3Q3hZQlRsellzdUo0aWpPc3hQYnRFVFh5YjNpLXJMR0RZTHZtWUF6Nnp1bVgwdTE3cUlGTEU4NnlJdTFQckp3TWplcnRoVktqampCWjdpRVV4aWVTZWljZTYwN1VCYjJsVDJiaEtSc0Q4dUZkMnVRa3FIOFlWejd0VDFZbnBtWmVjZ29GTEhpRUd1NnAwSzZmaXFGQm1wOHdwOGhnazJzSExnMVozZFRuUzhrbWJmRzFEMzV1Z3Zxd1BsdVMyNVFMWGozSTFpd214b0dTaFlWTTlKWUU2c1k0ak9abjVZUU5QZk1SaDRISTdlX0hxUU1uclE3RmJSNUhBODliNkJyMW4xMW1mbWNzY2tNRF9IdnpNVUpPb0M2Y3c?oc=5",
+   "date": "Fri, 01 Jan 2027 19:45:00 GMT",
+   "vu_le": "2027-01-02T01:50:34.958567+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le dollar américain a atteint son plus haut niveau en près de deux ans. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XQUNYRnZDNVVOVzlOSU5mbWI4NWM1ckpUTFBTRmtwTWJuWHFRcGtzb2JxdC1ReWlfUkVTR3F6NVNsZ0pDamFnREZKRFgyOGtfd3RoQ0hKcGlNbDlRVzVYRndNVGdIbU1hcnNUQXItUEVsdE8xSlE?oc=5",
+   "date": "Sat, 02 Jan 2027 00:50:04 GMT",
+   "vu_le": "2027-01-02T01:50:34.958567+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "XPeng Inc. (9868.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wVk1saTNuX3JtcXM4NHRHLUc4STlMRnN6Vlc3TWxNZzdKZ3lndHpEemdVNldnWmlpTGZUT095SElyLVRWX0gtcmt6bFpvMUJ4aXJuT2t3?oc=5",
+   "date": "Fri, 01 Jan 2027 03:22:13 GMT",
+   "vu_le": "2027-01-02T01:50:34.958567+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026 - TheStreet",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1B4UkY4c01EckQ5N1B0MVoyM3Y2c0ZwZ3hVUmpRLXpuSnBSRkI1VDlNTEVEX0hGTFM3QjdrVldBak1WZ0M4Q3J5cTViSWdnYU9nTVR4TTNGeDF1STV6c0dTS3NESS1fY0dUczlvSmxFVVo5WUNDUXpPVTdUU3VMLXFHMWk0OS1MczAwSnBrZnVQbHZSY2tFTGxHT0tQSms?oc=5",
+   "date": "Fri, 01 Jan 2027 23:17:00 GMT",
+   "vu_le": "2027-01-02T01:50:34.958567+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Expands EV Subsidies as Home Sales Slump and BYD Leans on Exports - Briefs Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmV6TndHV296YjV1c2RxX2V0Sl9RcE00NmxDU2dxRENxMEVzN2ExYnFxMm9qQlVSTmRlUUpDNTMxYWpmRmNNelprRUppODlhZkoxdDlOeEtqdlhMMDdheTVOSnJjM0ZFZTZ2WTBDd1dMaHJSaDF5OWxyU2h4V0hZcF9ZdU1UcnlaSzNfTTFKY1RPUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 21:39:00 GMT",
+   "vu_le": "2027-01-02T01:50:34.958567+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Alibaba Wins Court Ruling Against Pentagon Restriction, But BABA Stock Dips Premarket Anyway - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTEh4WGpfdDM5b3luWDhDaG1vcTN4cm11U2JFbUNHcWhJLTVtOE15WlhTcnlkX3dnaVdQbFlvOU53ZmxWMWxLVkJPTnVoSEU2OWtxMEZLMmZvRXJ2R28yUU05X0JkOVY5U0p0NWlfTWw4bzhQQmpSaV91U2Q0ZDVWZEx4Q2FSekxsTVcwUUVDcW5tam1iZ1ZGdUltTm9PV1h0cXRkZnpGeHhyZ2ZkeC1ZXzBpdVlwOGlMQjFkUHpkWlpFYmtCSVBCVS1wRm9LUkZvaWhCamdRVnJzMUs3MnFJSkdOS0FldWdoSi1J?oc=5",
+   "date": "Fri, 01 Jan 2027 16:06:24 GMT",
+   "vu_le": "2027-01-02T01:50:34.958567+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Daily Voice: IT sector in extended bottoming-out phase in 2027? Narnolia CIO bullish on hospitals, trims... - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPSFpkSE4wVk4xcVNocFVFM2hJbUJhcDlta19qeExDeEJHeUJnRE43UDZxMW5pWmQtU093TFUtNU00aEp2MjNJRWMyaTVsX2hJUE1kRU84dnBqeEV6Z0RjelR3c0NWOFE0Q1ZIOUlqaGlkOHhBaEE0UUl5TVJvQkhLOTJqM3F4NnM0eVRBVzdlcG5qNVJOXzdjVmtZVGlsTkVNMG9JaFBpRmxKWWxBVVJIUUpCYU5EeE1jV2JVdUttNHlhZ1cxbWZzd2lUWldHd2JPRFFmVGFjQzhZam5RNE9XNnlfR3NHaURlTEFoRFZ3ZGJiYzJQMVBHSzJuTzdNRnYwMDNZWVZRbVJaRUhzVTFLc3Y4RznSAZQCQVVfeXFMT0haZEhOMFZOMXFTaHBVRTNoSW1CYXA5bWtfanhMQ3hCR3lCZ0RON1A2cTFuaVpkLVNPd0xVLTVNNGhKdjIzSUVjMmk1bF9oSVBNZEVPOHZwanhFemdEY3pUd3NDVjhRNENWSDlJamhpZDh4QWhBNFFJeU1Sb0JISzkyajNxeDZzNHlUQVc3ZXBuajVSTl83Y1ZrWVRpbE5FTTBvSWhQaUZsSllsQVVSSFFKQmFORHhNY1diVXVLbTR5YWdXMW1mc3dpVFpXR3diT0RRZlRhY0M4WWpuUTRPVzZ5X0dzR2lEZUxBaERWd2RiYmMyUDFQR0sybk83TUZ2MDAzWVlWUW1SWkVIc1UxS3N2OEc5?oc=5",
+   "date": "Sat, 02 Jan 2027 01:34:04 GMT",
+   "vu_le": "2027-01-02T01:50:34.958567+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNelNUOWVhbzR0eU8yQ1Y5dXR0M3hURGVGUV8xUWoycklXdmdfcE1JYmc4QmFqcmo1elFDUkdtcGJmNVppcUdmUEViQ01SOHB2dHpNb1lVS1JpVll0VVFfMDhDQTQySl9xOVoyc1NCeE1hLXVTQVRlZTlaQUpJR3lMbTZHUnFKSkVFVS12aUU2ak5SQlF6MW5LeHJVZjZENW1iNWNUY1N4ZjQ?oc=5",
+   "date": "Fri, 01 Jan 2027 19:17:19 GMT",
+   "vu_le": "2027-01-02T01:50:34.958567+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "Azadian Group - Lower Middle Market Finance - yespress.io",
@@ -6380,83 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSDlGRTVJVE1GNlNRMWpHbm03VkY1U3NyMUNYMHE0TW5xVmhUNDZ6WGozMmg3TF8zLVQ2MUtGOGh0Y0tRbmZqVXd6Wld1QlNwNHkyM3Y4RkY1U0pyaWU0SFBnSFNGQXNXUzU2eUk4RHFZMXdObUhZWTNPSjV6eEtzLS1JZVhlbXpOTk5RTllFcE4xT0tHVi1oRTdXZVJVSUEtYkx1MXp2QmFGMknSAbgBQVVfeXFMTl9Vb2JlY0lPSnVCSm9yRjd1MmljeTdyXzZqS2w5RkVVdE1wMWtjWm9MZXczaXJyQkhkLWlzcG9uMzU1VURWQTh0aWVDQkNFMVQySTJOeURfR2t1VTdZaW1mRjMxUThCUU9hOWdpbVZXUWJIcmc4cEVxZ0pGT0hWU1d3V2tUU3RyQmxYZzlYWG1zc1BQNTV4Y0xtSllZVGdpd2MyNW9fU0dkQW1ncmJsTWxHTkNFWnBWRg?oc=5",
    "date": "Fri, 01 Jan 2027 12:30:02 GMT",
    "vu_le": "2027-01-01T13:00:36.965068+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFZ1eEFWQnNLRDl4UGx0U1ZPU0Jlb2U4Nl93UWhfYnZQWmRDTXVsZ3QzajVGVmozRkt4MUhwdGtDcDZReEJaTk9IaTlxNkhXLTRXSlVYSWpacHZVRWpmTmdBemY4UUJQYUNWSXBWTGRoLUhuRVVPNG5LRkFWSFBjZjUwUEpIZFJZTnIzTHBkemJRbFVObTZHTTBVWlJjTUlFMi1tejhhdm5EclV2M3BuYmxzQk5fWjNaUmRWUHhYNGt4bmtRd2cyU3djZDdkMVJOMXRnZjZleWc?oc=5",
-   "date": "Fri, 01 Jan 2027 12:40:45 GMT",
-   "vu_le": "2027-01-01T13:00:36.965068+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L'or se dirige vers sa pire année depuis 2013 alors que les hausses de taux et la guerre en Iran frappent. - Quartz en Français",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02UzhfR1V6aENiU0V3TjNTV2Z1MERTOHRYbVEySEp3NndGVTJWUGpNcE9zaXdoSXZhT2JTV1dBMGVVeU1tOXBWczVLWU5makdrNERMZ3F3Xy1ma3ZMcy0ta3J2eHktdXVZNWdLREdhX29nYVVrdmNMZHJHWQ?oc=5",
-   "date": "Thu, 31 Dec 2026 13:10:58 GMT",
-   "vu_le": "2027-01-01T13:00:36.965068+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le prix de l'or devrait grimper à 4 500 USD/once malgré le marché morose - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbWV2dGRzdmpibGNYNUladXA3UHl6UVpJOWJCVm1jZEwtRGVMdG14Slc2cnp5VnRrM2ljYzUtb3VPWFUzb0FMMGRzWXhKcG5CLUd4eUJjeUxsb295bW0xUUJReVVuQWIwbEd1a1pjMFVJMGV5UzhsV2lGWWM3dHZzQWR6eEFUa0RhWmplSGp4MzhjWWJiSWRaSk1lMF9lYVRKd0IyZkVNNTFUT2tYdUpra2I3Q3ZWZEZTbGJaSkRGeVk?oc=5",
-   "date": "Fri, 01 Jan 2027 02:57:41 GMT",
-   "vu_le": "2027-01-01T13:00:36.965068+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Exclusive | Golden hour: HKGX chairman on plan to bridge mainland refineries, global firms - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRXpjRU9FSm13LUhOVElCSE1aSTRBclRsOXlXcjZPUkZwNlJoZEZHUXJERFpxZzBGN0QtVHBJMjZUNlZ2MVdnekd0WUtCSDBnSnJOY2M4SW5HZVVyUVBpUVV0RU5FaXBsWlhnclByZG9nZkxtWlpBbEJCcVFrYmZ2R2JiZmIyVTZFbWZERDBqeGpOMGpldVF0WXdoVGdJbDZmZDdsR2dmWXYwdjlXaTY2b3owXzZyS0gzcHBWdjlFcnpvQlhPeldpajU0SVF5eWRkV2tqeW9ya0fSAdgBQVVfeXFMTUV6Y0VPRUptdy1ITlRJQkhNWkk0QXJUbDl5V3I2T1JGcDZSaGRGR1FyRERacWcwRjdELVRwSTI2VDZWdjFXZ3pHdFlLQkgwZ0pyTmNjOEluR2VVclFQaVFVdEVORWlwbFpYZ3JQcmRvZ2ZMbVpaQWxCQnFRa2JmdkdiYmZiMlU2RW1mREQwanhqTjBqZXVRdFl3aFRnSWw2ZmQ3bEdnZll2MHY5V2k2Nm96MF82cktIM3BwVnY5RXJ6b0JYT3pXaWo1NElReXlkZFdranlvcmtH?oc=5",
-   "date": "Thu, 31 Dec 2026 23:30:08 GMT",
-   "vu_le": "2027-01-01T13:00:36.965068+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Ricky Chiu - Co-founder, Group Chairman and CEO, PHASE Scientific Americas - yespress.io",
-   "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB4c2RYZHFPdmxpSXNVRzRMUks0aV9UbzBINlk4Z2tYS2U2bS0yaGxReTE1UWgwQ3o2Um4taDRnM3JHcXh3?oc=5",
-   "date": "Thu, 31 Dec 2026 16:43:03 GMT",
-   "vu_le": "2027-01-01T12:50:48.508439+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Opinion | US AI models are pulling ahead, but Beijing still has an edge - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa09TSDE2VkIzRG1EUkRQX1NOT0dGRGpxTUpibkJ1T2xLLWI5Si04TVBXbHI5SHVUdnVRQ1pkXzZUazFMcHFNR01QLTRrRmVySFhuQXF3NGZkLXp3cWc2el92Wkstb250RHdwdUZiRHlrRk1jYTY3TEVLR2l0RGFYSGF6aFVTSTBxYld2VE1RT3A5Ylc2TEdMS2VFbnFPZF82elRPUl9RYnhDejFmZk5lZW9R0gGyAUFVX3lxTFBhajN0cW9zRTRQb0EtRkJhT1ZoS2RJU3pnR1lGYWw0Q0xwSkNHOV9HUXo3TVppbHNLdjM4RllYbTdOWXBnNHJlSlNpU3NaSTBaeGtwb2ZENUpYZWd6c3hVc2p5Y1Z6aVZuZ3BSNkJzdW5TcUdIZmxJM3RsODI3Q19TaDY4cFc3RlhTWHFzRXZZNkJ6dVgwclFzMGZwUG9DRm9BcDNSWFE2SGVxS0FuM2V1R0E?oc=5",
-   "date": "Fri, 01 Jan 2027 12:30:06 GMT",
-   "vu_le": "2027-01-01T12:50:48.508439+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "BFA Law probes Diller's $48.30 MGM bid for fiduciary breaches - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUkxub2dJa0FTN1RpN1dFX3FEQTA4RDBzYzBhNy1kaHVvdm9WX0RnM1h1QktnNnlYazA5VkFiU1JTMmd1NlR5ZTJpUUM3dUR5X2tYSm9JeTdLRXBqN0Y5ZWtiX1RFcUpYS1VYdktsampRVEtXS19maGZFQThER3NIRWZYSkpHaUJoX0RQam5aejJlWkd5UXJXeUFieDBPTkxxdkNHNGdRbWJMenRPTGYwa0N2QnFVcnpXUUJSelN3U1NlbnlWby1r?oc=5",
-   "date": "Fri, 01 Jan 2027 11:41:08 GMT",
-   "vu_le": "2027-01-01T12:50:48.508439+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Ionis Pharmaceuticals (IONS) Cuts 2026 Sales View, But Is The Setback Already Priced In? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT3JFYVBxajlvSFBROVhtUGJXcTZDSFhyNFhEYVV4UklnaU1TQzFJa2ZKZzhUNWlXSTdYS0x2TE00Z2tDOXVrUHV2RVBrVE83d0R6WWhuQkxlelBVVm5Hc1R6SXRTWENoZ0tSeDFOMWNjSEsxQjhHblppZHljVlk5Ty1sNXkwdFJkcTRzcU9CZWZRZWNzVVZQdXl4U3h2LTJodzFXb3hBM0R4N2xjSHY5b1FlX1ZVVjNBRUNBcXZwR3RxZDA5T0lsQnZoMUVmSDlUM2dWWGJFVnhaZnhNV1hSRXZZQ2V2a2pFUm1B0gHwAUFVX3lxTE5xelZydTdTMlMzMl9JQlN4UUU5ejJiWE1teE53QmV6dTBjVEItX0duckxLR05PRGFuTV91d2lEVlVfcThySnVINlZjaUlSS3Z3YWFJcGo2bWktbEVuVThHdHlldzJVUFQ3aXVvb1JiM1ZoTXBQZk96b0NpaW5PQkRTYkFLWXB2eW9UWnQ2dzFxc0stb1FydVJ1bnltYVZSWXVDNzdtb21ESzREenFzUlppTTMzcklVSFJvdHF6NGduTjBYMUk5aG55dFBuOFpiOVQ4M3QzT3JMZ1RMVlgzazU2WVpqa28xcThpT2pyajk3eg?oc=5",
-   "date": "Fri, 01 Jan 2027 02:11:09 GMT",
-   "vu_le": "2027-01-01T12:50:48.508439+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Luda Technology Reports 20-Vote Class B Shares After Dec. 14 Shareholder Approval - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUXVUZlpsakZRUFNEblVqYkhZOTZ0aFF1V2lsNjNRMTFXekRKNWRLdTdZcV92ZHd4T1JVazBOaXJJeHQ3dXNTQnJRSGZpdWdrdXNUQ0ZNaG9BcEJJUjA2VndMbk1yUW5hVFpucUdEdHVzMVpDQmdHOXB3ZUE5ei1Qc29ycjd4T05rZEkyZWdnWjFKS3Vzd01SMDAzQmM5bjRzSGN2NGI2dGxqZlhBcFdHdzQ0MENaOTFvUjRoSUVYTG85WjFxR1M0dkc0dURNMmszenBpa0dwTUdUS3hqTDhaTEFwbFNEOW1EbnZ6N183WlAwbEU?oc=5",
-   "date": "Fri, 01 Jan 2027 12:26:28 GMT",
-   "vu_le": "2027-01-01T12:42:08.031698+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Sykka Launches Virtual Card for Direct Stablecoin Spending - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbEkwVmxrZ3VmZy04YkVJVzJBUXlqNEZvY3VJTFBwV1MtVzFZTkNXVXMtRlRFdDBVZ0RyejMtSURmR2hvT1lOV3NxamcydmYtOGtlR0piNF8zRXdtTHhWZ1lzaWx1YUFDU2hUS0NVSHRvVy13d1BGY3ppN3AyR3c1d091YnpJNFlEUzItZTRhUG9OMnN3a3Q2Mi1YRDlucjFEdVNYUG41bGxfOGNY?oc=5",
-   "date": "Fri, 01 Jan 2027 10:43:04 GMT",
-   "vu_le": "2027-01-01T12:42:08.031698+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWXZxaWtiUjZZU29QOTJDdVpUajJ5eGhBWUFObEt1WEQ0Mk1IRWtTWDZqMzBmUFBWSUJnZzRSLXFzaVdRQUtNQ0xxdndEZkxmUmloTjNOQUsxZ0VTTl9nSENGTWYtRHJSVWZaLWEtelRzWWxmR0pmM3E3bGFHbHI0c096TUdURjZJUDVFVU1jRF9nRzhnRW4yeER0Mm55d1Z6dWNYdFJqamYycC1RQzVXVmxkUVhiR0U4WGhzWGk1MnM1ZEk4eG02ak5NdzJTN2FjZEFfdDh5c284T28?oc=5",
-   "date": "Fri, 01 Jan 2027 12:16:43 GMT",
-   "vu_le": "2027-01-01T12:40:34.794151+00:00"
   }
  ],
  "erreurs": [],

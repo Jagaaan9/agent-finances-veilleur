@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44834.72 EUR, jour -0.29 %, soit -0.1 sigmas (1 jour sur 1), mois -17.45 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44784.56 EUR, jour -0.4 %, soit -0.1 sigmas (1 jour sur 1), mois -17.54 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -66,6 +66,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - ARS Pharmaceuticals, Inc. (NASDAQ:SPRY, secteur Health Technology) jour -10.55 %, mois -10.79 %, prix 3.265 USD, capi 328225225, PER None, volume x1.02 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - McBride plc (OTC:MCBRF, secteur Consumer Non-Durables) jour -0.84 %, mois -6.12 %, prix 1.765 USD, capi 287815532.6529, PER 7.9, volume x355.91 la normale
 - S4 Capital plc (OTC:SCPPF, secteur Commercial Services) jour -8.77 %, mois 3.54 %, prix 0.4387 USD, capi 333727714.76940006, PER None, volume x151.18 la normale
 - Wynn Macau Ltd. (OTC:WYNMF, secteur Consumer Services) jour -4.61 %, mois -11.18 %, prix 0.4402 USD, capi 2332542914.63781, PER 6.5, volume x90.15 la normale
@@ -75,7 +76,6 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - QDRO Acquisition Corp. Class A (NASDAQ:QADR, secteur Finance) jour -0.2 %, mois 0.3 %, prix 10.11 USD, capi 253125000, PER 103.8, volume x45.68 la normale
 - Extendicare Inc. (OTC:EXETF, secteur Health Services) jour -3.14 %, mois 6.94 %, prix 21.58 USD, capi 2048234805.1297998, PER 22.3, volume x39.3 la normale
 - AEP Plantations Plc (OTC:AEPLF, secteur Process Industries) jour 1.75 %, mois 1.75 %, prix 1.9638 USD, capi 736467517.0376999, PER 8.5, volume x32.19 la normale
-- Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 458341606.2018, PER None, volume x28.89 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 8.33 %, mois -57.24 %, prix 3.25 EUR, capi 358675432, PER None, volume x0.57 la normale
@@ -196,8 +196,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -332,6 +332,17 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
+- [Marchés mondiaux] Nasdaq Futures Rise After Chip Selloff While S&P 500, Dow Track Mixed Open: SLV, GLD, SOXL, BE In Focus - Stocktwits
+- [Marchés mondiaux] SRXH Stock Climbed 15% Today — What’s Driving The Rally? - Stocktwits
+- [Bourse de Paris et Europe] La Bourse de Paris termine l'année 2026 en modeste hausse et à la traine à l'échelle mondiale - Bourse Direct
+- [Banques centrales et taux] Le dollar américain a atteint son plus haut niveau en près de deux ans. - Vietnam.vn
+- [Chine et Asie] XPeng Inc. (9868.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Chine et Asie] Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026 - TheStreet
+- [Chine et Asie] China Expands EV Subsidies as Home Sales Slump and BYD Leans on Exports - Briefs Finance
+- [Chine et Asie] Alibaba Wins Court Ruling Against Pentagon Restriction, But BABA Stock Dips Premarket Anyway - Stocktwits
+- [Pays émergents] Daily Voice: IT sector in extended bottoming-out phase in 2027? Narnolia CIO bullish on hospitals, trims... - Moneycontrol.com
+- [Crypto] Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K - Yahoo Finance
 - [Rachats et fusions] Azadian Group - Lower Middle Market Finance - yespress.io
 - [Défense, énergie, matières premières] RTX, LMT Stocks Head For Weekly Gains After Solid Q2 Performance — Retail Calls Defense 'A Bipartisan Issue' - Stocktwits
 - [Intelligence artificielle] Abacus Semiconductor - yespress.io
@@ -433,16 +444,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - AP News
 - [Intelligence artificielle] These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - Yahoo Finance
 - [Intelligence artificielle] Cyberthreats, chip pressures to mount in 2027 as AI continues mainstream march - The Straits Times
-- [Introductions en bourse] SPCX Rises After Hours On AI-Driven Revenue Surge And First Profit Since IPO - Stocktwits
-- [Rachats et fusions] Wilson Sonsini Goodrich & Rosati - yespress.io
-- [Pays émergents] Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk - Energy Connects
-- [Défense, énergie, matières premières] Moog Inc. (MOG-B) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback? - The Motley Fool
-- [Bourse de Paris et Europe] CAC40 : Fait du surplace - Bourse Direct
-- [Rachats et fusions] Cohen Tauber Spievack & Wagner P.C. - Manhattan business law firm - yespress.io
-- [Petites valeurs en croissance] FedEx (FDX) Stock Still Looks Undervalued Following Its 65% Run - Simply Wall St
-- [Crypto] SOL price on Jan 1, 2027 at 4pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Can Stellar Stay Above 10 Cents After Another Losing Year? - 24/7 Wall St.
-- [Anthropic] Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift - Forbes
-- [Anthropic (FR)] Le responsable de l’ingénierie d’Anthropic présente ses excuses : il reconnaît des manquements dans le traitement de la vie privée et annonce un examen des pratiques de collecte des données - WEEX
-- [Petites valeurs en croissance] China Merc
+- [Introductions en bourse] SPCX Rises After Hours On
