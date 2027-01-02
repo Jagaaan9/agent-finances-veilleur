@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T06:10:35.754984+00:00",
+ "mis_a_jour": "2027-01-02T06:20:40.679951+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44459.95,
+   "prix": 44538.16,
    "devise": "EUR",
-   "jour_pct": -1.12,
-   "mois_pct": -18.14,
-   "volume": 53.14624222,
-   "volume_relatif": 0.32,
+   "jour_pct": -0.95,
+   "mois_pct": -18.0,
+   "volume": 54.82582031,
+   "volume_relatif": 0.33,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.37,
+   "sigma": -0.31,
    "rarete_1_jour_sur": 1
   },
   {
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Sbf 120 : Soitec, STMicro, OVH, Stellantis, Alstom, Kering… Voici les tops et les flops de 2026 sur le SBF 120, le deuxième grand indice de la Bourse de Paris - BFM Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNckVFamM2d0xkbnVJdFVJcnhmNU9UZEF4NzdzazdMTVNVTzJqcGFqeGJnNGtnZnNCWFRGclZ4MDJweTB0bHBRRUhzQ2tsajdaOGpCTW5CU1dzY0JhUUpmdXVHRndyQ3lLclZfOXFXTXk0ZGRmQjFGc09wWkc4OVgzQUw0NHNvTnVDSVJlR3lkTHJMZU84Tm5xNXVaaGFOVW5DaXRhdnVkRU5mZVdqWVN3ak11NWlUSUZlc2ZURHYwNHZ2aGJBQklpQXdYc0I5Y1V5WW9XdlpvWkwyWGNFcy1GSUk4czlvMDFieC0zWko5bFBqeEtab1paMkhJMkdnRE95MjNoaUYtNmNta1E3MFY0OGJxUENEclJ0STlJYXhTaVlUcExfODc1b3EwY3VObDAtY01oeU1JbnVDRXZCZmQtZndwWQ?oc=5",
+   "date": "Sat, 02 Jan 2027 06:00:00 GMT",
+   "vu_le": "2027-01-02T06:20:40.679951+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Chine : l’industrie se contracte pour le troisième mois, PMI à 49,5 en décembre - business-times.fr",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWTTRoZUttQUdyUWV6alZQQi1GbmxydVgybW5zV19KWXZEWnhRUVljZnBpSGVwYjNxX0ZJZTZKU3YySS1DeUwwcFRWXzNDY2ZTUUlBN2locE9acXU1emdvdUN1b0RUOWdiejlOV0xFcWZ3UEhD?oc=5",
+   "date": "Fri, 01 Jan 2027 09:52:00 GMT",
+   "vu_le": "2027-01-02T06:20:40.679951+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "CRISPR Therapeutics (CRSP) Stock Trades At A Premium To Book Value - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNFppNzZqOHc4dVdfRmtQSzdWUi16QnEtMGxwS1N6ZjFydHEwQUVwdE0zU2hmM0ZVbGZ5bERYa2d6QUFwOWxkc0tiLTZyVHktbVJJZFZnOGVlMmVqSVBIZVdyTTRyLWlNbEZ5NlpBWDY1S2hxYmNRNzJ4WFBDbDRmdDFyVEhtVHR6TWlDbVE2Yk44LTROS1VDcFdiMkVuVlRYaHNtdTlhU3lKX0dzeDNJTmRPQW82VlR3NGgyWVBSX0xfMlQxUldyT0ZWTlJvdTdpVmk2ZG94WlhwZVBVeXVMOUg4MzZnN1Bn0gHuAUFVX3lxTE9WcmY4S194bGV6anQwVG5LMHBGTlNPWXBMT2puR1JDM2J6SWJkVVl1TFhBVlhTbHBoR0JfT1Y2d21uc3FGeVZHR0J5bkMyZ2ZWcXZrZE5ZT253NnFiYjFyOWN6ZTZtLU5tcmRnbGJWelFXakxGcEQ0RVZHUWVOSTNVc1h6ZS00ZFhYRFdqekpqZ2RLTWx6UXB0UzFPblhzeEVZSkZFX2V5MWdQcVNSZWtURGVMbEdkQTFLVnlfa3FwcVNMUVpEdDNKdklETWJ0WmhKV19takN3VjVzZXYwNnFRaFlOTEtudzZLRlV2REE?oc=5",
+   "date": "Sat, 02 Jan 2027 06:08:19 GMT",
+   "vu_le": "2027-01-02T06:20:40.679951+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Japan leads travel index as global tourism hits post-pandemic high: World Economic Forum - www.indiagazette.com",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGpuX3BtZGR5UFVtU1pnNnl3Zjd3dkpiT2d2VEduRE5sTEVQNmtZLVVVdXMyejFaUElhRjJIQVREZkNmUTd6SjFja3dBaTJnLTlGQ0pMRFliOVFQcXNXYmg2QTlmYWNWSHc0QnhtdnlNUG96THhYU1FhLVllYzRZS1YyTWZwVXNEYkxMeFM0b2syUWRaSjJ0eVdqTnhzTDk4NkViYWlqM2hQV0dOYjlxRkdSVFlMMWVlMXA2WUg5WXlPMHc5TXlwWW9BQQ?oc=5",
+   "date": "Sat, 02 Jan 2027 01:32:00 GMT",
+   "vu_le": "2027-01-02T06:20:40.679951+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "HANetf ICAV - Future of European Defence Screened UCITS ETF Accumulating (NAVY.L) - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50TXNNLXFhVFZtMGFrODFzYWQwejdnUERuZUFUeHpOVXJscWI4RnM2ZkkyWmJTalVraFQ4WWgyNkpIcVUyX25UMUUzNnRTT2RQTGVOTA?oc=5",
+   "date": "Fri, 01 Jan 2027 08:36:58 GMT",
+   "vu_le": "2027-01-02T06:20:40.679951+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Stocks rise on US-China trade truce in thin pre-Christmas trade - AFP.com",
@@ -6422,41 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRmM4Z0FGRnBxNXpaaVlwTmJaYVNKdUt4d3J2UFdmTDhhWURUeHVLQmtkU1dCVS1JeFlBRmpQMDVaaVNPTG8yeEN5VGFOdG5VQy0tazVkUnFhX0ZnSVdKWFU1bHR0cVVLUFp5WEhGM3h2X1FFaGFSVjRpVlE1RHlTbU10aGpMTVFyOEF4Y0pxVnVDY0Y3dkNQamMtTjczeUVCM1JOMXkta1JWcVBXOUI0?oc=5",
    "date": "Fri, 01 Jan 2027 06:10:02 GMT",
    "vu_le": "2027-01-01T16:00:36.508773+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Dan Ives shares view on chip stocks heading into 2027 - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWENkaEM4QUNFQ2Z2MmtSS3hBX3RXVVM3aGdjWERvMGY5VFdVUHJEMGYwME04SkdMS2ZfY1M3ZGx0YXFKdWxjWDVjX1Vfczh3clEwRlotQ2U0WTRHeUl4TVQwYy1ka05SektwMHRid2h6aHNkMkg3YTEzN0ZOYXllSm9Va1VBMDc4dk1qc2xoRlN5Zk5sTUZITTVydw?oc=5",
-   "date": "Thu, 31 Dec 2026 16:16:12 GMT",
-   "vu_le": "2027-01-01T16:00:36.508773+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Cathie Wood's ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNazRGT2FncDNsc2lmVHhHZF9fNTZBbXNVWWJQM0RNaHB1ZEU3bFNhYUJDcVJsYkQ1b1hZbWhvUWZWOUFHLWV2RVBvTDVTdXI3dnotV3pPeWlJMTJLbTJBdTdKeGc2X0FWT0ltZjNBc19hUFRVdXRvenVCX195dXpsdkY2V3dlZEQ1NGxCZ3NxSlpMbmtjdVBvY2tUYmhYenV1a1h5NWtUZk5HWDFhT09HXzdQX043LXpoYWJabmt6bGE0UlhPYmNHaGJjOFlsYW55elR4MnBCSk1RTGtHOHA0T04xd1p4M05JbzI4ZUNKTDZaUEdSQTFhZ0JaWmRGRk5fdzR1TEdlNFhqRlVsV3hzRG96ZGRFemNSNDFrX0FkSVNMaWxYVmNDZWl1WWlhUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 15:05:00 GMT",
-   "vu_le": "2027-01-01T16:00:36.508773+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "United States dollar - Cardano (USD - ADA) price chart - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aZHFKSnVDLTg0OHN5NUZRZEhQRDdPZ2J2WkU5T2hfVkhFbDRIUW9NeXQ2clVTZDF0dmpoSnpoMF9abjlLT2JYWDlIbFJkR1B4U0lDVUw4VUN5MG9leEN1OElVeGk?oc=5",
-   "date": "Fri, 01 Jan 2027 14:45:53 GMT",
-   "vu_le": "2027-01-01T16:00:36.508773+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic Sinks 6% as Musk Ships Grok 5 Beta and Amodei Makes Security “Its Top Priority” - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMXJBMXprdUktdDFVRWpoNWQyQ1VBNk5vdU9jVC1iNzF2WWpJemQ4QjFRWVpQZktSRmZOdThrSFREeUsza1kzMGRXYXF6M0FjdTJ3OTBzeExiT21mWHZrQlVKcXk2M0l2d2FzSUV2WlhkUVVvdGwtUTlkeW50OUFmMnY0cHVFc0xheXZ2dXpFWjF2ZGJYeV9JdU1JLW4wRGxJcmFSQzE1NURhcVlaN3pMWk91OEg1Zw?oc=5",
-   "date": "Fri, 01 Jan 2027 03:22:30 GMT",
-   "vu_le": "2027-01-01T15:50:35.665093+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Europe clôt dans le rouge, le pétrole pèse sur la dernière séance de 2026 - ECONOMIE - L’info du jour - Journal Chrétien",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lV0R4b3h4ZjdxLU9JcS04Y3dZYm04a0hNeXBWcGwwMV9NektVTFFTV20tVk5sWG1LYkpUekxUNklHMDJGQ1M0Q0lGak1WdTBHZEM5dlBQOXlNZWlkdG9PNEVYeWR6ZUdvTzd4NlBmYXB5cmdpZmh3MmxaR0c?oc=5",
-   "date": "Fri, 01 Jan 2027 00:18:08 GMT",
-   "vu_le": "2027-01-01T15:50:35.665093+00:00"
   }
  ],
  "erreurs": [],
