@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T09:00:36.448314+00:00",
+ "mis_a_jour": "2027-01-02T09:10:36.467344+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44532.89,
+   "prix": 44566.44,
    "devise": "EUR",
-   "jour_pct": -0.96,
-   "mois_pct": -18.01,
-   "volume": 64.2529603,
+   "jour_pct": -0.89,
+   "mois_pct": -17.94,
+   "volume": 64.60035226,
    "volume_relatif": 0.39,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.33,
+   "sigma": -0.31,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,20 +531,6 @@
   ],
   "États-Unis : volumes anormaux": [
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -669,6 +655,20 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "OTC:NMAKF",
+    "nom": "Nemak SAB de CV",
+    "prix": 0.1578,
+    "devise": "USD",
+    "jour_pct": 1.81,
+    "mois_pct": -6.07,
+    "volume": 200000,
+    "volume_relatif": 28.89,
+    "capitalisation": 458341622.41604996,
+    "per": null,
+    "bourse": "OTC",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Sent Your Claude Chat Titles to a Third Party! - Medium",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcmdvbmlkLWVQOFlsVV9nblZMVF9ibUNDZFd0dFN4MVBZSEJFb0V5TEYtMlRHS3hiRWpJLWYwdUYyRzRQMVM3SzkzZnIzX0RJci1MUkMyNlczUWpMZXlrQ0dUOUJqWXlMclJpUC1WVUtsWmhJZFJXYVp3UnNLa3lObG4wcEg3MkdJTmFSNlFvTllqX2hSWFhvUEFKQQ?oc=5",
+   "date": "Fri, 01 Jan 2027 13:51:43 GMT",
+   "vu_le": "2027-01-02T09:10:36.467344+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "«Cyberapocalypse», IA hors de contrôle, OpenAI en Bourse… Les dossiers chauds de la tech à suivre en 2027 - Le Figaro",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb1NfcG1iLXRlX2VlcWJSY01HQkRJdlo3N3ExUEtkeFpZUHhfVGRWWFRlOVAzcmpoY25EaTJ0WFo2eGExeElQTURkbkpPWS1tNUFLLUFqMTZWZGFVOFZrT0NBY3BUZUhvTGdDOTMxclpUbUlwN0FOTEJhWG9xcTVmUVVzRmNjX0JQdGg1M1ZndUNseHZBbXNneFpYNXB3cEhtelQ2SEpEellwcDlCV1hzbnAxZmJZaUVaU1RMbk1yczBMTi10SEdpbWp1VmtLRFZxZGhkRzZkQ05MR3lzSHBjbUFJQkhhQQ?oc=5",
+   "date": "Sat, 02 Jan 2027 09:00:00 GMT",
+   "vu_le": "2027-01-02T09:10:36.467344+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "BCCL shares jump 11% as December coal production rises 11.3% - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGNuZ0d1MFV2elVUQmRBUk5FVXBwdFB3LU9wWldZSzRGcjVPaUg5cVZFVDVfWkwzNmFvbmVCSGZHamMwS3dvOEFkblFhbnVQaW5qeHBkdlVkdWIyRHNnYm1FaEhORHctbWJqaEdPYW5mTnJQalA5bVdpcDZfX0txZkotZVpsQnR5TGZSTHNxRmJNQm9qM1pPWU5oRGFyeUU3Tko2ZWIzX0xmYjBHYl9BdjExdW4xaDhFMTMxczN6ZzNoN3PSAcgBQVVfeXFMT3lhRk41aVYwUzFPaTNUekIyb0syR0dVSllEb2NpSFZfeTk1VUNuRXE1LU5UMWpyQU9xLUR4azF5TnAwTEFUZGUyQzlvRmdCVEtrNUoyZ3JMQlVoM21GbnQtLVktbGd2YnlwU2N5clVSNzBNeC1UUHFkNEEzM01CTExpcnB1SXdVR1FlMkVrdG00NzhlM1p5Um5tQjN3LWhqXzdZVWZ2cVF1ZzdNSm9yVWlNSlA3cTJxYTZXQmVXbEJjSWFMNnZaOWY?oc=5",
+   "date": "Fri, 01 Jan 2027 09:28:09 GMT",
+   "vu_le": "2027-01-02T09:10:36.467344+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Geely: Encouraging Developments For Chinese And European Businesses (GELYF) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaFhCLUtTSmJGTk52MU5aa3VIUWFUMXJYbE5fSmJUbXpCb09iMmotV3ZUU19LV1c0VHlQZTVpMXR2T0VNdENRN0dQbFF5Y0hUZUE5QlpSTWExX3FXWU01SG9scEt0dl9LSG5ZWTViNnUzMnI4TDVHWTEyRnRDdVl6V1hBam9aQVFaNkZ0QThFeXlXSlNSU0p6NEFINVdUQTlHMXQySld3?oc=5",
+   "date": "Sat, 02 Jan 2027 07:32:43 GMT",
+   "vu_le": "2027-01-02T09:10:36.467344+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "HKSAR urged to build on 30th anniversary milestone - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EbVVsTmc2c2xhU2NXLVVXckY2X0FCbHEyTjlzSGpGRnQyZXZnTUVuRHVDVi0zUmdXVnllcTdsY3pDNTdPX09VaFJtNzVWRjZEQkFPeWZKSlA?oc=5",
+   "date": "Sat, 02 Jan 2027 07:56:15 GMT",
+   "vu_le": "2027-01-02T09:10:36.467344+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "China’s growing AI chip industry raises prospects for global supplier diversification - The Nation (Pakistan )",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON1NpMEVJUVdaV1F6ODI3VmJlc2huWjZ1NUw5SWNsVWhKbkFRQlJOaFNBd3RodkxiX1E5N1J6dVVwQmg4b3NmWnZVZUZWMHZIZG1RSmlMZ3Z4YWNWUFBvekpfQXdKZnU0UzdSdEhfY0laYk00LTlUODQ0a2p1UlVuLXY2NmVsbGRvdTlBUDZpUzlZaFFDdkEzM1hVNlBPRUJ0eHN2TFNFc2swLXNyUGUtaEZwNWZkNGpLdEtR?oc=5",
+   "date": "Sat, 02 Jan 2027 08:42:43 GMT",
+   "vu_le": "2027-01-02T09:10:36.467344+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "FIIs pump Rs 6,469 crore into Indian equities: Will US-Iran tensions reverse the buying trend? - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUk1uakRvaS05MUVmWndGVl9UVGhGLWp6ZlRGQmlYMjVXSlRJeUJUczU0ZGkyVXJKWlYtaW8xcy1xMVJMMmVIVG1pcHplWGlKMC1IaWo5aVJCSlJIYzRhaHdqLWlPY2M2MGpxQzBZbjlrblhZejVMa3VuME53MzduN2J5Zmg5SVN6SUE4Ukpta3pPOGtXNzlsdFhQVnRaaG5UTmYtVEFGNnhvOVRQWFZzcVNVRGxYODZXSjNIUnh3UnV3SFdFWWYtd3Y1TlVvNnR6RFVCaDUzdUZvMl9rRmVkak1GaDlZNk1fYl90VzFUWVRVZDdZTFNiUtIB_gFBVV95cUxNUjR4WHEwUnRmdGl6cnJ2bUZKZ3BfdzU2M1NhbE12c01XaXg1ZXU5eGREa1B0dU5CVmxWc1RoSW1IZWJ4NDhaUXREb3F6ZS0yUkZlWkFMeE1LNDlmVUlhekpFVTc3RDlZQnJ5V1diOUNXRlFDNG9oX3ZhQjBzY1VjYmxTMlpibnJNblphWGZPSlJMNWRCVHFTRWE3cVlvUXhuNm1RUWxZekttTUJrWW9ocTV3c3N2N2laS25aMExLZ3NJZnNybzZOTTR6Q2ttRzFucmpCTTFuekhlTzhpQXVuRWZMMnl4UjJZQ2xQaVlvNGR0aDBiZ1JWSkhBVERJdw?oc=5",
+   "date": "Sat, 02 Jan 2027 09:01:52 GMT",
+   "vu_le": "2027-01-02T09:10:36.467344+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "A 67-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Watched a Rough 2026 Send It Down 26%. Here's What's Left of His $40,000 Gain - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSnF5SUgwRTZhX214WTYxMkM0YW10UWFoNHFnVGROOTVUZ2JPaXFlTUJwN3dLSWg3YjdWZWl4TTdZdllMY3BQaW5Ob3NwWWdVZnk4eXZVV0tsWVZVa3RYSDNTZm03WmNCdXF0cTB2d3pUN21jRlRudnc1a0dCWlRKTnpZY2xhWkFOdV9jV0tCWU1uMmJHNzEzRVhTcVZjWFVKZkNDU0lOakZKR3RKUUhzeVU5U3ZkRHVyMmVGME53Xy1mYllFZDUyZVlBLWh0eGtVZURjQ1E1OWJUemM2VTRtTlVCeThuVGo0SlZNdVFfdW9oUUVtc3B4YVpwODJKNTlPdzctREE0OGZBbThZQWZicktKNVZYUWJ6eVBYTUlrRHVJakV0bEVCV1RXMGc?oc=5",
+   "date": "Fri, 01 Jan 2027 17:09:00 GMT",
+   "vu_le": "2027-01-02T09:10:36.467344+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic : un nouveau leader en cybersécurité - HiTech.Expert",
@@ -6400,62 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOGRLVGlXOU9wWUZldVB2bXN0S0tYdXRadDlzYWJ4QTVZZzFvcFdfRnBkOE9EZVNXdHQxVUFSSVBlV1AtMnNwU1FiVFBSVUFNRmtUZVNiRXNFdDRnRlhZSWJUQmJTaUhJRGFmOUIxNTZWbGNXRFVFcXNPYW0wa1p4R0xpWlRkdmpNMzBxdmtodTE2UEs4YTJ4WmRSZ1VoWjluTW5r?oc=5",
    "date": "Fri, 01 Jan 2027 17:29:32 GMT",
    "vu_le": "2027-01-01T18:10:49.589484+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Goldman Sachs names 3 stocks poised to rally in 2027 - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGw1MTU0NnMxR040cGYtbjNVNHU2VVQ3V1dadTlzWnN2bjlKMUhJVW1BY045MjRuank4Z3Q3aDZGQlRxRzBXaXhiSFhSU0ZIb3NUWWtfNGdyZ1h1Q3A1UWJwSEI5ZnRMenNIMk54N1k4ZkdKaW1WS2dFNTkxdmJxWEhiMVI4MGptckdfbnlpeFBkenJhY3c?oc=5",
-   "date": "Thu, 31 Dec 2026 18:51:15 GMT",
-   "vu_le": "2027-01-01T18:00:38.163820+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le Dow Jones perd 447 points, Wall Street clôture 2026 sur une note morose - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sQzFzdVh1c3F5SXZvQVhvSHl2d0h3eDUydmZVbjJ2blBoZVN6MmhHUHo5M1J3dzY3X2pZcWVEUEtZbGR6NHJsTWNjcExMTXBzQWZPNmNVLVJpMXlCY1JNUXpFZ29Xdw?oc=5",
-   "date": "Thu, 31 Dec 2026 21:17:55 GMT",
-   "vu_le": "2027-01-01T18:00:38.163820+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Billionaire Bill Ackman Warns of a ‘Massive’ Cybersecurity Threat and These 2 Stocks Could Benefit - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNcnRpLTV5b2pDSTB0aGtYNVBoWElEekp5QkpNQU5rb0JPenYzWlZUbUcwaklrckZ6aEZMUVlsY1dDZFQ4SnJjYUdRVHNZRHZoUnZXZmdxTm1yeHJwVVdaMGxMX0hyYkM3Sy1MZXo4Y201U01xVzlCSUFkU0FxUWlOXzNlX3c2Yk9ONmYzQm9ZQnZJRTJxRTJvMWY1di1XYVNjQnZHb005LWZKX0YwbVoxbE53UFo1TlZOUThpSTdzZzlPcEJFby0wNmJKLW1ZU3RBQlJ2NVdIalRwVzBDdjRucUVXRDNVczV2R1RLbWhTNmtpbmFqR0lIVFY3djdxT3dodmZFdllqVE52UzdGWHc?oc=5",
-   "date": "Fri, 01 Jan 2027 17:20:49 GMT",
-   "vu_le": "2027-01-01T18:00:38.163820+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "LMT Stock Tracks Best Week Since Mid-August: CEO Calls Defense Demand ‘Permanent’ As $300M Texas Expansion Takes Shape - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMkZFMDA5NTBYNXNrVU1aMmxSOFBvUHNMY0NQNE5VbnJrQjFJdzdBTE4zdVgzLTVMZmYxellPbVJmTTV6UWdmOVQ4LVg4VUNrTWFYcU5lZTJoLXl2cGdjUThka2dhOWNrNDBvRWxjeWFnVHpSb29tV21HdEJhMU9BbnlRSEgzbXFyNmxXLWw4T243eXdlUm9FclJBYTVjbDFGLWw1eFNzM0o5X1VBejJKb3dGc2sxZ1ZNQ3lkRmtsVkk4WmFEYmtUVVhITzNWZW9icWd2OWIzbXljNk93ZXNHdVpmbXoycDdvU0poejZweFVwU2QzUENaQUtBWDcwX05TaGlWckxrTEQxbk0?oc=5",
-   "date": "Fri, 01 Jan 2027 11:22:47 GMT",
-   "vu_le": "2027-01-01T18:00:38.163820+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Forecast 2027: BTC Will Make a Comeback This Year If History Repeats - FXEmpire",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdVNWcU9rNFc1STk4aG5GUnJaMVVZc2x4azNGRk9EMklLWEhMNHNpbmd1alk2R0MzWXpYWXF2VXMxdXZXMHlxWlZDSnlzZnV6MVNWYU1aVmZuM2hoVXR0V2M1MHJSalZLY1hOS0dmelloQ0U2anBqSUJkeHRGeGpkOVR3ajFUbWhIUzhyMEk3TVlGd2pZSzZRZEJ1ZTJXVWZtZHBobHhEazlmcFRpUzRHREQzYXlfRFB4WURTMVYxRW14V19h?oc=5",
-   "date": "Fri, 01 Jan 2027 15:32:32 GMT",
-   "vu_le": "2027-01-01T18:00:38.163820+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Falls Below Wall Street's Average Target: What's Going On? - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTHF1LWRPTlp2cmg4MUNKSG9kbHFsaGJzSllscTdJSmlNSXZ2SnVBT1N4SG91Y1lRNDJhenVsVUxBbVZObkxnYkVERjhjVWJlWXE1bVplWmtTdVlEWnVZa1V4MEFaVDdVMjh6Nmc0WEx4WWgwa21xQ2N5TF9NajRlaW41Y09qLS11c3ZkSEVjc1FVcGR6c3RVMzlBbXRQZU01TDJZUWR3OVBrbFBtb2MzQTJ1MXhXUHNQSmNsVnZOTWhEV2tmeXVJ?oc=5",
-   "date": "Thu, 31 Dec 2026 22:40:34 GMT",
-   "vu_le": "2027-01-01T17:50:35.250092+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Gets a $165 Price Target as Rosenblatt Turns Its Attention to AI Agents - TipRanks",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR3pqTWE3UTFNdXo4b3NRZzJDUEx3TnRoVHdJVm43VFd1eWdmdEpJMGNHZHNUVTB2MGppcHBNNFdfbFJLQXdZa1l3LUhIWkRQVTdwUzFBMVFJcXBDclFvVTZrcFd1VWxVREp6MjZ1bTlQX1I2Tzk2cUlPR1JaaU1INi15eUxXalF1TW5XMkkwU2tWQVJ1UUdWLUJaYXFEUDFzSV90aFVIRGdKVnJQeVFCeElXU1VlWjA?oc=5",
-   "date": "Fri, 01 Jan 2027 17:32:35 GMT",
-   "vu_le": "2027-01-01T17:50:35.250092+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 : derrière une hausse en trompe-l'œil, cette rechute de Kering et Stellantis qui menace votre portefeuille pour 2027 - Bourse Inside",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb3BGcDBqbGdWa1B5ZTEwc2V4MUdJSjdkbVZ0SU15OVVwOG5pS2VJQjJYMWFPUWtVVTNTNWNSZnVxQk05TENobllmRDFDT1lqTGgyOGhRT3FvUEZXNE41N3owT2xycEx0eHZlc05yMFJZU1Rwa1dWTno3emZwNGlpak5pbzd5bnhyVnAxY25LenZmTW5Sbi0zTjd4VlJLZXFvcllhWWtKQzl4SXJGUlNOTXZIUkRpWkhOcC15TGV6bGRqZzdjMnhTd01qS3hYeFhmMlRhb0JXY204UWlYUVdIVUF6TVFpNE0?oc=5",
-   "date": "Fri, 01 Jan 2027 05:26:32 GMT",
-   "vu_le": "2027-01-01T17:50:35.250092+00:00"
   }
  ],
  "erreurs": [],
