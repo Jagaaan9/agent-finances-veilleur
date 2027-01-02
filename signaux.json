@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T09:50:35.837738+00:00",
+ "mis_a_jour": "2027-01-02T10:00:37.998540+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44610.89,
+   "prix": 44527.4,
    "devise": "EUR",
-   "jour_pct": -0.79,
-   "mois_pct": -17.86,
-   "volume": 72.17235547,
-   "volume_relatif": 0.44,
+   "jour_pct": -0.97,
+   "mois_pct": -18.02,
+   "volume": 74.93429949,
+   "volume_relatif": 0.46,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.27,
+   "sigma": -0.33,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Markets Rally, But Vista Pharmaceuticals Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbm1wOWNhQlRhOVViUkxsR3g5NU9HYUZPTC1TN1VfUVIzLXJfdlVhcXRGMjFLYXFrV3JaT3haZlBhaXpNTWliZDZSakZSdnN2RkVYQUtyN0dDblhORE5fcDhmX2FoUjJzdUFXMjR0X19COEQtUmNRRDNoYmxYZms4VUFZTE10OFJBSlpLRWtKVFBwcU5KMTZ2ZU9GbWtIcjNLUTFvZUV5OTlVZWZlMFEzMXJyOFh0dVQwNkd2Z2NmWDMwcDhidHJ4aXJodjM5akRsbnNJcmJXUnlMR3VW?oc=5",
+   "date": "Fri, 01 Jan 2027 10:05:42 GMT",
+   "vu_le": "2027-01-02T10:00:37.998540+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Another ugly day on Wall Street as rally fizzles out - WFMZ.com",
@@ -6448,13 +6455,6 @@
    "titre": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge - The Block",
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV3NfcmxIYnhYQTRNamVDd1F4Q2FTZUlKanBpSVZ2QnFnYjFYRnNLbDN2NVpGb3J1ZE5kTDNSRnE0Q0ZON284enlGZHQ3dFZFSVJRRzdWTG1vYkRPQy1XTkpUNEMtbEsyWmlpNG84d2ZCU2IyV3RqQmJxdHY1anVvTUxYRGZKYlZfTEFtMG1zOG4zci1fTFFHdkF4N2NPSXpiNTlrSllLZzVzMmg2THRrVnBOMU45NGRVd29VV19fWEg0UW1ZczJfQ2pOMA?oc=5",
    "date": "Fri, 01 Jan 2027 18:01:02 GMT",
-   "vu_le": "2027-01-01T18:50:35.607798+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM01VNzRza2tnMXh4Q2lCQlliaUlLUkN4SlFvb3FUeUdSUkhIRndMemxpQmNuWmhZbzdKUVdKVlgzSVJhbE5WNEc3Y19tSG9pd010MGNpeWV5NENob2JXYTJUTzJWT1lvbTJoNVpINzlqX2lua2lydHF2c293Wlo0eHB2ZkhPTXdsNHFaek5uU3NmRXFMYV9nOWxR?oc=5",
-   "date": "Fri, 01 Jan 2027 18:33:00 GMT",
    "vu_le": "2027-01-01T18:50:35.607798+00:00"
   }
  ],
