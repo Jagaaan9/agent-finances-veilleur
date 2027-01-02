@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44305.23 EUR, jour -1.47 %, soit -0.5 sigmas (1 jour sur 2), mois -18.43 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44415.47 EUR, jour -1.22 %, soit -0.4 sigmas (1 jour sur 2), mois -18.22 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -49,8 +49,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour 19.02 %, mois -48.47 %, prix 2.19 USD, capi 1498876071.1596, PER None, volume x0.94 la normale
 - Newegg Commerce, Inc. (NASDAQ:NEGG, secteur Retail Trade) jour 18.86 %, mois -1.7 %, prix 9.83 USD, capi 206498808, PER 9.3, volume x5.56 la normale
 - Ivanhoe Electric Inc. (AMEX:IE, secteur Non-Energy Minerals) jour 16.67 %, mois 0.82 %, prix 6.16 USD, capi 983300315, PER None, volume x2.84 la normale
+- Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9365973495.33249, PER 22.7, volume x885.43 la normale
 - Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 14.5 %, mois -64.58 %, prix 3 USD, capi 293400009, PER 47.6, volume x1.37 la normale
-- Trilogy Metals Inc. (AMEX:TMQ, secteur Non-Energy Minerals) jour 13.39 %, mois -5.88 %, prix 1.44 USD, capi 256795673.48479998, PER None, volume x1.63 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour -23.2 %, mois 58.47 %, prix 1.87 USD, capi 545974316, PER None, volume x0.63 la normale
@@ -195,8 +195,8 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - M-Grass Ecology And Environment (Group) Co., Ltd. Class A (SZSE:300355, secteur Commercial Services) jour -15.6 %, mois -21.37 %, prix 1.84 CNY, capi 2951805038, PER None, volume x7.84 la normale
 - Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -14.29 %, mois -52.3 %, prix 1.14 CNY, capi 1024141781.9999999, PER None, volume x1.31 la normale
 - Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -13.76 %, mois -50.79 %, prix 1.88 CNY, capi 1056933381, PER None, volume x2.23 la normale
-- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -78.5 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
-- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -60.95 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
+- Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -11.54 %, mois -77.23 %, prix 0.23 CNY, capi 326675370, PER None, volume x1.36 la normale
+- Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.87 %, mois -55.91 %, prix 0.41 CNY, capi 4326288828, PER 0.1, volume x0.1 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
 - China Haisum Engineering Co., Ltd. Class A (SZSE:002116, secteur Industrial Services) jour 7.19 %, mois 16.99 %, prix 7.16 CNY, capi 3998526912, PER 14.0, volume x18.84 la normale
@@ -331,6 +331,13 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic shares versus Tesla. Which is the better buy for 2027? - Yahoo Finance UK
+- [Marchés mondiaux] 5 Stocks That Could Get a Head Start on the 2027 Market Rally - NewsBreak: Local News & Alerts
+- [Intelligence artificielle] New US limits on China's access to advanced AI chip technology take effect - the-decoder.com
+- [Petites valeurs en croissance] Ithaca Energy (LSE:ITH) Reshapes North Sea Plans Under New CEO - Simply Wall St
+- [Défense, énergie, matières premières] 3 Defensive Dividend Stocks For Income When Geopolitical Risk Rises - Yahoo Finance
+- [Crypto] Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran - Yahoo Finance
+- [Crypto] SOL price on Jan 2, 2027 at 8am EST Crypto Prediction Market - Robinhood
 - [Pays émergents] News by CNBC TV18 on TradingView, 2027-01-02 — cnbctv:4ca3a2fe3094b:0 - TradingView
 - [Crypto] Arthur Hayes Sells Crypto Portfolio, Moves to U.S. Treasuries - TradingView
 - [Anthropic] 2 lawsuits in 1 week: Anthropic sued over Claude data sent to third party for 2.5 yrs - India Today
@@ -443,10 +450,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Des experts prévoient des perspectives surprenantes pour le prix de l'or en 2027 - Laodong.vn
 - [Banques centrales et taux] Immobilier en Chine : de nouvelles mesures pour stabiliser le marché en 2027 - Le Revenu
 - [Petites valeurs en croissance] IREN (IREN) Shares Just Moved, So What Is Going On? - Simply Wall St
-- [Crypto] Lowest Fee Crypto Exchange for Android: $0.40 per $1,000 - shattered.io
-- [Anthropic] Claude Sent Your Chat Titles to an Outside Company for Over 2 Years. What You Need to Do Now - All About Cookies
-- [Marchés mondiaux] How will the stock market end 2026? Analysts weigh in - ABC News - Breaking News, Latest News and Videos
-- [Intelligence artificielle] US restricts China's access to AI chips following Nvidia scandal - TradingView
-- [Défense, énergie, matières premières] 4 Seahawks defensive players whose stock is soaring ahead of Week 17 - 12th Man Rising
-- [Défense, énergie, matières premières] A 67-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Watched a Rough 2026 Send It Down 26%. Here's What's Left of His $40,000 Gain - 24/7 Wall St.
-- [Défense, énergie, matières premières] L3Harris, General Dynamics, Lockheed M
+- [Crypto] Lowest Fee Crypto Exchange for Android: $0.40 per $1,000 - shattere

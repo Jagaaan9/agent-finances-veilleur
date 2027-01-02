@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T14:20:54.850973+00:00",
+ "mis_a_jour": "2027-01-02T14:30:35.871083+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44305.23,
+   "prix": 44415.47,
    "devise": "EUR",
-   "jour_pct": -1.47,
-   "mois_pct": -18.43,
-   "volume": 113.69309138,
-   "volume_relatif": 0.69,
+   "jour_pct": -1.22,
+   "mois_pct": -18.22,
+   "volume": 117.28289154,
+   "volume_relatif": 0.71,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.51,
+   "sigma": -0.42,
    "rarete_1_jour_sur": 2
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic shares versus Tesla. Which is the better buy for 2027? - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOXNBZURSYUpvNTZET0dsX0E0d3FHZnNBOG9ZQWJEVmp0YS1ySEJwTTFjOHNicjNNSWd0aDdPNklpdWJxbGJUMGVOTlI1TThFalZXQm12UDQwcUdUNk9UNHhQUnZ0ajB4QUh5V2dPVFREUTFYNUhXWl9CdW1DMEFOUmx2dnUtdXg2WF9CQUlR?oc=5",
+   "date": "Sat, 02 Jan 2027 13:06:57 GMT",
+   "vu_le": "2027-01-02T14:30:35.871083+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "5 Stocks That Could Get a Head Start on the 2027 Market Rally - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOERqM1ZvaE9tZ3ZNMXZXZEpYWXlveEp6Yy1sdk9oUW5kekxscE83OGJwZWpHcm9hQ0ZpQ3NTMU9pME9TWlZaZE9CMVNRNGEyZzVBVXBTUzhyOGtWbjd4SmNnZWJwc0VBX3M0dkpkOHA2b3g1bG1wX3poSWpnbERwZkNzcTlDSGM4bldvSWI2U00zN0swb1ZSM3VVOEZ5NHZSeUZIaWFzSHhjdlFhNnRfT245dHFZVXBSbnN1Ynd6QQ?oc=5",
+   "date": "Fri, 01 Jan 2027 16:18:20 GMT",
+   "vu_le": "2027-01-02T14:30:35.871083+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "New US limits on China's access to advanced AI chip technology take effect - the-decoder.com",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQnJOaGM3UWdlS3U4dXgtemZ2bGtndDNyMW5wQUI1Uk1VXzZYbjE4ZWo2NWtvRFEya2NaZHZjaWI2SWJGV1JFQUNhbFJLWFpHWnNhdFpBV2haaXJxTGt5RkdJcHVDblFfbXphRVFHRko3SVhDdHpnRzZTbDc4VTk5S0ZZdmt1N2pseFVDWWVVZTF4SmM2WVFYbVRTSUFRLW8?oc=5",
+   "date": "Sat, 02 Jan 2027 14:26:49 GMT",
+   "vu_le": "2027-01-02T14:30:35.871083+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Ithaca Energy (LSE:ITH) Reshapes North Sea Plans Under New CEO - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOGhXT1JRamk4ckRYWFc3WEc3SGJaOC1FbWNRM1lzOEp2bUw4b0RueXRRTFI1NG00ME1ZN0x6b1dQY3lteWl4UXF1bzVFMjdtQXIyWWlzUWVld2o4eU1haTY3ZWkyamtsTGJDMUFYbFhrUnJzakxPYk84WlcwcWIyRGxIVXRDNDctMktMSnMyX1dSYW9Vc1JRZXV1Z0ZfaXNGUE5rUnBHZ0RHUFNOUms2V3k4SmF5WEhYcG51MzlHZDJfb1JfUW52c2tUSGXSAdIBQVVfeXFMUFNfRThiYTJNa29MaG9naThheWVyRk0yWFlXWnUxcTNWX0FydDRKdFJtUVlIZktEWFBTV0VsRk8xYTVqOG1Ea2h2SWNWeVU2YVFDdEZKUWFocTc3ODNNVkVvSm11a1FCanpIdEg4NWxra3d5S1h4WnVFMGZzelZyU0VKT0hacXFxSlVCQmIzXzlwYkpXWmh0UTVFQlRDakZaN0xHaFo1LV84NmJ5NWdUaWJXLXlxalJCbzMyeU9vYThzWHVpbFZyV09abDFHcWNVajRB?oc=5",
+   "date": "Sat, 02 Jan 2027 14:11:34 GMT",
+   "vu_le": "2027-01-02T14:30:35.871083+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Defensive Dividend Stocks For Income When Geopolitical Risk Rises - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNmVWZFFBOXBOTTh0ekRoRHVsOEEzTF9wRUVoNFFGV0dYUGV0NTMyb29Wb0tnNThxbGZjSF93OVZDTU5FUUxiT0FSNWMyYjI3NFNJWnBBRjBHeUtUYUxwZnJlVmZ4OXJtRVoxejFiejh2WGVyelFQTWtwREs2YjViLXFxendVMzUwMTR0OVNQUFhKMndhSlVDdUt5N0xSekh5?oc=5",
+   "date": "Sat, 02 Jan 2027 13:06:19 GMT",
+   "vu_le": "2027-01-02T14:30:35.871083+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEhLRHNhUzRjdzlBODRoUkkwQjVRWnJiRy1DMUVaeFVkX0dpVGJiWmdGTW5nNGxmWVd5S29PRGpIRUVKbVlYV2FSOV9WRkxQUkZyak9MMGQ2cXpZUVM2c3cxdXpnd252dTFxUW1fVDg1S1VRQXZfOHdsT3dFNDVTM0tRVjQ0M2xMcnhfNmZDaU1uOW91RUF6ejdybjA?oc=5",
+   "date": "Sat, 02 Jan 2027 10:46:13 GMT",
+   "vu_le": "2027-01-02T14:30:35.871083+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Jan 2, 2027 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0ctaGRNQVRKa0NUbk9GbkVpUURnMmhtVWtfNE84MThzSGV6STFIOVJYQzQxblV1RGUzN2VGWl8wR2k0NkEtVzIwaG9uWjNJT0xVbWh4ZWVmOEFmUW0tUjlVUzRacEFzTldJMEZ0QkNYRGV1NGwwZnZSc0p3dVFkU1poSnF0OFpGTjJKcW0zNmRaUUVTNldiWlB3VW5ySFdiY2JSZ3haUGxWenRX?oc=5",
+   "date": "Sat, 02 Jan 2027 12:06:29 GMT",
+   "vu_le": "2027-01-02T14:30:35.871083+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "News by CNBC TV18 on TradingView, 2027-01-02 — cnbctv:4ca3a2fe3094b:0 - TradingView",
@@ -6407,61 +6456,9 @@
    "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQk02eGJqbFBseDFrX1RKaTltRXBzNEFGT2ZLeFp4dDJUTTVwNk10VGdRaXV3WjRTaVB3Z0l2ZUhNcHlyT0dheU52VlR4RU9yT1pMNTdMbXlVTl9mQ3p2WWpWNXN5VFhiMG5sMUZEeXNLQWZYU2xEbzhSOXp2Y2VqMlYwRnhFVTYwVTRoOHlVMkZSOTdoblF0STRJazBEY2ZzMmlBRDFRdThiNUFvaGJHMGxHMnFQQ2lXT0ZZU01fSlNjSlEwVkpJ?oc=5",
    "date": "Fri, 01 Jan 2027 21:07:00 GMT",
    "vu_le": "2027-01-01T23:20:34.413589+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Space Stocks Remain 300% Higher Despite Recent Correction, Chamath Palihapitiya’s Research Shows - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM0FtVzhNbjJKTmtHc3dQcFExWWFrbkFZR3U2aHZZVWZ6MnhXdG4yeWNnTVlxU1gzM3RkYVp1ZFpPNWE0cnpYV195YjVLNnF2WUN3V1BGWmJpZkNQbFBQblU4TkV3V0NYMnhhSVJYVWk0b2pwNUJfbHpOcnRmcDJDSGFIYkpuRk9NVmNXdm9nS1Y0clBLSjhtQTRzbW0wUGNpNVlPcVRvT20tb2JfR0ZjaHhZRGxZajg3anpLS0lwQ3N4VXZ0MjVHSjhPalNXRGtPbEk1VjJXMENXdlZrU3FZaGp3OTlLUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 10:51:50 GMT",
-   "vu_le": "2027-01-01T23:20:34.413589+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "A 67-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Watched a Rough 2026 Send It Down 26%. Here’s What’s Left of His $40,000 Gain - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOMnNET2V3QXUxU2NWSDZwd1dXN2Vxc0lSRG1YdWs3NWxPQ3NhVjJ6RjYzcE80NXZLZU1saTc4NUlnbVd3eTRnbnlqRkc5WWFGYnNwbTA1LVVadzFiaUd1ZkpOTzNhV1daQWp6dVpiT1B6UTlJU0FoQlAySS1LM2QtdlVMRVI1emQ1eEh2SFFJRmRrdnlhUEdrVkF3S0NUT01tcTZHbjZyeFNBdFdQOW9WVGlWb0trTlFKWVVPSmgySmxsdjhxc3VpSDFXMDFWZVBHendpVnhGdGFPT0YtQmNjeWlORzlsbElrYVFIRXZDWGxsWmpEaDB5ZGJRLUhxdm9McURzTW81THh2MUhPcjBNV21EZjJibVoyaUtrQWoxenBHalZXMTRfRS1NVjFDRVlYZlNPMA?oc=5",
-   "date": "Fri, 01 Jan 2027 17:47:07 GMT",
-   "vu_le": "2027-01-01T23:20:34.413589+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Prediction: Here Are the Most Promising Canadian Stocks for 2027 - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWXFXdkhuUlBXN2l2YU1iNW9nWTQtTlZsdDhOUU1JLUFFRUM4THFvS3VONmlOa2tzMzJadnMtNkVvbFFyR0p3Vmd6c2xHZWx6UmFLci1BeXJxSzF3TkE0R19lTTRodVJHVi16dkhNZmZsZENLcHplY0g4T1V2ZDJXMXB5N0pKM0NOUkI1WkF3NEN2US1m?oc=5",
-   "date": "Fri, 01 Jan 2027 01:36:19 GMT",
-   "vu_le": "2027-01-01T23:20:34.413589+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 U.S. Copper Stocks Retail Investors Are Watching After New Tariffs - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMlFWaTdIV1NWbDVyenpmUXR4NG5rb1FGOUgxNW1waE92dEl2S1M5VzRvbThHQV90dnJrQ09TaU4yNEllTHdvY29MXzJ4RlFiNDF0VmxxMDZwaUZuVWltZm1qaWJJZ0Fmd0dMbHcxSVBjZXZkZWdBUlNudG5oSnFhS2oteW9ZVXZub1Nfak5GUzdUaFM1MnFfeXVoaGE1ZUNLY2E5U3B6NlE1aGMtejM5Szd3ZldTbVNMOHhMUlcxaGlJQTM3ZHdMSjhmTWQ5WmhE0gHWAUFVX3lxTE9JSjJoUGxydHZvbXo5MC1MbVZKVG4yeWQyX3dNWmZxd2VjZEZNX0pOUzhNVmEyZ1BaYVpSdW5XV1o5aGk0ci1KVjZhbGJyUzBrSGJLdlg1anZRSE1INnJUbWF0eUNVaDZaeEo2QXJNZ2FnQ1dmNzhvOXJsWW9FSlJaRDI4S1dkN2JsVjlZU0Z4Y1RzYzhfNkN1WmU4eG90U1RySHVCOVBsdVJXNjE5UE9TemJQLUZyS080OVhLcDZIcUQ5UU8yWTA3WkxwTzFDOGhCMG1jLUE?oc=5",
-   "date": "Fri, 01 Jan 2027 05:11:39 GMT",
-   "vu_le": "2027-01-01T23:20:34.413589+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "A $10,000 investment split among RTX, Northrop ... - Pluang",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWN6QVU3Z2VpQVpyUlBhQnhJV1lYQlFIbFkyRFJkcEh5ZkRUeVJiLUpYdGM5c3dFc0hyWmJiRm91ZTdkS2lvY25maVlEYzhITW1rZFhlMUJEWXYtcVhmY3JHU2JHN3FYanJUREdXRmoxRENXSy1FS19uS05WU1VVZVZab2JwMG11ZC1PRQ?oc=5",
-   "date": "Fri, 01 Jan 2027 14:25:34 GMT",
-   "vu_le": "2027-01-01T23:20:34.413589+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Can RTX's $53M Expansion Scale Its Advanced Radar Production? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdXE1cXlGV24xLTJPNUUzU0tEZVBCN3czMmkyZkpscVN3RWJTNzVDT283ellGQW5XVFNxZUJvRDZLWDRJYmhRTDNDblRFZzBnbGZiMHB2VWtSc0syeGZIZ2g1dThyVHg3ZnFMaXUzSk44VUFNTmVpUnk2bjRuSlJpTWR3bHRQZzhDMzJhczlHQnI1LTFpZEZmLVdHd0QxZVRCcFZfMmFLU3IwTFNha0E4eUFUN2ZzV1I4Q3k2UWUwRGdqNUZ1d0lxU24zbE5WTXVTX2p2aGhMenZQYkZTa0E?oc=5",
-   "date": "Fri, 01 Jan 2027 02:03:45 GMT",
-   "vu_le": "2027-01-01T23:20:34.413589+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "5 Stocks That Could Get a Head Start on the 2027 Market Rally - inkl",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRjJyZ1o5X1VxNGRQWWpOMUlGeEtiWUxuaFpWaWE1WFBGWjBVWFNicnBvMnlBd1o5X0NvNjB3RHhxbjVlM1hCWkRaWFllTlRUbHZ2dzhfUGJfVzNqZ1Zka3RwLUxnVHlGMVVvemRsUmoyM0lPdk9ELU1sUWt2WTBMaUdoY294VG85LWRiTmlZeDc?oc=5",
-   "date": "Fri, 01 Jan 2027 13:10:00 GMT",
-   "vu_le": "2027-01-01T23:20:34.413589+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests"
- ],
+ "erreurs": [],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
