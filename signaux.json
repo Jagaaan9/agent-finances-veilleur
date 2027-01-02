@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T07:20:35.558333+00:00",
+ "mis_a_jour": "2027-01-02T07:30:35.802896+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44583.61,
+   "prix": 44548.08,
    "devise": "EUR",
-   "jour_pct": -0.85,
-   "mois_pct": -17.91,
-   "volume": 58.56203274,
+   "jour_pct": -0.93,
+   "mois_pct": -17.98,
+   "volume": 59.54348608,
    "volume_relatif": 0.36,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.28,
+   "sigma": -0.31,
    "rarete_1_jour_sur": 1
   },
   {
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.46,
+    "volume_relatif": 0.45,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese stocks head for worst year since 2022, CNBC reports - Digg",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CMHZMenJYTHBsZmc0NjJNRmpjSWZlcmpBUFViNkFGX29HcjhnMFpjRHdYVE5KQzcwSHRaUHQzaG01SHVnUDN3MVRObExyQ3JueGc?oc=5",
+   "date": "Sat, 02 Jan 2027 05:58:58 GMT",
+   "vu_le": "2027-01-02T07:30:35.802896+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI Chip Bill Becomes Law Without Trump’s Signature - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNemRnY3luYmE2NWJTSm5GWDhYeXlLZzV5d05ud1c4V1dWYVdkdnRKNkw1aUR0eU84UVVfQlZyazA5Z3NLSnZMN0FzcFlHam4tdWZ6U280VUVkOTNUdklaQml1dUxnZWFWQWoxRFdQVmppdmpxNVJETV9BVDJTcnlYM3ZFOGgybl95ZURxVkQwQTAyek9oZkIzM0xMRHh3UQ?oc=5",
+   "date": "Sat, 02 Jan 2027 07:15:25 GMT",
+   "vu_le": "2027-01-02T07:30:35.802896+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "ERock (NYSE:EROC) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UQzZCZE92SWdoRU81WUlrc0pTT2ZjM05kT0VUVEhteDJzT1dsOTJlNkxLU2RnaEVnendRWldTY2N1TXE1M05UMlFsNUM0ZXJITk9GSEplY2NhZllKUDZVMEVaX2hOdDFTQW5wbUFR?oc=5",
+   "date": "Fri, 01 Jan 2027 14:04:15 GMT",
+   "vu_le": "2027-01-02T07:30:35.802896+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Global AI boom fuels South Korea's fastest export growth in 53 years - Yahoo Finance",
@@ -6435,27 +6456,6 @@
    "titre": "Why Americans Missed Out on The European Stock Market Rally in 2026 - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaGxPQ2JyWWEyNGNicGN4ZS01MG9XTFpxMDhFQjVUYTd5RDF6TFN6TG5uMkJQLXVlTHJNdjVFNDlNZmhXTVF4N3UxRUhRZkFEYjRPaGhQc3ZnUW5VYzVtSUF0WGhiZ0NZdlI3TmxZSU14X0x4U2ZpNFM4Z01PN2lyeFMzQ19YNElDWGFLVXNWUzBwQW1yOWNqQkdxZlAycmswTUJVUGNmYw?oc=5",
    "date": "Fri, 01 Jan 2027 16:03:26 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux immobilier janvier 2027 : la hausse se poursuit - Immobilier-danger",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54WVVOYjlGQlNYUXdzRFVPb3lPTmxtVjJORmJvWVd0dEJubEsxSEdXcXU0Vm1Ec0Z5dl9iTW80SjhBbjNhYkJkY3RQTkU1TEFOVHljczVQN2hDejJEU1Q5cldsOEJJMFFUdzdxVG1qdGM5ak41Wnc?oc=5",
-   "date": "Fri, 01 Jan 2027 15:33:41 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Séance d’information de décembre sur l’économie américaine à l’intention des dirigeants : les craintes de récession sont exagérées alors que la croissance ralentit - www.rbc.com",
-   "lien": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQZGVVNDhOM1VPQzhVaTc3RFdqZlZVN0d0VVJLZnZBVXBSUUFOMmFyVm1sb3U4dXhRSmZSX1BPN1R6MWdiNU15M1RYMWllYW4wNE4ybmdHcDNDYXE0aTRGbkxlaUYwLUlqREczNzdCdGFZOXRkaDBlLUlYVk94TlhWbXhoM0ZGM0xad01uaVhyZFNlTlVvNmZ5aFZaaklQelV1RkFLODI2N2xpbDF6RzhoMEJuckVtTHB0b0pqUFpTQVNzaXJjSkw3RWxFRmZqZ1dZUUl4Sk82NEVZemo0OXhheE1SZnYtNUk4Z2M3UlZXWl9OZE5qWC1mZHYxVG0yY0VCY05sNm1hVW9ISVpNWDlLNnBtY09URU5wcTJmWTFqX2VPMlF0TkFMLVZHekpweGQyQkl0VTFTWEY1RXhFWm5iTk1tOC10S0FoSWlDYi1DczZOUEh6ZktEdHlIbGJOQnp2Tm45ekhnR3RjSE9DeHAtLXBCcnlvd1lZU2M2N3c1cTlKZw?oc=5",
-   "date": "Fri, 01 Jan 2027 03:56:31 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "10 outrageous forecasts for 2027 - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbVBXRUtiYS1vU1FXcnNCSW1vVi1vZk5lNDFBMkZCOThuQldjYm8tQS1yVkRmVE4wX2V5eVNVT01SM0Q5VmxHSFJMc3pNd2YwYTlLWDFna0Z3ZzhYNTVTUFhsSzQtNDNxNHFwNTZEVmItNW03TnlOYnlyMGRVQ1FYYjNn?oc=5",
-   "date": "Fri, 01 Jan 2027 15:46:53 GMT",
    "vu_le": "2027-01-01T16:30:35.950734+00:00"
   }
  ],

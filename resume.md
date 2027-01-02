@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44583.61 EUR, jour -0.85 %, soit -0.3 sigmas (1 jour sur 1), mois -17.91 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44548.08 EUR, jour -0.93 %, soit -0.3 sigmas (1 jour sur 1), mois -17.98 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -297,7 +297,7 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 4.17 %, mois 51.52 %, prix 150 GBX, capi 712039902, PER None, volume x0.59 la normale
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404541762.375, PER None, volume x0.46 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour -5.53 %, mois 39.63 %, prix 143.64 USD, capi 1527404541762.375, PER None, volume x0.45 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.14 %, mois 37.54 %, prix 691 GBX, capi 8610603782, PER 54.2, volume x0.16 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.12 %, mois 33.91 %, prix 38.5 GBX, capi 291660545, PER None, volume x0.47 la normale
 - Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 23.01 %, prix 2165 GBX, capi 4811658237, PER None, volume x0.51 la normale
@@ -332,6 +332,9 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Chinese stocks head for worst year since 2022, CNBC reports - Digg
+- [Intelligence artificielle] AI Chip Bill Becomes Law Without Trump’s Signature - FourWeekMBA
+- [Petites valeurs en croissance] ERock (NYSE:EROC) - Stock Analysis - Simply Wall St
 - [Intelligence artificielle] Global AI boom fuels South Korea's fastest export growth in 53 years - Yahoo Finance
 - [Anthropic] Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift - The Defiant
 - [Banques centrales et taux] Wall Street : le pire quadrimestre de l’histoire ? - Le Revenu
@@ -443,6 +446,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Why Did AAPL, COST, JNJ Stocks Hit 52-Week Highs Today? - Stocktwits
 - [Crypto] XRP Price Declines To $0.7282 As Crypto Market Trades In Red - MarketForces Africa
 - [Introductions en bourse] Ola Electric Mobility Share Falls 28% in 2026; Stock Trades Below IPO Price Ahead of January F&O Debut - Kotak Neo
-- [Introductions en bourse] BSE retains global IPO exchange crown as 276 issues raise Rs 2.17 lakh crore in 2026 - The Economic Times
-- [Introductions en bourse] Jio IPO Live Tracker – Subscription & Latest Updates - Multibagg AI
-- [Introductions en bourse] PH stocks lose 5.4% in 2026, but record GCash IPO lifts fundr
+- [Introductions en bourse] BSE retains global IPO ex
