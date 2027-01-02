@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T02:10:36.078143+00:00",
+ "mis_a_jour": "2027-01-02T02:20:35.471831+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44869.47,
+   "prix": 44833.65,
    "devise": "EUR",
-   "jour_pct": -0.21,
-   "mois_pct": -17.39,
-   "volume": 32.79529908,
+   "jour_pct": -0.29,
+   "mois_pct": -17.45,
+   "volume": 33.31082505,
    "volume_relatif": 0.2,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.07,
+   "sigma": -0.1,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710851,
+    "volume": 7710818,
     "volume_relatif": 1.87,
     "capitalisation": 35141497707,
     "per": null,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI Chip Shortage Through 2027: HBM Could Reach $200B - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRElCREdrNXZ4ejVhMW1tbWxTZXBVTkk2OTJUcjc1Mko3eG9IeDhkcjA4UFJNWjhUbnRKR25kMGxaTjRMVHJ3NFY0VDZXeFBpTFY5N0tnTFhqU2VFQ25yU0pIdWZ1bHYyWW9EcF92MmpielItN2syY0hocFRJeTNMemt2Q0pFakZuakxuQ0VQbC1pZw?oc=5",
+   "date": "Sat, 02 Jan 2027 02:12:45 GMT",
+   "vu_le": "2027-01-02T02:20:35.471831+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
@@ -6450,13 +6457,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX2JXMlZ5aUFBaWh5TnBUV0dkWXJ1cU1WSm1FRlFLZE1jdFRrTGRKbGhGdE9ENHptLW00UEgxb19VSVhZWVFxdGIycUd0dG92NlBNRHI1aFJjZ2o3YVVOaFdMc0NMTlB2VGtsZTJOdDJHOWE5VV9aS05zV1gyZC1WYUk1LXI2cHdfM01EaG12bDFHZVlHT2o2M1ktYWhOLUc2OVh6Rm1jaDZaQV9F?oc=5",
    "date": "Fri, 01 Jan 2027 13:06:49 GMT",
    "vu_le": "2027-01-01T13:10:35.369431+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic faces class action in San Francisco over hidden device checks - The Pioneer",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSDlGRTVJVE1GNlNRMWpHbm03VkY1U3NyMUNYMHE0TW5xVmhUNDZ6WGozMmg3TF8zLVQ2MUtGOGh0Y0tRbmZqVXd6Wld1QlNwNHkyM3Y4RkY1U0pyaWU0SFBnSFNGQXNXUzU2eUk4RHFZMXdObUhZWTNPSjV6eEtzLS1JZVhlbXpOTk5RTllFcE4xT0tHVi1oRTdXZVJVSUEtYkx1MXp2QmFGMknSAbgBQVVfeXFMTl9Vb2JlY0lPSnVCSm9yRjd1MmljeTdyXzZqS2w5RkVVdE1wMWtjWm9MZXczaXJyQkhkLWlzcG9uMzU1VURWQTh0aWVDQkNFMVQySTJOeURfR2t1VTdZaW1mRjMxUThCUU9hOWdpbVZXUWJIcmc4cEVxZ0pGT0hWU1d3V2tUU3RyQmxYZzlYWG1zc1BQNTV4Y0xtSllZVGdpd2MyNW9fU0dkQW1ncmJsTWxHTkNFWnBWRg?oc=5",
-   "date": "Fri, 01 Jan 2027 12:30:02 GMT",
-   "vu_le": "2027-01-01T13:00:36.965068+00:00"
   }
  ],
  "erreurs": [],
