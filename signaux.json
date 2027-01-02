@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T13:20:35.361203+00:00",
+ "mis_a_jour": "2027-01-02T13:30:35.504122+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44619.94,
+   "prix": 44690.69,
    "devise": "EUR",
-   "jour_pct": -0.77,
-   "mois_pct": -17.85,
-   "volume": 95.00245891,
+   "jour_pct": -0.61,
+   "mois_pct": -17.72,
+   "volume": 95.38308557,
    "volume_relatif": 0.58,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.27,
+   "sigma": -0.21,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795673.48479998,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -77.23,
+    "mois_pct": -78.5,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -55.91,
+    "mois_pct": -60.95,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404569551.1987,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese welcome 2027 with pride, aspirations - People's Daily Online",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wOU80QmM1LXN5eGROeVZEX0FzREoxdXlGbFVlLWgwQTNwNmlBZy1ndEZfbWljQXljY2dDVnhNR0I2OU1QeGZhLV9Zd1BBZFVVc2dqRXBaYXg2X3FKcnRVakxoYw?oc=5",
+   "date": "Sat, 02 Jan 2027 01:58:00 GMT",
+   "vu_le": "2027-01-02T13:30:35.504122+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Does Xanadu Quantum Technologies (TSX:XNDU) Look Fairly Valued Right Now? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdnBUaDdDeHdqUThoeU93Y05LUWVHUU1aQzd0d19ERHhrU2VWdTZ0VmEzUVhITmljaDBqaGp0d3lSOHdJUVcyNFY5OEdZcTRPM243VGcwNjVaNjlxcTVhY1RsVlJ0LXJlYWNVLWFjV1lqamZWLTRqam5RRnNSQnZJMUp3UGw0VUVjV0tuckpPUmk4WHRGTnFwRDZUQ1hTYnpObDVqc0FWblpHaXZ0THdWcWpsSFI4WnF6WFVIRng2YnRUVXk5bTA5YjYwNlRXZDk2TVNTenBTeU12aVA0U1JXcGdCVdIB6AFBVV95cUxPUjFQOEkwZk5yUnBOTEZzUHdqNnJkLXhZQ0F4M2lEQ0JRVGlDZS0ydzl2dW5CMnAtdm11UmQ4bk5sTWhGdHh6WjVkM0stcGlpMTBESVpESzBBME9tSG5MMUt6bG5fejRyQ2RBZ29ia05idjlORk5vZ3BzSGg1TUJKX3M1TzhBM1pPZ1J5c0FGRDN2SllwbFFiYnVzeE1sQmdaYWZPWjlwdDVfNnhrVERTaUh3eHdDUndJaWRMbkMxdHFZdmt6X2RqVEFsbEdSOTY2ODNmV3I1QkFZQ19tNHdac1hLNnNIQXRR?oc=5",
+   "date": "Sat, 02 Jan 2027 13:08:07 GMT",
+   "vu_le": "2027-01-02T13:30:35.504122+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "OSB Group (LSE:OSB) Stock May Trade At A Discount To Earnings - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYTJuR09TN1RpaktYdVlSa1VwV3RUTHpMdEVITXV0Vkc1eWNIeGF3RTU5RnBHVDMyYzh5cHV0MWUyNTBXRi1ZMEJYSFZjejFrcEpRSDRYMTNhcUVJQkkzeVJMS3ZxM1RYVENSTERnYVdLTE8xOHc0TEI0WWhfckNsbEVhdXctYXowc3RzWTdrNVctb1ZYQ0FmT2ZKelVNb0ZzektOWE11QkxjSVpMOWdENnhBNkszc3hGMGpEdkhQaWZESXdwNmI2QnpLOGw1dzlwY0h3X1d3WlROa1XSAeABQVVfeXFMT2NUb2ZsNHZIRDFzUW5sSDJ3Ui02SmM1WXgyelFvbFBibnJtSUVxYUEtR28tZEZpeG13YllZRkZpTFpsV0s0SXk1eHhaSTZhaE9GU3B1QzZvZ09WTkFKbkQ1Y3ZmSlFRcTF6RUw0bENEYzVmSEFaWHRGd1ZGaWdTLU54YnJWUEhjVWNIZVlyUl9BcE1BTGxobWNJaUtTUWswMXpEaFBUR2xuZklmMEp2UTZSd3NqeDJ1OTFCQ24wYUIxVzJhcEh3VlMwc3hmZDZKSzZibUUtZFY2RGxBNFhUQUU?oc=5",
+   "date": "Sat, 02 Jan 2027 13:07:09 GMT",
+   "vu_le": "2027-01-02T13:30:35.504122+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Defense Stocks for Rising Oil Prices and Geopolitical Risk - London School of Business and Research (LSBR)",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbm8xWVRmbEpBYmZwNmxraTZNYlVVM2xMR1hZb1hGN0lublNnYUNkc0FUZVA1cmQwRmRvclgzMkY0YUNBM0VyZ2NQSFVlWExJUmZXeFE2UFVMeXhXTkhKOHp1WXI2NlUtanlrQ1E3VUdqYkNGZ2VKMjc4dEViWmhzc1MxOHowdVY4WkxUUjhR?oc=5",
+   "date": "Sat, 02 Jan 2027 10:06:00 GMT",
+   "vu_le": "2027-01-02T13:30:35.504122+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Oil climbs on crypto exchange as Iran mulls tanker attacks after fresh U.S.-Israeli strikes - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SYmx2YTZnenp6ampBanVOT01UOWpVcUxhanFNblJVYXZvVFFPX3hRV1BDMG5Dd1UwT3ZRaXRyQW50SHZDdEd2a3ZTQXlFd1k0ZFhhMHNRbFFBZy1CQjhFUENNeGE3RGVYM1A5cEh5U0U3bjVxQlM1Rmc4TWlyQQ?oc=5",
+   "date": "Sat, 02 Jan 2027 13:18:00 GMT",
+   "vu_le": "2027-01-02T13:30:35.504122+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin BTC (BTC-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OTUoxc0R0OEZfLUJzRTRneHdSdV9aVWFWbks0bUtpS2g2YTA2eE5NckxEU0JSOUk5U2NYQXYwX3FFQnRSdkZ0aXJhWk52ci15Y1d1Z0lB?oc=5",
+   "date": "Fri, 01 Jan 2027 19:37:21 GMT",
+   "vu_le": "2027-01-02T13:30:35.504122+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Arthur Hayes Dumps Entire Crypto Portfolio, Says, No Clue What Comes Next - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYy1tZVZDMVpNUjFUa21oQy1vQms3T2RPQXZ0LWJRUEQySmJWdWpJNFJDQ1dYSWtLOUtOTHI4X0l0TlV0REZwUnlyVzNjZF9MZWRaTVhnV3UybUNhQWFrU29UOWNSWTQ2aEN1MUFUYVRpcC1aNU9OYkNDSVBTY25zRHVFbW5jcVNWWDdpdFJTRG1qWW1EYUlESDNpcGZNTnE5cjc2dDduQ1h4dWJqSnBPOENqaWVieFdMTXM0TGstRzVJVGNiclBPa0YxWQ?oc=5",
+   "date": "Sat, 02 Jan 2027 11:15:05 GMT",
+   "vu_le": "2027-01-02T13:30:35.504122+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Sent Your Claude Chat Titles to a Third Party! - Medium",
@@ -6406,55 +6455,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWUZodE0zU0xmeUNxMWxXUzhGcVF0TGhWeEl1ZDJzbmNrM1ppbHJrQmR5cWlhS05tN3dxMktjRmw0RWRscEFaSkdRYkZ3U0xDMF82R29hcEt3WFFCWE0tOWoxenlMWTdyRkZPNWlnRjI4YVRxOGZxWHVCSnVsdTFGaXZIV3hTQm5KY0hJRVFyYWpNYUtJTTJjYXFCMmRZYkFEVk1IRlJWT1JTOVczZHkya2hn?oc=5",
    "date": "Fri, 01 Jan 2027 21:00:00 GMT",
    "vu_le": "2027-01-01T21:50:36.825672+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "SPCX Rises After Hours On AI-Driven Revenue Surge And First Profit Since IPO - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRzRYb2JISWNiWmE3UjhVVWRSanBvMGU5aTNJanRsNGhIYU9TLWdBVXJMdWVTTHZ2SjJNaFdxUF9YdjUydmdEZk9yVkRiOGt1c0thRENWV2FFWTNucXoxX1Y2WGZfT2VSOGdaY0pBWjF5UVN5ek14aU9GS1dGZDdicWJmemhlSXBxOC01UnFTNHhJS2E1bk5aMHlTM0xCM3JaZTJDY2sxU21iY0RZNXplZXJJSHZOakdLenZ6Q1lZUVU1STZWVnJ2S0ZuRTU5b2JMdGdjUUM3SQ?oc=5",
-   "date": "Fri, 01 Jan 2027 15:36:09 GMT",
-   "vu_le": "2027-01-01T21:50:36.825672+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Wilson Sonsini Goodrich & Rosati - yespress.io",
-   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ibEhVUF9CNmxnbGJNamdYVEJ4R3JoUWxXVWRPR0IyLTNzMTlvd1RVVUl4RVctSVRsY1M0NUxLVWtZUzN5MmlOaTZHOUM0ekV5elNXRkdVWmpZWGhmaExpTE9Sek4?oc=5",
-   "date": "Fri, 01 Jan 2027 04:09:31 GMT",
-   "vu_le": "2027-01-01T21:50:36.825672+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk - Energy Connects",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ29fZC15ZF93TmdGN0E4S3NyWUJoeFhSYVRFdkZzd1ViNDFkZHJWYVhHOWI4TG1wM0YyYW1TblJDb29JakpXOVlqaXBFQWRvUUVIWXZ3YjMwMU1Sa09Ob0o1ZUFqNTJfODh3c0ZHT05CV3EtNF9Ic25ZOTRzci1xNGQwZ1pwRnR6UmNMZWJyMW5zd09QYjktQlBUWHZKemUyWDlxY3NVZHRRLXVoc2NMQUNzcHpVeUh6Qmc?oc=5",
-   "date": "Fri, 01 Jan 2027 05:51:08 GMT",
-   "vu_le": "2027-01-01T21:50:36.825672+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Moog Inc. (MOG-B) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ia1dVUjFtV3liRURadC1wVDhlalJmTk54cmh4WEc4MEpmZkYzN185MXNFeFJLSEZna2NQZ2M2czEyQ3Rvenp3bVBhVUMxa1pnQUZJ?oc=5",
-   "date": "Fri, 01 Jan 2027 03:38:58 GMT",
-   "vu_le": "2027-01-01T21:50:36.825672+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNT0JHZ211WUxQMWZPOEo0UTlraFg3Y0ZPalVnTl9SOFlMRU5iaHB5MHE4MFhHVmoxbDlPTVRsR2w2UHpKVzlvZXlWblhJZGo4UnBvQ2xOZXh4R1F1NHpRVXQ2amZEQzRiRF9HaHkzV29DeHFGeWlsZmFaTFdLY0ZFMDh0emdfV3c0dEVDZGxYZXRTQ0taelRFcDdYNDZMUlpwQVR5UFFDdDhxR0h4Zjc5YzFNd1h0dl9tSm4yN05fdl8tNzJxY01IZjR6MUtJSnlxMHNvdG1Fa0pEdGdabmhIR2xiZkZqTzhGY19wZXpVOHNaNzEyNmdZMA?oc=5",
-   "date": "Fri, 01 Jan 2027 21:45:09 GMT",
-   "vu_le": "2027-01-01T21:50:36.825672+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC40 : Fait du surplace - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNVN6Zk5HQzl0dF92NUd4RDU2S0NKN3Mycnd1ekY1V0lrRU9KRXRHN1BmNTZoc3VIOXlTazRxVngwTTBBZFEtQy10WlByWklWOUM3OTN0cWk0WWVuZVdRMGhsaEI1QjhxeXczeXBfSkN6c0IzMHE2b0l3QTNteTR3b3hXOGt5TEd5bWZUd1JLV2ZTb1MwdVNvY2tSaGdTOVVCMS1DcVk3Y2hVUjM2RlBOYldNR0lKcTlLSDVtSzAtbGNTcnJ0LUg0?oc=5",
-   "date": "Fri, 01 Jan 2027 20:34:19 GMT",
-   "vu_le": "2027-01-01T21:40:51.588464+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Cohen Tauber Spievack & Wagner P.C. - Manhattan business law firm - yespress.io",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqVE1ZRHBpb0lvRU9JcFl3VmltZmNJS2QtaGl2LTBZcUNjcm5FMFNHMnJKWVJhZXBzV2RMOXZNWlRaeEJDLXl5WnVJUTdvVENQVGJsckp3dVFHZjFqa2ZfZDBaUTBNUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 20:07:52 GMT",
-   "vu_le": "2027-01-01T21:40:51.588464+00:00"
   }
  ],
  "erreurs": [],
