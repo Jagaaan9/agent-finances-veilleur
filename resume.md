@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3577.313 USD, jour 1.47 %, soit +1.0 sigmas (1 jour sur 4), mois -1.38 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.1 USD, jour 5.32 %, soit +2.1 sigmas (1 jour sur 23), mois -0.67 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.05449 USD, jour -0.5 %, soit -1.4 sigmas (1 jour sur 6), mois -2.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44436.23 EUR, jour -1.18 %, soit -0.4 sigmas (1 jour sur 2), mois -18.18 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44459.95 EUR, jour -1.12 %, soit -0.4 sigmas (1 jour sur 1), mois -18.14 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.2 , jour 2.44 %, soit +2.5 sigmas (1 jour sur 60), mois 4.75 %
 
 À LIRE EN PREMIER (titres forts sur tes positions, depuis 48 h ; ils n'ont pas fait sonner le téléphone) :
@@ -332,6 +332,11 @@ MÉTHODE : cite ces mesures telles quelles et n'invente jamais une probabilité 
 - Bollore SE (EURONEXT:BOL, secteur Distribution Services) jour 0.25 %, mois 8.79 %, prix 4.036 EUR, capi 11278443715, PER 47.4, volume x0.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Stocks rise on US-China trade truce in thin pre-Christmas trade - AFP.com
+- [Chine et Asie] AI-generated New Year's special sparks debate in China - China Labour Bulletin
+- [Intelligence artificielle] AI: Congress’s Chip Bill, the Jobs Toll, Encryption’s Clock & More. AI-RTZ #1319 - AI: Reset to Zero
+- [Pays émergents] NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News
+- [Défense, énergie, matières premières] New Pentagon Rules Could Give These 3 Rare Earth Stocks a Boost - NewsBreak: Local News & Alerts
 - [Anthropic] US markets: Anthropic’s 74% rally comes with 3 warning signs for OpenAI’s 2027 IPO | What investors should watch - Livemint
 - [Bourse de Paris et Europe] SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris - Boursorama
 - [Intelligence artificielle] US restricts China's access to AI chips following Nvidia scandal - The Edge Malaysia
@@ -440,9 +445,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] La Bourse de Paris en baisse sur sa dernière séance de l'année - Bourse Direct
 - [Crypto] Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch
 - [Crypto] Prediction: What Would 500 XRP Be Worth in 5 Years? - 24/7 Wall St.
-- [Anthropic] Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance Singapore
-- [Bourse de Paris et Europe] Marché : Il y en a trois fois plus qu'à la Bourse de Paris... Quel est le calendrier des jours fériés à Wall Street en 2027? - BFM Bourse
-- [Bourse de Paris et Europe] ORANGE Cours Action ORA, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama
-- [Banques centrales et taux] Cours de l'or aujourd'hui, 2 janvier : en baisse de plus de 2 000 $ par rapport à son sommet, reprise attendue. - Vietnam.vn
-- [Introductions en bourse] Swiggy s
+- [Anthropic] Anthropic, PBC (ANT) stock price, news, quote and histor

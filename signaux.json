@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T06:00:35.417927+00:00",
+ "mis_a_jour": "2027-01-02T06:10:35.754984+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44436.23,
+   "prix": 44459.95,
    "devise": "EUR",
-   "jour_pct": -1.18,
-   "mois_pct": -18.18,
-   "volume": 52.64883922,
+   "jour_pct": -1.12,
+   "mois_pct": -18.14,
+   "volume": 53.14624222,
    "volume_relatif": 0.32,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.39,
-   "rarete_1_jour_sur": 2
+   "sigma": -0.37,
+   "rarete_1_jour_sur": 1
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -3657,6 +3657,41 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Stocks rise on US-China trade truce in thin pre-Christmas trade - AFP.com",
+   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1odmJ0bnFyQVNDOXJtUkZ6NnBsNW5kT0dyU0JfaVNlS1YtQjJEaWVGLWdKSmQ3dlRVRkxVMmowZXBYLUdBTWNXcEFhRQ?oc=5",
+   "date": "Sat, 02 Jan 2027 05:03:43 GMT",
+   "vu_le": "2027-01-02T06:10:35.754984+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "AI-generated New Year's special sparks debate in China - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObTNJZlFfZEZZbmh0TTBXMDRGNzAzclN4ODhCOFBhYUNEZkhJQnZISVJYWnVrYV8teVdsNkNqZXZ0QTJkbkJtb21uZkxSRWY2U3Y1N25aM2lGaERxTVdVWkNmaDBBbG5XQ0FhZ2YzellSRWpmYlV0SWdmV0pwbFVlZ0ctZ0JBLU96T2tQUHV0U05WVFU?oc=5",
+   "date": "Sat, 02 Jan 2027 04:32:45 GMT",
+   "vu_le": "2027-01-02T06:10:35.754984+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI: Congress’s Chip Bill, the Jobs Toll, Encryption’s Clock & More. AI-RTZ #1319 - AI: Reset to Zero",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBreWhlTllnN3JVUVhpTkZwT1JQbVRoN0lWNzVDNFNYZVY0VHJJcGM5QWVtVmhBTzJEQVUwcS1FRENFblhMQkh5WGQ0WVVnbHdTMTRQclhHMUFUT3JSZWY5b3BkOWNXVUhHeVdBQjNYeTg5ZjdDM0ktRjZzVVp1Zw?oc=5",
+   "date": "Sat, 02 Jan 2027 06:02:53 GMT",
+   "vu_le": "2027-01-02T06:10:35.754984+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXhmQjI2bVZ5eWhqUDZfemd6c0NXRWdSQ1VVT001NllsRWlkU3p1SG1IVjdaVUlqbEN1YWNHNEh3ZnItLWFHVlFKbVE0MFRhaXVoUThtREZiOFd3dEo3Z0VkVElaZDVnZ1BMOEZ2dnJKMGgwWENKQVAzX0phYllXVWJUUlF1Z29tWVhFLXVxSXY5Y3JzeERreG5Zdk1SbXZZa2R6UGxmV2drQ1FiR2FDaUJtT2Q?oc=5",
+   "date": "Sat, 02 Jan 2027 04:47:34 GMT",
+   "vu_le": "2027-01-02T06:10:35.754984+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "New Pentagon Rules Could Give These 3 Rare Earth Stocks a Boost - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORVFMZ1FZUHVSSnF4RWhvNTJGZ1AyR0dFa2hlRHVMNENQbV9jR01UM20ybXpVZnctSDNHbm9HaTUxaHlUY2VqOS0yTmcwLU15N1FqUjBQakt5MV9ZTEdzbFFaZ09Mc252b0phZFRKQld2SnFEemNCaEVDRjdjZ0ZCZzJFVTVjeVZlVXBDZVQwbmlFbG4zdUtuQ2ZDYl84UjZFZE50UjU4R0RidFIzUFJWRkxTNWNrc0xPU2NSel9TYjNsUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 17:30:34 GMT",
+   "vu_le": "2027-01-02T06:10:35.754984+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "US markets: Anthropic’s 74% rally comes with 3 warning signs for OpenAI’s 2027 IPO | What investors should watch - Livemint",
    "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPazZxTHo2ZFNxekV2cWJkUlE0bjZuanhlY0FnU29SZUFDMm9ybnlMczhyLVR1QVJKZ291R19vUXpYQXE1V1FiX3dVdjBqNi04TUVNQUhnazNaenV4WWFQZk5EbkdSUGNwSTZjYm1NQ1JfUjN1empLTzcyMEwxXzVzUHYyaFlRcUp6Q21faHZkRlFhVzdvWFA0X3JGZFVFS1NYQUl6alg1VHljcmtxeVc0MXlOQjg4ckVIZVJtY2I3NnhqMF8zUGcxeHJwWV8zNU13RU9kNWNpWUY5U29HTkZTM19aT0xiZjF0NkZNTWJaZXhHdmFK0gH6AUFVX3lxTE5qY05yTFFTeExhd2ZGVXJzVWZnSldBQkJyMU9FaV8xclAyMmZRSC1NLUlCZ0Znc0VzWk9jQUlYRVZFU1JyVS1ka0tUZXBBamNsald2VUlhNGpUYUpodzVxa2JZeHlUSmc5ZFkzaFhEblV5dTVIN3hpMzRxMXpYSzNjeHI0X1BSaDEwa0czc0lyb0tfbkIwR09FdzVLcFFGcEltYkF1UTY4c3NlU2JPVTMwUWUxTWxOMUhZU0tOMU9rbkhpbEl1TkpaUXRkT2FHMEJSM2VxWEJrMGlFWjBkUURrMXZNME1PR3hxc1lVbWNWcUN5bmt1WUJDVUE?oc=5",
@@ -6421,41 +6456,6 @@
    "titre": "L'Europe clôt dans le rouge, le pétrole pèse sur la dernière séance de 2026 - ECONOMIE - L’info du jour - Journal Chrétien",
    "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lV0R4b3h4ZjdxLU9JcS04Y3dZYm04a0hNeXBWcGwwMV9NektVTFFTV20tVk5sWG1LYkpUekxUNklHMDJGQ1M0Q0lGak1WdTBHZEM5dlBQOXlNZWlkdG9PNEVYeWR6ZUdvTzd4NlBmYXB5cmdpZmh3MmxaR0c?oc=5",
    "date": "Fri, 01 Jan 2027 00:18:08 GMT",
-   "vu_le": "2027-01-01T15:50:35.665093+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUEp5WmFMRWhzWGhMaUd3OUhZRjNybmhycU5yMHY2QzNaZ1VhV1dvYzU5QW5mU1UtSmpsLUFJRHlCMEp2dUg4YkpNQjlkYjRlRXRFeHN6RkgwUFdBczVjTHZ5VHpvM0g3dUVhTnFfOUhQa29JSW1EZE9kR2NHcHhSbkVfNjBPZGFyNGN1bV8tZHc1WHlPWENaaUw3U29wWkUtT1hvVndscUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 15:20:00 GMT",
-   "vu_le": "2027-01-01T15:50:35.665093+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why can't China make its own Nvidia? The four big challenges holding back its AI chip ambitions - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZ1BIX0RWTVBMT25FWmpOQXFpSHlLVGJxSW5CYjBVNmNFYkJNSDhHZW9IWlIxYng2OXlfT3BKRzNEYVhJSGRraUU5U2U4MmRtMU92VkV2eTJLV3M3emVkanY4WjBab3VzU01CZWtfd1pzUmR4Tm5nVnJkZkJTNExMeEJNMk5ZR0wtbGJ5d0JvdE5CZWpKb2VaaERxUWZER19Yd0l6c1BlOGRZbmN0NzNYVE9LT0xSSldoOXN5aGpXR0ppSnNNNG4wSTVUb3BVQUxneHNJR3A3Sjg4U3BTN0o0V0ZRa9IB6AFBVV95cUxQbmtCVmFwbWo5QU1jVTZEeGdaWTlWX2lYZ0szdzFyQU92Q3lnYTR1RXVIT3dmMmQ1dzRYTXoxbk15SjA1a0N5dVpkWk9hcGlTTHdHTzBmNTlVZVBWUzFtUnNNZGNOejVwZWloUFNWLVE4aXgtbFI4Z3JCLTVvTC1LRWhhSjdBclFLU3hwenJ3c1FQSWY5LWpXV1FFMENiZkhqOTlNd0ZkajQyUi1sd3VhdTZ1ZkZjbUxJRlRNNWFIeHhBYk90S2ktMDNoYnRuVEsyWlZvaDY1c0lpdW9hZnlyTEF4a1J1MzVI?oc=5",
-   "date": "Fri, 01 Jan 2027 15:44:48 GMT",
-   "vu_le": "2027-01-01T15:50:35.665093+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "AI-Related RWI Claims - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2laWFdZT0VxNjVITFRqenYwX1RySnR4dEluTk5QLXdsQVJRXzMzOFdVWS1feDFQc2JKeTN0RXV1TWpNZ3pXdXBiZmZwQzE3aU1sVG9WMWR2VVdTMEtYZWM4ekxqal9raXljaTJ4TnhPdU55aWRPd2o3bG5TaDg2VGg1SldLWHptLXVDdWZJRU9PSjVRLUM5U3RkWXR0UQ?oc=5",
-   "date": "Fri, 01 Jan 2027 11:56:59 GMT",
-   "vu_le": "2027-01-01T15:50:35.665093+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid - European Spaceflight",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSnJQT0Q3MEhSNTNnTTVtakRxdzRNU24zdldGanZ1X1JPX0MtZ3hTZnFuMFpsWGVBZGY2d0ZINDBTLTFjUk9FTW8wMy1qT0hOeFVubDV6d2lfSGs5Zm4yb3d0c0JKd3Y4SnhjOExWM0h1ZFl2R2F3NDlGWndTaGpMaFVmdm1ObGU5QTNXVUxlblZtcnFNNnpDQ0JwX2V4SjJxVlU3cUFxcw?oc=5",
-   "date": "Fri, 01 Jan 2027 06:00:51 GMT",
-   "vu_le": "2027-01-01T15:50:35.665093+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "LIND Shareholder Alert: Lindblad Expeditions $41.00 per - GlobeNewswire",
-   "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQM2puX3RJNFV6SXNWcHNFQ3RCR3lDcG44UUF6eExzcWsydTdIQ0g1eUNsbkFpRVpveU5TNFVXekFUZExaVWNscDJBaG9wRkZDUVl5RmVzWWZINXQydHRPbk1sR2RMbHRBZXZ1QXlTMXRTZ3ZKZjc3bnd1OXdFd3R2YjZKVFBaNjJDWlVQNEhWclQzTzk0T0ppSmxZWFdoaHVUdHdNSFdOdFpBM1VLWHRRUldPVThicnJ5bk1WZXd6bHRRNW9GbjctZDV3LWxONzBsOXFzMldlbnM0Sk1yTGk4Q2VKRVpQNk9rakhpbzc4MUY2YlljVmZTM0tmckdITDdyVEwySnNmR0I5aHAxNi1raXJGMl9VX2JxSjZGbjVfMElxS3RNMmVwUk5yUlZPSWs?oc=5",
-   "date": "Fri, 01 Jan 2027 11:18:00 GMT",
    "vu_le": "2027-01-01T15:50:35.665093+00:00"
   }
  ],
