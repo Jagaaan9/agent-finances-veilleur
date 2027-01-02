@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T07:10:35.496106+00:00",
+ "mis_a_jour": "2027-01-02T07:20:35.558333+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44526.94,
+   "prix": 44583.61,
    "devise": "EUR",
-   "jour_pct": -0.98,
-   "mois_pct": -18.02,
-   "volume": 57.26673154,
-   "volume_relatif": 0.35,
+   "jour_pct": -0.85,
+   "mois_pct": -17.91,
+   "volume": 58.56203274,
+   "volume_relatif": 0.36,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.32,
+   "sigma": -0.28,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795674.8662,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341622.41604996,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -3136,7 +3136,7 @@
     "devise": "USD",
     "jour_pct": 2.03,
     "mois_pct": 70.06,
-    "volume": 7710818,
+    "volume": 7710851,
     "volume_relatif": 1.87,
     "capitalisation": 35141498535,
     "per": null,
@@ -3656,6 +3656,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Global AI boom fuels South Korea's fastest export growth in 53 years - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObUxWN1pBUjJ5T2NLa2RDdEdOWm5QTnphcm41R0ZhbG85cXBMZzVaa3NfVll3VTB5b1VHbzBvWlgyd0NqOU1DWlJzeU8zNjZuVUpzYU1XRVNqdllUaHNFcE1welkwM2hhM0kzRksyN0RzZk5nLTVDMURGOXdVZ2V6WDBrWW4tTTRCeWlGQWZ1UTNMTmo1?oc=5",
+   "date": "Fri, 01 Jan 2027 10:53:41 GMT",
+   "vu_le": "2027-01-02T07:20:35.558333+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift - The Defiant",
@@ -6449,13 +6456,6 @@
    "titre": "10 outrageous forecasts for 2027 - CoinDesk",
    "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbVBXRUtiYS1vU1FXcnNCSW1vVi1vZk5lNDFBMkZCOThuQldjYm8tQS1yVkRmVE4wX2V5eVNVT01SM0Q5VmxHSFJMc3pNd2YwYTlLWDFna0Z3ZzhYNTVTUFhsSzQtNDNxNHFwNTZEVmItNW03TnlOYnlyMGRVQ1FYYjNn?oc=5",
    "date": "Fri, 01 Jan 2027 15:46:53 GMT",
-   "vu_le": "2027-01-01T16:30:35.950734+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers - WHEC.com",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPem9JM0JoZ3BhLU53TmdVU0haUTQyZEdTbkZJRUhobkRWb3lBVFIySGI4YUQxbWwtd1V4ejFCa3d5RjA0TF9wNS1zd25tYzBseGZuMjBOLVBQbDdWQ0h6N29Ycl90aWliSERRM2t1REExMnJDOEl6ZktZbkkwcE56UFNaWF9ZY3FMWnNHaWVuM08zaTIzY242Tlo2RFd1LU5ZOHlJbXk4ZEdtdzFlZFM2UGVlWElLZG9zWlJZVllDcGR5RzBNdzNUdkhoMEhYdw?oc=5",
-   "date": "Fri, 01 Jan 2027 12:12:49 GMT",
    "vu_le": "2027-01-01T16:30:35.950734+00:00"
   }
  ],
