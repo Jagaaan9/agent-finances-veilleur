@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T05:00:35.057883+00:00",
+ "mis_a_jour": "2027-01-02T05:10:35.023557+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44550.44,
+   "prix": 44590.63,
    "devise": "EUR",
-   "jour_pct": -0.92,
-   "mois_pct": -17.95,
-   "volume": 45.84603575,
-   "volume_relatif": 0.28,
+   "jour_pct": -0.83,
+   "mois_pct": -17.9,
+   "volume": 48.21733978,
+   "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.3,
+   "sigma": -0.27,
    "rarete_1_jour_sur": 1
   },
   {
@@ -531,6 +531,20 @@
   ],
   "États-Unis : volumes anormaux": [
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "OTC:MCBRF",
     "nom": "McBride plc",
     "prix": 1.765,
@@ -655,20 +669,6 @@
     "per": 8.5,
     "bourse": "OTC",
     "secteur": "Process Industries"
-   },
-   {
-    "symbole": "OTC:NMAKF",
-    "nom": "Nemak SAB de CV",
-    "prix": 0.1578,
-    "devise": "USD",
-    "jour_pct": 1.81,
-    "mois_pct": -6.07,
-    "volume": 200000,
-    "volume_relatif": 28.89,
-    "capitalisation": 458341606.2018,
-    "per": null,
-    "bourse": "OTC",
-    "secteur": "Producer Manufacturing"
    }
   ],
   "France : plus fortes hausses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Admits Claude User Data Was ‘Unintentionally’ Leaked; ANT Stock Falls - TipRanks",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc0xlUVpta0xQSjJRZFNTdl9LQWRkRUdqTlU0LWJ3RXBDZEhqNVRFSlJpcTdkU0cydV9ENkJKY0tMUlFDU2NzSUt4V2JGbU9ic3dLWFc2dC0tYTdJeHVyVlNzMjRzaG02SWgxeUVqTGNjWVB0em1qNU4xUG8tLXpiTW9JZjg3U2tFXzlGdHlFNVZJcFNqX2VvM3pnZnI2VW5JRllieXVUa1lNUQ?oc=5",
+   "date": "Fri, 01 Jan 2027 09:00:55 GMT",
+   "vu_le": "2027-01-02T05:10:35.023557+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "China Mobile launches tender for 11,000 AI chips; Alibaba T-Head wins major order - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VajluS09NV29RYmI1Vl9XdXZESnVWQkt3VVRfa09nakFjaUE5OGNMd2ZobnRDN3dBaFlmRjZDMkRzTkM2VkF4YkZQWDR0NldrcVVtaXBfU1pMbzA3OTdDdEllNHctUGJFLUUtcUtIaVFRNFc0V2c?oc=5",
+   "date": "Sat, 02 Jan 2027 02:35:00 GMT",
+   "vu_le": "2027-01-02T05:10:35.023557+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "RAFI Dynamic Multi-Factor Emerging Markets South Africa NTR Index (DE000SL0EYE8.SG) - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44TGxFOWJOdnhSc1hXSWtiZzBrV1RhZkNlLXRHcW1WbTkwd3VtTGJsV09nU2xPYmNzdjlDbGNlU256QnF2QW5GakUtVWs2MHZpd0FkQVRSalV3cXpGUmpEUWRySUU0cEw5cGM4NkNB?oc=5",
+   "date": "Fri, 01 Jan 2027 11:15:09 GMT",
+   "vu_le": "2027-01-02T05:10:35.023557+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Jan 2, 2027 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTm41U2FyZFZaWGFob01VVEdUX2NUUDV4dmM3V05sNTBWNTBpTy11LURROHJ5eENIUUd6OXZZZ2tyeTlSR1h1SkZEbV9LM00zN0o1aEVNalR0cy1TdzdzbHpGU1Jqa1ByNTA1TVhwWlBkRjV2QVpVLWxpM2F5aHpaQ2FXWFQxYXIxbEdUdllUc09NangzZVgyY2R0NHUyTU1lalRzUjBFaFVNcUlq?oc=5",
+   "date": "Sat, 02 Jan 2027 05:03:09 GMT",
+   "vu_le": "2027-01-02T05:10:35.023557+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Jan 2, 2027 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY3R6ajNnLTNtbThWNTdESTJJanhkOTJUOU9DVzY2Q1pMZVFTSnFFTmVDMk1DMHdlOEQwT2Z3UDJ0R1NBdTdMRzUtYXNRYnA1ckJ0YUQtaVNFQ1c0NU5ucFdZdDB0eU1XY0xiMzdTcHlBQ01uN1VzWDhrckFrZUVUUUgzY3FaczRtZHZEYUFQYkpWLUdkVURMYVpGdHVnaWxEOUdGR1o0dTBxclhD?oc=5",
+   "date": "Sat, 02 Jan 2027 05:03:09 GMT",
+   "vu_le": "2027-01-02T05:10:35.023557+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Hyperliquid Strategies Surges 130% to Lead Crypto Stocks in 2026: Will It Rise Again in 2027? - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRTF6QUdPTlBfUHhtTmNBQzg5ZXA5REJkVWU0WFM5RW9zaHZ1VFNZSlFpQVd3YlJTQ3l6ZGo5VzF6QlMyZ0ZTUDdnQThxTDBZWDA0RXlvdWZtMFhQdTlGV054NEttWEZvUnh6OEFoU3Exc1J5NWJqV3JHUWJLeHV2VUV5Wmg4ZmFwUW0wZVFTZ3FjcHRnX00yaERrazZqYXlqS0s2QXkzeE1yVUxETFJjNC1WRWpyZm9BM0R6cVFwT0ZvR1l5bHB5ZXBjRjh1bWhUWVRfZ1VZWUJFcm82ckZFRk1qeVU5dw?oc=5",
+   "date": "Sat, 02 Jan 2027 04:03:12 GMT",
+   "vu_le": "2027-01-02T05:10:35.023557+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Earnings Calendar for: - Yahoo Finance",
@@ -6414,48 +6456,6 @@
    "titre": "Pourquoi l’action Anthropic chute-t-elle jeudi ? - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WRV9yX1FZYUpiZldZLVo0cHc2RFdKSzRzTWxRdks5SDZpZEc4MkxIRVFpTk93NExmVHJoVzJ1OFpONWNKVG9haFNjWDFQNFh1S2FaZ2d6MWl0dlRfeE84NEhJQ3JZQQ?oc=5",
    "date": "Fri, 01 Jan 2027 02:29:09 GMT",
-   "vu_le": "2027-01-01T15:20:35.684669+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le S&P 500 recule de 0,90% lors de la dernière séance de 2026, mais termine l'année en hausse de 6,14% - CEO Economy",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VYTdTaFFMV3JFSXpfWi1iYXlYWko4YU9kS2psczZ4R20zSUF4MWFvd0tsTkxlYWFINHgxTjZ5MlJoOWZXQm45VTBWUDBfTHl1alZLVUxRelZnNDV2ZUpncGw4WWVtMC1MWHV6VS0xTQ?oc=5",
-   "date": "Thu, 31 Dec 2026 22:30:00 GMT",
-   "vu_le": "2027-01-01T15:20:35.684669+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Tech rally lifts stock markets after AI turbulence - AFP.com",
-   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WSGxjZXYwQlFmRVhwZlc0dDZ1amswVFhwc2dkUjA3OWlvRHRVdDduUFNLM0piX0hzRmdEMVRMVGxhVlZka1JtVV9aaw?oc=5",
-   "date": "Fri, 01 Jan 2027 14:00:11 GMT",
-   "vu_le": "2027-01-01T15:20:35.684669+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Wall Street : le rallye de Noël tourne au sapin - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQME1uWHlETVpLUWYxNlgzOHlFMW9nQUFhcWxaX2swMlZEUFFZQy13UWZGQ2ZUUmxGV2o0ckNHNHBURTMwajQ1eTBrT2ZxcGJHSGEtUXRhTXhMVmVNejQxbzByOWViSFVHVk9LWks5WHE5OHJ2NUhuaHNnZnFUYUpuS0V2bVNkXzZEQXVMMDBWcUNHOWVQczNaaFE1QUxydW0xaW5hVWV5YVlBUHQxUU5xdi1tS1dIcHI3VmJJUkE0RWpJWGFpMjhxUExPRlNOc1g3OXA2WHJJVzFiWllSakVqa0xyM0FxRUI4Z281WGJJX29MbEZiVXg5djZYbGZ4VHQ0bV9VX25CNVAtQQ?oc=5",
-   "date": "Fri, 01 Jan 2027 01:47:00 GMT",
-   "vu_le": "2027-01-01T15:20:35.684669+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "China Chip Stocks Overvalued? TME Index Down 15% - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMHlOYmJVWmYzQ3lHbDBMNXdIdzZ3QlpEMklsV1ZWcjJvZTRYa1hHdXdfZkNoZzI3T0RYSTRYczZnZEE1TkF1Nno2d2kxT09hSE1uc1NiOHQycVFoTHR1bzU0c1l3MEYxTmw0aEY5T1VtN09tMkJrWkNjSXR6YnBZWndINDh1NVlMZlZ4OS1Dc0hfQ1p4bEJCU2tTTjJzbzZzRFE?oc=5",
-   "date": "Fri, 01 Jan 2027 14:34:55 GMT",
-   "vu_le": "2027-01-01T15:20:35.684669+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI Race Drove $700B Capex, 17% Data-Center Power Jump - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjFiME1QdVlCeVJZdW5sc2FZeXBRYmd2TmRJWmhSYlVWRmRmWVdiRDlGOGc4a25qN3M3R3hha25pVkpfaDVVa0hXNTBaNHV6NEEwZmF1QjREMDFsRnlFZ1JUUURHYzRVT3V2VEV1LVpCZUVLRVVXTkJPVmpGOWlFVm9QVm96ZXVSaFIteXgxaTF3R01jVUlEMk5fb3VsUQ?oc=5",
-   "date": "Fri, 01 Jan 2027 11:10:54 GMT",
-   "vu_le": "2027-01-01T15:20:35.684669+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "CTR's SPAC filing shows its Salton Sea lithium site could be taken back - MLQ.ai",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZE5MZTJ6VGJjT1ZmTmwtWDFNT0dDUXRMV3o3bUZVTUN3ZUxjb1FkQVlheUFEeTRvX2hFSGJyUVFuZFNxMDdsNVZIMDJoaXFJZFVKWndXSi1Cb1dPRnRLMjNnZEVVd1FPdlM1dnlFMkFybGYzYXF3OWhGeFB1Q0hxZ0pYTHUzcEFXNXg1ZTJoTXpUaXNnQ2c?oc=5",
-   "date": "Thu, 31 Dec 2026 23:52:35 GMT",
    "vu_le": "2027-01-01T15:20:35.684669+00:00"
   }
  ],
