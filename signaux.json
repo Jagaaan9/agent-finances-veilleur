@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T08:10:35.404443+00:00",
+ "mis_a_jour": "2027-01-02T08:20:36.636477+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,18 +214,18 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44575.99,
+   "prix": 44467.28,
    "devise": "EUR",
-   "jour_pct": -0.87,
-   "mois_pct": -17.93,
-   "volume": 62.28098274,
+   "jour_pct": -1.11,
+   "mois_pct": -18.13,
+   "volume": 63.00271572,
    "volume_relatif": 0.38,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.3,
-   "rarete_1_jour_sur": 1
+   "sigma": -0.38,
+   "rarete_1_jour_sur": 2
   },
   {
    "nom": "United States 10 Year Government Bonds Yield",
@@ -359,6 +359,20 @@
     "secteur": "Non-Energy Minerals"
    },
    {
+    "symbole": "OTC:SHMZF",
+    "nom": "Shimadzu Corporation",
+    "prix": 32.5,
+    "devise": "USD",
+    "jour_pct": 16.4,
+    "mois_pct": 16.4,
+    "volume": 440500,
+    "volume_relatif": 885.43,
+    "capitalisation": 9365973495.33249,
+    "per": 22.7,
+    "bourse": "OTC",
+    "secteur": "Health Technology"
+   },
+   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -371,20 +385,6 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "AMEX:TMQ",
-    "nom": "Trilogy Metals Inc.",
-    "prix": 1.44,
-    "devise": "USD",
-    "jour_pct": 13.39,
-    "mois_pct": -5.88,
-    "volume": 3642488,
-    "volume_relatif": 1.63,
-    "capitalisation": 256795674.8662,
-    "per": null,
-    "bourse": "AMEX",
-    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -3251,7 +3251,7 @@
     "jour_pct": -5.53,
     "mois_pct": 39.63,
     "volume": 376440,
-    "volume_relatif": 0.45,
+    "volume_relatif": 0.46,
     "capitalisation": 1527404541762.375,
     "per": null,
     "bourse": "LSE",
@@ -3656,6 +3656,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "BYD Electronic confirme la détention de son dirigeant Jiang Xiangrong - Pasquale Pillitteri",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONG9XX05UeTQ4RURLSzdWYnNHNUxNcWw2Z3VUMXZRd01sR3M4Vm5QZ0xfYlJoYjh2eFRQSko5ZnRyblEzOG00cW9HcjhIYm5QdzYzeURyUm1rMkk3VkFZNktKVkpFSDlGZHA3Rlc3Sy0zMUt1R3otU3RrTDhZRWVtVDcwX0RFY0pydkVMbg?oc=5",
+   "date": "Sat, 02 Jan 2027 08:13:49 GMT",
+   "vu_le": "2027-01-02T08:20:36.636477+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
+   "date": "Sat, 02 Jan 2027 07:19:35 GMT",
+   "vu_le": "2027-01-02T08:20:36.636477+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "BYD Electronic confirms executive Jiang Xiangrong is in police custody - Pasquale Pillitteri",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaTFFMnVISm9tZWlpclVud2cwQVY1SUxlMkx0VW1ZWVBQUlRPYzdnRXRxaHlYLWxvV0J1cUMtbGJUdVBsd0hCMENoMDFWdjZOTUdXOHBybGpyalZsUXN2ZkJtVlN5TkhkZ0g4am9HTHcxSlNvRVlKV3VHX3FhTUFjLW9ST0p3Y2Q0TzlBRVd0MDdnbEE?oc=5",
+   "date": "Sat, 02 Jan 2027 08:13:45 GMT",
+   "vu_le": "2027-01-02T08:20:36.636477+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Key facts: Aehr posts record Q1 revenue; raises FY2027 outlook; Freedom recommends buying - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVlF2Vk41ZWNWWnd1eGhaTXFRZ3ZscU5laWt1OVNPY3RXV1lrdS1jYldwQTZVNWtOb1hTR1NvdmxiOHN2aS1QelJaNy1Cb0JHd3NsOVVGckdzc0V3V1A1QnJ1bE96b1U3X3ZKSnEtUW1QUWhleGJRZUl1VXIwbU5wRmxURkUwUDlnanNoYThyNzJfcS1DOWpzR0J4RDVGN1F4aFpDNGQzejZkRWZxckNQcE9leG16MTNOR0RmMlFhdHhyZXhDUkdKeTFwd2Mzem9CY1Z2ZDVBNG4wTGxlZERXRmFB?oc=5",
+   "date": "Sat, 02 Jan 2027 08:00:00 GMT",
+   "vu_le": "2027-01-02T08:20:36.636477+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "How Fleet Sales At International Seaways Stock Have Changed Its Investment Story - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTlY4cDdzcDhqWV95d2ZCT2VmeUFjOXk5aHdUZmtpWG1TakhpMXI2eEVESjJlakNDVlZzTFRXRUVLM21JT285QmRTR1R1MmhoMzIwcDZSSV90YkZEelRYSXlGMl8wMXJlTWVxaU5nVDhfdW9hbDg5aGpCS0llUUZ0S0FpaTduQ2N6d1laclZFUHBvdHFOdWZYWGlUZlc2cjh2ZHRRS3puTVJqcUdmVGVzZ1JCQ1FqMXVEZzRBS1kzblFNRVNPOFJCZW5BaTNoLVFX?oc=5",
+   "date": "Sat, 02 Jan 2027 08:09:55 GMT",
+   "vu_le": "2027-01-02T08:20:36.636477+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitdeer sells all 280.3 BTC mined in a week, keeps Bitcoin reserves at zero - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV2xoT1hYbEJTNklDS3hnajIzMGhGYUhDUERhTG1GakotclgyY0s4ZzRmZ1BQMkFwOXNMenplOUhScXJ1aXl2SlZFRlR4eXNEa3I5ekExQ2N3S3J3TUVNakREREM3R1paYVZjZldyTkJQODIwNm9UNTQ1NWY4T1lUM3NSY01Wd2FYWE5jejlPbTh0TFJFbExkb0MwYklvcThsbFE?oc=5",
+   "date": "Sat, 02 Jan 2027 08:02:08 GMT",
+   "vu_le": "2027-01-02T08:20:36.636477+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Budget 2027 : les principales mesures qui vont transformer l’immobilier - Le Revenu",
@@ -6414,49 +6456,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeENwc0twbTJLNlpTcnRHNm1tT2pBWWhwYWV0aS1mVlQ2RUdLcXQ2bjZURHYtSUdRdWZsWWQ3VjJRZXllV2dndmpGSjlsVHFpWlc3QnE2UUlNaVRJTERBd3Z1Qm1sVlR6YnJTajhoQmd1ODZydnpodmZtSHl4YmpOWHZUclBFeXJuQmVhblRHUE9rVWM?oc=5",
    "date": "Fri, 01 Jan 2027 16:57:11 GMT",
    "vu_le": "2027-01-01T17:10:34.884599+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "COIN Stock Is at the Center of a Bigger Crypto Market Story - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaTh6aUpEX2pyZm5DMFAtN2ROUENrRUpMTDgzdjNWdUZJSzZPRTNmcG5UOFZCOGxrYlJNSmRNMjcyTWJrWWpkUEU3dHBPQndlNTRlc3VYTVdXZms4XzBpOVcycHhCcjJZZzJXaTZhSWJmbDg0dHEyNlo5U0tZdXdfbjZDVGQ2emU3aVFxU0thNHFuVE84YmlZOE5xTzktU2VUeEUxM2x3?oc=5",
-   "date": "Fri, 01 Jan 2027 17:04:00 GMT",
-   "vu_le": "2027-01-01T17:10:34.884599+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Action Anthropic à 144,70 $ : fin du lock-up sur 303 millions d’actions mardi - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UOWJWUExOTHhlb1BPRG9rYnNvV3RKRjNPMnlxSnN6Q2dVbkFSc2tkWmUxQXZYQTZoZUFJb1RIajVkbTFobFNtb1RFU0J6RGlaelhMRWtWTVlVV2hrc1FhYkJSN0xKVDFBeU1Va0xfa25hYVNpXzZ5dHFKOUU?oc=5",
-   "date": "Fri, 01 Jan 2027 08:05:50 GMT",
-   "vu_le": "2027-01-01T17:00:35.216536+00:00",
-   "a_lire": true
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "2026 : le petrole a repris le pouvoir et l'Europe a battu les USA ! - France Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBOYVVrbFNfTWVuRW53LVNYd2dnanFyX3U3LVJZUWdadHJkbExKeTFadEFlZzBNZEEwX3hfdkRWTGFqQVBiSUtOdl9MVzJ0WE1SeXF1LV9lcmYwemNUUlE?oc=5",
-   "date": "Thu, 31 Dec 2026 17:16:36 GMT",
-   "vu_le": "2027-01-01T17:00:35.216536+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les gagnants et les perdants du CAC 40 en 2026 - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPZ2ZuTUJ6Smh5eWtlUUFsQ2UtcFJGdE5ldnV4WjA4OXM0T1VNRXhFa0hMYTFaT2hnSnNNbUxYRFdzdTU4dGdoc3ZDYzI2eHpQdW1KM1VtMnpDYldiODZMcTFCQ1lrX2lNT3hKZjRPVkFxajdGc05MVzQyZ2VoNGE4OWljMUk3MVJTOHdPN0dOSTFuQnc5NzFwemVtWFpKaDZYa2RIdURtWTJLbXZETExWX2VwejRVR1RsRWxXekU5VFNKYkVWWkQyUWdCVWFhWEpTcVlUS0xaQmFSRlI4SHF0WUNNVmVEZTdoM1JLaDlaVzNwenozSTdGaEJ4T3ZCNnZvdVlVZHY4M1pHV05hN2FhWnNGOFk0UFBqNURad1QzYVAwZDJFZWFYYWxKbG0?oc=5",
-   "date": "Thu, 31 Dec 2026 23:46:00 GMT",
-   "vu_le": "2027-01-01T17:00:35.216536+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "The Watchdog Bares Its Teeth: China Securities Regulator Gets Tough on Market Miscreants - www.citynewsservice.cn",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdE1tS1JnWmhUVldYdEYxZEZISmJBUXVPOU5PNjVyMTNhWmNjU3RnaVZGUjFQWGRwWjlvZ2FxRjl4eGpQZ01UdExFRFZhZGRrTUtudmNQNzc3QXdhV0xubHpUZjZmLUJqYy1TRnZKMTFDRVo3R21XazNIbG9OdmdORDRpZDhLNnBoZ1BKYzhpRURMUTdyOGxrM2k4bG9Memp0YjlYbUZMbDA2blVkQ0U3NElBN3Z2TjhhTXJzdE9DSHJUX2doWldCZlFNQzB1NVBESzZhdlpxZkg1R3dscFVwZ09Xc2dYTzhUc1dObTdn?oc=5",
-   "date": "Fri, 01 Jan 2027 12:04:52 GMT",
-   "vu_le": "2027-01-01T17:00:35.216536+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "GoPro Postpones Stockholders' Meeting to February 18, 2027, Sets New Record Date and Will Supplement Proxy Statement - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQVl3TW5SR1RCNVJDY3BaMlNjRUMweE5nTUJ3Z182UWYza3dBZmhkdDUwU1JxcnRBMVp0QmpVLTNVd1RXNmJHMmt6UUhVaVBva1lvUmc4LW8tNWlBOExoLU50aDhmXzdWdFNteEpYOTBWUFQ0Xzg3QnlQN3U1bVkyaE5oRjBFLXVEbElaNm94S3QtcU85aVhhQkxQWUxRNEhWeDVCbjUzVkZTNU1IT1Bv?oc=5",
-   "date": "Thu, 31 Dec 2026 21:44:00 GMT",
-   "vu_le": "2027-01-01T17:00:35.216536+00:00"
   }
  ],
  "erreurs": [],
