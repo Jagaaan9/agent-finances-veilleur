@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-02T13:30:35.504122+00:00",
+ "mis_a_jour": "2027-01-02T13:40:51.609039+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -214,17 +214,17 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44690.69,
+   "prix": 44659.84,
    "devise": "EUR",
-   "jour_pct": -0.61,
-   "mois_pct": -17.72,
-   "volume": 95.38308557,
+   "jour_pct": -0.68,
+   "mois_pct": -17.77,
+   "volume": 95.4183302,
    "volume_relatif": 0.58,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
    "secteur": null,
-   "sigma": -0.21,
+   "sigma": -0.23,
    "rarete_1_jour_sur": 1
   },
   {
@@ -359,20 +359,6 @@
     "secteur": "Non-Energy Minerals"
    },
    {
-    "symbole": "OTC:SHMZF",
-    "nom": "Shimadzu Corporation",
-    "prix": 32.5,
-    "devise": "USD",
-    "jour_pct": 16.4,
-    "mois_pct": 16.4,
-    "volume": 440500,
-    "volume_relatif": 885.43,
-    "capitalisation": 9365973495.33249,
-    "per": 22.7,
-    "bourse": "OTC",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NASDAQ:ELRY",
     "nom": "Elroy Air, Inc.",
     "prix": 3,
@@ -385,6 +371,20 @@
     "per": 47.6,
     "bourse": "NASDAQ",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "AMEX:TMQ",
+    "nom": "Trilogy Metals Inc.",
+    "prix": 1.44,
+    "devise": "USD",
+    "jour_pct": 13.39,
+    "mois_pct": -5.88,
+    "volume": 3642488,
+    "volume_relatif": 1.63,
+    "capitalisation": 256795673.48479998,
+    "per": null,
+    "bourse": "AMEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -2069,7 +2069,7 @@
     "prix": 0.23,
     "devise": "CNY",
     "jour_pct": -11.54,
-    "mois_pct": -78.5,
+    "mois_pct": -77.23,
     "volume": 37167600,
     "volume_relatif": 1.36,
     "capitalisation": 326675370,
@@ -2083,7 +2083,7 @@
     "prix": 0.41,
     "devise": "CNY",
     "jour_pct": -10.87,
-    "mois_pct": -60.95,
+    "mois_pct": -55.91,
     "volume": 33328400,
     "volume_relatif": 0.1,
     "capitalisation": 4326288828,
@@ -3656,6 +3656,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock $144.70: Privacy Audit Before Tuesday Unlock - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMGhXQ2NDM1VXRnA5aUhYQjhjd1g0UVRGX2VCdnVJU182M1Fkc1JqZVVZeGR4cm1TNGlvcERVTTQ5SlFobmRNN2F0UU5lbmNIcE1ndlY3d0hWUm9tU25nZFY4ZGpkMFZvUWdrZ0hYMzV3SVFtWXpRYlhoWjNkdEhSZTdPRThnRWRGMnhReGtvVHFlU2xjQWdZWmxtbW5CNVZxOTVhX3gwQXRDck5ldmc?oc=5",
+   "date": "Sat, 02 Jan 2027 13:28:20 GMT",
+   "vu_le": "2027-01-02T13:40:51.609039+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Asian stocks to face Monday selloff as Trump’s Iran strikes roil markets early from the off in 2027 - Business Post",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTlRfcHA4ZjNDVjd6RlJBZUhuSnRWZVpwYlEzNEZqSGtkTEpITnV6M2hySVpMNS15bUN3d1pzU0tMQm5nWmV0TjVuSFlqOEhwZkplcEp0cmlZTHZRS2RscTkxZnJKSEkzVlh6UGdobU5lNjVSTFVmbFVjNkVZbHU5Yzd6R1hSZEdSeE52ZnY2SWZ4RWhXUlR5Z1o4bUFjWHFndW1hWlhTNFQ1RDRRT1ItWjl1bFhGVmNoWFBUZ0I4QXJndnZfeHZPRm96djJtdEtP?oc=5",
+   "date": "Sat, 02 Jan 2027 09:09:29 GMT",
+   "vu_le": "2027-01-02T13:40:51.609039+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump lets sweeping chip export law take effect — and China is already threatening retaliation - DW.com",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeHVsYlJ1WjRIaUNIbjBsZS13TU5ibEF5RjV5QTFVTEdxTWlSVVN6emNtOXRQa05NMGxRQ3h3Q2pKcnUyVWE4MUlyZVNRWURVSTJ2TXVfamFpVFptbFdVSFNPUWJ3YWh3Y0NuQU5lMW9SeEMzZ3NjUjVDRC05LUg1TlIwOUZabkhHdlNyOUVpR1pqMjVvSlJseNIBmAFBVV95cUxQdWgyb3lIVjJDUlNlSXQ1Q3JlWDJ3TUhjWTl0M2dKcFA4YzR2ZmY0Q0RUTWdUSnFsQ0FqZzhTWEFIRUJCNDZ3dWNGZkVNem1kb20zUWRkeV93YjN1UWJDVXJfQXpJb25Bc2hXVlk4QS1nV1RWd2I1aWJwSVFkcXJGUFBrS2d1eGdKLWNRU1FFdEVNZ0FhZ2xFSg?oc=5",
+   "date": "Sat, 02 Jan 2027 13:30:00 GMT",
+   "vu_le": "2027-01-02T13:40:51.609039+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Google’s AI chips now supply over 25% of tracked AI compute, Epoch AI data shows - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wX0lFWEF5M2N0ZGFQTEVsOERGODBFbmhTREQweWZtWGhocnVmVUgzMHc3Sm9wRjZHVElwX1Z0c2pwa21tY2xvaTYwYTd0RlZmSUQtcnc5QTJoOUlCS21NbnJsZ1BIRkEzS1VDVkQ5cHFkQ0lMU2ppYQ?oc=5",
+   "date": "Sat, 02 Jan 2027 13:36:01 GMT",
+   "vu_le": "2027-01-02T13:40:51.609039+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Chinese welcome 2027 with pride, aspirations - People's Daily Online",
@@ -6427,37 +6455,11 @@
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVUlmZ2c4SUpBdEtvOEJXVThvNnA4UlBVSGdrZGIzdEU3SEk2RmZYZmNFQ0VXeGlXTFVwckxOZDl6UUlUcjNlTkc0NWRtX2taVmlyZzQ1YjhSYU14aUVoUEJyaWpvZ2JSR3J5UUVjQXFGakQweHUwZFJ2TnU3bHItSWpRWmtJQlFiWDlwNjJHSlR4cTZhV195NU5VM1FUZk5TRFlublBGYl9jNnFtYlN0bW1FTWZmSjZ6b1RnZg?oc=5",
    "date": "Fri, 01 Jan 2027 21:42:13 GMT",
    "vu_le": "2027-01-01T21:50:36.825672+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Celui qui allume la flamme de la connaissance. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40Q0FVTVRxakJ2bUpxRnFrQ29tY2J4RmtqdGluVFg5QnQteHhWRHY3d2RQSGJ3b3hhV2VOWjNWTVNzTVVVX28zVDBYcDZUTWFTcGlPRzJ0ZklCZWxLZ1lXeWVLUXE0ZGFtTVE?oc=5",
-   "date": "Fri, 01 Jan 2027 16:14:07 GMT",
-   "vu_le": "2027-01-01T21:50:36.825672+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026 - AP News",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
-   "date": "Thu, 31 Dec 2026 22:44:00 GMT",
-   "vu_le": "2027-01-01T21:50:36.825672+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQThlQkYybGNzOXd3VDR1VjZkS0hPc3laUkVxaXIzX3V3UmRkOHlxQXllUW15TVdQOUxoak9tRFR2dGFKRy1LVlBBSzNnWXQ4NGtRNWhPRElSZ2V0S0g0cXRUalZKczM4TC1tZkdHMHRRWlB0M212NnlmMGVobkdGSjlMVTNqMkRsT1pwWG5JRUh1QQ?oc=5",
-   "date": "Fri, 01 Jan 2027 15:20:02 GMT",
-   "vu_le": "2027-01-01T21:50:36.825672+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Cyberthreats, chip pressures to mount in 2027 as AI continues mainstream march - The Straits Times",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWUZodE0zU0xmeUNxMWxXUzhGcVF0TGhWeEl1ZDJzbmNrM1ppbHJrQmR5cWlhS05tN3dxMktjRmw0RWRscEFaSkdRYkZ3U0xDMF82R29hcEt3WFFCWE0tOWoxenlMWTdyRkZPNWlnRjI4YVRxOGZxWHVCSnVsdTFGaXZIV3hTQm5KY0hJRVFyYWpNYUtJTTJjYXFCMmRZYkFEVk1IRlJWT1JTOVczZHkya2hn?oc=5",
-   "date": "Fri, 01 Jan 2027 21:00:00 GMT",
-   "vu_le": "2027-01-01T21:50:36.825672+00:00"
   }
  ],
- "erreurs": [],
+ "erreurs": [
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests"
+ ],
  "probabilites": {
   "NASDAQ:ANT": {
    "nom": "Anthropic",
